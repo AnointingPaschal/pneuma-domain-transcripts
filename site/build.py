@@ -157,6 +157,8 @@ def main():
     write(os.path.join(DIST, "about.html"), T.shell(
         "How this archive works", T.about_page(len(messages)),
         assets_v=v, current="about", path="/about.html"))
+    write(os.path.join(DIST, "series.html"), T.series_page(messages, data_inline, assets_v=v))
+    write(os.path.join(DIST, "preacher.html"), T.preacher_page(messages, data_inline, assets_v=v))
     write(os.path.join(DIST, "404.html"), T.shell(
         "Page not found", T.not_found_page(), assets_v=v))
 
@@ -171,7 +173,7 @@ def main():
 
     # ---- robots + sitemap ----
     write(os.path.join(DIST, "robots.txt"), f"User-agent: *\nAllow: /\nSitemap: {T.SITE_URL}/sitemap.xml\n")
-    urls = ["/", "/about.html"] + ["/" + e["_file"] for e in messages]
+    urls = ["/", "/series.html", "/preacher.html", "/about.html"] + ["/" + e["_file"] for e in messages]
     write(os.path.join(DIST, "sitemap.xml"),
           '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{html.escape(T.SITE_URL + u)}</loc></url>\n" for u in urls) + "</urlset>\n")
