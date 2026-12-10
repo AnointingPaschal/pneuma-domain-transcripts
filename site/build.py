@@ -164,8 +164,8 @@ def main():
 
     # ---- detail pages ----
     for i, e in enumerate(messages):
-        prev_e = messages[i - 1] if i > 0 else None
-        next_e = messages[i + 1] if i + 1 < len(messages) else None
+        prev_e = messages[i + 1] if i + 1 < len(messages) else None
+        next_e = messages[i - 1] if i > 0 else None
         body = T.detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short)
         write(os.path.join(DIST, e["_file"]), T.shell(
             e["display_title"], body, assets_v=v, scripts=tag("reader.js"),
