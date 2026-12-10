@@ -89,5 +89,7 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
 2. Add their entries to `transcribed.json` and their files under
    `transcripts/queue-NNN/`.
 3. Run `python3 site/build.py`.
-4. Push to GitHub first.
-5. Deploy the updated `dist/` to Cloudflare Pages, and verify live.
+4. Push to GitHub first. The Cloudflare Pages project is linked to this
+   repo — a push to `main` auto-deploys `dist/` to
+   https://pneuma-domain-transcripts.pages.dev/ (linked 2026-12-10).
+5. Verify the live site after the auto-deploy finishes.
