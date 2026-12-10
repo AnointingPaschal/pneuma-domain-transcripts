@@ -169,7 +169,7 @@ def index_page(messages, data_json, hero_quote, cats):
 <span class="tag">Pneuma DomainTV &middot; Transcripts</span>
 <h1 class="h1">Messages of <em>Apostle Borngreat Clement</em></h1>
 <p class="lead">The preaching, transcribed in full, beginning with the very first message on the channel. Read it, search it, and keep the Word with you.</p>
-<div class="btns"><a class="pill big p-navy" href="#messages">Browse messages {ico("arrow-right")}</a><a class="pill big p-line" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("external")}</a></div>
+<div class="btns"><a class="pill big p-white" href="#messages">Browse messages {ico("arrow-right")}</a><a class="pill big p-ghost" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("external")}</a></div>
 <div class="live-chip"><span class="dot"></span><span><b class="tnum">{n}</b> message{'s' if n != 1 else ''} transcribed</span></div>
 </div>
 {poster}
