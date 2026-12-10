@@ -1,6 +1,6 @@
 # Notable Points — Power of the Spirit (Part 3)
 
-Speaker: Apostle Borngreat Clement · Uploaded 22 August 2019 · Preaching 05:56 – 01:03:23 (first run only)
+Speaker: Apostle Borngreat Clement · Uploaded 22 August 2019 · Preaching 05:56 – 01:03:20 (first run only)
 
 ## Points
 
@@ -27,5 +27,5 @@ Speaker: Apostle Borngreat Clement · Uploaded 22 August 2019 · Preaching 05:56
 
 ## Key quotes (as captioned)
 
-- "All Scripture is god-breathed"
+- "All Scripture is God-breathed"
 - "it is the spirit that quickeneth"
