@@ -8,7 +8,7 @@
   const state = {
     q: params.get("q") || "",
     cat: params.get("cat") || "",
-    sort: params.get("sort") || "oldest",
+    sort: params.get("sort") || "newest",
     page: Math.max(1, parseInt(params.get("page") || "1", 10) || 1),
   };
 
@@ -59,7 +59,7 @@
     const p = new URLSearchParams();
     if (state.q) p.set("q", state.q);
     if (state.cat) p.set("cat", state.cat);
-    if (state.sort !== "oldest") p.set("sort", state.sort);
+    if (state.sort !== "newest") p.set("sort", state.sort);
     if (state.page > 1) p.set("page", state.page);
     const qs = p.toString();
     history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
@@ -109,4 +109,10 @@
   });
   setActive();
   render();
+
+  /* Reveal-on-scroll for sections below the fold. */
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => { entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }); }, { threshold: .1 });
+    document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+  } else { document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in")); }
 })();
