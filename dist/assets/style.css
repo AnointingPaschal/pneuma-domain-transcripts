@@ -3,7 +3,7 @@
    heavy uppercase headlines, overlapping quick-link strip, rounded media cards),
    re-coloured for light mode: Pneuma blue + navy + flame red. No gold. */
 :root{
-  --bg:#f5f6fa;--surface:#fff;--soft:#eef2f8;
+  --bg:#ffffff;--surface:#fff;--soft:#eef2f8;
   --text:#0b1220;--text-2:#2b3547;--muted:#5e6577;
   --line:rgba(11,18,32,.09);--line2:rgba(11,18,32,.18);
   --navy:#0b1e3a;--navy-2:#14305c;
@@ -48,7 +48,9 @@ a:hover{color:var(--live)}
 .mainnav{display:flex;gap:0 20px;align-items:center}
 .burger{display:none}
 .mnav{display:none}
-.nv{color:var(--text-2);font-size:15px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+.nv{position:relative;color:var(--text-2);font-size:15px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+.nv::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:var(--accent);border-radius:2px;transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
+.nv:hover::after,.nv.on::after{transform:scaleX(1)}
 .nv:hover,.nv.on{color:var(--navy)}
 .nv.on{box-shadow:inset 0 -2px 0 var(--accent)}
 .pill{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 20px;border-radius:22px;font:700 15px var(--font);cursor:pointer;border:0;white-space:nowrap;transition:transform .2s var(--ease),background .2s,box-shadow .2s,color .2s}
@@ -68,6 +70,14 @@ a:hover{color:var(--live)}
 .live-chip b{font-weight:900;font-size:16px}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--live);animation:pulse 1.8s infinite;flex:none}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(226,29,36,.55)}70%{box-shadow:0 0 0 10px rgba(226,29,36,0)}100%{box-shadow:0 0 0 0 rgba(226,29,36,0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes ctaShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes ringDrift{from{transform:translateY(0) rotate(0deg)}to{transform:translateY(-14px) rotate(2deg)}}
+.hero .kicker,.hero .h1,.hero .lead,.hero .btns,.hero .live-chip{animation:fadeUp .7s var(--ease) both}
+.hero .h1{animation-delay:.08s}.hero .lead{animation-delay:.16s}.hero .btns{animation-delay:.24s}.hero .live-chip{animation-delay:.32s}
+.hero .rings{animation:ringDrift 18s ease-in-out infinite alternate}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s var(--ease),transform .65s var(--ease)}
+.reveal.in{opacity:1;transform:none}
 
 /* ---------- hero ---------- */
 .hero{position:relative;overflow:hidden;isolation:isolate;padding:68px 0 150px;background:linear-gradient(90deg,rgba(11,30,58,.96) 0%,rgba(11,30,58,.88) 45%,rgba(11,30,58,.6) 72%,rgba(11,30,58,.42) 100%),url(/assets/apostle-borngreat.jpg) right top/cover no-repeat,linear-gradient(160deg,#0b1e3a,#123a6b 62%,#1d4e89 100%)}
@@ -146,6 +156,8 @@ a:hover{color:var(--live)}
 /* ---------- message list (blog layout) ---------- */
 .bloglist{display:grid;gap:18px}
 .post{position:relative;display:flex;flex-direction:column;gap:20px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .2s;animation:rise .55s var(--ease) both}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:rgba(45,114,183,.35)}
+.post:hover .thumb img{transform:scale(1.05)}
 .post:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:rgba(45,114,183,.3)}
 .thumb{position:relative;display:block;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--navy);flex:none}
 .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
@@ -206,7 +218,7 @@ a:hover{color:var(--live)}
 .quote-panel blockquote::before{content:"\201C";display:block;font-weight:900;font-size:90px;line-height:.7;color:var(--live);height:44px}
 .quote-panel .from{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;color:var(--muted);font-size:15px}
 .quote-panel .from a{font-weight:700;display:inline-flex;gap:7px;align-items:center}
-.cta{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding:clamp(32px,5vw,56px);border-radius:24px;color:#fff;background:radial-gradient(520px 300px at 100% 0%,rgba(45,114,183,.55),transparent 65%),radial-gradient(420px 260px at 0% 120%,rgba(226,29,36,.3),transparent 62%),var(--navy)}
+.cta{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding:clamp(32px,5vw,56px);border-radius:24px;color:#fff;background:linear-gradient(115deg,#0b1e3a,#14305c 40%,#1d4e89 60%,#0b1e3a);background-size:280% 280%;animation:ctaShift 16s ease infinite}
 .cta .h2{color:#fff;margin-top:8px}
 .cta p{color:#c9daee;font-size:17px;margin-top:12px;max-width:50ch}
 .note{display:flex;gap:14px;align-items:flex-start;background:var(--accent-soft);border:1px solid rgba(45,114,183,.2);border-radius:14px;padding:18px 20px;font-size:15.5px;line-height:1.65;color:#33485f}
@@ -326,7 +338,7 @@ footer{margin-top:80px;background:#fff;border-top:1px solid var(--line)}
   .mnav{display:block;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(11,30,58,.08)}
   .mnav[hidden]{display:none}
   .mnav a{display:block;padding:14px 22px;font-size:15px;font-weight:600;color:var(--text);border-top:1px solid var(--line)}
-  .mnav a:hover{background:var(--bg)}
+  .mnav a:hover{background:var(--soft)}
   .hero{padding:36px 0 120px;background:linear-gradient(180deg,rgba(11,30,58,.94) 0%,rgba(11,30,58,.88) 55%,rgba(11,30,58,.78) 100%),url(/assets/apostle-borngreat.jpg) right -40px top/cover no-repeat,linear-gradient(180deg,#0b1e3a,#123a6b)}
   .hero .h1{font-size:36px}
   .hero .lead{font-size:15.5px}
