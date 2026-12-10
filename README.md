@@ -29,18 +29,65 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
 
 ## How it is built
 
-- `site/build.py` — builds the static site from `queue.json` into `dist/`
+- `site/build.py` — builds the static site into `dist/`
+- `transcribed.json` — the manifest: the ONLY source the site builds from.
+  One entry per transcribed message, oldest first. A message appears on
+  the site only when it is in this file.
+- `transcripts/queue-NNN/` — per message: `transcript.txt` (cleaned
+  preaching-only text; metadata header, then body), `points.md`
+  (Notable Points as `- ` bullets, then a `## Key quotes` section),
+  `notes.md` (preaching start/end, source, caption quality).
 - `dist/` — the built site that is deployed to Cloudflare Pages
-  (project `pneuma-domain-transcripts`)
-- `queue.json` / `queue_repaired.json` — the full channel queue, oldest first,
-  with eligible / skipped flags
-- `messages.json` (in `dist/`) — the 860-message queue the site reads for
-  search and filtering
+  (project `pneuma-domain-transcripts`). `dist/messages.json` contains
+  ONLY transcribed messages. `dist/messages/` contains ONLY their
+  detail pages — the builder deletes any stale page.
+- `queue.json` / `queue_repaired.json` — the full channel queue, oldest
+  first (1,360 videos). Working data only; it is NEVER rendered on the
+  public site.
+
+### Manifest entry format (`transcribed.json`)
+
+```json
+{
+  "queue_no": 1,
+  "video_id": "5ngr0ePdQE0",
+  "title": "POWER OF THE SPIRIT PART TWO BY: PST. BORNGREAT CLEMENT",
+  "display_title": "Power of the Spirit Part Two",
+  "speaker": "Apostle Borngreat Clement",
+  "category": "Teaching",
+  "duration_sec": 3882,
+  "upload_date": "2019-08-20",
+  "youtube_url": "https://www.youtube.com/watch?v=5ngr0ePdQE0",
+  "thumbnail": "https://i.ytimg.com/vi/5ngr0ePdQE0/hqdefault.jpg",
+  "excerpt": "One-line summary of the message.",
+  "preaching_start": "03:02",
+  "preaching_end": "01:01:42",
+  "transcript_file": "transcripts/queue-001/transcript.txt",
+  "points_file": "transcripts/queue-001/points.md"
+}
+```
+
+## Site rules (user instruction, Dec 2026)
+
+- No stats boxes. The only count on the site is the number of transcribed
+  messages ("2 messages transcribed").
+- Only transcribed messages appear — no queued titles, no untranscribed
+  counts, no "coming soon" titles anywhere.
+- Blog layout: thumbnail beside the title, the message date directly
+  below the title, then speaker, duration, category, excerpt.
+- Pagination: 10 messages per page, with page numbers, Prev/Next, and
+  "Showing X–Y of Z messages". Search and category filter work over
+  transcribed messages only.
+- Detail page order: title, date below title, speaker/duration/category,
+  embedded YouTube video first, then Notable Points, then Full Transcription.
+- Design: navy #0B1E3A, Pneuma blue #2D72B7, flame red #E21D24, white /
+  soft warm background. No gold in the design.
 
 ## Workflow for each batch
 
 1. Transcribe the next 10 queued messages (preaching only).
-2. Update their detail pages in `dist/messages/` and `dist/messages.json`
-   (status `queued` → `transcribed`).
-3. Push to GitHub first.
-4. Deploy the updated `dist/` to Cloudflare Pages, and verify live.
+2. Add their entries to `transcribed.json` and their files under
+   `transcripts/queue-NNN/`.
+3. Run `python3 site/build.py`.
+4. Push to GitHub first.
+5. Deploy the updated `dist/` to Cloudflare Pages, and verify live.
