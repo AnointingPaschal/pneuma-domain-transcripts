@@ -68,7 +68,14 @@ a:hover{color:var(--live)}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(226,29,36,.55)}70%{box-shadow:0 0 0 10px rgba(226,29,36,0)}100%{box-shadow:0 0 0 0 rgba(226,29,36,0)}}
 
 /* ---------- hero ---------- */
-.hero{position:relative;overflow:hidden;isolation:isolate;padding:68px 0 150px;background:linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.93) 42%,rgba(255,255,255,.6) 68%,rgba(255,255,255,.3) 100%),url(/assets/apostle-borngreat.jpg) right top/cover no-repeat,radial-gradient(900px 480px at 92% -10%,rgba(45,114,183,.16),transparent 62%),radial-gradient(560px 360px at -4% 100%,rgba(226,29,36,.07),transparent 62%),linear-gradient(180deg,#fff,#f2f5fa)}
+.hero{position:relative;overflow:hidden;isolation:isolate;padding:68px 0 150px;background:linear-gradient(90deg,rgba(11,30,58,.96) 0%,rgba(11,30,58,.88) 45%,rgba(11,30,58,.6) 72%,rgba(11,30,58,.42) 100%),url(/assets/apostle-borngreat.jpg) right top/cover no-repeat,linear-gradient(160deg,#0b1e3a,#123a6b 62%,#1d4e89 100%)}
+.hero .h1{color:#fff}
+.hero .h1 em{color:#8fbde9}
+.hero .lead{color:#d5e4f5}
+.hero .tag{color:#9fc3e8}
+.hero .live-chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff}
+.hero .live-chip b{color:#fff}
+.hero .rings circle{stroke:rgba(255,255,255,.14)}
 .rings{position:absolute;right:-220px;top:-260px;width:820px;height:820px;z-index:-1;pointer-events:none}
 .rings circle{fill:none;stroke:rgba(11,30,58,.07);stroke-width:1.2}
 .hero .grid{display:grid;gap:48px;align-items:center}
@@ -296,7 +303,7 @@ footer{margin-top:80px;background:#fff;border-top:1px solid var(--line)}
   .brand .word small{display:none}
   .mainnav{gap:0 14px}.nv{font-size:14px}
   .mainnav .pill{display:none}
-  .hero{padding:44px 0 130px;background:linear-gradient(90deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.94) 55%,rgba(255,255,255,.82) 100%),url(/assets/apostle-borngreat.jpg) right -40px top/cover no-repeat,linear-gradient(180deg,#fff,#f2f5fa)}
+  .hero{padding:44px 0 130px;background:linear-gradient(180deg,rgba(11,30,58,.94) 0%,rgba(11,30,58,.88) 55%,rgba(11,30,58,.78) 100%),url(/assets/apostle-borngreat.jpg) right -40px top/cover no-repeat,linear-gradient(180deg,#0b1e3a,#123a6b)}
   .post .body{padding:2px 6px 8px}
   .points li{grid-template-columns:40px minmax(0,1fr);padding:18px 16px}
   .points li::before{font-size:22px}
