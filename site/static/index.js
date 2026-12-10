@@ -112,7 +112,7 @@
 
   /* Reveal-on-scroll for sections below the fold. */
   if ("IntersectionObserver" in window) {
-    const io = new IntersectionObserver((entries) => { entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }); }, { threshold: .1 });
+    const io = new IntersectionObserver((entries) => { entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }); }, { threshold: 0 });
     document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
   } else { document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in")); }
 })();
