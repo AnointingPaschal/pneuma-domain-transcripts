@@ -52,21 +52,31 @@ def read_transcript(rel):
     return paras
 
 def read_points(rel):
+    # points.md layout: "## Points" has numbered lines "1. **Title.** Body...",
+    # "## Scripture references..." has "- Ref" bullets, "## Key quotes" has "- \"...\"".
+    # (An earlier version only captured "- " lines, so the site showed the
+    # scripture list as the Notable Points — fixed 2026-12-10.)
+    import re as _re
     text = open(os.path.join(BASE, rel)).read()
-    points, quotes = [], []
-    section = "points"
+    points, quotes, scripture = [], [], []
+    section = None
     for line in text.splitlines():
-        if line.startswith("## Key quotes"):
-            section = "quotes"; continue
-        if line.startswith("# "):
+        s = line.strip()
+        if s.startswith("## "):
+            h = s[3:].lower()
+            section = "points" if h.startswith("points") else "scripture" if "scripture" in h else "quotes" if "quote" in h else None
             continue
-        if line.startswith("- "):
-            item = line[2:].strip()
-            if section == "points":
-                points.append(item)
-            else:
-                quotes.append(item.strip('"').strip())
-    return points, quotes
+        if section == "points":
+            m = _re.match(r"^\d+\.\s+(.*)$", s)
+            if m:
+                points.append(m.group(1).replace("**", "").strip())
+            elif s.startswith("- "):
+                points.append(s[2:].replace("**", "").strip())
+        elif section == "scripture" and s.startswith("- "):
+            scripture.append(s[2:].strip())
+        elif section == "quotes" and s.startswith("- "):
+            quotes.append(s[2:].strip('"').strip())
+    return points, quotes, scripture
 
 manifest = json.load(open(MANIFEST))
 messages = sorted(manifest["messages"], key=lambda e: e["queue_no"])
@@ -74,7 +84,7 @@ for e in messages:
     e["_slug"] = f"{e['queue_no']:03d}-{slugify(e['display_title'])}"
     e["_file"] = f"messages/{e['_slug']}.html"
     e["_paras"] = read_transcript(e["transcript_file"])
-    e["_points"], e["_quotes"] = read_points(e["points_file"])
+    e["_points"], e["_quotes"], e["_scripture"] = read_points(e["points_file"])
     assert e["_points"], f"no points for queue {e['queue_no']}"
     assert len(e["_paras"]) > 5, f"transcript too short for queue {e['queue_no']}"
 
@@ -297,7 +307,7 @@ about_body = f"""
 <h1 style="font-family:var(--serif);color:var(--navy);font-size:30px">How this archive works</h1>
 <p class="muted" style="margin-top:8px">Pneuma DomainTV (@pneumadomaintv) · {len(messages)} message{'s' if len(messages) != 1 else ''} transcribed so far</p>
 {RULES_HTML}
-<div class="note"><strong>Transcription note:</strong> messages are transcribed from the video's auto-captions, cleaned for reading. A few words may still be unclear, because auto-captions sometimes mis-hear the preacher. Nothing is invented — what could not be heard clearly is left as it came.</div>
+<div class="note"><strong>Transcription note:</strong> messages are transcribed from the video's auto-captions and then intelligently proofread and corrected sentence by sentence — auto-captions often mis-hear the preacher. A few words may still be unclear; those are marked [unclear]. Nothing is invented.</div>
 <p style="margin-top:16px"><a href="/">← Back to all messages</a></p>
 </div></div></section>
 """
@@ -312,6 +322,7 @@ for idx, e in enumerate(messages):
     next_link = f'<a href="/{next_e["_file"]}">{html.escape(next_e["display_title"])} →</a>' if next_e else "<span></span>"
     points_html = "".join(f"<li>{html.escape(p)}</li>" for p in e["_points"])
     quotes_html = "".join(f"<blockquote>“{html.escape(q)}”</blockquote>" for q in e["_quotes"])
+    scripture_html = ("<h3 style=\"margin-top:18px\">Scripture references</h3><ul class=\"scripture\">" + "".join(f"<li>{html.escape(s)}</li>" for s in e["_scripture"]) + "</ul>") if e["_scripture"] else ""
     paras_html = "".join(f"<p>{html.escape(p)}</p>" for p in e["_paras"])
     body = f"""
 <section><div class="wrap">
@@ -324,10 +335,11 @@ for idx, e in enumerate(messages):
 <div class="video"><iframe src="https://www.youtube.com/embed/{e['video_id']}" title="{html.escape(e['display_title'])}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
 <h2>Notable Points</h2>
 <ol class="points">{points_html}</ol>
+{scripture_html}
 {quotes_html}
 <h2 style="margin-top:28px">Full Transcription</h2>
 <div class="transcript">{paras_html}</div>
-<div class="note">Transcribed from the video's auto-captions and cleaned for reading. Preaching only — opening prayers, praises and worship were skipped. A few words may still be unclear where the captions mis-heard them.</div>
+<div class="note">Transcribed from the video's auto-captions, then intelligently proofread and corrected sentence by sentence. Preaching only — opening prayers, praises and worship were skipped. Words that could not be recovered are marked [unclear].</div>
 <div class="navlinks">{prev_link}{next_link}</div>
 <p style="margin-top:18px"><a href="/">← Back to all messages</a></p>
 </div></div></section>
