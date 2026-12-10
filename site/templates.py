@@ -66,7 +66,7 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <body>
 {SPRITE}
 <header class="hd"><div class="wrap">
-<a class="brand" href="/" aria-label="Pneuma DomainTV Transcripts, home"><span class="mark">{ico("flame", "")}</span><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
+<a class="brand" href="/" aria-label="Pneuma DomainTV Transcripts, home"><img class="brand-logo" src="/assets/pdm-logo.png" alt="Pneuma Domain Ministry logo"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
 <nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/about.html", "How it works", "about")}<a class="pill p-navy" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">YouTube {ico("external")}</a></nav>
 </div></header>
 <main>
@@ -74,7 +74,7 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 </main>
 <footer><div class="wrap">
 <div class="foot">
-<div><a class="brand" href="/"><span class="mark">{ico("flame", "")}</span><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/pdm-logo.png" alt="Pneuma Domain Ministry logo"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
 <p>The messages of Apostle Borngreat Clement, transcribed from Pneuma DomainTV, with the notable points drawn out. The preaching only: opening prayers, praises and worship are skipped.</p></div>
 <div><h5>Explore</h5><ul><li><a href="/">All messages</a></li><li><a href="/about.html">How it works</a></li><li><a href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a></li></ul></div>
 <div><h5>Ministry</h5><ul><li>Apostle Borngreat Clement</li><li>Pneuma Domain Ministry, Nsukka</li></ul></div>
@@ -137,6 +137,31 @@ def index_page(messages, data_json, hero_quote, cats):
 <blockquote>{esc(q)}</blockquote>
 <div class="from"><span>{esc(m['display_title'])}</span><a href="/{m['_file']}">Read the message {ico("arrow-right")}</a></div>
 </div></div></section>"""
+    # ---- series cards: group messages by title without the "Part N" tail ----
+    import re as _re
+    series = {}
+    for m in messages:
+        base = _re.sub(r"\s+(?:part|pt)\s*(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s*$", "", m["display_title"], flags=_re.I).strip()
+        series.setdefault(base, []).append(m)
+    series_cards = ""
+    for base, ms in series.items():
+        first, last = ms[0], ms[-1]
+        dates = fmt_date_short(first['upload_date'])
+        if last['upload_date'] != first['upload_date']:
+            dates += f" &ndash; {fmt_date_short(last['upload_date'])}"
+        series_cards += (f'<a class="series-card" href="/{first["_file"]}"><span class="tag">Series</span>'
+                         f"<h3>{esc(base)}</h3><span class=\"s\">{len(ms)} message{'s' if len(ms) != 1 else ''} &middot; {dates}</span>"
+                         f"<span class=\"readmore\">Start reading {ico('arrow-right')}</span></a>")
+    series_html = f"""<section class="sec"><div class="wrap">
+<div class="rh"><div><span class="tag">Browse by series</span><h2 class="h2">Teaching series</h2></div></div>
+<div class="series-grid">{series_cards}</div>
+</div></section>""" if series_cards else ""
+    preacher_html = """<section class="sec"><div class="wrap"><div class="split2">
+<div class="preacher-photo"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement preaching" loading="lazy"></div>
+<div class="txt"><span class="tag">The preacher</span><h2 class="h2">Apostle Borngreat Clement</h2>
+<p>Apostle Borngreat Clement is the host of Pneuma Domain Ministry in Nsukka. His messages on Pneuma DomainTV &mdash; Sunday services, Healing &amp; Prophetic meetings, the Higher Realm Apostolic Network and the Gym-Tonguing conferences &mdash; are being transcribed here, oldest first, preaching only.</p>
+<a class="pill big p-navy" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Watch on YouTube """ + ico("external") + """</a></div>
+</div></div></section>"""
     return f"""
 <section class="hero"><svg class="rings" viewBox="0 0 820 820" aria-hidden="true"><g><circle cx="410" cy="410" r="130"/><circle cx="410" cy="410" r="220"/><circle cx="410" cy="410" r="310"/><circle cx="410" cy="410" r="400"/></g></svg>
 <div class="wrap"><div class="grid">
@@ -176,6 +201,8 @@ def index_page(messages, data_json, hero_quote, cats):
 <div class="panel rows">{steps}</div>
 </div></div></section>
 {quote}
+{series_html}
+{preacher_html}
 <section class="sec"><div class="wrap"><div class="cta">
 <div><span class="tag" style="color:#a9cbec">Pneuma DomainTV</span><h2 class="h2">Watch every message on YouTube</h2><p>Each transcript sits beside its video. The full channel is always there when you want to watch.</p></div>
 <a class="pill big p-white" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Open the channel {ico("external")}</a>
