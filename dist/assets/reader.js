@@ -33,4 +33,9 @@
     localStorage.setItem(KEY, size); apply();
     if (reader) reader.scrollIntoView({ block: "nearest" });
   }));
+
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => { entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }); }, { threshold: .08 });
+    document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+  } else { document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in")); }
 })();
