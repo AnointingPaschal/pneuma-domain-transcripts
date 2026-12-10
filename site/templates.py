@@ -85,9 +85,10 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <footer><div class="wrap">
 <div class="foot">
 <div><a class="brand" href="/"><img class="brand-logo" src="/assets/pdm-logo.png" alt="Pneuma Domain Ministry logo"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
-<p>The messages of Apostle Borngreat Clement, transcribed from Pneuma DomainTV, with the notable points drawn out. The preaching only: opening prayers, praises and worship are skipped.</p></div>
-<div><h5>Explore</h5><ul><li><a href="/">All messages</a></li><li><a href="/series.html">Teaching series</a></li><li><a href="/preacher.html">The preacher</a></li><li><a href="/about.html">How it works</a></li><li><a href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a></li></ul></div>
-<div><h5>Ministry</h5><ul><li>Apostle Borngreat Clement</li><li>Pneuma Domain Ministry, Nsukka</li></ul></div>
+<p>The official home of the transcriptions of Apostle Borngreat Clement's messages on Pneuma DomainTV. The preaching, transcribed in full &mdash; newest first.</p></div>
+<div><h5>Watch &amp; read</h5><ul><li><a href="/">All messages</a></li><li><a href="/series.html">Teaching series</a></li><li><a href="/preacher.html">The preacher</a></li><li><a href="/about.html">How it works</a></li></ul></div>
+<div><h5>Ministry</h5><ul><li><a href="/preacher.html">About the preacher</a></li><li><a href="https://pneuma-domain-ministry.pages.dev/" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a></li><li><a href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a></li></ul></div>
+<div><h5>Connect</h5><ul><li><a href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></li><li><a href="https://pneuma-domain-ministry.pages.dev/" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a></li><li><a href="/about.html">How it works</a></li></ul></div>
 </div>
 <div class="foot-bar"><span>Only transcribed messages are published here.</span><span>Pneuma DomainTV Transcripts</span></div>
 </div></footer>
@@ -109,10 +110,10 @@ RULES = [
 ]
 
 STEPS = [
-    ("Oldest first", "We begin at the very first video on the channel and move forward in order."),
-    ("Over one hour", "Only full-length teachings and services. Anything of an hour or less is left out."),
-    ("Preaching only", "Opening prayers, praises and worship are skipped. The transcript starts where the teaching starts."),
-    ("Read, then reflect", "Watch the video, scan the notable points, then read the full transcription."),
+    ("What is included?", "Healing & Prophetic meetings, Higher Realm Apostolic Network (HIRAN), Sunday services, IGC messages over one hour, Monday services, and any other teaching over one hour."),
+    ("When does a message appear?", "Only once its transcription is ready, never before. The archive is transcribed oldest first, and shown newest first."),
+    ("How are transcripts made?", "Transcribed from the preaching, then proofread and corrected sentence by sentence. Words that could not be recovered are marked [unclear]."),
+    ("What is skipped?", "Opening prayers, praises and worship are skipped. The transcript starts where the teaching starts, and stops when the teaching ends."),
 ]
 
 NOTE = ("Messages are transcribed from the video's auto-captions, then proofread and corrected sentence by sentence, "
@@ -175,14 +176,19 @@ def index_page(messages, data_json, hero_quote, cats):
     chips = '<button class="chip active" data-cat="" aria-pressed="true">All</button>' + "".join(
         f'<button class="chip" data-cat="{esc(c)}" aria-pressed="false">{esc(c)}</button>' for c in cats)
     latest = messages[-1] if messages else None
-    poster = ""
+    feat = ""
     if latest:
-        poster = f"""<a class="poster" href="/{latest['_file']}" aria-label="Latest message: {esc(latest['display_title'])}">
-<img src="{esc(latest['thumbnail'])}" alt="" decoding="async">
-<span class="shade"></span>
-<span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z"/></svg></span>
-<span class="ovt"><span class="badge on-dark">Latest transcribed</span><span class="ovtitle">{esc(latest['display_title'])}</span><span class="ovmeta tnum">{fmt_date_short(latest['upload_date'])} &middot; {esc(latest['speaker'])}</span></span></a>"""
-    steps = "".join(f'<div class="rowi"><div class="n">{i + 1:02d}</div><div><b>{esc(t)}</b><span>{esc(d)}</span></div></div>' for i, (t, d) in enumerate(STEPS))
+        ds = fmt_date_short(latest["upload_date"]).split()
+        day, mon = ds[0], f"{ds[1]} {ds[2]}".upper()
+        feat = f"""<div class="cd" aria-label="About this message"><span><b>{day}</b><i>{mon}</i></span><span><b>{fmt_dur_short(latest["duration_sec"])}</b><i>Duration</i></span><span><b>{latest["queue_no"]:03d}</b><i>Message</i></span><span><b>{n}</b><i>Transcribed</i></span></div>"""
+    qa_cards = "".join(f'<div class="qa-card"><span class="n">{i + 1:02d}</span><h3>{esc(t)}</h3><p>{esc(d)}</p></div>' for i, (t, d) in enumerate(STEPS))
+    ministry_html = f"""<section class="sec reveal"><div class="wrap">
+<div class="rh"><div><span class="tag">Ministries</span><h2 class="h2">Pneuma Domain Ministry</h2></div></div>
+<div class="series-grid">
+<a class="series-card" href="https://pneuma-domain-ministry.pages.dev/" target="_blank" rel="noopener noreferrer"><span class="tag">The church</span><h3>Pneuma Domain Ministry</h3><span class="s">Host church in Nsukka &mdash; home of the Gym-Tonguing conferences and the messages in this archive.</span><span class="readmore">Visit the ministry {ico("arrow-right")}</span></a>
+<a class="series-card" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer"><span class="tag">The channel</span><h3>Pneuma DomainTV</h3><span class="s">Watch every message on YouTube &mdash; Sunday services, Healing &amp; Prophetic meetings, HIRAN and more.</span><span class="readmore">Open YouTube {ico("external")}</span></a>
+<div class="series-card"><span class="tag">The conference</span><h3>Gym-Tonguing Conference 2026</h3><span class="s">7&ndash;10 December 2026, Salem City, Nsukka &mdash; the culmination of 40 days of Gym-Tonguing prayer.</span></div>
+</div></div></section>"""
     quote = ""
     if hero_quote:
         q, m = hero_quote
@@ -213,26 +219,17 @@ def index_page(messages, data_json, hero_quote, cats):
 <a class="pill big p-navy" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Watch on YouTube """ + ico("external") + """</a></div>
 </div></div></section>"""
     return f"""
-<section class="hero"><svg class="rings" viewBox="0 0 820 820" aria-hidden="true"><g><circle cx="410" cy="410" r="130"/><circle cx="410" cy="410" r="220"/><circle cx="410" cy="410" r="310"/><circle cx="410" cy="410" r="400"/></g></svg>
-<div class="wrap"><div class="grid">
-<div class="copy">
-<span class="tag">Pneuma DomainTV &middot; Transcripts</span>
-<h1 class="h1">Messages of <em>Apostle Borngreat Clement</em></h1>
-<p class="lead">The preaching, transcribed in full, beginning with the very first message on the channel. Read it, search it, and keep the Word with you.</p>
-<div class="btns"><a class="pill big p-white" href="#messages">Browse messages {ico("arrow-right")}</a><a class="pill big p-ghost" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("external")}</a></div>
-<div class="live-chip"><span class="dot"></span><span><b class="tnum">{n}</b> message{'s' if n != 1 else ''} transcribed</span></div>
-</div>
-{poster}
+<section class="hero" style="--hero-img:url('{esc(latest["thumbnail"]) if latest else ""}')"><svg class="rings" viewBox="0 0 820 820" aria-hidden="true"><g><circle cx="410" cy="410" r="130"/><circle cx="410" cy="410" r="220"/><circle cx="410" cy="410" r="310"/><circle cx="410" cy="410" r="400"/></g></svg>
+<div class="wrap"><div class="copy">
+<div class="chips"><span class="pill p-red chip-sm"><span class="dot"></span>Latest transcribed</span></div>
+<h1 class="h1">{esc(latest["display_title"]) if latest else "Messages of Apostle Borngreat Clement"}</h1>
+<p class="lead">{esc(latest["excerpt"]) if latest else "The preaching, transcribed in full, beginning with the very first message on the channel. Read it, search it, and keep the Word with you."}</p>
+{feat}
+<div class="btns"><a class="pill big p-navy" href="/{latest["_file"]}" >Read the message {ico("arrow-right")}</a><a class="pill big p-line" href="{esc(latest["youtube_url"]) if latest else "https://www.youtube.com/@pneumadomaintv"}" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("external")}</a></div>
 </div></div></section>
 
-<div class="wrap"><div class="strip">
-<a class="sc" href="#messages"><span class="sq">{ico("list")}</span><span><b>Read the messages</b><span class="s">Search and browse the archive</span></span>{ico("arrow-right", "icon go")}</a>
-<a class="sc" href="/about.html"><span class="sq">{ico("book")}</span><span><b>How it works</b><span class="s">The rules behind each transcript</span></span>{ico("arrow-right", "icon go")}</a>
-<a class="sc" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer"><span class="sq">{ico("video")}</span><span><b>Pneuma DomainTV</b><span class="s">Watch the full channel</span></span>{ico("external", "icon go")}</a>
-</div></div>
-
 <section class="sec" id="messages"><div class="wrap">
-<div class="rh"><div><span class="tag">The archive</span><h2 class="h2">All messages</h2></div><span id="count" class="tnum" aria-live="polite"></span></div>
+<div class="rh"><div><span class="tag">The archive</span><h2 class="h2">Latest messages</h2><p class="sec-lead">The preaching, transcribed in full &mdash; newest first. Search it, read it, and keep the Word with you.</p></div><span id="count" class="tnum" aria-live="polite"></span></div>
 <div class="toolbar" role="search">
 <div class="search">{ico("search")}<label class="sr-only" for="q">Search messages</label><input type="search" id="q" placeholder="Search messages by title, topic or category" autocomplete="off"></div>
 <div class="tool-row">
@@ -244,15 +241,14 @@ def index_page(messages, data_json, hero_quote, cats):
 <nav class="pager" id="pager" aria-label="Pagination"></nav>
 </div></section>
 
-<section class="sec reveal"><div class="wrap"><div class="split2">
-<div class="txt"><span class="tag">How it works</span><h2 class="h2">Read it the way it was preached</h2>
-<p>Every message is transcribed in full from the preaching, then the notable points are drawn out. A simple, steady process keeps the archive faithful to the message.</p>
-<a class="pill big p-blue" href="/about.html">Read the full rules {ico("arrow-right")}</a></div>
-<div class="panel rows">{steps}</div>
-</div></div></section>
+<section class="sec reveal"><div class="wrap">
+<div class="rh"><div><span class="tag">Questions, answered</span><h2 class="h2">How it works</h2></div><a class="pill p-line" href="/about.html">Full rules {ico("arrow-right")}</a></div>
+<div class="qa-grid">{qa_cards}</div>
+</div></section>
 {quote}
 {series_html}
 {preacher_html}
+{ministry_html}
 <section class="sec"><div class="wrap"><div class="cta reveal">
 <div><span class="tag" style="color:#a9cbec">Pneuma DomainTV</span><h2 class="h2">Watch every message on YouTube</h2><p>Each transcript sits beside its video. The full channel is always there when you want to watch.</p></div>
 <a class="pill big p-white" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Open the channel {ico("external")}</a>
