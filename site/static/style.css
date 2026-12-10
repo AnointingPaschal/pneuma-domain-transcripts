@@ -44,6 +44,7 @@ a:hover{color:var(--live)}
 .brand .word b{font-weight:900;font-size:16px;letter-spacing:.04em;text-transform:uppercase;color:var(--navy)}
 .brand .word b i{font-style:normal;color:var(--accent)}
 .brand .word small{font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:5px}
+.brand-logo{width:46px;height:46px;object-fit:contain;flex:none}
 .mainnav{display:flex;gap:0 20px;align-items:center}
 .nv{color:var(--text-2);font-size:15px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
 .nv:hover,.nv.on{color:var(--navy)}
@@ -67,7 +68,7 @@ a:hover{color:var(--live)}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(226,29,36,.55)}70%{box-shadow:0 0 0 10px rgba(226,29,36,0)}100%{box-shadow:0 0 0 0 rgba(226,29,36,0)}}
 
 /* ---------- hero ---------- */
-.hero{position:relative;overflow:hidden;isolation:isolate;padding:68px 0 150px;background:radial-gradient(900px 480px at 92% -10%,rgba(45,114,183,.16),transparent 62%),radial-gradient(560px 360px at -4% 100%,rgba(226,29,36,.07),transparent 62%),linear-gradient(180deg,#fff,#f2f5fa)}
+.hero{position:relative;overflow:hidden;isolation:isolate;padding:68px 0 150px;background:linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.93) 42%,rgba(255,255,255,.6) 68%,rgba(255,255,255,.3) 100%),url(/assets/apostle-borngreat.jpg) right top/cover no-repeat,radial-gradient(900px 480px at 92% -10%,rgba(45,114,183,.16),transparent 62%),radial-gradient(560px 360px at -4% 100%,rgba(226,29,36,.07),transparent 62%),linear-gradient(180deg,#fff,#f2f5fa)}
 .rings{position:absolute;right:-220px;top:-260px;width:820px;height:820px;z-index:-1;pointer-events:none}
 .rings circle{fill:none;stroke:rgba(11,30,58,.07);stroke-width:1.2}
 .hero .grid{display:grid;gap:48px;align-items:center}
@@ -91,6 +92,15 @@ a:hover{color:var(--live)}
 .play{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--navy);box-shadow:0 8px 22px rgba(0,0,0,.25);transition:transform .3s var(--ease),background .2s,color .2s}
 .play svg{width:18px;height:18px;margin-left:2px;fill:currentColor}
 .poster:hover .play,.post:hover .play{background:var(--live);color:#fff;transform:scale(1.08)}
+
+/* ---------- series + preacher ---------- */
+.series-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.series-card{display:flex;flex-direction:column;gap:10px;align-items:flex-start;padding:26px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);color:var(--text);transition:transform .25s var(--ease),box-shadow .25s,border-color .2s}
+.series-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:rgba(45,114,183,.35);color:var(--text)}
+.series-card h3{font-weight:900;font-size:24px;line-height:1.05;letter-spacing:-.02em;text-transform:uppercase;color:var(--navy)}
+.series-card .s{font-size:14px;color:var(--muted);font-weight:500}
+.preacher-photo{border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);background:var(--navy)}
+.preacher-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/4.3}
 
 /* ---------- quick-link strip ---------- */
 .strip{position:relative;z-index:3;margin-top:-92px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
@@ -286,7 +296,7 @@ footer{margin-top:80px;background:#fff;border-top:1px solid var(--line)}
   .brand .word small{display:none}
   .mainnav{gap:0 14px}.nv{font-size:14px}
   .mainnav .pill{display:none}
-  .hero{padding:44px 0 130px}
+  .hero{padding:44px 0 130px;background:linear-gradient(90deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.94) 55%,rgba(255,255,255,.82) 100%),url(/assets/apostle-borngreat.jpg) right -40px top/cover no-repeat,linear-gradient(180deg,#fff,#f2f5fa)}
   .post .body{padding:2px 6px 8px}
   .points li{grid-template-columns:40px minmax(0,1fr);padding:18px 16px}
   .points li::before{font-size:22px}
