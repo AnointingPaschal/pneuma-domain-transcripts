@@ -1,0 +1,244 @@
+"""HTML templates for the Pneuma DomainTV Transcripts site.
+
+Pure functions that return strings. build.py supplies the data; the look lives
+in site/static/style.css, and behaviour in site/static/index.js + reader.js.
+"""
+import html
+
+SITE_URL = "https://pneuma-domain-transcripts.pages.dev"
+esc = html.escape
+
+SPRITE = """
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="flame-g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E21D24"/><stop offset="1" stop-color="#ff8a8e"/></linearGradient>
+<symbol id="i-flame" viewBox="0 0 24 24"><path d="M12.4 1.6c.7 3.4-1 5.3-2.7 7.2C8 10.7 6.3 12.6 6.3 15.5a5.9 5.9 0 0 0 11.8 0c0-2.4-1.1-4.2-2.4-5.6-.2 1.5-.9 2.5-2 3.1.6-3.9-.1-8-1.3-11.4Z" fill="url(#flame-g)" stroke="none"/><path d="M12.1 21.2a3 3 0 0 1-3-3c0-1.6 1-2.6 1.9-3.6.5-.6 1-1.2 1.2-2 1.6 1.6 2.9 3 2.9 5.1a3 3 0 0 1-3 3.5Z" fill="#fff" fill-opacity=".92" stroke="none"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="12" rx="3"/><path d="m17 10 4-2.5v9L17 14"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v14H6a2 2 0 0 0-2 2.5ZM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z" fill="currentColor" stroke="none"/></symbol>
+</defs></svg>"""
+
+FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230B1E3A'/%3E"
+           "%3Cpath d='M16.5 4c.9 4.6-1.4 7.2-3.6 9.8C10.600 16.300 8.500 18.700 8.500 22.500a7.500 7.500 0 0 0 15 0c0-3.100-1.400-5.500-3.200-7.400-.3 2-1.200 3.300-2.700 4 .8-5.200-.1-10.700-1.600-15.100Z' fill='%23E21D24'/%3E%3C/svg%3E")
+
+
+def ico(name, cls="icon"):
+    return f'<svg class="{cls}" aria-hidden="true"><use href="#i-{name}"/></svg>'
+
+
+def shell(title, body, *, assets_v, scripts="", description=None, current="", path="/", og_image=None):
+    desc = description or ("Full transcriptions of Apostle Borngreat Clement's messages on Pneuma DomainTV. "
+                           "The preaching, transcribed, with notable points.")
+    full_title = "Pneuma DomainTV Transcripts" if not title else f"{title} · Pneuma DomainTV Transcripts"
+    nav = lambda href, label, key: f'<a href="{href}"{" aria-current=page" if current == key else ""}>{label}</a>'
+    og = f'<meta property="og:image" content="{esc(og_image)}">' if og_image else ""
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(full_title)}</title>
+<meta name="description" content="{esc(desc)}">
+<meta name="theme-color" content="#0B1E3A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pneuma DomainTV Transcripts">
+<meta property="og:title" content="{esc(full_title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{SITE_URL}{path}">
+{og}
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{FAVICON}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v={assets_v}">
+</head>
+<body>
+{SPRITE}
+<header class="top"><div class="wrap">
+<a class="brand" href="/" aria-label="Pneuma DomainTV Transcripts, home"><span class="mark">{ico("flame", "")}</span><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
+<nav aria-label="Main">{nav("/", "Messages", "home")}{nav("/about.html", "How it works", "about")}<a class="ext" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">YouTube {ico("external")}</a></nav>
+</div></header>
+<main>
+{body}
+</main>
+<footer><div class="wrap">
+<div class="foot">
+<div><a class="brand" href="/"><span class="mark">{ico("flame", "")}</span><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
+<p>The messages of Apostle Borngreat Clement, transcribed from Pneuma DomainTV, with the notable points drawn out. The preaching only: opening prayers, praises and worship are skipped.</p></div>
+<div><h5>Explore</h5><ul><li><a href="/">All messages</a></li><li><a href="/about.html">How it works</a></li><li><a href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a></li></ul></div>
+<div><h5>Ministry</h5><ul><li>Apostle Borngreat Clement</li><li>Pneuma Domain Ministry, Nsukka</li></ul></div>
+</div>
+<div class="foot-bar"><span>Only transcribed messages are published here.</span><span>Pneuma DomainTV Transcripts</span></div>
+</div></footer>
+{scripts}
+</body>
+</html>"""
+
+
+RULES = [
+    ("Oldest first.", "We start from the very first video on the channel and work forward in order."),
+    ("Only videos over 1 hour.", "Any video of 1 hour or less is skipped, including 40 Days Gymtonguing prayer videos under 1 hour."),
+    ("What is included.", "Healing &amp; Prophetic meetings, Higher Realm Apostolic Network (HIRAN), Sunday services, IGC / Gym-Tonguing Conference messages over 1 hour, Monday services, and any other teaching video over 1 hour."),
+    ("Preaching only.", "Opening prayers, praises and worship are skipped. We go straight to where Apostle Borngreat starts preaching and stop when the teaching ends."),
+    ("Full transcription, then notable points.", "Each message is transcribed in full, then the notable points are drawn out of the transcription."),
+    ("On each message page.", "The embedded YouTube video first, then the Notable Points, then the Full Transcription."),
+    ("Batches of 10.", "Ten in the morning, ten in the afternoon, ten in the evening."),
+    ("Only transcribed messages are published.", "A message appears on this site only once its transcription is ready, never before."),
+]
+
+STEPS = [
+    ("Oldest first", "We begin at the very first video on the channel and move forward in order."),
+    ("Over one hour", "Only full-length teachings and services. Anything of an hour or less is left out."),
+    ("Preaching only", "Opening prayers, praises and worship are skipped. The transcript starts where the teaching starts."),
+    ("Read, then reflect", "Watch the video, scan the notable points, then read the full transcription."),
+]
+
+NOTE = ("Messages are transcribed from the video's auto-captions, then proofread and corrected sentence by sentence, "
+        "because auto-captions often mis-hear the preacher. A few words may still be unclear; those are marked [unclear]. Nothing is invented.")
+
+
+def rules_list():
+    return '<ol class="rules">' + "".join(f"<li><strong>{t}</strong> {d}</li>" for t, d in RULES) + "</ol>"
+
+
+def note_box(text=NOTE):
+    return f'<div class="note">{ico("info")}<div><b>A note on accuracy.</b> {esc(text)}</div></div>'
+
+
+def index_page(messages, data_json, hero_quote, cats):
+    n = len(messages)
+    chips = '<button class="chip active" data-cat="" aria-pressed="true">All</button>' + "".join(
+        f'<button class="chip" data-cat="{esc(c)}" aria-pressed="false">{esc(c)}</button>' for c in cats)
+    quote = ""
+    if hero_quote:
+        q, m = hero_quote
+        quote = f"""<aside class="quote-card" aria-label="From the archive">
+<div class="label">From the archive</div><div class="qmark" aria-hidden="true">&ldquo;</div>
+<blockquote>{esc(q)}</blockquote>
+<div class="from"><span>{esc(m['display_title'])}</span><a href="/{m['_file']}">Read it {ico("arrow-right")}</a></div></aside>"""
+    steps = "".join(f"<li><b>{esc(t)}</b><span>{esc(d)}</span></li>" for t, d in STEPS)
+    return f"""
+<section class="hero"><svg class="rings" viewBox="0 0 760 760" aria-hidden="true"><g><circle cx="380" cy="380" r="120"/><circle cx="380" cy="380" r="200"/><circle cx="380" cy="380" r="280"/><circle cx="380" cy="380" r="360"/></g></svg>
+<div class="wrap"><div class="grid">
+<div>
+<span class="eyebrow">Pneuma DomainTV &middot; Transcripts</span>
+<h1>Messages of <em>Apostle Borngreat Clement</em></h1>
+<p class="sub">The preaching, transcribed in full, beginning with the very first message on the channel. Read it, search it, and keep the Word with you.</p>
+<div class="cta-row"><a class="btn btn-primary" href="#messages">Browse messages {ico("arrow-right")}</a><a class="btn btn-ghost" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("external")}</a></div>
+<div class="count-pill"><span class="dot"></span><span><b class="tnum">{n}</b>&nbsp; message{'s' if n != 1 else ''} transcribed</span></div>
+</div>
+{quote}
+</div></div></section>
+
+<div class="toolbar-wrap"><div class="wrap"><div class="toolbar" role="search">
+<div class="search">{ico("search")}<label class="sr-only" for="q">Search messages</label><input type="search" id="q" placeholder="Search messages by title, topic or category" autocomplete="off"></div>
+<div class="tool-row">
+<div class="chips" id="cats" role="group" aria-label="Filter by category">{chips}</div>
+<div class="sortbox"><label for="sort">Sort</label><select id="sort"><option value="oldest">Oldest first</option><option value="newest">Newest first</option><option value="longest">Longest first</option></select></div>
+</div></div></div></div>
+
+<section class="list-section" id="messages"><div class="wrap">
+<div class="list-head"><h2>All messages</h2><span id="count" class="tnum" aria-live="polite"></span></div>
+<div class="bloglist" id="list"></div>
+<div class="empty" id="empty" hidden><h3>No messages match that search</h3><p>Try a different word, or choose another category.</p></div>
+<nav class="pager" id="pager" aria-label="Pagination"></nav>
+</div></section>
+
+<section class="section"><div class="wrap">
+<div class="section-head"><span class="eyebrow">How it works</span><h2>Every message, read the way it was preached</h2><p>A simple, steady process keeps the archive faithful to the message.</p></div>
+<ol class="steps">{steps}</ol>
+<p style="margin-top:28px"><a class="readmore" href="/about.html" style="display:inline-flex">Read the full rules {ico("arrow-right")}</a></p>
+</div></section>
+<script id="messages-data" type="application/json">{data_json}</script>"""
+
+
+def about_page(n):
+    return f"""
+<section class="page-hero"><div class="wrap">
+<span class="eyebrow">Pneuma DomainTV &middot; Transcripts</span>
+<h1>How this archive works</h1>
+<p>{n} message{'s' if n != 1 else ''} transcribed so far, each one faithful to the preaching.</p>
+</div></section>
+<section class="section"><div class="wrap">
+{rules_list()}
+<div style="max-width:780px">{note_box()}</div>
+<a class="back" href="/">{ico("arrow-left")} Back to all messages</a>
+</div></section>"""
+
+
+def not_found_page():
+    return f"""
+<section class="page-hero"><div class="wrap"><span class="eyebrow">404</span><h1>That page could not be found</h1><p>The message you are looking for may have moved, or has not been published yet.</p>
+<div class="cta-row"><a class="btn btn-primary" href="/">Back to all messages {ico("arrow-right")}</a></div></div></section>"""
+
+
+def split_lead(point):
+    """'**Title.** body' -> (title, body)."""
+    import re
+    m = re.match(r"^\*\*(.+?)\*\*\s*(.*)$", point, re.S)
+    return (m.group(1).strip(), m.group(2).strip()) if m else ("", point.replace("**", "").strip())
+
+
+def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
+    pts = ""
+    for p in e["_points"]:
+        lead, body = split_lead(p)
+        pts += f"<li>{'<strong>' + esc(lead) + '</strong>' if lead else ''}{esc(body)}</li>"
+    refs = ""
+    if e["_scripture"]:
+        refs = ('<h3 class="sub-h">Scripture referenced</h3><ul class="refs">'
+                + "".join(f'<li>{ico("book")}{esc(s)}</li>' for s in e["_scripture"]) + "</ul>")
+    quotes = ""
+    if e["_quotes"]:
+        quotes = ('<h3 class="sub-h">Key quotes</h3>'
+                  + "".join(f'<blockquote class="pull">&ldquo;{esc(q)}&rdquo;</blockquote>' for q in e["_quotes"]))
+    paras = "".join(f"<p>{esc(p)}</p>" for p in e["_paras"])
+    prev_l = (f'<a href="/{prev_e["_file"]}"><small>{ico("arrow-left")}Previous message</small><b>{esc(prev_e["display_title"])}</b></a>' if prev_e else "")
+    next_l = (f'<a class="next" href="/{next_e["_file"]}"><small>Next message{ico("arrow-right")}</small><b>{esc(next_e["display_title"])}</b></a>' if next_e else "")
+    pn = f'<div class="pn">{prev_l}{next_l}</div>' if (prev_l or next_l) else ""
+    yt = e["youtube_url"]
+    toc = (f'<li><a href="#video" data-toc="video">{ico("video")}Watch</a></li>'
+           f'<li><a href="#points" data-toc="points">{ico("list")}Notable Points</a></li>'
+           f'<li><a href="#transcript-block" data-toc="transcript-block">{ico("book")}Full Transcription</a></li>')
+    return f"""
+<div class="progress" id="progress" aria-hidden="true"></div>
+<section class="d-hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Messages</a>{ico("chevron")}<span>{esc(e['display_title'])}</span></nav>
+<div class="tags"><span class="badge">{esc(e['category'])}</span><span class="badge red tnum">Message {e['queue_no']:03d}</span></div>
+<h1>{esc(e['display_title'])}</h1>
+<div class="date">{ico("calendar")}{fmt_date(e['upload_date'])}</div>
+<div class="meta"><span>{ico("user")}{esc(e['speaker'])}</span><span class="tnum">{ico("clock")}{fmt_dur(e['duration_sec'])}</span><span class="tnum">{ico("book")}Preaching {e['preaching_start']} &ndash; {e['preaching_end']}</span></div>
+</div></section>
+
+<div class="wrap"><div class="d-layout">
+<article class="d-main">
+<div class="video" id="video"><iframe src="https://www.youtube.com/embed/{e['video_id']}" title="{esc(e['display_title'])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="mobile-tools"><a href="{yt}" target="_blank" rel="noopener noreferrer">{ico("external")}Watch on YouTube</a><button type="button" data-size="down" aria-label="Smaller text">A&minus;</button><button type="button" data-size="up" aria-label="Larger text">A+</button></div>
+
+<section class="block" id="points"><div class="block-head"><span class="num">i.</span><h2>Notable Points</h2></div>
+<ol class="points">{pts}</ol>{refs}{quotes}</section>
+
+<section class="block" id="transcript-block"><div class="block-head"><span class="num">ii.</span><h2>Full Transcription</h2></div>
+<div class="reader"><div class="transcript" id="transcript">{paras}</div>
+<div class="reader-end">{ico("info")}<span>Transcribed from the video's auto-captions, then proofread and corrected sentence by sentence. Preaching only: opening prayers, praises and worship were skipped. Words that could not be recovered are marked [unclear].</span></div></div></section>
+{pn}
+<a class="back" href="/">{ico("arrow-left")} Back to all messages</a>
+</article>
+<aside class="d-aside" aria-label="Message tools"><div class="aside-in">
+<div class="panel"><h4>On this page</h4><ul class="toc">{toc}</ul></div>
+<div class="panel"><h4>Details</h4><dl class="kv"><div><dt>Preacher</dt><dd>{esc(e['speaker'])}</dd></div><div><dt>Length</dt><dd class="tnum">{fmt_dur_short(e['duration_sec'])}</dd></div><div><dt>Preaching</dt><dd class="tnum">{e['preaching_start']} &ndash; {e['preaching_end']}</dd></div></dl></div>
+<div class="panel"><h4>Reading size</h4><div class="size"><button class="sm" type="button" data-size="down" aria-label="Smaller text">A</button><button type="button" data-size="reset" aria-label="Reset text size">A</button><button class="lg" type="button" data-size="up" aria-label="Larger text">A</button></div></div>
+<a class="yt" href="{yt}" target="_blank" rel="noopener noreferrer">{ico("video")}Watch on YouTube</a>
+</div></aside>
+</div></div>"""

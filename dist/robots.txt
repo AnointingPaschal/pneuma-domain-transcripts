@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pneuma-domain-transcripts.pages.dev/sitemap.xml
