@@ -29,9 +29,7 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
 
 ## How it is built
 
-- `site/build.py` — builds the static site into `dist/` (data in, files out)
-- `site/templates.py` — the HTML for every page
-- `site/static/` — `style.css`, `index.js`, `reader.js`; copied to `dist/assets/`
+- `site/build.py` — builds the static site into `dist/`
 - `transcribed.json` — the manifest: the ONLY source the site builds from.
   One entry per transcribed message, oldest first. A message appears on
   the site only when it is in this file.
