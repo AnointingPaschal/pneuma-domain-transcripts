@@ -40,7 +40,7 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
     desc = description or ("Full transcriptions of Apostle Borngreat Clement's messages on Pneuma DomainTV. "
                            "The preaching, transcribed, with notable points.")
     full_title = "Pneuma DomainTV Transcripts" if not title else f"{title} · Pneuma DomainTV Transcripts"
-    nav = lambda href, label, key: f'<a href="{href}"{" aria-current=page" if current == key else ""}>{label}</a>'
+    nav = lambda href, label, key: f'<a class="nv{" on" if current == key else ""}" href="{href}"{" aria-current=page" if current == key else ""}>{label}</a>'
     og = f'<meta property="og:image" content="{esc(og_image)}">' if og_image else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -49,7 +49,7 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="theme-color" content="#0B1E3A">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pneuma DomainTV Transcripts">
 <meta property="og:title" content="{esc(full_title)}">
@@ -60,14 +60,14 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <link rel="icon" href="{FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v={assets_v}">
 </head>
 <body>
 {SPRITE}
-<header class="top"><div class="wrap">
+<header class="hd"><div class="wrap">
 <a class="brand" href="/" aria-label="Pneuma DomainTV Transcripts, home"><span class="mark">{ico("flame", "")}</span><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
-<nav aria-label="Main">{nav("/", "Messages", "home")}{nav("/about.html", "How it works", "about")}<a class="ext" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">YouTube {ico("external")}</a></nav>
+<nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/about.html", "How it works", "about")}<a class="pill p-navy" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">YouTube {ico("external")}</a></nav>
 </div></header>
 <main>
 {body}
@@ -120,67 +120,93 @@ def index_page(messages, data_json, hero_quote, cats):
     n = len(messages)
     chips = '<button class="chip active" data-cat="" aria-pressed="true">All</button>' + "".join(
         f'<button class="chip" data-cat="{esc(c)}" aria-pressed="false">{esc(c)}</button>' for c in cats)
+    latest = messages[-1] if messages else None
+    poster = ""
+    if latest:
+        poster = f"""<a class="poster" href="/{latest['_file']}" aria-label="Latest message: {esc(latest['display_title'])}">
+<img src="{esc(latest['thumbnail'])}" alt="" decoding="async">
+<span class="shade"></span>
+<span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z"/></svg></span>
+<span class="ovt"><span class="badge on-dark">Latest transcribed</span><span class="ovtitle">{esc(latest['display_title'])}</span><span class="ovmeta tnum">{fmt_date_short(latest['upload_date'])} &middot; {esc(latest['speaker'])}</span></span></a>"""
+    steps = "".join(f'<div class="rowi"><div class="n">{i + 1:02d}</div><div><b>{esc(t)}</b><span>{esc(d)}</span></div></div>' for i, (t, d) in enumerate(STEPS))
     quote = ""
     if hero_quote:
         q, m = hero_quote
-        quote = f"""<aside class="quote-card" aria-label="From the archive">
-<div class="label">From the archive</div><div class="qmark" aria-hidden="true">&ldquo;</div>
+        quote = f"""<section class="sec"><div class="wrap"><div class="panel quote-panel">
+<span class="tag">From the archive</span>
 <blockquote>{esc(q)}</blockquote>
-<div class="from"><span>{esc(m['display_title'])}</span><a href="/{m['_file']}">Read it {ico("arrow-right")}</a></div></aside>"""
-    steps = "".join(f"<li><b>{esc(t)}</b><span>{esc(d)}</span></li>" for t, d in STEPS)
+<div class="from"><span>{esc(m['display_title'])}</span><a href="/{m['_file']}">Read the message {ico("arrow-right")}</a></div>
+</div></div></section>"""
     return f"""
-<section class="hero"><svg class="rings" viewBox="0 0 760 760" aria-hidden="true"><g><circle cx="380" cy="380" r="120"/><circle cx="380" cy="380" r="200"/><circle cx="380" cy="380" r="280"/><circle cx="380" cy="380" r="360"/></g></svg>
+<section class="hero"><svg class="rings" viewBox="0 0 820 820" aria-hidden="true"><g><circle cx="410" cy="410" r="130"/><circle cx="410" cy="410" r="220"/><circle cx="410" cy="410" r="310"/><circle cx="410" cy="410" r="400"/></g></svg>
 <div class="wrap"><div class="grid">
-<div>
-<span class="eyebrow">Pneuma DomainTV &middot; Transcripts</span>
-<h1>Messages of <em>Apostle Borngreat Clement</em></h1>
-<p class="sub">The preaching, transcribed in full, beginning with the very first message on the channel. Read it, search it, and keep the Word with you.</p>
-<div class="cta-row"><a class="btn btn-primary" href="#messages">Browse messages {ico("arrow-right")}</a><a class="btn btn-ghost" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("external")}</a></div>
-<div class="count-pill"><span class="dot"></span><span><b class="tnum">{n}</b>&nbsp; message{'s' if n != 1 else ''} transcribed</span></div>
+<div class="copy">
+<span class="tag">Pneuma DomainTV &middot; Transcripts</span>
+<h1 class="h1">Messages of <em>Apostle Borngreat Clement</em></h1>
+<p class="lead">The preaching, transcribed in full, beginning with the very first message on the channel. Read it, search it, and keep the Word with you.</p>
+<div class="btns"><a class="pill big p-navy" href="#messages">Browse messages {ico("arrow-right")}</a><a class="pill big p-line" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("external")}</a></div>
+<div class="live-chip"><span class="dot"></span><span><b class="tnum">{n}</b> message{'s' if n != 1 else ''} transcribed</span></div>
 </div>
-{quote}
+{poster}
 </div></div></section>
 
-<div class="toolbar-wrap"><div class="wrap"><div class="toolbar" role="search">
+<div class="wrap"><div class="strip">
+<a class="sc" href="#messages"><span class="sq">{ico("list")}</span><span><b>Read the messages</b><span class="s">Search and browse the archive</span></span>{ico("arrow-right", "icon go")}</a>
+<a class="sc" href="/about.html"><span class="sq">{ico("book")}</span><span><b>How it works</b><span class="s">The rules behind each transcript</span></span>{ico("arrow-right", "icon go")}</a>
+<a class="sc" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer"><span class="sq">{ico("video")}</span><span><b>Pneuma DomainTV</b><span class="s">Watch the full channel</span></span>{ico("external", "icon go")}</a>
+</div></div>
+
+<section class="sec" id="messages"><div class="wrap">
+<div class="rh"><div><span class="tag">The archive</span><h2 class="h2">All messages</h2></div><span id="count" class="tnum" aria-live="polite"></span></div>
+<div class="toolbar" role="search">
 <div class="search">{ico("search")}<label class="sr-only" for="q">Search messages</label><input type="search" id="q" placeholder="Search messages by title, topic or category" autocomplete="off"></div>
 <div class="tool-row">
 <div class="chips" id="cats" role="group" aria-label="Filter by category">{chips}</div>
 <div class="sortbox"><label for="sort">Sort</label><select id="sort"><option value="oldest">Oldest first</option><option value="newest">Newest first</option><option value="longest">Longest first</option></select></div>
-</div></div></div></div>
-
-<section class="list-section" id="messages"><div class="wrap">
-<div class="list-head"><h2>All messages</h2><span id="count" class="tnum" aria-live="polite"></span></div>
+</div></div>
 <div class="bloglist" id="list"></div>
 <div class="empty" id="empty" hidden><h3>No messages match that search</h3><p>Try a different word, or choose another category.</p></div>
 <nav class="pager" id="pager" aria-label="Pagination"></nav>
 </div></section>
 
-<section class="section"><div class="wrap">
-<div class="section-head"><span class="eyebrow">How it works</span><h2>Every message, read the way it was preached</h2><p>A simple, steady process keeps the archive faithful to the message.</p></div>
-<ol class="steps">{steps}</ol>
-<p style="margin-top:28px"><a class="readmore" href="/about.html" style="display:inline-flex">Read the full rules {ico("arrow-right")}</a></p>
-</div></section>
+<section class="sec"><div class="wrap"><div class="split2">
+<div class="txt"><span class="tag">How it works</span><h2 class="h2">Read it the way it was preached</h2>
+<p>Every message is transcribed in full from the preaching, then the notable points are drawn out. A simple, steady process keeps the archive faithful to the message.</p>
+<a class="pill big p-blue" href="/about.html">Read the full rules {ico("arrow-right")}</a></div>
+<div class="panel rows">{steps}</div>
+</div></div></section>
+{quote}
+<section class="sec"><div class="wrap"><div class="cta">
+<div><span class="tag" style="color:#a9cbec">Pneuma DomainTV</span><h2 class="h2">Watch every message on YouTube</h2><p>Each transcript sits beside its video. The full channel is always there when you want to watch.</p></div>
+<a class="pill big p-white" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Open the channel {ico("external")}</a>
+</div></div></section>
 <script id="messages-data" type="application/json">{data_json}</script>"""
+
+
+def fmt_date_short(iso):
+    from datetime import date
+    y, m, d = map(int, iso.split("-"))
+    return date(y, m, d).strftime("%d %B %Y").lstrip("0")
 
 
 def about_page(n):
     return f"""
-<section class="page-hero"><div class="wrap">
-<span class="eyebrow">Pneuma DomainTV &middot; Transcripts</span>
-<h1>How this archive works</h1>
-<p>{n} message{'s' if n != 1 else ''} transcribed so far, each one faithful to the preaching.</p>
-</div></section>
-<section class="section"><div class="wrap">
-{rules_list()}
-<div style="max-width:780px">{note_box()}</div>
+<section class="phero"><div class="wrap"><div class="copy">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Messages</a>{ico("chevron")}<span>How it works</span></nav>
+<h1 class="h1">How this archive <em>works</em></h1>
+<p class="lead">{n} message{'s' if n != 1 else ''} transcribed so far, each one faithful to the preaching.</p>
+</div></div></section>
+<section class="sec"><div class="wrap">
+<div class="panel">{rules_list()}</div>
+<div style="max-width:860px;margin-top:18px">{note_box()}</div>
 <a class="back" href="/">{ico("arrow-left")} Back to all messages</a>
 </div></section>"""
 
 
 def not_found_page():
     return f"""
-<section class="page-hero"><div class="wrap"><span class="eyebrow">404</span><h1>That page could not be found</h1><p>The message you are looking for may have moved, or has not been published yet.</p>
-<div class="cta-row"><a class="btn btn-primary" href="/">Back to all messages {ico("arrow-right")}</a></div></div></section>"""
+<section class="phero"><div class="wrap"><div class="copy"><span class="tag">404</span><h1 class="h1">That page could not be <em>found</em></h1><p class="lead">The message you are looking for may have moved, or has not been published yet.</p>
+<div class="btns"><a class="pill big p-navy" href="/">Back to all messages {ico("arrow-right")}</a></div></div></div></section>"""
 
 
 def split_lead(point):
@@ -194,7 +220,7 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
     pts = ""
     for p in e["_points"]:
         lead, body = split_lead(p)
-        pts += f"<li>{'<strong>' + esc(lead) + '</strong>' if lead else ''}{esc(body)}</li>"
+        pts += f"<li><div>{'<strong>' + esc(lead) + '</strong>' if lead else ''}{esc(body)}</div></li>"
     refs = ""
     if e["_scripture"]:
         refs = ('<h3 class="sub-h">Scripture referenced</h3><ul class="refs">'
@@ -213,32 +239,33 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
            f'<li><a href="#transcript-block" data-toc="transcript-block">{ico("book")}Full Transcription</a></li>')
     return f"""
 <div class="progress" id="progress" aria-hidden="true"></div>
-<section class="d-hero"><div class="wrap">
+<section class="dh"><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Messages</a>{ico("chevron")}<span>{esc(e['display_title'])}</span></nav>
+<div class="copy">
 <div class="tags"><span class="badge">{esc(e['category'])}</span><span class="badge red tnum">Message {e['queue_no']:03d}</span></div>
-<h1>{esc(e['display_title'])}</h1>
+<h1 class="h1">{esc(e['display_title'])}</h1>
 <div class="date">{ico("calendar")}{fmt_date(e['upload_date'])}</div>
 <div class="meta"><span>{ico("user")}{esc(e['speaker'])}</span><span class="tnum">{ico("clock")}{fmt_dur(e['duration_sec'])}</span><span class="tnum">{ico("book")}Preaching {e['preaching_start']} &ndash; {e['preaching_end']}</span></div>
-</div></section>
+</div></div></section>
 
 <div class="wrap"><div class="d-layout">
 <article class="d-main">
-<div class="video" id="video"><iframe src="https://www.youtube.com/embed/{e['video_id']}" title="{esc(e['display_title'])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="player" id="video"><iframe src="https://www.youtube.com/embed/{e['video_id']}" title="{esc(e['display_title'])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <div class="mobile-tools"><a href="{yt}" target="_blank" rel="noopener noreferrer">{ico("external")}Watch on YouTube</a><button type="button" data-size="down" aria-label="Smaller text">A&minus;</button><button type="button" data-size="up" aria-label="Larger text">A+</button></div>
 
-<section class="block" id="points"><div class="block-head"><span class="num">i.</span><h2>Notable Points</h2></div>
+<section class="block" id="points"><div class="block-head"><div><span class="tag">Section 01</span><h2>Notable Points</h2></div></div>
 <ol class="points">{pts}</ol>{refs}{quotes}</section>
 
-<section class="block" id="transcript-block"><div class="block-head"><span class="num">ii.</span><h2>Full Transcription</h2></div>
+<section class="block" id="transcript-block"><div class="block-head"><div><span class="tag">Section 02</span><h2>Full Transcription</h2></div></div>
 <div class="reader"><div class="transcript" id="transcript">{paras}</div>
 <div class="reader-end">{ico("info")}<span>Transcribed from the video's auto-captions, then proofread and corrected sentence by sentence. Preaching only: opening prayers, praises and worship were skipped. Words that could not be recovered are marked [unclear].</span></div></div></section>
 {pn}
 <a class="back" href="/">{ico("arrow-left")} Back to all messages</a>
 </article>
 <aside class="d-aside" aria-label="Message tools"><div class="aside-in">
-<div class="panel"><h4>On this page</h4><ul class="toc">{toc}</ul></div>
-<div class="panel"><h4>Details</h4><dl class="kv"><div><dt>Preacher</dt><dd>{esc(e['speaker'])}</dd></div><div><dt>Length</dt><dd class="tnum">{fmt_dur_short(e['duration_sec'])}</dd></div><div><dt>Preaching</dt><dd class="tnum">{e['preaching_start']} &ndash; {e['preaching_end']}</dd></div></dl></div>
-<div class="panel"><h4>Reading size</h4><div class="size"><button class="sm" type="button" data-size="down" aria-label="Smaller text">A</button><button type="button" data-size="reset" aria-label="Reset text size">A</button><button class="lg" type="button" data-size="up" aria-label="Larger text">A</button></div></div>
-<a class="yt" href="{yt}" target="_blank" rel="noopener noreferrer">{ico("video")}Watch on YouTube</a>
+<div class="panel side"><h4>On this page</h4><ul class="toc">{toc}</ul></div>
+<div class="panel side"><h4>Details</h4><dl class="kv"><div><dt>Preacher</dt><dd>{esc(e['speaker'])}</dd></div><div><dt>Length</dt><dd class="tnum">{fmt_dur_short(e['duration_sec'])}</dd></div><div><dt>Preaching</dt><dd class="tnum">{e['preaching_start']} &ndash; {e['preaching_end']}</dd></div></dl></div>
+<div class="panel side"><h4>Reading size</h4><div class="size"><button class="sm" type="button" data-size="down" aria-label="Smaller text">A</button><button type="button" data-size="reset" aria-label="Reset text size">A</button><button class="lg" type="button" data-size="up" aria-label="Larger text">A</button></div></div>
+<a class="pill big p-blue" style="width:100%" href="{yt}" target="_blank" rel="noopener noreferrer">{ico("video")}Watch on YouTube</a>
 </div></aside>
 </div></div>"""

@@ -30,8 +30,8 @@
     return `<article class="post" style="animation-delay:${i * 55}ms">
       <a class="thumb" href="${esc(m.detail_page)}" tabindex="-1" aria-hidden="true">
         <img src="${esc(m.thumbnail)}" alt="" loading="lazy" decoding="async">
-        <span class="play"><svg viewBox="0 0 24 24"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z"/></svg></span>
         <span class="dur tnum">${dur(m.duration_sec)}</span>
+        <span class="play"><svg viewBox="0 0 24 24"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z"/></svg></span>
       </a>
       <div class="body">
         <div class="tags"><span class="badge">${esc(m.category)}</span><span class="badge red tnum">Message ${String(m.queue_no).padStart(3, "0")}</span></div>
