@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=a03e7d9e">
+<link rel="stylesheet" href="/assets/style.css?v=1afa7636">
 </head>
 <body>
 
@@ -41,8 +41,12 @@
 </defs></svg>
 <header class="hd"><div class="wrap">
 <a class="brand" href="/" aria-label="Pneuma DomainTV Transcripts, home"><img class="brand-logo" src="/assets/pdm-logo.png" alt="Pneuma Domain Ministry logo"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
-<nav class="mainnav" aria-label="Main"><a class="nv" href="/">Messages</a><a class="nv on" href="/about.html" aria-current=page>How it works</a><a class="pill p-navy" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">YouTube <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></nav>
+<nav class="mainnav" aria-label="Main"><a class="nv" href="/">Messages</a><a class="nv" href="/series.html">Series</a><a class="nv" href="/preacher.html">The preacher</a><a class="nv on" href="/about.html" aria-current=page>How it works</a><a class="pill p-navy" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">YouTube <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></nav>
+<button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 </div></header>
+<div class="mnav" id="mnav" hidden>
+<a href="/">Messages</a><a href="/series.html">Teaching series</a><a href="/preacher.html">The preacher</a><a href="/about.html">How it works</a><a href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a><a href="https://pneuma-domain-ministry.pages.dev/" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a>
+</div>
 <main>
 
 <section class="phero"><div class="wrap"><div class="copy">
@@ -66,5 +70,10 @@
 <div class="foot-bar"><span>Only transcribed messages are published here.</span><span>Pneuma DomainTV Transcripts</span></div>
 </div></footer>
 
+<script>
+(function(){var b=document.querySelector(".burger"),m=document.getElementById("mnav");if(!b||!m)return;
+b.addEventListener("click",function(){var open=m.hidden;m.hidden=!open;b.setAttribute("aria-expanded",String(open));b.classList.toggle("open",open);});
+m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){m.hidden=true;b.setAttribute("aria-expanded","false");b.classList.remove("open");});});})();
+</script>
 </body>
 </html>
