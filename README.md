@@ -93,3 +93,10 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
    repo — a push to `main` auto-deploys `dist/` to
    https://pneuma-domain-transcripts.pages.dev/ (linked 2026-12-10).
 5. Verify the live site after the auto-deploy finishes.
+
+## Keep the design from being overwritten
+
+The site design lives in `site/build.py`, `site/templates.py` and
+`site/static/`. Any other workspace or tool that syncs files to this repo must
+`git pull` first and must NOT overwrite those files, nor hand-edit `dist/`.
+Always regenerate `dist/` with `python3 site/build.py` before pushing.
