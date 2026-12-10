@@ -60,3 +60,9 @@ season your toys are old in the name of Jesus".
   John 14, Luke 1, Acts 20, Ezekiel 37, John 20) occur in the first-run
   teaching, so no point came only from the replay and points.md needed no
   content change (only its header end time was updated to 01:03:23).
+
+## Proofread correction pass 2026-12-10 (user feedback: raw auto-captions had wrong words)
+- Full sentence-by-sentence intelligent correction of transcript.txt (9,128 raw words → 8,828 corrected words; drop is removed caption echoes/duplicated fragments and garbled syllables collapsed to [unclear], no teaching cut).
+- Raw auto-captions preserved as transcript_raw_autocaption.txt for audit; transcript.txt is now the corrected version. Full log in corrections.md.
+- Systematic corrections: Word (not world/ward/water) for the Word of God throughout; God-breathed (2 Tim 3:16); Holy Ghost capitalised; "verse 16" (not "verse system"); "dead men on the pulpit, preaching dead words to dead people"; zoe / aionios (eternal life); "God gave of His Son" (1 John 5:10). First run only kept (05:56–01:03:20); "the bones came together" and "Are you excited in God's presence today" each appear exactly once — replay not re-added.
+- Points.md fixed: preaching end corrected 01:03:23 → 01:03:20; "God-breathed" capitalised.
