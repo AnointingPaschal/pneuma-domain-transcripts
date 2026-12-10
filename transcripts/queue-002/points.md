@@ -1,17 +1,31 @@
-# Notable Points — POWER OF THE SPIRIT PART 3
-Apostle Borngreat Clement · 22 August 2019 · Pneuma DomainTV
+# Notable Points — Power of the Spirit (Part 3)
 
-- The Word and the Spirit are inseparable — the Word and the Spirit are one in operation. There is no effective knowing of the Word of God without the Holy Spirit.
-- 2 Timothy 3:16 — all Scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness, that the man of God may be perfect, thoroughly furnished unto all good works.
-- You cannot understand the Word of God without the Holy Spirit, who is its Author. Pray for the Holy Ghost to help you know him.
-- John 6:63 — the words that Jesus speaks are spirit and life; the flesh profits nothing.
-- Colossians 3:16 — let the Word of Christ dwell in you richly.
-- Hebrews 4:12 — the Word of God is quick and powerful, and sharper than any two-edged sword.
-- Meditation on the Word releases the Spirit into your spirit — as you think on a verse, mutter it, and sink it into your spirit, the Spirit of God is released into you.
-- The Word must move from head knowledge to the heart. Many have lost interest in studying the Word, or hold it only as head knowledge and denominational argument.
-- Ezekiel 37:7 — as the prophet prophesied as he was commanded, there was a noise, and the bones came together, bone to its bone.
+Speaker: Apostle Borngreat Clement · Uploaded 22 August 2019 · Preaching 05:56 – 01:03:23 (first run only)
 
-## Key quotes
+## Points
 
-- "All Scripture is given by inspiration of God."
-- "Holy Ghost, help me to know you."
+1. **All Scripture is God-breathed.** From 2 Timothy 3:16–17, all Scripture is useful for teaching, for doctrine, for correction and for training in righteousness, "so that the man of God may be complete" and thoroughly equipped for every good work.
+2. **No one understands the Word outside the Holy Spirit, its author.** All Scriptures were inspired by him, but he did not write any of them himself (apart from the commandments); men wrote as the Spirit helped them.
+3. **The Word and the Spirit back each other up.** From Hebrews 4:12, the Word of God is quick and powerful, piercing to the dividing of soul and spirit and discerning the intents of the heart.
+4. **Eternal life is a present possession, not only a future reward.** From 1 John 5:11, "this is the record, that God hath given to us eternal life" — the life of God is in the believer now, and it is superior to natural life; it makes you "more than a man".
+5. **Let the Word of Christ dwell in you richly.** From Colossians 3:16, meditation activates the Word in your spirit; study with the Holy Spirit as your teacher — "don't study the Word without the Holy Ghost".
+6. **A preacher is effective only as he synchronises with the Holy Spirit.** From John 14:10, "the Father that dwelleth in me" — Jesus is the express image of the Father, and the new creation is the express image of Christ; the message must be Christ, not Moses, not doctrine, not angels.
+7. **Prophecy and the Ezekiel 37 pattern.** From Ezekiel 37:7, as he prophesied there was a noise and a shaking and the bones came together — the same prophetic sound brings the dry bones of a life together; joy and shouting accompany it.
+8. **The Word and the Spirit in the believer's mouth.** When the Holy Spirit quickens the Word in your mouth, everything becomes inspired; ministry then happens without struggling to convince people.
+
+## Scripture references cited in the message
+
+- 2 Timothy 3:16–17
+- Hebrews 4:12
+- 1 John 5:11 (and 1 John 3, the three witnesses)
+- Colossians 3:16
+- John 14:10
+- Luke 1:26
+- Acts 20:32
+- Ezekiel 37:7
+- John 20 (the works of Jesus)
+
+## Key quotes (as captioned)
+
+- "All Scripture is god-breathed"
+- "it is the spirit that quickeneth"
