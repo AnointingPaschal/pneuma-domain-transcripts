@@ -32,6 +32,12 @@ FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox
            "%3Cpath d='M16.5 4c.9 4.6-1.4 7.2-3.6 9.8C10.600 16.300 8.500 18.700 8.500 22.500a7.500 7.500 0 0 0 15 0c0-3.100-1.400-5.500-3.200-7.400-.3 2-1.200 3.300-2.700 4 .8-5.200-.1-10.700-1.600-15.100Z' fill='%23E21D24'/%3E%3C/svg%3E")
 
 
+BURGER_SCRIPT = """<script>
+(function(){var b=document.querySelector(".burger"),m=document.getElementById("mnav");if(!b||!m)return;
+b.addEventListener("click",function(){var open=m.hidden;m.hidden=!open;b.setAttribute("aria-expanded",String(open));b.classList.toggle("open",open);});
+m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){m.hidden=true;b.setAttribute("aria-expanded","false");b.classList.remove("open");});});})();
+</script>"""
+
 def ico(name, cls="icon"):
     return f'<svg class="{cls}" aria-hidden="true"><use href="#i-{name}"/></svg>'
 
@@ -67,8 +73,12 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 {SPRITE}
 <header class="hd"><div class="wrap">
 <a class="brand" href="/" aria-label="Pneuma DomainTV Transcripts, home"><img class="brand-logo" src="/assets/pdm-logo.png" alt="Pneuma Domain Ministry logo"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
-<nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/about.html", "How it works", "about")}<a class="pill p-navy" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">YouTube {ico("external")}</a></nav>
+<nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/series.html", "Series", "series")}{nav("/preacher.html", "The preacher", "preacher")}{nav("/about.html", "How it works", "about")}<a class="pill p-navy" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">YouTube {ico("external")}</a></nav>
+<button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 </div></header>
+<div class="mnav" id="mnav" hidden>
+<a href="/">Messages</a><a href="/series.html">Teaching series</a><a href="/preacher.html">The preacher</a><a href="/about.html">How it works</a><a href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a><a href="https://pneuma-domain-ministry.pages.dev/" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a>
+</div>
 <main>
 {body}
 </main>
@@ -82,6 +92,7 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <div class="foot-bar"><span>Only transcribed messages are published here.</span><span>Pneuma DomainTV Transcripts</span></div>
 </div></footer>
 {scripts}
+{BURGER_SCRIPT}
 </body>
 </html>"""
 
@@ -116,6 +127,49 @@ def note_box(text=NOTE):
     return f'<div class="note">{ico("info")}<div><b>A note on accuracy.</b> {esc(text)}</div></div>'
 
 
+def group_series(messages):
+    import re as _re
+    series = {}
+    for m in messages:
+        base = _re.sub(r"\s+(?:part|pt)\s*(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s*$", "", m["display_title"], flags=_re.I).strip()
+        series.setdefault(base, []).append(m)
+    return series
+
+
+def series_page(messages, data_json, assets_v=""):
+    blocks = []
+    for base, ms in group_series(messages).items():
+        ds = [m["upload_date"] for m in ms]
+        dr = f"{fmt_date_short(ds[0])}" + (f" – {fmt_date_short(ds[-1])}" if ds[0] != ds[-1] else "")
+        links = "".join(
+            f'<a class="srow" href="{"/" + m["_file"]}"><span class="srow-t">{html.escape(m["display_title"])}</span><span class="srow-d">{fmt_date_short(m["upload_date"])} · {fmt_dur_short(m["duration_sec"])}</span></a>'
+            for m in ms
+        )
+        blocks.append(f'''<section class="series-panel"><div class="series-head"><h2>{html.escape(base)}</h2><span class="count-pill">{len(ms)} message{"s" if len(ms) != 1 else ""} · {dr}</span></div>{links}</section>''')
+    body = f'''<section class="wrap"><div class="pagehead"><p class="kicker">Teaching series</p><h1>Series</h1><p class="lead">Messages grouped by the teaching they belong to, in the order they were preached.</p></div>
+<div class="series-list">{''.join(blocks)}</div></section>'''
+    return shell("Teaching series — Pneuma DomainTV Transcripts", body, assets_v=assets_v, description="The preaching of Apostle Borngreat Clement, grouped by teaching series.", current="series", path="/series.html")
+
+
+def preacher_page(messages, data_json, assets_v=""):
+    mine = [m for m in messages if m["speaker"] == "Apostle Borngreat Clement"]
+    guest = [m for m in messages if m["speaker"] != "Apostle Borngreat Clement"]
+    rows = "".join(
+        f'<a class="srow" href="{"/" + m["_file"]}"><span class="srow-t">{html.escape(m["display_title"])}</span><span class="srow-d">{fmt_date_short(m["upload_date"])} · {fmt_dur_short(m["duration_sec"])}</span></a>'
+        for m in mine
+    )
+    guest_note = ""
+    if guest:
+        glinks = "".join(f'<a class="srow" href="{"/" + m["_file"]}"><span class="srow-t">{html.escape(m["display_title"])}</span><span class="srow-d">{html.escape(m["speaker"])} · {fmt_date_short(m["upload_date"])}</span></a>' for m in guest)
+        guest_note = f'''<section class="series-panel"><div class="series-head"><h2>Guest ministers</h2><span class="count-pill">{len(guest)} message{"s" if len(guest) != 1 else ""}</span></div>{glinks}</section>'''
+    body = f'''<section class="wrap"><div class="pagehead"><p class="kicker">The preacher</p><h1>Apostle Borngreat Clement</h1></div>
+<div class="preacher"><img class="preacher-photo" src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement"><div><p class="lead">Host of Pneuma Domain Ministry, Nsukka — and the voice behind every message in this archive. His preaching is transcribed here in full, from the very first message on the channel, beginning with the preaching itself.</p>
+<p class="lead">Watch the full channel on <a href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Pneuma DomainTV</a>.</p></div></div>
+<section class="series-panel"><div class="series-head"><h2>His messages</h2><span class="count-pill">{len(mine)} transcribed</span></div>{rows}</section>
+{guest_note}</section>'''
+    return shell("Apostle Borngreat Clement — Pneuma DomainTV Transcripts", body, assets_v=assets_v, description="Apostle Borngreat Clement, host of Pneuma Domain Ministry, Nsukka — his messages, transcribed in full.", current="preacher", path="/preacher.html")
+
+
 def index_page(messages, data_json, hero_quote, cats):
     n = len(messages)
     chips = '<button class="chip active" data-cat="" aria-pressed="true">All</button>' + "".join(
@@ -138,11 +192,7 @@ def index_page(messages, data_json, hero_quote, cats):
 <div class="from"><span>{esc(m['display_title'])}</span><a href="/{m['_file']}">Read the message {ico("arrow-right")}</a></div>
 </div></div></section>"""
     # ---- series cards: group messages by title without the "Part N" tail ----
-    import re as _re
-    series = {}
-    for m in messages:
-        base = _re.sub(r"\s+(?:part|pt)\s*(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s*$", "", m["display_title"], flags=_re.I).strip()
-        series.setdefault(base, []).append(m)
+    series = group_series(messages)
     series_cards = ""
     for base, ms in series.items():
         first, last = ms[0], ms[-1]
@@ -208,6 +258,12 @@ def index_page(messages, data_json, hero_quote, cats):
 <a class="pill big p-white" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Open the channel {ico("external")}</a>
 </div></div></section>
 <script id="messages-data" type="application/json">{data_json}</script>"""
+
+
+def fmt_dur_short(sec):
+    h, rest = divmod(sec, 3600)
+    mm = rest // 60
+    return f"{h}h {mm:02d}m" if h else f"{mm} min"
 
 
 def fmt_date_short(iso):
