@@ -1,6 +1,6 @@
 # Notable Points — Power of the Spirit (Part 3)
 
-Speaker: Apostle Borngreat Clement · Uploaded 22 August 2019 · Preaching 05:56 – 01:03:20 (first run only)
+Speaker: Apostle Borngreat Clement · Uploaded 22 August 2019 · Preaching 05:56 – 01:03:27 (first run only)
 
 ## Points
 
@@ -17,15 +17,23 @@ Speaker: Apostle Borngreat Clement · Uploaded 22 August 2019 · Preaching 05:56
 
 - 2 Timothy 3:16–17
 - Hebrews 4:12
-- 1 John 5:11 (and 1 John 3, the three witnesses)
+- 1 John 5:11
 - Colossians 3:16
 - John 14:10
 - Luke 1:26
 - Acts 20:32
 - Ezekiel 37:7
 - John 20 (the works of Jesus)
+- Romans 12:2
+- 2 Peter 1:20
+- Proverbs 4:18
+- Psalm 91:1
+- 1 Corinthians 15:41
+- John 17:21
+- Acts 8:5
+- 1 John 5:7–8 (three witnesses; he says 'chapter 3' on tape)
 
 ## Key quotes (as captioned)
 
 - "All Scripture is God-breathed"
-- "it is the spirit that quickeneth"
+- "It is the Spirit that quickeneth"
