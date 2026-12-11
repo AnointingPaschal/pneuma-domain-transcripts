@@ -239,7 +239,7 @@ def preacher_page(messages, data_json, assets_v=""):
 <div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement" width="480" height="520"><span class="arch-chip">{ico("flame")}Pneuma Domain Ministry, Nsukka</span></div>
 <div class="preacher-txt"><p class="lead">Host of Pneuma Domain Ministry, Nsukka &mdash; and the voice behind every message in this archive. His preaching is transcribed here in full, from the very first message on the channel, beginning with the preaching itself.</p>
 <p class="lead">Watch the full channel on <a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV</a>.</p></div></div>
-<div class="series-list"><section class="series-panel reveal"><div class="series-head"><div><h2>His messages</h2><span class="count-pill">{len(mine)} transcribed</span></div></div>{rows}</section>
+<div class="series-list"><section class="series-panel reveal"><div class="series-head"><div><h2>His messages</h2><span class="count-pill">{len(mine)} messages</span></div></div>{rows}</section>
 {guest_note}</div></section>'''
     return shell("Apostle Borngreat Clement", body, assets_v=assets_v,
                  description="Apostle Borngreat Clement, host of Pneuma Domain Ministry, Nsukka — his messages, transcribed in full.",
@@ -285,7 +285,7 @@ def index_page(messages, data_json, quotes, cats):
 <section class="hero"><div class="hero-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
 <div class="wrap hero-grid">
 <div class="hero-copy">
-<span class="eyebrow"><span class="dot"></span>{n} message{"s" if n != 1 else ""} transcribed</span>
+<span class="eyebrow"><span class="dot"></span>{n} message{"s" if n != 1 else ""}</span>
 <h1 class="display">The Word, <em>transcribed</em> in full.</h1>
 <p class="lead">Every message of Apostle Borngreat Clement on Pneuma DomainTV &mdash; the preaching written out word for word, with the notable points drawn from each one. Read it, search it, keep it close.</p>
 <button class="hero-search" type="button" data-open-search>{ico("search")}<span>Search messages, notable points, scripture&hellip;</span><kbd>Ctrl K</kbd></button>
@@ -351,6 +351,18 @@ def index_page(messages, data_json, quotes, cats):
 <nav class="pager" id="pager" aria-label="Pagination"></nav>
 </div></section>"""
 
+    # ---- title index: every message title, direct links ----
+    trows = "".join(
+        f'<a class="trow" href="/{m["_file"]}"><span class="tno tnum">{m["queue_no"]:03d}</span>'
+        f'<span class="ttitle">{esc(m["display_title"])}</span>'
+        f'<span class="tdate">{fmt_date_short(m["upload_date"])}</span></a>'
+        for m in newest)
+    title_index = f"""
+<section class="sec reveal" id="index"><div class="wrap">
+<div class="rh"><div><span class="tag">Message index</span><h2 class="h2">Every message, by <em>title</em></h2><p class="sec-lead">All {n} titles, newest first &mdash; tap any title to open the message.</p></div></div>
+<nav class="tindex" aria-label="All message titles">{trows}</nav>
+</div></section>"""
+
     # ---- quotes ----
     quote_html = ""
     if quotes:
@@ -396,7 +408,7 @@ def index_page(messages, data_json, quotes, cats):
 <a class="pill big p-white" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Open the channel {ico("arrow-up-right")}</a>
 </div></div></section>"""
 
-    return f"""{hero}{ribbon}{rail}{series_html}{archive}{quote_html}{preacher_html}{how}{ministry}{cta}
+    return f"""{hero}{ribbon}{rail}{series_html}{archive}{title_index}{quote_html}{preacher_html}{how}{ministry}{cta}
 <script id="messages-data" type="application/json">{data_json}</script>"""
 
 
@@ -405,7 +417,7 @@ def about_page(n):
 <section class="phero"><div class="wrap"><div class="copy">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Messages</a>{ico("chevron")}<span>How it works</span></nav>
 <h1 class="display sm">How this archive <em>works</em></h1>
-<p class="lead">{n} message{'s' if n != 1 else ''} transcribed so far, each one faithful to the preaching.</p>
+<p class="lead">{n} message{'s' if n != 1 else ''} in the archive so far, each one faithful to the preaching.</p>
 </div></div></section>
 <section class="sec"><div class="wrap">
 <div class="panel">{rules_list()}</div>
