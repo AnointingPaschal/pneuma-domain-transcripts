@@ -101,6 +101,8 @@ def main():
         e["_file"] = f"messages/{e['_slug']}.html"
         e["_paras"] = read_transcript(e["transcript_file"])
         e["_points"], e["_quotes"], e["_scripture"] = read_points(e["points_file"])
+        e["_words"] = sum(len(p.split()) for p in e["_paras"])
+        e["_read"] = max(1, round(e["_words"] / 220))
         assert e["_points"], f"no points for queue {e['queue_no']}"
         assert len(e["_paras"]) > 5, f"transcript too short for queue {e['queue_no']}"
 
@@ -134,6 +136,7 @@ def main():
                 "thumbnail": e["thumbnail"],
                 "excerpt": e["excerpt"],
                 "youtube_url": e["youtube_url"],
+                "read_min": e["_read"],
                 "detail_page": "/" + e["_file"],
             }
             for e in messages
@@ -142,16 +145,27 @@ def main():
     write(os.path.join(DIST, "messages.json"), json.dumps(msgs, indent=2))
     data_inline = json.dumps(msgs, ensure_ascii=False).replace("</", "<\\/")
 
-    # ---- index: hero quote = a real key quote from the newest transcribed message ----
-    hero_quote = None
+    # ---- search index: titles, excerpts, notable points, scripture, key quotes (lazy-loaded by the palette) ----
+    plain = lambda t: re.sub(r"\s+", " ", t.replace("**", "")).strip()
+    search = {"v": 1, "docs": [
+        {"t": e["display_title"], "u": "/" + e["_file"], "d": fmt_date(e["upload_date"]),
+         "x": e["excerpt"], "p": [plain(x) for x in e["_points"]],
+         "s": [plain(x) for x in e["_scripture"]], "q": [plain(x) for x in e["_quotes"]]}
+        for e in reversed(messages)]}
+    write(os.path.join(DIST, "search.json"), json.dumps(search, ensure_ascii=False, separators=(",", ":")))
+
+    # ---- quotes band: one real key quote per message, newest first, short enough to read at a glance ----
+    quotes = []
     for e in reversed(messages):
-        if e["_quotes"]:
-            hero_quote = (e["_quotes"][0], e)
+        good = [q for q in e["_quotes"] if 50 <= len(q) <= 220]
+        if good:
+            quotes.append((good[0], e))
+        if len(quotes) >= 8:
             break
     cats = sorted({e["category"] for e in messages})
-    og_image = messages[0]["thumbnail"] if messages else None
+    og_image = messages[-1]["thumbnail"] if messages else None
     write(os.path.join(DIST, "index.html"), T.shell(
-        "", T.index_page(messages, data_inline, hero_quote, cats),
+        "", T.index_page(messages, data_inline, quotes, cats),
         assets_v=v, scripts=tag("index.js"), current="home", og_image=og_image))
 
     write(os.path.join(DIST, "about.html"), T.shell(
@@ -172,6 +186,8 @@ def main():
             description=e["excerpt"], path="/" + e["_file"], og_image=e["thumbnail"]))
 
     # ---- robots + sitemap ----
+    write(os.path.join(DIST, "_headers"),
+          "/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/search.json\n  Cache-Control: public, max-age=300\n")
     write(os.path.join(DIST, "robots.txt"), f"User-agent: *\nAllow: /\nSitemap: {T.SITE_URL}/sitemap.xml\n")
     urls = ["/", "/series.html", "/preacher.html", "/about.html"] + ["/" + e["_file"] for e in messages]
     write(os.path.join(DIST, "sitemap.xml"),

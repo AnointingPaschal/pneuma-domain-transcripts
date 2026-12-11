@@ -1,15 +1,19 @@
-/* Message list: search, category filter, sort, windowed pagination. */
+/* Home page: archive list (filter, sort, layout, windowed pagination),
+   latest rail, quote rotator and the hero poster-stack parallax. */
 (() => {
   const PER = 10;
   const DATA = JSON.parse(document.getElementById("messages-data").textContent).messages;
   const $ = (id) => document.getElementById(id);
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const list = $("list"), pager = $("pager"), countEl = $("count"), empty = $("empty");
   const params = new URLSearchParams(location.search);
+  const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
   const state = {
     q: params.get("q") || "",
-    cat: params.get("cat") || "",
+    f: params.get("f") || (params.get("cat") ? "c:" + params.get("cat") : ""),
     sort: params.get("sort") || "newest",
     page: Math.max(1, parseInt(params.get("page") || "1", 10) || 1),
+    view: store.get("pneuma-view") === "grid" ? "grid" : "list",
   };
 
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -18,16 +22,18 @@
 
   function filtered() {
     const q = state.q.trim().toLowerCase();
-    let rows = DATA.filter((m) =>
-      (!state.cat || m.category === state.cat) &&
-      (!q || [m.title, m.excerpt, m.speaker, m.category].some((v) => v.toLowerCase().includes(q))));
+    let rows = DATA.filter((m) => {
+      if (state.f.startsWith("y:") && !m.date.startsWith(state.f.slice(2))) return false;
+      if (state.f.startsWith("c:") && m.category !== state.f.slice(2)) return false;
+      return !q || [m.title, m.excerpt, m.speaker, m.category, m.date_display].some((v) => v.toLowerCase().includes(q));
+    });
     if (state.sort === "newest") rows = [...rows].reverse();
     if (state.sort === "longest") rows = [...rows].sort((a, b) => b.duration_sec - a.duration_sec);
     return rows;
   }
 
   function card(m, i) {
-    return `<article class="post" style="animation-delay:${i * 55}ms">
+    return `<article class="post" style="animation-delay:${Math.min(i, 9) * 50}ms">
       <a class="thumb" href="${esc(m.detail_page)}" tabindex="-1" aria-hidden="true">
         <img src="${esc(m.thumbnail)}" alt="" loading="lazy" decoding="async">
         <span class="dur tnum">${dur(m.duration_sec)}</span>
@@ -37,7 +43,7 @@
         <div class="tags"><span class="badge">${esc(m.category)}</span><span class="badge red tnum">Message ${String(m.queue_no).padStart(3, "0")}</span></div>
         <h3><a href="${esc(m.detail_page)}">${esc(m.title)}</a></h3>
         <div class="date">${ico("calendar")}${esc(m.date_display)}</div>
-        <div class="meta"><span>${ico("user")}${esc(m.speaker)}</span><span class="tnum">${ico("clock")}${dur(m.duration_sec)}</span></div>
+        <div class="meta"><span>${ico("user")}${esc(m.speaker)}</span><span class="tnum">${ico("clock")}${dur(m.duration_sec)}</span><span>${ico("flame")}${esc(m.category)}</span><span class="tnum">${ico("book")}${m.read_min} min read</span></div>
         <p class="excerpt">${esc(m.excerpt)}</p>
         <span class="readmore">Read the message ${ico("arrow-right")}</span>
       </div>
@@ -58,11 +64,11 @@
   function syncUrl() {
     const p = new URLSearchParams();
     if (state.q) p.set("q", state.q);
-    if (state.cat) p.set("cat", state.cat);
+    if (state.f) p.set("f", state.f);
     if (state.sort !== "newest") p.set("sort", state.sort);
     if (state.page > 1) p.set("page", state.page);
     const qs = p.toString();
-    history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
+    history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
   }
 
   function render() {
@@ -76,13 +82,14 @@
       ? `Showing ${start + 1}–${Math.min(start + PER, rows.length)} of ${rows.length} message${rows.length === 1 ? "" : "s"}`
       : "No messages";
     empty.hidden = rows.length > 0;
+    list.classList.toggle("is-grid", state.view === "grid");
     list.innerHTML = slice.map(card).join("");
 
     if (pages === 1) { pager.innerHTML = ""; syncUrl(); return; }
     const nums = pageWindow(state.page, pages).map((n) =>
       n === "…" ? `<span class="gap" aria-hidden="true">…</span>`
         : `<button data-p="${n}" class="tnum${n === state.page ? " active" : ""}" ${n === state.page ? 'aria-current="page"' : ""} aria-label="Page ${n}">${n}</button>`).join("");
-    pager.innerHTML = `<button data-p="prev" ${state.page === 1 ? "disabled" : ""}>${ico("arrow-left")}Prev</button>${nums}<button data-p="next" ${state.page === pages ? "disabled" : ""}>Next${ico("arrow-right")}</button><div class="showing tnum">Page ${state.page} of ${pages}</div>`;
+    pager.innerHTML = `<button data-p="prev" ${state.page === 1 ? "disabled" : ""}>${ico("arrow-left")}Prev</button>${nums}<button data-p="next" ${state.page === pages ? "disabled" : ""}>Next${ico("arrow-right")}</button><div class="showing tnum">Showing ${start + 1}–${Math.min(start + PER, rows.length)} of ${rows.length} messages · Page ${state.page} of ${pages}</div>`;
     syncUrl();
   }
 
@@ -92,27 +99,93 @@
     const v = b.dataset.p;
     state.page = v === "prev" ? state.page - 1 : v === "next" ? state.page + 1 : parseInt(v, 10);
     render();
-    $("messages").scrollIntoView({ behavior: "smooth", block: "start" });
+    $("messages").scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
   });
 
-  const q = $("q"), sort = $("sort"), cats = $("cats");
+  const q = $("q"), sort = $("sort"), cats = $("cats"), views = document.querySelectorAll("[data-view]");
   q.value = state.q; sort.value = state.sort;
   const setActive = () => cats.querySelectorAll(".chip").forEach((c) => {
-    const on = c.dataset.cat === state.cat;
+    const on = c.dataset.f === state.f;
     c.classList.toggle("active", on); c.setAttribute("aria-pressed", on);
   });
+  const setView = () => views.forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === state.view));
   q.addEventListener("input", () => { state.q = q.value; state.page = 1; render(); });
   sort.addEventListener("change", () => { state.sort = sort.value; state.page = 1; render(); });
   cats.addEventListener("click", (e) => {
     const c = e.target.closest(".chip"); if (!c) return;
-    state.cat = c.dataset.cat; state.page = 1; setActive(); render();
+    state.f = c.dataset.f; state.page = 1; setActive(); render();
   });
-  setActive();
-  render();
+  views.forEach((b) => b.addEventListener("click", () => { state.view = b.dataset.view; store.set("pneuma-view", state.view); setView(); render(); }));
+  setActive(); setView(); render();
 
-  /* Reveal-on-scroll for sections below the fold. */
-  if ("IntersectionObserver" in window) {
-    const io = new IntersectionObserver((entries) => { entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }); }, { threshold: 0 });
-    document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
-  } else { document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in")); }
+  /* ---------- latest rail: arrows, edge state, mouse-drag ---------- */
+  const rail = $("rail");
+  if (rail) {
+    const btns = [...document.querySelectorAll("[data-rail]")];
+    const step = () => ((rail.querySelector(".rcard") || { getBoundingClientRect: () => ({ width: 380 }) }).getBoundingClientRect().width + 22);
+    btns.forEach((b) => b.addEventListener("click", () => rail.scrollBy({ left: +b.dataset.rail * step(), behavior: reduced ? "auto" : "smooth" })));
+    const upd = () => {
+      if (btns[0]) btns[0].disabled = rail.scrollLeft < 4;
+      if (btns[1]) btns[1].disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4;
+    };
+    rail.addEventListener("scroll", upd, { passive: true });
+    addEventListener("resize", upd);
+    upd();
+    rail.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") { e.preventDefault(); rail.scrollBy({ left: step(), behavior: "smooth" }); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); rail.scrollBy({ left: -step(), behavior: "smooth" }); }
+    });
+    let down = false, sx = 0, sl = 0, moved = false;
+    rail.addEventListener("pointerdown", (e) => {
+      if (e.pointerType !== "mouse" || e.button !== 0) return;
+      down = true; moved = false; sx = e.clientX; sl = rail.scrollLeft;
+    });
+    addEventListener("pointermove", (e) => {
+      if (!down) return;
+      const dx = e.clientX - sx;
+      if (Math.abs(dx) > 5) { moved = true; rail.style.scrollSnapType = "none"; rail.style.cursor = "grabbing"; }
+      if (moved) rail.scrollLeft = sl - dx;
+    });
+    addEventListener("pointerup", () => {
+      if (!down) return;
+      down = false; rail.style.scrollSnapType = ""; rail.style.cursor = "";
+    });
+    rail.addEventListener("click", (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+    rail.addEventListener("dragstart", (e) => e.preventDefault());
+  }
+
+  /* ---------- quote rotator ---------- */
+  const band = $("qband");
+  if (band) {
+    const slides = [...band.querySelectorAll(".qslide")], dots = [...band.querySelectorAll(".qdot")];
+    let i = 0, t = 0, hover = false;
+    const go = (n) => {
+      i = (n + slides.length) % slides.length;
+      slides.forEach((s, k) => s.classList.toggle("on", k === i));
+      dots.forEach((d, k) => { d.classList.toggle("on", k === i); d.setAttribute("aria-selected", k === i); });
+    };
+    const play = () => { clearInterval(t); if (!reduced && slides.length > 1) t = setInterval(() => { if (!hover && !document.hidden) go(i + 1); }, 8000); };
+    dots.forEach((d) => d.addEventListener("click", () => { go(+d.dataset.i); play(); }));
+    band.addEventListener("pointerenter", () => (hover = true));
+    band.addEventListener("pointerleave", () => (hover = false));
+    band.addEventListener("focusin", () => (hover = true));
+    band.addEventListener("focusout", () => (hover = false));
+    play();
+  }
+
+  /* ---------- hero poster stack: pointer parallax ---------- */
+  const stack = document.querySelector("[data-stack]");
+  if (stack && !reduced && matchMedia("(hover:hover)").matches) {
+    const hero = stack.closest(".hero");
+    let raf = 0;
+    hero.addEventListener("pointermove", (e) => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const r = hero.getBoundingClientRect();
+        stack.style.setProperty("--px", ((e.clientX - r.left) / r.width - 0.5) * 2);
+        stack.style.setProperty("--py", ((e.clientY - r.top) / r.height - 0.5) * 2);
+      });
+    });
+    hero.addEventListener("pointerleave", () => { stack.style.setProperty("--px", 0); stack.style.setProperty("--py", 0); });
+  }
 })();

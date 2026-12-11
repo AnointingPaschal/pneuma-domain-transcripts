@@ -37,6 +37,9 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   preaching-only text; metadata header, then body), `points.md`
   (Notable Points as `- ` bullets, then a `## Key quotes` section),
   `notes.md` (preaching start/end, source, caption quality).
+- `site/static/app.js` — global behaviour incl. the Ctrl/Cmd+K full-text search palette
+  (reads `dist/search.json`, built from titles, excerpts, notable points, scripture, key quotes).
+  `index.js` = home archive/rail/quotes; `reader.js` = message page reader tools.
 - `dist/` — the built site that is deployed to Cloudflare Pages
   (project `pneuma-domain-transcripts`). `dist/messages.json` contains
   ONLY transcribed messages. `dist/messages/` contains ONLY their

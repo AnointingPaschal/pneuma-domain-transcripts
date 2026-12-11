@@ -1,11 +1,25 @@
 """HTML templates for the Pneuma DomainTV Transcripts site.
 
 Pure functions that return strings. build.py supplies the data; the look lives
-in site/static/style.css, and behaviour in site/static/index.js + reader.js.
+in site/static/style.css, and behaviour in site/static/app.js + index.js + reader.js.
+
+Rules this file must keep (see README "Site rules"):
+- No stats boxes. The only count shown is the number of transcribed messages.
+- Only transcribed messages appear. Nothing queued, nothing "coming soon".
+- Blog layout: thumbnail beside the title, date directly below the title,
+  then speaker, duration, category, excerpt.
+- Detail page order: title, date, speaker/duration/category, video first,
+  then Notable Points, then Full Transcription.
+- Palette: navy #0B1E3A, Pneuma blue #2D72B7, flame red #E21D24, white / soft
+  warm background. No gold.
 """
 import html
+import re
+from datetime import date
 
 SITE_URL = "https://pneuma-domain-transcripts.pages.dev"
+YT_CHANNEL = "https://www.youtube.com/@pneumadomaintv"
+MINISTRY = "https://pneuma-domain-ministry.pages.dev/"
 esc = html.escape
 
 SPRITE = """
@@ -19,12 +33,23 @@ SPRITE = """
 <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></symbol>
 <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
 <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
 <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
 <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
 <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="12" rx="3"/><path d="m17 10 4-2.5v9L17 14"/></symbol>
 <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
 <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v14H6a2 2 0 0 0-2 2.5ZM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
 <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+<symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.4 2.4M15.3 15.3l2.4 2.4M17.7 6.3l-2.4 2.4M8.7 15.3l-2.4 2.4"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></symbol>
+<symbol id="i-rows" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
 <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z" fill="currentColor" stroke="none"/></symbol>
 </defs></svg>"""
 
@@ -32,30 +57,47 @@ FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox
            "%3Cpath d='M16.5 4c.9 4.6-1.4 7.2-3.6 9.8C10.600 16.300 8.500 18.700 8.500 22.500a7.500 7.500 0 0 0 15 0c0-3.100-1.400-5.500-3.200-7.400-.3 2-1.200 3.300-2.700 4 .8-5.200-.1-10.700-1.600-15.100Z' fill='%23E21D24'/%3E%3C/svg%3E")
 
 
-BURGER_SCRIPT = """<script>
-(function(){var b=document.querySelector(".burger"),m=document.getElementById("mnav");if(!b||!m)return;
-b.addEventListener("click",function(){var open=m.hidden;m.hidden=!open;b.setAttribute("aria-expanded",String(open));b.classList.toggle("open",open);});
-m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){m.hidden=true;b.setAttribute("aria-expanded","false");b.classList.remove("open");});});})();
-</script>"""
-
 def ico(name, cls="icon"):
     return f'<svg class="{cls}" aria-hidden="true"><use href="#i-{name}"/></svg>'
+
+
+def slugify(text):
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")) or "series"
+
+
+def fmt_dur_short(sec):
+    h, rest = divmod(sec, 3600)
+    mm = rest // 60
+    return f"{h}h {mm:02d}m" if h else f"{mm} min"
+
+
+def fmt_date_short(iso):
+    y, m, d = map(int, iso.split("-"))
+    return date(y, m, d).strftime("%d %B %Y").lstrip("0")
+
+
+def yt_hires(video_id, fallback):
+    """maxres thumbnail with a graceful fallback to the manifest thumbnail."""
+    return (f'src="https://i.ytimg.com/vi/{esc(video_id)}/maxresdefault.jpg" '
+            f'onerror="this.onerror=null;this.src=\'{esc(fallback)}\'"')
 
 
 def shell(title, body, *, assets_v, scripts="", description=None, current="", path="/", og_image=None):
     desc = description or ("Full transcriptions of Apostle Borngreat Clement's messages on Pneuma DomainTV. "
                            "The preaching, transcribed, with notable points.")
     full_title = "Pneuma DomainTV Transcripts" if not title else f"{title} · Pneuma DomainTV Transcripts"
-    nav = lambda href, label, key: f'<a class="nv{" on" if current == key else ""}" href="{href}"{" aria-current=page" if current == key else ""}>{label}</a>'
+    nav = lambda href, label, key: (f'<a class="nv{" on" if current == key else ""}" href="{href}"'
+                                    f'{" aria-current=page" if current == key else ""}>{label}</a>')
     og = f'<meta property="og:image" content="{esc(og_image)}">' if og_image else ""
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-v="{assets_v}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#fbf9f5">
+<meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pneuma DomainTV Transcripts">
 <meta property="og:title" content="{esc(full_title)}">
@@ -66,35 +108,51 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <link rel="icon" href="{FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://i.ytimg.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v={assets_v}">
+<noscript><style>.reveal{{opacity:1!important;transform:none!important}}</style></noscript>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 {SPRITE}
-<header class="hd"><div class="wrap">
-<a class="brand" href="/" aria-label="Pneuma DomainTV Transcripts, home"><img class="brand-logo" src="/assets/pdm-logo.png" alt="Pneuma Domain Ministry logo"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
-<nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/series.html", "Series", "series")}{nav("/preacher.html", "The preacher", "preacher")}{nav("/about.html", "How it works", "about")}<a class="pill p-navy" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">YouTube {ico("external")}</a></nav>
+<header class="hd" id="top"><div class="hd-bar">
+<a class="brand" href="/" aria-label="Pneuma DomainTV Transcripts, home"><img class="brand-logo" src="/assets/pdm-logo.png" alt="" width="40" height="40"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
+<nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/series.html", "Series", "series")}{nav("/preacher.html", "The preacher", "preacher")}{nav("/about.html", "How it works", "about")}</nav>
+<button class="srch-btn" type="button" data-open-search aria-label="Search all messages">{ico("search")}<span class="lbl">Search</span><kbd>Ctrl K</kbd></button>
+<a class="pill p-ink hd-yt" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">YouTube {ico("arrow-up-right")}</a>
 <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
-</div></header>
-<div class="mnav" id="mnav" hidden>
-<a href="/">Messages</a><a href="/series.html">Teaching series</a><a href="/preacher.html">The preacher</a><a href="/about.html">How it works</a><a href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a><a href="https://pneuma-domain-ministry.pages.dev/" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a>
 </div>
-<main>
+<div class="mnav" id="mnav" hidden>
+<a href="/">Messages</a><a href="/series.html">Teaching series</a><a href="/preacher.html">The preacher</a><a href="/about.html">How it works</a><a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a><a href="{MINISTRY}" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a>
+</div></header>
+
+<main id="main">
 {body}
 </main>
+
 <footer><div class="wrap">
 <div class="foot">
-<div><a class="brand" href="/"><img class="brand-logo" src="/assets/pdm-logo.png" alt="Pneuma Domain Ministry logo"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
+<div class="foot-brand"><a class="brand" href="/"><img class="brand-logo" src="/assets/pdm-logo.png" alt="" width="40" height="40" loading="lazy"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
 <p>The official home of the transcriptions of Apostle Borngreat Clement's messages on Pneuma DomainTV. The preaching, transcribed in full &mdash; newest first.</p></div>
-<div><h5>Watch &amp; read</h5><ul><li><a href="/">All messages</a></li><li><a href="/series.html">Teaching series</a></li><li><a href="/preacher.html">The preacher</a></li><li><a href="/about.html">How it works</a></li></ul></div>
-<div><h5>Ministry</h5><ul><li><a href="/preacher.html">About the preacher</a></li><li><a href="https://pneuma-domain-ministry.pages.dev/" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a></li><li><a href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a></li></ul></div>
-<div><h5>Connect</h5><ul><li><a href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></li><li><a href="https://pneuma-domain-ministry.pages.dev/" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a></li><li><a href="/about.html">How it works</a></li></ul></div>
+<div><h5>Read</h5><ul><li><a href="/">All messages</a></li><li><a href="/series.html">Teaching series</a></li><li><a href="/preacher.html">The preacher</a></li><li><a href="/about.html">How it works</a></li></ul></div>
+<div><h5>Ministry</h5><ul><li><a href="/preacher.html">About the preacher</a></li><li><a href="{MINISTRY}" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a></li></ul></div>
+<div><h5>Watch</h5><ul><li><a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a></li></ul></div>
 </div>
+<div class="foot-mark" aria-hidden="true">Pneuma</div>
 <div class="foot-bar"><span>Only transcribed messages are published here.</span><span>Pneuma DomainTV Transcripts</span></div>
 </div></footer>
+
+<div class="cmd" id="cmd" hidden>
+<div class="cmd-scrim" data-close></div>
+<div class="cmd-panel" role="dialog" aria-modal="true" aria-label="Search messages">
+<div class="cmd-input">{ico("search")}<input id="cmd-q" type="text" inputmode="search" enterkeyhint="search" placeholder="Search messages, notable points, scripture&hellip;" autocomplete="off" spellcheck="false" aria-label="Search"><button type="button" class="cmd-x" data-close aria-label="Close search">Esc</button></div>
+<div class="cmd-body" id="cmd-body" aria-live="polite"></div>
+<div class="cmd-foot"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+</div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 {scripts}
-<script src="/assets/fx.js?v={assets_v}" defer></script>
-{BURGER_SCRIPT}
+<script src="/assets/app.js?v={assets_v}" defer></script>
 </body>
 </html>"""
 
@@ -122,7 +180,7 @@ NOTE = ("Messages are transcribed from the video's auto-captions, then proofread
 
 
 def rules_list():
-    return '<ol class="rules">' + "".join(f"<li><strong>{t}</strong> {d}</li>" for t, d in RULES) + "</ol>"
+    return '<ol class="rules">' + "".join(f"<li><div><strong>{t}</strong> {d}</div></li>" for t, d in RULES) + "</ol>"
 
 
 def note_box(text=NOTE):
@@ -130,150 +188,223 @@ def note_box(text=NOTE):
 
 
 def group_series(messages):
-    import re as _re
     series = {}
     for m in messages:
-        base = _re.sub(r"\s+(?:part|pt)\s*(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s*$", "", m["display_title"], flags=_re.I).strip()
+        base = re.sub(r"\s+(?:part|pt)\s*(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s*$", "",
+                      m["display_title"], flags=re.I).strip()
         series.setdefault(base, []).append(m)
     return series
+
+
+def srow(m, right=None):
+    right = right if right is not None else f'{fmt_date_short(m["upload_date"])} · {fmt_dur_short(m["duration_sec"])}'
+    return (f'<a class="srow" href="/{m["_file"]}"><span class="srow-t">{esc(m["display_title"])}</span>'
+            f'<span class="srow-d">{esc(right)}</span>{ico("arrow-right")}</a>')
+
+
+def pagehead(kicker, title, lead=""):
+    return (f'<div class="pagehead"><span class="tag">{esc(kicker)}</span><h1 class="display sm">{title}</h1>'
+            + (f'<p class="lead">{lead}</p>' if lead else "") + "</div>")
 
 
 def series_page(messages, data_json, assets_v=""):
     blocks = []
     for base, ms in group_series(messages).items():
         ds = [m["upload_date"] for m in ms]
-        dr = f"{fmt_date_short(ds[0])}" + (f" – {fmt_date_short(ds[-1])}" if ds[0] != ds[-1] else "")
-        links = "".join(
-            f'<a class="srow" href="{"/" + m["_file"]}"><span class="srow-t">{html.escape(m["display_title"])}</span><span class="srow-d">{fmt_date_short(m["upload_date"])} · {fmt_dur_short(m["duration_sec"])}</span></a>'
-            for m in ms
-        )
-        blocks.append(f'''<section class="series-panel reveal"><div class="series-head"><h2>{html.escape(base)}</h2><span class="count-pill">{len(ms)} message{"s" if len(ms) != 1 else ""} · {dr}</span></div>{links}</section>''')
-    body = f'''<section class="wrap"><div class="pagehead"><p class="kicker">Teaching series</p><h1>Series</h1><p class="lead">Messages grouped by the teaching they belong to, in the order they were preached.</p></div>
-<div class="series-list">{''.join(blocks)}</div></section>'''
-    return shell("Teaching series — Pneuma DomainTV Transcripts", body, assets_v=assets_v, description="The preaching of Apostle Borngreat Clement, grouped by teaching series.", current="series", path="/series.html")
+        dr = fmt_date_short(ds[0]) + (f" – {fmt_date_short(ds[-1])}" if ds[0] != ds[-1] else "")
+        links = "".join(srow(m) for m in ms)
+        thumb = f'<img src="{esc(ms[0]["thumbnail"])}" alt="" loading="lazy" decoding="async">'
+        blocks.append(
+            f'<section class="series-panel reveal" id="{slugify(base)}"><div class="series-head">'
+            f'<div class="series-thumb">{thumb}</div><div><h2>{esc(base)}</h2>'
+            f'<span class="count-pill">{len(ms)} message{"s" if len(ms) != 1 else ""} · {dr}</span></div></div>{links}</section>')
+    body = (f'<section class="wrap">{pagehead("Teaching series", "Messages grouped by <em>series</em>", "Messages grouped by the teaching they belong to, in the order they were preached.")}'
+            f'<div class="series-list">{"".join(blocks)}</div></section>')
+    return shell("Teaching series", body, assets_v=assets_v,
+                 description="The preaching of Apostle Borngreat Clement, grouped by teaching series.",
+                 current="series", path="/series.html")
 
 
 def preacher_page(messages, data_json, assets_v=""):
     mine = [m for m in reversed(messages) if m["speaker"] == "Apostle Borngreat Clement"]
     guest = [m for m in reversed(messages) if m["speaker"] != "Apostle Borngreat Clement"]
-    rows = "".join(
-        f'<a class="srow" href="{"/" + m["_file"]}"><span class="srow-t">{html.escape(m["display_title"])}</span><span class="srow-d">{fmt_date_short(m["upload_date"])} · {fmt_dur_short(m["duration_sec"])}</span></a>'
-        for m in mine
-    )
+    rows = "".join(srow(m) for m in mine)
     guest_note = ""
     if guest:
-        glinks = "".join(f'<a class="srow" href="{"/" + m["_file"]}"><span class="srow-t">{html.escape(m["display_title"])}</span><span class="srow-d">{html.escape(m["speaker"])} · {fmt_date_short(m["upload_date"])}</span></a>' for m in guest)
-        guest_note = f'''<section class="series-panel reveal"><div class="series-head"><h2>Guest ministers</h2><span class="count-pill">{len(guest)} message{"s" if len(guest) != 1 else ""}</span></div>{glinks}</section>'''
-    body = f'''<section class="wrap"><div class="pagehead"><p class="kicker">The preacher</p><h1>Apostle Borngreat Clement</h1></div>
-<div class="preacher"><img class="preacher-photo" src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement"><div><p class="lead">Host of Pneuma Domain Ministry, Nsukka — and the voice behind every message in this archive. His preaching is transcribed here in full, from the very first message on the channel, beginning with the preaching itself.</p>
-<p class="lead">Watch the full channel on <a href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Pneuma DomainTV</a>.</p></div></div>
-<section class="series-panel reveal"><div class="series-head"><h2>His messages</h2><span class="count-pill">{len(mine)} transcribed</span></div>{rows}</section>
-{guest_note}</section>'''
-    return shell("Apostle Borngreat Clement — Pneuma DomainTV Transcripts", body, assets_v=assets_v, description="Apostle Borngreat Clement, host of Pneuma Domain Ministry, Nsukka — his messages, transcribed in full.", current="preacher", path="/preacher.html")
+        glinks = "".join(srow(m, f'{m["speaker"]} · {fmt_date_short(m["upload_date"])}') for m in guest)
+        guest_note = (f'<section class="series-panel reveal"><div class="series-head"><div><h2>Guest ministers</h2>'
+                      f'<span class="count-pill">{len(guest)} message{"s" if len(guest) != 1 else ""}</span></div></div>{glinks}</section>')
+    body = f'''<section class="wrap">{pagehead("The preacher", "Apostle Borngreat <em>Clement</em>")}
+<div class="preacher">
+<div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement" width="480" height="520"><span class="arch-chip">{ico("flame")}Pneuma Domain Ministry, Nsukka</span></div>
+<div class="preacher-txt"><p class="lead">Host of Pneuma Domain Ministry, Nsukka &mdash; and the voice behind every message in this archive. His preaching is transcribed here in full, from the very first message on the channel, beginning with the preaching itself.</p>
+<p class="lead">Watch the full channel on <a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV</a>.</p></div></div>
+<div class="series-list"><section class="series-panel reveal"><div class="series-head"><div><h2>His messages</h2><span class="count-pill">{len(mine)} transcribed</span></div></div>{rows}</section>
+{guest_note}</div></section>'''
+    return shell("Apostle Borngreat Clement", body, assets_v=assets_v,
+                 description="Apostle Borngreat Clement, host of Pneuma Domain Ministry, Nsukka — his messages, transcribed in full.",
+                 current="preacher", path="/preacher.html")
 
 
-def index_page(messages, data_json, hero_quote, cats):
+def index_page(messages, data_json, quotes, cats):
     n = len(messages)
-    chips = '<button class="chip active" data-cat="" aria-pressed="true">All</button>' + "".join(
-        f'<button class="chip" data-cat="{esc(c)}" aria-pressed="false">{esc(c)}</button>' for c in cats)
     latest = messages[-1] if messages else None
-    feat = ""
-    if latest:
-        ds = fmt_date_short(latest["upload_date"]).split()
-        day, mon = ds[0], f"{ds[1]} {ds[2]}".upper()
-        feat = f"""<div class="cd" aria-label="About this message"><span><b>{day}</b><i>{mon}</i></span><span><b>{fmt_dur_short(latest["duration_sec"])}</b><i>Duration</i></span><span><b>{latest["queue_no"]:03d}</b><i>Message</i></span><span><b>{n}</b><i>Transcribed</i></span></div>"""
-    qa_cards = "".join(f'<div class="qa-card"><span class="n">{i + 1:02d}</span><h3>{esc(t)}</h3><p>{esc(d)}</p></div>' for i, (t, d) in enumerate(STEPS))
-    ministry_html = f"""<section class="sec reveal"><div class="wrap">
-<div class="rh"><div><span class="tag">Ministries</span><h2 class="h2">Pneuma Domain Ministry</h2></div></div>
-<div class="series-grid">
-<a class="series-card" href="https://pneuma-domain-ministry.pages.dev/" target="_blank" rel="noopener noreferrer"><span class="tag">The church</span><h3>Pneuma Domain Ministry</h3><span class="s">Host church in Nsukka &mdash; home of the Gym-Tonguing conferences and the messages in this archive.</span><span class="readmore">Visit the ministry {ico("arrow-right")}</span></a>
-<a class="series-card" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer"><span class="tag">The channel</span><h3>Pneuma DomainTV</h3><span class="s">Watch every message on YouTube &mdash; Sunday services, Healing &amp; Prophetic meetings, HIRAN and more.</span><span class="readmore">Open YouTube {ico("external")}</span></a>
-<div class="series-card"><span class="tag">The conference</span><h3>Gym-Tonguing Conference 2026</h3><span class="s">7&ndash;10 December 2026, Salem City, Nsukka &mdash; the culmination of 40 days of Gym-Tonguing prayer.</span></div>
-</div></div></section>"""
-    quote = ""
-    if hero_quote:
-        q, m = hero_quote
-        quote = f"""<section class="sec"><div class="wrap"><div class="panel quote-panel reveal">
-<span class="tag">From the archive</span>
-<blockquote>{esc(q)}</blockquote>
-<div class="from"><span>{esc(m['display_title'])}</span><a href="/{m['_file']}">Read the message {ico("arrow-right")}</a></div>
-</div></div></section>"""
-    # ---- series cards: group messages by title without the "Part N" tail ----
+    newest = list(reversed(messages))
     series = group_series(messages)
-    series_cards = ""
-    for base, ms in series.items():
-        first, last = ms[0], ms[-1]
-        dates = fmt_date_short(first['upload_date'])
-        if last['upload_date'] != first['upload_date']:
-            dates += f" &ndash; {fmt_date_short(last['upload_date'])}"
-        series_cards += (f'<a class="series-card" href="/{first["_file"]}"><span class="tag">Series</span>'
-                         f"<h3>{esc(base)}</h3><span class=\"s\">{len(ms)} message{'s' if len(ms) != 1 else ''} &middot; {dates}</span>"
-                         f"<span class=\"readmore\">Start reading {ico('arrow-right')}</span></a>")
-    series_html = f"""<section class="sec reveal"><div class="wrap">
-<div class="rh"><div><span class="tag">Browse by series</span><h2 class="h2">Teaching series</h2></div></div>
-<div class="series-grid">{series_cards}</div>
-</div></section>""" if series_cards else ""
-    preacher_html = """<section class="sec reveal"><div class="wrap"><div class="split2">
-<div class="preacher-photo"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement preaching" loading="lazy"></div>
-<div class="txt"><span class="tag">The preacher</span><h2 class="h2">Apostle Borngreat Clement</h2>
-<p>Apostle Borngreat Clement is the host of Pneuma Domain Ministry in Nsukka. His messages on Pneuma DomainTV &mdash; Sunday services, Healing &amp; Prophetic meetings, the Higher Realm Apostolic Network and the Gym-Tonguing conferences &mdash; are being transcribed here, newest first, preaching only.</p>
-<a class="pill big p-navy" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Watch on YouTube """ + ico("external") + """</a></div>
-</div></div></section>"""
-    return f"""
-<section class="hero" style="--hero-img:url('{esc(latest["thumbnail"]) if latest else ""}')"><svg class="rings" viewBox="0 0 820 820" aria-hidden="true"><g><circle cx="410" cy="410" r="130"/><circle cx="410" cy="410" r="220"/><circle cx="410" cy="410" r="310"/><circle cx="410" cy="410" r="400"/></g></svg>
-<div class="wrap"><div class="copy">
-<div class="chips"><span class="pill p-red chip-sm"><span class="dot"></span>Latest transcribed</span></div>
-<h1 class="h1">{esc(latest["display_title"]) if latest else "Messages of Apostle Borngreat Clement"}</h1>
-<p class="lead">{esc(latest["excerpt"]) if latest else "The preaching, transcribed in full, beginning with the very first message on the channel. Read it, search it, and keep the Word with you."}</p>
-{feat}
-<div class="btns"><a class="pill big p-navy" href="/{latest["_file"]}" >Read the message {ico("arrow-right")}</a><a class="pill big p-line" href="{esc(latest["youtube_url"]) if latest else "https://www.youtube.com/@pneumadomaintv"}" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("external")}</a></div>
-</div></div></section>
 
+    # ---- filter chips: years (and categories when there is more than one) ----
+    years = sorted({m["upload_date"][:4] for m in messages}, reverse=True)
+    chips = '<button class="chip active" data-f="" aria-pressed="true">All</button>'
+    chips += "".join(f'<button class="chip" data-f="y:{y}" aria-pressed="false">{y}</button>' for y in years)
+    if len(cats) > 1:
+        chips += "".join(f'<button class="chip" data-f="c:{esc(c)}" aria-pressed="false">{esc(c)}</button>' for c in cats)
+
+    # ---- hero ----
+    stack = ""
+    if latest:
+        trio = newest[:3]
+        cards = []
+        for i, m in enumerate(trio):
+            hi = yt_hires(m["video_id"], m["thumbnail"]) if i == 0 else f'src="{esc(m["thumbnail"])}"'
+            overlay = ""
+            if i == 0:
+                overlay = (f'<span class="shade"></span><span class="ovt"><span class="badge on-dark"><span class="dot"></span>Latest transcribed</span>'
+                           f'<span class="ovtitle">{esc(m["display_title"])}</span>'
+                           f'<span class="ovmeta">{fmt_date_short(m["upload_date"])} &middot; {fmt_dur_short(m["duration_sec"])}</span></span>'
+                           f'<span class="play"><svg viewBox="0 0 24 24"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z"/></svg></span>')
+            cards.append(f'<a class="sk sk-{i + 1}" href="/{m["_file"]}" tabindex="{0 if i == 0 else -1}" aria-label="{esc(m["display_title"])}">'
+                         f'<img {hi} alt="" decoding="async" {"fetchpriority=high" if i == 0 else ""}>{overlay}</a>')
+        stack = (f'<div class="stack" data-stack>{"".join(reversed(cards))}'
+                 f'<span class="fchip c1">{ico("list")}Notable points</span>'
+                 f'<span class="fchip c2">{ico("book")}Full transcription</span>'
+                 f'<span class="fchip c3">{ico("search")}Search everything</span></div>')
+    topic_bases = list(series.keys())[::-1][:5]
+    topics = "".join(f'<button type="button" class="topic" data-open-search data-q="{esc(b)}">{esc(b)}</button>' for b in topic_bases)
+
+    hero = f"""
+<section class="hero"><div class="hero-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<span class="eyebrow"><span class="dot"></span>{n} message{"s" if n != 1 else ""} transcribed</span>
+<h1 class="display">The Word, <em>transcribed</em> in full.</h1>
+<p class="lead">Every message of Apostle Borngreat Clement on Pneuma DomainTV &mdash; the preaching written out word for word, with the notable points drawn from each one. Read it, search it, keep it close.</p>
+<button class="hero-search" type="button" data-open-search>{ico("search")}<span>Search messages, notable points, scripture&hellip;</span><kbd>Ctrl K</kbd></button>
+<div class="topics"><span>Try</span>{topics}</div>
+<div class="btns"><a class="pill big p-ink" href="/{latest["_file"] if latest else ""}">Read the latest message {ico("arrow-right")}</a><a class="pill big p-glass" href="#messages">Browse all messages {ico("down")}</a></div>
+</div>
+{stack}
+</div></section>"""
+
+    # ---- ribbon ----
+    ribbon_items = "".join(f'<span>{ico("flame")}{esc(b)}</span>' for b in series.keys())
+    ribbon = f'<div class="ribbon" aria-hidden="true"><div class="ribbon-track">{ribbon_items}{ribbon_items}</div></div>'
+
+    # ---- latest rail ----
+    rail_cards = ""
+    for m in newest[:10]:
+        rail_cards += (f'<a class="rcard" href="/{m["_file"]}"><span class="rthumb"><img src="{esc(m["thumbnail"])}" alt="" loading="lazy" decoding="async">'
+                       f'<span class="dur tnum">{fmt_dur_short(m["duration_sec"])}</span>'
+                       f'<span class="play"><svg viewBox="0 0 24 24"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z"/></svg></span></span>'
+                       f'<span class="rbody"><span class="tags"><span class="badge">{esc(m["category"])}</span><span class="badge red tnum">Message {m["queue_no"]:03d}</span></span>'
+                       f'<h3>{esc(m["display_title"])}</h3>'
+                       f'<span class="date">{ico("calendar")}{fmt_date_short(m["upload_date"])}</span>'
+                       f'<span class="excerpt">{esc(m["excerpt"])}</span></span></a>')
+    rail = f"""
+<section class="sec" id="latest"><div class="wrap">
+<div class="rh"><div><span class="tag">Fresh from the archive</span><h2 class="h2">Recently <em>transcribed</em></h2></div>
+<div class="rail-ctl"><button class="rbtn" type="button" data-rail="-1" aria-label="Scroll left">{ico("arrow-left")}</button><button class="rbtn" type="button" data-rail="1" aria-label="Scroll right">{ico("arrow-right")}</button></div></div>
+</div>
+<div class="rail" id="rail" tabindex="0" aria-label="Recently transcribed messages">{rail_cards}</div>
+</section>"""
+
+    # ---- series bento ----
+    tiles = ""
+    for i, (base, ms) in enumerate(series.items()):
+        dates = fmt_date_short(ms[0]["upload_date"])
+        if ms[-1]["upload_date"] != ms[0]["upload_date"]:
+            dates += f" &ndash; {fmt_date_short(ms[-1]['upload_date'])}"
+        thumbs = "".join(f'<img class="t{j + 1}" src="{esc(m["thumbnail"])}" alt="" loading="lazy" decoding="async">' for j, m in enumerate(ms[:3]))
+        tiles += (f'<a class="tile tint{i % 3}{" wide" if len(ms) >= 4 else ""}" href="/series.html#{slugify(base)}">'
+                  f'<span class="tthumbs">{thumbs}</span>'
+                  f'<span class="tbody"><span class="tag">Series</span><h3>{esc(base)}</h3>'
+                  f'<span class="s">{len(ms)} message{"s" if len(ms) != 1 else ""} &middot; {dates}</span></span>'
+                  f'<span class="tgo">{ico("arrow-up-right")}</span></a>')
+    series_html = f"""
+<section class="sec reveal" id="series"><div class="wrap">
+<div class="rh"><div><span class="tag">Browse by series</span><h2 class="h2">Teaching <em>series</em></h2></div><a class="pill p-line" href="/series.html">All series {ico("arrow-right")}</a></div>
+<div class="bento">{tiles}</div>
+</div></section>""" if tiles else ""
+
+    # ---- archive ----
+    archive = f"""
 <section class="sec" id="messages"><div class="wrap">
-<div class="rh"><div><span class="tag">The archive</span><h2 class="h2">Latest messages</h2><p class="sec-lead">The preaching, transcribed in full &mdash; newest first. Search it, read it, and keep the Word with you.</p></div><span id="count" class="tnum" aria-live="polite"></span></div>
+<div class="rh"><div><span class="tag">The archive</span><h2 class="h2">All <em>messages</em></h2><p class="sec-lead">The preaching, transcribed in full &mdash; newest first. Filter it, sort it, or open the full-text search with <kbd>Ctrl K</kbd>.</p></div><span id="count" class="count tnum" aria-live="polite"></span></div>
 <div class="toolbar" role="search">
-<div class="search">{ico("search")}<label class="sr-only" for="q">Search messages</label><input type="search" id="q" placeholder="Search messages by title, topic or category" autocomplete="off"></div>
+<div class="search">{ico("search")}<label class="sr-only" for="q">Search messages</label><input type="search" id="q" placeholder="Filter by title, topic or category" autocomplete="off"></div>
 <div class="tool-row">
-<div class="chips" id="cats" role="group" aria-label="Filter by category">{chips}</div>
-<div class="sortbox"><label for="sort">Sort</label><select id="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="longest">Longest first</option></select></div>
+<div class="chips" id="cats" role="group" aria-label="Filter messages">{chips}</div>
+<div class="tool-right"><div class="sortbox"><label for="sort">Sort</label><select id="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="longest">Longest first</option></select></div>
+<div class="viewbox" role="group" aria-label="Layout"><button type="button" data-view="list" aria-label="List layout" aria-pressed="true">{ico("rows")}</button><button type="button" data-view="grid" aria-label="Grid layout" aria-pressed="false">{ico("grid")}</button></div></div>
 </div></div>
 <div class="bloglist" id="list"></div>
-<div class="empty" id="empty" hidden><h3>No messages match that search</h3><p>Try a different word, or choose another category.</p></div>
+<div class="empty" id="empty" hidden><h3>No messages match that search</h3><p>Try a different word, or choose another filter.</p></div>
 <nav class="pager" id="pager" aria-label="Pagination"></nav>
-</div></section>
+</div></section>"""
 
+    # ---- quotes ----
+    quote_html = ""
+    if quotes:
+        slides = "".join(
+            f'<figure class="qslide{" on" if i == 0 else ""}" data-i="{i}"><blockquote>{esc(q)}</blockquote>'
+            f'<figcaption><span>{esc(m["display_title"])}</span><a href="/{m["_file"]}">Read the message {ico("arrow-right")}</a></figcaption></figure>'
+            for i, (q, m) in enumerate(quotes))
+        dots = "".join(f'<button type="button" class="qdot{" on" if i == 0 else ""}" data-i="{i}" aria-label="Quote {i + 1}"></button>' for i in range(len(quotes)))
+        quote_html = f"""
+<section class="sec reveal"><div class="wrap"><div class="qband" id="qband">
+<span class="qmark" aria-hidden="true">&ldquo;</span><span class="tag">From the archive</span>
+<div class="qstage">{slides}</div>
+<div class="qdots" role="tablist" aria-label="Choose a quote">{dots}</div>
+</div></div></section>"""
+
+    preacher_html = f"""
+<section class="sec reveal"><div class="wrap"><div class="split2">
+<div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement preaching" width="480" height="520" loading="lazy"><span class="arch-chip">{ico("flame")}Pneuma Domain Ministry, Nsukka</span></div>
+<div class="txt"><span class="tag">The preacher</span><h2 class="h2">Apostle Borngreat <em>Clement</em></h2>
+<p>Apostle Borngreat Clement is the host of Pneuma Domain Ministry in Nsukka. His messages on Pneuma DomainTV &mdash; Sunday services, Healing &amp; Prophetic meetings, the Higher Realm Apostolic Network and the Gym-Tonguing conferences &mdash; are being transcribed here, newest first, preaching only.</p>
+<div class="btns"><a class="pill big p-ink" href="/preacher.html">About the preacher {ico("arrow-right")}</a><a class="pill big p-line" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("arrow-up-right")}</a></div></div>
+</div></div></section>"""
+
+    qa_cards = "".join(f'<div class="qa-card"><span class="n">{i + 1:02d}</span><h3>{esc(t)}</h3><p>{esc(d)}</p></div>' for i, (t, d) in enumerate(STEPS))
+    how = f"""
 <section class="sec reveal"><div class="wrap">
-<div class="rh"><div><span class="tag">Questions, answered</span><h2 class="h2">How it works</h2></div><a class="pill p-line" href="/about.html">Full rules {ico("arrow-right")}</a></div>
+<div class="rh"><div><span class="tag">Questions, answered</span><h2 class="h2">How it <em>works</em></h2></div><a class="pill p-line" href="/about.html">Full rules {ico("arrow-right")}</a></div>
 <div class="qa-grid">{qa_cards}</div>
-</div></section>
-{quote}
-{series_html}
-{preacher_html}
-{ministry_html}
-<section class="sec"><div class="wrap"><div class="cta reveal">
-<div><span class="tag" style="color:#a9cbec">Pneuma DomainTV</span><h2 class="h2">Watch every message on YouTube</h2><p>Each transcript sits beside its video. The full channel is always there when you want to watch.</p></div>
-<a class="pill big p-white" href="https://www.youtube.com/@pneumadomaintv" target="_blank" rel="noopener noreferrer">Open the channel {ico("external")}</a>
-</div></div></section>
+</div></section>"""
+
+    ministry = f"""
+<section class="sec reveal"><div class="wrap">
+<div class="rh"><div><span class="tag">Ministries</span><h2 class="h2">Pneuma Domain <em>Ministry</em></h2></div></div>
+<div class="series-grid">
+<a class="mcard" href="{MINISTRY}" target="_blank" rel="noopener noreferrer"><span class="tag">The church</span><h3>Pneuma Domain Ministry</h3><span class="s">Host church in Nsukka &mdash; home of the Gym-Tonguing conferences and the messages in this archive.</span><span class="readmore">Visit the ministry {ico("arrow-right")}</span></a>
+<a class="mcard" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer"><span class="tag">The channel</span><h3>Pneuma DomainTV</h3><span class="s">Watch every message on YouTube &mdash; Sunday services, Healing &amp; Prophetic meetings, HIRAN and more.</span><span class="readmore">Open YouTube {ico("arrow-up-right")}</span></a>
+<div class="mcard"><span class="tag">The conference</span><h3>Gym-Tonguing Conference 2026</h3><span class="s">7&ndash;10 December 2026, Salem City, Nsukka &mdash; the culmination of 40 days of Gym-Tonguing prayer.</span></div>
+</div></div></section>"""
+
+    cta = f"""
+<section class="sec"><div class="wrap"><div class="cta reveal"><i class="co1" aria-hidden="true"></i><i class="co2" aria-hidden="true"></i>
+<div><span class="tag">Pneuma DomainTV</span><h2 class="h2">Watch every message on <em>YouTube</em></h2><p>Each transcript sits beside its video. The full channel is always there when you want to watch.</p></div>
+<a class="pill big p-white" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Open the channel {ico("arrow-up-right")}</a>
+</div></div></section>"""
+
+    return f"""{hero}{ribbon}{rail}{series_html}{archive}{quote_html}{preacher_html}{how}{ministry}{cta}
 <script id="messages-data" type="application/json">{data_json}</script>"""
-
-
-def fmt_dur_short(sec):
-    h, rest = divmod(sec, 3600)
-    mm = rest // 60
-    return f"{h}h {mm:02d}m" if h else f"{mm} min"
-
-
-def fmt_date_short(iso):
-    from datetime import date
-    y, m, d = map(int, iso.split("-"))
-    return date(y, m, d).strftime("%d %B %Y").lstrip("0")
 
 
 def about_page(n):
     return f"""
 <section class="phero"><div class="wrap"><div class="copy">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Messages</a>{ico("chevron")}<span>How it works</span></nav>
-<h1 class="h1">How this archive <em>works</em></h1>
+<h1 class="display sm">How this archive <em>works</em></h1>
 <p class="lead">{n} message{'s' if n != 1 else ''} transcribed so far, each one faithful to the preaching.</p>
 </div></div></section>
 <section class="sec"><div class="wrap">
@@ -285,13 +416,12 @@ def about_page(n):
 
 def not_found_page():
     return f"""
-<section class="phero"><div class="wrap"><div class="copy"><span class="tag">404</span><h1 class="h1">That page could not be <em>found</em></h1><p class="lead">The message you are looking for may have moved, or has not been published yet.</p>
-<div class="btns"><a class="pill big p-navy" href="/">Back to all messages {ico("arrow-right")}</a></div></div></div></section>"""
+<section class="phero"><div class="wrap"><div class="copy"><span class="tag">404</span><h1 class="display sm">That page could not be <em>found</em></h1><p class="lead">The message you are looking for may have moved, or has not been published yet.</p>
+<div class="btns"><a class="pill big p-ink" href="/">Back to all messages {ico("arrow-right")}</a><button class="pill big p-line" type="button" data-open-search>{ico("search")} Search messages</button></div></div></div></section>"""
 
 
 def split_lead(point):
     """'**Title.** body' -> (title, body)."""
-    import re
     m = re.match(r"^\*\*(.+?)\*\*\s*(.*)$", point, re.S)
     return (m.group(1).strip(), m.group(2).strip()) if m else ("", point.replace("**", "").strip())
 
@@ -307,9 +437,10 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
                 + "".join(f'<li>{ico("book")}{esc(s)}</li>' for s in e["_scripture"]) + "</ul>")
     quotes = ""
     if e["_quotes"]:
-        quotes = ('<h3 class="sub-h">Key quotes</h3>'
-                  + "".join(f'<blockquote class="pull">&ldquo;{esc(q)}&rdquo;</blockquote>' for q in e["_quotes"]))
-    paras = "".join(f"<p>{esc(p)}</p>" for p in e["_paras"])
+        quotes = ('<h3 class="sub-h">Key quotes</h3><div class="pulls">'
+                  + "".join(f'<blockquote class="pull"><p>&ldquo;{esc(q)}&rdquo;</p><button type="button" class="copy-q" data-copy-text="&ldquo;{esc(q)}&rdquo; &mdash; Apostle Borngreat Clement, {esc(e["display_title"])}" aria-label="Copy this quote">{ico("copy")}Copy quote</button></blockquote>' for q in e["_quotes"])
+                  + "</div>")
+    paras = "".join(f'<p id="p{i + 1}">{esc(p)}<button type="button" class="panchor" data-anchor="p{i + 1}" aria-label="Copy link to paragraph {i + 1}">{ico("link")}</button></p>' for i, p in enumerate(e["_paras"]))
     prev_l = (f'<a href="/{prev_e["_file"]}"><small>{ico("arrow-left")}Previous message</small><b>{esc(prev_e["display_title"])}</b></a>' if prev_e else "")
     next_l = (f'<a class="next" href="/{next_e["_file"]}"><small>Next message{ico("arrow-right")}</small><b>{esc(next_e["display_title"])}</b></a>' if next_e else "")
     pn = f'<div class="pn">{prev_l}{next_l}</div>' if (prev_l or next_l) else ""
@@ -319,33 +450,37 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
            f'<li><a href="#transcript-block" data-toc="transcript-block">{ico("book")}Full Transcription</a></li>')
     return f"""
 <div class="progress" id="progress" aria-hidden="true"></div>
-<section class="dh"><div class="wrap">
+<section class="dh"><div class="hero-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i></div><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Messages</a>{ico("chevron")}<span>{esc(e['display_title'])}</span></nav>
 <div class="copy">
 <div class="tags"><span class="badge">{esc(e['category'])}</span><span class="badge red tnum">Message {e['queue_no']:03d}</span></div>
-<h1 class="h1">{esc(e['display_title'])}</h1>
+<h1 class="display sm dtitle">{esc(e['display_title'])}</h1>
 <div class="date">{ico("calendar")}{fmt_date(e['upload_date'])}</div>
-<div class="meta"><span>{ico("user")}{esc(e['speaker'])}</span><span class="tnum">{ico("clock")}{fmt_dur(e['duration_sec'])}</span><span class="tnum">{ico("book")}Preaching {e['preaching_start']} &ndash; {e['preaching_end']}</span></div>
+<div class="meta"><span>{ico("user")}{esc(e['speaker'])}</span><span class="tnum">{ico("clock")}{fmt_dur(e['duration_sec'])}</span><span>{ico("flame")}{esc(e['category'])}</span><span class="tnum">{ico("book")}{e['_read']} min read</span></div>
 </div></div></section>
 
 <div class="wrap"><div class="d-layout">
 <article class="d-main">
 <div class="player" id="video"><iframe src="https://www.youtube.com/embed/{e['video_id']}" title="{esc(e['display_title'])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-<div class="mobile-tools"><a href="{yt}" target="_blank" rel="noopener noreferrer">{ico("external")}Watch on YouTube</a><button type="button" data-size="down" aria-label="Smaller text">A&minus;</button><button type="button" data-size="up" aria-label="Larger text">A+</button></div>
+<div class="mobile-tools"><a href="{yt}" target="_blank" rel="noopener noreferrer">{ico("external")}YouTube</a><button type="button" data-copy-link>{ico("link")}Copy link</button></div>
 
 <section class="block reveal" id="points"><div class="block-head"><div><span class="tag">Section 01</span><h2>Notable Points</h2></div></div>
 <ol class="points">{pts}</ol>{refs}{quotes}</section>
 
-<section class="block reveal" id="transcript-block"><div class="block-head"><div><span class="tag">Section 02</span><h2>Full Transcription</h2></div></div>
+<section class="block" id="transcript-block"><div class="block-head"><div><span class="tag">Section 02</span><h2>Full Transcription</h2></div></div>
+<div class="reader-tools" id="rtools" role="toolbar" aria-label="Reading tools">
+<div class="find">{ico("search")}<input id="find" type="search" placeholder="Find in transcript" autocomplete="off" aria-label="Find in transcript"><span class="find-n tnum" id="find-n" aria-live="polite"></span><button type="button" id="find-prev" aria-label="Previous match">{ico("up")}</button><button type="button" id="find-next" aria-label="Next match">{ico("down")}</button></div>
+<div class="rt-right"><button type="button" data-size="down" aria-label="Smaller text" class="sm">A</button><button type="button" data-size="up" aria-label="Larger text" class="lg">A</button><button type="button" data-font aria-pressed="false" aria-label="Switch typeface" class="ff">Aa</button></div>
+</div>
 <div class="reader"><div class="transcript" id="transcript">{paras}</div>
 <div class="reader-end">{ico("info")}<span>Transcribed from the video's auto-captions, then proofread and corrected sentence by sentence. Preaching only: opening prayers, praises and worship were skipped. Words that could not be recovered are marked [unclear].</span></div></div></section>
 {pn}
 <a class="back" href="/">{ico("arrow-left")} Back to all messages</a>
 </article>
 <aside class="d-aside" aria-label="Message tools"><div class="aside-in">
-<div class="panel side"><h4>On this page</h4><ul class="toc">{toc}</ul></div>
-<div class="panel side"><h4>Details</h4><dl class="kv"><div><dt>Preacher</dt><dd>{esc(e['speaker'])}</dd></div><div><dt>Length</dt><dd class="tnum">{fmt_dur_short(e['duration_sec'])}</dd></div><div><dt>Preaching</dt><dd class="tnum">{e['preaching_start']} &ndash; {e['preaching_end']}</dd></div></dl></div>
-<div class="panel side"><h4>Reading size</h4><div class="size"><button class="sm" type="button" data-size="down" aria-label="Smaller text">A</button><button type="button" data-size="reset" aria-label="Reset text size">A</button><button class="lg" type="button" data-size="up" aria-label="Larger text">A</button></div></div>
-<a class="pill big p-blue" style="width:100%" href="{yt}" target="_blank" rel="noopener noreferrer">{ico("video")}Watch on YouTube</a>
+<div class="panel side"><h4>On this page</h4><ul class="toc">{toc}</ul><div class="meter" aria-hidden="true"><i id="meter"></i></div></div>
+<div class="panel side"><h4>Details</h4><dl class="kv"><div><dt>Preacher</dt><dd>{esc(e['speaker'])}</dd></div><div><dt>Length</dt><dd class="tnum">{fmt_dur_short(e['duration_sec'])}</dd></div><div><dt>Preaching</dt><dd class="tnum">{e['preaching_start']} &ndash; {e['preaching_end']}</dd></div><div><dt>Reading</dt><dd class="tnum">{e['_read']} min</dd></div></dl></div>
+<div class="side-actions"><button type="button" class="pill p-line" data-copy-link>{ico("link")}Copy link</button><button type="button" class="pill p-line" data-share>{ico("share")}Share</button></div>
+<a class="pill big p-ink" style="width:100%" href="{yt}" target="_blank" rel="noopener noreferrer">{ico("video")}Watch on YouTube</a>
 </div></aside>
 </div></div>"""
