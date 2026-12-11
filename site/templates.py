@@ -109,7 +109,7 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://i.ytimg.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v={assets_v}">
 <noscript><style>.reveal{{opacity:1!important;transform:none!important}}</style></noscript>
 </head>
@@ -409,7 +409,7 @@ def about_page(n):
 </div></div></section>
 <section class="sec"><div class="wrap">
 <div class="panel">{rules_list()}</div>
-<div style="max-width:860px;margin-top:18px">{note_box()}</div>
+<div style="max-width:620px;margin-top:13px">{note_box()}</div>
 <a class="back" href="/">{ico("arrow-left")} Back to all messages</a>
 </div></section>"""
 
@@ -470,7 +470,7 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
 <section class="block" id="transcript-block"><div class="block-head"><div><span class="tag">Section 02</span><h2>Full Transcription</h2></div></div>
 <div class="reader-tools" id="rtools" role="toolbar" aria-label="Reading tools">
 <div class="find">{ico("search")}<input id="find" type="search" placeholder="Find in transcript" autocomplete="off" aria-label="Find in transcript"><span class="find-n tnum" id="find-n" aria-live="polite"></span><button type="button" id="find-prev" aria-label="Previous match">{ico("up")}</button><button type="button" id="find-next" aria-label="Next match">{ico("down")}</button></div>
-<div class="rt-right"><button type="button" data-size="down" aria-label="Smaller text" class="sm">A</button><button type="button" data-size="up" aria-label="Larger text" class="lg">A</button><button type="button" data-font aria-pressed="false" aria-label="Switch typeface" class="ff">Aa</button></div>
+<div class="rt-right"><button type="button" data-size="down" aria-label="Smaller text" class="sm">A</button><button type="button" data-size="up" aria-label="Larger text" class="lg">A</button></div>
 </div>
 <div class="reader"><div class="transcript" id="transcript">{paras}</div>
 <div class="reader-end">{ico("info")}<span>Transcribed from the video's auto-captions, then proofread and corrected sentence by sentence. Preaching only: opening prayers, praises and worship were skipped. Words that could not be recovered are marked [unclear].</span></div></div></section>

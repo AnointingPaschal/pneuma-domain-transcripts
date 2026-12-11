@@ -34,9 +34,9 @@
   }
 
   /* ---------- text size + typeface ---------- */
-  const KEY = "pneuma-read-size", FONT = "pneuma-read-font", MIN = 16, MAX = 30;
-  let size = parseInt(store.get(KEY) || "20", 10);
-  if (!(size >= MIN && size <= MAX)) size = 20;
+  const KEY = "pneuma-read-size", FONT = "pneuma-read-font", MIN = 11, MAX = 24;
+  let size = parseInt(store.get(KEY) || "15", 10);
+  if (!(size >= MIN && size <= MAX)) size = 15;
   const apply = () => doc.style.setProperty("--read-size", size + "px");
   apply();
   document.querySelectorAll("[data-size]").forEach((b) => b.addEventListener("click", () => {
