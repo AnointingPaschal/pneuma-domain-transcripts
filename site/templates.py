@@ -93,6 +93,7 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <div class="foot-bar"><span>Only transcribed messages are published here.</span><span>Pneuma DomainTV Transcripts</span></div>
 </div></footer>
 {scripts}
+<script src="/assets/fx.js?v={assets_v}" defer></script>
 {BURGER_SCRIPT}
 </body>
 </html>"""
