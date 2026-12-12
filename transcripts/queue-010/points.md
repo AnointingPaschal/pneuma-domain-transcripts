@@ -29,5 +29,4 @@ Speaker: Apostle Borngreat Clement · Uploaded 15 November 2020 · Preaching 03:
 ## Key quotes (as captioned)
 
 - "Lord, I pray thee, open his eyes, that he may see"
-- "The chariots of God are twenty thousand"
 - "Greater is He that is in us than he that is in the world"
