@@ -42,6 +42,4 @@ Speaker: Apostle Borngreat Clement · Uploaded 15 November 2020 · Preaching 00:
 
 ## Key quotes (as captioned)
 
-- "Fear not"
 - "Angels are holy and undefiled by sin, and separated to the will of God in all they are and do"
-- "The angel of the LORD encampeth round about them"
