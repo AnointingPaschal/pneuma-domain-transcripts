@@ -57,6 +57,4 @@ Note: YouTube captions for this video returned HTTP 429 on repeated attempts (20
 - "Grace and peace be multiplied to you through the knowledge of God, and of our Lord Jesus Christ."
 - "The Word of God interprets English. The English cannot interpret God's Word."
 - "Ministry is intimacy, intimacy that is born out of experience or knowledge."
-- "All things were already in the DNA."
 - "The more I know You, the more I want to know You."
-- "The x and y of life can be gotten back in Christ."
