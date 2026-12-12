@@ -55,6 +55,9 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   gathered onto the SEPARATE page `/scriptures.html` — "Scriptures used by
   Apostle Borngreat Clement", grouped by book in Bible order, each verse
   shown once with every message he used it in and his explanation there.
+  Overlapping references are merged by the builder into one card covering
+  the union range, so no verse text repeats on the page (user instruction
+  2026-12-12: Genesis 1:1, 1:1-2, 1:1-3, 1:2 became one Genesis 1:1-4 card).
   They are NOT rendered inside the message pages (user correction
   2026-12-12); message pages keep only the plain reference list.
 - Each message page shows, in order: the embedded YouTube video first, then
