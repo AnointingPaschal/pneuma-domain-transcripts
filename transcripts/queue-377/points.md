@@ -1,0 +1,98 @@
+# Notable Points — Engaging the Rain and the Wind Through Prayer
+Speaker: Apostle Borngreat Clement · Uploaded 2 March 2025 · Preaching 00:00 – 01:34:07
+
+## Points
+- **Legally authorised spirits** — God saw the seas were good, but forefathers associated the waters with Mami Water and conjured spirits; the manifestations seen today did not come illegally, for fallen angels locked in Tartarus were given a door by man at the Fall.
+- **The Fall was soulish** — The serpent sold information through Eve's eye gate, as fraudsters engage the mind; the soul feeds on information, the spirit on God's word and the body on food, so the word must be eaten daily and meditated on until it can be quoted.
+- **The tree before the seed** — In Genesis the tree came before the seed and Adam before his seed, so the tree in Scripture is the believer, planted by the rivers of water and called a tree of righteousness; the seed of greatness and calling is inside the person, not in an uncle.
+- **Provision before the project** — Water was separated and kept on land and in the firmament before the grass, so rain reaches dry places and irrigation serves land near water; God provides before the project comes, and emptiness is not His design.
+- **Money can fail** — Money failed in Egypt and Nigerians recently bought money, yet the earth and the cattle on a thousand hills belong to the believer's Father; a believer must read the Bible before attacking prosperity.
+- **Vision and the written archive** — A person cannot be greater than his vision; Moses carried and wrote five books and Habakkuk wrote what he saw on his watchtower, for a prophet's volume is in his writing and dreams not written down are forgotten.
+- **Knowing Him, knowing yourself** — Paul's “That I may know Him” shows that discovering God is discovering yourself; God is happier when a person learns to know Him than when he reads only in order to preach.
+- **Engaging the rain and the wind** — The stated topic for the month of prayer, from Elijah's word that there would be no dew or rain except at his word; the capital “Lord” shows Jesus in the Old Testament, the One who formed man and shared flesh and blood.
+- **Dimensions and the enveloped ark** — Science works in the third dimension, faith in the fourth, love and grace in the fifth, then truth, wisdom, life and immortality; Noah's ark between waters from above and below pictures the believer enveloped by the Holy Ghost in Christ.
+- **Dominion given to man** — God handed control of the elements to man under the dominion mandate, not only to new creations, which is why Elijah could lock heaven and rainmakers can lock things around a person for thirty years.
+- **Christ in you** — Elijah was not born again, yet believers with the Holy Ghost still call on his God while God lives inside them; Christ in you and you in Christ makes a person the headquarters of divinity, the temple of the Holy Ghost, able to set the atmosphere as Paul did in the shipwreck.
+- **Application, not reading only** — Moses' serpent swallowed the magicians' snakes; teaching must wake baby Christians to apply the word, for light of study refused leaves a person finished.
+- **Know your boundary** — Elijah was raised for Ahab and Jezebel's palace and finished his assignment; John the Baptist left his prophetic boundary for palace counselling and lost his head, so a minister must stay in his jurisdiction and not chase social-media popularity.
+- **Marriage into systems** — Ahab married Jezebel, daughter of Ethbaal, custodian of Baal worship, and inherited the altar and wickedness; Jacob likewise came under a house system for fourteen years, so prayer must address systems older than the person and his calling.
+- **A prophet to face government** — Israel credited Baal with rain and fertility though God made the firmament; God raises a prophet to face the palace, and the church's failure to stand behind its own has cost the nation, as gratitude forgotten becomes pride and purpose is traded for social comparison.
+- **Fight from the mountain** — Baal answered in the valley but could not climb Elijah's mountain of prayer; believers have come to Mount Zion, in Christ, and must carry God's version above every other verdict, for faith delivers and does not withhold.
+- **The altar of prayer lifts and sustains** — Greatness is lifted and sustained by constant engagement of the altar of prayer, for men ought to pray always; fasting in the month of prayer is to be taken as each person is led, not performed for pretence.
+- **Prayer as hearing, seeing and knowing** — Jeremiah's “Call unto Me” shows prayer producing synergy for revelation and growth; stillness tunes the soul like a radio until a person hears, sees and writes, and the written word's case studies show he is not alone in his battle.
+- **Managing the atmosphere** — Worship must be in line with what is being prayed, for songs produce objects in the spirit; preconceived notions, as with Naaman, block answers, and no one determines how he should be ministered to, as Peter's hand on the lame man strengthened his ankles.
+- **Silence, imagination and voicing** — Silence is prayer and imagination is prayer, for God does above all we ask or imagine and thought is louder to Him than voice; yet angels hear voiced words, Jesus said “if you shall say” to the mountain, and a closed mouth is a closed destiny.
+- **The effect of the rain** — Rain assists the seed of vision to bear fruit, for water was provided on the second day before the third-day seed and God provides ahead of time; rain also sustains growth, for continuous rain, the word of God, services gifting, calling and destiny, and homes must be soaked in messages and worship from the womb onward.
+- **The effect of the wind** — The wind births inspiration and the prophetic realm, sponsors breath into dead situations, relationships, health systems and organs, and brings bone-to-bone connection and fresh links; God cures where medical science only treats and manages.
+- **Ear before eyes** — In the realm of God the ear is more important than the eyes, for what is seen must be interpreted, but when a person hears, he will see.
+- **Spiritual accumulation** — Elijah's altar statement in First Kings 18, sung as “my altar is calling You”, piles up spiritual accumulation that creates an atmosphere.
+- **Fatherhood through battles** — The grace of fatherhood in ministry is known by battles; it is responsibility, burden and a journey of pain, not an English, chemistry or physics journey.
+
+## Scripture references
+- Genesis 1:10 — quoted in substance
+- Jude 1:6 — named and quoted in substance
+- Genesis 3:6 — quoted in substance
+- Genesis 1:11 — named and quoted
+- Psalm 1:3 — named as Psalm 1 verse 1 and quoted in substance
+- Isaiah 61:3 — named as Isaiah 61 verse 4 and quoted in substance
+- Genesis 1:6-7 — quoted in substance
+- Genesis 47:15 — named as Genesis 47 and quoted in substance
+- Psalm 24:1 — quoted
+- Psalm 50:10 — quoted in substance
+- Philippians 4:13 — quoted
+- Habakkuk 2:1-2 — named as Habakkuk chapter 2 and quoted in substance
+- Philippians 3:10 — quoted in substance
+- 1 Kings 17:1 — named and quoted
+- Romans 10:9 — quoted in substance
+- Genesis 2:7 — quoted
+- Hebrews 2:14 — quoted in substance
+- Genesis 7:11 — quoted in substance
+- 2 Corinthians 5:17 — quoted in substance
+- Genesis 1:26 — named and quoted in substance
+- Colossians 1:27 — quoted in substance
+- Matthew 1:23 — quoted in substance
+- 1 Corinthians 6:19 — quoted in substance
+- Acts 27:22-25 — quoted in substance
+- Psalm 138:8 — quoted in substance
+- Exodus 7:10-12 — narrated in substance
+- 1 Kings 18:1 — named and quoted
+- Matthew 3:13-17 — narrated in substance
+- Matthew 14:3-11 — narrated in substance
+- 1 Kings 16:31 — quoted in substance
+- Genesis 35:18 — quoted in substance
+- 1 Kings 18:21 — quoted in substance
+- 1 Kings 18:28 — narrated in substance
+- Hebrews 12:22 — named as Hebrews chapter 12 and quoted in substance
+- Luke 18:1 — named and quoted
+- Jeremiah 33:3 — named and quoted
+- Psalm 46:10 — named as Psalm 46:1 and quoted
+- 2 Kings 5:10-14 — narrated in substance
+- Acts 3:7 — narrated in substance
+- Ephesians 3:20 — quoted in substance
+- Psalm 103:20 — named and quoted in substance
+- Mark 11:23 — quoted in substance
+- Job 22:28 — named and quoted
+- 1 Corinthians 6:20 — quoted in substance
+- 2 Timothy 2:15 — quoted in substance
+- Ezekiel 37:3 — named as Ezekiel 37 and quoted in substance
+- Ezekiel 37:10 — quoted in substance
+- 1 Kings 18:36 — named as First Kings chapter 18 and quoted in substance
+
+## Key quotes
+- "The food of the soul is information, and the food of the spirit is the word of God."
+- "Your seed of greatness is in yourself."
+- "Before the project comes, God has already made a provision."
+- "You cannot be greater than your vision."
+- "It is in discovering Him that you discover yourself."
+- "Anywhere you stand, you are the headquarters of divinity per time."
+- "Know your boundary; know your jurisdiction."
+- "In marriage, you become who you marry."
+- "You do not fight the enemy at the valley; they are experts at the valley."
+- "The lifting and the sustenance of greatness is in the constant engagement of the altar of prayer."
+- "Prayer is a place of hearing, seeing and knowing."
+- "Silence is prayer, and imagination is prayer."
+- "Your thought is louder to God than your voice."
+- "A closed mouth is a closed destiny."
+- "God always provides ahead of time."
+- "In the realm of God, your ear is more important than your eyes; when you hear, you will see."
+- "Battles bring you to fatherhood."

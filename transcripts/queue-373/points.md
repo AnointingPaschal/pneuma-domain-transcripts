@@ -1,0 +1,97 @@
+# Notable Points — The Jurisdiction and Boundary of Authority
+Speaker: Apostle Borngreat Clement · Uploaded 27 February 2025 · Preaching 22:08 – 01:36:02
+
+## Points
+- **Christ in you, at all times** — Being in His presence is an attitude to cultivate: God lives in the believer, so alone in a room he is enough, with an innumerable company of angels and their Creator inside him; millions can gather with nothing happening in the Spirit if each heart is far from God.
+- **Every authority has jurisdiction** — Jurisdiction means boundary: a pastor counselling must not ask what members have not told him, a children's church teacher must not probe a child's home, and a schoolteacher's authority to discipline stops before blood on a child's body.
+- **Serious every day, not only Sunday** — God is the same yesterday, today and forever, so the believer who is serious only on Sunday and lax on Thursday and Monday restricts himself from the supernatural; miracles can be done anywhere, anytime, even quietly at an airport.
+- **Authority handled by atmosphere** — Jesus healed the leper and told him to tell nobody, yet told some to show themselves to the priest; how the healing glory is given depends on the atmosphere, because authority operates within boundaries and order.
+- **Do not destroy another home** — A wife whose husband washes plates and cooks must not export that arrangement to another woman whose husband returns tired from hard work; permitting somebody else's jurisdiction can destroy your own home.
+- **Offices and special anointings** — There are apostolic, prophetic, evangelistic and pastoral offices; every believer can prophesy and heal the sick, yet God endues some with a special anointing, and bragging in a territory where you have no jurisdiction in the Spirit invites attack and even death.
+- **Uzzah and the ark** — David ordered the ark brought to Jerusalem in Levitical order; when it shook, a zealous man who was not a Levite steadied it and dropped dead, because ordinances covered the act before it happened and a pure heart does not override jurisdiction.
+- **Sincerely wrong** — A person can be sincere in correcting a pastor and sincerely wrong, because he is out of order; young ministers correcting fathers online will go down, not by anyone's prayer but because it is against the order of the Spirit.
+- **Mind your own family and yard** — Monitoring a brother's wife while enduring worse at home, or asking neighbours why they have not gone out for days, is anti-covenant boundary-breaking that gives sicknesses legal activity around a life.
+- **Counselling secrets stay sealed** — Nobody, not even the friend who brought someone for counselling, has a right to ask what was discussed; ministry is not a family affair, and keeping boundaries prevents unnecessary sickness and disease.
+- **Use of authority over knowledge of it** — How authority is used matters more than knowing you have it: a prophet who speaks carelessly about another woman in a man's life can be taken to court or destroyed at home, so wise prophets ask permission and let it be on camera.
+- **Judging other ministers breaks the hedge** — Leaving your own enormous daily task to discuss whether another man of God is of God is a satanic agenda to draw the mind outside its jurisdiction, for he that breaketh an hedge, a serpent shall bite him.
+- **Evil is not God's lesson** — Do not be quick to say God is teaching you through evil; either ignorance invited the predicament or the devil is exercising laws of jurisdiction you broke, while iniquity was found in Lucifer, whom Michael drove out, introducing chaos to a perfect earth.
+- **Find the entrance point** — Before commanding a disease to leave, prayerfully trace what permitted the attack: a landing site of anger, malice or unforgiveness is a legalised platform from which the devil withstands your authority.
+- **The Word settles a ministry** — Prayer grounds built on power alone folded and faded; a ministry of prophecy, healing and deliverance without the Word fades within five years, but the word of His grace builds a man up in spirituality, ministry, finances, understanding and tolerance, and kills childishness.
+- **Jude 1:6, the anchor text** — The angels kept not their first estate but left their own habitation, the boundary God set for them, and are reserved in everlasting chains under darkness unto the judgment of the great day, when Satan and hell itself are cast into the lake of fire.
+- **Love created hell and went to hell** — It is the love of God that made Him create hell and warn men of it, and the love of God that made Him go to hell in the form of Jesus so believers will not go there; telling a born-again believer he will go to hell for a mistake insults redemption, for He will never leave nor forsake him and loses none the Father gave Him.
+- **Law, sin and death nailed in sequence** — Jesus preached to the spirits in prison, nailed the handwriting of ordinances to the cross, and sin, whose strength is the law, lay down there, then death followed; motivational preaching that never teaches this sacrifice keeps people talking like children, while the blood of God gives eternal assurance where animal blood gave only annual assurance.
+- **Dedicated on the altar** — A child dedicated to God on the altar belongs to God as a shrine goat belongs to the shrine, and no witch can touch him; parents must teach the child the boundary of authority of the One he was handed over to, then relax.
+- **Demons were angels who left their estate** — Lucifer's luminous body made lower angels confuse him with God, so they joined him against Michael, left their jurisdiction, were stripped of their bodies and locked in a layer of hell as disembodied spirits awaiting judgment.
+- **Every phase has its storm** — Every school, business, marriage and ministry has a storm phase, and the devil detects coming glory by increased angelic activity; build the Word in beforehand so you have energy to stand in your own evil day instead of discussing other people.
+- **The devil has no permanent customer** — Like the woman feeding over forty birds and then catching one without mercy to give away, Satan feeds those who play with him and comes for blood when he needs it; his smile is fake and he means business.
+- **Do not speak anyhow in another territory** — Believer's authority has a jurisdiction: speaking to a nation or family you do not understand, outside your domain, can mean you will not return.
+- **Fatherhood and the rain in Douala** — As a grandson of Emmanuel Kure, to whom God gave Africa, he made a demand of the oil, held the rain until the altar call ended, and saw healing in it; Kure reconciled rebels in Congo where soldiers could not, and what you do not celebrate you cannot attract.
+- **Faith is not begging** — Faith is not asking somebody for money and wishing, nor preaching tithe danger every Sunday to make people pay; faith looks up to God and is quiet about how the money will come.
+- **My sheep hear my voice** — He bought no signboard and forces nobody to come, yet hearers in India, Australia, Canada and Malaysia follow his voice, because there is a jurisdiction of calling; understanding it brings rest from forcing respect and honour.
+- **The church cannot close** — Though people said the church would close and worked to close it, his wife and children would still come, and multitudes with them; God is a God of restoration who sends better and higher.
+- **Rebellion takes a man outside the boundary** — What takes people outside the boundary of their authority is rebellion, the same way Satan deceived the angels; born again is metanoia, repentance and confessing Jesus as Lord and Saviour, with behaviour changing gradually as the Word comes in, not first dropping a ring or earring.
+- **The Spirit does not do kalo-kalo** — In Eastern Nigeria, his jurisdiction of apostolic work, no evil can touch him; those who cut off for years and return doing eye-service after collecting an arrow find the Spirit does not know kalo-kalo, so weaknesses must be taken to God in sincerity, saying, "Lord, help me."
+- **Realms in ministry** — God gave another minister the revelation of love while he is a preacher of grace, and he will not drop his jurisdiction to preach condemnation in deliverance ministries; God did not flash him, he answered His call, and he will finish his slot and return to his own realm.
+- **Husband and wife is not your jurisdiction** — He does not put his mouth in Tony's marriage unless Tony comes into his jurisdiction as a son to a father; joining a sister to fight her husband, or beating a man seen beating his wife on the street, can cost a person marriage itself when the couple reconciles.
+- **The gift of faith** — Pastor David O.'s friend received the gifts of faith and the miraculous in secondary school and operated without much praying or fasting; the gift of faith declares a Coaster bus or a children's church before any provision or launching exists, and the Apostle uses the same gift, standing in Garoua in Cameroon to say the rain would not drop.
+- **Maneria, more dangerous than malaria** — The fear of what men will say is the sickness called maneria; minding your own business and owning your own mistake lets ideas and wisdom flow, in the dimension of stubborn faith.
+- **David and the Lord's anointed** — David refused to kill Saul when Saul was delivered into his hand, respecting the anointing above Saul's character, yet killed the young man who announced Saul's death hoping for appointment; honour for the anointing is the order this generation must relearn.
+- **Anointed men who break boundary die early** — A friend who refused impartation from a visiting man of God, asking what the white man had that he did not have, died soon after, and a youth pastor who pulled away from his spiritual father with the crowd died in a head-on collision; authority without boundary does not last.
+- **Overlap, then fall back** — As in football, any player can score and players overlap for one another, but each knows his signed role and must have speed to run back; standing on a father's authority can cover you, but in rebellion there is no covering and the arrows of that office will hit you.
+- **Family channels and legal ground** — Insulting the elder brother whose palm-wine money paid your fees, lying to parents about school fees, or calling fifteen uncles to fund campus waste lays a foundation the enemy uses, for Satan works on legal ground; but Jesus, the highest authority of the universe, obtained eternal redemption and freed believers from every negative covenant, so no one should try to pay a price He already paid.
+- **Hear the warning** — Like the mad woman in Kaduna flogging a dead goat that did not hear the horn or the engine, believers who do not hear God's messages suffer what the messages came to prevent.
+- **Make the grass green** — Ministers who abandon their calling to fight over members should do what God asked them to do well, for if you make the grass green the sheep will come; out of the believer's belly flow rivers that can be ice, cold, warm, boiling or steam, and boiled in prayer, study and faith the word flows as hot fire while the devil is kept on the run.
+- **Attitude follows you** — He does not wait for instrumentalists before raising a song or for money before starting a project, and the same haste follows him to food and ministry; sluggish character follows a person into the spirit.
+- **Know the history of demons** — God bound the rebellious angels in everlasting chains in the dark abyss, but forefathers appeased them with libation so they came out to receive shrine sacrifices; a believer who does not know the history of demons cannot bind them, and his own area is that of an apostolic inspirational teacher, not a systematic one.
+
+## Scripture references
+- Colossians 1:27 — "Christ in you" quoted in substance
+- Hebrews 12:22 — innumerable company of angels, quoted in substance
+- Hebrews 13:8 — the same yesterday, today and forever, quoted in substance
+- Matthew 8:2-4 — the healed leper told to tell no man, retold in substance
+- Ephesians 4:11 — the offices of calling, quoted in substance
+- Mark 16:17-18 — these signs shall follow them, quoted in substance
+- 2 Samuel 6:3-7 — Uzzah and the ark, retold in substance
+- Jude 1:6 — named and quoted, in King James and modern wording
+- Ecclesiastes 10:8 — breaketh an hedge, quoted in substance
+- Ezekiel 28:15 — iniquity found in Lucifer, quoted in substance (named by him as Ezekiel 38)
+- Psalm 119:89 — thy word is settled in heaven, quoted in substance
+- Acts 20:32 — named and quoted, the word of his grace
+- Hebrews 13:5 — I will never leave thee, nor forsake thee, quoted in substance
+- John 17:12 — of those the Father gave Him He loses none, quoted in substance
+- 1 Peter 3:19 — preaching to the spirits in prison, quoted in substance (named by him as second Peter)
+- Colossians 2:14-15 — named as Colossians chapter 2, handwriting of ordinances nailed to the cross
+- 1 Corinthians 15:56 — named as 1 Corinthians 15, the strength of sin is the law
+- 1 Corinthians 13:11 — when I was a child, quoted in substance
+- Hebrews 9:12 — eternal redemption by His own blood, quoted in substance
+- 2 Corinthians 11:14 — disguised as an angel of light, quoted in substance
+- Ephesians 6:13 — your own evil day, quoted in substance
+- John 10:27 — My sheep hear my voice, quoted in substance
+- Romans 10:9-10 — confessing Jesus as Lord and Saviour, quoted in substance
+- 1 Corinthians 12:9-10 — gifts of faith and working of miracles, named in substance
+- 2 Samuel 1:14-16 — the man who announced Saul's death, retold in substance
+- 1 Samuel 24:6-7 — David sparing the Lord's anointed, retold in substance
+- Luke 10:19 — He gave power and authority, quoted in substance
+- John 7:38 — out of his belly shall flow rivers, quoted in substance
+
+## Key quotes
+- "Being in His presence is an attitude to cultivate."
+- "Every authority has jurisdiction, and jurisdiction means boundary."
+- "You can do miracles anywhere, anytime."
+- "You can be sincere in trying to correct a pastor, but you can be sincerely wrong, because you are out of order."
+- "The use of authority is more important than the knowledge of having it."
+- "If you do not break the hedge, he cannot bite."
+- "It is the love of God that made Him create hell, and it is the love of God that made Him go to hell."
+- "Telling a believer who is born again that he will go to hell if he makes any mistake tomorrow — what an insult to redemption."
+- "Every man has an appointed realm."
+- "What you do not celebrate, you cannot attract."
+- "Faith means you look up to God and be quiet."
+- "There is a jurisdiction of your calling; when you understand this teaching, you relax."
+- "What takes people outside the boundary of your authority is rebellion."
+- "Born again is not behavioural change; it is metanoia, it is repentance."
+- "The Spirit doesn't do kalo-kalo."
+- "There is no man that can grow above saying, 'Lord, help me.'"
+- "God did not flash me; I did not miss His call. I answered His call."
+- "Maneria is more dangerous than malaria."
+- "If you make the grass green, the sheep will come for it."
+- "If you do not know the history of demons, you cannot bind them."

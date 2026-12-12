@@ -1,0 +1,112 @@
+# Notable Points — The Emblems of the Supernatural: The Supply of the Spirit
+Speaker: Apostle Borngreat Clement · Uploaded 24 February 2025 · Preaching 00:40:32 – 02:51:35
+
+## Points
+- **Worship is a posture of the heart** — The church entered trouble the day a choir began singing to entertain people, and the concept of worship was lost; a believer must enter the realm of worship freely, without pride, malice or enemies carried in the heart.
+- **What you give God is what He gives back** — Worship applies energy under God's agricultural principle: a seed put down dies and something comes up, as Eve could not come until Adam slept in a symbol of death, for every birthing requires the death of something.
+- **Sincerity over packaging** — The vigil was born from Paul and Silas praying at midnight, not from over-packaging; God responds to sincerity, and the tithing and money principle works the same way, by giving rather than by performance.
+- **Believer in Christ, not merely Christian** — Disciples were first called Christians by unbelievers; God never gave that nickname, because the believer is not trying to become like Christ but is already one with Him, and trying to become what he already is is dead works.
+- **God is Father, and approachable** — Adam hid among the trees and God asked, "Where are you?", not "What did you do?"; sin-consciousness makes people hide from a Father who can be approached, and Jesus identified the persecuted disciples as Himself when He asked Saul why he persecuted Him.
+- **As He is, so are we** — The gospel is simple: Christ lives in the believer, and as He is, so are we in this world; faith comes by hearing, so what a man keeps hearing shapes what he can believe.
+- **A free heart hears God** — Bitterness, unforgiveness and people's images stored in the heart stop a man hearing God and give affliction a landing site; the heart must be free.
+- **The emblems of the supernatural** — Galatians 3:5 names three emblems: the supply of the Spirit, the working of miracles, and the hearing of faith; this message takes the first, the supply of the Spirit.
+- **His person, not only His product** — A believer can receive the Holy Ghost, speak in tongues and partner with His fruit, gifts and power, yet not know His personality; the body is His temple, He will never leave nor forsake the believer, and He is to be pursued as a person, not only for His product.
+- **Competition and envy** — Two becoming one means competing with or insulting a spouse is competing with oneself; envy and competition among believers, cars and callings included, block the supply, and carnal believers are more dangerous than natural men.
+- **The supply of the Spirit** — Philippians 1:19 joins prayer with the supply of the Spirit of Jesus Christ: God's investment in a man is pushed out to his territory, his shop and his children, supplying the Spirit where he stands.
+- **God speaks, the Spirit enters, then a man hears** — Ezekiel was told to stand and God would speak, and the Spirit entered him when God spoke and set him on his feet so that he heard; in the New Testament the supply comes through words, for the words Jesus speaks are spirit and life, and what a man listens to transmits an atmosphere into him.
+- **Sound, vibration and atmosphere** — Faith comes by hearing, not merely reading, so a repeated song, reading aloud to oneself and the sounds a man vibrates create the atmosphere he lives in, down to what pursues him in dreams.
+- **The ark and spiritual accumulation** — The ark, even as an empty box in Obed-edom's house, prospered that house because God's influence had rubbed on it; how much more the believer who carries the Holy Ghost inside should leave a deposit and spiritual accumulation on every seat, house and place he occupies, so that a charm placed on his office seat meets fire.
+- **Bought with a price** — Paul said "you were bought", past tense, not that God will buy a man after a good life; the Buyer does not reject what He bought, as even a herbalist's goat is not stolen in the village, and eternal redemption was obtained once and for all by the blood of Jesus, which needs no support.
+- **Until the Spirit is poured from on high** — Isaiah 32 promises the wilderness becoming a fruitful field and the fruitful field a forest, producing fruit and seed unto multiplication; God wishes above all that His people prosper, and things not working signal something to address by authority because of who they carry.
+- **Carrying Christ inside** — The donkey that carried the Messiah externally stepped on garments and branches and shared His attention; the believer carries Christ inside and cannot see shame, while enemy-focused preaching makes believers lose sight of Christ, fear, isolate themselves and be destroyed.
+- **Know your shepherd's voice** — Every shepherd has a voice and the sheep know it, so fraudsters impersonating a pastor are recognised; a man must know his own pastor's voice and ways.
+- **First receive, then pour out** — The voice spoke and the Spirit entered Ezekiel before lifting him; believers must first receive through the word, messages and fathers before pouring out, as a tanker carries what it was loaded with.
+- **Territory and honour** — Though the earth is God's, men have captured territory spiritually, and even empty land has owners; territorial fathers must be honoured and licensed from rather than defiled.
+- **Partakers, not spectators** — Believers are partakers of the divine nature and mobile temples, so they participate and soak in worship instead of waiting passively, and ground, houses and lives can carry a deposit like a depot carries supply.
+- **Building up on most holy faith** — Praying always in the Holy Ghost builds a man up on his most holy faith, which is not constant; tongues, meditation and preaching create outpouring, deposit and supply, and the atmosphere must be monitored and maintained by praying always.
+- **Bless before you ask** — Jacob, who came seeking food, blessed Pharaoh at their first meeting, and the deposit moved Pharaoh to offer any portion of the land; likewise a man should pray "yes" into a person's mouth before making his request.
+- **Believe you have received** — Mark 11 teaches believing that the job is received before the test or interview; negative talk aborts the process, and church-level faith drops where there is not enough supply of the Spirit through prayer and meditation.
+- **Start small and keep depositing** — Nine years ago the ministry started in a batcher on contested land, and the accumulated oil settled the land matter; a man should start small, stay in his business and keep supplying the Spirit little by little until, like clouds full of rain, fullness empties itself in change.
+- **Feed, rest, and fight the good fight** — Feeding on the word brings a man into God's rest, ceasing from his own works as God did from His; the only fight left is the good fight of faith, not striving to accomplish what Jesus accomplished.
+- **Prophecy as a weapon** — Prophecies over children and over a man's life should be recorded and warred with, as names and words spoken early mark a destiny; greatness is chosen over comfort, and a man must improve himself.
+- **Result one: the wilderness becomes fruitful** — When the Spirit is supplied to a situation, the unfruitful business or family becomes fruitful; a man speaks to the mountain itself, not about the mountain or about who is behind it.
+- **Walk in love** — God causes believers to triumph, so thanksgiving replaces enemy-focused prayer; the fruit of the Spirit is love, hatred is not the Holy Ghost, and enemies are to be loved and even sponsored.
+- **Freedom, light and supernatural speed** — Supplying the Spirit brings freedom from bondage, light and illumination where darkness was, healing confessed while the flesh still feels pain, and supernatural speed and wonders through deposit and accumulation, as Isaac kept digging wells and Moses' lifted hand divided the sea.
+- **Supply the Spirit to your children** — As the Philippian church could supply Paul in prison through prayer, a parent supplies the Spirit to a son at school and monitors him in the spirit, as Elisha's spirit went with Gehazi; deposit is a matter of commitment from the heart, not of a group label, and no offence gap should be kept open for the arrow to enter.
+- **Grow up and keep good memories** — Parents should film and keep good memories of their children and never speak accusingly to grown children about past sacrifices; somebody laboured on every man before he laboured on others, so he should stop talking like a child and grow up.
+- **The name that matters** — Whatever a sickness is named, HIV, diabetes or hepatitis, the name that concerns the believer is the name of Jesus, at which every knee shall bow; the supply of the Spirit is a deposit and accumulation already on the man, his clothes and his body, needing no fresh prayer to activate it, and he prefers to teach the word so hearers produce the result themselves rather than depend on prayed-over water.
+- **Consciousness of the deposit** — Everything a man wears and his very body has contacted something; it is a consciousness and an awareness, and when he brings his consciousness there he becomes anointed and simply sees things working.
+
+## Scripture references
+- Genesis 2:21-22 — quoted or retold in substance
+- John 12:24 — quoted or retold in substance
+- Acts 16:25 — quoted or retold in substance
+- 2 Peter 1:4 — named and quoted in part
+- Acts 11:26 — named and quoted in substance
+- Hebrews 9:14 — quoted or retold in substance
+- Genesis 3:7-9 — quoted or retold in substance
+- Acts 9:4-5 — named and quoted
+- 1 John 4:17 — named and quoted in part
+- Romans 10:17 — quoted or retold in substance
+- Galatians 3:5 — named and quoted
+- 1 Corinthians 6:19 — quoted or retold in substance
+- Hebrews 13:5 — named and quoted in part
+- Genesis 2:24 — quoted or retold in substance
+- Philippians 1:19 — named and quoted
+- 1 Corinthians 3:1-3 — quoted or retold in substance
+- Nahum 1:9 — named and quoted in part
+- Acts 28:3-6 — quoted or retold in substance
+- Ezekiel 2:1-3 — named and quoted
+- John 6:63 — named and quoted
+- 1 Samuel 5:1-2 — quoted or retold in substance
+- 2 Samuel 6:10-11 — quoted or retold in substance
+- Colossians 2:10 — quoted or retold in substance
+- 2 Corinthians 5:17 — quoted or retold in substance
+- 1 Corinthians 6:20 — named and quoted in part
+- Hebrews 9:12 — quoted or retold in substance
+- Isaiah 32:15 — named and quoted
+- 3 John 1:2 — quoted or retold in substance
+- Matthew 21:7-9 — quoted or retold in substance
+- John 10:4-5 — quoted or retold in substance
+- Ezekiel 37:1 — named and quoted in part
+- Psalm 24:1 — quoted or retold in substance
+- Jude 1:20 — named and quoted
+- Luke 18:1 — quoted or retold in substance
+- Genesis 47:7-10 — quoted or retold in substance
+- Mark 11:23-24 — named and quoted in substance
+- Ecclesiastes 11:3 — named and quoted
+- Hebrews 4:3 — named and quoted in substance
+- Hebrews 4:9-10 — named and quoted
+- 1 Timothy 6:12 — named and quoted in part
+- Genesis 22:2 — quoted or retold in substance
+- Matthew 11:12 — named and quoted in part
+- Matthew 27:22 — quoted or retold in substance
+- 2 Corinthians 2:14 — named and quoted in part
+- Galatians 5:22 — named and quoted in part
+- Matthew 5:44 — named and quoted in substance
+- Genesis 1:2-3 — quoted or retold in substance
+- 1 Peter 2:24 — named and quoted in part
+- Romans 4:17 — named and quoted in part
+- Joel 3:10 — named and quoted
+- Genesis 26:18-22 — quoted or retold in substance
+- Exodus 14:21 — quoted or retold in substance
+- 2 Kings 5:25-26 — named and quoted in substance
+- 1 Corinthians 13:11 — named and quoted in part
+- Philippians 2:10 — named and quoted in part
+
+## Key quotes
+- "The day there is a choir that sings to entertain you, the concept of worship, which is the posture of the heart, is lost."
+- "For every life that must be birthed, there must be a death of something."
+- "You can partner with His fruit and not partner with His person."
+- "The church knows the power of the Holy Ghost, but very few believers know His personality."
+- "We love to pursue His product rather than His person."
+- "If that charm can touch you, it means you were empty; it was an empty seat that was there."
+- "When you were born again, Paul said you did not buy yourself; he said you were bought."
+- "You cannot carry what you criticise."
+- "Your most holy faith is not always at a constant rate."
+- "He did not say 'about the mountain'; He said, 'say to this mountain'."
+- "The fruit of the Holy Spirit is love."
+- "The Spirit does not know cult; the Spirit knows commitment from the heart."
+- "No man was born on earth by himself; somebody, somewhere, somehow paid the price."
+- "The name that concerns me is the name of Jesus; at the name of Jesus every knee shall bow."
+- "I prefer to teach you the word so that you too can produce the result."

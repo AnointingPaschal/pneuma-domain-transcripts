@@ -1,0 +1,23 @@
+# Notes — Condemnation, Conviction and Correction (Queue 375)
+- Video SObVRLqT4oA, uploaded 3 March 2025, duration 01:59:22, title "SUNDAY 1ST SERVICE WITH PASTOR BORNGREAT CLEMENT", category Sunday Service.
+- Speaker: Pastor Rhema Clement, not Apostle Borngreat Clement despite the video title. Evidence: the teacher is a woman throughout and the congregation repeatedly answers her "Yes ma'am" (for example 52:48, 56:31, 01:07:02, 01:35:19); the worship leader honours "the grace upon our father" as a different person before she begins (49:15); she speaks of discussing with her husband (01:23:47), of her own pregnancies and cravings (01:35:29), and of disciplining her child Zoe (01:33:50) — Zoe is Apostle Borngreat Clement's son, and Pastor Rhema Clement is his wife and the resident pastor. Her name is not spoken in the captions, so the identification rests on that evidence and is flagged for confirmation.
+- Teaching start: 52:39, after worship and seating, opening "We have been looking at the soul. How many of you have been following this teaching?" — a continuing series on the soul, the previous session having covered condemnation.
+- Teaching end: main teaching closes at 01:45:42 with the sources of condemnation named for next time ("We have sin nature, ignorance and pride. These are sources of condemnation."); a brief closing charge at 01:58:22–01:59:16 after the declarations is included as resumed teaching, and the recording ends mid-celebration at 01:59:22.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality poor over singing and fair-to-poor over speech, with Nigerian English and Pidgin frequently misheard; 0 [unclear] markers remain in the body. Body word count 7,687 in 52 paragraphs.
+
+## Skipped segments (not transcribed)
+- 00:03–02:05 — Opening prayer and declaration over the service (Ephesians 1:18 and Psalm 107:20 in substance inside the prayer only).
+- 02:13–49:10 — Praise and worship singing with worship-leading exhortations and led praise/prayer ("Joyous celebration", "Thou art worthy, O Lord" with Revelation 4:11 as a song lyric, "From my spirit to my soul", "You reign on high", "You are the Lord", "talk to your father", led declaration of readiness to receive the word), including a brief worship exhortation at 35:54–36:19 treated as led declaration, not teaching.
+- 49:15–49:24 — Honouring "the grace upon our father" and applause.
+- 49:29–52:00 — Worship song ("Can you hear the sound of heaven... Holy, holy, holy are you Lord").
+- 52:02–52:37 — Seating, greetings and neighbour talk before the teaching.
+- 01:45:43–01:57:00 — Led thanksgiving and led declarations (no more condemnation, boldness, sonship, accepted in the beloved, carrying the Holy Ghost); scripture phrases inside them only are not entered as taught scriptures.
+- 01:57:01–01:58:21 — Praise, a healing check and knee-pain ministration, joy declarations and benediction over the week.
+- 01:59:16–01:59:22 — Closing celebration, cut off at the end of the recording.
+- Audience interjections, applause and congregation responses removed throughout; repeated call-and-response declarations inside the teaching are kept only as the preacher's own words, condensed where repeated. The words "yes sir" and "yes ma'am" remaining in the body are the preacher's illustrations (a "yes sir" wife; Jesus answering Mary and Joseph), not audience responses.
+
+## Gaps and uncertainties
+- The teaching is continuous in sense from 52:39 to 01:45:42, with the closing charge at 01:58:22–01:59:16; joins at 01:00 (years of condemnation preaching) and 01:30 (humility into God correcting through people) are continuous in topic.
+- The speaker's name is never spoken; "Pastor Rhema Clement" is an identification from the evidence above, flagged for confirmation.
+- Reference discrepancies and identifications: in the Luke 9 retelling the captions name the disciple who wanted fire called down as "Peter", kept as spoken, though Luke 9:54 names James and John; Isaiah 53 was named by chapter only and narrowed to verse 11 for the satisfaction wording; Hebrews 2 was named by chapter and narrowed to verse 11; Acts 9 was named by chapter and narrowed to verse 4; unnamed identifications (Luke 8:18, Acts 20:32, Psalm 22:6, Deuteronomy 1:6, 1 Corinthians 9:27, Matthew 14:3-4, Luke 2:51, Ephesians 2:6) are flagged in corrections.md. A possible allusion to Hebrews 2:10 at about 59:14 ("bring many unto him") was not entered as a used scripture.
+- Names and details rendered as spoken or by sense (Spirit Domain, Sister Maka, Miss Annie, Pastor Chris, Zoe, the unnamed prophet whose wife craved a Mercedes-Benz/Bentley, figures such as ten million dollars and twenty thousand naira) are unverified and flagged in corrections.md.
