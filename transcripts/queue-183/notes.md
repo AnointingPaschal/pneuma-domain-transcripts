@@ -1,0 +1,25 @@
+# Notes — Angelic Realm (Queue 183)
+
+- Video: Xi-69-2dmqY, uploaded 2024-07-28, duration 01:15:59 (4559s). Title on YouTube: "ANGELIC REALM  |  SUNDAY FIRST  SERVICE LIVE   |  Pastor Borngreat Clement". A Sunday first service continuing the previous Sunday and Monday teaching on the angelic realm; the recording ends while the teaching is still in progress, with no closing, altar call or announcements.
+- Speaker identification: Apostle Borngreat Clement. Evidence: the video title credits Pastor Borngreat Clement; at 04:19 he distinguishes himself from Pastor Dennis present and presides; he speaks in the first person of his calling ("I am not called into such a ministry", "I am released as a commander of territories. I am a prophet", "This is an apostolic centre… This is my calling"); he continues his own last-Sunday and Monday teaching on the same subject (22:44); members call him in emergencies and he rebukes workers as resident pastor; later he speaks of handing over to another pastor, entering "the fullness of fatherhood", his wife, and addresses Pastor Da in the congregation. No guest-speaker evidence anywhere; his name is not spoken aloud in the captions.
+- Teaching start: 04:34 — he seats the congregation: "Have your seat. I want to talk to us this morning in line with attitude," then teaches on warming the heart, creating an atmosphere by utterance, the devil's tactics, Acts 20 and the fruit of the Spirit within. At 20:46 he says "in the past ten minutes, all I am sharing is not my sermon of today," and the titled angelic-realm exposition begins at 22:44 ("Last Sunday I discussed the angelic realm…"), formally at 23:59 ("So we talk about the angelic realm. Angels are emissaries"). The 04:34–22:43 block is substantive teaching, not greetings or announcements, so it is included.
+- Teaching end: none in the recording. The last teaching line, about 01:15:53, is "Your mind can be where God can come in, and the atmosphere will become godly," and the captions and video end at 01:15:56 with the argument on heart-state and angelic assistance unresolved. The preaching range therefore ends 01:15:56.
+- Source: YouTube timed auto-captions (work-b19/chunks-183/), corrected sentence by sentence. Caption quality: poor throughout, Nigerian English and Pidgin misheard badly, with names, places and illustration details often garbled. 42 [unclear] remain in the teaching text; uncertain decodes are flagged in corrections.md. This is a weak-caption message and should be re-checked against audio before quoting fine detail.
+
+## Skipped segments (not transcribed)
+
+- 00:00–04:33 — opening worship and led prayer, urging the congregation to lift their voices and stir themselves, closing prayer and brief banter; Genesis 1 and angels hearkening to speech are mentioned in passing inside the prayer (01:51–02:05) and are not teaching scriptures.
+- 10:39–11:19 — prophetic declaration and led confession over families ("light has come into your family"); the Matthew 4:16 explanation before it is kept.
+- 13:57–13:59 short decree; 18:21–18:33 led standing confession of "none of these things move me"; 23:02–23:14 amen-leading; 27:48–27:58 led repetition.
+- 19:26–20:29 — prophetic declaration (house, marriage, land and property this week); 1 John 4:4 in substance occurs only inside it and is excluded.
+- 21:23–22:43 — extended prophetic declarations, exemption and lifting pronouncements over the congregation.
+- About 37:14–37:18, 42:37–42:55 and 43:32–43:49 — prophetic declarations over the congregation and individuals; sung lines about 42:57–43:17; audience interaction about 48:10–48:14 and 54:00–54:14.
+- 01:01:14–01:01:27 — music and a brief general declaration; two further brief general declarations inside the teaching flow (about 01:08:23 and 01:13:28) were also removed.
+- Audience responses (yes sir, amen, applause, laughter, shouts) removed throughout. No individual prophecies, healing ministration, testimonies or led prayer occur after the teaching begins.
+
+## Gaps and uncertainties
+
+- 42 [unclear] remain, concentrated in proper names and illustration details (river and territory names about 32:09–34:53, the first-daughter cultural term, the "ancient well" singer, herbal product and smoked substance names, the policeman story's place names); the doctrinal thread is clear but fine wording there is not recoverable from captions alone.
+- The recording cuts off mid-teaching, so the message as published is incomplete at the end; nothing after 01:15:56 exists in the source.
+- Unnamed scripture identifications inferred from wording (Luke 21:15, Romans 16:20, Isaiah 40:31, 1 Corinthians 6:19, Luke 10:18, Hebrews 1:14, Colossians 1:27, 1 Corinthians 14:33) are flagged in corrections.md; Romans 10:8 was named where verse 9 was quoted.
+- Isaiah 63:9 ("the angel of his presence") is only the topic of another preacher's message he recounts listening to (about 01:10:06), not a text he expounds, so it is excluded from the scripture list; a possible Revelation 8:1 "silence in heaven" allusion (about 01:02:57) is likewise not listed.

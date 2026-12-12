@@ -1,0 +1,144 @@
+# Notable Points — Angelic Realm Part 5
+
+Speaker: Apostle Borngreat Clement · Uploaded 28 July 2024 · Preaching 17:52 – 03:11:54
+
+## Points
+
+- **You cannot do the supernatural without the angels** — messages on the supernatural are not taken seriously because believers have stayed in the natural; healing here came without a healing service, as in Acts, and every believer should get people healed on the street.
+- **Angels excel in strength and do His commandments** — Psalm 103:20 gives two angelic functions, and the mechanism is hearkening to the voice of His word; when you voice His word, it bubbles angels into action.
+- **One angel, 185,000 soldiers** — angels excel in strength, and believers have come to an innumerable company of them, so fear comes from not exploiting the realm we are already in.
+- **Charged and programmed for heirs of salvation** — angels were attached long before the believer was born, but both parties must be on, like Xender on two phones; tune in or they stay around you while you still die in ignorance.
+- **Angelic preservation in a dangerous season** — kidnapping, ritualists, licence checkpoints and a fuel gauge all show angels preserving; Satan has no respect for money, only for the knowledge of the anointing, and knowledge prevents problems.
+- **David burst into angelic frequency** — in worship David entered the company of angels and heard them discussing God and man; it happens by seeing and hearing, seeing without hearing, or audio-visual, as God determines and the heart allows.
+- **Born into the supernatural** — you are not going to become supernatural; born again means born spirit, above the first Adam who was a living soul, a new creation entirely.
+- **Obedience is the boundary angels respect** — you cannot disobey a man and be blessed by what he carries; angels come from an organised realm and respect authority, so submission makes angelic help work.
+- **Testimony activates angels** — the testimony is for the glory of God, not the pastor; withholding testimony, as in the aircraft story, draws an angelic rebuke a year later.
+- **Three heavens** — the first heaven is flesh and the outer court, the second is the soul and holy place where Satan blindfolds minds, and the third is the spirit, the throne, where the believer is already seated with Christ.
+- **Give no place to the devil** — there was no vacancy for the dragon in heaven, so he seeks a place in the mind and projects false faces; blindness, not the accused person, is the problem.
+- **Angelic classes and ranks** — seraphim never come to earth, Lucifer is the anointed cherub, and there are angels of waters and of fire; not every fire burns, for God's fire preserves those in Him.
+- **Angels hear wisdom through the church** — Ephesians 3:10: angels gather to hear the manifold wisdom of God through believers, so a believer cannot talk anyhow, for angels and demons both pick up words.
+- **Anointing upon versus anointing within** — what is on you differs from what is in you; Elijah neglected the inner anointing and fled at Jezebel's threat, while the anointing within teaches, defends and preserves.
+- **Eternal life now** — rapture will give the celestial body, but meanwhile confession of zoe fills every cell; Paul shook off the viper, and the Spirit who raised Christ quickens mortal bodies now.
+- **The opposite of God is not Satan** — a creator's opposite is a creator; believers are gods and children of the Most High, and a person becomes who he focuses on, so behold the glory and manifest it.
+- **Be careful for nothing** — eleven-step be-careful teaching contradicts the gospel; go into the cosmos, Satan's fake system, as the reality, and demons react in fear.
+- **Meditation absorbs the event** — the same power that is in the event is in the story; Revelation is about believers in the midst of the throne, not mainly rapture and Antichrist.
+- **Angels drawn by worship, equipped by practice** — talking about God at home draws angels to land and listen, and practised principles equip them until they act without spoken instruction, as with Elisha's angel reporting Gehazi.
+- **1 Corinthians 11 is angelic authority** — the discussion is about covering and authority because of the angels, not about a tie; disobedience incapacitates angels and perforates the shield, and respect for a husband outranks respect for the pastor.
+- **Do not partake of another's judgment** — touch not my anointed is by mouth, thought and action; Cain was marked in mercy and Hezekiah gained fifteen years, so leave offending anointed men to God.
+- **Stop becoming who you already are** — already come to Mount Zion and seated with Christ, the believer lets light shine through a renewed mind; holiness is men seeing God's glory now, and grace was given while we were yet sinners.
+- **Heaven will surprise protesters** — the labourers parable shows late converts paid the same by the owner's choice; angels discuss God's plan for a life, and a believer can overhear that discussion.
+- **You occupy God's mind** — Psalm 8:4: mindful means God's mind is full of you, and Jeremiah's thoughts are plural phases released one at a time; know what God wants per time and do not abort His process.
+- **Dominion over every work of God** — Psalm 8:6-8 and Genesis 1:26 put sheep, beasts, fowl, fish and the devil under man's feet.
+- **Angelic ranks: assigned, office, territorial** — angels are assigned to individuals and children, attached to gifting and calling within jurisdiction, and territorial, so honour fathers who laboured in a territory and do not talk ministers down.
+- **Cut the source before the symptom** — Jesus rebuked the wind before the storm; kill what is out to kill you, and do not resurrect battles that are not necessary.
+- **Enjoying angels by affirmation** — angels cannot work with what you only know; voice it, for knowing Scripture is food in the freezer and speaking it is warming and eating it, and negative confession traffics demons instead.
+- **You always have what you say** — Mark 11:23 and Job 3:25: speech propels action until it becomes reality, so talk children around the table, abundance, head-not-tail and divine health before the evidence.
+- **No devil has access without your vocabulary** — out of the abundance of the heart the mouth speaks, and a man is snared by his words; recounting sorrow empowers demons, while joy and fresh oil are the believer's talk.
+- **Affirmation programmes and sends angels** — over children at school, cars, salary and business; you do not need money to do anything, you need revelation, as Philippians 4:19 supplied his marriage list.
+- **Creative prophets and the brazen wall** — there are creative prophets and interceding prophets; do not provoke a prophet to anger, for quietness is not weakness, and Jeremiah's brazen wall stands against principalities.
+- **The mouth as oracle** — Daniel 10:12: I am come for thy words; angels come because of what Daniel spoke, God's word blended with his mouth, and altars with sacrifice become angelic traffic.
+- **Mix tongues with words** — tongues alone all through is not enough; at intervals speak words, for it is the seed of the word the tongue carries that produces result, and angels hearken to the voiced word.
+
+## Scripture references
+
+- Psalm 103:20 — used in the teaching (see Scriptures page for wording and explanation)
+- 2 Kings 19:35 — used in the teaching (see Scriptures page for wording and explanation)
+- Hebrews 12:22 — used in the teaching (see Scriptures page for wording and explanation)
+- Psalm 91:11 — used in the teaching (see Scriptures page for wording and explanation)
+- Hebrews 1:14 — used in the teaching (see Scriptures page for wording and explanation)
+- Psalm 8:1-3 — used in the teaching (see Scriptures page for wording and explanation)
+- Genesis 2:7 — used in the teaching (see Scriptures page for wording and explanation)
+- 2 Corinthians 5:17 — used in the teaching (see Scriptures page for wording and explanation)
+- John 3:6 — used in the teaching (see Scriptures page for wording and explanation)
+- Psalm 19:1 — used in the teaching (see Scriptures page for wording and explanation)
+- Genesis 1:1-2 — used in the teaching (see Scriptures page for wording and explanation)
+- Revelation 12:7-8 — used in the teaching (see Scriptures page for wording and explanation)
+- Ephesians 4:27 — used in the teaching (see Scriptures page for wording and explanation)
+- 1 Peter 5:8 — used in the teaching (see Scriptures page for wording and explanation)
+- Isaiah 14:13 — used in the teaching (see Scriptures page for wording and explanation)
+- Ezekiel 28:14 — used in the teaching (see Scriptures page for wording and explanation)
+- Revelation 16:5 — used in the teaching (see Scriptures page for wording and explanation)
+- Daniel 3:25 — used in the teaching (see Scriptures page for wording and explanation)
+- Hebrews 12:29 — used in the teaching (see Scriptures page for wording and explanation)
+- Ephesians 3:10 — used in the teaching (see Scriptures page for wording and explanation)
+- Luke 10:19 — used in the teaching (see Scriptures page for wording and explanation)
+- 1 Kings 19:3 — used in the teaching (see Scriptures page for wording and explanation)
+- 1 John 2:27 — used in the teaching (see Scriptures page for wording and explanation)
+- Zechariah 4:6 — used in the teaching (see Scriptures page for wording and explanation)
+- 2 Corinthians 4:4 — used in the teaching (see Scriptures page for wording and explanation)
+- Ephesians 2:6 — used in the teaching (see Scriptures page for wording and explanation)
+- 1 Corinthians 15:53 — used in the teaching (see Scriptures page for wording and explanation)
+- Acts 28:3-6 — used in the teaching (see Scriptures page for wording and explanation)
+- Romans 8:11 — used in the teaching (see Scriptures page for wording and explanation)
+- Psalm 82:6 — used in the teaching (see Scriptures page for wording and explanation)
+- 2 Corinthians 3:18 — used in the teaching (see Scriptures page for wording and explanation)
+- Philippians 4:6 — used in the teaching (see Scriptures page for wording and explanation)
+- Mark 16:15 — used in the teaching (see Scriptures page for wording and explanation)
+- Genesis 3:6 — used in the teaching (see Scriptures page for wording and explanation)
+- 1 John 4:1-3 — used in the teaching (see Scriptures page for wording and explanation)
+- Matthew 6:10 — used in the teaching (see Scriptures page for wording and explanation)
+- 2 Kings 5:26 — used in the teaching (see Scriptures page for wording and explanation)
+- 1 Corinthians 11:10 — used in the teaching (see Scriptures page for wording and explanation)
+- 1 Corinthians 11:3 — used in the teaching (see Scriptures page for wording and explanation)
+- Matthew 8:8-10 — used in the teaching (see Scriptures page for wording and explanation)
+- Genesis 4:15 — used in the teaching (see Scriptures page for wording and explanation)
+- 2 Kings 20:5-6 — used in the teaching (see Scriptures page for wording and explanation)
+- Psalm 105:15 — used in the teaching (see Scriptures page for wording and explanation)
+- Matthew 5:16 — used in the teaching (see Scriptures page for wording and explanation)
+- Hebrews 12:14 — used in the teaching (see Scriptures page for wording and explanation)
+- Romans 5:8 — used in the teaching (see Scriptures page for wording and explanation)
+- Matthew 20:1-16 — used in the teaching (see Scriptures page for wording and explanation)
+- Jeremiah 29:11 — used in the teaching (see Scriptures page for wording and explanation)
+- Genesis 1:26 — used in the teaching (see Scriptures page for wording and explanation)
+- Psalm 8:4 — used in the teaching (see Scriptures page for wording and explanation)
+- Psalm 8:6-8 — used in the teaching (see Scriptures page for wording and explanation)
+- Mark 4:39 — used in the teaching (see Scriptures page for wording and explanation)
+- Isaiah 53:5 — used in the teaching (see Scriptures page for wording and explanation)
+- Daniel 10:5-6 — used in the teaching (see Scriptures page for wording and explanation)
+- Ephesians 3:20 — used in the teaching (see Scriptures page for wording and explanation)
+- 1 Peter 1:23 — used in the teaching (see Scriptures page for wording and explanation)
+- 1 John 4:4 — used in the teaching (see Scriptures page for wording and explanation)
+- Mark 11:23 — used in the teaching (see Scriptures page for wording and explanation)
+- Job 3:25 — used in the teaching (see Scriptures page for wording and explanation)
+- Deuteronomy 28:13 — used in the teaching (see Scriptures page for wording and explanation)
+- Psalm 127:3 — used in the teaching (see Scriptures page for wording and explanation)
+- Romans 4:17 — used in the teaching (see Scriptures page for wording and explanation)
+- Matthew 12:34 — used in the teaching (see Scriptures page for wording and explanation)
+- Proverbs 6:2 — used in the teaching (see Scriptures page for wording and explanation)
+- Psalm 92:10 — used in the teaching (see Scriptures page for wording and explanation)
+- Nehemiah 8:10 — used in the teaching (see Scriptures page for wording and explanation)
+- Philippians 4:19 — used in the teaching (see Scriptures page for wording and explanation)
+- Philippians 2:5 — used in the teaching (see Scriptures page for wording and explanation)
+- Psalm 27:1 — used in the teaching (see Scriptures page for wording and explanation)
+- Jeremiah 1:18-19 — used in the teaching (see Scriptures page for wording and explanation)
+- Daniel 10:12 — used in the teaching (see Scriptures page for wording and explanation)
+- Genesis 28:12 — used in the teaching (see Scriptures page for wording and explanation)
+- 1 Peter 2:24 — used in the teaching (see Scriptures page for wording and explanation)
+- 2 Corinthians 8:9 — used in the teaching (see Scriptures page for wording and explanation)
+
+## Key quotes
+
+- "You cannot do the supernatural without the angels."
+- "When you voice His word, it bubbles angels into action."
+- "Satan has no respect for your money; he only has respect for the knowledge of the anointing."
+- "You are not going to become supernatural; you were born into the supernatural."
+- "You cannot disobey a man and be blessed by what he carries."
+- "If you function in ignorance, they can be around you and you still die."
+- "The testimony is for the glory of God; it is not for the glory of the pastor."
+- "The first heaven is your flesh; the second heaven is your soul; the third heaven is your spirit."
+- "It is not every fire that burns, but there is a fire that preserves."
+- "What is on you is different from what is in you."
+- "The opposite of God is not Satan; the opposite of God is God, and that is you."
+- "There is a way you bind Satan until you start resembling him."
+- "You become who you focus on."
+- "Angels are incapacitated any time you begin to fight the authority over you."
+- "Stop becoming who you already are."
+- "You occupy God's mind, not Satan's mind."
+- "Angels cannot work with what you only know; when you voice what you know, they hearken to the voice of His word."
+- "You always have what you say, either negative or positive."
+- "No devil has access and power over you unless you speak their language and their vocabulary."
+- "You do not need money to do anything. You need revelation like this."
+- "Your talking per time is your creativity."
+- "Angels love an environment where God's word is being promoted."
+- "We talk not because we want to boast. We talk because of angels."
+- "Anywhere there is an altar and sacrifice is on that altar, angels frequent it. It becomes their traffic."

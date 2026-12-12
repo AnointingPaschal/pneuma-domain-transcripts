@@ -1,0 +1,126 @@
+# Notable Points — Angels: How to Engage Them
+
+Speaker: Apostle Borngreat Clement · Uploaded 29 July 2024 · Preaching 22:05 – 02:49:37
+
+## Points
+
+- **Hypocrisy resists angelic action** — the greatest deception in the body is hypocrisy and pretense; when something hits your spirit and an angel stirs you to clap, pretending about it resists your miracle, because it is not all about you.
+- **Faith is a kingdom lifestyle** — faith is not merely a means of getting things; it is how a citizen of the kingdom lives amid persecution, with the eye on the miraculous rather than the problem.
+- **A teaching calling** — his calling is to teach, not to burn candles or perform; God's word has a pregnancy phase before it manifests, and the carrier must not unpregnant herself by impatience.
+- **Engaging angels: affirmation first** — entering the formal topic at about 33:08, he names affirmation as the first point in engaging angels on our behalf; there is a secret behind provision and the supernatural, and invisible beings stand behind testimonies (Ephesians 6:10).
+- **We know darkness better than light** — believers know so much about the kingdom of darkness, more than the kingdom of light; the Catholic and Anglican similarity illustration (altar, communion offering, priesthood) presses the need to know the system of light.
+- **Process crowns a man** — God uses your process and preparation period to crown you; ministry is not just anointing, and character will disgrace a man who borrows from members and never pays.
+- **No debt, so angels can execute** — he does not ask members for money and buys nothing on credit, so he can speak to poverty within the boundary of the word: we shall lend and not borrow (Deuteronomy 28:12); declarations outside Scripture angels cannot execute (Exodus 22:18).
+- **Angels hearken to the voice of His word** — you cannot command angels directly, but affirmation of what is written propels them (Psalm 103:20); angels have more traffic around men who know Scripture (Psalm 91:11, the Inspector General and police illustration).
+- **Persons without bodies** — Ephesians 6:12 in the Living Bible: we fight not flesh and blood but persons without bodies, evil rulers of the unseen world; a witch leaves the body by soulish travel and casts spells through sun, moon and elements (Psalm 121:6).
+- **Do not subscribe to tokens** — bride-price tokens, pig and flash-drive illustrations: subscribing to traditional requirements connects ancestral spirits; do not misuse "give to Caesar" to justify it, but war a good warfare (Matthew 22:21; 1 Timothy 1:18).
+- **Saving grace and enabling grace** — grace has tenets: saving grace for all in Christ, and enabling grace given to particular men in particular areas; honour such men rather than criticising grace, or be saved and still poor (Ephesians 2:8).
+- **Territorial princes and Michael** — Gabriel was withstood by the Prince of Persia and Michael came as backup, because fighting is his jurisdiction; princes over nations and towns determine how people reason (Daniel 10:12-13, 20); Michael does more in a power ministry than Gabriel.
+- **Make angels stay** — some angels can be made to stay in your room by affirmation and by light and revelation, as insects gather to a bright bulb; Daniel's altar, consecration and corporate vigil with Shadrach, Meshach and Abednego networked angelic forces (Daniel 6:10; 2:18-19).
+- **Guard your talk and information** — words call beings: Daniel's words called angels, and words of complaint and fear call demons; social-media oversharing now does the work hypnotism once did, so guard information (Daniel 10:12; Psalm 103:20).
+- **Angels work under authority** — angels are ministering spirits for heirs of salvation, but their jurisdiction works under authority and submission; without a pastor or authority over your life they cannot work with you (Hebrews 1:14; Psalm 91:11).
+- **Head covering is angelic authority** — 1 Corinthians 11 is about angelic authority, not hair; the covering is a sign of authority so the head is not exposed to danger, and women submit for the sake of the angels (1 Corinthians 11:3, 10).
+- **Unauthorized authority fails** — inviting other churches' members, the Redeemed Church succession by obedience, and wife submission illustrate that angels honour constituted authority; the devil is a bad mechanic who services your nozzle and touches another place so you return.
+- **Daniel was worded** — Daniel could describe the angel in detail, linen, gold, beryl, lightning face, voice like a multitude, because he was worded; the unworded scream and pass out, the worded stay conscious and document encounters (Daniel 10:5-6, 10-11).
+- **Angels give strategy first** — the captain of the host gave Joshua strategy at Jericho; God sends angels first to give strategy, and lack of knowledge keeps men in unnecessary bondage (Joshua 5:13-15; Zechariah 4:6).
+- **I am come for thy words** — the core of affirmation: the angel came for Daniel's words, not merely his prayer, because he set his heart to understand; programme angels ahead over roads, months and years, and personalise the word as David, Paul and Peter did (Daniel 10:12; Psalm 23:1-2; Philippians 4:19; Acts 3:6).
+- **Affirm before trouble appears** — say things are working for me, no man shall stand in my way, no enchantment and no divination, before sorcery appears; eternal life is known by knowledge and the Spirit revitalises the mortal body (Romans 8:28; Joshua 1:5; Numbers 23:23; 1 John 5:13; Romans 8:11).
+- **Lucifer fell, man was planted** — Michael and his angels pursued Lucifer to the Tigris and Euphrates region; instead of creating replacement angels God made man in His image and planted him there, so Satan is after your image and authority, not your money (Revelation 12:7-9; Genesis 1:26-27; Matthew 4:8-9).
+- **Sponsor the truth** — money was paid to lie that Jesus did not resurrect; spend money to sponsor truth and light rather than darkness and ceremony, and read the Bible in detail (Matthew 28:12-15).
+- **Mix tongues with words** — as NEPA light makes people iron and rush to the freezer, when the anointing stirs switch to spoken words: all things are mine, angels, I release you concerning this matter; tongues of angels, praying in the spirit and praying with the spirit are distinct (1 Corinthians 3:21-22; 13:1).
+- **Calm, not emotion** — be still and know: calm releases utterance and direction, faith is not cry or emotion; obedience and authority, and writing three specific things and assigning angels to them, close the first point (Psalm 46:10).
+- **Point two: altars and sacrifice** — Gabriel came to Daniel at the evening oblation because Daniel had a constant altar, a timing, and had sacrificed time and utterance; altars and sacrifice invoke angels (Daniel 9:21; Luke 18:1).
+- **Corporate altar and private altar** — join the corporate altar as a student joins a matriculation, and keep a private altar; giving is sacrifice, illustrated by the Camry given away and the Christ Embassy SUV story.
+- **Abraham's altar, Jacob's inheritance** — Abraham built an altar at Bethel and called on the Lord; Jacob, not even Isaac, lighted on that stone and entered what his grandfather sowed; the stone is a portal and a picture of Christ the Rock (Genesis 12:6-8; 28:11).
+- **Honour fathers of faith** — do not criticise men of God you have not walked above, lest their angels sit on you; pictures of generals in his office are encounters, and manifestation may take ten to fifteen years, so do not rush to a poster.
+- **Bethel to El-Bethel** — the ladder started from earth to heaven, so angels ascended first; the veil was torn from the top; now no ladder is needed, for Christ is in you and you are seated in heavenly places, come to Mount Zion (Genesis 28:12-13; Matthew 27:51; Colossians 1:27; Ephesians 2:6; Hebrews 12:22).
+- **Send angels on errands** — as the angel sent Hagar back to her mistress, send angels to settle quarrels and do any task; programme them by affirmation, walk in their consciousness, declare and do not beg (Genesis 16:7-9).
+- **The recap** — what did we say tonight? Affirmation, and altars, and sacrifice; we will continue on Thursday; go with the ministry of angels, speak to them, send them on errands, and expect your answers.
+
+## Scripture references
+
+- Ephesians 6:10 — be strong in the Lord (named and read, NLT)
+- Ephesians 6:12 — persons without bodies, evil rulers of the unseen world (named and read repeatedly, Living Bible)
+- Deuteronomy 28:12 — lend and not borrow (quoted in substance)
+- Exodus 22:18 — suffer not a witch to live (quoted in substance)
+- Psalm 103:20 — angels hearkening unto the voice of His word (quoted, repeated)
+- Psalm 91:11 — He gave His angels charge over thee (quoted, repeated)
+- Matthew 22:21 — give to Caesar what is Caesar's (alluded)
+- 1 Timothy 1:18 — war a good warfare (alluded)
+- Ephesians 2:8 — saved by grace (quoted in substance)
+- Psalm 121:6 — the sun shall not smite thee by day, nor the moon by night (quoted, repeated)
+- Daniel 10:12 — thy words were heard, and I am come for thy words (named and quoted, repeated)
+- Daniel 10:13 — the prince of Persia withstood me; Michael came to help (retold)
+- Daniel 10:20 — the prince of Greece (quoted in substance)
+- Daniel 6:10 — Daniel facing Jerusalem in prayer (quoted in substance)
+- Daniel 2:18-19 — Daniel and his companions sought mercies; the secret revealed (named)
+- Daniel 4:17 — a decree of the watchers (quoted in substance, conflated with Daniel 2)
+- Genesis 3:19 — out of the dust you came, to dust you return (quoted in substance)
+- Ezekiel 37:7 — the dry bones coming together (alluded, chapter named)
+- Isaiah 28:10 — a little here, a little there (alluded)
+- Hebrews 12:22 — the innumerable company of angels (quoted)
+- Hebrews 1:14 — ministering spirits sent forth for heirs of salvation (named and quoted)
+- 1 Corinthians 11:3 — headship: Christ, man, husband (quoted in substance)
+- 1 Corinthians 11:10 — power on her head because of the angels (quoted in substance)
+- Daniel 10:5 — the man clothed in linen, loins girded with fine gold (named and quoted)
+- Daniel 10:6 — body like beryl, face as lightning, voice like a multitude (named and quoted)
+- Joshua 5:13-15 — the captain of the host at Jericho (alluded)
+- Zechariah 4:6 — not by power nor by might (alluded)
+- Ephesians 4:26 — let not the sun go down upon your wrath (alluded)
+- Daniel 10:10 — a hand touched Daniel, set him on knees and palms (named and quoted)
+- Daniel 10:11 — O Daniel, a man greatly beloved, stand upright (named and quoted)
+- Ephesians 3:20 — exceedingly abundantly (alluded)
+- Psalm 23:1-2 — the Lord is my shepherd; I shall not want (quoted)
+- Philippians 4:19 — my God shall supply all your need (alluded)
+- Acts 3:6 — silver and gold have I none (alluded)
+- Romans 8:28 — all things work together (alluded)
+- Joshua 1:5 — no man shall stand before thee all the days of thy life (alluded)
+- Numbers 23:23 — no enchantment, no divination (alluded)
+- 1 John 5:13 — that ye may know that ye have eternal life (quoted in substance)
+- Romans 8:11 — the Spirit of Him that raised up Christ from the dead (alluded)
+- Revelation 12:7-9 — Michael and his angels fought Lucifer (alluded)
+- Genesis 1:26-27 — man in God's image and likeness (alluded)
+- Matthew 4:8-9 — worship me, and I will give you popularity (alluded)
+- Matthew 28:12-15 — money paid to lie that Jesus did not resurrect (alluded)
+- 1 Corinthians 3:21-22 — all things are yours (alluded)
+- 1 Corinthians 13:1 — tongues of angels (alluded)
+- Psalm 46:10 — be still, and know (quoted in part)
+- Daniel 9:21 — Gabriel, being caused to fly swiftly, touched me (named and read)
+- Luke 18:1 — men ought always to pray (alluded)
+- Genesis 12:6-8 — Abraham built an altar and called upon the name of the Lord (named and read)
+- Genesis 28:11 — Jacob lighted upon a certain place, stones for his pillows (named and read)
+- Genesis 32:25 — the angel shifted Jacob's leg; he limped (alluded)
+- Genesis 35:7 — El-Bethel, God of the house (alluded)
+- Genesis 28:12 — a ladder set up on the earth, angels ascending and descending (named and read)
+- Matthew 27:51 — the veil torn from the top (alluded)
+- Genesis 28:13 — the Lord stood above the ladder (quoted in substance)
+- Colossians 1:27 — Christ in you (alluded)
+- Ephesians 2:6 — seated with Christ in heavenly places (alluded)
+- Genesis 16:7-9 — the angel told Hagar to return to her mistress (alluded)
+
+## Key quotes
+
+- "The greatest deception in the body is hypocrisy and pretense."
+- "God always uses your process, your preparation period, to crown you into whatever He has prepared for you."
+- "Character will disgrace you."
+- "You cannot command angels directly, but affirmation of what is written propels them."
+- "Angels have more traffic around men who know Scripture."
+- "Knowing Scripture without engaging angels still leaves a person suffering."
+- "The devil is like a bad mechanic: he will service your nozzle, but he will touch another place so that after two weeks you will still return."
+- "Principalities and powers are systems, not demons, and they are dealt with only on corporate grace and unity."
+- "All of them together cannot stand one angel."
+- "Words of complaint and fear call demons, as Daniel's words called angels."
+- "Angels are around you, not inside you."
+- "Without an authority over your life, angels cannot work with you."
+- "Lack of knowledge keeps men in unnecessary bondage."
+- "The angel came for Daniel's words, not merely for his prayer."
+- "Affirm before trouble appears; waiting until it appears is too late."
+- "Satan is after your image and authority, not your money."
+- "Mix your tongues with words, so that angels get direction."
+- "Faith is not cry or emotion."
+- "Altars and sacrifice invoke angels."
+- "There are things your grandparents have sown in the kingdom that descendants inherit."
+- "You are not qualified to criticise any man of God you have not walked above."
+- "The ladder started from earth to heaven, which is why the angels were ascending first."
+- "Now no ladder is needed, because the gap has been bridged by redemption."
+- "Go with the ministry of angels. Speak to them, send them on errands, and expect your answers."

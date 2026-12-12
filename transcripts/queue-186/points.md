@@ -1,0 +1,124 @@
+# Notable Points — How to Engage Angels
+
+Speaker: Apostle Borngreat Clement · Uploaded 31 July 2024 · Preaching 00:31 – 02:07:20
+
+## Points
+
+- **Miracles are not magic** — angelic teaching is brought up season by season to remind believers that the miracles they see are not magic; faking happens where the real angelic advantage in the kingdom is unknown.
+- **First way to engage angels: affirmation** — believers cannot command angels, but they can propel them by affirming what is written, because angels hearken to the voice of His word (Psalm 103:20); affirmation equips them like giving them weapons and bullets.
+- **Stay inside the boundary of the Word** — everything declared must be within the boundary of God's word; angels cannot execute declarations outside it, whether lending and not borrowing (Deuteronomy 28:12) or dealing with detected witchcraft (Exodus 22:18).
+- **Character and freedom from debt** — a minister who has not broken money's rules can speak to poverty and angels will execute it; an indebted person cannot pray another out of debt.
+- **Angels work by a constitution** — God has given His angels charge over the believer (Psalm 91:11), but not studying that constitution, the Word, limits their operation; gifted but unstudied ministers get taken over by familiar spirits while angels step aside.
+- **The fight is against bodiless personalities** — Ephesians 6:12 in the Living Bible: not flesh and blood, but persons without bodies, evil rulers of the unseen world and huge numbers of wicked spirits; all of them together cannot stand one angel.
+- **Soulish travel and the elements** — witches leave the body and cast spells through sun, moon, rain and air; Psalm 121:6 is protection against that operation, and territorial princes supervise the elements.
+- **Marry by light** — traditional wedding tokens and incantations can affiliate a marriage to ancestral surveillance; "give to Caesar" (Matthew 22:21) does not justify subscribing to them.
+- **Language of the new realm** — say "it is well", not "it shall be well", or the miracle goes back into gestation; practical Christianity, not impractical Bible study, is what deals with the devil.
+- **Daniel 10: princes and backup** — Gabriel was withstood by the Prince of Persia and Michael was sent as fighting backup; princes over towns shape reasoning and culture, and angels are God's intervention unit.
+- **Making angels stay** — affirmation and light attract and hold angels, as a bright bulb draws insects; a Word-less atmosphere draws demons instead.
+- **Principalities are fought corporately** — Daniel gathered his companions (Daniel 2:18–19) and the answer came through hierarchy; you cannot bind principalities and powers alone, because they are systems, not demons.
+- **Angels appear in human format** — normally not with wings; discernment is needed, from lifts given to strangers to the woman on assignment, and night pressings are bodiless beings whose weight can be felt on a body of dust.
+- **Revelation connects into an army** — separate teachings join over time like Ezekiel's dry bones, a little here and a little there, until they form a complete body.
+- **Words call beings** — Daniel's words called angels (Daniel 10:12); words of complaint and fear call demons, familiar spirits and negative dreams. Familiar spirits work through talking, so cut off communication and keep information private; social media gives witches information once sought by hypnosis.
+- **Believers are meant to walk with angels** — Hebrews 1:14: angels are spirit messengers sent to serve heirs of salvation from the new birth, yet a believer can still suffer because their jurisdiction is extended by authority and submission.
+- **Some "angels" are demonic** — temporary solutions in prayer houses can import a worse spirit; the devil is a bad mechanic who services one place and touches another.
+- **1 Corinthians 11 is angelic authority** — Paul's subject is headship and authority because of the angels, not fighting over hair covering; the hair itself is the covering and sign of authority.
+- **Unauthorised authority blocks angels** — ministers who poach members or dishonour fathers function outside authorised authority, so angels cannot work for them; covenant followership governs growth.
+- **Being worded sustains encounters** — Daniel remained conscious before the angel of Daniel 10:5–6 because word energy sustains a person to perceive and document that realm.
+- **Angels bring strategy** — Gabriel walked with Moses, Michael's war angels with Joshua; the captain of the host gave Joshua the strategy for Jericho. Lack of knowledge puts men in unnecessary bondage.
+- **Ministry is not head-shaking** — it is not by power nor by might; Adeboye's obedience to authority in the Redeemed succession is why angels are mighty in his meetings.
+- **Honour at home commands angels** — a wife's respect for her husband commands prayer and angels; honouring a prophet above one's husband blocks results, and pastor and wife forgive before sundown.
+- **War with prophecy** — retrieve prophecy, write it out and engage it in prayer; prophecy does not manifest itself. Understanding and consecration make angels come for your words.
+- **Programme angels by affirmation** — personalise scripture as David, Paul and Peter did, speak ahead of time against stranding and sorcery, and assign angels over places, months and years; be specific, write three things and assign an angel to each.
+- **Angels hearken to His word, not complaints** — they will be around you because God said so, but they cannot work for you if you give them no words.
+- **Sponsor truth** — money was paid to spread the lie that Jesus did not resurrect; believers must spend to sponsor truth and the gospel.
+- **Mix tongues with words** — angels get direction from both; calm, unemotional faith releases utterance, for faith is not cry and faith is not emotion.
+- **Second way: altars and sacrifice** — Daniel's constant altar of prayer drew Gabriel (Daniel 9:21); every believer is an intercessor, not a recruited prayer-warrior caste, and angels traffic where there is an altar with sacrifice on it.
+- **Abraham's altar, Jacob's stone** — the altar east of Bethel (Genesis 12:8) became Jacob's pillow stone and portal (Genesis 28:11); altar inheritance can skip a generation, and Jacob entered Abraham's labour.
+- **Sacrifice answers some battles** — there are battles prayer cannot solve; giving, service and offering are sacrifices, and retrieving a gift given to God can reverse its protection.
+- **Bethel and El-Bethel** — many know the house of God more than the God of the house; the God of the house is the Christ in you, and shift seasons break pride.
+- **Honour fathers of faith** — do not criticise men of God you have not walked above; their labour counts, and desire to enter their inheritance.
+- **No ladder again** — Jacob's ladder ran earth to heaven with angels ascending first; now the ladder is kicked out, believers are seated with Christ in heavenly places and have come to Mount Zion, and the gap has been matched by redemption.
+- **Send angels and walk in their consciousness** — as an angel settled Hagar's quarrel, angels can be sent to settle quarrels and programmed by confession in any area; do not leave home empty without confessing.
+
+## Scripture references
+
+- Ephesians 6:10 — be strong in the Lord, the base text requested in the Living Bible (named).
+- Ephesians 6:12 — not flesh and blood, but bodiless personalities and wicked spirits (quoted in substance, Living Bible).
+- Deuteronomy 28:12 — lend and not borrow (quoted in substance).
+- Exodus 22:18 — suffer not a witch to live (quoted in substance).
+- Psalm 103:20 — angels hearken to the voice of His word (quoted in substance).
+- Psalm 91:11 — He gave His angels charge over you (quoted in substance).
+- Matthew 22:21 — give to Caesar what is Caesar's (quoted in substance).
+- 1 Timothy 1:18 — war a good warfare by prophecy (quoted in substance).
+- Psalm 121:6 — the sun shall not smite thee by day, nor the moon by night (quoted).
+- Daniel 10:12-13 — thy words were heard; the Prince of Persia withstood, Michael helped (quoted in substance).
+- Daniel 6:10 — Daniel facing Jerusalem in prayer (quoted in substance).
+- Daniel 2:18-19 — Daniel and his companions seeking God corporately (named and retold).
+- Daniel 4:17 — the decree of the watchers (quoted in substance).
+- Genesis 3:19 — dust you came from, dust you return to (quoted in substance).
+- Genesis 2:7 — man formed from dust (named).
+- Ezekiel 37:7-10 — dry bones coming together into an army (quoted in substance).
+- Isaiah 28:10 — a little here, a little there (quoted in substance).
+- Hebrews 12:22 — innumerable company of angels; Mount Zion (quoted in substance).
+- Hebrews 1:14 — ministering spirits sent for heirs of salvation (named and quoted).
+- 1 Corinthians 11:3 — headship and authority (quoted in substance).
+- 1 Corinthians 11:10 — power on her head because of the angels (quoted in substance).
+- Daniel 10:5-6 — the man clothed in linen, voice like a multitude (named and quoted).
+- Joshua 5:13-15 — captain of the host at Jericho (quoted in substance).
+- Zechariah 4:6 — not by power nor by might (quoted in substance).
+- Hosea 4:6 — lack of knowledge and bondage (quoted in substance).
+- Ephesians 4:26 — do not let the sun go down without forgiving (quoted in substance).
+- Daniel 10:10-11 — a hand touched Daniel; greatly beloved (quoted).
+- Ephesians 3:20 — exceedingly abundantly (quoted in substance).
+- Psalm 23:1-2 — the Lord is my shepherd, personalised (quoted).
+- Philippians 4:19 — my God shall supply all your need (quoted in substance).
+- Acts 3:6 — silver and gold have I none (quoted in substance).
+- Romans 8:28 — all things work together (quoted in substance).
+- Joshua 1:5 — no man shall stand before thee (quoted in substance).
+- Numbers 23:23 — no enchantment against Jacob (quoted in substance).
+- 1 John 5:13 — that ye may know ye have eternal life (quoted in substance).
+- Romans 8:11 — the Spirit quickening the mortal body (quoted in substance).
+- Revelation 12:7-9 — Michael and his angels pursuing Lucifer (named, quoted in substance).
+- Matthew 4:8-9 — Satan offering the kingdoms for worship (quoted in substance).
+- Matthew 28:12-13 — money paid to lie about the resurrection (quoted in substance).
+- Psalm 46:10 — be still, and know (quoted in substance).
+- Daniel 9:21 — Gabriel flying swiftly at the evening oblation (named and quoted).
+- Luke 18:1 — men ought always to pray (quoted in substance).
+- Genesis 12:6-8 — Abraham's altar east of Bethel (named and quoted in parts).
+- Genesis 28:11-13 — Jacob's stone, ladder, angels ascending and descending (named and quoted).
+- Genesis 32:24-28 — Jacob's leg shifted, name changed to Israel (quoted in substance).
+- Genesis 35:7 — El-Bethel, God of the house (quoted in substance).
+- Matthew 27:51 — the veil torn from the top (quoted in substance).
+- Ephesians 2:6 — seated with Christ in heavenly places (quoted in substance).
+- Genesis 16:9 — the angel sending Hagar back (quoted in substance).
+
+## Key quotes
+
+- "The miracles you see are not magic."
+- "You cannot command angels to do things, but you can propel them in doing things through affirmation of what is written, because they hearken to the voice of His command."
+- "Everything you are declaring should be within the boundary of God's word; angels cannot execute if you are doing things outside the boundary of the Word."
+- "If you know Scripture and you do not engage angels, you will still suffer."
+- "We are not fighting against people made of flesh and blood, but against personalities without bodies."
+- "When you are dealing with principalities, you do not fight principalities as an individual; you fight principalities as a corporate body."
+- "You cannot bind principalities and powers; they are not demons, they are systems."
+- "The words of your complaint and the words of your fear bring demons, familiar spirits and those negative dreams; you call them through your talking."
+- "All of them put together cannot stand one angel."
+- "The devil is like a bad mechanic: he will service your nozzle and touch another place, so that after two weeks you will still return."
+- "If they do not see submission, they cannot work with you."
+- "Lack of knowledge can put men in bondage that is not necessary."
+- "What makes angels work for you? They love where authority and obedience is."
+- "Prophecy does not manifest itself. You engage it in prayer."
+- "You do not wait until you see sorcery before you talk; then it is too late."
+- "Angels hearken to the voice of His word, not to complaints."
+- "Ministry is knowledge first."
+- "Faith is not cry. Faith is not emotion."
+- "The responsibility of prayer is for every believer."
+- "Angels flow around where there is an altar and there is sacrifice on that altar."
+- "Your prayer time is sacrifice. Your giving is sacrifice. Your offering is a sacrifice."
+- "There are battles prayer cannot solve."
+- "They know the house of God more than the God of the house."
+- "The God of the house is the Christ in you."
+- "You are not qualified to criticise any man of God you have not walked above."
+- "Now you do not need a ladder again; the ladder has been kicked out."
+- "Do not leave your home empty without confessing."
+- "Walk in their consciousness."

@@ -1,0 +1,121 @@
+# Notable Points — The Holy Spirit: Get to Know His Personality
+
+Speaker: Apostle Borngreat Clement · Uploaded 2 August 2024 · Preaching 28:53 – 02:10:51
+
+## Points
+
+- **More than a Christian** — God never birthed Christianity and does not relate with you on that platform; His mission is not to make you a Christian but more than a Christian, and the anointed people who met the anointing and backed up there must move to the place of glory, far higher than the place of the anointing.
+- **Know His person, not only His power** — everybody wants to demonstrate the anointing, but His person is not known; how much you fellowship with Him and the consciousness you build around His person will determine how your life will be run.
+- **He will never leave you** — John 15's cutting off must not be read as God forsaking you; He said He will never leave you nor forsake you, so forsaking is at your jurisdiction when your mind goes off Him, and we are the ones who give up on Him.
+- **Your body is His house** — the person of the Holy Ghost lives in you and you are His temple now, hosting Him first; like a tenant's landlord, His living in you does not by itself make Him Lord over your daily movements, so you must consult and submit to Him.
+- **Sons already, led by consulting Him** — as many as received Him were given power to become sons of God, and as many as are led by the Spirit are the sons of God; not being led at a time does not cancel sonship, but we consult relatives, physicians and pastors before the Holy Spirit.
+- **Witchcraft works on atmosphere, He lives inside** — a witchcraft spell does not live inside you; it only affects your atmosphere, and demons and angels operate outside you, while the Holy Spirit's person lives in you, yet our consciousness is built on curses and enemies instead of on Him.
+- **Gift is automatic, fruit takes time** — the gifts and calling of God are without repentance, so a man can demonstrate a gift without knowing the Owner; fruit is the product of the recreated human spirit, not automatic, taking seasons like a mango tree, and by their fruits we shall know men.
+- **Minister with Him, not without Him** — you can minister without the Holy Spirit and you can minister with the Holy Spirit, and they are two different things; consciousness tuned to Him makes ministry easy, and in this Kingdom you establish things by talking.
+- **Continuous following without complaint** — Daniel served God continually without reproach; Heaven keeps a track record, so follow God in all seasons, get up and rejoice in addiction battles rather than rehearsing failure.
+- **Giving recorded, favour is a realm** — the alabaster testimony was recorded so believers would know what giving produces; befriend the person of the Holy Spirit and He will go and tell people your need, because favour is a realm where people sow into your life.
+- **Purpose costs comfort** — John the Baptist, son of a high priest, left temple comfort for the wilderness; no man carrying reality is undifferentiated, and the legal side Christ finished must be entered by vitality and discipline, balancing law and grace.
+- **Fruit on the branch** — the fruit of the Spirit is singular, borne on the branches as the stem supplies the water; joy and the rest come through the recreated human spirit interacting with the Holy Ghost in prayer, study and meditation, and those planted in the house of the Lord must not cut off through offence in the flower stage.
+- **Marriage and the seed** — marriage is beyond selfish reasons when looked at spiritually, because the battle in some divorces is against the seed; a child raised under a different atmosphere may be lost, and God trains character through the spouse He gives.
+- **Not available to Satan** — when the enemy calls, the answer is the northern song: the number you are calling is not available; popularity is not impact, and unnecessary prayer driven by Satan is refused while real thanksgiving is the calves of the lips, not the bazaar.
+- **Complete and one with Him** — we have received the fullness of God and are complete in Christ; Hebrews 2:11 says the Sanctifier and the sanctified are one, Jesus prayed in John 17 that we be one as He and the Father are one, and meditating on this alignment makes power, grace and anointing flow effortlessly.
+- **A blessing that cannot be reversed** — Satan's anointing was corrupted and now damages instead of repairing, but Balaam could not reverse Israel's blessing, and the new creation walks in a blessing that cannot be reversed; confess the head and not the tail and establish the word on your life.
+- **Personalise the word: my God** — David meditated, extracted and personalised Scripture — by my God I run through a troop, even though I walk through the valley — and Paul said my God, not our God; manifestation is personal, as Peter's "such as I have" raised the lame man.
+- **There is a limit to a broke man** — Jesus gave His mother to John who had money, called fishermen who had boats, and was buried by Joseph and Nicodemus, because no ministry lives within the budget of the church and God gives Nicodemus members who care for His servant unseen.
+- **Before Christianity, the Holy Ghost** — God related with us before Christianity; Acts 1:8 power, Pentecost, and chapter after chapter of Acts show the Holy Ghost in action until Antioch, where unbelievers coined the name Christians for people already working with Him.
+- **You are Christ, ye are gods** — Christ which is our life means you are not merely like Christ, you are Christ, and ye are gods in the god class, so the mindset must shift; the problem does not lift, you are meant to shift.
+- **Ignore distraction, eat at the table** — like Nehemiah, say I am doing a great work and cannot come down; God prepares a table in the presence of enemies, and some became enemy-conscious more than table-conscious instead of eating what the finished work prepared.
+- **Your future is inside you** — the fullness of the Godhead dwells in you bodily and of His fullness we have all received, so go inside you and meet your future there; He never leaves you even when you sin — it is your condemnation and mind that leave Him.
+- **Think of weaker brethren** — for the joy set before Him Jesus endured the cross; think beyond today and of brethren before acting, do good again especially to the household of faith despite ingratitude, and learn from Joseph that a deliverer passes through things.
+- **He is the Revealer of Jesus** — point three of the series: the Holy Spirit reveals Jesus Christ and His finished work on the cross every day, while Satan reminds you of your past; stop seeking power and gifts and seek the Person.
+- **Money is a slave, He is a friend** — money failed in Egypt, so money is a failure and a slave, not a master; seek Him daily, talk of Him everywhere, and befriend Him, for He is the source of the anointing and you will see miracles.
+
+## Scripture references
+
+- John 14; Ephesians 5; John 16 — chapters announced as the series texts (named, not read verse by verse).
+- John 15:2 — the unfruitful branch cut off, misread as God forsaking (quoted in substance).
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (quoted in substance).
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (quoted in substance, repeatedly).
+- John 1:12 — as many as received Him, power to become sons of God (quoted).
+- Romans 8:14 — as many as are led by the Spirit are the sons of God (quoted in substance).
+- Romans 11:29 — the gifts and calling of God are without repentance (quoted in substance).
+- Galatians 5:22-23 — the fruit of the Spirit, cited as 21-22 (named and quoted in substance).
+- Matthew 7:20 — by their fruits ye shall know them (quoted in substance).
+- Daniel 6:20 — the God whom thou servest continually (quoted in substance; attributed to Nebuchadnezzar, spoken by Darius).
+- Matthew 26:7 — the alabaster box (alluded to in substance).
+- Luke 1:80 — John in the deserts, son of Zacharias (narrated in substance).
+- 1 Peter 4:8 — love covers a multitude (quoted in substance).
+- John 21:18 — Peter carried whither he would not (named chapter, quoted in substance).
+- John 15:5 — I am the vine, ye are the branches (named chapter, quoted in substance).
+- Psalm 92:13 — planted in the house of the Lord (quoted in substance).
+- Hosea 14:2 — the calves of our lips (quoted in substance).
+- John 5:26 — the Father has given life to the Son (quoted in substance).
+- Colossians 2:10 — ye are complete in Him (named and quoted).
+- Hebrews 2:11 — the Sanctifier and the sanctified are one (named and quoted).
+- John 10:30 — I and my Father are one (quoted in substance).
+- John 17:21 — that they all may be one (named chapter, quoted in substance).
+- Ezekiel 28:14 — Satan the anointed cherub (quoted in substance).
+- Numbers 23:20 — blessed, and I cannot reverse it (quoted in substance).
+- Deuteronomy 28:13 — the head, and not the tail (quoted in substance).
+- Psalm 18:29 — by my God I run through a troop (quoted in substance).
+- 2 Corinthians 4:13 — we also believe, therefore speak (named and quoted).
+- Psalm 116:10 — I believed, therefore have I spoken (quoted in substance).
+- Philippians 4:19 — my God shall supply all your need (quoted in substance).
+- Psalm 23:4 — though I walk through the valley (quoted in substance).
+- Acts 3:6 — silver and gold have I none (quoted in substance).
+- John 19:26-27 — Jesus gave His mother to John (quoted in substance).
+- Matthew 4:18-20 — fishermen with boats called (quoted in substance).
+- John 19:38-40 — Joseph and Nicodemus bury Jesus, John 3 named (quoted in substance).
+- Mark 8:36 — profit a man, lose his soul (quoted in substance, playfully adapted).
+- Acts 1:8 — ye shall receive power (quoted).
+- Acts 2:2-4 — Pentecost, the Holy Ghost came (quoted in substance).
+- Acts 4:18 — commanded not to speak in Jesus' name (quoted in substance).
+- Acts 4:31 — the place was shaken (quoted in substance).
+- Acts 5:3-5 — Ananias and Sapphira (quoted in substance).
+- Acts 6:3 — seven men chosen (quoted in substance).
+- Acts 7:59-60 — Stephen stoned (quoted in substance).
+- Acts 8:5-8 — Philip in Samaria (quoted in substance).
+- Acts 9:3-6 — Saul on the Damascus road (quoted in substance).
+- Acts 11:26 — first called Christians at Antioch (quoted in substance).
+- Colossians 3:4 — Christ, who is our life (quoted in substance).
+- Psalm 82:6 — ye are gods (quoted in substance).
+- Nehemiah 6:3 — I am doing a great work, I cannot come down (quoted in substance).
+- Psalm 23:5 — a table in the presence of mine enemies (quoted in substance).
+- Luke 5:5 — nevertheless, at Thy word (quoted in substance).
+- Colossians 2:9 — the fullness of the Godhead bodily (quoted in substance).
+- John 1:16 — of His fullness have we all received (quoted in substance).
+- Hebrews 12:2 — for the joy set before Him endured the cross (quoted in substance).
+- Galatians 6:10 — do good, especially to the household of faith (quoted in substance).
+- Genesis 37:28 — Joseph sold by his brethren (alluded to in substance).
+- Psalm 46:1 — a very present help in trouble (quoted in substance).
+- Philippians 2:5 — let this mind be in you (quoted in substance).
+- Genesis 47:15 — money failed in Egypt (book named, quoted in substance).
+
+## Key quotes
+
+- "His mission is not to make you a Christian; his mission is to make you more than a Christian."
+- "There is a place of glory; it is far higher than the place of the anointing."
+- "Everybody wants to demonstrate it, but his person is not known."
+- "The fact that he lives in you does not mean he is the Lord over you."
+- "If you consult him, he will lead you."
+- "A witchcraft spell does not live inside you; a witchcraft spell only affects your atmosphere."
+- "You can minister without the Holy Spirit and you can minister with the Holy Spirit; they are two different things."
+- "In this Kingdom you establish things by talking."
+- "Fruit is not automatic; it takes time for fruit to come on board."
+- "Befriend the person of the Holy Spirit; before you know it, He will go and start telling people your need."
+- "Marriage is beyond selfish reasons when we begin to look at it spiritually."
+- "Popularity is not impact."
+- "The Holy Spirit is a personality; He has come to make life better."
+- "He is the Revealer of Jesus Christ to us and His finished work on the cross."
+- "Jesus has to be revealed to you before you can communicate Him to people."
+- "I walk in a blessing that cannot be reversed."
+- "David made himself powerful by personalizing the reality of Scripture."
+- "There is a limit to which God can use a broke man."
+- "No ministry lives within the budget of the church."
+- "You are not like Christ — you are Christ."
+- "The problem does not lift; you are meant to shift."
+- "Some people became enemy-conscious more than table-conscious."
+- "Your future is already inside you; go inside you and you will meet your future there."
+- "The Holy Spirit's duty every day is to reveal Jesus to you and His finished work; Satan's duty is to remind you of your past."
+- "Stop seeking power, stop seeking gifts; seek the Person."
+- "He is the source of the anointing; befriend Him and you will see miracles."

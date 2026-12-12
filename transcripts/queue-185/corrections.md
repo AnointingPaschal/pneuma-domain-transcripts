@@ -1,0 +1,138 @@
+# Corrections / uncertain decodes — Queue 185
+
+Caption quality: poor throughout. Nigerian English and Pidgin are misheard badly; names, places, slang and coined terms are frequently garbled. The text was decoded sentence by sentence by sense, keeping his voice and illustrations; unintelligible fragments were omitted rather than guessed, and 0 [unclear] remain in the body. Significant decodes, kept-as-spoken items and uncertainties are listed below by span; flag, never silently guess.
+
+## Span a
+- 00:12–00:36 — opening badly garbled ("boing witchcraft 00001 / Landing announcement please / boring Spirit / Uprising and falling…"); rendered by sense as a mocking picture of prophetess "announcements". Wording is reconstructed, sense (witchcraft-like prophetess ministry, dreams, calling siblings) is clear from what follows.
+- 02:37–02:41 — places whose priests see the moon: "Soo" rendered Sokoto; "CA" left as "another place" (possibly Kaduna/Kano — not guessed).
+- 04:31 — "straight dog" rendered "stray dog".
+- 05:05–05:07 — "two parameters" kept as spoken; the two parameters are never enumerated in this span.
+- 05:29 — "brandishing his word" rendered "brandishing his sword".
+- 05:43–05:45 — "between and 6pm" rendered "between one time and six in the evening"; start time unintelligible.
+- 06:33–06:45 — fasting illustration ending ("if you think of going back home…") trails off; completed minimally as "you will break it".
+- 08:15–08:26 — "Tony" and his "lordship thing" as DJ for the kids kept as heard; name uncertain.
+- 09:27–09:58 — "I need to close now because when I begin to take you on some high journey… sorry, I'm overtaking you" compressed; sense kept.
+- 10:10–10:57 — music-box/flash-drive illustration: "flash" rendered flash drive, "folder" kept; "sign of my assistant angel" kept as heard.
+- 11:43 — "some 8" rendered "Psalm 8".
+- 12:21 — "clipse change" rendered "the scene changed".
+- 12:55–13:34 — encounter details: "karduna State" rendered Kaduna State; "God General" rendered "God's general"; "Partition" rendered impartation; "61 church let go" (time he woke) omitted as unintelligible.
+- 13:54 — "enter my Santos" rendered "enter my sanctum".
+- 14:25–14:31 — "the ler that were Perforating in the spirit" rendered "the ladder that we are perforating in the spirit".
+- 14:39–14:57 — phone/security-man illustration partly garbled ("this is empress and F", "the G"); rendered by sense.
+- 16:35–17:45 — policeman story: place names "plasto State" rendered Plateau State, "AER at a junction close to boui State" rendered "a place at a junction close to Bauchi State"; "I just enter him" (spiritually) omitted; "man's checkpoint" detail omitted as garbled.
+- 17:51 — "array the person" rendered "arrange the person".
+- 19:20–19:31 — "The Humble there no big man that we meet them they follow Road go to garage" rendered by sense.
+- 20:17–20:26 — "enter Bush singam" and bus details rendered by sense.
+- 21:08–21:20 — accident illustration: "got to AA and bought a Anda" (place/item unintelligible) rendered "got to a place, bought something"; "blow tongue" rendered "blowing in tongues".
+- 21:48–21:56 — airport-lounge/mind analogy ("everybody mind has potential to do hook up") rendered by sense as the mind hosting thoughts; wording uncertain.
+- 22:04 — "AB it" rendered "abort it"; 22:22 "rwatch" rendered wristwatch.
+- 23:18–23:24 — "the yaya is to clear atmosphere and Fon then you enter the rantos" rendered "the noise is to clear the atmosphere and function, then you enter the realm".
+- 23:43–23:53 — "coming from Inu", driver "If" rendered Ife, "left this side Cora" omitted; journey origin unintelligible, rendered "coming from a journey".
+- 24:10–24:26 — newspapers "punch… song newspaper" rendered Punch and every news; protest/food details ("evil food you never buy G") rendered by sense (had not bought food/garri).
+- 25:21–26:04 — political/economic passage rendered by sense; figures kept as heard (naira to dollar 200; dollar 3,000).
+- 27:07–27:53 — quarrelling-neighbours songs rendered as prose; song words omitted.
+- 28:18–28:24 — "that place is for K" rendered "that place is for the car park".
+- 29:37–29:58 — car horn/rain illustration ending rendered by sense; continues next span.
+
+## Span b
+- 30:01 "also start fallowing" — fragment before the closing announcement; omitted as incomplete. The 30:04 closing words duplicate 51:22 almost exactly; flagged above.
+- 32:30–32:36 "called stalks… wooden calf, your twole goes in" — rendered "called stocks… wooden frame, your two legs go into it" by sense.
+- 33:36–33:41 "these are Jons you don't need to give your attention" — rendered "these are things you do not need to give your attention to"; exact word uncertain.
+- 33:44–33:56 dream-attack exchange ("I want to beest… go and beat him") — rendered by sense: if the devil wants to deal with him, he should come straight rather than show others. Wording approximate.
+- 34:16–34:20 "I'm released as a commander of territories, I'm a prophet, Bishop say…" — kept as spoken; which bishop is not identified.
+- 37:46–37:57 "you just you into, if you a hot you into whatever, all the friends around you they have that network and you abusive binding that stuff" — rendered generically ("whatever you are into, all the friends around you will have that network"); the specific lifestyle word is unintelligible and was not guessed.
+- 38:23–38:32 "they are gosage… start giving you one or two CH" — rendered "they will start offering you the same thing"; exact slang uncertain.
+- 39:26–39:30 "what I'm saying I is entering you direct entry he not writing J" — rendered "what I am saying would be entering you by direct entry"; tail unintelligible, dropped.
+- 39:38–39:41 "no Ling sight for the entrance of the world" — rendered "no landing sight for the entrance of the word" by sense.
+- 40:24–40:26 "the frequency is coding for what you are pulling" — kept close to captions; sense is frequency matching what is being drawn.
+- 41:51–41:56 "imagine a lecture Bible here here would have closed 7 years ago… I'm not an anator" — rendered "imagine a lecturer with a Bible here… I am not an entertainer"; "anator" uncertain (entertainer/animator).
+- 43:26 "Ang Telegram" — decoded "Angelic realm" from context (43:24–43:32 and title).
+- 46:42–46:47 "go Queen out there for me" — fragmentary instruction to whoever was projecting the verse; omitted.
+- 47:01–47:05 "familiar Spirit talk through the on of a family through the satanic priest" — rendered "familiar spirits talk through the satanic priest"; middle phrase unintelligible, dropped.
+- 48:49–48:56 "what are incense, candle, don't be after me" — rendered "What are incense and candles? Do not be angry with me"; "after me" decode uncertain.
+- 50:40–51:21 boasting/preparation passage is heavily garbled ("when as I am you like be a shake be an IM… when I L Cruise keeper I'm stared… are you D know the Dominion mandate that K have when R also start fall"). Rendered by sense: meeting a sheikh/imam for a roadside debate; "mobile Bible"; no need to go and prepare because the Holy Ghost is inside; "when I am stirred, I am ready"; dominion mandate. Several phrases dropped as unintelligible rather than guessed; parent may shorten this paragraph.
+- 54:45 "brany just wrote me a man from us" — a man's name/ministry in the US is unintelligible; rendered "A man from the United States just wrote to me" without a name. 54:57–55:02 "they say they write my" also garbled; rendered by sense.
+- 57:17–57:26 "but going say Lord that angel of assignment… prayer of affiliation know you know know it's easier" — rendered by sense; "prayer of affiliation" kept as spoken.
+- 58:41–58:44 "most times angels and Compass run about us why" — rendered "most times angels encamp around us, but they do not move"; "compass/encamp" decode uncertain (cf. Psalm 34:7 encampeth — not named, not listed as a scripture use).
+- 59:28 "Hebrew 11:14" — see Hebrews 1:14 note above.
+- [unclear] count in draft: 0. Unintelligible fragments were dropped or rendered by clear sense and are listed here instead; no [unclear] markers were left in the draft body.
+
+## Span c
+- 01:00:10–01:00:18 "you noed that there a wake up call… not because you Satan shift your neck and you want it to return and you are fasting" — garbled; rendered by sense as noticing a personal wake-up call and finding oneself fasting. The "Satan shift your neck" phrase could not be recovered and was dropped.
+- 01:00:34 "look up at me Barack Johnson" — a name called out to someone in the congregation; spelling uncertain and it is direct address, not teaching, so omitted from draft.
+- 01:00:51 "in front of marvelous shop" — kept as "Marvelous shop" (likely a shop name); uncertain.
+- 01:01:05 "a Tiana stop… forc him into the ti" — decoded as "A Sienna stopped… forced him into the Sienna" (Toyota Sienna, common in Nigeria). Confident by sense.
+- 01:01:36–01:01:42 "taken to an unknowing territory in the SOA here" — rendered "unknown territory"; the "SOA" place fragment dropped as unrecoverable.
+- 01:02:09 "please can you puts on C" — fragment (possibly an instruction about sound/song); dropped.
+- 01:02:22 "we don't touch a G man" — rendered "We don't touch a God's man" by sense of the ritualists' reasoning; uncertain ("G-man" could be otherwise).
+- 01:02:56 "I know what to do to keep you buing" — rendered "keep you burning"; uncertain.
+- 01:03:01–01:03:05 "the kind of thing you call Church those days are ruling off" — rendered "the kind of thing you call church in those days is rolling off"; uncertain.
+- 01:03:51–01:03:56 "so she have to on her own she must be on both parties must be on" — rendered "Both parties must be on the same frequency" by context.
+- 01:04:52–01:05:16 police checkpoint exchange partly garbled ("you no get anointing there", "before pee", "they give you expire my even day with me"); rendered by sense, place name before the last checkpoint dropped as unrecoverable.
+- 01:05:44–01:05:46 "that the highest go he will flash you" — rendered "That is the highest he will do; he will flash you" (i.e. only warn); uncertain.
+- 01:05:53–01:05:59 fuel story: "I'm travel and my onl… don't look at the PO gug" — rendered "don't look at the fuel gauge"; confident by sense.
+- 01:06:14 "don't worry I'm Ling you" — rendered "I am leading you"; uncertain.
+- 01:10:18–01:10:22 "connect us in paing to their Zender based on the drama" — rendered "connect us in partnering with their agenda"; "based on the drama / these three people" fragment dropped as unrecoverable.
+- 01:14:39–01:14:41 "He had Angels gossiping God and Men" — rendered "he heard angels discussing God and men".
+- 01:16:18 "I hear me and Grandma so well" and 01:16:24 "I want it distributed" — governor-of-Kogi exchange; rendered by sense ("I answered him well. I said I wanted it distributed"), ethnic-group names in the answer not recoverable.
+- 01:17:09–01:17:22 "create their traffic… traffic and jail… life just pomping up" — rendered as creating angelic "traffic" around oneself, life "pumping up"; his blogger analogy kept.
+- 01:18:02 "the woman of God that diedo in Soo Airline" — decoded as the woman of God who died in the Sosoliso Airline crash; no name given by preacher, none added.
+- 01:19:21–01:19:28 "dropped up to 10,000… the engine is 40" — rendered "dropped up to ten thousand feet; the engine was no longer powering it"; the "40" figure dropped as unrecoverable.
+- 01:20:17–01:20:26 "R care and anel… they went and Fe some things he pressed button again and hold on" — rendered by sense (angels fixed things, pilot pressed button, plane held).
+- 01:20:51–01:21:01 "her Bluetooth was not off as Z was not off she was not living in chears to start fetting what he gole in" — rendered "her Bluetooth was not off; her connection was not off"; the middle clause dropped as unrecoverable.
+- 01:22:21–01:22:29 "he wasn't even in to no no big men there's a way they take testimony and realax" — dropped as unrecoverable general talk.
+- 01:22:29–01:22:49 senator anecdote ("a man that we lost not quite long… he was a Senator I met a wife in a meeting a little me with big God") — fragmentary lead-in; only its teaching conclusion (people determining how prophecy should be given to them) kept.
+- 01:24:23 "writer like Assaf" — Asaph. 01:24:37–01:24:40 "pack them to… patchman" — parchment. 01:24:55 "you're listening to dogs are overflow online" — dropped as unrecoverable.
+- 01:25:20 "some of those negative ARR" — rendered "negative words"; uncertain.
+- 01:26:32 "they are doing heav ra then go tired" — rendered "doing heaven race and they get tired"; uncertain.
+- 01:26:37–01:26:46 "witches have their Heaven orotic men that's the second heaven… because of U and John" — rendered "Occultic men operate in the second heaven"; trailing fragment dropped.
+- 01:26:50 "witches cannot stay in Salem City" and 01:28:58 "this is Jerusalem that's why they call it Salem City" — kept as spoken; venue identification uncertain (see speaker evidence).
+- 01:27:10 "I don't sing him book here" — rendered "I do not sing from a hymn book here".
+- 01:29:07 "movement that lead to golly and this the early face" — rendered "movement that leads to the gully… early phase"; uncertain.
+- 01:29:21 "the too boho of Genesis 1:2" — tohu bohu. Confident.
+- [unclear] count in draft: 0. Unrecoverable fragments were dropped or rendered by sense and are all listed above rather than marked in the body.
+
+## Span d
+- 01:30:03 "James say" for the devouring-lion wording — rendered without the book name in draft; true reference 1 Peter 5:8. Assembler to note discrepancy in scriptures file.
+- 01:30:08 "make your mind a gr for him" — rendered "make your mind a ground for him" by sense.
+- 01:31:17–01:31:27 seraphim passage garbled ("billions uncountable legs of Angel", "if anyone near some certain it the Earth to will sink") — rendered by sense: uncountable classes, feet carry fire, earth would sink.
+- 01:32:14 "Global flame angels that are tra[pped] here they never return to J" — rendered trapped here, never return, can give report; destination initial unclear, omitted.
+- 01:35:49–01:35:53 principality "over unuka" — place name unintelligible; rendered "over a territory" (no [unclear] in body to keep sentence complete; flag here).
+- 01:36:58–01:37:08 police ID-card wording garbled — rendered by sense of the standard authorisation formula.
+- 01:37:29 "your own 90 days Dy fasting" — rendered "ninety days of dry fasting."
+- 01:38:26–01:38:44 anointing within/upon passage partly garbled ("concer God the one upon P come on you it te you") — rendered by sense: anointing within for defence/learning/preservation; anointing upon teaches/supplies on demand.
+- 01:38:49 "kill 400 prophet of bar" — rendered "confront the prophets of Baal" (number dropped; 450 in 1 Kings 18).
+- 01:41:00 "eat aloh and drink tea" — rendered "eat a heavy meal and drink tea" (food name unclear).
+- 01:42:45 "they are M already and they are theread" — rendered "already merged."
+- 01:44:11 "Jack your body" — rendered "charge your body."
+- 01:46:40 "the opposite of a Creator is he creator... Lucifer is a Creator" — rendered "creature" both times by sense; this is the logical point of the passage.
+- 01:49:39–01:49:45 "fake bubs / fake bomb bomb they wear it to assist God" — rendered "fake body parts... to assist God, as they think."
+- 01:52:43 "that's why I raised my rent" — rendered "raised my voice."
+- 01:53:15 "I was in M house" — name unintelligible; rendered "someone's house."
+- 01:53:34 "escorting me to sanos" — rendered "escorting me into realms."
+- 01:54:39 "Mak according to D moo" — attribution unintelligible (possibly a named teacher); rendered "as one teacher put it" for the power-in-the-story quote.
+- 01:56:31–01:56:48 "stealing" throughout — rendered "tilling" (farming context; Genesis 3).
+- 01:57:59 "to take the eye of gazar" — unintelligible; omitted, surrounding sense kept.
+- 01:59:14 "hello him Adon" worship fragment — rendered only the intelligible "thy kingdom come" within the teaching sentence.
+
+## Span e
+- [unclear] count in draft: 0. Unintelligible fragments were omitted rather than marked, per complete-sentence rule; the significant ones are listed here.
+- "Bimbo" (02:01:45 onward): surname never given in-span. Story details (died travelling to minister/preach, youth ministry, husband in Lagos, favourite song) strongly suggest Bimbo Odukoya, but draft keeps only "Bimbo" as spoken. Her favourite-song line is garbled ("body is the Lord You Are Holy", 02:02:30–02:02:37); rendered only as "You are holy."
+- Prophet in the Bimbo story unnamed; "he enter Mao from kardona" (02:02:42) and "my Parish PR Robert" (02:02:44) garbled — rendered as travelling from Kaduna and sharing with "my parish pastor, Robert" (name Robert uncertain). "they got to isand" (02:02:51) omitted as unintelligible.
+- Joshua / Prophet Jeremiah aside (02:04:29–02:04:45) badly garbled ("wondering whyc got into check at the time josu is not a man of God Prophet Jeremiah… stay for South Africa"); rendered by sense as people saying Joshua is not a man of God and talking against Prophet Jeremiah. Surnames not supplied in captions and not added.
+- "Pastor David" and "Pastor Chris" (02:04:45–02:05:16) surnames not given in-span; not supplied in draft. The gifted friend who refused impartation and died in an accident a year later (02:07:57–02:08:37; resumed 02:21:34–02:21:56) is unnamed in captions. "Ben"/"B" rendered as Benin (T. L. Osborn crusade context); "T losorn / Dr T / T Lo born" decoded as T. L. Osborn / Dr Osborn. "under Osa that organized him his angels are at Le" (02:08:37–02:08:44) rendered by sense (angels released / territory covered); exact wording uncertain.
+- "head of sanctuary" (02:04:06) possibly "head of a department/unit"; rendered "head of a department in the sanctuary."
+- Igbo/Judah DNA claim (02:11:42–02:12:01) kept as his teaching as spoken ("hebo" = Igbo, "Juda" = Judah); "anybody can see Vision" (02:12:27–02:12:30) omitted as unintelligible. "allowed her head to be Palo" (02:12:55) rendered by sense (announcing her husband was gone).
+- Widows' support anecdote: "sharing rights for widows" (02:13:02) rendered "sharing support for widows"; "she's desperate to have" (02:13:11) completed by sense (desperate to receive something).
+- Unnamed stubborn woman minister (02:13:33–02:14:12): "we just bury one husband for one in town" rendered "many women who have a ministry have buried a husband… one in this town"; "she have her P people's wife orderly" rendered "her own orderly"; "I help people to die quick" (02:14:07) rendered "I do not help people to die quickly" by sense (he answered "yes ma" to avoid harming her) — negation uncertain, flag for assembler.
+- "it can never happen to Rapture again" (02:15:14) rendered "it can never happen again" ("Rapture" likely a mishear).
+- Wife-quarrel story: place name garbled ("I thinka", 02:16:51) omitted; "not even Buro drop… somebody B drop" (02:17:13–02:17:20) rendered "not even a little of the power dropped." Returning time "1 a.m." (02:17:39) kept as spoken.
+- "following apost" (02:19:26–02:19:31) rendered "following my apostle"; the apostle is not named in-span. "three four I read so much before I met him" (02:19:38–02:19:44) rendered as reading for three or four years before meeting him.
+- Ordination story: "it only face the church will have to be S years" (02:20:02–02:20:06) rendered "the church would have to wait some years"; number of years unintelligible. Figures kept as spoken: eight pastors, six no longer present, ordination in Lafia.
+- Marriage-counselling aside (02:20:36–02:20:51) partly garbled ("I know they ser"); rendered by sense (a God programmed to speak only in the direction you desire).
+- "Dominion City audio messages up to 3,000 plus" (02:22:01–02:22:08) kept as spoken. "dark means of Ghana I'm Bishop" (02:22:22–02:22:27) decoded as Dag Heward-Mills of Ghana; "I'm Bishop" fragment omitted.
+- Deceased Abuja sister (02:22:51–02:23:37): place/land name garbled twice ("live inuk land", "every Minister inuk", 02:23:13–02:23:19) — rendered generically as "this land"; do not invent the place name. "he car her" (02:23:28) omitted.
+- Son/clique story: "they bring num domain on your matter" (02:23:55) decoded as "they bring up Pneuma Domain on your matter." "I killed that thing in your life today" (02:23:37) kept as his declaration within teaching.
+- "marry another shanga" (02:25:17) rendered "marry another woman" (word uncertain). "BP" (02:24:39) rendered "high blood pressure."
+- "remove your Tabernacle you like white G" (02:26:30–02:26:35) unintelligible; omitted. "the AAP / aapa love" (02:27:44–02:27:57) decoded as agape love. "Michael Johnson" (02:28:33) rendered "Michael Jackson" by sense (celebrity-in-heaven example) — flag: caption literally reads Johnson. Protest "coming in August" (02:28:28) kept as spoken. "David" (02:29:18) and "Theo" (02:29:27) decoded as Davido (wedding, father's dream, gospel songs); surname not added.
+- Caption quality: poor throughout (Nigerian English/Pidgin, names badly misheard); draft decoded sentence by sentence by sense, keeping his illustrations and order. Draft length ≈5,701 words for ~29.5 minutes.

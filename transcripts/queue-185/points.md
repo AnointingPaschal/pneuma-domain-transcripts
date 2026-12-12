@@ -1,0 +1,135 @@
+# Notable Points — Angelic Realms: How Angels Operate Part 2
+
+Speaker: Apostle Borngreat Clement · Uploaded 30 July 2024 · Preaching 00:12 – 02:29:29
+
+## Points
+
+- **Discern ministry by character** — a prophetess or prophet ministry full of control, anger and witchcraft-like announcements is not proved by accurate prophecy; check how they handle people and their home, because God lives in the believer to help him discern which spirit to subscribe to.
+- **Angels fake lordship to be worshipped** — fallen angelic beings fake lordship and elements so people worship moon, sun and other things; do not be careless in accepting statements, but defend your atmosphere.
+- **Angels assigned to every person** — Matthew 18:10: children and every individual have angels before the Father; there are angels acquainted with your assignment whom you must call daily, talk to and send on errands, as in the missing-sister story.
+- **Christ in you, angels around you** — Christ lives in the believer; angels do not live in you, but minister around you, and the state of your heart connects you to their realm or to demons.
+- **Heart state and frequency** — playing with children, joy and a right heart keep a man sensitive to hear God; quarrelling, anger and a wrong heart harbour demons in the soul and flesh.
+- **David burst into the angelic realm** — in worship and meditation David heard angels discussing God and man and wrote Psalm 8, saw the cross in Psalm 22 before the shepherd in Psalm 23; meditation lets a believer patrol the realm.
+- **Incubation, not jumping** — phone and social-media discipline, hosting or aborting thoughts, and quiet meditation build spiritual sensitivity; the mind cannot stop evil thoughts coming, but you determine whether to host or abort them.
+- **Wisdom with anointing** — car-park wisdom, celebrating a brother's car instead of envying him, and letting faith shift levels; anointing is not the answer alone, wisdom is needed.
+- **Peace already deposited** — Acts 20:22-24 and Galatians 5:22: Paul bound in stocks could say none of these things move me, because peace and joy are fruit already deposited inside the believer, not supplied by spouse, children or colleagues.
+- **You attract who you are** — everything you seek outside is inside you; you can determine the life you live and the atmosphere you function from, and the energy received in worship lets the word enter.
+- **Angels are servants, not lords** — angelic beings have no system of lordship and are not to be worshipped; the Queen of Heaven in Jeremiah 44 is a fallen angel, and people still worship fallen angels under religious language.
+- **Student of the word** — to avoid being a victim of strange voices, be a student of God's word all your days; if it is the Holy Spirit, it will be within the confirmation of the written word.
+- **Genesis dominion structure** — God made man in His image and gave dominion; there is no queen in heaven beside the living God, and Jesus came as a man engaging that authority structure.
+- **You cannot do the supernatural without angels** — Psalm 103:20: angels excel in strength, do His commandments and hearken to the voice of His word; when you voice His word, it bubbles angels into action.
+- **Innumerable company** — Hebrews 12:22 and Hebrews 1:14: believers have come to an innumerable company of angels, ministering spirits charged and programmed for the heirs of salvation long before they were born; like the Xender receiver, the believer must tune in with attention and heart.
+- **Angelic preservation** — the twin ritualist-survivor, driving-licence checkpoint and fuel-gauge stories show angels preserving in danger, but functioning in ignorance can still leave a person unprotected though angels are around.
+- **Three pedestals of sensitivity** — seeing and hearing, seeing only, and knowing; David burst into angelic frequency, and believers should create angelic traffic around themselves through obedience, prayer and testimony.
+- **Born into the supernatural** — Genesis 2:7, 2 Corinthians 5:17 and John 3:6: the first Adam became a living soul, but the new creation is born of the Spirit, above Adam; you are not going to become supernatural, you were born into the supernatural.
+- **Obedience to authority** — you cannot disobey a man and be blessed by what he carries; angels respect authority and work for those who obey it, because they come from an organised realm.
+- **Testimony multiplies help** — the testimony is to encourage faith, not for the testifier's advantage; withholding testimony, as in the Sosoliso and aircraft stories, can stop a multiplicity of similar help.
+- **Three heavens** — Psalm 19:1 and Psalm 8: the firmament with sun, moon and stars is the first heaven and a picture of the flesh; the second heaven is the soul, where Satan accesses minds; the third is the spirit, where the believer is seated with Christ.
+- **Give no place to the devil** — Revelation 12 shows Michael casting the dragon down until there was no place; likewise give the devil no vacancy in your mind, for he goes about seeking whom he may devour and projects false faces so you curse the wrong people.
+- **Classes and fire** — Lucifer is a fallen cherub, a creature, not God's opposite; angels in charge of fire preserved the three Hebrew children, for it is not every fire that burns — there is a fire that preserves, and God is a consuming fire to enemies.
+- **Angels hear the church** — Ephesians 3:10: through the church God's manifold wisdom is made known even among angels, who gather in meetings to hear, outnumber humans and talk around the kingdom.
+- **Authority given, anointing within** — Luke 10:19: authority is given outright, not earned by long fasting; yet the anointing within must be serviced, for Elijah could confront Baal's prophets and still flee in fear from Jezebel's threat.
+- **Rapture and the celestial body** — 1 Corinthians 15, Acts 28 and Romans 8:11: the believer is already in the third heaven in spirit, awaits the incorruptible celestial body, and meanwhile the indwelling Spirit quickens the mortal body with zoe life.
+- **Opposite of God is God** — Psalm 82:6: the opposite of a Creator is a creature, and the opposite of God is God — the believer, His child; beholding glory in 2 Corinthians 3:18 makes you become what you focus on.
+- **Cosmos is fake, you are original** — Mark 16:15: the world, cosmos, is the source of cosmetic, meaning fake; Satan's system is fake, while the believer is the reality whose presence makes demons react.
+- **Power in the story** — the same power that was in the event is in the story, as with blind Bartimaeus; reading and meditating on the account releases the same energy now, and Revelation is not mainly about rapture and Antichrist but the throne as an atmosphere.
+- **Angels landing at home** — worshipping and talking about God at home draws angels who land and change the temperature of the home, because they want to hear Him worshipped; learn to relate with them, for God gave them charge over us.
+- **Angels of assignment report** — Elisha knew what Gehazi had done because the angel of his assignment saw and communicated it; practising these things equips angels until they work for you without long talk.
+- **Covering and authority, 1 Corinthians 11:10** — the passage is about angelic authority and covering, not head-tie quarrels; disobedience to authority perforates the shield and incapacitates angels, and a woman who disrespects her husband hinders angelic answer to prayer.
+- **Under authority, angels move** — the centurion understood authority and only asked Jesus to speak the word; when you are under authority, it is easier to move angels, and fighting the authority over you incapacitates them.
+- **God's anger does not last** — Cain received a mark of mercy and Hezekiah fifteen added years; do not take a man's matter to an extreme or partake in judgment, for touch not mine anointed is by mouth, thought and action.
+- **Respect oil to last** — angels walk in ranking and obey one another; if you are anointed and do not respect oil, you do not last long, and bitterness opens doors to satanic attack irrespective of covering.
+- **Already seated, already home** — Hebrews 12:22, Ephesians 2:6 and 1:21: believers have come to Mount Zion and are seated with Christ far above principalities; stop trying to become who you already are, and you do not make heaven by prayer but by accepting Jesus.
+- **Mercy for latecomers** — Romans 5:8 and the labourers in Matthew 20: God loved us while we were yet sinners and pays late workers the same; hospital evangelism matters because a person may privately receive Christ at the dying moment.
+
+## Scripture references
+
+- Matthew 18:10 — their angels behold the Father's face (quoted in substance)
+- Matthew 19:14 — suffer little children to come (quoted in substance)
+- Revelation 8:1 — silence in heaven (in substance)
+- Revelation 12:7-9 — Michael fought the dragon, no place found (in substance, merged with the silence scene)
+- Psalm 8:1-5 — how excellent is thy name; what is man (named and read in part)
+- Psalm 22:1 — my God, why hast thou forsaken me (named and quoted)
+- Psalm 23:1 — the Lord is my shepherd (named and quoted)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted in substance)
+- Hebrews 1:14 — ministering spirits for the heirs of salvation (named and quoted in substance, repeatedly)
+- Acts 15:39 — Paul and Barnabas separated (alluded to in substance)
+- Genesis 1:26-28 — image, likeness and dominion (named and quoted in substance)
+- Acts 20:22-24 — bound in the spirit; none of these things move me (quoted)
+- Galatians 5:22 — fruit of the Spirit, peace among them (named, quoted in substance)
+- Jeremiah 44:17 — burn incense to the Queen of Heaven (chapter named, verse quoted)
+- Genesis 1:1-2 — in the beginning; tohu bohu (named and quoted)
+- Psalm 103:20 — angels excel in strength, hearkening to His word (named and quoted)
+- 2 Kings 19:35 — one angel slew 185,000 in a night (in substance)
+- Hebrews 12:22 — Mount Zion, innumerable company of angels (named and quoted in substance)
+- Psalm 91:11 — He gave His angels charge over thee (quoted in substance)
+- Genesis 2:7 — breath of life, living soul (named, quoted in substance)
+- 2 Corinthians 5:17 — new creature in Christ (named, in substance)
+- John 3:6 — born of the flesh, born of the Spirit (named and quoted)
+- Psalm 19:1 — heavens declare the glory of God (named and quoted)
+- Ephesians 4:27 — give no place to the devil (quoted in substance)
+- 1 Peter 5:8 — devil seeking whom he may devour (quoted in substance; captioned as James)
+- Isaiah 14:13 — I will ascend into heaven (named)
+- Ezekiel 28:14 — anointed cherub that covereth (named, quoted in substance)
+- Daniel 3:25 — fourth man in the fire (in substance)
+- Hebrews 12:29 — God a consuming fire (quoted in substance)
+- Ephesians 3:10 — manifold wisdom known by the church to angels (named and quoted, also in the Message rendering)
+- Luke 10:19 — power and authority given (quoted in substance)
+- 1 Kings 19:3 — Elijah fled from Jezebel (in substance)
+- Zechariah 4:6 — not by power nor by might (quoted in substance)
+- 2 Corinthians 4:4 — god of this world blinded minds (named, quoted in substance)
+- Ephesians 2:6 — seated in heavenly places in Christ (quoted in substance)
+- Ephesians 1:21 — far above principality and power (quoted in substance)
+- 1 Corinthians 15:51-53 — corrupted body puts on incorruption (chapter named, quoted in substance)
+- Acts 28:3-6 — Paul and the viper (in substance)
+- Romans 8:11 — Spirit quickens mortal bodies (quoted in substance)
+- Psalm 82:6 — ye are gods, children of the most High (quoted)
+- 2 Corinthians 3:18 — beholding the glory, changed (named, quoted in substance)
+- Philippians 4:6 — be careful for nothing (quoted in substance)
+- Mark 16:15 — go ye into all the world (quoted in substance)
+- Mark 10:52 — Bartimaeus received his sight (in substance)
+- Genesis 3:6-8 — Eve gave to Adam, who was with her (named with verses)
+- 1 John 4:3 — spirit of antichrist (chapter named)
+- Matthew 6:10 — thy kingdom come (quoted in substance)
+- 2 Kings 5:26 — went not mine heart with thee (in substance)
+- Matthew 8:8-10 — centurion under authority, speak the word only (in substance)
+- Genesis 4:13-15 — Cain's punishment and mark (in substance)
+- 2 Kings 20:6 — fifteen years added to Hezekiah (in substance)
+- 1 Corinthians 11:10 — power on her head because of the angels (read, KJV and Passion rendering)
+- Psalm 105:15 — touch not mine anointed (quoted in substance)
+- Matthew 5:16 — let your light shine before men (quoted in substance)
+- Hebrews 12:14 — holiness, without which no man shall see the Lord (quoted in substance)
+- Romans 5:8 — while we were yet sinners, Christ died for us (named, quoted in substance)
+- Matthew 20:13-15 — owner may do what he wills with his own (in substance)
+
+## Key quotes
+
+- "Christ lives in you; angels do not live in you."
+- "The state of your heart connects you to their realm or connects you to demons."
+- "Your mind cannot stop evil thoughts; they will come in there, but you determine to host the thought or abort it when it comes."
+- "Anointing is not the answer alone; wisdom is needed."
+- "Everything you are seeking outside is inside you."
+- "You attract who you are."
+- "Faith is a response of the human spirit to the word of God."
+- "Angelic beings have no system of lordship, so you are not meant to worship angels."
+- "In order not to be a victim of strange voices, you must be a student of God's word all the days of your life."
+- "You cannot do the supernatural without the angels."
+- "When you voice His word, it bubbles angels into action."
+- "You are not going to become supernatural; you were born into the supernatural."
+- "God never improved you over the old Adam, neither did He make you a living soul; He made you a new creation."
+- "You cannot disobey a man and be blessed by what he carries."
+- "If you function in ignorance, they can be around you and you will still die."
+- "God cannot create what is imperfect."
+- "The people you are cursing are not your problem. Your problem is that you are blind and cannot see the real realm."
+- "Angels respect authority. When they see that you obey authority, they will begin to work for you, because they are coming from an organised realm."
+- "It is not every fire that burns; there is a fire that preserves."
+- "You can be mightily used of God and still live in fear."
+- "The opposite of God is not Satan. The opposite of God is God, and that is you."
+- "You become who you focus on."
+- "The same power that is in the event is in the story."
+- "Angels are incapacitated any time you begin to fight the authority over you."
+- "When you are under authority, it is easier to move angels."
+- "The anger of God does not last forever."
+- "If you are anointed and you do not respect oil, you do not last long."
+- "Stop trying to become who you already are."
+- "You do not make heaven by prayer; you made heaven by accepting Jesus as your Lord and Saviour."
