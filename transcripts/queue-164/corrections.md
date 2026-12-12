@@ -1,0 +1,45 @@
+# Corrections / uncertain decodes — Queue 164
+
+Caption quality fair in clear teaching stretches and poor in illustrations, names and fast Pidgin passages; Nigerian English misheard throughout. Twelve [unclear] remain in the teaching text (concentrated at ~17:59, 29:24–29:28, 31:58, 33:28, 34:13, 34:36–35:01, ~44:48, ~46:44). The decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- 08:20–08:36 generator anecdote ("first dose", the small generator) is best-effort (flagged).
+- 09:24 "stir the atmosphere and claim your soul", 09:29 "what a word", 10:15 "you are going to trek" rendered by sense (flagged).
+- 12:30–12:51 Rhapsody of Realities / Pastor Chris sermon outline reading confident in substance (flagged).
+- 13:39 "religious folks", 14:43 "trailblazers, pioneers", 15:53 "stand on grace to commit more sin" rendered by sense (flagged).
+- 17:41 "frying of buns"; 17:51–17:59 SUV/bump clause partly [unclear] (flagged).
+- 18:30–19:58 East/witchcraft-of-hatred passage reconstructed by sense — "binding people to hate people", "they tag you" — weak spot, verify against audio if quoting (flagged).
+- 21:52 "shame you are barred from by not being knowledgeable" reconstructed (flagged).
+- 23:12 "Black Axe, Buccaneer" cult names confident (flagged). 23:58 "Dr Paul" kept without a surname, which is not in the captions; 24:03 "Pastor Casey" tongues anecdote partly garbled, one fragment omitted (flagged).
+- 28:16–29:28 John arguing with angels / elders / Lamb-to-Lion heavily garbled; the argument is reconstructed with remaining [unclear]s — weakest stretch of the first span (flagged).
+- 30:54 "boost sperm, boost egg ovulation" rendered by sense (flagged).
+- 31:58 brother's name [unclear]; 32:19 "going for burial"; 33:28 "bestie today are [unclear] with heaven"; 34:13 clause after "I am your pastor that teaches Rhema" [unclear] (flagged).
+- 34:36–35:07 following-a-man illustration: place and apostles' names left [unclear], not guessed (flagged).
+- 43:20–43:26 names in the law-of-identification list partly uncertain; Bright and Borngreat kept, the rest generalised (flagged).
+- 44:35–44:55 Enugu transport illustration: the officially approved vehicle/company name is [unclear] (flagged, weak).
+- 45:34–45:58 car/steering anecdote and song lines garbled, rendered conservatively; song attribution uncertain (flagged).
+- 46:12–46:52 "Mercy" is Mercy Chinwo, confident from the Nigerian Idol context; the person who picked her up and gave her a platform, the "my mom" figure, is [unclear] (flagged, weak).
+- 48:36–48:45 song line kept as heard, title not identified; 48:57 rendered "secular song" by sense; 51:03 "abortion in your past" by sense (flagged).
+- 53:10–53:16 garbled clause rendered only in its clear sense (surface versus studying/meditating) (flagged, weak).
+- 54:01 "equip our credit card" kept as heard, kingdom-economy metaphor (flagged).
+- 01:00:03 number of laws rendered without the uncertain figure; 01:00:43 "big masquerade in your village with the axe" confirmed by a later caption; 01:01:12 "nine bells" kept as his claim, not corrected (flagged).
+- 01:04:18 "return back to the sermon" uncertain; 01:07:17 "my prayer breaks [barriers]" object word supplied (flagged).
+- 01:09:46 rendered "Jael killed Sisera, whom the army could not touch" — the name decode is weak and could be Deborah; audio check needed (flagged).
+- 01:11:18–01:11:36 "who is the them? The them is two" exposition plausible, not certain (flagged).
+- 01:12:06–01:12:10 the caption is explicit ("Woman by default setting is a witch, they have domineering spirits"); rendered by the domineering-spirit sense without carrying the word over verbatim — check audio if exact wording matters (flagged).
+- 01:13:37–01:13:52 Joshua-system sentence: final noun unintelligible, rendered from context (flagged).
+- 01:16:13 and 01:25:35 duplicate "number two" numbering kept as spoken; the inconsistency is his (flagged).
+- 01:17:51–01:18:16 A/B algebra illustration reconstructed: because of B, A was sacrificed, so A equals B; sense confident, phrasing reconstructed (flagged).
+- 01:20:41 garbled clause rendered via the following sentences; 01:20:52–01:21:04 angel with one foot on sea and earth: the caption's chapter number does not match the image (Revelation 10:2), so no reference is given in the text (flagged).
+- 01:22:20–01:22:28 leave arguments/heresy/who God called rendered by sense; 01:23:00 "go to phase two" by sense (flagged).
+- 01:24:16–01:24:31 partly unintelligible; only the intelligible sense rendered (flagged, weak).
+- 01:25:42 "consciousness of the Father's love" confirmed by later repetitions; 01:27:00–01:27:06 mercy-as-atmosphere by sense; 01:28:30 "ambiguous/prodigal" kept as spoken (flagged).
+- 01:29:08 "Pastor Borngreat / Mummy" decoded, one unexplained word dropped; 01:29:32 "now are we the sons of God" is 1 John 3:2 though the caption gives a different verse; 01:29:44 rendered by sense (flagged).
+- 01:32:54 unintelligible fragment dropped, sentence rebuilt from 01:32:56; 01:34:17 love-drunk/love-seeking by sense; 01:35:10 "mumu button" kept as his Pidgin illustration; 01:35:48 "get the formula" by sense; 01:38:59 Greek knowing-by-experience rendered descriptively; 01:39:23 "no steps can describe it" weak (flagged).
+- 01:40:08 "number three" for the Father's-love booster is not labelled at the seam, to avoid duplicating the previous span; sonship is number four and covenant number five as spoken (flagged).
+- 01:40:49–01:40:51 partly garbled, clear sense only; 01:42:12–01:42:40 Franklin/Frank Edward and reverend-in-America aside largely unintelligible, omitted except its clear conclusion "stop living in the opinion of men" (flagged, weak).
+- 01:45:29 "the exceedingly abundant realm", 01:46:08 compassion for religious folks, 01:46:33–01:46:37 environment/brethren decode plausible, not certain (flagged).
+- 01:47:40 "Bishop of Living Faith" kept without adding a name not in the captions; 01:48:12 "the requirement of covenant"; 01:49:43 "we get grafted in" by adoption/grafting context (flagged).
+- 01:50:52 unintelligible verb, clause simplified; 01:51:57–01:52:04 garbled "prayer burden" passage omitted; 01:52:13 possibly "a Muslim member", neutralised to "a member" (flagged, weak).
+- 01:52:43–01:53:20 Facebook monetisation passage partly garbled; "spoil Nigerian monetisation" is a best decode (flagged, weak).
+- 01:58:34 "perforated into another layer" by sense; 01:59:05–01:59:10 final word cut/garbled, ending rendered without guessing (flagged).
+- Scripture quotations completed to standard wording where he paraphrased; named references kept as named, and references identified only by wording are marked as such in points.md. Jeremiah 31:33 and 33:20–21 and Ephesians 3:16–20 are quoted at length as he read them.

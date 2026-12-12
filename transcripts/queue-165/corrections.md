@@ -1,0 +1,42 @@
+# Corrections / uncertain decodes — Queue 165
+
+Caption quality fair-to-poor across the teaching (36:00–02:09:39); Nigerian English and Pidgin misheard throughout, names and place names frequently garbled. Fifty-three [unclear] markers remain in the teaching text. The decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- 24:11 "can we get to New my domain" probably "Pneuma Domain" (skipped range; not in text).
+- 31:31–31:53 place names garbled; decoded in notes as the Nsukka area from the University of Nigeria context (skipped range).
+- 36:39 "God never bet Christianity" rendered "God never started Christianity" from the following clause "He never started one"; possible original "birthed" (flagged).
+- 37:01 "more than the anointed people met anointing and back up there" rendered "God wants you to be more than the anointed. People met the anointing and stopped there" (flagged).
+- 38:19 "determine how your life can be ruined" rendered "determines how your life is run"; exact word uncertain (flagged).
+- 38:52 "in all Jesus was trying to Pain" rendered "in all that Jesus was trying to paint"; possible original "explain" (flagged).
+- 39:06 heavily garbled translation remark about the "never leave you" verse rendered "If you check the translation, that verse goes beyond cutting you off from Him" (flagged, weak).
+- 39:54 "a man of God came out I was teaching people about Christ" rendered "he was teaching" from context (flagged).
+- 40:00 "to prophetic ground for is PED house" decoded as prophetic grounds; the "PED house" fragment omitted as unrecoverable (flagged).
+- 40:39–40:45, 41:40, 44:52, 49:10, 56:13, 58:52 garbled phrases and names left [unclear]; prayer-ground names at 44:52 partly kept ("the Borngreat, the Salem City"), the rest [unclear].
+- 45:22 jotter/cream/clothes list partly unclear, rendered literally; 45:49–45:52 Indian/drunkard/atheist lecturer decode uncertain; 46:19 prestigious university and appendicitis decoded from "invest/atitis"; 48:24 "fear of the unknown" from "UN" (all flagged).
+- 49:50 "product of recreated human spirit" from "prot" (flagged).
+- 53:39–53:56 homologia Greek breakdown simplified from garbled captions; a spoken aside at 53:47–53:50 omitted as non-teaching (flagged).
+- 59:11, 01:00:59, 01:04:09 short phrases left [unclear].
+- 01:01:49 Benny Hinn decoded from "Ben is" plus the *Good Morning, Holy Spirit* book (confident, flagged).
+- 01:03:25 Hophni and Phinehas decoded from "ofne/finah" (plausible, flagged).
+- 01:05:05–01:07:14 garri and foundation illustrations contain several [unclear] hygiene and wording lines rendered best-effort (flagged, weak passage).
+- Daniel 6:20: the speaker names Nebuchadnezzar; the king in Daniel 6 is Darius. His naming is kept as spoken and flagged, not silently corrected.
+- Galatians fruit reference: speaker said verses 21-22; corrected to 5:22-23 where the fruit list stands (flagged).
+- 01:13:18–01:13:25 names of those whose anointing is seen in his life garbled; rendered with [unclear] rather than guessed names.
+- 01:15:23 "a grace for [unclear]" — object of the grace not recoverable.
+- 01:20:02–01:20:14 place and family names for the secondary mothers garbled; generalised without inventing names.
+- 01:21:29 "Apostle DS" / "my ALT is calling you" decoded as an apostle's saying "my altar is calling you"; the name left [unclear].
+- 01:23:31 signboard passage partly garbled, one verb left [unclear]; 01:28:34 Satan's fall wording left [unclear].
+- 01:31:26 personal testimony verb ("I Som assulted five times in an SUV") decoded tentatively as surviving assault five times, marked [unclear] for the verb (flagged, weak).
+- 01:35:14–01:35:21 religious-folk passage partly garbled; sense preserved, exact wording uncertain. The speaker says "Simon of Arimathea" once before correcting to Joseph; the text uses Joseph (flagged).
+- 01:36:12, 01:36:39 small garbles in the excellence illustration marked [unclear].
+- "homolog" decoded as Greek homologeō (to say the same thing), consistent with his own explanation; "plumo/radical" as plumule/radicle; "AA" as aorta; "step" (01:24:53) as stem; "rap study" (01:25:36) left as "the study today" (uncertain).
+- 01:45:54–01:46:02 dream and foundation-binding phrase garbled, rendered with [unclear]; 01:47:11 app name unintelligible, [unclear], "control-ignore / Control-I" kept as heard.
+- 01:52:06 Nasarawa State and 01:52:35 Nsukka (captions "usuka"), 02:02:01 Enugu (captions "enu") decoded from context (flagged).
+- 01:53:06–01:53:34 Luke 5:5 fragment only partly recoverable; "eye of gazar" term left [unclear].
+- 01:54:05, 01:56:16 short garbled fragments left [unclear].
+- 01:58:25–01:59:45 school-fees, venue and place-name details in the daughter anecdote partly garbled, left [unclear]; Pidgin lines kept as heard.
+- 02:02:06 village name, 02:02:26 sister's reply fragment left [unclear].
+- 02:03:14–02:03:25 "being with him 19 years / apostle 13 years" garbled, kept close to captions and flagged; it does not change the speaker identification.
+- 02:05:56–02:09:11 landlord and Samuel anecdote place names and details partly [unclear]; "GS1" kept as heard.
+- 02:09:33–02:09:39 final words cut off mid-sentence at the recording end; the incomplete sentence is omitted and the text ends at the last complete sentence (flagged).
+- Scripture quotations completed to standard wording where identifiable; references named by the speaker are distinguished from those identified by wording in points.md.
