@@ -55,17 +55,17 @@ Speaker: Apostle Borngreat Clement · Uploaded 23 December 2020 · Preaching 02:
 
 ## Key quotes
 
-- "any depth of God you meet by time should launch you deeper."
+- "Any depth of God you meet by time should launch you deeper."
 - "You can't make heaven; you made it when you were born again."
 - "salvation is you in Christ, and Christianity is Christ in you."
 - "Christianity means Christ-like. You are not like Christ; you were made Christ."
 - "Satan only has one mathematical sign that he's interested in when it comes to dealing with children of God: he works with the plus sign, which is addition."
-- "the glory of God is not a prayer point; it's who you are"
+- "The glory of God is not a prayer point; it's who you are."
 - "I have a ministry of beholding."
-- "You are to behold the finished work of Christ"
+- "You are to behold the finished work of Christ."
 - "Don't try to love, just love. Don't try to give, just give."
 - "I'm not trying to shine; I shine."
 - "Not that we loved God, but that He loved us."
-- "the windscreen is larger than the side mirror, and the windscreen is for seeing your future."
-- "God gave us the ministry of behold, because it is a law of the kingdom"
-- "the glory of God is not coming; it's already here, and His glory is inside the Scripture."
+- "The windscreen is larger than the side mirror, and the windscreen is for seeing your future."
+- "God gave us the ministry of behold, because it is a law of the kingdom."
+- "The glory of God is not coming; it's already here, and His glory is inside the Scripture."
