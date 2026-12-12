@@ -77,12 +77,10 @@ Speaker: Apostle Borngreat Clement · Uploaded 22 March 2021 · Preaching 00:11 
 ## Key quotes
 
 - "Utterance is not eloquence."
-- "I repeat, it's not eloquence, it's about the utterance of the mighty."
 - "People tend to compete in the copy structure. People tend to copy even eloquence, all manner of things that make it look as if Christianity has become another thing now."
 - "Withal praying also for us, that God would open unto us a door of utterance."
 - "I will give you a mouth and wisdom, which all your adversaries shall not be able to gainsay nor resist."
 - "So every barrier we face is a prayer failure."
-- "So I said that God is a speaking God."
+- "God is a speaking God."
 - "You take the whole world and give me Jesus."
-- "He said, 'Out of Zion' — tell your neighbour, 'Out of me.'"
 - "I am the righteousness of God, because I represent I Am on the earth."
