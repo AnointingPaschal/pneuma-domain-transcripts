@@ -1,0 +1,31 @@
+# Notes — Day 1 May Gymtonguing: The Dew of Heaven and the Fatness of the Earth (Queue 114)
+
+- Video: dzK_pUfinB8, uploaded 2024-05-02, duration 01:30:04 (5404s). Title on YouTube: "DAY 1 MAY GYMTONGUING PRAYER MEETING With Pastor Borngreat Clement". Day 1 of the May Gymtonguing prayer meeting; most of the recording is led prayer segments, with Apostle Borngreat Clement's teaching in the final half hour on the month of harvest, Genesis 27:28, Deuteronomy 33:13 and 2 Kings 3:16–17.
+- Speaker identification: Apostle Borngreat Clement for the teaching segment. Evidence: the video title names Pastor Borngreat Clement; earlier prayer leaders pray for "our set man Apostle Borngreat Clement" (44:04–58:09); in the teaching he refers to himself in the third person as "Prophet Borngreat" (01:20:48–01:21:03), to Testimony, to his family egg business and to "Daddy" in Jos. The earlier prayer segments are led by other voices (unnamed in captions) and are not transcribed, as prayer, not teaching.
+- Teaching start: 00:59:12 — after the closing of the prayer segments ("in Jesus name," 59:02) he names Genesis 27:28 and begins teaching on the gates of time and being sensitive in the new month. Everything before is worship and led prayer points with Scripture readings (thanksgiving for the month of harvest, sensitivity to the Holy Spirit, wisdom against character, the body of Christ in Nigeria, thanksgiving culture, revelation of the kingdom to fathers of faith, the Abuka/Abuja crusade, and prayers for the set man), skipped as prayer-meeting segments, not teaching.
+- Teaching end: 01:28:51 — the explanation of 2 Kings 3:17 ("yet that valley shall be filled with water, that ye may drink, both ye, and your cattle, and your beasts") ends, and he moves into declarations of portion, blessing and boundaries over the month, closing prayer and benediction (01:28:54–01:30:04), not transcribed.
+- Source: YouTube timed auto-captions (work-b12/chunks-114/), corrected sentence by sentence. Caption quality: poor — the first ~59 minutes are largely music, tongues and congregational prayer with only fragments captioned; the teaching captions mishear Nigerian English heavily ("Dee/due/Jew" for dew, "Dead Walk" for dead works, "dishes" for ditches, "conal" for congeal). 4 [unclear] remain where a word could not be decoded without inventing (see corrections.md).
+
+## Skipped segments (not transcribed)
+
+- 00:00–00:59:12 — opening worship/music and led Gymtonguing prayer segments: thanksgiving for the month of harvest (13:42–15:30, Proverbs 10:5), sensitivity to the Holy Spirit (15:30–18:25), wisdom against character and attitudes (19:25–22:46, Colossians 4:5), worship (22:46–24:00), the body of Christ in Nigeria and the kingdom (24:00–26:20, Romans 14:17), culture of thanksgiving (26:20–29:06, Psalm 30:2 in substance), revelation of the kingdom to fathers of faith (29:39–33:18, Psalm 145:11–12), worship (33:18–35:47), success of the crusade and the land/people/ministers (35:47–40:37, Acts 19:20; Acts 8:5–8), angelic assistance (40:37–44:04, Hebrews 1:14), and prayers for the set man Apostle Borngreat Clement — supply of the Spirit (44:04–46:03, Philippians 1:19), wisdom (46:03–49:41, Luke 2:52), utterance and multiplied graces (49:41–59:02, Ephesians 6:19). Prayer, worship and declarations, not teaching.
+- Audience responses throughout the teaching ("amen," applause, laughter, call-and-response, "walk to five people" exchanges) removed; only the preacher's own teaching words kept.
+- 01:01:27–01:01:49 — prophecy over the congregation and viewers at the gate of time; skipped, teaching on Genesis 27:28 kept.
+- 01:03:20–01:04:14 — declarations of the dew of heaven, fatness of the earth, abundant harvest and no resistance; skipped.
+- 01:06:07–01:06:35 — declaration that the fatness of the earth shall melt in every territory; skipped, the harvest-as-function-of-what-you-carry teaching kept.
+- 01:07:14–01:07:36, 01:08:22–01:08:42, 01:08:59–01:09:13, 01:09:38–01:09:52 — declarations of grace locating hearers, all-days dew, seeing the dew of heaven, and opportunity meeting hearers; skipped, surrounding teaching kept.
+- 01:10:21–01:10:36 — declaration over dwellings this month; skipped, Genesis 27:39 teaching kept.
+- 01:11:02–01:14:01 — worship song ("living water is flowing over my soul," Holy Spirit in control, harvest in the dwelling) and calls to awaken consciousness; skipped as worship.
+- 01:15:02–01:16:53 — sung invocation of the God of Abraham, Isaac and Israel and prophecy/declarations over May, harvest, divine health and angelic escort; skipped, Deuteronomy 33:13 teaching before and after kept.
+- 01:17:43–01:18:13 — declaration of increase, inspiration and a dew-drop step; skipped, 2 Kings 3 teaching kept.
+- 01:20:06–01:20:10, 01:27:08–01:27:17 — "walk to five people" audience interaction; skipped, teaching sentences kept.
+- 01:24:37–01:26:18 approx. — personal asides and audience exchanges about cloth/cream on credit, egg money owed and named individuals, trimmed to the teaching sentences on business, discipline and vision; named-person exchanges dropped.
+- 01:28:54–01:30:04 — closing declarations of portion and blessing, boundary against Satan, locking the gate of affliction, thanksgiving prayer and benediction; not transcribed.
+
+## Gaps and uncertainties
+
+- This is a prayer meeting: only about 30 minutes of the 90-minute recording is teaching; the rest is honestly documented above as skipped prayer/worship rather than transcribed.
+- Names decoded with caution: "Kaduna" (01:00:43, captioned "kardona"), "Graham" (01:02:41, captioned "really Graham"; rendered as spoken, not expanded to a full name), "Sophia" (01:18:59), "Testimony" (01:19:48), "Tony" (01:26:09) and "Bony face" (01:22:16, a nickname as captioned). See corrections.md.
+- The dollar/prophecy illustration (01:20:26–01:21:10) is decoded from garbled figures (seven, nine hundred, one thousand five hundred, buy at four or five); the currency and place are not named in the captions and are not guessed.
+- Scripture quotations are completed to the standard wording where captions garble them.
+- Illustration details marked [unclear] where unresolved (place in the dollar illustration, what he crossed to reach Jos, a word in the "entered your rest" address, the shop description). See corrections.md.

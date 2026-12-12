@@ -1,0 +1,49 @@
+# Corrections / uncertain decodes — Queue 118
+
+Caption quality moderate to poor; Nigerian English heavily misheard. Uncertain decodes kept as [unclear] in transcript (25) or rendered by clear sense:
+
+- Throughout: "world" → "word" and vice versa by sense; "designer" → "discerner"; "bomy / B say" → "the Bible says"; "refute" and "reprove" used interchangeably by the speaker, kept as spoken; "seed/swing/sewing" → "seed/sowing"; "follow ground" → "fallow ground"; "sity" → "[unclear]" (02:?? capacity phrase).
+- 21:18 "apost B great Clement" → "Apostle Borngreat Clement"; 21:48 "Pastor Clement" → Pastor Rhema Clement by role ("mother of the ministry"), flagged in notes.
+- 24:20–26:02 "first Peter 2 verse 23" corrected by the speaker himself to 1 Peter 1:23; rendered corrected.
+- 26:25 "one one one material irresponsible" → "one material, irresponsible [unclear]" (word not guessed).
+- 29:16 "two Destinies Divine and natural" kept; 31:00 "river of bider" → "pool of Bethesda" by the John 5 story; "8 years" → "thirty-eight years" (John 5:5, flagged).
+- 32:26 "John 663… they are spirits and they are power" → John 6:63, "they are spirit, and they are life" with his gloss "they are power" kept.
+- 34:05 "soor it's a big word… compound word" → "'Soteria' [unclear] is a big word" (Greek term guessed from context, flagged).
+- 37:44 "I'm praying for you that you are listening" kept as teaching exhortation, not transcribed as prayer.
+- 42:03 "acts 2032" → Acts 20:32; 43:27 "after conation" → "after [unclear]".
+- 44:36–47:24 song skipped (see notes).
+- 47:45 "the bomy that the things that are conceived" → "the Bible says that the things that are concealed" (Deuteronomy 29:29 in substance).
+- 49:14 "seeing the B around" → "seeing the [unclear] around".
+- 49:27 "if the parent to the word of God" → "if the parent [takes him] to the word of God" (bracketed insertion).
+- 51:06 "the words we are framed" → "the worlds were framed" (Hebrews 11:3).
+- 54:16 "one messages he was quoting in Prophet Angel" → "in one of his messages he was quoting Prophet Angel" (whose message, unclear; rendered neutrally).
+- 56:12 "the Barian Church in the act of apostle" → "the Berean church in the Acts of the Apostles".
+- 58:33 "colians says empty bling" → "Colossians says empty blabbing" (book name as captioned; the phrase is Colossians 2:8 in substance, flagged).
+- 01:01:28 "friends soest for you" → "Friends [unclear] suggest for you".
+- 01:04:33 "do not do not enough in you" → "do not do [unclear] in you".
+- 01:07:14 "guide him to not with your own sin" → "guide him, not with your own [unclear]".
+- 01:10:14 "Romans 1:1 16:17" → Romans 1:16–17.
+- 01:10:24 "Luke 8 ver1" → Luke 8:11 (the verse read).
+- 01:11:27 "we have seen God General CA men" → "we have seen God [unclear] men whose two legs are not the same length".
+- 01:11:47 "pastor Jerry" name as captioned, uncertain.
+- 01:14:46 "papin / paping when they dedicate their children" → "[unclear] when they dedicate their children" (term not guessed).
+- 01:15:07 "secondth 13 says we are born again" → "First Peter 1:23 says we are born again" (the verse he means; flagged).
+- 01:15:47 "some fell in good soil some on they that se" → "some fell in good soil, some on [unclear]".
+- 01:16:46 "talk papen family" → "talk about the [unclear] family" (family name unresolved).
+- 01:18:18 "now doing what are wonders" → "now, doing what [unclear] wonders".
+- 01:19:56 "refuse to S your" + 01:20:03 "feeling" → "refuse to sow your [unclear]… do not sow your feelings" (first object unresolved).
+- 01:23:12 "speak what bettered utterances" → "speak [unclear] utterances".
+- 01:24:26 "get of rice… 50 Lo of rice" → "get [unclear] of rice… fifty [unclear] of rice" (quantities not guessed).
+- 01:24:49 "John 417 say as he is so are we" → "John 4:17 [unclear] says, as he is, so are we" (the saying is 1 John 4:17; his reference as captioned, flagged).
+- 01:25:44 "three is not we take you to nowhere" → "[unclear] will take you nowhere".
+- 01:29:55 "the peace of God that def" → "the peace of God that [unclear]", completed by sense in the next paragraph (Philippians 4:7 in substance).
+- 01:35:01 "Isaiah 66:2… contract spirit" → "contrite spirit".
+- 01:39:52 "take two pen or two" → "take two pence, or two [unclear]" (Biafran-war money denomination unresolved).
+- 01:43:15 "he smash you turn a Tre it to come and cut you as a sword… come a CH from somebody's way" → rendered by sense with two [unclear].
+- 01:45:23 "not to which people think a back up" → "not to [unclear] people think, a backup".
+- 01:52:35–01:53:01 version exchange (ASV/other version/King James) kept as spoken; Psalm 138:7 completed to standard wording.
+- 01:53:30 "everything defy men" → "everything to defy [unclear] men"; 01:53:44 "the sity to do that" → "the [unclear] to do that".
+- 02:01:53 "fear not Michael" → "Fear not, Abram" (Genesis 15:1).
+- 02:04:45 "for you to man Power don't pity him" → "for you to man power, do not pity him" (phrase as captioned, flagged).
+- 02:09:58 "he was too" → "he was too [calm]" (bracketed completion).
+- 02:11:59 "the one that the results" → "the one that [gets] the results" (bracketed).

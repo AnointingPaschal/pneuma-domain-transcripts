@@ -1,0 +1,57 @@
+# Corrections / uncertain decodes — Queue 120
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (2) or rendered by clear sense / dropped where the garble was a non-essential modifier:
+
+- Throughout: "auction" → "unction"; "control eye" kept as his spoken term and glossed by him as ignore; "cabash" (00:35) in skipped prophecy; "puppet/poop" → "pulpit"; "eye service" kept as spoken idiom; "tohu bohu" from "to boo / toou boho"; "emerus" → "emeritus"; "wall" → "word" (01:00:12).
+- 00:48–01:19 eagle/serpent sound effects ("Bo", "bam") rendered as prose actions.
+- 02:48–02:55 "gol three … 426 NSK blue color" → "a Golf 3, blue in colour"; registration detail dropped as garbled.
+- 03:04–03:11 gate/music aside rendered by sense; names as captioned (Tony).
+- 03:14–03:20 town and "Ro Matas the resident pastor of PDM" → town and name dropped as unresolved; office kept.
+- 03:55–04:10 daughter's town and "a head bik coming from Junction" → rendered generically ("she came"); no name guessed.
+- 05:20–05:34 policeman/road/sign place names unresolved, rendered generically.
+- 05:57 "God RW to redeem" → "God came to redeem" by sense (flagged).
+- 06:56–07:22 "ananas / Act of apostle chapter n / soul of tus" → Ananias, Acts 9, Saul of Tarsus.
+- 08:39 "obuka" crusade town dropped as unresolved.
+- 09:30 "artics" → "artists"; 09:52 "Ras kimono" kept as captioned (reggae musician, died 2018 as spoken).
+- 11:03 "smoke kbo" → "smokes" (substance name dropped; cannabis named by him at 11:07).
+- 11:58 "not telling you meor" → rendered by sense as not telling what is in the Bible (flagged).
+- 12:58–13:05 "PR and Aquilla" → Priscilla and Aquila.
+- 13:16–13:28 John Mark house/Jaffa/Benjamin background garbled; rendered generically without guessing place names.
+- 14:47–15:26 Acts 16 song lines skipped as singing; "AB verion" unresolved and dropped.
+- 16:44–16:57 "kadona … swallow my speech" → Kaduna, swallowed my spit.
+- 17:23 Hosea 12:13 as captioned.
+- 19:09–19:20 Hosea quotation completed to standard wording.
+- 20:09–20:12 "write out of when your water is okay" → rendered by sense (flagged).
+- 22:37–22:44 Andrew aside rendered by sense; fragment dropped.
+- 24:04–24:10 "driving vvo and P in town" → "driving a Volvo in town" (second car dropped).
+- 24:46–24:52 "David Mark will be" protocol aside rendered by sense; fragment dropped.
+- 25:19–25:22 room/dust garble rendered generically; 25:36–25:45 air-conditioning/thinking-well garble rendered by sense (flagged).
+- 27:05–27:14 shop/toothpaste/managing-spell garble rendered by sense.
+- 28:38–28:53 children's names: "Z way" dropped as unresolved, "Faithful" kept as captioned; appointment garble rendered by sense.
+- 29:44 "village the Linton" → "village project" by sense (flagged).
+- 31:03–31:15 "Pingo" → "piggy bank"; gate/money fragment rendered by sense.
+- 34:20–34:44 "rest system … effortless Zone" kept; Hebrews 4 readings completed to standard wording.
+- 36:04 "3.5 million people" kept as spoken.
+- 37:35–37:40 "NYC Camp orientation Camp … coers" → NYSC orientation camp, corps members.
+- 40:29 "a Pichu agent" → "such an agent" by sense (flagged).
+- 40:42–40:50 named-pastor money prophecy skipped entirely per rules; name and figure not transcribed.
+- 41:13–42:10 rain/unction recollection rendered by sense; "H" (42:05) and time detail dropped.
+- 43:29–43:49 Genesis/place garble rendered by sense; "fell off the first" dropped.
+- 43:54–44:04 "give no place to the devil" attributed by him to Paul in Thessalonians, kept as spoken; "PhD in as as an" → "PhD in it" by sense.
+- 44:23 "Soo and Lagos" → "Sokoto and Lagos" by sense (flagged).
+- 45:40–45:46 "fullin Ning full" → "Fulani herdsmen" by sense of the land-takeover typology (flagged).
+- 46:34–46:49 "look 24 … act 1 18 … at two" → Luke 24, Acts 1:8, Acts 2.
+- 47:22 "a Sherine of the Holy Ghost" → "a carrier of the Holy Ghost" by sense (flagged).
+- 48:02–48:17 "house of kenos … team bam fire" → house of Cornelius; Acts 10:44 as captioned.
+- 48:31–48:49 gas-cylinder illustration: "guy cylinder / guy station" → gas cylinder / gas station; aperture detail by sense.
+- 49:08–51:13 hymn lines ("Jesus is enough", "rest beyond the river") rendered as quoted; congregational singing skipped.
+- 51:23–52:34 missionary-ship recollection rendered by sense; university/school/flogging-nurses garble dropped to its clear sense.
+- 53:25–53:53 "in the cross" hymn completed to standard wording ("be my glory ever, till my raptured soul shall find rest beyond the river").
+- 54:35 "a light that enter for 1984" → name unresolved, kept as [unclear]; Ark/fifty-thousand-capacity/no-pillar details as captioned, "first T" → "first auditorium" by sense (flagged).
+- 55:38–55:48 "AKA religion … wall from people" → rendered by sense as block-and-cement religion.
+- 56:00 "become caricature man" rendered by sense; Hebrews 4:10 completed to standard wording.
+- 57:10–57:47 Tower of Babel/scaffolding/cement garble rendered by sense; "scarer" → scaffolding (flagged).
+- 57:54 "Matthew 12:36 … abundance of the heart" → Matthew 12:34 (the abundance-of-the-heart saying; flagged as a correction).
+- 59:30–59:56 "Ben or DD Kum" → "Daddy G.O." by sense, first name dropped as unresolved (flagged).
+- 01:00:14–01:01:12 preacher/bloggers/pornography counsel and drinking counsel rendered as spoken; "God will bless just mayor … mayored … May book" → Myles Munroe / mentored / Myles' books by sense (flagged); recording ends mid-sentence.
+- 23:20 "beautiful Serene [unclear]" and 54:35 name are the 2 [unclear] retained in the transcript.

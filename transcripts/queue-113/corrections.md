@@ -1,0 +1,69 @@
+# Corrections / uncertain decodes — Queue 113
+
+Caption quality poor in worship, moderate to poor in teaching; Nigerian English and Pidgin heavily misheard. One [unclear] remains in the transcript; other uncertain decodes were rendered by clear sense, rendered generically, or dropped as fragments, as listed here:
+
+- Throughout: "num/human domain" → "Pneuma Domain"; "inuka/usuka" → "Nsukka"; "bong/B great" → "Borngreat"; "res SE/rest see" → "Red Sea"; "M burier/mass barrier" → "mass burial"; "modah" → "Mordecai"; "hmon/hon" → "Haman"; "bam/balac" → "Balaam/Balak"; "meib" → "Mephibosheth"; "dead walks" → "dead works"; "salmon" → "sermon"; "Jim tongin" → "Gymtonguing" (announcement, skipped).
+- 41:04–41:54 opening teaching decoded from garbled captions ("death riging" → "death reigning", "heav man of God" → "heavy man of God", "Consciousness" kept as spoken).
+- 44:42–44:56 "Mig competing with you for knowing he's in the realm of immortal" → "Satan is competing with you for knowing. He is in the realm of the immortal" (subject restored from context).
+- 47:09–47:14 title phrase "the fight that Satan cannot win" as captioned; display title taken from his repeated wording "battles that Satan/the devil cannot win".
+- 51:48–52:17 "prophetically the pmon pi it in Psalm 127" → "prophetically the psalmist put it in Psalm 127"; "HS of God and Joint her" → "heirs of God and joint heirs".
+- 52:24–52:27 sound-engineer aside ("please can you walk on this sound I'm really shouting here") dropped as non-teaching.
+- 53:50–54:02 ladies' illustration kept faithfully as spoken, including "I just didn't want BN the baby" → "I just did not want to born the baby then" (Pidgin kept).
+- 56:13–56:27 demon-return teaching: "enough of religious dead walks you can give yourself break" rendered by sense.
+- 57:53–58:05 "accuser of our Brethren have is down daily doing it" → "the accuser of our brethren is down daily doing it" (flagged).
+- 58:21–58:49 supplication definition rendered by sense; "prayer with season" kept as spoken.
+- 01:02:46–01:02:56 "to hubo of Genesis 1:2... Earth was noil and void" → "the tohu of Genesis 1:2... earth was null and void" (flagged).
+- 01:03:09 book list order as captioned (Genesis, Deuteronomy, Numbers, Exodus) kept as spoken.
+- 01:05:04–01:05:10 "The thing came into the Goden Jesus came as our representative" → "The thing came into the garden; Jesus came as our representative" (flagged).
+- 01:06:10–01:06:18 "confirmed PhD holder of on that mean w about" → "confirmed PhD holder on that ministry" (fragment rendered by sense).
+- 01:07:36–01:07:44 "just like Dr ber is based in usuka and she also have an office in" → "just like a doctor is based in Nsukka and she also has an office elsewhere" (name and second place unresolved, rendered generically).
+- 01:08:48–01:09:03 Sunday-school choir line and Isaiah 14 proposal rendered by sense.
+- 01:11:21–01:11:35 "that's my fi I'm major in history pathology so cancer is my FEI" → "that is my field. I majored in histopathology, so cancer is my field" (flagged).
+- 01:13:14–01:13:36 "Holy Ghost koboko" kept as spoken idiom; "he weakened it Church" → "it weakened the church".
+- 01:14:20–01:14:31 "so infin so so in significant" → "so infinitesimal, so insignificant".
+- 01:15:02–01:15:09 "God is a Creator and the Devil Himself is a Creator" → second word rendered "creature" by his own argument (flagged correction).
+- 01:18:32–01:18:38 "in the Book of Genesis behind them is pharaoh" → rendered "in the Book of Exodus" (the Red Sea account; flagged correction).
+- 01:21:13–01:21:16 "don't be carried away by Blood pattern" kept as "blood pattern" as captioned (uncertain idiom).
+- 01:23:31–01:23:40 "didn't call me as a pastor" → "He did not call me as a pastor only" (completion flagged).
+- 01:28:18–01:28:28 "if the man say planner or Banner can't reverse it so God he SS in his voice" → "if the man speaks, He cannot reverse it" (unresolved words dropped).
+- 01:28:31–01:28:45 prophets/abracadabra passage rendered by sense; "go carry them on alive" → "God carries them home".
+- 01:29:13–01:29:27 "throw pendants... change them from poat to whatever" → "throw money... change them from purgatory to whatever" (flagged).
+- 01:29:42–01:29:49 "divers are so much on the pulit... chewing G... go for their canceling" → "diviners are so much on the pulpit... chewing gum... go for their counselling".
+- 01:32:48–01:33:00 "spiritual man judgeth all things but he himself" completed to standard wording "but he himself is judged of no man".
+- 01:33:36–01:33:48 oracle definition and "one Word and Wonders weekend" ("miss one that wonders weekend") rendered by sense.
+- 01:37:05–01:37:15 "not of Incorruptible seed but of the SP or SP of God or what we call the spammer" → "not of corruptible seed, but of the sperm of God, or what we call the sperma" (flagged).
+- 01:37:48–01:38:01 "house of Eli where of and house were sleeping with women" → "Hophni and Phinehas were sleeping with women"; "they cabit together" → "They cohabited together" (flagged).
+- 01:38:06–01:38:13 "cross river to go in a bing school... returning with the appar of Jehovah" → "Cross River... boarding school... apparel of Jehovah".
+- 01:39:30–01:39:42 communion biscuit/demon passage rendered by sense; unresolved clause dropped.
+- 01:42:10–01:42:21 fuel-price escape declarations skipped as prophecy/declaration; general "I have escaped" teaching kept once.
+- 01:43:14–01:43:24 "my side is not withstanding my God is the factor" → "My God is the factor" (fragment dropped).
+- 01:45:30–01:45:39 "fast and be and bearingless and be putting one Faith" → "fast and be putting on a face" (flagged).
+- 01:45:53–01:45:57 will illustration name "chinan" unresolved → rendered "my child".
+- 01:46:27–01:46:45 "look into the sanus I design their heart... we don't play them on because I'm not an... I Bush it you" → rendered by sense, fragments dropped.
+- 01:47:46–01:47:59 "my members inuka are 80% un staff how much is your salary even your BC can't take 600,000" → "My members in Nsukka are eighty percent not staff. How much is your salary? It cannot be six hundred thousand, except it is stolen money" (flagged).
+- 01:48:37–01:48:50 land illustration: "are you wait I can't wait till land become 40 million... give us so so so million" rendered by sense; figures as captioned.
+- 01:49:09–01:49:15 "they carry my go can kill anybody because of me they have the motive I'm a lonely burden Bearer <redacted>" → "they carry my God [unclear]. Can kill anybody because of me? They have the motive. I am a lonely burden bearer." This is the one remaining [unclear].
+- 01:49:59–01:50:16 community name "am menu" unresolved → rendered "that community"; "I gr their Road" → "I graded their road".
+- 01:50:55–01:52:00 Dangote/Dunamis cement and president/malam illustrations rendered by sense; names "D", "dunam", "osa", "Ado", "mea", "aass", "Baba" partly unresolved and mostly rendered generically or dropped. Transcribed as his illustrations, not verified.
+- 01:52:28–01:53:31 Mephibosheth account: "a lamb is not supposed to appear" → "A lame man is not supposed to appear"; "seven lepers" kept as spoken; "LBA" → "Lo-debar"; "Zeba" → "Ziba"; partner name unresolved → "the other side".
+- 01:55:14–01:55:42 "I'm rich as a result of church without words... this 60 by 100 call you see Square me whatever" → fragments dropped, sense kept.
+- 01:56:16–01:56:29 choir-leadership passage rendered by sense; unresolved fragments dropped.
+- 01:59:07–01:59:35 "B great have empty l b great have cath... if you don't have res before I come" → "Borngreat has emptied churches... If you did not have results before I came" (flagged).
+- 02:00:38–02:01:03 Acts 23:11 applied to himself with place list (Nsukka, America, Europe, South Africa, North Africa, Afghanistan, Kuwait, Saudi Arabia, Islamic nations) kept as spoken teaching application; "that beard witness" → "you witness".
+- 02:04:24–02:04:42 orphans/less-privileged passage rendered by sense; unresolved fragments dropped.
+- 02:05:36–02:05:49 "at G that was the battle... if it be that will" → "at Gethsemane... If it be Thy will".
+- 02:06:19–02:06:25 "the battle forance you are the head" → head-and-not-tail promise kept, fragment dropped.
+- 02:07:58–02:08:24 channel names rendered as captioned (LoveWorld, Christ TV, Celebration TV, Dunamis, Salvation TV, Dove TV, Redemption TV); "asaz" → "Al Jazeera" (flagged); "K is on" → "Koinonia is on" (flagged).
+- 02:09:27–02:09:49 listening-to-himself passage rendered by sense; grammar joke fragments dropped.
+- 02:09:55–02:09:58 "there is a cancer from within" → "there is a counsellor from within" (flagged, by context).
+- 02:10:38–02:10:41 "Paul said to whom you use your member to I" → "Paul spoke of yielding your members" (fragment completed generically).
+- 02:12:04–02:12:17 "battle the enemy cannot lose" self-correction rendered to "cannot win" sense; Luke 6:48 as named.
+- 02:12:36–02:12:50 John 4:37-39 "reap where you best no labor... Jesus be and brought us in" → standard wording "reap whereon ye bestowed no labour... Jesus brought us in".
+- 02:14:04–02:14:10 "when I see pcj where he is today" → "when I see a man where he is today" (initials unresolved, rendered generically).
+- 02:15:20–02:15:25 "when you do B and give them money" → "when you do bazaar and give them money" (flagged).
+- 02:16:32–02:16:43 petition passage: "address it to the president human domain Ministry International... when I see it against my I will tear it" → Pneuma Domain Ministry International, fragment dropped.
+- 02:18:02–02:18:11 "Psalm 1 verse1 he say it's like him that is planted" → rendered Psalm 1 in substance (planted-by-rivers wording is Psalm 1:3).
+- 02:19:44–02:20:02 "coming for fire reaz without transport... let him stand G" → "coming for rehearsal without transport... let him stand and watch" (flagged).
+- 02:20:30–02:20:44 "battle against a good fight of Fai... 10 minutes to cease" → "good fight of faith"; time fragment dropped.
+- 02:21:58–02:22:05 "resign from church and go to k and start contesting" → place unresolved, dropped.
+- Scripture quotations completed to standard wording throughout where captions garble them.

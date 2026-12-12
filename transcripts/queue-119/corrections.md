@@ -1,0 +1,56 @@
+# Corrections / uncertain decodes — Queue 119
+
+Caption quality poor; Nigerian English heavily misheard. Uncertain decodes kept as [unclear] in transcript (31) or rendered by clear sense:
+
+- Throughout: "so winning" → "soul winning"; "label/level" → "labour" (Hebrews 4:11); "the world" → "the Word" where context requires; "numa/new my domain" → "Pneuma Domain"; "harest" → "harvest"; "Bure/Bangre Clement" → "Borngreat Clement"; "Rama/Rema" → "Rhema Clement"; "koia/coria" → "koinonia"; "Al Contin" → "Aluta continua" (flagged).
+- 48:58 "Pastor Ken know posted" → "Pastor [unclear] had a post" (name not guessed).
+- 49:35–49:47 priest/sweat passage rendered by sense (Ezekiel 44 in substance, not named by him, so reference not added).
+- 51:14 "very Sous meal son's dinner" → "very sumptuous meal, his son's dinner".
+- 54:11 "change P me" → "changed [unclear]" (person not guessed); the Romans 10:12 turnaround story's subject likewise [unclear] at 57:09.
+- 54:40 "Paul writing to filon… without thy mind" → Philemon named as spoken; wording rendered by sense.
+- 55:01 "all breasted" kept as spoken (El Shaddai sense).
+- 57:47 Pastor Mike's morning word: thanks kept, no surname in captions.
+- 58:00 "friendy" → "frenzy"; 58:17 "WR" → "Word".
+- 01:02:22–01:02:27 "harest first and foremost is spiritual" kept; music markers in captions ignored.
+- 01:08:08 "K say fire everywhere" → "fire sparked off everywhere" (fragment dropped).
+- 01:12:07 "in Kona… living faith" → "in [unclear]… Living Faith" (place not guessed).
+- 01:13:22 "one powerful car leged this Ben car" → "one powerful car, a Mercedes-Benz, the current edition" (flagged).
+- 01:14:03 Sister Elizabeth story kept as spoken; "one konian like that" dropped as unresolved.
+- 01:19:06 thirty-nine disease headings claim transcribed as preached.
+- 01:20:08 "K was talking about a woman" → "[Unclear] was talking about a woman" (name, possibly a well-known healing minister, not guessed); same at 01:21:23 "when Heen saw" → "when [unclear] saw".
+- 01:24:42 "naked wire" kept as spoken illustration.
+- 01:26:57 "K is it spiritual ignorance" → fragment dropped, sentence kept by sense.
+- 01:29:00 "we had the C and the color" → "we had the [unclear] and the [unclear]".
+- 01:30:56 "Angela… Ina business" → "Angela… in a business" (name as captioned, flagged).
+- 01:32:16 "mother of General moo" → "mother of [unclear]" (name not guessed; not assumed to be the Q110 song teacher).
+- 01:41:53 "like OB would say build to last" → "like [unclear] would say, 'Built to last'".
+- 01:44:44 Pastor Mike fire/water, stone/hammer saying rendered by sense.
+- 01:48:30 "Dr CH… asking God for… asking God fora" → "Dr [unclear]… asking God for [unclear]… asking God for [unclear]" (amounts not guessed).
+- 01:49:03 "reading in n… chariots" → "reading in [unclear]… chariots" (book not guessed).
+- 01:54:05 fuel "1,5" → "1,500" by sense of the period (flagged); 4,000 as captioned.
+- 01:55:22 "such a ginging person… jingim" → "such a [unclear] person"; second occurrence rendered by sense and dropped.
+- 01:56:20 prayer-meeting form/bench story rendered by sense ("form" kept as Nigerian English for bench).
+- 02:00:20 "Le son" → "[unclear]" (demon-rearranging story subject not guessed).
+- 02:01:49 "was saying that he has never come to a point" → "[Unclear] was saying…" (subject not guessed).
+- 02:06:23 "I will move to a… arrive in Suka" → "I will move to [unclear]… arrive in [unclear]" (places not guessed).
+- 02:09:56 "project of light" fragment dropped; bright-cloud teaching kept.
+- 02:10:26 "in NYC Camp" → "in [unclear] camp".
+- 02:12:48 "there is Tony already" dropped as prophecy fragment.
+- 02:13:28 "tlb" → Living Bible as named; Philippians 4:13 completed to that reading.
+- 02:17:43 Sister Sophia bucket-of-water illustration kept as spoken.
+- 02:24:53 "telling the auar to report" → "telling the altar to report" (flagged); temperature figures 120/5 degrees as captioned.
+- 02:27:27 anointing passage rendered by sense (1 John 2:27 in substance, not named, so reference not added).
+- 02:28:30 Benny Hinn book reference as captioned ("Ben benim"), flagged.
+- 02:28:49 "in kardona 2004… Pastor ose" → "in [unclear] in 2004… Pastor [unclear]"; John 15:16 completed to standard wording.
+- 02:30:57 Pastor Rhema Clement quote rendered by sense; 02:31:16 "ACC Bank J they gave me" → "[unclear] they gave me" (object not guessed).
+- 02:32:30–02:33:13 Hagin/Kenyon/Copeland history rendered by sense from garbled captions ("Papa Heen/Hegen" → Papa Hagin; "kenon Material" → Kenyon material; "K Copan… Gloria and cop" → Kenneth Copeland, Gloria Copeland) — flagged as decoded names.
+- 02:35:01 2 Kings 3:17 completed to standard wording; Zechariah bright/white cloud wording as spoken.
+- 02:37:36 "kingdom see" → "those who give to the kingdom" by sense.
+- 02:40:35 "eat paper soup in M's house" → "eat pepper soup in [unclear]'s house".
+- 02:41:09 "Dockers tabita" → Dorcas/Tabitha; "Coro" → Cornelius (flagged decodes).
+- 02:44:15 John 4:38 Passion reading rendered in substance; Ruth/Naomi/Boaz names corrected ("Bas" → Boaz).
+- 02:45:01 "they all carry D" → "they all carried [unclear]".
+- 02:45:28 Abraham wife/Lot passage rendered by sense as spoken.
+- 02:45:57–02:46:17 Ruth/Moabite/Ammonite/Lot's daughters passage rendered by sense; "product of Brewery and raping" → "product of [unclear]" (not guessed).
+- 02:46:42–02:49:18 Rahab/Salmon/Tamar/Judah/Zarah/Pharez/Boaz genealogy corrected to biblical names ("samon/salon" → Salmon; "farz" → Pharez; "oby/Jason" fragments dropped); Matthew 1:5 completed; "de-prostituted" kept as coined by the preacher.
+- 02:50:45 "in land" → "in [unclear] land"; 02:51:52 "see yourself in AO" → "see yourself in [unclear]".

@@ -1,0 +1,53 @@
+# Corrections / uncertain decodes — Queue 111
+
+Caption quality poor to moderate; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (48) or rendered by clear sense:
+
+- Throughout: "bet" → "birth" where the sense is birthing people/kingdom; "gole" → "Google" (the wise-men and Apostle-visit illustrations); "painters of garri" kept as the local measure as spoken; "shakara"-type idioms rendered by sense; "inuka/usuka" → "Nsukka"; "heala" → "Igala" (proverb); "brain seeding" → "cloud seeding" (Dubai); "antic Covenant" → "anti-covenant".
+- 23:12–27:14 pre-teaching talk, oracle recap and testimonies skipped (see notes.md); teaching taken from 27:17.
+- 28:33 "Prophet John in Luke 1 vers no come on like John 1:29" → John 1:29 as he corrected himself.
+- 29:29 "auction that brought me to the forest" → "unction"; "Bishop will not make much of the noise… water… Salem City" rendered as spoken, sense flagged.
+- 30:25–30:28 "Israel needed it out of flesh" → "Israel needed one, out of the flesh" (flagged).
+- 30:42 phrase before eating with the witch of Endor unresolved → [unclear].
+- 31:47 "talking to them in any" → Word and Wonders context rendered by sense (flagged).
+- 32:15–32:19 wise-men tracing passage rendered by sense; "1 million on the spot" kept as spoken.
+- 33:18 plastic wedding-gift item unresolved → [unclear]; department/uniform/coaster-bus illustration rendered by sense.
+- 35:06–35:30 Google reroute aside partly unresolved → [unclear] in part; "Nigerians now speaking with Google map" kept.
+- 35:54–36:18 Balaam/Balak exchange wording partly unresolved → [unclear]; "the shout of a king is among them" completed to Numbers 23:21 wording.
+- 37:47 "Takum" and 38:07 "Wukari" place names inferred from Taraba context (flagged); 38:19 host's remark → [unclear]; 38:56 prophetic phrase → [unclear].
+- 40:55 Revelation 3:8 completed to standard wording; 41:50 clause on John's book → [unclear].
+- 43:18 Psalm 115:16 rendered in substance; congregational repeat not transcribed.
+- 48:45–48:50 "well was re-dug yesterday" in a skipped declaration.
+- 50:27 Ethiopian eunuch: "JP" title kept as spoken; Isaiah reading and Philip's question completed to Acts 8 sense.
+- 53:11 COVID-era doctor friend's name/qualification unresolved → [unclear]; Chinese/Egyptian embassies and Maitama patients as captioned.
+- 56:11 reason for not leaving the campus fellowship → [unclear].
+- 57:53–58:35 manual-gear/molue sound effects rendered phonetically, parts [unclear].
+- 60:33 hymn line after "Jesus" → [unclear].
+- 62:51–63:05 food bought for Enugu Night of Glory → [unclear].
+- 67:25 "pump/[unclear] your life" and 68:53 "people treated me [unclear]" left unresolved.
+- 69:58–01:10:21 range join: sentence on the angel slap completed without the garbled tail; opening thanksgiving/"angel slap me" fragment dropped as unclear.
+- 01:11:03 "Shalom" → "shallow shore" by sense; Peter's catch details (right side, daytime) kept as spoken.
+- 01:13:15 "so winning" → "soul-winning" (in skipped declaration).
+- 01:15:05–01:15:34 GST-course complaint and the name "Andrew" in skipped individual ministry; name dropped as uncertain.
+- 01:23:04–01:23:08 Jacob begging for a bed / naming nothing as his own rendered by sense (flagged).
+- 01:24:50–01:24:56 speckled/spotted animals idea completed to Genesis 30 sense.
+- 01:27:29–01:27:42 woman selling in her shop → [unclear] in part.
+- 01:28:21–01:29:24 captions largely missing amid laughter; skipped as unintelligible, nothing invented.
+- 01:30:28 "use God's word as a lip" → "as a guide" by sense (flagged).
+- 01:31:37–01:32:00 okadas/keke illustration partly → [unclear].
+- 01:32:52–01:33:25 garbled names ("justs kopan papa Bishop AP") dropped; teaching kept.
+- 01:36:22–01:38:11 community/land-takers' identity and morning-ritual names garbled, rendered generally or omitted.
+- 01:41:46 place of Paul's crusade after stoning → [unclear].
+- 01:43:10–01:43:37 Nsukka state-capital prophecy rendered as spoken.
+- 01:45:54 captions "second king chapter 6" and "Elijah" corrected to 2 Kings 6 and Elisha; 01:46:31 "seven lepers" corrected to four lepers (2 Kings 7).
+- 01:49:09 Dubai cloud-seeding flood rendered as spoken.
+- 01:51:22–01:52:19 NIIT Nigeria in Kaduna, UK company project and Linux description partly → [unclear].
+- 01:54:01–01:54:41 Kogi journey destination, what he drinks before travelling and music wording → [unclear] in part.
+- 02:00:32–02:01:52 garri measure, salon/barbing prices and "[unclear] in Africa" left unresolved in part.
+- 02:02:02–02:03:16 hotel-lodging family illustration, smoked-substance wording (decoded from context as cannabis) and one sentence → [unclear] in part.
+- 02:04:56 "packaging" kept as spoken; 02:06:00–02:07:26 September-to-remember fasting and Methuselah/nine-children school-fees illustrations partly → [unclear].
+- 02:08:18 "your head will be big" rendered by sense; 02:10:29–02:11:31 breath/carbon-dioxide wording and "servicing the [unclear] in me" left unresolved in part.
+- 02:14:03–02:14:19 snoring illustration names → [unclear].
+- 02:14:38 "Hebrews 4:11" rendered as cited for faith in God's promise; reference may be mis-cited or misheard (flagged).
+- 02:15:30 "stinginess is a door to [unclear]" left unresolved.
+- 02:16:29–02:17:44 rat-and-cabin-biscuits and primary-school popcorn illustrations partly → [unclear].
+- 02:23:49 village outreach name in skipped closing prayer unresolved.
