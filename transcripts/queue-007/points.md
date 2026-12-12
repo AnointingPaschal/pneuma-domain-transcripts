@@ -25,5 +25,4 @@ Speaker: Pastor Mathias Okoh (Guest Minister) · Uploaded 15 November 2020 · Pr
 
 ## Key quotes (as captioned)
 
-- "I have made him thy lord"
 - "God sees the end from the beginning"
