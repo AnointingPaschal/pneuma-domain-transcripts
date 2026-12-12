@@ -60,10 +60,10 @@ Speaker: Apostle Borngreat Clement · Uploaded 24 November 2020 · Preaching 00:
 ## Key quotes
 
 - "We are not just a biological accident or a statistical agent to occupy the earth, as it were."
-- "whatever is not found in God cannot be found in you."
-- "So righteousness is right standing before right living in the New Testament"
+- "Whatever is not found in God cannot be found in you."
+- "Righteousness is right standing before right living in the New Testament."
 - "The church is not a building; the church is the born-again in the building."
 - "He hates sin, but He loves sinners."
-- "your flesh cannot be born again."
+- "Your flesh cannot be born again."
 - "Grace is to be received."
 - "The old is just a picture of the reality, which is the new."
