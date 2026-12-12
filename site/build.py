@@ -324,6 +324,9 @@ def main():
     # ---- robots + sitemap ----
     write(os.path.join(DIST, "_headers"),
           "/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/search.json\n  Cache-Control: public, max-age=300\n")
+    # Google Search Console ownership verification (property added 2026-12-12) — never remove
+    write(os.path.join(DIST, "google9e5933e4a24a942a.html"),
+          "google-site-verification: google9e5933e4a24a942a.html")
     write(os.path.join(DIST, "robots.txt"), f"User-agent: *\nAllow: /\nSitemap: {T.SITE_URL}/sitemap.xml\n")
     from datetime import date as _date
     today = _date.today().isoformat()
