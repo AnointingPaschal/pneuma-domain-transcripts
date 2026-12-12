@@ -1,0 +1,98 @@
+# Notable Points — Bringing Out the Unseen in Prayer
+Speaker: Apostle Borngreat Clement · Uploaded 17 November 2024 · Preaching 28:47 – 01:50:54
+
+## Points
+- **Entering realms in worship** — After the worship he explains that preachers go through much that people do not know: in worship he enters realms and God can show him ten years' vision in a few minutes of song. The problem for many is not getting into the realms but hearing things there that cannot be expressed in human language (1 Corinthians 14) and needing discipline to bring that language down so people can understand and decode it.
+- **The unseen is the new creation's habitat** — The announced topic is "Bringing Out the Unseen in Prayer": there is a realm of the unseen, which is the habitat of the new creation, but long acquaintance with the natural realm leaves people not knowing what to do there. The unseen is the realm of reality, and church is where people learn, journal and pen in hand, rather than chasing prophecy and binding imaginary demons.
+- **Ideological demons and witchcraft** — Much bondage is ideological, including a demon of poverty in the mind. Witchcraft works as a spell cast by words, keeping a man back like David, who stayed from war and saw Bathsheba (2 Samuel 11); malice is its doorway, and a coven is fellowship turned against people, while true fellowship is fellow and ship together.
+- **The incarnation trapped sin** — The great mystery is that the Spirit became flesh and dwelt among us (John 1:14): God left His realm and became man as a setup to trap Satan's system and the sin supported in the flesh, which He could not have dealt with otherwise.
+- **The taken life** — The submitted, taken life is taken over by what it yields to, as a drunkard is taken by drink and a lawyer by the law; so the believer becomes healing and becomes prayer, rather than merely seeking them. Prophecy in this realm goes beyond the natural, knowing about a fuse, a mechanic or bags of cement before the natural shows it.
+- **Men before Adam** — Man created in God's image and likeness (Genesis 1:26-27) came out of the unseen; there were beings referred to as men before that man, as Job's questioning (Job 2:9; 38:4) and the elders and living creatures around the throne (Revelation 4:4-7) show. Making disciples of all nations (Matthew 28:19) is one-on-one work that transmits God to a generation.
+- **Void, war in heaven, and an infinitesimal devil** — God did not create the earth without form and void (Genesis 1:1-2); something led to verse 2, explained by Michael's war with the dragon (Revelation 12:7-9) in the second heaven. A creature cannot fight the Creator, so the devil is infinitesimal beside God and is revealed by light.
+- **Our dwelling place** — Psalm 90, written by Moses, says the Lord has been our dwelling place in all generations (Psalm 90:1): God's ideology is to bring a man back to where he was in God, in Christ (2 Corinthians 5:17), known before he was formed in the womb (Jeremiah 1:5). Moses lamented seventy years yet died at one hundred and twenty (Deuteronomy 34:7) without partaking of the divine nature (2 Peter 1:4), so seventy is a lament, not a portion.
+- **Created and formed** — Genesis 1 proposes man in God's utterance; Genesis 2:7 forms him from dust and breathes into him in an introduction ceremony uniting created spirit with formed body, and man became a living soul. That soul died the day Adam ate from the tree of knowledge (Genesis 2:17); God wanted Adam operating by knowing, as when he named the animals without query (Genesis 2:19-20).
+- **How to pray** — Men ought always to pray and not faint (Luke 18:1): the time is always, the posture anywhere, even in dreams, and laziness in prayer is surrender to Satan. Prayer follows the Lord's pattern — worship, adoration, thanksgiving, kingdom first (Matthew 6:33) — and utterance in God's image joined with belief converts dream experiences, for all things are possible to him that believeth (Mark 9:23).
+- **Work, not job** — Man is wired with abilities Satan suppresses through fear. Civil servants are not designed to be rich; the little money must be converted and multiplied with ideas, because God did not give Adam a job, He gave Adam work, and from the work created a job. Africa must become job creators, not job seekers, and a man's work is in his purpose.
+- **Psalm 90 read, and the board** — Reading Psalm 90:2-10, threescore-and-ten is seventy, Moses lamenting iniquity and secret sins before God. On the board he draws the tabernacle: outer court, holy place and holies of holies as flesh, soul and spirit, with the veil between, Jesus' pierced body being that veil (Hebrews 10:19-20). Body and soul are "besties" conspiring against fasting, while faith operates in the spirit realm anchored only on what is written.
+- **Life, secret place, torn veil** — Jesus came to give life more abundantly (John 10:10), already given; the holies of holies is the secret place of the Most High (Psalm 91:1), and the veil tore the day Jesus died (Matthew 27:51), releasing the secret activity into the atmosphere. God never sleeps (Psalm 121:4), so the spirit does not sleep either and dream activity continues.
+- **Measure and communication of faith** — God has dealt to every man the measure of faith (Romans 12:3, cited by him as 1 Corinthians 12), so faith is born in the new creation and nurtured, not grown from zero; great men of faith received the same measure and differed by labour and discipline. Faith becomes effectual when communicated (Philemon 1:6); uncommunicated faith is impotent.
+- **Consecration and Samson** — The prayer atmosphere of the North, consecration and isolation are pictured in Samson, whose Nazarite separation left Delilah the only one he could tell his secret to (Judges 13:5); Samson was innocent, consecration was his problem, and he is a picture of Jesus the Nazarene, the set-apart one (Matthew 2:23). The three three-thousands — with Samson (Judges 16:27-30), at Pentecost (Acts 2:41) and under Moses (Exodus 32:28) — picture three days, a thousand years being as a day (2 Peter 3:8).
+- **Divine project, authorized authority** — A soul God is working on must not be condemned: we are His workmanship, created in Christ Jesus unto good works (Ephesians 2:10), a divine project not abandoned. Jesus gave power and authority (Luke 10:19) to give orders, not only to bind, but authority must be authorized, unlike the seven sons of Sceva (Acts 19:14-16).
+- **What God buried under mercy** — The ark held Aaron's rod that budded, the manna and the tables of the covenant (Hebrews 9:4; Numbers 17:8) — controversial items God sealed under the mercy seat, so the church should not dig up every Sunday what God buried. The rod was Moses' own, delegated to Aaron, whom God made his prophet (Exodus 7:1); the Shekinah rests between the cherubim wings over the mercy seat (Exodus 25:17-22), as the cloud swallowed Moses on the mountain (Exodus 19:18).
+- **Body as temple** — Christ in you (Colossians 1:27) makes the body the temple of the Holy Ghost (1 Corinthians 6:19), without a veil; holiness is a state and realm first, not performance, and manufactured shrine items are not to be feared. Without the prayer atmosphere the flesh grows more than the spirit, and malice, jealousy and bitterness are symptoms that prayer has stopped.
+- **Eternal life against burial preaching** — One who came to give life does not take life (John 10:10), so quoting "the Lord gave, the Lord has taken" (Job 1:21) over a dead child shows eternal life is not understood; the devil is the killer to be stopped. God's eyes cannot behold iniquity (Habakkuk 1:13), hence the veiling; the thirty, sixty and hundredfold (Matthew 13:23) and Ezekiel's rising water (Ezekiel 47:3-5) map the three courts, and "the way, the truth and the life" (John 14:6) is tabernacle typology, life being the Holy of Holies.
+- **The veil done away in Christ** — Moses' veil (2 Corinthians 3:13-14) is the law's typology: preaching "thou shalt" veils preacher and hearers like a masquerade, while preaching Christ unveils who they are. His mock "God of Deborah, every Sisera must drink milk" sermon (Judges 4:19) shows veiled, emotional preaching extracting transport money, and seed-for-prayer seers have adopted Balaam's way (Numbers 22:17); thanks be to God who always causes us to triumph (2 Corinthians 2:14).
+- **Grace is a person** — Looking unto Jesus, the author and finisher of faith (Hebrews 12:2), with no God of Deborah or Elijah in the heart, a man sees vision in prayer, worship, reading, meditation and driving; faith is the victory that overcomes the world (1 John 5:4, cited by him as 1 John 3:8). Grace and truth came by Jesus Christ (John 1:17); Zechariah saw the menorah (Zechariah 4:2) and heard "not by might nor by power, but by my Spirit" with cries of "Grace, grace" (Zechariah 4:6-7).
+- **Three sources of light** — The outer court is lit by the sun, the middle court by the menorah, kept burning with oil manufactured from the tithe of grain brought to the storehouse (Malachi 3:10), and the inner court by glory itself: "Arise, shine, for thy light is come" (Isaiah 60:1). In the city the sun and moon are not needed, for God's glory is the light (Revelation 21:23), already fulfilled in resurrection. The recording cuts off mid-teaching on the outer-court preacher who changes topics until, by God's mercy, he enters glory.
+
+## Scripture references
+- 1 Corinthians 14:2 — speaking in the language of men and of the Spirit (chapter named, quoted in substance)
+- 1 Corinthians 1:27 — God uses foolish things to shame the wise (quoted in substance)
+- 2 Samuel 11:2 — David stayed back and saw Uriah's wife (quoted in substance)
+- John 1:14 — the Word became flesh and dwelt among us (quoted in substance)
+- Genesis 1:26-27 — man created in God's image and likeness (quoted in substance)
+- Job 2:9 — curse God and die (quoted in substance, attributed by him to friends)
+- Job 38:4 — where wast thou when I laid the foundations of the earth (quoted in substance)
+- Revelation 4:4-7 — twenty-four elders and living creatures (quoted in substance)
+- Matthew 28:19 — make disciples of all nations (quoted in substance)
+- Genesis 1:1-2 — in the beginning; earth without form and void (quoted)
+- Revelation 12:7-9 — Michael and his angels fought the dragon (quoted in substance)
+- Psalm 90:1-10 — our dwelling place; threescore-and-ten years (named, read)
+- 2 Corinthians 5:17 — if any man be in Christ (quoted in substance)
+- Jeremiah 1:5 — before I formed thee I knew thee (quoted in substance)
+- Deuteronomy 34:7 — Moses died at one hundred and twenty (quoted in substance)
+- 2 Peter 1:4 — partakers of the divine nature (quoted in substance)
+- Genesis 2:7 — formed man, breathed, living soul (quoted)
+- Genesis 2:17 — in the day thou eatest thou shalt die (quoted in substance)
+- Genesis 2:19-20 — Adam named the animals (quoted in substance)
+- Luke 18:1 — men ought always to pray (quoted in substance)
+- Matthew 6:33 — seek first the kingdom (pattern alluded, quoted in substance)
+- Mark 9:23 — all things possible to him that believeth (quoted in substance)
+- Hebrews 10:19-20 — boldness through the veil, His flesh (quoted in substance)
+- John 10:10 — life more abundantly (quoted)
+- Psalm 91:1 — secret place of the Most High (quoted)
+- Matthew 27:51 — the veil of the temple was rent (quoted in substance)
+- Psalm 121:4 — He shall neither slumber nor sleep (quoted in substance)
+- Romans 12:3 — the measure of faith (quoted; cited by him as 1 Corinthians 12)
+- Philemon 1:6 — communication of thy faith effectual (quoted)
+- Judges 13:5 — Samson a Nazarite from the womb (quoted in substance)
+- Matthew 2:23 — He shall be called a Nazarene (quoted in substance)
+- Judges 16:27-30 — about three thousand died with Samson (quoted in substance)
+- Acts 2:41 — three thousand added at Pentecost (quoted in substance)
+- Exodus 32:28 — three thousand fell under Moses (quoted in substance)
+- 2 Peter 3:8 — a thousand years as one day (quoted in substance)
+- Ephesians 2:10 — His workmanship, created unto good works (quoted)
+- Luke 10:19 — power and authority given (quoted in substance)
+- Acts 19:14-16 — seven sons of Sceva (quoted in substance)
+- Hebrews 9:4 — contents of the ark (quoted in substance; showbread named by him)
+- Numbers 17:8 — Aaron's rod budded (quoted in substance)
+- Exodus 7:1 — Moses a god to Pharaoh, Aaron his prophet (quoted in substance)
+- Exodus 25:17-22 — mercy seat and cherubim (quoted in substance)
+- Exodus 19:18 — the mountain in smoke and cloud (quoted in substance)
+- Colossians 1:27 — Christ in you (quoted in substance)
+- 1 Corinthians 6:19 — body the temple of the Holy Ghost (quoted in substance)
+- Job 1:21 — the Lord gave, the Lord hath taken (quoted)
+- Habakkuk 1:13 — eyes too pure to behold iniquity (quoted in substance)
+- Matthew 13:23 — thirty, sixty, hundredfold (quoted in substance)
+- Ezekiel 47:3-5 — water to ankles, knees, loins (quoted in substance)
+- John 14:6 — the way, the truth and the life (quoted)
+- 2 Corinthians 3:13-14 — Moses' veil done away in Christ (quoted)
+- Judges 4:19 — Jael gave Sisera milk (mock sermon, quoted in substance)
+- Numbers 22:17 — Balak's offer to Balaam (alluded)
+- 2 Corinthians 2:14 — thanks be to God who causes us to triumph (quoted in substance)
+- Hebrews 12:2 — looking unto Jesus, author and finisher of faith (quoted in substance)
+- 1 John 5:4 — faith the victory that overcomes the world (quoted; cited by him as 1 John 3:8)
+- John 1:17 — grace and truth came by Jesus Christ (quoted)
+- Zechariah 4:2 — the menorah (quoted in substance)
+- Zechariah 4:6-7 — not by might nor power; grace, grace (quoted)
+- Isaiah 60:1 — arise, shine, thy light is come (quoted in substance)
+- Malachi 3:10 — bring the tithe to the storehouse (quoted in substance)
+- Revelation 21:23 — no need of sun or moon, God's glory the light (quoted in substance)
+
+## Key quotes
+- "There is a realm of the unseen, which is the habitat of the new creation."
+- "The unseen is the realm of reality."
+- "Civil servants are not designed to be rich."
+- "God did not give Adam a job; God gave Adam work, and from the work He created a job."
+- "Grace is a person; He is the person of Jesus."
+- "You cannot be outstanding when you do not stand out in a generation."

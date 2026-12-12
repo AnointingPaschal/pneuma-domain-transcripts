@@ -1,0 +1,103 @@
+# Notable Points — Dealing With the Altar of Witchcraft
+Speaker: Apostle Borngreat Clement · Uploaded 18 November 2024 · Preaching 18:12 – 02:40:14
+
+## Points
+- **Witchcraft is not a bird** — The subject of witchcraft is what keeps the church where it is, yet everybody binds witches and nobody teaches about them. Witchcraft is rooted in manipulation, in the church, in families and in government, and ministers are prevented from talking about it; the message is to bring liberation to families and individuals.
+- **Manipulation of calling and family** — God put a death sentence on witchcraft even in the Old Covenant (Exodus 22:18). Parents manipulate children out of the calling God ordained before birth (Jeremiah 1:5) into courses they never intended, producing frustrated professionals; Jacob was manipulated for over fourteen years and named none of his twelve children except Benjamin, renamed from Benoni (Genesis 35:18).
+- **Territories, atmosphere and confusion** — Cities are controlled by men subscribed to the element over the territory, and no witchcraft exists in a territory without a human being involved. Before Satan attacks he creates an atmosphere of confusion and programmes people to run about, so the first prayer is direction: "Be still, and know that I am God" (Psalm 46:10). Money itself failed in Egypt (Genesis 47:15), so the believer partners with success, not with a failure.
+- **Witches hate the word, love fasting** — Witches can fast and pray for twenty-four hours but will not read the Bible or hear the Holy Ghost; the only book they permit around them is Psalms, because David battled the astrologers (Psalm 121:6). Stargazers came to manipulate even Jesus' destiny (Matthew 2), and the overnight baby exchange of 1 Kings 3 is witchcraft as a city network, like a phone network; white-garment prayer houses do change of star for a living.
+- **Heresy and opposing ministries** — Bewitchment turns people from the light of the gospel to religious darkness (Galatians 3:1); heresy is witchcraft in the church. Elymas withstood the light coming to a ruler (Acts 13), and any ministry that does not want another ministry in town, or rejoices at another's negative news, has entered the junior class of witchcraft.
+- **Shadowing with wings** — Isaiah 18:1-3 is his spine for the middle of the message: a land shadowing with wings is camouflage, showing off while destinies are scattered and peeled, like the fig tree with leaves and no fruit. The coming year is riding the glory cloud, when the gates of hell cannot prevail (Matthew 16:18) and the believer will not lose his song in a strange land (Psalm 137:4); his preaching is the trumpet of Isaiah 18:3.
+- **The covering cast** — Isaiah 25:7's covering cast and veil over nations is a spell and pattern people accept as normal, chanted over nations before elections while youth are kept busy. Against it, the just man's path shines brighter and brighter (Proverbs 4:18): keep burning in prayer, the word and purpose like John the Baptist, a burning and shining light (John 5:35), and shining follows.
+- **Balak's method** — Balak hired Balaam not to kill a blessed people but to make them misbehave against their God and defile their camp (Numbers 22-23). Witches likewise cannot stop you praying, but manipulate you into misbehaving so they gain access to input infirmities and weaken faith; spreading bad news more than the good news of light is that system.
+- **Bewitchment means twisting** — Bewitching is the technology inside witchcraft: twisting, manipulation, seduction and control. Witches hate brightness because light exposes them (Isaiah 60:1-2; John 8:12), occultism began in sun and moon worship though the Lord God is a sun and shield (Psalm 84:11), and people who do not know they are seated with Christ (Ephesians 2:6) stay under manipulation.
+- **One man bewitched a city** — Simon used sorcery and bewitched Samaria (Acts 8:9); one man can bewitch a territory, family, church or nation until apostolic authority detects it. Early symptoms include always chewing the matter and warm-then-cold greetings; manipulative seed-sowing, control techniques and endless family problem-solving are the same system, while the incorruptible seed in the believer cannot be brought down (1 Peter 1:23).
+- **Attack, watching and the Lion** — He lost his son in one of two major attacks meant to make him turn back like Job; those who send an attack come to watch how you are doing, as the king watched Daniel. A lion does not eat a lion, for the believer bears the name of the Lion of the tribe of Judah.
+- **The damsel and apostolic authority** — The divining damsel's words were right but the spirit behind them was wrong; Paul cast it out the same hour and her masters, losing their gains, had Paul and Silas arrested (Acts 16:16-20). Ordination does not make an apostle; it gives earthly licence to practise dominion, establishment and unlocking territory.
+- **Rebellion, redemption and restoration** — Witchcraft makes people disbelieve portions of the Bible, though Christ obtained eternal redemption once and for all (Hebrews 9:12). Rebellion is as the sin of witchcraft (1 Samuel 15:23): Korah's company and three thousand at the calf were lost, but three thousand were won at Pentecost by the Spirit of restoration.
+- **Devalued persons and God inside** — Witchcraft devalues a person through body-image comparison, though that which is born of the Spirit is spirit (John 3:6). God left heaven, His temporary office, to live inside the believer: the mystery of godliness (1 Timothy 3:16), Christ in you (Colossians 1:26-27); the believer is a mobile shrine who need not fear a deadly thing (Mark 16:18), and Abraham himself was a stargazer located by grace.
+- **Queen of Heaven, contending, and love** — The Queen of Heaven of Jeremiah 44 still has her candles burning under other names, and not reading the Bible is surrender to bewitchment. The church must earnestly contend for the faith (Jude 3) instead of being diverted, and in marriage love amplified daily becomes a canopy covering a multitude of sins (1 Peter 4:8), defeating the spell that magnifies one fault.
+- **Luminary bodies and the seated believer** — God made the greater and lesser lights to rule, not to harm (Genesis 1:16), but witches deposit enchantment in sun, moon and stars, which David saw (Psalm 121:6). The believer, made a god to Pharaoh's kind (Exodus 7:1; Psalm 82:6) and seated with Christ, cannot be reached in his person, but as a royal priest (1 Peter 2:9) he must keep speaking and praying from that seat; he has come to Mount Zion and the innumerable company of angels (Hebrews 12:22-23).
+- **Go and shine** — Jesus was the light of the world while on earth (John 9:5); now believers are that light (Matthew 5:14), lit by the true Light (John 1:9), and their presence changes policies. Satan blinds minds (2 Corinthians 4:4) under gross darkness (Isaiah 60:2), soothsaying counterfeits prophecy (Acts 16:16), and there is no condemnation to answer the accuser (Romans 8:1).
+- **Study, spirit-prayer and truth** — Young ministers must study to show themselves approved (2 Timothy 2:15) and teach, not chase prophetic centres. Praying in the spirit puts scripture in, for Jesus' words are spirit and life (1 Corinthians 14:14-17; John 6:63). Bewitching is an art of twisting the truth (Galatians 3:1).
+- **Frustrating diviners** — Between prayer points he expounded Isaiah 44:25: God frustrates liars' tokens, makes diviners mad and turns hostile wisdom backward, as David prayed against Ahithophel (2 Samuel 15:31) and God countered him through Hushai, though gifts are without repentance (Romans 11:29). Stand on truth that sets free (John 8:32) even against respected personalities.
+- **Missed, delayed and substituted blessings** — Witchcraft works through missed opportunities, delayed blessings and substituted blessings, as Samson's wife was given to his friend and Esau's blessing was taken by Jacob. Prayer houses tamper with a person's star and transfer it to another in the name of solution, leaving people under demonic torment; be careful where you go for prayers.
+
+## Scripture references
+- Exodus 22:18 — thou shalt not suffer a witch to live (quoted in substance)
+- Jeremiah 1:5 — before I formed thee in the belly I knew thee (quoted in substance)
+- Genesis 35:18 — Benoni renamed Benjamin (quoted in substance)
+- Psalm 46:10 — be still, and know that I am God (quoted)
+- Isaiah 18:1 — woe to the land shadowing with wings (named, quoted)
+- Genesis 47:15 — when money failed in Egypt (named, quoted in substance)
+- Psalm 121:6 — the sun shall not smite thee by day, nor the moon by night (quoted)
+- Matthew 2:1-2 — the wise men and His star (quoted in substance)
+- 1 Kings 3:16-20 — the baby exchanged overnight (quoted in substance)
+- Galatians 3:1 — O foolish Galatians, who hath bewitched you (named, quoted)
+- Acts 13:8-11 — Elymas the sorcerer withstood them (quoted in substance)
+- Isaiah 18:2 — a nation scattered and peeled (quoted)
+- Matthew 16:18 — I will build my church (quoted in substance)
+- Psalm 137:4 — sing the Lord's song in a strange land (quoted in substance)
+- Matthew 21:19 — the fig tree with leaves and no fruit (quoted in substance)
+- Isaiah 18:3 — the ensign and the trumpet (quoted)
+- Isaiah 25:7 — the covering cast over all people (named, quoted)
+- Matthew 13:12 — whosoever hath, to him shall be given (quoted in substance)
+- Proverbs 4:18 — the path of the just as the shining light (quoted in substance)
+- John 5:35 — a burning and a shining light (quoted in substance)
+- Numbers 22:5-6 — Balak sends for Balaam to curse Israel (chapters named, quoted in substance)
+- Isaiah 60:1-2 — arise, shine; gross darkness (named, quoted in substance)
+- John 8:12 — I am the light of the world (quoted in substance)
+- Psalm 84:11 — the Lord God is a sun and shield (spoken as Psalm 84:1, quoted)
+- Ephesians 2:6 — seated with Christ in heavenly places (quoted in substance)
+- Acts 8:9 — Simon used sorcery and bewitched Samaria (named, quoted)
+- 1 Peter 1:23 — born again of incorruptible seed (quoted in substance)
+- Job 2:9-10 — curse God, and die; Job would not turn back (allusion, in substance)
+- Daniel 6:20 — is thy God able to deliver thee (quoted in substance)
+- Revelation 5:5 — the Lion of the tribe of Judah (quoted in substance)
+- Acts 16:16-20 — the damsel with a spirit of divination; Paul and Silas arrested (named, quoted)
+- Hebrews 9:12 — eternal redemption obtained once for all (quoted in substance)
+- 1 Samuel 15:23 — rebellion is as the sin of witchcraft (quoted in substance)
+- Numbers 16:32-33 — the earth swallowed Korah's company (quoted in substance)
+- Exodus 32:28 — three thousand fell at the calf (quoted in substance)
+- Acts 2:41 — three thousand souls won at Pentecost (quoted in substance)
+- John 3:6 — that which is born of the Spirit is spirit (quoted in substance)
+- Psalm 19:1 — the heavens declare the glory of God (psalm named, in substance)
+- 1 Timothy 3:16 — great is the mystery of godliness (quoted in substance)
+- Colossians 1:26-27 — the mystery hid, Christ in you (quoted in substance)
+- Mark 16:18 — drink any deadly thing, it shall not hurt them (quoted in substance)
+- Genesis 12:1 — Abram called out of his country (quoted in substance)
+- Jeremiah 44:17 — burning incense to the queen of heaven (chapter named, in substance)
+- Jude 1:3 — earnestly contend for the faith (quoted in substance)
+- 1 Peter 4:8 — charity shall cover the multitude of sins (quoted)
+- Galatians 3:13 — redeemed from the curse of the law, with Deuteronomy 21:23 (quoted in substance)
+- Genesis 1:16 — two great lights to rule day and night (named, quoted)
+- Exodus 7:1 — I have made thee a god to Pharaoh (quoted in substance)
+- Psalm 82:6 — ye are gods (quoted in substance)
+- 1 Peter 2:9 — a royal priesthood (quoted in substance)
+- Hebrews 12:22-23 — Mount Zion, innumerable company of angels (quoted in substance)
+- Psalm 80:1 — dwelleth between the cherubim, also Psalm 99:1 (quoted in substance through song)
+- John 9:5 — as long as I am in the world, I am the light of the world (quoted in substance)
+- Matthew 5:14 — ye are the light of the world (quoted in substance)
+- John 1:9 — the true Light, which lighteth every man (named, quoted)
+- 2 Corinthians 6:10 — as poor, yet making many rich (quoted in substance)
+- 2 Corinthians 4:4 — the god of this world hath blinded minds (named, quoted in substance)
+- Romans 8:1 — there is therefore now no condemnation (quoted in substance)
+- 2 Timothy 2:15 — study to show thyself approved (quoted in substance)
+- 1 Corinthians 14:14-17 — praying in the spirit (quoted in substance)
+- John 6:63 — the words that I speak are spirit and life (quoted in substance)
+- Isaiah 44:25 — frustrateth the tokens of the liars, maketh diviners mad (named, quoted)
+- 2 Samuel 15:31 — turn Ahithophel's counsel to foolishness (quoted in substance)
+- Romans 11:29 — the gifts and calling of God are without repentance (quoted in substance)
+- 2 Samuel 15:32-34 — Hushai sent to defeat Ahithophel's counsel (quoted in substance)
+- John 8:32 — the truth shall make you free (quoted in substance)
+- Judges 14:20 — Samson's wife given to his companion (quoted in substance)
+- Genesis 27:35-36 — thy brother hath taken away thy blessing (quoted in substance)
+
+## Key quotes
+- "The subject of witchcraft is what keeps the church where it is."
+- "No witchcraft exists in a territory minus a human being."
+- "Bewitchment means twisting."
+- "Whatever keeps you in darkness is submission and surrender to witchcraft."
+- "It is that system that makes people spread bad news that represents darkness more than the good news of light that represents Jesus."
+- "I am a burning and shining light."
+- "Bewitching is an art of twisting the truth."

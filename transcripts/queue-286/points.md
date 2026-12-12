@@ -1,0 +1,128 @@
+# Notable Points — Bringing Out the Unseen in Prayer 2
+Speaker: Apostle Borngreat Clement · Uploaded 17 November 2024 · Preaching 34:49 – 02:20:38
+
+## Points
+- **Settle the New Year in prayer** — Every day of IGC counts: come and pray and settle the New Year in advance, because this church fasts before the year begins, not in January and February, so that from 1 January you execute what you planned instead of going in a circle year after year. Watchmen and watchwomen check into the year and plant into it by prophetic utterance what the year should give them.
+- **No 2025 in God's eye** — There is nothing like 2025 in the eye of God; it is an event on earth, but the eternal realm is a timeless zone, and eternal life is a present-tense reality already implanted, to be laid hold on by the good fight of faith (1 John 5:13; 1 Timothy 6:12), the same gospel he had just preached to the children with his whole strength.
+- **Witches love prayer, hate light** — The IGC period is a prayer period and he is talking about bringing out the unseen in prayer; witches love prayer and fasting and can fast for a year, but they do not like light, because the light of revelation exposes their schemes and manipulation.
+- **Born and dwelling in the spiritual realm** — The first point: the spiritual realm is where we are born and dwell. Genesis 1 and 2 are man's introduction and formation, not his beginning; he existed in God before the foundation of the earth, and "I knew thee" (Jeremiah 1:5) is intimacy, as Adam knew Eve (Genesis 4:1), so the day you received Jesus was not the day you came into Christ.
+- **No void in the spirit realm** — The diabolic system works by talking and enchantment, so in the prayer season you speak over your atmosphere and retain what God ordained; carelessness allows diversion and bewitchment, for what God ordained cannot be altered by a careless tongue.
+- **You are a spirit being** — Genesis 1:26 was a proposal; the original you was created a spirit, and he that is born of the Spirit is spirit (John 3:6), able to challenge witchcraft and occultic manipulation, whereas religious teaching that you are a human trying to be spiritual leaves you dominated. The prophetic ministry is the rugged tow vehicle that rescues the sophisticated car that cannot move.
+- **Created, formed, and the soul** — God created Lucifer, not Satan; Lucifer turned himself, and greatness is your choice. Man was created a spirit and formed a physical body, the soul being a by-product; by existence the believer is senior to Lucifer, created in God's image as he was not, and is not God's spare tyre but one of His best eleven.
+- **Image created, likeness ongoing** — Verse 27 is past tense: the image was created, the likeness left as an ongoing project of fellowship in the cool of the day (Genesis 3:8), cut off at the fall; Paul restored the principle, beholding as in a mirror and being transformed into the same glory (2 Corinthians 3:18), and looking into the perfect law of liberty releases liberation (James 1:25).
+- **Empty yourself for the word to grow** — In Acts 19 the occultic books were burned and so mightily grew the word of God; the word cannot grow in a person occupied with anger, bitterness, hatred and offence. Know H-I-M more than H-Y-M-N-S (Philippians 3:10), for the anointing is tangible and can be carried on cloth (Acts 19:12).
+- **The secret place and the shadow** — Psalm 91 is the song of Moses, pictured by the ark: cherubim wings, mercy seat between them, and the glory cloud casting a shadow; Peter meditated on dwelling in the secret place until his own shadow healed the sick (Acts 5:15). Seek that secret place, an atmosphere of prayer and teaching: in prayer we download, then install, use and update, and some only have anointing to wake Satan up with no reserve to fight him, while IGC builds the inward man renewed day by day (2 Corinthians 4:16).
+- **Created in God, formed by Jesus** — Man created in Genesis 1 was nowhere on earth; years later Jesus, the Lord God of Genesis 2:7, formed man, for Jesus has always been man's friend. In the beginning was the Word (John 1:1); Jesus is the assignment name meaning Saviour, and the Lamb was slain from the foundation of the world (Revelation 13:8), a point he attributed to Hebrews.
+- **Many saviours on Mount Zion** — Obadiah 1:17 and 1:21: churches know deliverance but not saviours in the same chapter; Jesus is not the only saviour, believers are born saviours on leadership, academic and financial platforms, and you cannot possess your possessions without knowing your saviourship. The one corn of wheat died to mass-produce gods (John 12:24), and true apostolic people are known by genuine word and prayer, not camera prayer or title.
+- **Plan A: fellowship, not knowledge** — God invested image and likeness for fellowship and did not intend man to know Him through knowledge; the tree of knowledge of good and evil (Genesis 2:17) introduced the word of knowledge (1 Corinthians 12:8), which is not plan A, while discernment (1 Corinthians 12:10) reflects the original design of simply knowing things in the realm.
+- **Poverty denies hearing God** — If you are poor, God cannot tell you to give anybody anything, so poverty denies you hearing God; it is more blessed to give than to receive (Acts 20:35). Never look down on any man, for horizontal relationship is the move of God; the names of God describe testimonies seen, and Revelation speaks of a name no man knew (Revelation 19:12).
+- **Do not forget your roots** — From the Kaduna and EFCC shoe story: live by faith, and when God lifts you do not forget your home church, school fellowship and old friends, for to whom much is given much is expected (Luke 12:48). Do not help people out of poverty too quickly and do not use your money to buy witchcraft; honour your wife's rising, and a maintained good heart will see you through the evil day (Ephesians 6:13).
+- **Christ and Jesus** — Christ is the divine, indivisible aspect that does not die; Jesus is the die-able aspect subject to death for humanity, and the blood of Christ speaks from before the foundation (Hebrews 9:14), so there is always a way of escape. Created spirit plus formed dust plus breath equals a living soul (Genesis 2:7); the formed man may have cancer, the created man is not subject to it and must command the formed man back to the original state.
+- **End-time signs and two peaces** — Small nations shall rise and deal with big nations, China and tollgates were recounted from the 11 January prophecy, and the nations will say "peace, peace" (1 Thessalonians 5:3) while claiming to be peacemakers (Matthew 5:9); but the peace Jesus gives is not the kind the world gives (John 14:27). Wake up as watchmen for your children, Nigeria and Africa: the last man who helped Jesus to the cross was a black man (Matthew 27:32), and prophetic glory is on Nigeria despite green-passport contempt.
+- **Judgment begins in God's house** — We have seen the A part of the corruption and the B part is before us; judgment starts from the house of God (1 Peter 4:17), so maintain integrity, get into government and change the status quo. Prayer puts what you want to see into the spirit, appearing to your destiny helper in their dream, instead of only praying "every enemy, Holy Ghost fire."
+- **Three lights and the tabernacle** — Moses dwelt in God (Psalm 90:1-2; Psalm 91:1), and the tabernacle pictures body, soul and spirit with three lights: the sun of the outer court for righteous and unrighteous alike (Matthew 5:45), the menorah oil of the Holy Place, doubled in Zechariah's vision for a double-lane generation (Zechariah 4:2-3, verses 6-7 named), and in the Holy of Holies glory itself as the light-source: arise, shine, for thy light is come (Isaiah 60:1).
+- **Many sons brought to glory** — Jesus brings many sons to the glory Moses had alone (Hebrews 2:10); on Mount Zion the glory is for the saviours, all of us (Obadiah 1:21), shining from Zion, the perfection of beauty (Psalm 50:2), from between the cherubim (Psalm 80:1). Prayer increases angelic traffic, which heralds a birthing as with Mary (Luke 1:26-27) and Gideon (Judges 6:11-12), and the devil attacks before the birthing, so pray for men of God under attack instead of adding wounds.
+- **The inner man at home in the unseen** — The inner man is native to the unseen realm; prayer keeps him home and aglow, looking not at the things which are seen (2 Corinthians 4:18), on a constant altar that sustains dominion: head and not tail (Deuteronomy 28:13), the righteous not forsaken (Psalm 37:25), ears blocked to breaking news, and the survival of Eastern Nigeria and the Igbo man as a prophetic picture.
+- **Confess the Lord Jesus, not your sin** — Men ought always to pray (Luke 18:1) and teaching enlightens the eyes of the understanding (Ephesians 1:18); to be born again you confess the Lord Jesus (Romans 10:9), not your sin, for Himself took our infirmities (Isaiah 53:4-5) and by double jeopardy you cannot carry what Jesus already paid for, as his childhood trekking contrasts with his children being driven.
+- **Seeing by faith and serving without complaint** — Bringing out the unseen is where prophecy and future-knowledge come from: the church and forest seen by faith, parents married by faith, eternal life enjoyed in retirement, kingdom service without complaint, and giving that refuses poverty, for any money you do not give out makes you poor. Law-preaching must give way to rebuking in love after first caring for the person, and the church is the territory's sustaining strength through unseen prayer.
+- **Faith, the fourth dimension** — Things bubble out of the spirit realm by faith, the clearing agent: faith is the fourth dimension, the unseen realm, its anchor footing the word of God, the human spirit's internal response to that word, for he that is joined unto the Lord is one spirit (1 Corinthians 6:17). Everything about Christ is unveiled through light (John 8:12; Hebrews 11 named but not read), and the children are taught identity by direct entry: "We do light for a living" (Matthew 5:14), budgeting on God according to who He is.
+- **Greater is He that is in me** — Christ inside the believer is present for the day of trouble and acts against demons (1 John 4:4); Christ is unveiled through light and the devil veiled through darkness, and witches also fast, so fasting itself is not the mark. Faith is already given, the measure of faith (Romans 12:3, named by him as 1 Corinthians 12), to be stirred and exercised; there is no spiritual growth, only increasing light (2 Peter 1:2), the spirit exercised (1 Timothy 4:7-8) and the soul and mind renewed (Romans 12:2).
+- **Fasting positions you to receive** — Fasting brings the flesh down and the spirit up; heavy food dulls and emptiness sharpens; it boosts the spiritual antenna, positions you to receive rather than moving God, thickens utterance, and gives advantage in the unseen, with physical benefit too. The unseen is made visible only by faith.
+- **Establishing the unseen on earth** — Number one, the ministry of the word (2 Corinthians 5:18-19): the word is settled in heaven (Psalm 119:89) and faith transports it to earth. Number two, prayer (Luke 18:1 with 1 Thessalonians 5:17): call unto Me and I will show you great and mighty things (Jeremiah 33:3), for gates are supervised by prayer, as the general's Psalm 91 battle, the Jos postgraduate petition, Ambrose and the dog, and the mosque-tent and flower experiments illustrate; utterance must bless, not curse (Jeremiah 1:10), lest Satan take over the anointing, for Enoch walked with God and God took him (Genesis 5:24). Number three, meditation pushes the unseen into the seen. Number four, thanksgiving, Philippians 4:6, where the teaching ends and the service moves into closing prayer; a fifth point was announced but never taught.
+
+## Scripture references
+- 1 John 5:13 — that ye may know that ye have eternal life (chapter named, quoted in substance)
+- 1 Timothy 6:12 — fight the good fight of faith, lay hold on eternal life (named, quoted)
+- Jeremiah 1:5 — before I formed thee in the belly I knew thee (chapter named, quoted in substance)
+- Genesis 4:1 — Adam knew Eve his wife (quoted in substance)
+- Genesis 1:26-27 — let us make man in our image; God created man in his own image (named, quoted)
+- John 3:6 — that which is born of the Spirit is spirit (named, quoted in substance)
+- 2 Corinthians 3:18 — beholding as in a glass, changed into the same image (named, quoted in substance)
+- Genesis 3:8 — walking in the garden in the cool of the day (quoted in substance)
+- James 1:25 — the perfect law of liberty (quoted in substance)
+- Acts 19:19-20 — occultic books burned; so mightily grew the word of God (chapter named, quoted in substance)
+- Philippians 3:10 — that I may know him (quoted in substance)
+- Acts 19:12 — handkerchiefs and aprons from Paul's body (quoted in substance)
+- Psalm 91:1 — he that dwelleth in the secret place of the most High (named, quoted in substance)
+- Acts 5:15 — Peter's shadow healing the sick (quoted in substance)
+- 2 Corinthians 4:16 — the inward man is renewed day by day (named, quoted in substance)
+- Genesis 2:7 — the Lord God formed man of the dust; man became a living soul (named, quoted)
+- Revelation 13:8 — the Lamb slain from the foundation of the world (quoted in substance; attributed by him to Hebrews)
+- John 1:1 — in the beginning was the Word (quoted in substance)
+- Obadiah 1:17 — upon mount Zion shall be deliverance (named, quoted)
+- Obadiah 1:21 — saviours shall come up on mount Zion (named, quoted)
+- John 12:24 — except a corn of wheat fall into the ground and die (quoted in substance)
+- Genesis 2:17 — the tree of the knowledge of good and evil (quoted in substance)
+- 1 Corinthians 12:8 — the word of knowledge (gift named, in substance)
+- 1 Corinthians 12:10 — discerning of spirits (gift named, in substance)
+- Acts 20:35 — it is more blessed to give than to receive (quoted in substance)
+- Revelation 19:12 — a name written that no man knew (book named, quoted in substance)
+- Luke 12:48 — unto whomsoever much is given, of him shall be much required (quoted in substance)
+- Ephesians 6:13 — withstand in the evil day (quoted in substance)
+- Hebrews 9:14 — how much more shall the blood of Christ (quoted in substance)
+- Matthew 5:9 — blessed are the peacemakers (quoted in substance)
+- John 14:27 — my peace I give unto you, not as the world giveth (quoted in substance)
+- 1 Thessalonians 5:3 — when they shall say, Peace and safety (quoted in substance)
+- Matthew 27:32 — Simon of Cyrene compelled to bear His cross (quoted in substance; also Luke 23:26)
+- 1 Peter 4:17 — judgment must begin at the house of God (quoted in substance)
+- Psalm 90:1-2 — thou hast been our dwelling place in all generations (named, quoted in substance)
+- Matthew 5:45 — sun and rain on the just and on the unjust (quoted in substance)
+- Zechariah 4:2-3 — the candlestick and two olive trees (chapter named, quoted in substance; verses 6-7 named, not quoted)
+- Isaiah 60:1 — arise, shine; for thy light is come (named, quoted)
+- Hebrews 2:10 — in bringing many sons unto glory (named, quoted in substance)
+- Psalm 50:2 — out of Zion, the perfection of beauty, God hath shined (quoted in substance; psalm number unintelligible in captions)
+- Psalm 80:1 — thou that dwellest between the cherubims, shine forth (quoted in substance)
+- Luke 1:26-27 — the angel Gabriel sent to Mary (quoted in substance)
+- Judges 6:11-12 — the angel of the Lord appeared to Gideon (quoted in substance)
+- 2 Corinthians 4:18 — while we look not at the things which are seen (quoted in substance)
+- Deuteronomy 28:13 — the head, and not the tail (quoted in substance)
+- Psalm 37:25 — I have not seen the righteous forsaken (quoted in substance)
+- Luke 18:1 — men ought always to pray (named, quoted, with 1 Thessalonians 5:17)
+- Ephesians 1:18 — the eyes of your understanding being enlightened (quoted in substance)
+- Romans 10:9 — confess with thy mouth the Lord Jesus (chapter named, quoted in substance)
+- Isaiah 53:4-5 — himself took our infirmities; with his stripes we are healed (chapter named, quoted in substance)
+- 1 Corinthians 6:17 — he that is joined unto the Lord is one spirit (named, quoted in substance)
+- Hebrews 11 — named only, not read or expounded
+- John 8:12 — I am the light of the world (quoted in substance)
+- Matthew 5:14 — ye are the light of the world (quoted in substance)
+- 1 John 4:4 — greater is he that is in you (quoted in substance)
+- Romans 12:3 — God hath dealt to every man the measure of faith (quoted; named by him as 1 Corinthians 12)
+- 2 Peter 1:2 — grace and peace be multiplied through the knowledge of God (quoted in substance)
+- 1 Timothy 4:7-8 — exercise thyself rather unto godliness (quoted in substance)
+- Romans 12:2 — be ye transformed by the renewing of your mind (quoted in substance)
+- 2 Corinthians 5:18-19 — the ministry of reconciliation (named, quoted in substance)
+- Psalm 119:89 — for ever, O Lord, thy word is settled in heaven (quoted)
+- 1 Thessalonians 5:17 — pray without ceasing (quoted in substance with Luke 18:1)
+- Jeremiah 33:3 — call unto me, and I will answer thee (named, quoted)
+- Jeremiah 1:10 — to root out, and to pull down, and to destroy (quoted in substance)
+- Genesis 5:24 — Enoch walked with God; and he was not, for God took him (quoted in substance)
+- Philippians 4:6 — be careful for nothing; thanksgiving (named only)
+
+## Key quotes
+- "There is nothing like 2025 in the eye of God; it is just an event on the earth, but in the eternal realm that place is a timeless zone."
+- "Eternal life is not a life you are going to experience in the sweet by and by; it is a present-tense reality."
+- "Witches can fast for one year and do religious activity, but when the light of revelation hits them, they are enemies of the light, because light exposes their schemes and manipulation."
+- "The day you received Jesus was not the day you came into Christ; you were there before the foundation of the world."
+- "There is no void in the realm of the spirit."
+- "If you are still taught religiously that you are a human being trying to be spiritual, you will be dominated upon all the days of your life."
+- "God never created Satan; He created Lucifer, and Lucifer turned himself into Satan."
+- "The word cannot grow in you where you are so much occupied with anger, bitterness, hatred and offence."
+- "They have data to shout, but they have no data to download."
+- "Some of you only have anointing to wake Satan up, but you have no anointing to fight him."
+- "You cannot possess your possessions if you do not know your saviourship."
+- "No matter your lifting, do not look down on any man, because horizontal relationship is the move of God."
+- "If you are poor, God cannot tell you to give anybody anything; that means poverty is denying you of hearing God."
+- "Do not use your money to buy witchcraft."
+- "No matter the storm and trouble that come, your good heart will see you through."
+- "The soul of man is a by-product of a reaction between the created man and the formed man."
+- "When angelic traffic increases around a church, or a nation, or an individual, a miracle is about to be birthed."
+- "It is not your sin you confess to be born again; it is Jesus you confess, because Jesus took sin on the cross."
+- "Any money you have that you do not give out, you are poor."
+- "Everything about Christ has been unveiled through light. You access God through light. Everything about the devil has been veiled through darkness."
+- "We do not fast because of the devil. We fast to ascend in glory. We fast so that we can transport things from the unseen world through prayer into the earth."
+- "You have no faith problem; you were born with it. Stir it up. Exercise it."
+- "What you are calling spiritual growth is just light, knowledge, that is increasing."
+- "Fasting does not move God to do things; fasting positions you to receive things."
+- "The unseen can only be made visible, or seen, by faith."
+- "Prayer is a place of knowing. The more you pray, the more light of revelation bubbles in your spirit."
+- "You become who you talk about. Enoch walked with God, and God took him."

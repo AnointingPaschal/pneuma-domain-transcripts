@@ -1,0 +1,91 @@
+# Notable Points — Staying in Victory 2
+Speaker: Apostle Borngreat Clement · Uploaded 15 November 2024 · Preaching 00:46 – 01:37:55
+
+## Points
+- **Correct, but not current** — The recording opens mid-message, after a healing testimony. The doctors were correct, but they were not current: current truth comes from Isaiah 53:5, "by his stripes you were healed," so healing is backdated to the cross and Jesus does not heal people in a meeting — He healed you before you were born.
+- **Look and live** — In Numbers 21 God put Israel's problem, the serpent, on a pole, so looking at the problem they would see Him in it; light is called out of darkness (Genesis 1:2-3). Bitterness against Moses made the simple instruction hard to obey, because Satan magnified Moses' errors until they turned their necks and died.
+- **Relationship demands the oil** — Jesus returned to Bethany though the Jews had sought to stone Him (John 11:7-8), because Mary and Martha had fed Him; contributors to the kingdom open atmospheres, and where disciples talked of stones He saw bread.
+- **God's twelve-hour calendar** — "Are there not twelve hours in the day?" (John 11:9): halve timelines — a house at sixteen not thirty-two, thirty years of work in fifteen. Walking in the night, a man stumbles because there is no light in him (John 11:10); light inside means no stumbling, and revelation lights up parental darkness of poverty, sickness and culture.
+- **Partitioning and worth** — God made two great lights, both great but functionally divided (Genesis 1:16); in the kingdom some will be richer than others. A Bishop refused a $150 million valuation because his worth is measured by God's riches in glory (Philippians 4:19), not by calculators.
+- **Light converted to life** — The true Light lighteth every man (John 1:9); God dwells in unapproachable light (1 Timothy 6:16), so He converted Himself to life: born not of blood nor the will of man but of God (John 1:13), the Word made flesh, ginomai, changing position and shape (John 1:14).
+- **A sun that shields** — The Lord God is a sun and shield (Psalm 84:11) who does not smite; a smiting sun and moon belong to astrologers casting sickness on sun, moon and rain, but "the sun shall not smite thee by day, nor the moon by night" (Psalm 121:6), and believers seated far above sun and moon (Ephesians 2:6) cannot be met by it.
+- **Blessed before formation** — God blessed them (Genesis 1:28) before they were on earth: created in His image, male and female (Genesis 1:26-27), then formed of dust and breathed into (Genesis 2:7), created plus formed becoming a living soul. An uncle's curse comes too late, and no enchantment against God's people shall prosper (Numbers 23:23).
+- **Sensitivity and channelling** — God sends some people money meant for others — sixty million thought to be for themselves — and refinement is knowing what to channel; do not tamper with a giver's consecration. The Holy Spirit's sensitivity sent him after a stranded man of God on a lonely road at night with not one naira.
+- **Staying in victory: the areas** — At about fifty minutes he names the message and its seven areas of victory, of which this recording carries: no longer estranged from God in sins and iniquity; no longer living in fear and uncertainty about relationship with God; no longer dominated by sickness and disease; and no longer doomed to destitution, need and poverty.
+- **Sons, not only a Son** — The last Adam is a quickening spirit (1 Corinthians 15:45); in Him was life and the life was the light of men (John 1:4), and He came to give life (John 10:10). Saviours shall come up on mount Zion (Obadiah 1:21); as many as received Him became sons (John 1:11-12), now are we the sons of God (1 John 3:2), many sons brought to glory (Hebrews 2:10).
+- **Eternal redemption** — The old covenant placed man above if he obeyed (Deuteronomy 28), terms he could not meet, so Jesus obtained eternal redemption once for all (Hebrews 9:12); "how much more the blood of Christ" (Hebrews 9:14) points to before the foundation of the world, when in the beginning was the Word (John 1:1).
+- **No longer dominated by sickness** — The tree made Marah's waters sweet (Exodus 15:25); serve the Lord and He takes sickness from the midst of thee (Exodus 23:25); He healeth all thy diseases (Psalm 103:3). Confess healing while healthy: truth, reality in the spirit realm (John 8:32), stands above fact, the diagnosis; Christ who is our life (Colossians 3:4) is physician, so take daily word therapy.
+- **Knowledge shrinks Satan** — God's people are destroyed for lack of knowledge (Hosea 4:6) and become targets of fee-charging prophets; after the rapture men will ask of Satan, "Is this the man that made the earth to tremble?" (Isaiah 14:16). Shrink him now through knowledge, from your seated place (Ephesians 2:6).
+- **No longer doomed to destitution** — "The Lord is my shepherd; I shall not want" (Psalm 23:1) is a post-resurrection provision verse; David in meditation saw the cross of Psalm 22:1 before Psalm 23. The cup runneth over (Psalm 23:5) means my blessing overflows, and God's goodness laid up (Psalm 31:19) is bigger than every need.
+- **Prayer from heaven down** — Daniel's prayer could be blocked by a principality because it travelled from earth through the sky (Daniel 10:12-13); the new creation, seated far above, looses prayer from heaven to earth. Flesh cannot inherit the things of the Spirit (1 Corinthians 15:50), so worship must be heart-conscious, and the Sun of righteousness arises with healing in His wings (Malachi 4:2).
+- **Supply follows giving** — Paul declared supply only after the Philippians had communicated in giving and receiving from the beginning (Philippians 4:15), sent once and again to his necessity (4:16), and received fruit abounding to their account (4:17); he had all and abounded, their gift an odour of a sweet smell (4:18), as Noah's altar was (Genesis 8:20-21) and as Isaac's venison provoked the blessing (Genesis 27).
+- **The ground was cursed, not Adam** — God cursed the ground for Adam's sake (Genesis 3:17-18) and reversed that curse already in Genesis 8:21, before Jesus came; family-deliverance teaching blaming parents and ancestors is therefore rejected. Paul said "my God", not "our God", shall supply all your need according to His riches in glory (Philippians 4:19): we are no longer doomed to live in destitution.
+
+## Scripture references
+- Isaiah 53:5 — by his stripes we are healed (named, quoted in substance)
+- Numbers 21:6-9 — the bronze serpent on a pole; look and live (book named, quoted in substance)
+- Genesis 1:2-3 — light called out of darkness (quoted in substance)
+- John 11:7-8 — let us go into Judaea again; the Jews sought to stone thee (quoted in substance)
+- John 11:9 — are there not twelve hours in the day (quoted)
+- John 11:10 — walk in the night, no light in him (quoted)
+- Genesis 1:16 — two great lights, greater and lesser (named, quoted)
+- Philippians 4:19 — my God shall supply all your need according to his riches in glory (quoted in substance, later named and quoted)
+- John 1:9 — the true Light, which lighteth every man (named, quoted)
+- John 3:16 — God so loved the world (quoted in substance)
+- 1 Timothy 6:16 — dwelling in the light which no man can approach unto (cited by him as chapter 1; words are 6:16)
+- John 1:13 — born, not of blood, nor of the will of man, but of God (named, quoted)
+- John 1:14 — the Word was made flesh (named, quoted)
+- Psalm 84:11 — the Lord God is a sun and shield; no good thing withheld (named, quoted)
+- Psalm 121:6 — the sun shall not smite thee by day (quoted)
+- Genesis 2:7 — formed man of dust, breathed into his nostrils (quoted)
+- Romans 5:5 — the love of God shed abroad in our hearts by the Holy Ghost (quoted in substance)
+- Ephesians 2:6 — seated together in heavenly places in Christ Jesus (quoted in substance)
+- Genesis 1:28 — God blessed them; be fruitful and multiply (named, quoted)
+- Genesis 1:26 — let us make man in our image (quoted in part)
+- Genesis 1:27 — created male and female in God's image (quoted)
+- Numbers 23:23 — no enchantment against Jacob, no divination against Israel (quoted in substance)
+- Luke 2:52 — Jesus increased in wisdom and stature (quoted in substance)
+- 1 Corinthians 15:45 — first Adam a living soul, last Adam a quickening spirit (quoted in substance)
+- John 10:10 — I am come that they might have life (quoted in substance)
+- John 1:4 — in him was life; the life was the light of men (quoted)
+- Exodus 15:25 — the tree cast into the waters, made sweet (named, quoted)
+- 1 Peter 2:24 — by whose stripes ye were healed (quoted in substance)
+- Hosea 4:6 — my people are destroyed for lack of knowledge (quoted in substance)
+- Isaiah 14:16 — is this the man that made the earth to tremble (quoted in substance)
+- Deuteronomy 28:1 — set on high above all nations if thou obey (chapter used in substance)
+- Hebrews 9:12 — having obtained eternal redemption (quoted in substance)
+- Hebrews 9:14 — how much more shall the blood of Christ (quoted in substance)
+- John 1:1 — in the beginning was the Word (quoted in substance)
+- Obadiah 1:21 — saviours shall come up on mount Zion (quoted in substance)
+- John 1:11-12 — he came unto his own; power to become the sons of God (quoted in substance)
+- 1 John 3:2 — now are we the sons of God (quoted in substance)
+- Hebrews 2:10 — bringing many sons unto glory (quoted in substance)
+- Exodus 23:25 — serve the Lord; I will take sickness away from the midst of thee (quoted)
+- Psalm 103:3 — who forgiveth all thine iniquities; who healeth all thy diseases (quoted)
+- John 8:32 — ye shall know the truth, and the truth shall make you free (quoted in substance)
+- Colossians 3:4 — Christ, who is our life (quoted in substance)
+- Psalm 23:1 — the Lord is my shepherd; I shall not want (quoted)
+- Psalm 22:1 — my God, my God, why hast thou forsaken me (quoted)
+- Psalm 23:5 — thou preparest a table; my cup runneth over (quoted)
+- Genesis 40:9-13 — the chief butler's cup dream before Joseph (used in substance; his telling differs, see corrections)
+- Psalm 31:19 — oh how great is thy goodness, which thou hast laid up (quoted)
+- Daniel 10:12-13 — the prince of Persia withstood the messenger twenty-one days (quoted in substance)
+- 1 Corinthians 15:50 — flesh and blood cannot inherit the kingdom of God (quoted in substance)
+- Malachi 4:2 — the Sun of righteousness with healing in his wings (book named, quoted in substance)
+- Philippians 4:15 — no church communicated in giving and receiving but ye only (named, quoted)
+- Philippians 4:16 — in Thessalonica ye sent once and again to my necessity (quoted)
+- Philippians 4:17 — fruit that may abound to your account (quoted)
+- Philippians 4:18 — I have all, and abound; an odour of a sweet smell (quoted)
+- Genesis 27:25-27 — Isaac ate the venison and blessed him (used in substance)
+- Genesis 8:20-21 — Noah's altar; the Lord smelled a sweet savour (named, quoted)
+- Genesis 3:17-18 — cursed is the ground for thy sake (chapter named, quoted in substance)
+
+## Key quotes
+- "The doctors were correct, but they were not current."
+- "Jesus does not heal people in any meeting; Jesus healed you before you were even born."
+- "If you are going to preach that truth, backdate their healing back to the cross."
+- "He is meant to stumble, but if this man has stuck light inside him, despite his night, he cannot stumble."
+- "He had already blessed them inside Himself, so a spiritual man is a blessed man."
+- "Listen, listen, listen: when human beings are tuned to God's frequency, there will not be a problem on the earth."
+- "If you know you are a son, the devil will leave you alone."
+- "We are no longer doomed to live in destitution."

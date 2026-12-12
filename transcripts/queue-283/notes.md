@@ -1,0 +1,23 @@
+# Notes — Staying in Victory 2 (Queue 283)
+
+- Video: p3K2LhMKXg4, uploaded 15 November 2024, duration 01:41:18, channel title "Staying in victory 2 | HIRAN WITH PASTOR BORNGREAT CLEMENT" (category HIRAN).
+- Speaker: Apostle Borngreat Clement, verified from caption evidence, not assumed — the title names Pastor Borngreat Clement; internally he speaks of his wife, "Domain" paying the UNN bill and his 2007 UNN admission, IGC seasons, "this is Pneuma Domain … this is Pastor Borngreat" (about 01:08:38), "I, Borngreat, have a dominion mandate" (about 01:13:30), campus friends calling him "Borny" (01:23:11), and he is addressed as "Daddy" and hosts the watches and Gym-Tonguing. One preacher teaches throughout; no second teacher appears.
+- Teaching start: 00:46, opening line "Listen: the doctors were correct, but they were not current." The recording opens mid-message (part 2 of the series); everything before 00:46 is the tail of a healing testimony. He formally names the day's message, "Staying in Victory", with seven areas of victory, at about 49:48, having already taught the healing, light and blessing material that precedes it in this recording.
+- Teaching end: 01:37:55, closing recap line "So we are no longer doomed to live in destitution," after the Philippians 4:19 exposition finishes at 01:37:48. At 01:37:03 he says "I will continue from here," so the series continues in a later session; the areas carried in this recording are no longer estranged from God, no longer in fear about relationship with God, no longer dominated by sickness and disease, and no longer doomed to destitution.
+- Display title from the channel title's own message name: "Staying in Victory 2".
+- Source: YouTube auto-captions, corrected sentence by sentence across three chunk drafts reconciled at the joins (the 39:58/40:00 sensitivity illustration and the 01:19:56/01:20:10 singing-to-teaching join). Caption quality is poor in places (Nigerian English and Pidgin, names and place names garbled); [unclear] count in the body is 20.
+
+## Skipped segments (not transcribed)
+
+- 00:00-00:45 — Tail of a healing testimony (a man's PSA result now 0.41 after prayer); the teaching point drawn from it begins at 00:46.
+- Inside the teaching: media requests about a video (02:50-03:13, partial), declarations and prophecies over the congregation (08:47-08:53, 15:44-15:47, 22:11-22:17, 01:25:32), congregational singing (09:59-10:22 and from about 01:19:46, "God is bigger than everything"), joking general talk (12:48-13:13), video-replay banter (13:14-14:31, application kept), meta talk searching for a Psalm reference (25:53-26:21), a phone number jokingly given out digit by digit (about 42:20-42:32, digits omitted), a mentee-class announcement (about 44:30-44:38), a music gap with nothing recoverable (about 59:14-59:35), and offering and seed appeals with account details (01:25:54-01:26:09, 01:35:45-01:36:32; figures not reproduced).
+- 26:22-29:01 — Extended tangent and prophecy block: stranded astronauts, prophecy over Nigeria including "take the month of March 2025 serious", Ghana under Rawlings, and a January prophecy recollection about Trump and Biden. Prophecy and general talk, not the teaching line, and skipped entire; the Psalm 84:11 quotation is kept where he resumes it at 29:02.
+- 01:37:55-end — Declarations over the congregation, announcements for tomorrow's five watches, fast and Gym-Tonguing (01:38:03-01:39:38), closing blessing (01:39:38-01:40:51, Numbers 6 wording in the blessing is not a teaching scripture for this message), first-timers call and singing to the caption end at 01:41:18.
+- Audience amens, applause, laughter, music markers and call-and-response removed throughout.
+
+## Gaps and uncertainties
+
+- Twenty [unclear] markers remain in the body, mostly names, place names and clauses in illustration passages; uncertain wording elsewhere was rendered by sense and flagged in corrections.md.
+- Reference discrepancies noted where captions or the speaker misstate: 1 Timothy 6:16 cited as "first Timothy chapter 1"; Psalm 84:11 captioned as "84:1"; Genesis 40 told with the cup-dreamer dying, whereas the butler was restored and the baker hanged — his telling is kept in the body and flagged, not silently corrected.
+- A Genesis 22 allusion (Isaac replaced by a ram, about 01:07:14) is a joke illustration and is not entered as a scripture used; John 11 mentioned by chapter only at about 49:41 likewise has no separate entry beyond the verses actually used earlier.
+- The seven announced areas of victory are only partly carried in this recording and their numbering in the captions is incomplete (the sickness point is called the fourth); nothing has been invented to complete the list.
