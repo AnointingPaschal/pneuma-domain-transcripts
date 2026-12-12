@@ -35,13 +35,11 @@ Speaker: Apostle Borngreat Clement · Uploaded 26 November 2020 · Preaching 09:
 
 ## Key quotes
 
-- "The hand of Midian prevailed against Israel."
 - "I'm not teaching it as a poor man who needs your money; but it is in God's Word, so we have to teach it the way it is."
 - "The problem of poverty can only be solved on three [levels]: God will give you a prophet first; number two, you carry what you have and release it into his realm; and then number three, he will speak."
 - "Anywhere you see poverty condition of Israel, God doesn't bring money directly; He will send a prophet."
 - "Every man [must] have an altar; you must create an altar."
 - "You can't pull God to your situation, but you can take advantage of His Word who [will] pull you out of that situation."
-- "Every problem of nation is just one man."
 - "Don't be giving God — don't do fleece. Once you speak, grab His Word and run with this Word."
 - "Tithe is a redemption game against devourer, against what will come in to block you. But it's not compulsory, so if you don't tithe, you still make heaven."
 - "Lord, I scatter every altar that is reporting my destiny."
