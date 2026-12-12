@@ -48,5 +48,4 @@ Speaker: Apostle Borngreat Clement · Uploaded 18 November 2020 · Preaching 06:
 - "There is nothing like more anointing."
 - "You are the multiplier of your destiny."
 - "Ministry is not cars, it's not beauty, it's not crowd that comes; it is the impact, your ability to generate the life of Christ into people."
-- "Who hath believed our report?"
 - "You are set free."
