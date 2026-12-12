@@ -22,7 +22,7 @@ Layout:
   site/templates.py   HTML for every page
   site/static/        style.css, index.js, reader.js  ->  dist/assets/
 """
-import hashlib, html, json, os, re, shutil
+import hashlib, html, json, os, re, shutil, urllib.request
 from datetime import date
 
 import templates as T
@@ -105,6 +105,32 @@ def main():
         e["_read"] = max(1, round(e["_words"] / 220))
         assert e["_points"], f"no points for queue {e['queue_no']}"
         assert len(e["_paras"]) > 5, f"transcript too short for queue {e['queue_no']}"
+
+    # ---- hero thumbnails: probe which YouTube size actually exists.
+    # A missing size returns HTTP 404 WITH a grey placeholder image body, which
+    # browsers happily render, so the size must be verified, never guessed. ----
+    cache_path = os.path.join(BASE, "thumb-cache.json")
+    try:
+        thumb_cache = json.load(open(cache_path, encoding="utf-8"))
+    except Exception:
+        thumb_cache = {}
+    for e in messages[-8:]:
+        vid = e["video_id"]
+        if vid not in thumb_cache:
+            chosen = e["thumbnail"]
+            for size in ("maxresdefault", "sddefault", "hqdefault"):
+                url = f"https://i.ytimg.com/vi/{vid}/{size}.jpg"
+                try:
+                    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+                    with urllib.request.urlopen(req, timeout=10) as r:
+                        if r.status == 200:
+                            chosen = url
+                            break
+                except Exception:
+                    continue
+            thumb_cache[vid] = chosen
+        e["_hires"] = thumb_cache[vid]
+    json.dump(thumb_cache, open(cache_path, "w", encoding="utf-8"), indent=1)
 
     os.makedirs(os.path.join(DIST, "messages"), exist_ok=True)
     keep = {e["_file"] for e in messages}  # delete stale detail pages
