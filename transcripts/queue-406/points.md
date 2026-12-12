@@ -1,0 +1,90 @@
+# Notable Points — The New Man in Christ, Part 2
+Speaker: Apostle Borngreat Clement · Uploaded 12 April 2025 · Preaching 00:00 – 01:21:15
+
+## Points
+- **Ministry of reconciliation** — God was in Christ reconciling the world unto himself and has given believers the ministry of reconciliation, carried out through the ministry of the word.
+- **Clean automatically** — Ezekiel saw the in-Christ reality ahead: God sprinkles clean water, cleanses from filthiness and idols, and gives a new heart, a new spirit and His Spirit within; at the new birth a person is made holy and righteous automatically, then walks in righteousness so the work corresponds with the nature.
+- **The word restrains** — A former Baba Ijebu player or night clubber who keeps eating the word is restrained by the word, not by brain-made vows never to disappoint the Lord, which collapse within minutes and end in tears.
+- **Tank in man** — The brewery computer that rang "man in tank" began to ring "tank in man" when the beer entered the worker: the believer is in Christ and Christ is also in the believer, with God's throne set up inside him.
+- **Last Adam's open cheque** — God formed man and breathed into him, longing to live in man and man in Him; the first man fell from fellowship, but the last Adam gave an open cheque, so any man who falls into the tank called Christ becomes a new creation with his record formatted.
+- **Stop digging up the past** — Preachers must not dig up aborted babies and forgiven sins at altar calls when God said He remembers sins no more and instructed believers not to remember the former things; let God be true and every man a liar.
+- **Lion-like church** — The church Christ is coming for is a lion-like church, not lambs running from miracles; believers have not yet done Jesus' works, let alone the greater works He promised, and great days are here.
+- **Mercy said no** — When the Christophany touched Sarah's womb in Genesis 18, God promised to return according to the time of life, and even Abraham's detour through Hagar did not make God forget, because the economy of mercy prevailed.
+- **Bereans verify** — Religion and ignorance can be inherited when people check the preacher's integrity instead of verifying the teaching; a Berean Christian goes home, checks, and balances what was preached.
+- **Public correction** — He apologised to the whole world for teaching Daniel's four world powers in the wrong order the previous Monday, saying pride stops other preachers correcting themselves, and those who know the new creation withhold it for fear of giving a licence to sin.
+- **Neither do I condemn thee** — The woman caught in the very act was brought without the man; Jesus wrote on the ground, her accusers dropped their stones and left, and He removed condemnation before instructing her to sin no more, the method Paul wrote as no condemnation.
+- **Alone with Him** — When left alone with Jesus, believers must stay in fellowship with the Father instead of switching attention to enemies; prayer that draws heaven's attention must not be abandoned for enemy-crushing, and there is moderation in everything.
+- **Know your wiring** — Tongues, fasting and giving differ by calling: a daughter who cannot fast bumps his account with eight digits as her strength, a dangerous kingdom giver; know your wiring and the area of your strength.
+- **Cannot be manipulated** — A man rooted in God's word cannot be manipulated by "God told me you will buy me a car" claims or by visiting ministers lying about invitations and travels to jump protocol; God promotes men.
+- **Giving from love** — Tithing is a principle to be given, not paid as tax under fear of a devourer; God so loved that He gave, and when love is in the heart there is nothing a believer cannot give, as a loving husband gives his wife freely.
+- **Three reasons for tithing** — He tithes to respond to God's giving, to keep kingdom work running, and because the Bible says so, not because of any man's argument; do not force men, teach them the love of God.
+- **Rank of Christ** — At Jesus' baptism in Matthew 3 the rank and presence of Christ came on Him, after which Satan confronted Him directly in temptation and later through Peter, so discernment recognises the devil can come through anybody.
+- **Spirit leads obedience** — God puts His Spirit within, works in the believer to do His good pleasure, and in Him we live and move and have our being; yielded to the Spirit, the believer is led, but disconnected he struggles under Moses and forms his own holiness.
+- **Flee religion** — Monumental self-righteousness, such as hunting a handkerchief to cover the head when prayer is announced, separates brethren from fellowship; flee hypocrisy and religion.
+- **Christ lives in you** — Jesus is alive and lives inside the believer, not in a reverend's house, on a pulpit or in the cloud; Christ in you is the hope of glory and cannot cohabit with diabetes or high blood pressure.
+- **Attention game** — Pastor E. does not bind Satan in meetings because it is an attention game: give God attention, Daddy comes present, and the enemy cannot come around; parishes that bind demons pull strongholds into themselves while the camp is cleared.
+- **Demon in your pocket** — Much of what believers bind is in their pocket: a prayer warrior shouts at a sound problem whose real cure is a good generator and a good sound system.
+- **God in your future** — God is already in the believer's next ten years, waiting and calling him to keep coming past roadblocks; they looked up to Him, their faces were brightened, and they were not ashamed.
+- **Paul entered rest** — God supplies need because He is not in need; Paul learned to abound and be abased, rented his own house as a prisoner in Acts 28, composed the epistles seated in one place, and summoned John Mark when he was matured.
+- **Peter slept in prison** — Peter, to be killed the next day, slept so deeply the angel breaking his chains had to wake him; men of God had entered rest and would not be moved by cars, jeeps and inheritance worries.
+- **Start something** — Under the ground of nine years of spiritual accumulation, an anointing that turned a forest into a city can turn a life fruitful; leave the meeting, start a business, and let what has come on you manifest.
+- **Entered your rest** — His Kaduna prophet spoke grace to build in ninety days, and no house since has crossed ninety days; the same prophet declared he had entered his rest and gave him everything God gave him, so do not joke with your prophet or sit insensitive.
+- **Oracle, not narrator** — It takes five years to build a narrator who studies, but God the whole of eternity to build an oracle; celebrate grace in order to partake, and telling people the dimension available stirs faith, as a restaurant menu lets a customer choose.
+- **Men are makers of men** — An unused anointing becomes stale; it is pressed down and shaken together and men, not God, give into the bosom, so people need men who carry God.
+- **Just love** — Do not wait to understand everything before loving; love covers a multitude of sins and covers for understanding.
+- **Wisdom of ministry** — Do not take money from people you have not blessed; a ministry that cannot lift men must not forcefully take their little, for that is wickedness, and greatness is in total submission to where things are flowing.
+- **Break the landmark** — Break into the circle of millions by giving a million for the first time; stinginess can keep a person in one spot and limit what God is doing through him.
+- **Family oil** — The oil that hits one person hits the whole family simultaneously; touch one person and the oil splashes on the relatives.
+- **Sent forth His word** — He no longer digs up charms in houses or travels for family liberation; he sends forth God's word from where he is, and fatherhood must not be dismissed until it is too late to need a father.
+- **Sow into shops** — Pastors should not visit every shop expecting to receive; the prophet ate from a widow and she multiplied, but today's prophets seize a widow's last thing and still take food and an envelope at her burial.
+
+## Scripture references
+- 2 Corinthians 5:18-19 — God was in Christ reconciling the world, ministry of reconciliation given (quoted)
+- Ezekiel 36:25-27 — clean water, new heart and spirit, God's Spirit within (quoted)
+- Hebrews 12:1 — cloud of witnesses (in substance)
+- Genesis 2:7 — God formed man and breathed into him (in substance)
+- 1 Corinthians 15:45 — the last Adam (in substance)
+- 2 Corinthians 5:17 — new creation in Christ, record formatted (in substance)
+- Jeremiah 31:34 — sins remembered no more, with Hebrews 8:12 (in substance)
+- Romans 3:4 — let God be true, every man a liar (in substance)
+- Isaiah 43:18-19 — remember not the former things (quoted)
+- John 14:12 — greater works than these (quoted)
+- Genesis 18:10-14 — return according to the time of life, Sarah shall have a son (quoted in substance)
+- Acts 17:11 — Bereans searched and checked (in substance)
+- John 8:3-11 — woman caught in the act, neither do I condemn thee (quoted)
+- Romans 8:1 — now no condemnation (in substance)
+- 1 Timothy 6:16 — immortal God dwelling in the light (in substance)
+- John 3:16 — God so loved the world that He gave (in substance)
+- Malachi 3:11 — the devourer, corrected from fear-based tithing (in substance)
+- 1 Timothy 5:8 — provide not for his own, worse than an infidel (in substance)
+- Matthew 3:16-17 — Jesus' baptism, Christ rank confirmed (in substance)
+- Matthew 4:1 — led up to be tempted after baptism (in substance)
+- Matthew 16:23 — get thee behind me, Satan, through Peter (in substance)
+- Philippians 2:13 — God worketh in you to do His good pleasure (in substance)
+- Acts 17:28 — in Him we live, move and have our being (quoted)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted)
+- Psalm 34:5 — looked up to Him, faces brightened, not ashamed (in substance)
+- Philippians 4:19 — my God shall supply your need (in substance)
+- Philippians 4:12 — learned to abound and be abased (in substance)
+- Acts 28:30-31 — Paul rented his own house as a prisoner (in substance, cited as Acts 28)
+- 2 Timothy 4:11 — bring John Mark, he is profitable (in substance)
+- Acts 12:6-7 — Peter sleeping in prison, angel and chains (in substance)
+- 1 Kings 18:17-18 — Elijah the troubler of Israel (in substance)
+- Luke 6:38 — pressed down, shaken together, men shall give (in substance)
+- 1 Peter 4:8 — love covers a multitude of sins (in substance)
+- Psalm 107:20 — He sent His word, adapted as I sent forth His word (in substance)
+- 1 Kings 17:8-16 — prophet ate from the widow and she multiplied (in substance)
+
+## Key quotes
+- "You are not trying to be holy. You are not trying to be righteous. You become the righteousness of God automatically."
+- "This is a picture: you are in Christ, and Christ is also in you."
+- "Jesus will first remove condemnation before he gives you instruction."
+- "Religion and ignorance can be inherited, because people check the integrity of the man preaching it."
+- "Teach men about the love of God, and there is nothing they cannot give to God."
+- "Don't present a God who is a thief. Present a God who freely and generously gave."
+- "He is not in the cloud. There is no God in the cloud."
+- "When I give God attention, He will come and be present, and if Daddy is around, the enemy cannot come around."
+- "God is in your future of the next ten years, waiting for you."
+- "What you do not celebrate, you cannot partake of."
+- "Do not take money from people whom you have not blessed."
+- "Love covers a multitude of sins, and love will cover for understanding."

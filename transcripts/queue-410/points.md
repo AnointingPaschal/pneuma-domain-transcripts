@@ -1,0 +1,128 @@
+# Notable Points — Who Is This Jesus?
+Speaker: Apostle Borngreat Clement · Uploaded 14 April 2025 · Preaching 00:41:30 – 03:01:23
+
+## Points
+- **A need-meeting God or knowing Jesus** — This generation has met a God who meets needs, in fragmented forty-five-minute sermons across many services, instead of dwelling on one topic until it opens; the series asks who Jesus Himself is.
+- **Head, fullness, reconciled** — From Colossians 1, Christ is head of the church, all fullness dwells in Him, and believers are reconciled through the blood of His cross and presented holy, unblameable and unreproveable in the body of His flesh.
+- **Able to keep you from falling** — Jude 24 defines Jesus as the personality of God who keeps you from falling; you cannot keep yourself, and His able is dunamis, inherent miraculous power that animates dead situations and keeps you from hunger, debt, shame and failure.
+- **A hidden prophet processed** — God kept Abimelech from sinning and introduced Abraham to himself as a prophet while he still had no child; prophecy must be warred out with revelation while God processes a man into his calling.
+- **In the world, not of it** — Faith is applied daily in ordinary life, seeing the end God declared from the beginning while facing intermediate failure, and letting the entrance of the word give light to a mind crowded with mindset, background and fear.
+- **Think Christ, not witches** — As a man thinks in his heart, so is he; constantly binding witches makes a person resemble them, so learn Christ and practise Christcraft instead of witchcraft.
+- **Know the prophecy ahead** — By His stripes we were healed, and not one of His bones was broken, as David prophesied ahead of Him; knowing the prophecy ahead of you removes dependence on a prophet for hope and brings a rest the devil keeps away from.
+- **A tree, not a cross to idolise** — He was hanged on a tree as Deuteronomy foretold, and two thieves died with Him so the cross would not become a monument; Christ hath redeemed us from the curse, past tense, so no family curse still needs a seed to break it.
+- **Exceedingly abundantly in thought** — There is a realm where a believer thinks the solution into being without shouting, and making the word personal makes it work for you and then for others through teaching.
+- **The Bible's two pictures of choice** — Two trees, Cain and Abel, Esau and Jacob, Ephraim and Manasseh, Orpah and Ruth, and the two thieves all set the same choice before man: good or bad, head or tail, life or death; meditating on the word daily determines growth.
+- **Son of God, God made flesh** — Jesus is the embodiment of the invisible God; that aspect of God made flesh is the Son of God, who left God's realm to access humanity, while as Son of man He carried man back into God's realm.
+- **Seated in Zion** — Believers have come to Mount Zion and are seated with Christ in heavenly places with registered authority over darkness; the face of man is now represented in heaven and the believer is a God-man in God's image.
+- **Disguised to die** — Though God, He did not cling to equality, but laid aside glory, took a slave's form and humbled Himself to a criminal's death, because God cannot die and justice had to be met; Satan, not knowing, crucified the King of glory.
+- **No more delayed answers** — Daniel's prayer was delayed by the prince of Persia because the blood had not yet come; that does not apply to products of the resurrected Christ.
+- **Washed, not covered** — He washed us in His blood: remission by God's blood, not atonement's covering by animal blood; the Word changed location and shape, was born of Mary and grew, so Jesus must not be kept a baby or only a cross image.
+- **From cross to empty tomb** — Sin, law, disease and curses were nailed at the cross, but life came out of the empty tomb; Mary and the hundred and twenty spoke in tongues, Peter was married with a house, and Jesus is more than a prophet to those who ask who He is.
+- **Christ in you, carrier not follower** — His kingdom is not of this world, He is the way, truth and life, and Christ in you the hope of glory makes the believer a carrier whose clothes, like Israel's, do not wear out under the glory that animates and grows things.
+- **Author, distributor, carrier of life** — All things were made by Him and He came to give life; eternal life is already given in the Son at the new birth, a realm of knowing now, held firmly and confessed by confessing Jesus as Lord, not by cycling through confession of sin.
+- **A divine rigging** — The believer is a chosen generation and holy nation declared by Jesus' blood; Satan cannot even file a charge against God's elect, and eternal life swallows venom as it did for Paul on Malta.
+- **Fear is hell's software** — Without faith it is impossible to please God; the silver cord is cut at the new birth, and a believer must not leave his life blank without studying the gospel.
+- **Regenerated with Him** — By the washing of regeneration Jesus was reborn at the resurrection and believers were reborn with Him, partakers of the divine nature, God-kind in God's class, looking unto Jesus and no one else.
+- **God the Son, the movable aspect** — Let us make man touches the Godhead, and the LORD who formed man is Jesus, God the Son; Paul taught Christ in Rome until image-buying collapsed, and men who knew God but glorified Him not were darkened.
+- **Four dimensions in one verse** — At Caesarea Philippi men called Him a prophet, Peter confessed Him the Christ and Son of the living God, and He called Himself Son of man: different functionalities of one Jesus, with Simon replaced by Peter at the new birth.
+- **Express image, bold access** — The Son of God is the brightness of God's glory who purged sins and sat down; the Son of man represents believers in heaven's courtroom, so they come boldly to the throne of grace and angels hearken to the voice of God's word in their mouths.
+- **The Christ, a realm of rest** — Upon the rock of revelation the church is built; believers are His body and He the head, in Christ rather than merely in Jesus, enrolled into royalty, priesthood and prophetic function, entered into the rest that remains by believing.
+- **Confess until it outweighs experience** — The word mightily grew and prevailed in Ephesus; the devil seeks whom he may devour, not everybody, so holy stubbornness refuses sickness and keeps confessing the new-creation reality.
+- **Kings and priests who reign** — A chosen generation and royal priesthood, seated with Him, receiving abundance of grace to reign in life, made kings and priests who reign over sickness and circumstances: this is the gospel.
+- **Elder brother and firstborn** — The uncreated Word made flesh was regenerated and firstborn so believers could join the fold; go and tell my brethren ends firstborn and last-born deliverance seeds, for light ends the cycle.
+- **Creator man who decrees** — God rested and man was created to speak; say to the mountain, decree a thing and it shall be established, talk your gain and speak light, not darkness.
+- **The missing fourteenth generation** — The genealogy's missing generation is the Christ, and that generation is the church; the teaching closes where it must: Christ in you, the hope of glory.
+
+## Scripture references
+- Colossians 1:18–25 — read aloud (head of the church, fullness, reconciled, presented holy)
+- Jude 1:24 — quoted (able to keep you from falling; dunamis)
+- Genesis 20:6–7 — narrated in substance (Abimelech kept from sin; Abraham a prophet)
+- John 17:14–16 — quoted in substance (in the world, not of the world)
+- Isaiah 46:10 — quoted in substance (the end declared from the beginning)
+- Psalm 119:130 — quoted in substance (entrance of the word gives light)
+- Proverbs 23:7 — quoted (as a man thinketh in his heart)
+- Colossians 3:4 — quoted in substance (Christ who is our life)
+- Ephesians 4:20 — quoted in substance (ye have not so learned Christ)
+- Isaiah 53:5 — quoted (by his stripes we were healed)
+- Psalm 34:20 — quoted (not one of his bones is broken)
+- Deuteronomy 21:22–23 — quoted in substance (hanged on a tree)
+- Galatians 3:13 — quoted and expounded (redeemed from the curse; tree, not cross)
+- Ephesians 3:20 — quoted in substance (exceedingly abundantly above all we ask or think)
+- Ruth 1:16–17 — quoted in substance (thy people my people, thy God my God)
+- Genesis 2:9 — narrated in substance (two trees; the language of choice)
+- Malachi 1:2–3 — quoted in substance (Jacob loved, Esau hated)
+- Colossians 1:15 — quoted in substance (image of the invisible God; fullness, verse 19)
+- Hebrews 12:22–23 — quoted (come unto mount Sion, heavenly Jerusalem)
+- Ephesians 2:5–6 — quoted in substance (raised and seated with Christ)
+- Philippians 2:6–8 — read and expounded (did not cling to equality; slave form; cross death)
+- 1 Corinthians 2:8 — quoted in substance (would not have crucified the King of glory)
+- Daniel 10:12–13 — narrated in substance (prince of Persia; Michael and Gabriel)
+- Revelation 4:7 — quoted in substance (face of a man in heaven)
+- Genesis 1:26–27 — quoted in substance (let us make man in our image)
+- Revelation 1:5 — quoted in substance, chapter heard as 15 (washed us in his blood)
+- John 1:14 — quoted (the Word was made flesh)
+- Luke 2:52 — quoted in substance (Jesus grew in stature)
+- Acts 1:14–15 — quoted in substance (hundred and twenty with Mary; Acts 2 tongues)
+- Matthew 8:14–15 — quoted in substance (Peter's wife's mother healed)
+- Matthew 16:13–18 — quoted in substance (who do men say; thou art the Christ; upon this rock)
+- John 18:36 — quoted in substance (my kingdom is not of this world)
+- Colossians 1:27 — quoted in substance (Christ in you, the hope of glory)
+- John 14:6 — quoted in substance (the way, the truth and the life)
+- Deuteronomy 8:4 — quoted in substance, with 29:5 (clothes not worn out)
+- John 1:1–3 — quoted (in the beginning was the Word; all things made by him)
+- John 10:10 — quoted in substance (I am come that they might have life)
+- 1 John 5:11–13 — quoted (record of eternal life; that ye may know)
+- Galatians 2:20 — quoted in substance (crucified with Christ)
+- 1 John 4:17 — quoted in substance (as he is, so are we)
+- John 5:21 — quoted in substance (the Son quickeneth whom he will)
+- John 17:1–3 — quoted in substance (this is life eternal, that they might know thee)
+- 1 Timothy 6:12 — quoted in substance (lay hold on eternal life)
+- Romans 10:9 — quoted in substance (confess with thy mouth the Lord Jesus)
+- 1 Peter 2:9 — quoted (chosen generation, royal priesthood, holy nation)
+- Romans 8:33 — quoted (who shall lay any thing to the charge of God's elect)
+- Acts 28:3–6 — narrated in substance (viper on Malta shaken into the fire)
+- Ecclesiastes 12:6 — quoted in substance (silver cord cut)
+- Hebrews 11:6 — quoted in substance (without faith it is impossible to please him)
+- Titus 3:5 — quoted (washing of regeneration)
+- 1 Timothy 3:16 — quoted in substance (God manifest in the flesh)
+- 2 Peter 1:4 — quoted in substance (partakers of the divine nature)
+- Hebrews 12:2 — quoted in substance (looking unto Jesus)
+- Genesis 2:7 — quoted in substance (the LORD God formed man)
+- Romans 1:20–21 — quoted in substance (invisible things clearly seen; without excuse)
+- Hebrews 1:3 — quoted (brightness of his glory, express image)
+- Psalm 82:1 — quoted in substance, Psalm 149 also in view (judging in the congregation)
+- John 14:9 — quoted in substance (he that hath seen me hath seen the Father)
+- Hebrews 4:16 — quoted in substance (come boldly unto the throne of grace)
+- Psalm 103:20 — quoted in substance (angels hearkening to the voice of his word)
+- 1 Corinthians 13:1 — quoted in substance (tongues of men and of angels)
+- John 3:6 — quoted in substance (that which is born of the Spirit is spirit)
+- Ephesians 5:23 — quoted in substance (Christ the head of the church, his body)
+- 2 Corinthians 5:17 — quoted in substance (if any man be in Christ)
+- 1 Peter 5:10 — quoted in substance (after ye have suffered a while)
+- Hebrews 4:9–10 — chapter and verse 10 named (a rest remaineth)
+- Acts 19:20 — quoted in substance (so mightily grew the word of God and prevailed)
+- 1 Peter 5:8 — quoted in substance (seeking whom he may devour)
+- Romans 5:17 — chapter named, quoted in substance (shall reign in life)
+- Revelation 1:6 — named (made us kings and priests)
+- Revelation 5:10 — named (kingdom of priests and kings; reign on earth)
+- Romans 8:29 — quoted in substance (firstborn among many brethren)
+- John 20:17 — quoted in substance (go to my brethren)
+- Mark 11:23 — quoted in substance (say to this mountain)
+- Job 22:28 — quoted, attributed to Job in the teaching (decree a thing, established)
+- Matthew 1:17 — quoted in substance (fourteen generations; the missing generation as preached)
+
+## Key quotes
+- "Jesus is the personality of God who keeps you from falling; you cannot keep yourself."
+- "Knowing Jesus brings a rest that the devil keeps his distance from."
+- "Christ has redeemed us from the curse of the law; hath redeemed is past tense."
+- "The Bible is full of two pictures, and it does not force anybody; the choice is before you."
+- "God made flesh is the Son of God; God in the spirit, of which you are part, is the Son of man."
+- "He washed us in His blood; He did not merely cover us."
+- "Eternal life is already given in the Son; it is a realm of knowing now, not a reward after a good life."
+- "Satan cannot even file a suit against an election that has been divinely rigged."
+- "Fear is the software that lets hell operate."
+- "The believer is a carrier of Christ, not a mere follower of Jesus."
+- "In Christ means enrolled into royalty, priesthood and prophetic function."
+- "The devil seeks whom he may devour; whom is not everybody."
+- "No matter the pain, talk your gain; speak light, not darkness."
+- "Christ in you, the hope of glory."

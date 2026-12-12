@@ -1,0 +1,112 @@
+# Notable Points — Reconciled and Kept from Falling
+Speaker: Apostle Borngreat Clement · Uploaded 13 April 2025 · Preaching 00:00 – 01:20:38
+
+## Points
+- **Motivated by God** — A motivational speaker can charge a man for a moment, as a goat was charged to fight a cow, but David was motivated by God and brought Goliath down; may your motivation come from God, not from men.
+- **Things have been reconciled** — God has reconciled all things to Himself by Christ, so the believer and poverty are no longer quarrelling, the believer and sickness have been reconciled, and nothing on earth can harm the one who digests this verse.
+- **No condemnation ministry** — Those once alienated by wicked works have now been reconciled and given the ministry of reconciliation; talking men into guilt is not the church's message, and refusing to condemn is not a licence to sin.
+- **In the body of His flesh** — Reconciliation was in the body of His flesh through death, pointing to the cross and what Jesus took there, not to believers re-carrying the cross; religion asks men to carry the cross again instead of carrying the benefit.
+- **Stripes before Calvary** — The stripes were the flogging, and healing was handled by blood from those wounds before death, so healing is not to be begged for; people often improve before ever reaching a crusade or a pastor's prayer.
+- **In Christ, not near Him** — The believer is in Christ and joined to the Lord as one spirit, inside Him as water drunk is inside the stomach; He is no longer bleeding, so there is no nearer to be drawn.
+- **Presented holy** — He presents the believer holy, unblameable and unreproveable in His sight, meeting God's righteousness standard even where holy performance is not one hundred percent; God is behind the presenting, not self-effort.
+- **Made sin, made righteous** — He who knew no sin was made sin without doing anything, so the believer without enough righteous doing was made righteous; by Adam's disobedience death came, by Jesus' obedience life, and where Jesus ended is our beginning.
+- **As He is, so are we** — The believer is now a fire agent in this world and the end goal of all Jesus suffered; he does not need another man's God to send fire.
+- **Life in the blood** — Spirits feed on blood, the shrine goat stands for the offerer who goes free, and Jesus' blood was shed on our behalf; burying animals and ritual objects is idol worship, not Jesus.
+- **Working is not approval** — Moses struck the rock instead of speaking and water still came; a doctrine that appears to work is not necessarily God, so know Jesus from the word, not from doctrine.
+- **Ye are gods, given life** — The born-again person becomes a god, Jesus came to give life and not to take it, and no man takes the believer's given, not borrowed, life from him.
+- **Representation** — By Adam all became sinners by default, and by the last Adam the benefit of the cross is for all who receive Him, as a nation claims a victory only eleven men played for; ignorance keeps believers begging for what is provided.
+- **The Word made flesh** — The uncreated Word became flesh and had to be reborn to enter the new creation realm and arrest sin in the flesh; Titus calls it the washing of regeneration and renewing of the Holy Ghost.
+- **Able to keep you** — Jude's anchor: He is able, with inherent power, to keep you from falling and present you faultless with exceeding joy, presenting you to Himself; it is a family affair, and condemnation is what brings the devil back into the equation.
+- **Jesus came for sinners** — Mary Magdalene, Zacchaeus and Peter, who denied Him and returned to fishing yet was entrusted with ministry, show that failure is not the end of a man's calling; what religion damaged, the gospel repairs.
+- **God works in you** — The brain and resolutions cannot make a person live right; God works in the believer to will and to do, and revelation brings liberty from the yoke of religion, rules and regulations.
+- **Love shed abroad** — The Holy Spirit deposited God's love in the believer's spirit, and fellowship with Him in prayer, meditation and study is how the believer is kept; nothing can separate him from that love.
+- **Inheritance already obtained** — Ephesians 1: the inheritance is singular, the very life of God, already obtained at the new birth, and believers are sealed with the Holy Spirit, the earnest and receipt, until the redemption of the purchased possession.
+- **Sealed and hid** — The mind is renewed continuously and never reaches one hundred percent, but the spirit is one with the Lord and the life is hid with Christ in God, so salvation cannot be lost and is not the believer's own to lose.
+- **More than conquerors** — Whom He predestinated He called, justified and glorified, and neither angels, demons nor death can separate the believer, who is more than a conqueror through Him that loved us, past tense.
+- **The promise, singular** — Luke 24:49 and Acts 1:8: the promise of the Father is not a car, house or job but the Holy Ghost Himself, and power follows automatically from receiving Him; fellowship with Him was wrongly replaced with fire.
+- **No condemnation, follow on to know** — There is now no condemnation to them in Christ Jesus, and growth in light separates men; the one who follows on to know the Lord must be answered with scripture, not accusations of heresy.
+- **He never left** — He will never leave nor forsake you, so the Holy Ghost lives inside the believer and there is no coming again to Him; the fullness of divinity in Christ is now emptied into the believer, seated far above principalities.
+- **Sealed like a sweet** — As the wrapper seals a sweet and a receipt proves a purchased vehicle still shipping, the Holy Ghost seals and receipts the believer for the rapture; even demons know their calendar, so the believer should know his assurance.
+- **Sons, not servants** — Jesus is Son in the house of Christ and believers are sons, bought with a price and kept in this vessel until the redemption; choice strengthened by the word keeps a man in the boundary of light.
+- **Speak to your body** — Faith comes by hearing, and by His stripes I am healed is to be spoken to the body until the flesh, which has ears, rises to the spirit's reality; the life of God in the believer cannot be terminated by pain.
+- **Learn Christ** — This generation has learned many things in seminars, but Christ and Him crucified and the reason He died are not preached; stay within the boundary where you learn Christ.
+- **Born King, born victor** — Balaam's shout of a king was kept on record until Herod tried to kill the baby, but Jesus was a born King, not a crowned one; likewise the believer is a born righteous man, a born victor and a born achiever, because He paid it all for his sake.
+
+## Scripture references
+- 1 Samuel 17:50 — alluded in substance (David brought Goliath down, motivated by God)
+- Colossians 1:20 — quoted in substance (reconcile all things to Himself)
+- Colossians 1:21 — quoted (alienated and enemies by wicked works, yet now reconciled)
+- Hebrews 9:14 — alluded in substance (dead works)
+- 2 Corinthians 5:18–19 — alluded in substance (ministry of reconciliation)
+- Colossians 1:22 — quoted repeatedly (in the body of his flesh through death, to present you holy)
+- Isaiah 53:5 — quoted in substance (by His stripes healed; flogging before Calvary)
+- Jude 1:9 — alluded in substance (Satan contending for the body of Moses)
+- 2 Corinthians 5:17 — quoted in substance (if any man be in Christ)
+- 1 Corinthians 6:17 — quoted in substance (joined to the Lord, one spirit)
+- 2 Corinthians 5:21 — quoted in substance (made sin, made righteous)
+- Romans 5:19 — quoted in substance (disobedience and obedience)
+- 1 John 4:17 — quoted in substance (as He is, so are we)
+- Leviticus 17:11 — cited and quoted in substance (life in the blood)
+- Numbers 20:8 — alluded in substance (speak to the rock; Moses struck it)
+- Psalm 82:6 — quoted (ye are gods; also John 10:34)
+- John 10:10 — quoted in substance (I came to give life)
+- John 10:18 — quoted in substance (no man takes my life from me)
+- Romans 5:12 — alluded in substance (by one man sin entered)
+- 1 Corinthians 15:45 — alluded in substance (last Adam)
+- John 1:1 — quoted in substance (in the beginning was the Word)
+- John 1:14 — quoted in substance (the Word became flesh)
+- John 1:18 — quoted in substance (in the bosom of the Father)
+- Titus 3:5 — named and quoted in substance (washing of regeneration)
+- Jude 1:24–25 — quoted, anchor text (able to keep you from falling)
+- 1 Corinthians 2:8 — quoted in substance (prince of this world)
+- John 21:15–17 — referenced in substance (Peter restored and entrusted)
+- Philippians 2:13 — quoted in substance (God works in you)
+- Galatians 5:1 — quoted in substance (not entangled again with bondage)
+- Romans 8:15 — quoted in substance (Spirit of adoption, Abba Father)
+- 2 Corinthians 3:17 — quoted in substance (where the Spirit is, liberty)
+- Romans 5:5 — named and quoted in substance (love shed abroad)
+- Romans 8:38–39 — quoted in substance (nothing can separate)
+- Ephesians 1:11–14 — named and quoted in substance (inheritance obtained, sealed, earnest)
+- Romans 12:2 — quoted in substance (transformed by renewing of the mind)
+- Colossians 3:3 — quoted in substance (life hid with Christ in God)
+- Romans 8:29–30 — quoted in substance (predestinated, called, justified, glorified)
+- Romans 8:35–37 — quoted in substance (more than conquerors)
+- Luke 24:49 — named and quoted (the promise of my Father)
+- Acts 1:8 — quoted (ye shall receive power)
+- 2 Corinthians 1:20 — quoted in substance (promises yea and amen)
+- Matthew 9:37 — quoted in substance (harvest plenteous, labourers few)
+- Romans 8:1 — quoted (now no condemnation)
+- Hosea 6:3 — named and quoted in substance (follow on to know the Lord)
+- Hebrews 13:5 — quoted in substance (never leave nor forsake)
+- Acts 2:1 — quoted in substance (day of Pentecost fully come)
+- Colossians 2:9 — quoted in substance (fullness of the Godhead bodily)
+- Ephesians 2:6 — quoted in substance (seated in heavenly places)
+- Ephesians 1:21 — quoted in substance (far above principality and power)
+- Ephesians 1:18 — quoted in substance (eyes of understanding)
+- Matthew 8:29 — quoted in substance (destroy us before our time)
+- Hebrews 3:5–6 — quoted in substance (servants and Son in the house)
+- 1 Corinthians 6:20 — quoted in substance (bought with a price)
+- Romans 10:17 — quoted in substance (faith comes by hearing)
+- 1 Peter 2:24 — quoted in substance (by whose stripes ye were healed)
+- Ephesians 4:20 — quoted (you have not so learned Christ)
+- 1 Corinthians 2:2 — quoted in substance (Christ and Him crucified)
+- Numbers 23:21 — quoted in substance (shout of a king among them)
+- Matthew 2:2 — quoted, cited by him as Matthew 2:5 (born King of the Jews)
+
+## Key quotes
+- "May your motivation come from God, not from men."
+- "Nothing on earth can harm you if you digest this verse."
+- "Refusing to condemn people is not giving them a licence to commit sin."
+- "He who knew no sin was made sin without doing anything, so that I also, without doing righteous things enough, was made righteous."
+- "Where Jesus ended is our beginning."
+- "A working result does not mean God approved the method."
+- "The life of God has been given to me; I am not with a borrowed life."
+- "He is able to keep you from falling, and to present you faultless before the presence of His glory with exceeding joy."
+- "What religion damaged in them, we repair with the gospel."
+- "The inheritance is singular: it is the very life of God, already obtained."
+- "Your life is hid with Christ in God, so it cannot be lost."
+- "The promise of the Father is the Holy Ghost Himself, not a car, a house or a job."
+- "There is therefore now no condemnation to them which are in Christ Jesus."
+- "He will never leave you nor forsake you; He lives inside you."
+- "By His stripes I am healed; keep speaking that reality to your body, for your flesh has ears."
+- "I am a born righteous man, a born victor and a born achiever by redemption, because He paid it all for my sake."

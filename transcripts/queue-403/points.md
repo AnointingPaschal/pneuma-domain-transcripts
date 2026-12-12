@@ -1,0 +1,136 @@
+# Notable Points — The New Man in Christ
+
+Speaker: Apostle Borngreat Clement · Uploaded 10 April 2025 · Preaching 38:53 – 02:53:52
+
+## Points
+
+- **Reality, not religion** — God gathered the meeting not for religion but for reality, and the simplicity of the gospel stands against ritual items such as coloured clothes and sand from one's village.
+- **Knowledge shifts a generation** — Functioning in knowledge shifts things in a generation; the Apostle's decades of preaching simplicity in Nsukka, through stones and arrows, are his testimony.
+- **Opened understanding first** — The first miracle is opened eyes of understanding; healing follows as children's bread, and demons know their boundary before a man of authority.
+- **Fatherhood and the living word** — The words of Jesus are spirit and life, so attention belongs on the teaching, not on who laid hands on you; a demon left at a word in Mark 1 without repeated shouting.
+- **Process, incubation and honour** — His Nsukka hall seed, the apostle's visit, a young man shut down two years under Apostle Arome, and other stories teach fatherhood, honour and process: follow, He makes, then they become.
+- **One father, many mentors** — Paul's one father stands against many seasonal mentors, and the prodigal's return — not the father searching — is where maturity and victory over the devil lie.
+- **The title: the new man in Christ** — There is a man in Christ, placed in an atmosphere, a place and a location called Christ, not left in Nsukka or Nigeria.
+- **Dimensions of man and sonship** — Man in Scripture has dimensions: angelic sons of God in Job, Adam's genealogy in Genesis 5, and the sons given power in John 1:12 from the second and last Adam.
+- **Verse 16 before verse 17** — Second Corinthians 5:17 is popular, but verse 16 — henceforth know we no man after the flesh — is where victory is seized; Romans 3:23 must be read with justification after it.
+- **Behold the new** — God already made you new in the spirit and assigned you to behold the new, instead of beholding yourself, your performance and your effort.
+- **Christophanies and the new man** — Sarah laughed and won, Jacob wrestled and got a new name, and Gideon offered a sacrifice no angel accepts: Christ Himself was the visitor, and the new man is renewed in knowledge.
+- **Fellow servants, different realms** — The angel told John they are fellow servants in assignment, celestial and terrestrial, which is different from Christ accepting Gideon's sacrifice.
+- **Handling the new man** — You are a new man in the spirit, but the soul's mind must accept the revelation of who he is, absorbing the light of God's knowledge daily.
+- **All things are of God** — Reading verses 16 and 18 around 17 guards against religion; beholding new things requires growth and patterning of the new man.
+- **Seated, not striving to be lifted** — Raised and seated in heavenly places in Christ Jesus, the believer is not located by arrows, and the inner man must be stronger than the outer before the evil day.
+- **Put off the old, put on the new** — The old man with his deeds was put off at the new birth; fig leaves and animal skin could not stop the fallen nature, but the new man is renewed after Christ's image.
+- **It is finished** — Adam died spiritually and lived 930 years; Jesus the last Adam was made sin, forsaken, and finished the work, so the believer was made righteous.
+- **Seeing is the assignment** — Moses had to see himself made a god to Pharaoh, Dagon broke before the ark face to face, and David faced Goliath face to face.
+- **Heirs under tutors, charity above love** — The heir as a child is under tutors until maturity; charity is refined love that cannot be faked, and purpose is higher than love, as Peter learned.
+- **Waiting is not wasting** — Jacob's fourteen years, Isaac's arranged marriage, Michael facing the devil in heaven's silence, and the 400 years between Malachi and Matthew all teach incubation.
+- **Generational blessing and rejoicing** — In Abraham all families of the earth are blessed, the inheritance is in light, and the new man rejoices in his realm even in pain.
+- **Servants, friends, brethren, sons** — Moses was a servant, Christ a Son; Jesus upgraded disciples to friends and then, after resurrection, to brethren, so sonship must be taught.
+- **Workmanship, calling things that be not** — Created in Christ Jesus unto good works, the new man calls things that be not as though they were and commands money to come because he has sent it to go in giving.
+- **Giving without cameras** — He that pities the poor lends to the Lord; 55 cars given in eight to nine years were not posted, and tithe belongs in the storehouse, not diverted to charity.
+- **Put on with your mouth** — Ephesians 4:23-24: in the spirit you put on the new man by saying who you are; fake holiness is dead works, and righteousness is a place and a person, Christ.
+- **Christ formed in you** — Paul travailed again until Christ be formed in the Galatians; the word of Christ dwelling richly, teaching and admonishing, is how Christ is learned and formed.
+- **Faith by hearing, Christ everywhere** — You become what you hear; Jesus preached from a boat at Capernaum unafraid of marine demons, and no word of Samuel's fell to the ground.
+- **Partakers of the divine nature** — Born resembling the Father, the believer partakes of the divine nature by birth, with exceeding great and precious promises already given.
+- **The mirror of the word** — Beholding as in a mirror, the new man sees his health and identity in the word; by His stripes healing already took place before the cross.
+- **Christ in you, the hope of glory** — Signs follow believers and rivers flow out, because Christ lives in the believer, who has come to Mount Zion and the assembly of the firstborn.
+- **Made sin, made righteous** — He who knew no sin was made sin that we might be made the righteousness of God; the new man is a super-being born of the resurrection, and the cross was a sin, law and death affair.
+
+## Scripture references
+
+- Ephesians 1:18 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 15:26 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 6:63 — used in the teaching (see scriptures.md for wording and his explanation)
+- Mark 1:23-26 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 4:15 — used in the teaching (see scriptures.md for wording and his explanation)
+- Mark 1:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 21:15-17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Luke 15:20 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 1:26-27 — used in the teaching (see scriptures.md for wording and his explanation)
+- Job 1:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 5:1-3 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 1:12 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 5:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 3:22-24 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 5:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 18:12-14 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 32:24-28 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 3:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Judges 6:12 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 19:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 6:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 5:18 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 2:5-6 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 4:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 6:13 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Peter 5:8 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 3:9 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 3:7 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 3:21 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 5:5 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 15:45 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 19:30 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 5:21 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 27:46 — used in the teaching (see scriptures.md for wording and his explanation)
+- Exodus 7:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Samuel 5:1-5 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Samuel 17:45 — used in the teaching (see scriptures.md for wording and his explanation)
+- Galatians 4:1-3 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 2:16-17 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 13:13 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 16:22-23 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 29:27-28 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 24:63-67 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 5:8 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 8:32 — used in the teaching (see scriptures.md for wording and his explanation)
+- Philippians 3:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 12:7-9 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 8:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 1:1-2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 12:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 1:12 — used in the teaching (see scriptures.md for wording and his explanation)
+- Philippians 4:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 3:5-6 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 15:15 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 20:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 2:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 4:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 8:9 — used in the teaching (see scriptures.md for wording and his explanation)
+- Proverbs 19:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 4:23-24 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 26:11 — used in the teaching (see scriptures.md for wording and his explanation)
+- Malachi 3:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 6:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Timothy 3:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 1:30 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 54:14 — used in the teaching (see scriptures.md for wording and his explanation)
+- Galatians 4:19 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 66:8 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 3:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 4:20 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Peter 2:24 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 10:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Luke 5:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Samuel 3:19 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Peter 1:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 3:18 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 53:5 — used in the teaching (see scriptures.md for wording and his explanation)
+- Mark 16:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 7:38 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 1:26-27 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 12:22-23 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 17 — chapter named only, no verse quoted (the prayer Jesus prayed for me and you)
+- Psalm 30:5 — quoted only inside a skipped declaration, not in the teaching
+
+## Key quotes
+
+- "I am not called for religion; I am called for reality."
+- "There is a new man, and that new man is placed in an atmosphere, a place and a location called Christ."
+- "You are a new man in the spirit, but the mind of your soul has not accepted the light of revelation of who the new man is."
+- "God already made you new in the spirit realm and assigned you to behold the new."
+- "A waiting period is not a wasting period."
+- "Purpose is higher than love."
+- "Righteousness is a place and a person, Christ, not a code of conduct."
+- "Christ in me is the certificate of the new man."
+- "If there is no resurrection, there is no new man."
+- "The activity that took place on the cross was a sin, law and death affair."

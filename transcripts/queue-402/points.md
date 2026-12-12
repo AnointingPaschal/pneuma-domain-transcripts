@@ -1,0 +1,130 @@
+# Notable Points — Living from Christ
+Speaker: Apostle Borngreat Clement · Uploaded 8 April 2025 · Preaching 00:12:32 – 01:56:58
+
+## Points
+- **Already in Him** — Continuing yesterday's teaching, living from Christ begins with knowing we are now in Him: as one who has arrived in Lagos speaks from Lagos, the born-again believer is already in Christ, and new birth is a holy initiation, not a slogan.
+- **Satan is a manager, not a creator** — Satan learned whatever is in his kingdom from the kingdom of light and only manages what others do around him, like football managers who are not footballers; Jay-Jay Okocha given a team to manage illustrates the difference.
+- **Giving is a principle** — Giving to the kingdom is a principle to know and do; he is not trained to beg or ask, so those waiting to be asked may miss the blessing.
+- **Grace makes free** — Grace is not the "grace" shared after service; God's grace makes a person free, free even to be a servant of the Lord without Bible-school training.
+- **Only the Holy Ghost stays** — Nobody stays forever except the Holy Ghost, so do not expect the same measure of love from people; that is the beginning of joy, and time should not be spent impressing men.
+- **Train the human spirit** — God designed the human spirit to be trained to hear Him, while the soulish, intellectual mind hears the outside world and can mimic God's leading; untrained believers fellowship from the soulish realm, where the devil can mimic God's voice.
+- **Result is not approval** — Moses struck the rock instead of speaking to it and water still came, yet there was quarrel and consequence; a result does not confirm God's approval of a journey.
+- **Present truth** — What a person accepts as truth at a time is not necessarily the present truth, so the human spirit must keep engaging knowledge continuously.
+- **Christ a person and a place** — If Christ is a place, the believer is already in heaven's realm; Christ exists as a person, the divinity from which Jesus was sponsored on earth, and as a place to be entered and lived from.
+- **Spirit recognises spirit** — The demon in Mark 1 recognised Jesus while multitudes called Him Jesus of Nazareth; people likewise pick up a believer's status in the spirit, asking to borrow sums never yet seen, and failure to arrive at that overdue realm is bewitchment.
+- **Enter your current status** — People bringing wheelchairs to a pastor's meeting are not mocking him; that is his current ranking, and the light of knowledge is the major thing that shifts a person into it.
+- **Follow, make, become** — Dominion is a process: following Christ comes first, then making, then becoming, while gifts and calling without repentance do not by themselves prove growth.
+- **Grace to all men** — The grace of God that brings salvation has appeared to all men, not pastors only, and the simplicity of accepting it starts victory.
+- **Jesus the door, Christ the room** — Jesus is the way and the door, Christ is the room and place where people stay; one can follow Jesus without experiencing Christ, and the new creation is a super being, more than a follower.
+- **Know your dispensation** — Teaching Moses and the law from a Christ position bursts like new wine in an old wineskin; law and grace cannot be mixed.
+- **Swallow to manifest** — Aaron's rod swallowed the magicians' rods; a believer must swallow, entering and being filled, to manifest what was swallowed, and to be drunk in the Spirit rather than merely religious.
+- **The gospel is power** — Power is already available when the gospel is preached, not called down by the choir; healing can occur amid joking and simplicity.
+- **No condemnation** — Condemnation must be removed first so healing can penetrate, as with the lady with HIV healed after forgiveness was declared, without hands laid on her.
+- **Simple Jesus, plain speech** — Jesus declared sins forgiven and healing with equal authority, and called Herod that fox; believers should keep the message about Jesus plain.
+- **Lamb sacrificed, Lion coming** — The Lamb of God has already been sacrificed and will not come again as Lamb; the Lion is coming for a faith-born, lionic church, not a fearful lamb church, for without faith it is impossible to please God.
+- **Christ-consciousness** — The devil is a liar from the beginning who knows the truth but operates in the lie, so Satan-conscious songs harm the human spirit; use what you have and be Christ-conscious.
+- **Fasting channelled rightly** — A 120-day fast in Jos, a wheelchair girl and refusing an idol over marriage illustrate fasting directed to God, unlike his grandfather's charm fasts; the spirit lives in a body that must be cared for, and Christ indwelling is the true counter to diabolic counterfeits.
+- **Bitterness ages** — Nurturing bitterness ages a person, for frowning consumes more energy than smiling; joy is a must, and he preaches practical reality.
+- **Envelope and seal** — At new birth God took the believer from a location, and the person of Christ coming in gave an envelope and a seal; occultic men and herbalists are shielded only because a spirit is in covenant with them.
+- **Navigate realms** — Believers navigate realms in Christ, and worship is a realm-changing button that creates atmosphere; an idle mind is the devil's workshop, so songs and atmosphere must be received and created deliberately.
+- **Soul versus human spirit** — Yielding determines constitution: yield to the word, meditation and right listening, for the soul and the human spirit hear different realms.
+- **Blood is a token** — Three bear record in heaven and three bear witness on earth; blood is a token on earth, which is why occultic people seek animal blood while Christians appropriate Christ's once-for-all blood instead of killing animals.
+- **Do not interview demons** — Higher light silences the devil; Jesus told the demon to hold its peace and asked Legion its name only, so interviewing demons goes beyond the Master and Satan lies in the details.
+- **Passover picture** — The blood on the lintel and doorposts marked the house, and the angel saw the blood without interviewing the occupants; Christ is substitute and propitiation, and communion needs light, not ceremony.
+- **Faith, not fear** — Study to show yourself approved, receive food with thanksgiving rather than fear of sacrifice, and fight the good fight of faith with light and revelation.
+- **Herbalist covenant exposed** — Herbalist power rests on covenant, like an extension of a headquarters; teaching exposes darkness, and Christ in the believer, like Andrews Liver Salt, only effervesces when stirred by light, word and prayer.
+- **Children's callings** — Children's callings must be recognised and not forced into wrong professions; Christ monitored Jesus for thirty years, John's baptism was a coronation, and Joseph at thirty typifies Jesus processed rather than sudden.
+- **Joseph and Jesus** — Joseph and Jesus share the J name, the pit or grave, and being sold by their own; processing preserves what sudden elevation destroys.
+- **Spirit network** — A grown believer's network in the spirit picks up what is said in offices and rooms, as illustrated by messages arriving at the moment of thinking of someone.
+- **Feed before tithe** — Do not demand tithe from people not fed; people opened to Jesus give beyond need, as the tabernacle materials were more than enough.
+- **Know no man after the flesh** — The message of 2 Corinthians 5 is verse 16 before verse 17: know self and others no more after the flesh, for Jesus is humanity that could die and Christ is divinity that cannot, a place entered through Jesus the door.
+- **Familiarity blocks power** — Jesus could do no mighty work where familiarity and unbelief short-circuited power; open hearts are extra voltage.
+- **Unapproachable light** — In Christ the believer dwells in light no man can approach, and talking at the flesh level logs him out into danger.
+- **Yielded Lamb** — Christ was battered and speechless like a lamb, willfully yielded, so believers need not fear herbalists or wizards; Mary at Jesus' feet received what could not be taken.
+- **Seated in heavenlies** — Seated with Christ in heavenly places, eating in the word maintains the boundary; the accuser uses believers' own wrong confessions, and the spirit realm does not know joking.
+- **New creature, new species** — "New creature" is not merely "new creation": a new species of being, with the resurrected Jesus first born from that realm and the gate's password changed.
+- **Names from encounters** — Jehovah Jireh and Jehovah Nissi are names men gave God from encounters, and God subscribes Himself to the name people call Him, as with Jehovah Sharp-Sharp.
+- **Marry for purpose** — Jacob's fourteen years, Rebekah brought to Isaac, and Solomon's alliance marriages teach marrying for purpose; love is part of marriage but not enough.
+- **Hosts and watchers** — The Lord of hosts, watchers and sons of God are names for angelic beings and frequencies; a causeless curse shall not come, so do not appease the dead but seek elders' forgiveness while alive.
+- **Saints arose** — At the resurrection saints arose and appeared in Jerusalem; Jesus was not the only one resurrected, and believers raised with Him share that life.
+- **Fully yielded** — A generation should take leave for intensive word as readily as for burials and holidays; do not stop God blessing the fully yielded, who can boldly sing, "Lord, I am yielded."
+
+## Scripture references
+- Numbers 20:8-11 — Moses strikes the rock, water comes (quoted in substance)
+- 2 Peter 1:12 — established in the present truth (quoted in substance)
+- 2 Corinthians 5:16-17 — know no man after the flesh; new creature (named and quoted)
+- Mark 1:23-25 — demon recognises the Holy One of God; hold thy peace (named as Mark one, quoted)
+- Genesis 1:28 — have dominion (quoted in substance)
+- Matthew 4:19 — follow me, I will make you fishers of men (quoted)
+- Romans 11:29 — gifts and calling without repentance (quoted)
+- Titus 2:11 — grace bringing salvation appeared to all men (quoted)
+- John 14:1-6 — many mansions; I am the way, the truth and the life (quoted in substance)
+- Colossians 1:25 — dispensation of God given to me (quoted in substance)
+- Matthew 9:17 — new wine in old wineskins (quoted in substance)
+- Exodus 7:12 — Aaron's rod swallows the magicians' rods (quoted in substance)
+- Romans 1:16 — gospel is the power of God (quoted)
+- Romans 8:1 — no condemnation (quoted)
+- Matthew 9:2-6 — sins forgiven; arise and walk (quoted in substance)
+- Luke 13:32 — go tell that fox (quoted in substance)
+- John 1:29 — behold the Lamb of God (quoted)
+- Leviticus 16:21-22 — scapegoat bearing sins (quoted in substance)
+- 1 Corinthians 5:7 — Christ our Passover (quoted in substance)
+- Hebrews 11:6 — without faith impossible to please God (quoted in substance)
+- John 8:44 — devil a liar from the beginning (quoted in substance)
+- 1 John 3:7 — let no man deceive you (named and read)
+- Romans 6:16 — to whom ye yield yourselves (quoted in substance)
+- 1 John 5:7-8 — three bear record in heaven and in earth (named and quoted)
+- Mark 5:9 — Legion (quoted in substance)
+- Exodus 12:5-13 — Passover lamb and blood on doorposts; stated as Exodus 7 (quoted in substance)
+- 2 Timothy 2:15 — study to show yourself approved (quoted in substance)
+- 1 Timothy 4:4-5 — received with thanksgiving (quoted in substance)
+- 1 Timothy 6:12 — good fight of faith (quoted in substance)
+- Colossians 1:27 — Christ in you (quoted in substance)
+- Matthew 3:16-17 — Jesus baptised, heavens opened (quoted in substance)
+- 1 Corinthians 15:45-47 — first Adam and last Adam (quoted in substance)
+- Genesis 41:46 — Joseph thirty years old (quoted in substance)
+- Genesis 37:28 — Joseph sold for twenty pieces of silver; stated as thirty (quoted in substance)
+- Matthew 26:15 — thirty pieces of silver (quoted in substance)
+- 1 Thessalonians 5:12-13 — esteem them that labour among you (quoted in substance)
+- Exodus 36:5-7 — tabernacle materials more than enough (quoted in substance)
+- Mark 6:5 — could do no mighty work there (quoted in substance)
+- 1 Timothy 6:16 — light which no man can approach (quoted in substance)
+- Isaiah 53:5-7 — chastisement of our peace; lamb to slaughter (quoted in substance)
+- Luke 2:46-48 — parents seek Jesus three days (quoted in substance)
+- Matthew 12:48-50 — who is my mother and brethren (quoted in substance)
+- Luke 10:38-42 — Mary at Jesus' feet (quoted in substance)
+- Ephesians 2:6 — seated in heavenly places (quoted in substance)
+- Revelation 12:10 — accuser of the brethren (quoted in substance)
+- Revelation 2:17 — a new name (quoted in substance)
+- Genesis 22:14 — Jehovah Jireh (named)
+- Exodus 17:15 — Jehovah Nissi (named)
+- Genesis 29:20 — Jacob served fourteen years (quoted in substance)
+- Genesis 24:67 — Rebekah brought to Isaac (quoted in substance)
+- 1 Kings 3:1 — Solomon marries Pharaoh's daughter (quoted in substance)
+- Psalm 24:7-10 — lift up your heads, O ye gates; Lord of hosts (quoted in substance)
+- Daniel 4:17 — decree of the watchers (quoted in substance)
+- Job 1:6 — sons of God present themselves (quoted in substance)
+- Proverbs 26:2 — causeless curse shall not come (quoted in substance)
+- Matthew 27:52-53 — saints arose and appeared; stated as Matthew 24 (quoted in substance)
+
+## Key quotes
+- "If we are going to live from Christ, we must first of all know that we are now in Him."
+- "Nobody stays with you forever except the Holy Ghost."
+- "Result does not confirm the approval of God on some journeys."
+- "What you accept as truth per time is not the present truth."
+- "The major thing that shifts us is the light of knowledge."
+- "Grace is not for pastors only."
+- "Jesus is the door, and Christ is the room and the place entered."
+- "You cannot mix law and grace."
+- "The gospel of Christ is the power of God."
+- "Remove condemnation first, so that healing can penetrate."
+- "The Lamb has already been sacrificed, and He will not come again as a Lamb."
+- "Without faith it is impossible to please God."
+- "Blood is a token on the earth."
+- "What moves the devil is when he sees the brightness of the light of revelation."
+- "Christ in you may be non-functional until He is stirred by light."
+- "Henceforth know we no man after the flesh."
+- "In Christ, the believer is unapproachable light."
+- "He is a new creature, a new species of being."
+- "Marry for purpose; love is part of it, but love is not enough."
+- "There is a causeless curse that cannot stand."

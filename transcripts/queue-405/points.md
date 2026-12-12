@@ -1,0 +1,82 @@
+# Notable Points — The New Man in Christ, Part 2
+Speaker: Apostle Borngreat Clement · Uploaded 11 April 2025 · Preaching 00:55:02 – 02:01:23
+
+## Points
+- **Grow the human spirit** — Do not study the word after heavy food and sleep over the Bible; listen to a message over and over until it marinates into the soul, for the new man grows by feeding, not by casual reading.
+- **Insatiable appetite** — Early satisfaction is the problem: a little fire, a little money or a little meeting must not end the hunger, because dependency and sufficiency are of God, not of what has been received so far.
+- **Worship is dialogue** — Worship and prayer are not a monologue or entertainment but participation between two personalities, like a mat thrown into the Atlantic absorbing water until it submerges into the ocean.
+- **Taken out into your own land** — From Ezekiel 36, the born-again person has been taken out from among the heathen into God's own land, so family and ancestral torment no longer define where he lives.
+- **Rest for the soul** — Most souls do not rest; the "come unto me" of Matthew 11 is unto a personality, Christ, and the in-Christ realm is where the soul finds rest.
+- **The Lamb in the midst of the throne** — The throne is an atmosphere, not a seat; Christ in the believer came with His throne, turning the believer into God's temple, and the Lamb feeds His people with Himself and leads them to living fountains of waters.
+- **Heaven already entered** — The believer who does not know he is already in that realm will miss what he is waiting for; now he hosts God as landlord though bought with a price, and after the rapture God and the Lamb become our temple.
+- **Psalm 22 to Psalm 23** — Psalm 22 is David with the old man before the cross and Psalm 23 the new-man realm after the resurrection; likewise Isaiah 53 is before and on the cross and Isaiah 54 is the abode of the new creation.
+- **Ninety percent partaker** — God's word must first transform the receiver before he distributes it; light for a generation always draws darkness and criticism, as with Paul.
+- **Babyhood and maturity** — Commanding God for school fees belongs to smallness; daily demands for money and cars are a symptom of babyhood, for the Father now wants the believer taking instruction from Him.
+- **The formless new man** — The new man has no beard and no fixed form; he can fill an atmosphere, cast his spirit ahead and leak into the miraculous, and the inheritance of the saints in light is accessed by revelation, not religious activity.
+- **Rivers that do not drain** — Virtue may leave in impartation and physical energy may drain, but out of the believer's belly flow rivers of living water; born of the Spirit, he is spirit and cannot fear a water spirit.
+- **All things are yours** — What the believer needs from God is already embedded in him, for the fullness of God dwells in him bodily; he is a board secretary of divinity in meditation.
+- **Led by the Spirit** — Being led into fountains of ideas and direction is the mark of sonship; His sheep hear His voice, so dependence on prophets who do not know Scripture must be rebuked.
+- **Egypt and the elements** — Egypt was rooted in astronomy and elemental manipulation, and Pharaoh's magicians could replicate Moses' signs up to a point, but when the blood realm was visited they could no longer respond.
+- **Grow your horn first** — Grow the horn in the spirit before buying horn speakers; atmospheres exalt the horn, and light is higher than talking, as the Calabar crusade and rain illustrations show.
+- **The blood is the final answer** — When Moses engaged the blood, Pharaoh could no longer follow with elements; Aaron's serpent swallowed the magicians' serpents, reducing their power.
+- **Inside Christ, a safe location** — "Come unto me" brings the believer inside Him, not standing outside; the man to be renewed is put inside a safe location called Christ, and his life is hid with Christ in God.
+- **Meditation roots** — Faith comes by hearing, but hearing alone reverts to default; meditation in the book roots a man in Zion and produces good success, prosperity and posterity.
+- **Friends, not servants** — Jesus no longer calls His people servants, for a servanthood mentality inherited from Moses would make His labour vain; putting on Christ is wearing His rank as a uniform.
+- **Set apart** — The Nazarite was consecrated and set apart, and Samson's lonely assignment should not be condemned; consecration isolates a man for his assignment.
+- **The Holy Spirit teaches all things** — The unction received of the Holy One teaches all things — career, course and business, not some things — for the Holy Spirit is a person, not only power and gifts.
+- **Two rests** — The first rest is the gift of salvation and the second, rest unto the soul, is worked out by taking His yoke and learning of Him; working out salvation is working out the rest and peace of the soul.
+- **Maturity and no offence** — Refusing offence is maturity; the good fight of faith must be faced personally and trained for, and study shows a man approved, rightly dividing the word of truth like mathematics with the same formula everywhere.
+- **Dominate now** — Those pursuing only a heavenly race have not read that they will return and spend a thousand years on this earth, so the charge is to dominate, rule and take territory now. The recording ends while this charge is still under way.
+
+## Scripture references
+- 2 Corinthians 3:5 — alluded in substance (dependency and sufficiency are of Him)
+- Ezekiel 36:24–27 — named and quoted (taken from among the heathen into your own land; new heart and new spirit)
+- Genesis 2:7 — named only (a text he intended to read)
+- Genesis 1:26 — named only
+- Genesis 1:27 — named only
+- Matthew 11:28–29 — named and quoted repeatedly (come unto me; rest; take my yoke and learn of me)
+- Revelation 7:17 — quoted repeatedly (the Lamb in the midst of the throne shall feed them and lead them to living fountains)
+- 1 Corinthians 6:19–20 — alluded in substance (bought with a price; body the temple of the Holy Ghost)
+- Revelation 21:22 — alluded in substance (the Lord God Almighty and the Lamb are the temple)
+- Psalm 22 — chapter named (David with the old man, before the cross)
+- Psalm 23 — chapter named (the new-man realm, after the resurrection)
+- Isaiah 53 — chapter named (before and on the cross)
+- Isaiah 54 — chapter named (result of the resurrection; abode of the new creation)
+- Colossians 1:12 — quoted in substance (the inheritance of the saints in light)
+- John 7:38 — quoted in substance (out of your belly shall flow rivers of living water)
+- John 3:6 — quoted in substance (that which is born of the Spirit is spirit)
+- 1 Corinthians 3:21 — quoted in substance (all things are yours)
+- Colossians 2:9 — applied in substance (the fullness of God dwelleth in us bodily)
+- Romans 8:14 — quoted (as many as are led by the Spirit of God are the sons of God)
+- John 10:27 — quoted (My sheep hear my voice; cf. 10:5, a stranger's voice)
+- Exodus 7:12 — narrated in substance (Aaron's rod swallowed the magicians' rods)
+- Psalm 92:10 — quoted in substance (my horn exalted like the horn of a unicorn)
+- Exodus 12:13 — narrated in substance (the blood of the Passover)
+- 2 Corinthians 5:17 — quoted in substance (if any man be in Christ)
+- Colossians 3:10 — quoted in substance (renewed after the image of Christ)
+- Colossians 3:3 — quoted twice (your life is hid with Christ in God)
+- Romans 10:17 — quoted in substance (faith cometh by hearing)
+- Joshua 1:8 — quoted (meditate in the book; good success)
+- John 15:15 — quoted (I no longer call you servants, but friends)
+- Galatians 3:27 — quoted in substance (put on Christ)
+- Romans 13:14 — quoted in substance (put on Christ)
+- Judges 13:5 — narrated in substance (Samson the Nazarite, set apart)
+- 1 John 2:27 — quoted in substance (the unction teaches you all things)
+- Philippians 2:12 — quoted (work out your own salvation with fear and trembling)
+- 1 Timothy 6:12 — quoted in substance (the good fight of faith)
+- 2 Timothy 2:15 — quoted (study to show thyself approved, rightly dividing the word of truth)
+- Revelation 20:4 — alluded in substance (a thousand years on this earth)
+
+## Key quotes
+- "Listen to a particular message over and over and over until it will marinate into your soul."
+- "Prayer is not a monologue. Worship is not a monologue act. It is a dialogue."
+- "The day you got born again, you were taken out."
+- "The throne of God is not a seat the way you are seated down."
+- "If Christ is in you, it means He came into you with His throne."
+- "You are meant to be ninety percent a partaker of the word and ten percent a distributor of it."
+- "God's word visits you first to transform you before you can transform others."
+- "Grow your horn in the spirit first, before buying a horn speaker."
+- "Light is higher than talking."
+- "When you come unto Him, you don't stand there; He brought you inside Him."
+- "Your life is hid with Christ in God."
+- "Dominate now; rule now; take territory now."
