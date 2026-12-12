@@ -42,13 +42,9 @@ Speaker: Apostle Borngreat Clement · Uploaded 23 November 2020 · Preaching 00:
 
 ## Key quotes
 
-- "The mind of Christ is not coming to you from the external. Hallelujah. It's already there, sir."
+- "The mind of Christ is not coming to you from the external. It's already there."
 - "You got the mind of Christ when Christ walked into you."
 - "John said we received all His fullness, not quarter — all."
-- "Grace always appears in a double realm."
-- "I am born in dispensation of God in — He is in me."
-- "But we have the mind of Christ."
 - "Eternal life is a converter that brought the conversion from death unto life."
 - "Think of yourself the way Christ Jesus thought of himself."
-- "The name is your property. You have it."
 - "The presence of God is the outward manifestation of the Holy Ghost."
