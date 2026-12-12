@@ -30,6 +30,4 @@ Speaker: Apostle Borngreat Clement · Uploaded 15 November 2020 · Preaching 01:
 
 ## Key quotes (as captioned)
 
-- "they have not lost a battle"
-- "Nay, but as captain of the host of the LORD am I now come"
 - "The battle is the LORD's"
