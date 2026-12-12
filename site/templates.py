@@ -120,13 +120,13 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 {SPRITE}
 <header class="hd" id="top"><div class="hd-bar">
 <a class="brand" href="/" aria-label="Pneuma DomainTV Messages, home"><img class="brand-logo" src="/assets/pdm-logo.png" alt="" width="40" height="40"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Messages</small></span></a>
-<nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/series.html", "Series", "series")}{nav("/preacher.html", "The preacher", "preacher")}{nav("/about.html", "How it works", "about")}</nav>
+<nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/series.html", "Series", "series")}{nav("/scriptures.html", "Scriptures", "scriptures")}{nav("/preacher.html", "The preacher", "preacher")}{nav("/about.html", "How it works", "about")}</nav>
 <button class="srch-btn" type="button" data-open-search aria-label="Search all messages">{ico("search")}<span class="lbl">Search</span><kbd>Ctrl K</kbd></button>
 <a class="pill p-ink hd-yt" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">YouTube {ico("arrow-up-right")}</a>
 <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 </div>
 <div class="mnav" id="mnav" hidden>
-<a href="/">Messages</a><a href="/series.html">Teaching series</a><a href="/preacher.html">The preacher</a><a href="/about.html">How it works</a><a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a><a href="{MINISTRY}" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a>
+<a href="/">Messages</a><a href="/series.html">Teaching series</a><a href="/scriptures.html">Scriptures used</a><a href="/preacher.html">The preacher</a><a href="/about.html">How it works</a><a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a><a href="{MINISTRY}" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a>
 </div></header>
 
 <main id="main">
@@ -137,7 +137,7 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <div class="foot">
 <div class="foot-brand"><a class="brand" href="/"><img class="brand-logo" src="/assets/pdm-logo.png" alt="" width="40" height="40" loading="lazy"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Messages</small></span></a>
 <p>The official home of the messages of Apostle Borngreat Clement on Pneuma DomainTV. Every message in full &mdash; newest first.</p></div>
-<div><h5>Read</h5><ul><li><a href="/">All messages</a></li><li><a href="/series.html">Teaching series</a></li><li><a href="/preacher.html">The preacher</a></li><li><a href="/about.html">How it works</a></li></ul></div>
+<div><h5>Read</h5><ul><li><a href="/">All messages</a></li><li><a href="/series.html">Teaching series</a></li><li><a href="/scriptures.html">Scriptures used</a></li><li><a href="/preacher.html">The preacher</a></li><li><a href="/about.html">How it works</a></li></ul></div>
 <div><h5>Ministry</h5><ul><li><a href="/preacher.html">About the preacher</a></li><li><a href="{MINISTRY}" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a></li></ul></div>
 <div><h5>Watch</h5><ul><li><a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a></li></ul></div>
 </div>
@@ -166,6 +166,7 @@ RULES = [
     ("Preaching only.", "Opening prayers, praises and worship are skipped. We go straight to where Apostle Borngreat starts preaching and stop when the teaching ends."),
     ("Notable points.", "The key points are drawn out of every message and placed above the full text."),
     ("On each message page.", "The embedded YouTube video first, then the Notable Points, then the Full Message."),
+    ("Scriptures used.", "Every scripture the Apostle uses in his teaching is gathered on its own page, with the complete verse and what it is talking about from his own explanation."),
     ("Only finished messages are published.", "A message appears on this site only once it has been fully prepared and proofread, never before."),
 ]
 
@@ -256,6 +257,56 @@ def series_page(messages, data_json, assets_v=""):
     return shell("Teaching series", body, assets_v=assets_v,
                  description="The preaching of Apostle Borngreat Clement, grouped by teaching series.",
                  current="series", path="/series.html")
+
+
+def scriptures_page(groups, assets_v=""):
+    """Separate page (user instruction 2026-12-12): every scripture used by
+    Apostle Borngreat Clement, grouped by book in Bible order. Each verse
+    shows its complete text (KJV) once, then every message he used it in,
+    with what it is talking about from his own explanation there.
+    groups: [(book, [{ref, verse, uses: [{title, file, date, note}]}])]"""
+    total_refs = sum(len(refs) for _, refs in groups)
+    total_uses = sum(len(r["uses"]) for _, refs in groups for r in refs)
+    chips = "".join(f'<a class="topic" href="#book-{slugify(book)}">{esc(book)}</a>'
+                    for book, _ in groups)
+    sections = ""
+    for book, refs in groups:
+        cards = ""
+        for r in refs:
+            uses = ""
+            for u in r["uses"]:
+                note = (f'<p class="scr-note"><strong>What the Apostle taught from it:</strong> '
+                        f'{esc(u["note"])}</p>') if u["note"] else ""
+                uses += (f'<div class="scr-use"><a class="scr-use-t" href="/{esc(u["file"])}">'
+                         f'{esc(u["title"])}</a><span class="scr-use-d">{esc(u["date"])}</span>{note}</div>')
+            search = esc((r["ref"] + " " + r["verse"] + " "
+                          + " ".join(u["title"] + " " + u["note"] for u in r["uses"])).lower())
+            cards += (f'<article class="scr" data-search="{search}"><h3>{ico("book")}{esc(r["ref"])}</h3>'
+                      f'<blockquote>{esc(r["verse"])}</blockquote>{uses}</article>')
+        sections += (f'<section class="scr-book" id="book-{slugify(book)}">'
+                     f'<h2 class="scr-book-h">{esc(book)}</h2><div class="scr-list">{cards}</div></section>')
+    body = f"""
+<section class="phero"><div class="wrap"><div class="copy">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Messages</a>{ico("chevron")}<span>Scriptures used</span></nav>
+<h1 class="display sm">Scriptures used by <em>Apostle Borngreat Clement</em></h1>
+<p class="lead">Every scripture the Apostle uses in his teaching, gathered in one place: the complete verse (King James Version), and what it is talking about, from his own explanation in the message where he used it. {total_refs} scriptures from {total_uses} teachings so far, and the page grows as more messages are added.</p>
+<div class="scr-filter">{ico("search")}<input id="scr-q" type="search" placeholder="Filter by reference, verse or teaching&hellip;" autocomplete="off" aria-label="Filter scriptures"></div>
+<nav class="topics scr-books" aria-label="Books of the Bible">{chips}</nav>
+</div></div></section>
+<section class="sec"><div class="wrap">{sections}
+<p class="scr-none" id="scr-none" hidden>No scripture matches that filter.</p>
+</div></section>
+<script>(function(){{var q=document.getElementById('scr-q');if(!q)return;
+q.addEventListener('input',function(){{var t=q.value.trim().toLowerCase();var any=false;
+document.querySelectorAll('.scr-book').forEach(function(sec){{var vis=false;
+sec.querySelectorAll('.scr').forEach(function(c){{var show=!t||c.dataset.search.indexOf(t)>-1;
+c.style.display=show?'':'none';if(show)vis=true;}});
+sec.style.display=vis?'':'none';if(vis)any=true;}});
+document.getElementById('scr-none').hidden=any;}});}})();</script>"""
+    return shell("Scriptures used by Apostle Borngreat Clement", body, assets_v=assets_v,
+                 description="Every scripture used by Apostle Borngreat Clement in his teaching, "
+                             "with the complete verse and his own explanation of what it is talking about.",
+                 current="scriptures", path="/scriptures.html")
 
 
 def preacher_page(messages, data_json, assets_v=""):
@@ -504,23 +555,7 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
         lead, body = split_lead(p)
         pts += f"<li><div>{'<strong>' + esc(lead) + '</strong>' if lead else ''}{esc(body)}</div></li>"
     refs = ""
-    scr_section = ""
-    if e.get("_scriptures"):
-        apostle = "Borngreat" in e["speaker"]
-        who = "the Apostle" if apostle else "the preacher"
-        label = "What the Apostle taught from it" if apostle else "What was taught from it"
-        cards = ""
-        for s in e["_scriptures"]:
-            note = (f'<p class="scr-note"><strong>{label}:</strong> {esc(s["note"])}</p>'
-                    if s["note"] else "")
-            cards += (f'<article class="scr"><h3>{ico("book")}{esc(s["ref"])}</h3>'
-                      f'<blockquote>{esc(s["verse"])}</blockquote>{note}</article>')
-        scr_section = (f'<section class="block reveal" id="scriptures"><div class="block-head"><div>'
-                       f'<span class="tag">Section 02</span><h2>Scriptures Used</h2></div></div>'
-                       f'<p class="scr-intro">Every scripture {who} used in this teaching, with the complete '
-                       f'verse (King James Version) and what it is talking about, from {who}&rsquo;s own explanation.</p>'
-                       f'<div class="scr-list">{cards}</div></section>')
-    elif e["_scripture"]:
+    if e["_scripture"]:
         refs = ('<h3 class="sub-h">Scripture referenced</h3><ul class="refs">'
                 + "".join(f'<li>{ico("book")}{esc(s)}</li>' for s in e["_scripture"]) + "</ul>")
     quotes = ""
@@ -535,9 +570,7 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
     yt = e["youtube_url"]
     toc = (f'<li><a href="#video" data-toc="video">{ico("video")}Watch</a></li>'
            f'<li><a href="#points" data-toc="points">{ico("list")}Notable Points</a></li>'
-           + (f'<li><a href="#scriptures" data-toc="scriptures">{ico("book")}Scriptures Used</a></li>'
-              if scr_section else "")
-           + f'<li><a href="#msg-body" data-toc="msg-body">{ico("book")}Full Message</a></li>')
+           f'<li><a href="#msg-body" data-toc="msg-body">{ico("book")}Full Message</a></li>')
     return f"""
 <div class="progress" id="progress" aria-hidden="true"></div>
 <section class="dh"><div class="hero-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i></div><div class="wrap">
@@ -556,8 +589,8 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
 
 <section class="block reveal" id="points"><div class="block-head"><div><span class="tag">Section 01</span><h2>Notable Points</h2></div></div>
 <ol class="points">{pts}</ol>{refs}{quotes}</section>
-{scr_section}
-<section class="block" id="msg-body"><div class="block-head"><div><span class="tag">Section {"03" if scr_section else "02"}</span><h2>Full Message</h2></div></div>
+
+<section class="block" id="msg-body"><div class="block-head"><div><span class="tag">Section 02</span><h2>Full Message</h2></div></div>
 <div class="reader-tools" id="rtools" role="toolbar" aria-label="Reading tools">
 <div class="find">{ico("search")}<input id="find" type="search" placeholder="Find in this message" autocomplete="off" aria-label="Find in this message"><span class="find-n tnum" id="find-n" aria-live="polite"></span><button type="button" id="find-prev" aria-label="Previous match">{ico("up")}</button><button type="button" id="find-next" aria-label="Next match">{ico("down")}</button></div>
 <div class="rt-right"><button type="button" data-size="down" aria-label="Smaller text" class="sm">A</button><button type="button" data-size="up" aria-label="Larger text" class="lg">A</button></div>
