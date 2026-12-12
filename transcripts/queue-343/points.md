@@ -1,0 +1,92 @@
+# Notable Points — Rekindling Your Prayer Altar
+Speaker: Apostle Borngreat Clement · Uploaded 13 January 2025 · Preaching 44:40 – 02:28:34
+
+## Points
+- **Rekindling fire on your prayer altar** — At the beginning of the year he shares on rekindling the fire on the prayer altar, because a man of prayer is a dangerous being; the aim is not admiring a prayer moment but becoming prayer on the move, reprogramming destiny around the altar of prayer.
+- **Prayer is universal, yet confused** — Every human being believes in prayer, traditionalist and atheist alike, with priesthoods in the kingdom of light and beyond; yet prayer, the most popular activity in the body of Christ, is also the most confused, used by many to keep themselves in one spot.
+- **A nation is a people, not a country** — When God told Abraham, "I will make you a great nation," He was not referring to America, Europe, Nigeria or Ghana; a nation in Scripture is a group of people defined by language, culture or common goals, and understanding this unlocks prophetic language.
+- **An altar is a point of exchange** — Prayer is more than getting things from God; even thinking about God is prayer, entering the chat room of heaven. An altar is the medium, meeting point or exchange realm between spirit and humanity, where spirit and spirit or spirit and man meet and transact.
+- **Repair altars tonight** — Though he teaches ordinances every January and June and had prepared those materials, the Lord said, "Repair altars tonight"; if you get into the system of prayer you will have energy to study the word, do evangelism and control your spheres of contact.
+- **The fire shall ever be burning** — Leviticus 6:13: "The fire shall ever be burning upon the altar; it shall never go out." The fire must be kept daily because of the angelic traffic and frequency of movement behind the altar.
+- **Physical and spiritual altars** — Physical altars are monuments, shrines, trees, even a genuine masquerade that comes out only at great occasions; a church platform, a car, a home, a chair or a bed where you always meet God can become an altar, and serviced altars can trap specific angelic beings who then travel with you.
+- **Angels wait for your words** — Angels around an altar do not automatically work; their operation depends on your words and instruction, and the feeling that it is long since you stayed to pray is those beings drawing your attention because they need words from you.
+- **Abraham's stone and Jacob's encounter** — Abraham set up an altar at Bethel and angels were trapped trafficking there after he left; generations later Jacob, fleeing after Isaac's blessing, unknowingly lay on Abraham's stone at that same portal and saw angels ascending and descending, because God depended on the grandfather's labour rather than setting a new altar.
+- **Trapped encounters outlive the man** — Fathers of faith have trapped experiences in prayer that remain on earth even when they no longer jump around preaching; Elisha trapped such encounter that angels refused to depart from his bone environment, and a dead man cast into his sepulchre revived.
+- **Traffic angels from your altar** — A banker facing targets need not cry but can traffic angels from his altar, and people will come saying they want to bank because of him; some humans seen on earth are angelic beings in human form for the purpose of transaction.
+- **Silence leaves angels idle** — Psalm 103:20: angels excel in strength and hearken to the voice of His word; when you speak God's word angels pick it on your altar to execute, but if you are silent on your altar, heaven is silent and heaven's agents are idle, like household staff given no instruction or menu.
+- **Voiced words energise protection** — He gave His angels charge over us, but angels following you does not automatically mean protection; your voiced words, even tongues you do not understand, energise them into preserving you, while silent assumption is why some believers die cheaply in accidents.
+- **God is more than your wants** — People cannot thank God because they have tied Him to prophecies, marriage and physical things; there is no marriage in heaven, God will be the priority there, so live a joyful life on earth and start packaging yourself now as a minister.
+- **Samson's hair, not his head** — Thank God Samson's head was not cut off, only his hair was shaved; the enemy can gang up against you but cannot tamper with the God in your life or stop hair growing back by God's command. He is a God of second chance: what God did not allow them to take can generate a new thing and build back again.
+- **Laziness at the altar** — Laziness around your prayer altar is a negligence of your great future; every man on earth, great or small, is governed by an altar, and the Dangote illustration shows a family altar serviced for generations until the man himself became the altar and business brought on it booms.
+- **You are the mobile altar** — In the New Testament no physical monument is needed, because you are the altar and the priest, Jesus the high priest lives in you — Christ in you — so you are a mobile altar, a mobile shrine with two legs; if you do not engage the priesthood within you, nothing will happen.
+- **Altar operations live a generation** — Shrines extinguished by crusades decades ago are being resurrected by young men because accumulated spiritual effort resurrects afresh when loyalty shifts; likewise the accumulated labour of fathers is coming on this generation's head, and with loyalty and honour you can activate a man of God's decades of labour.
+- **Sensitivity to the season** — It is not enough to talk anyhow about being an apostle of this or that; there were men God used before you, God's using you is constant, and social media must not take your mind from the reality that Jesus is still real.
+- **Three eyes** — The second eye, the eyes of understanding or inner mind, can receive revelation without partaking; the third eye, the eye of revelation and encounter, is where revelation is executed, as David entered a future moment and spoke what Jesus later spoke on the cross.
+- **Consistency alters things** — A man's consistency with and on an altar alters things in life easily, because an altar is a place of alteration; keeping the fire burning is your personal responsibility on your personal altar, distinct from the corporate 6 a.m. watch.
+- **Dedicated altars and their testimony** — A dedicated altar produces results based on the services rendered on it, the value system a man has for his altar produces the result needed, and every altar is guided by its testimony, the nature and ability of the God behind it from Genesis to Revelation.
+- **Every altar recognises its worshippers** — Every altar has a recognition system for the worshippers at that altar; if you sow seed into a man of God's life his angels recognise you, you cannot fool an altar, and genuine prophets have access to open others' eyes to see that those with them are more than those against them.
+- **Gift must grow into ministry** — Many are at the realm of gift, but most gifts could not be converted to ministry, and until your gift grows into a ministry you will suffer on earth.
+- **Worship kindles the altar** — Number one way to kindle your altar is worship: worship is not song, though song can assist worship, and not music or title-bargaining; make the joy of the Lord your point of worship, internalised in Him rather than attached to car, husband or children, so the devil has no access point.
+- **Worship in spirit and in truth** — John 4: true worshippers worship the Father in spirit and in truth, and these are not two separate things, because truth is the word and the word is spirit and life; splitting worship into steps makes God look like mysticism.
+- **Worship is sacrifice** — The first mention of worship is Genesis 22, where Abraham went to sacrifice Isaac with no musicians on the mountain; worship is sacrificial obedience and allegiance, a posture of the heart, and God called Isaac his only son though Ishmael existed, because Ishmael was a product of the flesh.
+- **Creator man continues** — There is a Creator God and a Creator man; the Creator God rested at the sixth day so the Creator man can continue, decreeing a thing and it is established, while negative utterances pollute your altar, disable angels and let demons take over, because you are the temple of the Holy Ghost.
+- **Position versus condition** — Believers function in their condition more than their position; your position is seated with Christ in heavenly places, your condition may be a street with no mosquito net, and keeping talking your confession will lift you, your position escorting you from your condition.
+- **Call things into being** — Eight years ago he welcomed delegates from places where branches now stand, calling those things into being, and now talks about the glass cathedral; say them under your altar, because angels traffic around any altar, and engage your imagination rather than advertising suffering to impress people.
+- **Petitioning and demand** — Number two: petitioning and demand. Matthew 7:7, "Ask, and it shall be given you"; at the altar you petition and make demands over your jurisdiction, territory and family, decreeing what you want to see there as the light of that community.
+- **Legislation** — Number three: legislation. You can legislate in the court of heaven over a barren cousin or a zero-motility lab report; we are senators and legislators in the Spirit who speak on behalf of our jurisdiction and say kidnapping will not be seen there again.
+- **Partnership and fellowship** — Number four: partnership and fellowship. Partner with your altar, be conscious of it, call your spiritual lineage, and do not joke with people's souls by taking their money without teaching them the word or nurturing them in a genuine atmosphere.
+- **The closet is your heart** — Matthew 6:6: enter into thy closet; the closet now is your heart and mind, shutting the door on distraction, seeing the result in imagination from the beginning until faith grabs it and thanksgiving comes, and the Father who sees in secret rewards openly.
+- **As He is, so are we** — Imagine Jesus married to a wife who cannot conceive or unable to pay school fees; it is impossible, so it cannot happen to you either, because as He is, so are we in this world, and meditating this way makes things start happening.
+- **Prayer consciousness** — The Angelus bell at twelve and set prayer timings create a consciousness of prayer; build that consciousness until, before two weeks, it becomes part of your being, booting by the Spirit without being reminded.
+
+## Scripture references
+- Genesis 12:2 — "I will make you a great nation," a people of common language, culture or goal, not a country (quoted in substance)
+- Leviticus 6:13 — "The fire shall ever be burning upon the altar; it shall never go out" (quoted, repeated)
+- Psalm 103:20 — angels that excel in strength, hearkening unto the voice of His word spoken on your altar (named and quoted)
+- Genesis 12:8 — Abraham builded an altar at Beth-el and called upon the name of the LORD (in substance)
+- Genesis 28:11-12 — Jacob took stones for his pillows and saw angels ascending and descending (in substance)
+- 2 Kings 13:21 — the dead man revived when he touched the bones of Elisha (in substance; captions said Elijah)
+- Psalm 91:11 — He gave His angels charge over us, energised by voiced words (in substance)
+- Matthew 22:30 — no marriage in heaven (in substance)
+- Judges 16:22 — Samson's hair began to grow again after he was shaven (in substance)
+- Matthew 14:10 — John the Baptist beheaded (allusion)
+- 2 Kings 2:11 — Elijah taken up alive by a whirlwind (allusion)
+- Colossians 1:27 — Christ in you, the mobile altar (in substance)
+- Psalm 22:1 — "My God, my God, why hast thou forsaken me?" spoken by David in the third eye (in substance)
+- Ephesians 1:18 — the eyes of understanding, the second eye (in substance)
+- John 3:16 — named, then quoted in substance for God's only Son given
+- Matthew 14:21 — about five thousand men fed, preached to without a microphone (narrated)
+- 2 Kings 6:17 — "Lord, open his eyes," those with us more than those against us (in substance)
+- 1 Kings 18:36 — "O God of Abraham, Isaac and Israel," sung with no altar of one's own (in substance via song)
+- Nehemiah 8:10 — the joy of the Lord as the point of worship (in substance)
+- John 4:23-24 — true worshippers worship the Father in spirit and in truth (chapter named, quoted in substance)
+- John 6:63 — "The words that I speak unto you, they are spirit, and they are life" (named and quoted)
+- Genesis 22:1-2 — God tested Abraham: "Take now thy son, thine only son Isaac" (read aloud)
+- Genesis 22:5 — "I and the lad will go yonder and worship, and come again to you" (in substance)
+- Job 22:28 — "Thou shalt also decree a thing, and it shall be established" (quoted in substance)
+- 1 Corinthians 6:19 — you are the temple of the Holy Ghost (in substance)
+- Ephesians 2:6 — seated with Christ in heavenly places, position over condition (in substance)
+- Luke 10:19 — power to tread on serpents and scorpions, taken personally (quoted)
+- Matthew 7:7 — "Ask, and it shall be given you," petitioning and demand (named and quoted in part)
+- Psalm 2:1 — why do the heathen rage, inside his model petition (in substance)
+- Matthew 6:6 — enter into thy closet, the heart and mind, rewarded openly (named and quoted)
+- 2 Corinthians 5:17 — if any man be in Christ (in substance)
+- 2 Corinthians 3:17 — where the Spirit of the Lord is, there is liberty (in substance, conflated with the former)
+- 1 John 4:17 — "As he is, so are we in this world" (in substance)
+- Colossians 3:2 — set your mind on the things that are above (in substance)
+
+## Key quotes
+- "A man of prayer is a dangerous being, anytime, any day."
+- "An altar is a meeting point or exchange realm between spirit and man."
+- "If you are silent on your altar, heaven is silent."
+- "Laziness around your prayer altar is a negligence of your great future."
+- "There is a way you service an altar until you become that altar."
+- "In the New Testament you are the altar yourself."
+- "Whatever the enemy stole from you, what God did not allow them to take can generate a new thing."
+- "Your altar is as dumb as the dumbness of your mouth."
+- "A man's consistency with and on an altar alters things in life easily."
+- "An altar is a place of alteration."
+- "Every altar has a recognition system for the worshippers at that altar."
+- "You can't fool an altar."
+- "Worship is not song, but song can be used to assist worship."
+- "Until your gift grows into a ministry, you will suffer on earth."

@@ -1,0 +1,83 @@
+# Notable Points — The Soul and the Will: Conscious Decisions Above Every Condition
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 19 January 2025 · Preaching 27:59 – 01:29:55
+
+## Points
+- **The soul is the command centre** — Continuing a series on the soul, she teaches that three systems work in a man — spirit, soul and flesh — and the soul is the command centre; the king of Sodom would trade everything for the souls of men, and Revelation's trade list ends with the souls of men, because a soul can be traded, bought and sold.
+- **Born again, yet the devil wants the soul** — The born-again department is the spirit; if the soul is not renewed, the devil can still pass through prior programming in the soul and get a born-again person doing his dictates, so the mind must be renewed for the perfect life received to manifest.
+- **Departments of the soul** — The soul comprises will, emotions, intelligence and mind, and these realms can be accessed to get to the soul; a healthy soul requires knowing how they work.
+- **Conscience is consciousness** — The mind is the seat of conscience, and conscience is what you are conscious of; the old sacrifices could not purge the conscience of sin, and a conscience stocked with darkness can no longer differentiate good and evil.
+- **God is interested in emotions** — God did not create robots; He instituted marriage, home and friendship, and emotions used for the right thing glorify His kingdom, while the person whom nothing moves — no pity, no love — is a dead person.
+- **Express your joy** — He that sits in heaven laughs; joy must not stay only in the heart with a squeezed face, but be expressed and communicated, because emotion is not bad until it becomes corrupted.
+- **Holy emotions in worship** — Weeping in worship is one person's way of communication; emotion must be part of worshipping God with your entirety, channelled to God in a transformed soul.
+- **A personal relationship, not borrowed words** — God is our best friend as well as our Lord; religion's embargo makes people borrow King James words, but He wants to relate with you the way you are, at a personal level.
+- **Call Him what you call your father** — By the Spirit we cry Abba, Father; "Abba" is the everyday word a Jewish child uses for his father, like "Daddy" for us, so borrowing it without emotion produces no result — call God Daddy, Dad or Papa, and your personal prayer life will shift.
+- **The will decides and initiates** — The will is the faculty of the soul by which a person decides on and initiates action; God gave man the ability to say yes or no and will not force anyone to pray, study or accept Him.
+- **Principalities influence, they do not decide** — A principality cannot act outside your decision, so it influences it — through friends, dreams of the latest car and overheard testimonies — until you invest and the money crashes; things playing out does not always mean God's hand is in it, so ask the Holy Ghost if He is the one leading you.
+- **Moses decided to turn aside** — The burning bush was to get Moses to take a wilful decision to focus on what God was doing, and only then did he hear God's voice; likewise conversion is a change of will, believing in the heart before confessing with the mouth, for God will not use a man outside his will.
+- **First decision: the lordship of Jesus** — Accepting Jesus' lordship was a decision, our way of turning; the believing that changes the heart must precede confession.
+- **Second decision: God's word above everything** — Decide before studying that whatever in Scripture contradicts what you believed, you will drop your belief and pick up the Scripture, as the unnamed general, then a colonel, resolved; God has magnified His word above all His name, so choose the word above any prophet, apostle or doctor, above offence — forgive as Christ forgave — and above a poor lineage, because Jesus became poor that you might become rich.
+- **The Word became flesh** — Jesus is the magnified word, above the old names people call in prayer — God of Jeremiah, the Jehovah names — while not believing in who Jesus is or His finished work.
+- **Decision is as loud as action** — The devil had not yet acted but had decided in his heart to set up a parallel throne, and iniquity was found in him; likewise anger already counts as murder and lust in the heart as adultery, so the will cannot be looked down on.
+- **Call yourself to a meeting** — Sit down with the Holy Ghost, examine yourself and take conscious decisions — refuse mediocrity, give your tithe, believe there is still healing and provision — so that in the evil days, amid talk and criticism of miracles, you know where you stand.
+- **Align your will and be led** — Following God's leading is not always sweet and can cause tears, but a will aligned to His word makes it easier for the Holy Ghost to lead; uniform, fine clothes and a written list of attributes wanted in a man have hindered many, as her own taller-husband list hindered her until she told God, "Whoever You ask me to marry, I will marry."
+- **God's own decided will** — In Hebrews 8 God sat down, declared what He had decided in the new covenant, and acted it out; He puts His laws in the mind, writes them in the heart, and remembers sins no more.
+- **God or conditions, God or people** — The place of God's word is decided against conditions and against what people will say; any man conscious of what people will say is in bondage, because people must say.
+- **Obey God rather than men** — That verse carried her through all hell let loose over her marriage; many have left their position for fear of talk, yet even when you miss God's place they will still talk, and rerouting costs timing — Israel's thirteen days became forty years, and delay breeds discouragement, weakness and giving up.
+- **Exalt God's word in marriage** — Do not exalt mother-in-law, mother, sister, brother or neighbour above God's word; "my husband is using me" — let him use you, for in using you, you become useful.
+- **Sin entered by Adam's will** — Adam did not eat a fruit; the fruit was believing the devil. He yielded his will, believed and acted — faith toward the devil — and by the ordinance of Romans 6:16 the one you yield to obey becomes your lord, so the devil took the lordship.
+- **Adam was not deceived** — Eve was deceived; Adam knowingly joined his wife in death because the two had become one, handing over the world, the sun, the moon and the dominion mandate; a husband who puts his wife down and rises without her has no revelation.
+- **The last Adam painted the better picture** — Jesus saw us in sin and the bondage of darkness and became us, so that in His coming out all of us would come out; that is the picture of family.
+- **Remove her spots and wrinkles** — As Christ presents the church without spot or wrinkle, the husband must present his wife and remove what he does not like in her himself, not report her to her parents; submission is mentioned once in Ephesians while the man is admonished up to four times to love her as Christ loved the church and gave Himself.
+- **Work on your will** — Decide not to yield to darkness or anything that does not glorify God; addiction is inability to exercise the will, and recovery is not first binding but exercising the will in small decisions — not slapping your wife, not abusing people while driving, a month without makeup, a week without tea and bread — until the major problem can be refused.
+- **Guard the seat of control** — Sin shall not have dominion; examine yourself, for there should be nothing you cannot do without, or it has become a lord and an idol; anything that tampers with your will has turned you into a robot.
+
+## Scripture references
+- Genesis 14:21 — "Give me the persons, and take the goods to thyself" (quoted in substance, no reference given)
+- Revelation 18:13 — the trade list ending with "souls of men" (she said Revelation 18:12)
+- Hebrews 10:2 — sacrifices could not purge the conscience of sins (chapter named only, hesitantly)
+- Psalm 2:4 — "He that sitteth in the heavens shall laugh" (quoted in substance, no reference given)
+- Romans 8:15 — by the Spirit we cry, "Abba, Father" (quoted in substance, no reference given)
+- Romans 8:14 — as many as are led by the Spirit are the sons of God, rendered "mature sons" (quoted in substance, no reference given)
+- Exodus 3:1-4 — Moses, the burning bush and "I will now turn aside" (named and quoted)
+- Romans 10:9-10 — believing in the heart and confessing with the mouth (quoted in substance, no reference given)
+- Psalm 138:2 — "thou hast magnified thy word above all thy name" (named and quoted)
+- Ephesians 4:32 — forgive one another as Christ forgave you (quoted in substance, no reference given)
+- 2 Corinthians 8:9 — He became poor, that through His poverty you might become rich (quoted in substance, no reference given)
+- John 1:14 — the Word became flesh (quoted in substance, no reference given)
+- Isaiah 14:13-14 — the devil's heart-decision to set up a parallel throne (chapter named, quoted in substance)
+- Ezekiel 28:15 — "iniquity was found in thee" (quoted in substance while teaching Isaiah 14)
+- Matthew 5:22 — anger with a brother counts as murder (quoted in substance, no reference given)
+- Matthew 5:27-28 — lust in the heart counts as adultery (quoted in substance, no reference given)
+- Ephesians 3:20 — able to do exceedingly abundantly above all we think or ask (quoted in substance, no reference given)
+- Ephesians 5:16 — "we are in the evil days" (quoted in substance, no reference given)
+- Hebrews 8:10-13 — the new covenant, laws in the mind and heart, sins remembered no more (named and quoted)
+- Acts 5:29 — "We ought to obey God rather than men" (she said Acts chapter 4)
+- Numbers 14:33-34 — forty years in the wilderness (narrated in substance, no reference given)
+- Genesis 3:6 — Adam and Eve and the fruit (narrated in substance, no reference given)
+- 1 Timothy 2:13-14 — Adam was not deceived, the woman being deceived was in the transgression (named and quoted)
+- Romans 6:16 — to whom you yield yourselves servants to obey, his servants you are (named and quoted; she first said verse 3)
+- Genesis 2:23-24 — bone of his bone, flesh of his flesh, the two become one (quoted in substance, no reference given)
+- 1 Corinthians 15:45 — the second and last Adam (quoted in substance, no reference given)
+- Ephesians 5:27 — present the church without spot or wrinkle (quoted in substance, no reference given)
+- Genesis 1:28 — the dominion mandate (quoted in substance, no reference given)
+- Ephesians 5:22 — wives submit to their own husbands, mentioned once (quoted in substance, no reference given)
+- Ephesians 5:25 — husbands love your wives as Christ loved the church and gave Himself (quoted in substance, no reference given)
+- Romans 6:14 — "sin shall not have dominion over us" (quoted, no reference given)
+- 2 Corinthians 13:5 — "examine yourselves" (quoted in substance, no reference given)
+
+## Key quotes
+- "The soul is the command centre of man."
+- "When you are born again and you do not renew your soul, the devil can still pass through your soul, through prior programming, to get you to work for his kingdom."
+- "Conscience is what you are conscious of."
+- "If God did not want emotion, He would have created robots."
+- "Emotion is not bad; it only becomes bad when it becomes corrupted."
+- "God is not after your grammar; He wants a revelation. He wants a relationship."
+- "The principality is not going to force you outside of your decision, but it will influence your decision."
+- "That things are working out like that does not always mean that God's hand is in it."
+- "God will not use you outside of your will."
+- "Our decision is as loud as our action."
+- "Any man that is conscious of what people will say is in bondage, because people must say."
+- "Choosing to obey God more than what people will say is a decision."
+- "Sin entered Adam by his will; he yielded his will to the word of Satan."
+- "Addiction is inability to exercise your will."
+- "Anything that tampers with your will has turned you into a robot; it has taken over you."

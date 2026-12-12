@@ -1,0 +1,37 @@
+# Corrections / uncertain decodes — Queue 347
+Caption quality: very poor in the praise, worship and singing before the teaching, where long stretches are fragmentary over music; workable but heavily misheard in the teaching itself, with Nigerian English garbled throughout, especially proper names, Greek terms and readings from displayed translations. Every kept sentence was decoded by sense; one unrecoverable item is marked [unclear] rather than guessed. Significant decodes and uncertainties are flagged below and never silently guessed.
+
+- 35:22 "father bankr" in the skipped worship decoded as probably "Father Borngreat"; the name is uncertain and was not relied on for speaker identification.
+- 49:37 "riding the glory cloud" kept out of the teaching text as greeting/declaration wording; likely the year's theme.
+- 50:24 "dunamis and exusia" rendered dunamis and exousia, the Greek terms for power and authority.
+- 51:53 "dominal mandate" rendered "dominion mandate".
+- 54:11 "the charm they collected from Adia" rendered "from a dibia" (Igbo native doctor) — sense-based, flagged.
+- 54:25 "mix one concussion" rendered "mixed one concoction"; 55:56 "the person's tenor" rendered "the person's tenure".
+- 58:07 the item a king bans this year, 2025, is unintelligible in the captions and is the teaching text's only [unclear]; not guessed.
+- 59:10 Luke 10:19 completed to standard wording, "to tread on serpents and scorpions … nothing shall by any means hurt you".
+- 59:36 the Matthew 28 reference is garbled in the captions ("Matthew chapter 8 … 288") before she settles on chapter 28; the true reference is kept.
+- 01:01:39 the displayed Luke 10:19 wording ("I have imparted to you all my authority … walk in this authority") matches The Passion Translation; she asked for different translations on screen but did not name the translation aloud, so none is asserted in the text.
+- 01:02:04 "part the rest sea" rendered "part the Red Sea"; 01:02:41 "the wires tricks lies" rendered "the wiles, tricks and lies".
+- 01:04:22 and 01:04:44 rendered by sense: "whatever power they had to hurt men has been taken away from them" and "decided to harbour a demon in himself or herself".
+- 01:05:03 "trying to have beity on Jesus" rendered "trying to have pity on Jesus".
+- 01:08:54 a fragment about someone recounting what happens each time he goes somewhere is partly unintelligible; rendered by sense and the unintelligible fragment dropped rather than guessed.
+- 01:09:20 "even if I enter the sh anywhere" rendered "even if I enter the shrine, anywhere" — sense-based, flagged. 01:09:50 "it's always dumb" rendered "it is always dormant".
+- 01:11:38 "a year of evangelist" rendered "a year of evangelism"; 01:11:44 the nation-of-individuals wording is approximate as captioned.
+- 01:12:54 "a man of God has made this to us" rendered "a man of God has taught us this"; exact verb uncertain.
+- 01:16:37 "no throne without a king reigning on us" rendered "reigning on it" by sense.
+- 01:18:16 captions have both "the earth belongs to man" and "the earth belongs to God" in quick succession, likely a self-correction; the text keeps "the earth belongs to God" followed by the Psalm 115:16 line.
+- 01:20:17 "the earth is not the head of spirits … molest us on the airr where we re rain" rendered "the earth is not the headquarters of spirits. No spirit can come and molest us on the earth where we reign" — "headquarters" is a sense-rendering and the exact phrase may differ.
+- 01:24:34 "anything buet in us" rendered "anything before us" by sense; uncertain.
+- 01:29:43 she searches for the mountain verse as "Luke 11:23 or what"; the true reference is Mark 11:23, kept in the points and scriptures, and her search line is rendered as a plain statement in the text.
+- 01:36:54 "harden the house of the Egyptians" rendered to the standard wording of Exodus 14:17, "harden the hearts of the Egyptians". Exodus 14:18-20 were not read and are not supplied.
+- 01:39:11–01:40:49 the Joshua 3:11-17 reading is heavily garbled in the captions and is rendered to the standard wording, including "city Adam, that is beside Zaretan" and "sea of the plain, even the salt sea … right against Jericho".
+- 01:40:58 "signifying the praises of God" decoded as "signifying the presence of God" by sense; the whole point is presence. Flagged.
+- 01:41:46 the Revelation reference is captioned "Revelations 5:1" but the content quoted is Revelation 5:10; the true reference is kept and the discrepancy noted.
+- 01:47:45 the armoured-car illustration is garbled in the captions ("armold car"); rendered by sense, with "bullets and bombs may come at the armoured car" uncertain between "at" and "from".
+- 01:49:10 "we are not diable here" decoded "we are not killable here" by sense.
+- 01:50:01 the righteous-man line is garbled ("has never told anybody worker"); rendered "who has never done wrong" — uncertain, possibly "never told a lie".
+- 01:53:20 "catches HIV for Reon" decoded "catches HIV, for instance".
+- 01:54:10 "beat by beats in rapture" decoded by sense as "bit by bit, until the rapture"; wording uncertain.
+- 01:54:32 the proverb about using one's hands to attract harm is one she herself searches for the wording of; rendered close to her spoken sense, with no proverb supplied.
+- 01:57:12 the TPT reading of Acts 17:28 is fragmentary in the captions and is completed to the sense of her partial reading; she named the translation as TPT herself.
+- Scripture quotations she read aloud are rendered to standard wording; her own paraphrases and repetitions are kept as teaching. Repeated "hallelujah, praise God" fillers and duplicated phrases were rendered once per distinct statement, with no teaching content dropped.

@@ -1,0 +1,95 @@
+# Corrections / uncertain decodes — Queue 350
+Caption quality: very poor in singing, worship leading and led prayer, where long stretches are fragmentary; fair to poor in the main teaching, with Nigerian English and Pidgin misheard throughout, especially proper names, places and figures. Every kept sentence was decoded by sense; unrecoverable names, places and short phrases are marked [unclear] (26 in total) rather than guessed. Significant decodes and uncertainties are flagged below and never silently guessed. The speaker is a guest minister named Joseph whose surname is never stated; he is not Apostle Borngreat Clement, whom he thanks and speaks of in the third person.
+
+- 00:49 — "you sent for your word your..." fragment in opening prayer; sense not recoverable, skipped as prayer.
+- 01:15-01:22 — "eyes of our understanding will be highlighted" rendered by sense as "enlightened"; "by the reason of the word is about to come" = "by reason of the word that is about to come".
+- 02:07-02:17 — Caption "asly our mind is ready... we P the for manifestation" rendered by sense as readiness of mind/heart/spirit and prayer for manifestation, signs and wonders; exact wording uncertain, skipped as prayer.
+- 03:09 — "apost CL" decoded as "Apostle Clement" from context; the surname is not fully captioned.
+- 03:15-03:18 — "can we welcome the whole and the whole world" is garbled; possibly a welcome of the congregation and online viewers, but not recoverable with confidence. Skipped as welcome.
+- 12:52 — "beautiful beyond the scripture" probably "beautiful beyond description" (common worship lyric); uncertain, skipped as singing.
+- 22:42 — "talk to God in tones" decoded as "in tongues" from context.
+- 25:04 — "the shent word is going to speak" — the qualifying word before "word" is unintelligible; possibly "the sent word". Skipped as prayer exhortation.
+- 26:33 — "amen C us to hear you" rendered by sense as "cause us to hear You"; "pass through us" (26:33) kept as captioned, sense uncertain. Skipped as prayer.
+- 27:02 — "very very would I say amazed humbled" — he appears to correct himself from "amazed" to "humbled"; both words kept in the note above.
+- 27:20 — "I don't know why Apostle found that what to doing" rendered by sense as not knowing why the Apostle chose to do this (invite him); exact wording uncertain.
+- 27:27 — "I stand on the Mandate of the commit" — probably "commission", matching his use of "this commission" at 27:48 and 28:36, but not certain.
+- 28:49 — "anywhere comfortable to worship Ina right now" — the place name is garbled ("Ina"); possibly a city name, but it cannot be recovered from the captions and must not be guessed if this line is ever used.
+- 28:58 — "anywhere I can be f anywhere with" fragment; sense is that he cannot find anywhere else he fits / is comfortable, exact words unrecoverable.
+- 29:23-29:29 — "you were talking of D, I have never heard from D, I have heard from you" — the name or initial rendered "D" is unintelligible; it appears to be another minister he is comparing the Apostle with. Do not guess the name.
+- 29:51-29:59 — "I don't normally Miss morning uh face service because of administration I think take it very seriously" — possibly "morning faith service" and "ministration" rather than "administration"; both uncertain, and the sentence runs past the chunk end.
+- Caption quality overall: very poor during singing (long stretches of repeated fragments), fair during the spoken appreciation from 26:59, where the sense is recoverable sentence by sentence but several names/places above remain uncertain.
+
+- 35:40-36:01 animal illustration: captions "itth... doesn't move what the... AR as or mice is it mice or Mouse if he passing... I'm smelling it here he's around" — species unrecoverable; rendered generically as an animal leaving scent/evidence. [unclear species]
+- 36:47-36:56 "you don't need raise the de[ad] and people will Cloud/clam" — rendered "Raise the dead, and people will crowd to wherever you are"; the "you don't need" may have governed a lost object (advertising/cosmetics). Sense of illustration is clear, exact wording uncertain.
+- 37:14-37:23 "enough with Christianity with[?] have demonstration" — rendered "without demonstration and manifestations"; negation supplied by context (cf. 35:03 religion without proof).
+- 37:35 "operates on it [the earth?] that is given to us as caretakers" — "earth" supplied.
+- 38:09-38:15 "my daughter came here and it was through and I wented her she couldn't come... the body [burden] came weighed up in me" — "burden" decode used throughout for caption "body/B" (37:43, 38:15, 44:26, 48:11); daughter detail partially unclear, kept minimal.
+- 38:46 "we are in the man Shai" and 38:53 "pied up like firing and roasting" — place/name unrecoverable, omitted; "piled up" rendered.
+- 40:04-40:13 "very big go[utter]... goter mod [mud] flowing... baptized with a mod" — gutter/mud decode confident by sense.
+- 40:39-40:41 "you are big enough to eat I will eat you" (snakes) — kept as spoken.
+- 41:17-41:20 "oh the Mish destroy the cancel" — rendered "This thing is destroyed and cancelled"; exact words uncertain.
+- 41:26 "the fth son you are going to give back [birth] to" — rendered "the son you are going to give birth to"; "fth" (first?) dropped as uncertain.
+- 42:42-42:46 "what is your Ed [EDD]... I'm putting the PID [to bed] this October" — EDD/putting to bed decode confident.
+- 43:42-44:10 "in my church they were given... mean s seek leave... I saw their Rel and I saw a man" — "sick leave" confident (repeated 44:??/46:57/48:09); what he saw (reel/status/list) unclear, omitted.
+- 44:41 "he's living in ker" — place name unrecoverable, omitted.
+- 45:29-45:33 "the Apostle mentioned his case div whatever" — rendered neutrally "mentioned his case."
+- 45:57-46:14 man's words to wife garbled ("doesn't he again this my... a prophet is what is the man") — omitted beyond "your husband is another person."
+- 46:39-46:46 "he came to his to and said no he scaned through" — rendered "he scanned through and said"; handshake detail kept.
+- 47:31-47:36 "the people that s the M are visiting the daughter" — rendered "the people who sent the message"; uncertain.
+- 48:23-48:26 "join vehicle to OBO from to" — place names unrecoverable, omitted.
+- 48:37 "jack up the plant" — kept; sense: raise the plant up (encouragement to raise the pastor).
+- 49:06 "the wife came out from the page" — rendered neutrally without "page/passage."
+- 49:54 "they were bringing a 1.5" — kept as "a 1.5" (likely a 1.5-litre drink); not expanded.
+- 50:38-50:48 "he went into his sers and rushed into the garden... I was dancing in the garden I am saved I am delivered" — subject/pronouns uncertain; rendered as the healed man rushing/dancing in garden saying he is saved/delivered.
+- 50:53-51:03 "I KN [knelt] down here I was raising my hand up iOS didn't he thought I was looking for money or appointment" — who thought this (presumably the Apostle) unclear; rendered neutrally "it was thought."
+- 51:19-51:31 "I gave in the morning I came with... my wife was this one happened in your eyes" — rendered by sense (wife witnessed it).
+- 51:48 "fosic activities" — rendered "forensic activities" (things that can be proven); confident by context.
+- 52:20-52:28 "I what why I can't see Jesus asking me to show you Jesus I am Jesus see that we're coming to that" — rendered by sense.
+- 54:21-54:54 reader hurries through John 10:28-36 with repeated "go on"; only vv.25-27, 37, 38 audibly quoted in captions.
+- 57:01 "some of our sisters denomination" — rendered "sister denominations."
+- 58:30-58:36 Matthew 11:8 tail garbled ("behold they that we better something better there in the world") — standard verse wording supplied ("they that wear soft clothing are in kings' houses").
+- Dates/figures as spoken: left couple Feb last year, called Oct, EDD Oct, baby within a week; sick-leave man would have died 17 July, now January (new year), other two sick-leave recipients dead. Kept as spoken, not verified.
+- [unclear] count in draft text: 0 literal markers; unrecoverable fragments above were omitted/neutralised rather than marked, and are listed here.
+
+- 01:01:30-01:01:34 "John never cured all the sicknesses / headache" — sense clear (no miracles), exact wording rendered by sense.
+- 01:02:27-01:02:36 Revelation washed-in-blood line garbled ("we are not only washing his blood like revelation we say we will of his fullness"); rendered by sense, reference uncertain.
+- 01:03:18-01:03:22 father "undertaking it" (bringing chairs/canopies) — possibly father was an undertaker or the one organising; rendered "the one undertaking it".
+- 01:03:33 and 01:04:12 name addressed to village lady captioned "neither" — likely an Igbo name (e.g. Nneka/Nnedi-type) but not recoverable; rendered [unclear name] both times.
+- 01:03:39-01:04:07 dialogue with the lady / Catholic / Reverend Father brother heavily garbled; rendered by overall sense (she should serve in husband's house; nobody, not even her Reverend Father brother, does what he is doing; he has God's passion and is not ordinary).
+- 01:05:47-01:05:55 "a neighbour from us or Brazil" searching for a wife — place/word "Brazil" uncertain; kept with [unclear].
+- 01:06:12-01:06:29 "die-the-matter" plumber anecdote: caption "D of the matter / die the matter"; rendered as a nickname "Die-the-matter" meaning the one who settles the matter, and "we are the die-the-matter" as his punchline. Exact phrase uncertain.
+- 01:09:04-01:09:14 "proof of his fness" = fairness (confirmed by repetition 01:10:12); kept.
+- 01:10:42 "they are my fire BR" — unrecoverable; rendered [unclear] after "They are my".
+- 01:12:02 "theal he went through" — agony/suffering word unrecoverable; rendered [unclear].
+- 01:14:14-01:14:31 "people are not share that about us... is a mere a mate what can Bo story" — partly unrecoverable; rendered with [unclear]s, sense: people do not marvel at us; is Jesus a mere [unclear]? God forbid.
+- 01:14:48-01:14:55 "I have no open I would teach it... I just parting" — rendered by sense (would teach/talk but not touch his testimony yet) with [unclear].
+- 01:16:12-01:16:36 "Chris loyalty" name and "the face overflow was aditing us" — rendered Chris Loyalty [unclear name] and "Faith Overflow [unclear] was inviting us"; both uncertain. "not all about drug" = drugs.
+- 01:17:26-01:17:36 "I wrote himage" — rendered "I wrote him a message [unclear]"; "you are not two in this" dropped as unrecoverable fragment.
+- 01:18:09-01:18:14 goad illustration partly garbled ("if he's well fasting say I am we are good"); rendered by sense.
+- 01:18:54-01:19:08 darkness/Christianity-as-profession lines partly garbled; rendered by sense.
+- 01:22:11-01:22:21 "I in 19 I will shock him" — year unrecoverable (context suggests around/before 1990); rendered [unclear year].
+- 01:22:46-01:23:04 dialect gloss of name Joseph ("popular with popular with this... unique") unrecoverable; rendered [unclear]. Surname not given.
+- 01:23:18-01:23:25 "women take care I'm married again take here" garbled; rendered with [unclear], sense: warning to women/ladies follows.
+- 01:23:51 "in 197 87 70s" rendered "in the 1970s" (primary-school boy); exact year uncertain.
+- 01:24:36-01:25:01 women's play in the field and their eye movements unrecoverable in detail; rendered with [unclear]s, keeping his conclusion (be careful; you are being watched).
+- 01:26:31-01:26:41 "maintain good de room otherwise you'll be marrying here and we praying here and you are marrying it" — rendered "maintain good decorum" + [unclear]; sense uncertain.
+- 01:28:18 he says "Ephesians 1:10" for workmanship text that is Ephesians 2:10 — discrepancy flagged; draft uses 2:10.
+- 01:29:40-01:29:46 "if you pick one you get offended but he is more than me" (wife) — rendered with [unclear]; pronoun corrected to she/her by sense.
+- Caption quality in this span: moderate-poor Nigerian English; frequent homophone errors (good/goad, Tes fire/testifier, scrash/scratch, cist handw right/Christ's handiwork, Dawn/done). Decoded sentence by sentence; [unclear] used only where sense could not be recovered (count in draft: about 20).
+
+- 01:30:01 opening is mid-thought; "let just have you read it in the morning if you CA any son any daughter where did you read today" rendered by sense as parents asking children where they read. Assembler to check join with chunk 08.
+- 01:31:16–01:31:29 "asking my wife why was I given this name in Joseph… she never read the Bible" — rendered "asking my wife why I was given this name, Joseph". Could be his mother, or "this name" may not be Joseph. Flagged; affects speaker identification.
+- 01:31:42–01:32:19 pregnancy story: pronouns flip (he/she) in captions; "going to watch the church" rendered "going to wash and care for the church"; "came to a Shir, a very popular Shir in my area" is unintelligible (stream? shrine?) and rendered "[unclear]"; "blood flow" and lying by a bush with her bucket, thinking the baby had gone, then "I was still coming up" rendered by sense.
+- 01:32:31–01:32:48 "when God started not when I anointing he went to here no a woman is carrying a pregnancy and he delivered and he said what about today he mentioned the LIE he has been there we have been there" — badly garbled; rendered minimally by sense (God started with you before the anointing; He has been there). Assembler may prefer [unclear] for part of this.
+- 01:33:03 "this is 198 you repented" — a year in the 1980s, exact year unintelligible; rendered "the year you repented". Compare 01:40:52 "19 20 1980 when you were born again", rendered as an example year, also uncertain.
+- 01:33:36 "first God only F among many" rendered "firstborn among many brethren" (standard Romans 8:29 wording).
+- 01:33:54 "God unto glory and virt" rendered "called us unto glory and virtue" (2 Peter 1:3 allusion, uncertain).
+- 01:35:46 Jeremiah line is the preacher's paraphrase, not a direct quotation.
+- 01:39:43 "I am highly root far rooted" rendered "I am deeply rooted; my depth is in Christ".
+- 01:49:03 "God is bragging with us but there are nothing to show" rendered by sense; the surrounding "evidences/proofs/demonstrations" prayer prompts were omitted as led prayer.
+- 01:50:12 "we are in the trophy of his testimony" kept as spoken ("the trophy of His testimony"); possibly "trophy" is misheard.
+- 01:52:47 "upon great Clement" decoded as "Borngreat Clement" in this notes file only (skipped segment, not in draft).
+
+- 32:08-32:28 he first says "Mark 5:18-20", then "Matthew chapter 5", then corrects to Matthew 11:1-13; only Matthew 11 is used there, and Mark 5:18-20 is read later at 01:12:30 as his topic text.
+- 01:28:18 he says "Ephesians 1:10" for the workmanship text that is Ephesians 2:10; the true reference is kept. At 01:34:58 he names Ephesians 2:10 in the New Living Translation and it is read.
+- Revelation 1:5, Romans 3:25-26, John 1:5, 2 Peter 1:3, Romans 8:17 and 1 John 4:17 identifications are by phrase only; he named none of them, so they are flagged uncertain wherever listed.

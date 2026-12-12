@@ -1,0 +1,99 @@
+# Notable Points — My Testimony
+Speaker: Guest minister Joseph (surname not stated in the captions) · Uploaded 26 January 2025 · Preaching 31:42 – 01:51:56
+
+## Points
+- **What people hear and see** — From Matthew 11, Jesus answered John's question with evidence: "Go and shew John again those things which ye do hear and see." Christianity is a functional, dynamic system carrying evidence and proofs, not religion without proof; he is fed up with Christianity without demonstration and manifestation.
+- **Evidence leaves a trace** — Even an animal passing by leaves scent and evidence of its presence, and Jesus does not move without notice. Churches waste money on crusade cosmetics to be heard loudly; raise the dead and people will crowd to wherever you are, as they throng to this ministry in the bush because of what they see and hear.
+- **God burdens His caretakers** — God operates on the earth given to us as caretakers, not without our permission, but by burdening a man with His burden. That burden moved him to visit a childless couple married when his daughter married, teach them from Numbers 23, nullify enchantment and divination, declare the coming son a king, and the wife conceived, with her expected date of delivery that October.
+- **Rivers of living water give life** — A man in his church given sick leave, expected to die, was visited and spoken to with life, for out of the believer flow rivers of living water. The Apostle touched his phone and said, "He's healed, bring him on Sunday," shook the man's hand and told him he would have died on 17 July; the man lived, while the other two given sick leave died.
+- **His word heals them** — A branch pastor with a spinal injury was talked to with the word until shaking came, and he sat up, then walked and danced in the garden, saying he is saved and delivered. There is power in God's word, and His word heals them.
+- **"I am Jesus" to those who look** — Philip asked, "Show us the Father," and Jesus answered that whoever has seen Him has seen the Father, for He and the Father are one. Today people cannot point to Jesus physically, so they point to the believer; do not ask to be shown Jesus when the believer stands there.
+- **Persecuting a Christian is persecuting Jesus** — Jesus told Saul, "Why persecutest thou me?" not naming Paul, Peter, James or Andrew. Calling on or persecuting a Christian is calling on or persecuting Jesus Himself.
+- **The catalogue of evidence** — The blind receive sight, the lame walk, lepers are cleansed, the deaf hear, the dead are raised and the poor have the gospel preached. Jesus never played with this catalogue; the works done in the Father's name bear witness, and "if I do not the works of my Father, believe me not." Youths leave churches with no evidence for places, even idols, where they get evidence.
+- **A greater witness than John** — Jesus had greater witness than John's: the works the Father gave Him to finish bore witness that the Father sent Him. That is why He could send John's disciples back with proof.
+- **In the Spirit, not the flesh** — "We are in the Spirit; we are not in the flesh," so flesh-talk cannot feed a spirit man. Sister denominations ministering to the flesh could no longer feed him.
+- **John is more than a prophet** — What did people go into the wilderness to see? Not a reed shaken by wind or soft raiment in kings' houses, but a prophet, and more than a prophet, the messenger preparing the way. None born of women is greater than John, yet the least in the kingdom is greater than he, and the kingdom suffereth violence and the violent take it by force.
+- **Greater because he saw and touched** — All the prophets and the law prophesied until John; Isaiah prophesied a virgin would conceive and never saw Jesus, while John and Simeon saw and touched Him. John never cured even a headache, yet is greater than Elijah who raised the dead; value is not counted by miracles accomplished but by how much of Jesus a man knows and has.
+- **Of His fullness** — Believers are greater than John because they are of Christ's fullness, washed in His blood, having received abundant grace, the gift of righteousness and God's love poured abroad. John died before the testament was established and is not a beneficiary as believers are; God has invested so much in them that it should move them to action.
+- **Marriage opened by a word** — Two unmarried village sisters who brought chairs and canopies were blessed with marriage, and suitors immediately came on board, more than one, so a choice could be made. He does not pray twice; he was itching to hear the testimony.
+- **Perfecters of the old saints** — Hebrews 11:39-40: those before Jesus received not the promise, and they without us should not be made perfect. Believers brought perfection to them, so how celebrate them when they are celebrating us? Jesus never lived in John, but He is alive in the believer, who is His hands and legs.
+- **Testifier and testimony** — John said "I am not" Elijah or a prophet; he was the voice crying in the wilderness, a forerunner and testifier. John is a testifier, but the believer is the testimony itself, God's trophy and the proof of His fairness and impartiality.
+- **God brags with His church** — Ephesians 3:10-11: God points to the church before principalities and powers and says, "Can you see my fairness, impartiality, righteousness, justice?" Believers are not people begging the devil or merely racing to heaven; they are the joy for which Christ despised the shame of the cross.
+- **"My Testimony"** — From Mark 5:18-20, Jesus sent the delivered man home to tell his friends how great things the Lord had done for him, and all men marvelled at one day's experience. The era of picking a passage and sermonizing is over; Jesus Himself is the message, and believers with years in the Lord should be the testimony. "I am the testimony; go and tell them."
+- **Brought here by Promise** — His son Promise, like Saul looking for his father's donkeys, brought him to this church, and Chris Loyalty told Promise there is a Jesus who can effect a change. His father died at 108, a Catholic who worshipped consistently with the Assemblies of God; he himself came open, saw and believed, and prays the Apostle never leaves here.
+- **Hard to kick against the goad** — As Jesus told Paul, it is hard to kick against the goad; he and this commission are the goad, and whoever touches them will crumble. Light does not run from darkness; darkness runs unless the light is not turned on, and God put the believer in his place to shine.
+- **In Christ we find who we are** — Ephesians 1:11-12 in The Message: in Christ we find out who we are and what we are living for, and long before we first heard of Christ, God had His eye on us and designs on us for glorious living. He only scratches this now and will enter the deep at another opportunity; God had His eye on him even before 1990, and he asked his mother why she named him Joseph.
+- **You are being watched** — As a primary-school boy in the 1970s he watched marriage-age men selecting among ladies who never knew they were being watched. Ladies should be careful in public, private and casual life and maintain good decorum, for a man has been watching long before he proposes; believers are spirits, honourable, the trophy of Jesus' victory, and must comport themselves.
+- **A big "done," not a big "do"** — John 6:28-29: asked what to do to work God's works, Jesus said believe. Redemption is a big done, not a big do; believers are God's workmanship created in Christ for good works, like an orange being an orange, and without Him they can do nothing. God is known by revelation, as He revealed His Son in Paul, not by moral instruction; his wife reads the Bible more than him, yet reading alone is not knowing God.
+- **Eternal life is a personality** — John 5:39: searching the Scriptures and becoming knowledgeable does not mean knowing God. In the beginning was the Word, the Word became flesh, and that life became the light of men; eternal life is the One talking to you.
+- **Known before birth** — His mother, about two months pregnant and going early to wash and care for the church, bled by a bush and thought the baby had gone, yet he was still coming. God started with you before the anointing and before you repented; do not tie your relationship with God to the year you repented.
+- **Already glorified** — Romans 8:28-30: whom He foreknew He predestinated, called, justified and glorified, and called us unto glory and virtue. In the spirit the believer is as perfect as Christ, needing no improvement; only soul and body are being transformed, and believers are glorified together with Him.
+- **God's masterpiece** — Ephesians 2:10 in the New Living Translation: we are God's masterpiece, created anew in Christ Jesus to do the good things He planned long ago. Jeremiah was known before birth, and Psalm 139:16 in the Amplified Bible and The Message shows the days of a life written and prepared before one day was lived, watched from conception to birth.
+- **Fruitful trees carrying on His works** — God is bragging with His people, but there must be something to show; believers are born into fruitfulness to bear fruit unto God. Jesus went about doing good and His works have not finished; believers are His carriers, the trophy of His testimony, having received of His fullness abundance of grace.
+- **Fully loaded** — As He is, so are you; God has invested so much in His people that they must not fail Him. The believer should do what Jesus did and more, for there is no separate era for Jesus. He was manifested to destroy the works of darkness, and whenever I manifest, I destroy the works of darkness.
+
+## Scripture references
+- Matthew 11:1-5 — go and show John the things you hear and see; blind, lame, lepers, deaf, dead, poor (read)
+- Numbers 23:23 — no enchantment against Jacob, no divination against Israel (quoted in substance, chapter named)
+- Genesis 35:11 — kings shall come out of thy loins (quoted in substance, no reference given)
+- John 7:38 — rivers of living water flowing out of the believer (quoted in substance, no reference given)
+- Psalm 107:20 — He sent His word and healed them (quoted in substance, no reference given)
+- John 14:8-9 — show us the Father; he that hath seen me hath seen the Father (quoted in substance)
+- John 10:30 — I and my Father are one (quoted in substance)
+- Acts 9:4-5 — Saul, Saul, why persecutest thou me? I am Jesus whom thou persecutest (quoted in substance)
+- John 10:25-27 — the works done in my Father's name bear witness of me (read)
+- John 10:37-38 — if I do not the works of my Father, believe me not; believe the works (quoted)
+- John 5:36 — greater witness than John; the works bear witness the Father sent me (quoted)
+- Romans 8:9 — we are in the Spirit, not in the flesh (quoted in substance, no reference given)
+- Matthew 11:7-13 — more than a prophet; least in the kingdom greater than John; kingdom suffereth violence; prophets prophesied until John (read)
+- Isaiah 7:14 — a virgin shall conceive (quoted in substance, no reference given)
+- Luke 2:29-30 — Simeon: mine eyes have seen thy salvation (quoted in substance)
+- John 1:16 — of His fullness have we all received, grace for grace (quoted in substance, repeated at the close)
+- Romans 5:17 — abundance of grace and gift of righteousness; reign in life (quoted in substance)
+- Romans 5:5 — the love of God shed abroad in our hearts (quoted in substance)
+- Revelation 1:5 — washed in His blood (quoted in substance, reference not named and identification uncertain)
+- Hebrews 11:39-40 — they without us should not be made perfect (named and read)
+- John 1:19-23 — I am not Elijah nor a prophet; the voice crying in the wilderness (quoted in substance, chapter named)
+- Romans 3:25-26 — proof of God's fairness and impartiality (alluded to, reference not named and identification uncertain)
+- Ephesians 3:10-11 — known by the church to principalities and powers; eternal purpose in Christ (read)
+- Hebrews 12:2 — despised the shame of the cross for the joy set before Him (quoted in substance, book named)
+- Mark 5:18-20 — go home and tell how great things the Lord hath done for thee; all men marvelled (named and read)
+- 1 Samuel 9:3-6 — Saul looking for his father's donkeys; let us go to the prophet (quoted in substance as illustration)
+- Acts 26:14 — hard for thee to kick against the goad (quoted in substance)
+- John 1:5 — the light shineth in darkness and darkness runs (alluded to, reference not named)
+- Ephesians 1:11-12 — in Christ we find who we are; God had His eye on us long before (named, read in The Message)
+- Romans 8:10 — body dead because of sin, spirit life because of righteousness (quoted in substance)
+- John 6:28-29 — what shall we do? Believe on Him whom God hath sent (quoted in substance, chapter named)
+- Ephesians 2:10 — God's workmanship and masterpiece created for good works (named as Ephesians 1:10 in error, later read in the New Living Translation)
+- John 15:5 — without me ye can do nothing (quoted in substance)
+- Galatians 1:15-16 — God revealed His Son in me (quoted in substance, no reference given)
+- John 5:39 — search the Scriptures; ye think ye have eternal life (quoted in substance, repeated)
+- John 1:1 — in the beginning was the Word (quoted)
+- John 1:14 — the Word was made flesh (quoted in substance)
+- John 1:4 — in Him was life, and the life was the light of men (quoted in substance)
+- Romans 8:28-30 — foreknew, predestinated, called, justified, glorified (named as 29-30, read from 28)
+- 2 Peter 1:3 — called us unto glory and virtue (alluded to, reference not named)
+- Romans 8:17 — glorified together with Him (alluded to, reference not named)
+- Jeremiah 1:5 — before I formed thee I knew thee (quoted in substance)
+- Psalm 139:16 — days written in Thy book before one existed; watched from conception to birth (named, read in the Amplified Bible and The Message)
+- Acts 10:38 — He went about doing good (quoted in substance)
+- 1 John 4:17 — as He is, so are we (alluded to, reference not named)
+- John 14:12 — works that I do shall he do also, and greater works (quoted in substance)
+- 1 John 3:8 — manifested to destroy the works of darkness (quoted in substance)
+
+## Key quotes
+- "Christianity is not an inactive experiment, and it is not a dead system. It is a functional system. It is a dynamic system, and it carries evidence and proofs all around it."
+- "I am fed up with religion without proof, with Christianity without proof."
+- "Raise the dead, and people will crowd to wherever you are."
+- "We are valued by how much of Jesus we know, or have."
+- "John is a testifier; the believer is the testimony itself."
+- "God brags with us; we are His trophy, not people begging the devil or merely racing to heaven."
+- "This is not the era of picking a passage in the Bible and sermonizing. Jesus Himself is the message."
+- "I am the testimony. Go and tell them how great things He has done for me."
+- "Light does not run from darkness; darkness runs, unless the light is not turned on."
+- "Our redemption, our work, our salvation, is a big done, not a big do."
+- "You cannot teach God. Nobody teaches God. God is known by revelation."
+- "Eternal life is an entity, a personality. Eternal life is the One who is talking to you."
+- "Do not tie your relationship with God to the year you repented."
+- "In the spirit, we are as perfect as Christ is. There is no improvement and no addition; it is finished."
+- "He was manifested to destroy the works of darkness, and whenever I manifest, I destroy the works of darkness."

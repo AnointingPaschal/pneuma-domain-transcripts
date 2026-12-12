@@ -1,0 +1,97 @@
+# Notable Points — Guard Your Soul: The Soul as the Operating System
+Speaker: Pastor Rhema Clement · Uploaded 12 January 2025 · Preaching 00:00 – 01:40:34
+
+## Points
+- **Born again is not the same as surrendered** — The recording opens mid-teaching on Romans 12:1: it is one thing to get born again and another to surrender to the leading of the Spirit. A brother still smoking or masturbating is not necessarily unconverted or in need of being led to Christ a twentieth time; he has not been taught to present his body as a living sacrifice.
+- **The spirit is perfect, the body is not** — At the new birth the spirit man became perfect, but character and body did not automatically become perfect, and the body will never tell a person to fast. The body must be brought under subjection, and Paul's "I beseech you therefore, brethren" was spoken to believers, not unbelievers.
+- **God saw Cain before his sacrifice** — Genesis 4 says God looked upon Cain and his sacrifice, so the rejection was of Cain and his attitude, not of the offering; the Sunday-school story of shrivelled yam is not in the Bible, and Cain the farmer brought what he had.
+- **Do not take the world's mould** — Romans 12:2: to be conformed is to be poured into the mould of the world and take its shape; transformation is an inward reformation of how a person thinks, leaving the old "our people say" civilisation for Zion. Outward dress changes after deliverance are hypocrisy if the thinking has not changed.
+- **The soul did not get born again** — John 3:6: believers are born of the Spirit, but the soul they had before did not change with the spirit. The new creation is a regeneration, a change of gene from Adam to Christ, not a cancellation of debts or an instant change of circumstances.
+- **No transactional relationship with God** — With His Son God has given all things (Romans 8:32), blessed believers with all things in heavenly places (Ephesians 1:3) and given all things pertaining to life and godliness (2 Peter 1:3); the table is already prepared before the enemies (Psalm 23:5). The relationship is Father and son in fellowship, not always asking for things.
+- **The soul is the operating system** — Genesis 2:7: man became a living soul, a soul quickened by God's breath. The soul organises the man like an operating system and is the seat of perception, will, mind and intelligence; the brain is physical, but understanding is seated in the soul.
+- **You do not leave your soul behind** — The rich man and Lazarus knew each other after leaving their bodies, and the rich man still tried to send Lazarus from hell because Lazarus had been poor on earth. Hate poverty, lest you remain somebody's gateman in the world to come.
+- **Adam's intelligence and its loss** — Adam conversed with God in the cool of the day with supernatural intelligence that has been declining, not increasing, ever since. When Adam yielded to the devil as master (Romans 6:16), the Spirit of God left, the quickening drained gradually over generations, and the operating system was corrupted like a computer that picks up a virus.
+- **The two trees are two personalities** — The tree of life pictures Jesus, the bread of life; the tree of the knowledge of good and evil pictures the devil, who had tasted good with God and rebelled into evil, and who still transforms into an angel of light to deceive. God's command meant: have nothing to do with that personality.
+- **Noah proves man cannot be changed from outside** — Noah was declared righteous, yet fresh from the ark he planted a vineyard and drank to stupor. Religion can only cage a man from outside; God must change him from inside, and the last Adam came as a quickening spirit to put life back into the soul (1 Corinthians 15:45).
+- **The devil never fought God** — Sin, not the devil, was the enemy; Michael and his angels threw the devil out, and he never wanted to dethrone God. Isaiah 14:13–14 was only a thought: he wanted a throne above the angels and to be like the Most High, taking the Lord-of-hosts commander position kept for the One who would die for man.
+- **Believers now sit where Lucifer wanted to sit** — Jesus took the LORD of hosts position (Psalm 24:7–10), perfected as captain of salvation through suffering, and believers have come to Mount Zion and the innumerable company of angels. As He is, so are we in this world, enjoying without working for it what cost Lucifer his status.
+- **The soul manages the spirit** — A small, unrobust soul with little knowledge of the word cannot engage a large anointing, so people roll and shake with no transaction; a robust soul speaks, prophesies and manifests. Focusing on spirit, spirit, spirit while neglecting the soul leaves a person open to being carried by another spirit.
+- **A healthy soul and an enlightened mind** — God is light and will not fellowship with a darkened, unenlightened mind. As a man thinketh in his heart, so is he (Proverbs 23:7), and out of the abundance of the heart the mouth speaks; transformation comes by beholding the glory of the Lord and engaging the mind (2 Corinthians 3:18), not by jumping or long tongues-prayer.
+- **Fasting is for fellowship, not for change** — Believers are not called to fast to change; fasting mortifies the body and is for fellowship. Fear of tomorrow is cured by staying the mind on God (Isaiah 26:3), looking into the perfect law of liberty, and knowing the Father's love and His thoughts of peace and an expected end (Jeremiah 29:11).
+- **Intelligence is part of the soul** — God is not against general knowledge; knowing things lets burdens and intercession come. Where there is darkness, light becomes more relevant, and believers must work on their intelligence as part of guarding the soul.
+- **The devil is interested in the soul** — A born-again person whose soul is captured will live for the devil, propagating darkness. Even a legal captive can be delivered, because captivity has been led captive and all authority is with believers; the devil can touch bios, ordinary human life, but not the zoe life of God.
+- **"Give me the souls"** — The king of Sodom asked Abraham for the souls and told him to take everything else, because the soul is the operating system; Revelation 18 lists the souls of men among merchandise bought and sold. A soul sold to the Holy Spirit can no longer be sold or exchanged by any man, so guard your soul and guide it.
+- **Discernment must be sharp** — Eve saw only the good side the devil presented and discovered the evil after eating. Friendship and collaboration now are by discernment, not by the small human brain, and the prayer every believer must pray is for discernment.
+- **Mindset: the mind is the major operating system** — The mind is in the soul, a person functions according to his mind, and perception is seated there. Family position shapes mindset, as firstborns married to firstborns both want dominion, and the devil alters mindsets through abuse, planting deposits such as "every man is the same" and "men are scum."
+- **Guard your sons and daughters** — Children are the heritage of the Lord and parents are only custodians of God's seed. Look out for sons as well as daughters, in the village and among cousins, because abuse is aimed at altering the child's mindset and destiny.
+- **Mary and Joseph were trusted with Jesus** — God entrusted His only begotten Son to Mary and Joseph, and they kept Him sinless to the age of accountability, so that He who knew no sin could become sin and we might become the righteousness of God. That child of yours is another Jesus; parenting is not easy, and the hope of God rests on that child.
+
+## Scripture references
+- Romans 12:1 — surrender yourselves to God as sacred, living sacrifices; "I beseech you therefore, brethren" (quoted, including TPT wording)
+- Genesis 4:4-5 — God looked upon Cain and his sacrifice, and upon Abel and his sacrifice (quoted in substance)
+- Romans 12:2 — be not conformed to this world, but be transformed by the renewing of the mind (quoted, including TPT wording)
+- John 3:3 — named only, before John 3:6 was quoted
+- John 3:6 — that which is born of the flesh is flesh, and that which is born of the Spirit is spirit (quoted)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted in substance)
+- Matthew 19:28 — following Jesus in the regeneration (quoted in substance)
+- Romans 8:32 — with His Son, God gives us all things (quoted in substance)
+- Ephesians 1:3 — blessed with all things in heavenly places in Christ Jesus (quoted in substance)
+- 2 Peter 1:3 — given all things that pertain to life and godliness (quoted in substance)
+- Psalm 23:5 — a table prepared before your enemies (quoted in substance)
+- Genesis 2:7 — God breathed into man's nostrils the breath of life, and man became a living soul (quoted)
+- John 3:16 — named only, as an example of a verse a person with an altered mind already knows
+- Luke 16:19-31 — the rich man and Lazarus knowing each other after death (quoted in substance)
+- 1 Corinthians 15:45 — the first man Adam was made a living soul; the last Adam was made a quickening spirit (quoted)
+- Genesis 3:8 — God with Adam in the cool of the day (quoted in substance)
+- Romans 6:16 — whom you yield yourselves to obey becomes your master (quoted in substance)
+- Genesis 2:9 — the tree of life and the tree of the knowledge of good and evil (quoted in substance)
+- Genesis 2:17 — of the tree of the knowledge of good and evil thou shalt not eat (quoted in substance)
+- Matthew 6:24 — a man cannot have two masters (quoted in substance)
+- 2 Corinthians 11:14 — the devil transforms himself into an angel of light (quoted in substance, twice)
+- John 6:35 — Jesus, the bread of life (quoted in substance)
+- Genesis 4:9 — Cain conversing with God after the fall (quoted in substance)
+- Genesis 4:23-24 — Lamech in the seventh generation (quoted in substance)
+- Genesis 6:9 — Noah was a righteous man (quoted in substance)
+- Genesis 9:20-23 — Noah's vineyard, drunkenness and his son seeing him (quoted in substance)
+- Revelation 12:7-9 — Michael and his angels throwing the devil out (quoted in substance)
+- Isaiah 14:13-14 — "I will ascend into heaven… I will be like the most High" (quoted)
+- Psalm 24:7-10 — lift up your heads, O ye gates; the LORD of hosts, the King of glory (quoted)
+- Joshua 5:14 — the commander of the angel army who met Joshua (quoted in substance)
+- Hebrews 2:10 — the captain of their salvation made perfect through sufferings (quoted in substance)
+- John 1:5 — the light shineth in darkness, and the darkness comprehended it not (quoted in substance)
+- John 8:12 — "I am the light of the world" (quoted in substance)
+- 1 John 4:17 — as He is, so are we in this world (quoted in substance)
+- Hebrews 12:22-23 — Mount Zion, the city of the living God, an innumerable company of angels (quoted in substance)
+- 1 Corinthians 15:46-48 — that which is natural first, then that which is spiritual; the first man earthy, the second man the Lord from heaven (quoted)
+- Ephesians 1:18 — the eyes of your understanding being enlightened (quoted in substance)
+- 1 John 1:5 — God is light (quoted in substance)
+- 1 Timothy 6:16 — God dwelling in unapproachable light (quoted in substance)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (quoted in substance)
+- 2 Corinthians 3:18 — beholding as in a glass the glory of the Lord, changed into the same image (quoted)
+- Isaiah 26:3 — kept in perfect peace, whose mind is stayed on thee (quoted in substance, repeated)
+- James 1:25 — the perfect law of liberty (quoted in substance)
+- 1 John 4:18 — perfect love casteth out fear (quoted in substance)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (quoted in substance)
+- Jeremiah 29:11 — thoughts of peace, and not of evil, to give you an expected end (quoted)
+- Romans 10:9-10 — believe in your heart and confess (quoted in substance)
+- Matthew 28:18 — all power and authority given to believers (quoted in substance)
+- Ephesians 4:8 — captivity led captive (quoted in substance)
+- 2 Timothy 1:10 — the covenant of life and immortality (quoted in substance)
+- Genesis 14:21 — the king of Sodom: "Give me the souls, and take the goods to thyself" (quoted in substance, twice)
+- Revelation 18:11-13 — the merchants' merchandise, ending with slaves and souls of men (read aloud)
+- Genesis 3:6 — Eve saw that the tree was good for food (quoted in substance)
+- 2 Corinthians 10 — chapter named only at the mindset section, no verse quoted
+- Psalm 127:3 — children are the heritage of the Lord (quoted in substance)
+- 2 Corinthians 5:21 — Him that knew no sin became sin, that we might be the righteousness of God (quoted in substance)
+
+## Key quotes
+- "It is one thing to get born again, and it is another thing to surrender to the leading of the Spirit."
+- "Your body has never told you to fast, and your body can never tell you to fast."
+- "You cannot change a man from the outside."
+- "The soul manages the spirit."
+- "We are not called to fast to change; we fast for fellowship."
+- "If he can capture your soul, even with you being born again, you will be living for him."
+- "Guard your soul. Guard it and guide it."
+- "Children are the heritage of the Lord; we are just custodians."
+- "That child is another Jesus."

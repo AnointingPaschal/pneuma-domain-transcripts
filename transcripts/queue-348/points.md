@@ -1,0 +1,86 @@
+# Notable Points — Functioning in the Authority of a Believer
+Speaker: Apostle Borngreat Clement · Uploaded 24 January 2025 · Preaching 00:00 – 01:39:34
+
+## Points
+- **The word is already in you** — The word that kept coming to Jeremiah and Isaiah became flesh, and by the Spirit now lives inside the believer; listening to teaching stirs what is already on your inside, so the question is not how much more anointing you can beg for but whether you function in what you carry.
+- **Functioning is the subject** — He is teaching not merely the believer's authority but its activation, the action aspect of the authority a believer possesses; when you put it to work, the devil checks out and feels your impact.
+- **Every believer has a potter's house** — From Jeremiah 18, God mandated a location and system where Jeremiah would hear His words; there is a place where God breaks and remoulds you and speaks your specific word, and finding it matters more than religious activity.
+- **Authority is an inheritance** — Authority is a kingdom heritage for every born-again believer, not pastors and bishops only; revelation and light awaken access to the inheritance of the saints in light.
+- **Realisation changes manifestation** — Moses bore Pharaoh's imposed identity until he realised who he was; believers must realise they are not slaves, second-class people or sickness-bound before they manifest.
+- **Authority has been given to me** — All authority in heaven and on earth has been given, and the believer is in custody of it; God counts on the believer, not only the pastor, to exercise it.
+- **Revealed things belong to us** — From Deuteronomy 29:29, the church was left with power, not mere doctrine, and revealed power comes through inspired teaching.
+- **Two priesthoods** — Moses operated in the Melchizedek priesthood, meeting God face to face, while Aaron's priesthood worked within the partitioned tabernacle of outer court, holy place and Holy of Holies; believers now have direct access and come boldly to the throne of grace.
+- **Kings and priests who reign** — Revelation 1:6 and 5:10 and Romans 5:17 make believers a kingdom of kings and priests who receive abundance of grace and reign in life on the earth.
+- **The veil is torn** — God's presence is no longer restricted to a chamber; it flows everywhere, and no believer is shut outside as a bastard.
+- **The seventy-two template** — As Moses had seventy elders with Joshua and himself making seventy-two, Jesus sent seventy-two; he beheld Satan fall as lightning while they ministered.
+- **Behold, I give you power** — Luke 10:19 gives singular power, exousia, delegated authority, to tread on serpents and scorpions and over all the power of the enemy; the believer treads, God does not tread for him, and nothing shall by any means hurt him.
+- **Check teaching like the Bereans** — In God's light we see light (Psalm 36:9); study and verify teaching yourself instead of taking any preacher as final authority.
+- **Ask means demand** — Ask the Father in Jesus' name (John 16:23) and ask in Jesus' name and He will do it (John 14:13-14); asking carries the force of a demand on restored authority against sickness, wrong position and lack.
+- **Light, skin and surgery** — Adam had a light structure, was covered with coats of skin after the fall, and God Himself performed the first surgery bringing Eve out of Adam, so faith is not against medical science; believers are the light of the world and must light up family, campus and territory.
+- **Resist the devil yourself** — James 4:7: submit to God and resist the devil, and he will flee; Satan is resistance, so give resistance to resistance instead of running from prayer house to prayer house.
+- **Where the word of a king is** — Ecclesiastes 8:4: kingly priests each have a kingdom and jurisdiction under one common constitution, the written word, as the United Kingdom's kingdoms share a constitution.
+- **Guard your thought life** — Proverbs 4:23: keep the mind busy with the word and renew it daily, stay in congregation, and refuse the isolation in which spirits host a person, for every spirit needs a man to function on earth.
+- **Satan's offer to Jesus** — From Matthew 4, Satan showed Jesus the kingdoms of the world and offered the authority he had taken from the first Adam; Jesus refused the exchange, answered with what is written, and would not worship for money, power or title.
+- **An idol is nothing** — First Corinthians 8:4: an idol is nothing, zero, so believers need not fear bribable gods and sacrifices but walk in gospel boldness.
+- **Give me the souls** — The king of Sodom's bargain to Abraham (Genesis 14:21) is still the devil's quick-money covenant that shortens life; Satan offered Jesus the same quick way to authority He would regain through the cross.
+- **Temptation comes by valid truth** — A compliment may be true (Psalm 139:14) yet be used to transact a person into another realm; Jesus, the bread of life, refused to turn bread back into stone and kept His will strong.
+- **The earth given to men** — Psalm 115:15-16 and Psalm 24:1: the heavens are the Lord's, but the earth He has given to the children of men, with authority to control it; believers are stewards who own the earth on behalf of heaven, as a landlord owns a house a tenant occupies by agreement, which is why prayer burdens come as God seeking permission to act through men.
+- **Make disciples, not members** — Matthew 28:19 commands discipleship of nations, not mere church membership, and the believer's body is the temple of the Holy Ghost, Christ in him.
+- **Authorised and unauthorised authority** — Witches project their souls and deposit spells on elements without authority, as Jeremiah programmed the earth against Coniah (Jeremiah 22:29-30); the believer counters with authorised authority, and the spirit of a prophet is subject to the prophet (1 Corinthians 14:32).
+- **Stripped and clothed again** — In the garden Satan stripped the first Adam of his dominion mandate, and in hell Jesus stripped Satan back and clothed believers with that power, bringing many sons unto glory (Hebrews 2:10); "I am now the one in power, and I know my jurisdiction of the power."
+
+## Scripture references
+- John 1:14 — the word became flesh and dwelt among them (quoted in substance)
+- Jeremiah 18:1-2 — arise, go down to the potter's house (quoted)
+- Colossians 1:12 — inheritance of the saints in light (quoted in substance)
+- Hebrews 11:24 — Moses refused to be called Pharaoh's daughter's son (quoted in substance)
+- Matthew 28:18 — all authority in heaven and on earth given (quoted in substance, adapted to the believer)
+- Luke 10:18 — I beheld Satan as lightning fall from heaven (quoted)
+- Deuteronomy 29:29 — secret things belong to the Lord, revealed things to us (quoted)
+- Genesis 14:18-20 — Melchizedek priesthood (quoted in substance)
+- Hebrews 4:16 — come boldly unto the throne of grace (quoted in substance)
+- Revelation 1:6 — made us kings and priests unto God (quoted in substance)
+- Revelation 5:10 — shall reign on the earth (quoted in substance)
+- Romans 5:17 — receive abundance of grace and reign in life (quoted in substance)
+- Matthew 27:51 — the veil torn at Jesus' death (quoted in substance)
+- Luke 10:19 — behold, I give unto you power to tread on serpents and scorpions (quoted)
+- Acts 17:11 — the Bereans checking teaching (quoted in substance)
+- Psalm 36:9 — in thy light shall we see light (quoted in substance)
+- John 16:23 — ask the Father in Jesus' name (quoted in substance)
+- John 14:13-14 — ask in my name, I will do it (quoted in substance)
+- Genesis 3:21 — coats of skin for Adam (quoted in substance)
+- Genesis 2:21-22 — Eve brought out of Adam (quoted in substance)
+- Matthew 5:14 — ye are the light of the world (quoted in substance)
+- James 4:7 — submit to God, resist the devil (quoted)
+- Ecclesiastes 8:4 — where the word of a king is, there is power (quoted in substance)
+- Proverbs 4:23 — keep thy heart, out of it are the issues of life (quoted in substance)
+- Matthew 4:8 — kingdoms of the world shown from a high mountain (quoted)
+- 1 Corinthians 8:4 — an idol is nothing in the world (quoted in substance)
+- Genesis 14:21 — give me the souls, take the goods (quoted in substance)
+- Matthew 4:9 — all these things will I give thee (quoted)
+- Matthew 4:10 — get thee hence, Satan, worship the Lord thy God (quoted)
+- Psalm 139:14 — fearfully and wonderfully made (quoted in substance)
+- John 6:35 — I am the bread of life (quoted in substance)
+- Matthew 4:3 — command these stones to be made bread (quoted in substance)
+- Hebrews 6:18 — impossible for God to lie (quoted in substance)
+- Psalm 115:15-16 — the earth hath he given to the children of men (quoted)
+- Matthew 28:19 — make disciples of all nations (quoted in substance)
+- 1 Corinthians 6:19 — body is the temple of the Holy Ghost (quoted in substance)
+- Psalm 24:1 — the earth is the Lord's, and the fulness thereof (quoted in substance)
+- Jeremiah 22:29-30 — O earth, earth, earth, write this man childless (quoted in substance; cited by him as chapter 28)
+- 1 Corinthians 14:32 — spirits of the prophets subject to the prophets (quoted in substance)
+- Hebrews 2:10 — bringing many sons unto glory (quoted in substance; announced as Hebrews 2:14)
+
+## Key quotes
+- "That word that used to come to them is not coming to you; it is already in you."
+- "It is when you begin to put it to work that the devil will check out and feel your impact on the earth."
+- "Every believer has a potter's house where God breaks and remoulds him and where his specific word is heard."
+- "Authority is a kingdom heritage for every born-again believer, not for pastors and bishops only."
+- "The church was left with power, not mere doctrine."
+- "The believer himself treads on serpents and scorpions; God does not tread for him."
+- "Satan is resistance, so give resistance to resistance and say no to him."
+- "Every spirit needs a man to function on earth."
+- "Every temptation comes from a valid-truth atmosphere."
+- "He gave not only the earth but the authority to control it, so a Christian must know his right."
+- "In the garden Satan stripped the first Adam of his dominion mandate, and in hell Jesus stripped Satan back and clothed us with that power."
+- "I am now the one in power, and I know my jurisdiction of the power."

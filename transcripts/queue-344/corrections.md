@@ -1,0 +1,144 @@
+# Corrections / uncertain decodes — Queue 344
+
+Caption quality fair to poor: Nigerian English, names and Greek terms badly misheard, three long caption gaps with stray tokens only (01:31:12–01:36:51, 01:40:22–01:42:22, 01:43:32–01:44:43). Decoded sentence by sentence by sense; scripture quotations completed to standard wording; [unclear] 13 times where truly unintelligible. Significant decodes by span follow; flag, never silently guess.
+
+## Span A
+
+- 23:20 HIRAN definition: caption "is a higher Apostolic Network ask for networking of Hearts to the light of God's word" — rendered in notes only (skipped segment) as "HIRAN is a Higher Apostolic Network, a networking of hearts to the light of God's word." "ask for" likely "a networking of" misheard; flag.
+- 26:22 "with WRA attention" — rendered "with rapt attention" (sense certain).
+- 26:35 "mandate on the ATR" — rendered "mandates on the earth."
+- 26:55 "assignment that God confirm on individual" — rendered "confers on an individual."
+- 27:28–27:34 "house guys that roast suer" — rendered "Hausa guys that roast suya" (Nigerian context; suya through fire, people lining up to eat). High confidence.
+- 28:43 "it's just like a bow" (of the moon as reflector) — rendered "just like a bulb." Uncertain; could be another reflector image. Flag.
+- 28:53 "I'm not sing deep but I want you to pay attention" — rendered without the unclear clause: "I am speaking to people tonight by way of prophetic language. I want you to pay attention…" Possibly "I'm not saying deep [things]." Flag.
+- 28:55 "you must born to de cinate energy" — rendered "you must burn to disseminate energy" (fits sun/burning theme). High confidence.
+- 29:25 "out of composion" — "out of compulsion." 29:35 "gring carry out" — "grumbling to carry out."
+- 29:54 "enemy have every ordinance to hold your progress" — kept as spoken ("ordinance"); sense: legal ground/opening.
+- 30:09 "before I do Lao atmosphere has open" — rendered by sense: "before I do much, the atmosphere has opened." The word captioned "Lao" is unresolved. Flag.
+- 30:57 caption "Matthew 28 18-9" — read as Matthew 28:18-19 (he then reads v18 and v19). High confidence.
+- 32:08 "saying in English is in Geron" — "is a gerund." High confidence.
+- 33:15 "the Lord bless media people tonight just stay in verse 18" — kept; housekeeping to media, brief.
+- 34:04–34:10 "teaching angels are on that's why I'm ping the reading I'm not part of that move" — rendered "teaching angels are on assignment. That is why I am pacing the reading." "ping/pacing" and the dropped "I'm not part of that move" are uncertain. Flag.
+- 35:19 "have your seat to have isue with you tonight" — housekeeping aside, effectively dropped; sense uncertain.
+- 35:54–36:28 names: "mother" called forward, then "Modesta" (also captioned "modesa," 36:45). Spelling of the name is uncertain — Modesta/Modesta as captioned; flag for parent. Also 36:22 "he want to leave power and suddenly he call Modesta to come or I call her" rendered by sense as the illustration's setup; subject ("he") unclear in caption.
+- 37:34 "one of the economy of the kingdom is power" — rendered "One of the economies of the kingdom is power."
+- 39:37 "I wish I wish s together here now sir" — incomplete aside, dropped; then Psalm search begins.
+
+## Span B
+- 40:33-40:43 garbled ("the Lord talk about the place… in the I put my right hand") rendered generally.
+- 40:49 "bring gole it out" = bring Google it out (media instruction, skipped).
+- 41:29-41:34 "sea… people in the city / rivers is the cities" — his interpretation as rendered.
+- 41:57 name insertion "born great" = Borngreat (confident).
+- 42:18 "EXA" = exact (KJV wording, confident).
+- 42:48-42:57 "hand of warlock… in your disposal conscience" garbled; rendered "power of God at your disposal" by sense. Flag.
+- 43:37-43:42 "Face the sze of the enemy… introduce some man of V for ourself" rendered size / man-made fear. Flag "man of V".
+- 44:27-44:30 "cross gross cross Darkness the people the mind of the people" = gross darkness on mind of people (confident by Isaiah 60:2).
+- 44:39-44:44 hymn before/during/after "Simon/Salon" = sermon (confident).
+- 45:17 "post as your enemy" = pose as your enemy.
+- 48:27-48:36 "baptism so… s imagine you… imazing" = immersion/immersing (confident).
+- 48:55 "is heaven Jam" = is heaven jammed (flag).
+- 49:08-49:21 singer quotation garbled ("make forance sin told us you made my life so beautiful… made that way") rendered by sense; singer unnamed. Flag.
+- 49:52-50:05 verse-navigation talk compressed to teach/teaching distinction.
+- 50:34 "ohash" unintelligible, dropped.
+- 51:49-51:52 "go to eom and clear that market" — place name unintelligible ("eom"); rendered "a market," name omitted. Flag.
+- 52:04 "at he come" dropped as fragment.
+- 52:18 "hacken it" = hearken (confident, Psalm 103:20).
+- 52:59 "He Hasting everything" rendered "hastening everything" — uncertain.
+- 53:25-53:34 "homies Beyond this sky… a stranger here… have who understand" rendered by sense. Flag.
+- 53:48-53:55 "they took us Rock and we are with our Jesus without Jesus in the" rendered "took the world from us… without Jesus in the world." Flag.
+- 54:04-54:13 "they can't confiscate to use their power in line with your Authority" rendered confiscate it. Flag.
+- 56:05-56:10 "Samaritan woman was caught in her ordination the disciple returned with food and or God said" rendered Jesus said He was no longer hungry (John 4). "caught in her ordination" kept. Flag.
+- 56:46 "to whom you y your member to" = yield yourselves (Romans 6:16). Confident.
+- 57:27-57:30 "not a Decor room" = not a decorated room. Flag.
+- 58:27-58:35 sister "blast his own sylla… carry her syllabus" rendered syllables/syllabus (his wordplay kept).
+- 58:41 "shle" = shackle. Flag.
+- 59:42-59:47 "Mar you into the supernatural" = marry you. Flag.
+- 1:00:06-1:00:12 "Redemption come sorry all the ground Salem City" = Redemption Camp / Salem City (place names as heard; flag spelling).
+- 1:00:25 "SLE cell anemia" = sickle cell anaemia (confident).
+- 1:01:29-1:01:37 "Sherine… Earthly shine" = shrine (confident).
+- 1:01:44 "god of fisan" = god of the Philistines.
+- 1:02:19 "priesthood of meis" rendered Melchizedek/Messianic system. Flag "meis".
+- 1:02:30 "chewing G" = chewing gum.
+- 1:02:49-1:03:02 "landed in the farm of one… empty box with a stolen item" rendered generally; Obed-edom not named in captions, not inserted.
+- 1:03:30-1:03:33 "Interruption" kept as heard (soul interruption); flag sense.
+- 1:03:42 "Branch us" = branch us into doubt (kept).
+- 1:04:34-1:04:37 "Muslim fast habal fast orotic people fast" rendered Muslims/herbalists/occultic people. Flag "habal".
+- 1:05:26 "I'm in the advocacy" rendered priestly ministry = advocacy. Flag.
+- 1:06:11-1:06:19 heaven-visit anecdote garbled ("malarious symptoms of an African… discover pH") rendered by sense, ethnic detail softened. Flag.
+- 1:06:29-1:06:37 "didn't say sh or will if you keep 10 commandment or you overg" rendered shall/will + commandments. Flag.
+- 1:06:48-1:06:52 "ination of the blood… Carri it out" = initiation… carried it out.
+- 1:07:02-1:07:20 "calling lamb go the of God… Christ real and it was the simp presented" rendered Christ revealed / symbol presented. Flag.
+- 1:07:38 "M borea" = Mount Moriah (confident).
+- 1:08:15-1:08:27 series/foundation illustration garbled ("story of the word is series you miss… four will collapse") rendered by sense.
+- 1:09:08-1:09:24 Nehemiah street/gossip dialogue heavily garbled; rendered narrative sense only, dialogue not quoted. Flag.
+- 1:09:36 "a p him Enter" = a pain entered him. Flag.
+- 1:09:43 "King kazaros" = King Artaxerxes (historical sense). Flag.
+- 1:09:49 "mother land should be rebuked" = rebuilt (confident by context).
+- 1:10:06 "particular wh was assigned" = whale assigned.
+- 1:10:28-1:10:35 hundreds-of-millions project remark kept; exact sense (money he will spend next month) flag.
+- 1:12:38 "understand your prood" = priesthood. Flag.
+- 1:13:16-1:13:28 "death is in the father can die and the trer of the whole is a prince the prince of the power of the earth… St down" rendered by sense. Flag heavily.
+- 1:13:31-1:13:47 aside garbled, mostly skipped (see skipped).
+- 1:14:31-1:14:37 "go Born Again station his love the headquarter… not as if it's not in Andrew Roman 55" rendered headquarters of love inside you. Flag.
+- 1:15:27-1:15:33 "Bel coming down… devotion in the spirit… SE with Christ left the opposition" rendered below standard / demotion / seated with Christ left that position. Flag "devotion/demotion".
+- 1:15:40-1:15:50 angry-man anecdote garbled ("some are dying up tonight conf open of his ministry he wants angry can sck anybody") rendered only clear Proverbs/light sentences. Flag.
+- 1:16:10-1:16:18 "19 step… same bage" = nineteen steps / same bondage.
+- 1:16:23-1:16:29 "foel/Fel of love… Holy Spirit Ste into your life" = fuel / stepped.
+- 1:17:05-1:17:10 pronunciation aside on "washed" compressed out.
+- 1:17:17 "shutting one L" = short of one litre. Flag.
+- 1:17:40-1:17:49 Sunday meeting reference garbled; rendered generally. Flag.
+- 1:18:02-1:18:13 "obey men car God… final view" rendered final view/authority. Flag.
+- 1:18:19-1:18:28 "bloodb… blooding his blood was shed" rendered blood-bought / blood initiation. Flag.
+- 1:18:57 "betting of our realm of Throne" rendered birthing of our realm of throne. Flag.
+- 1:19:13-1:19:17 "kingdom with function in is blood bur we are blood people" = kingdom we function in is blood-bought.
+- 1:19:19 "African mag" = African magic.
+- 1:19:56 "made came from the coronation of the blood purification" kept by sense.
+
+## Span C
+- 01:20:19 "I'm not DV I'm AIT" — acronym unclear, kept [unclear]; AIT expanded by preacher as apostolic inspirational teacher.
+- 01:21:02 "the puppet dojah" — rendered "reduced to grammar in the pulpit"; second word unrecoverable.
+- 01:22:26 "forance" — "for instance". 01:22:37–01:22:44 Nigerian/US police anecdote partly garbled; rendered by sense.
+- 01:24:32 "those seven sees" — "those seven things" (Rev 5:12 power, riches, wisdom, strength, honour, glory, blessing).
+- 01:25:22 "level 999 level 77 enemy fall die koboko service" — kept as spoken (Nigerian prayer-service labels); koboko = whip.
+- 01:26:02 governor/contract lady example carried from earlier chunk; rendered by sense.
+- 01:27:03 "May Mt Network disappoint you" — MTN network; humorous declaration kept as teaching illustration.
+- 01:27:47 "an evangelist and assessin" — second ministry unclear, kept [unclear] (possibly "assistant"?).
+- 01:28:26 "budo anointing Bud" — rendered voodoo anointing (sand from village context).
+- 01:29:28 "TSC" — throne-speaking consciousness (his acronym, expanded in draft).
+- 01:30:02 "Prince of usuka" — second principality name unclear, kept [unclear].
+- 01:30:56 "storic language" (Paul) — unclear (possibly "stoic"?); kept [unclear].
+- 01:37:24 "altered" — possibly "ordained/authorised to function from the unseen"; rendered with dash, sense preserved.
+- 01:42:33 PR/Lexus upgrade anecdote garbled; rendered by sense, one [unclear].
+- 01:43:16 "impart that sphere" — rendered impact. 01:45:53 "sadest professor… from kaduna South knock" — sadistic professor, name/place tail unclear; Adora name as captioned, uncertain.
+- 01:46:34 HOD/GP/class rep anecdote rendered by sense.
+- 01:51:14 "146" — Exodus 14:16. 01:51:37 "Gen Apostle" — genuine apostle. 01:53:37 tongues syllables omitted.
+- 01:54:23 daughter's video / "dadosa" and 01:54:45 "guy Bor charging from us… wasn't just a d" — person unidentifiable (possibly a named Nigerian preacher, e.g. Idahosa-like); kept [unclear]s, prison quote kept. Do not guess name.
+- 01:55:03 "foel of energy" — fuel. 01:56:49 "babba who do magic in the market" — kept [unclear]. 01:57:17 "embo of a generation" — embargo. 01:58:42 "hello Al" — dropped as address fragment. 01:59:20 "how to not justify" — kept [unclear].
+
+## Span D
+- 02:00:01-02:00:09: "your own renewing mind to give me assignment... once I don't worry it will go through" rendered "Do not use your unrenewed mind to give me an assignment... Once I have prayed, do not worry; it will go through" — sense decode, opening words partly lost at span join.
+- 02:00:25-02:00:29: "this how they will be toasting your feet" rendered "this is how they will keep tossing you about" — uncertain idiom.
+- 02:00:47-02:00:53: "he doesn't he know he's a m... he doesn't stay back there to know if the man is sleeping" — fragment rendered by sense (does not turn back to check whether the man is healed); "sleeping" likely misheard.
+- 02:01:21: "doing it from Colonia" rendered "from koinonia" — confident sense decode.
+- 02:01:26-02:02:46: Greek level terms captioned "Boma", "dma", "TMA", "BMA" rendered phonetically as "boma" and "doma" throughout; exact terms unverified. Definitions kept as spoken: doma = God wants/does the healing, the minister can bargain the method with God; boma = trusting God for one's own method to follow. Assembler may check earlier spans/messages for his settled spelling of these terms.
+- 02:01:58-02:02:19: "in case ofai he came to Crusade which people to carry which say holy spirit have you retired me" — the minister's name is unintelligible in captions, rendered [unclear]; story rendered by sense (people carried in healed; "Holy Spirit, have You retired me?... do not outshine me"). Do not guess the name.
+- 02:02:29-02:02:38: "he can beain the method with God that's TMA" rendered "he can bargain the method with God; that is doma" — "bargain" is a sense decode.
+- 02:03:03-02:03:09: "the purpose of the authority is to ex Great Commission" rendered "to execute the Great Commission".
+- 02:04:01-02:04:27: "power of atony / Anthony / anony" rendered "power of attorney" throughout — confident decode, repeated 02:11:25-02:11:28, 02:16:31-02:16:37, 02:18:49-02:18:51 (skipped).
+- 02:04:58-02:05:16: "and thearchy is heaven before the Earth... if you meet a Hab a witch" rendered "The hierarchy is heaven before the earth... If you meet a herbalist or a witch" — sense decode.
+- 02:05:30: "poluma" rendered "politeuma" (Philippians 3:20) — confident.
+- 02:06:06-02:06:36: numbering of the five backing powers is garbled in captions (number three used twice; name of Jesus captioned after a second "number three", blood as "number five"). Draft renumbers sequentially: 1 throne, 2 risen Christ, 3 Zoe/eternal life, 4 name of Jesus, 5 blood. "they are y away the eternal life" rendered "the Yahweh eternal life, the Zoe life" — "Yahweh" uncertain.
+- 02:06:41: "he used postdated check" kept as "postdated cheque" as spoken.
+- 02:07:16-02:07:25: "the two RMS of usage... partitioned into two atmosphere" rendered "The two realms of usage — how we use power is partitioned into two atmospheres".
+- 02:07:36-02:07:52: will/court illustration ("write we for their children... put him on do") rendered by sense (will challenged in court; relative put him under duress).
+- 02:08:04-02:08:14: example name "Amara/Amar" kept as "Amara"; "therefore Lord he must burry no" rendered by sense.
+- 02:08:58-02:09:01: "advocacy Authority clicking on our behalf" kept as "authority clicking on our behalf" as spoken.
+- 02:09:53-02:10:01: "it's in our in our favor now... devil is not in this jic" rendered "It is in our favour now... The devil is not in this jurisdiction".
+- 02:11:42-02:11:53: "the dimension of the B part not atony now" rendered "the dimension of the second part — not the advocacy".
+- 02:15:58-02:16:02: "the name is cashing out that money" kept as spoken.
+- 02:16:14-02:16:16: "the name Jesus went and jacked the man up" kept as spoken (Nigerian English).
+- 02:17:30-02:17:36: "that's why Sam Yeshua will say" rendered "That is why He said" before Matthew 28:18 — name/phrase unintelligible over music; no name guessed.
+- 02:19:27-02:19:32: "you f Spirit of infirmity go out" rendered "you foul spirit of infirmity, go out".
+- 02:22:19-02:22:31: "the Greek word in acts in for 14 me theand is the name that is doing it the unnormal the personality of Jesus... your hand no day inside" rendered by sense (in John 14 the name/personality of Jesus does it; "your hand is not inside it" — Nigerian Pidgin kept in sense).
+- 02:23:47-02:24:18: "that's the name pushing power there with this... when they become 5 million you will fent" rendered by sense ("you will faint").
+- Skipped-span names not verified and not used in draft: Dennis (02:21:31), "Moses wife" (02:23:34), Dr Mara/Mar (02:27:47-02:27:54), the apostle in the airport anecdote (02:31:18-02:32:40, captioned "apost edu").

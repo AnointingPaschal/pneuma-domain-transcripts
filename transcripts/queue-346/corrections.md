@@ -1,0 +1,47 @@
+# Corrections / uncertain decodes — Queue 346
+Caption quality: good to fair in the teaching, where the captions are dense and mostly intelligible Nigerian English with Pidgin asides misheard; very poor and fragmentary in the worship singing and praise-leading, which are skipped. Every kept sentence was decoded by sense; only two spots could not be recovered and are marked [unclear] rather than guessed. Significant decodes and uncertainties are flagged below and never silently guessed.
+
+- 26:36–27:58 introduction, declarations and greetings skipped; "Prophet Uba[t?]" at 27:16 is an uncertain name in the skipped greeting and is not asserted. Captions "I am raining" at 27:03 is "I am reigning" in the skipped declaration.
+- 27:33–27:58 pre-teaching exhortation on joy and God's presence (Psalm 16:11 in substance) treated as pre-teaching and skipped; the series teaching proper begins at 27:59.
+- 28:14 "solish system" rendered soulish system; 29:21 "can be trade de" rendered can be traded; 31:34 "no aperture" kept as spoken.
+- 29:07 she said "Revelation 18:12"; "souls of men" is verse 13, and the true reference is kept.
+- 32:22 she said "Hebrews 10" hesitantly, without a verse; Hebrews 10:2 is the verse matching her words, and no stronger claim is made.
+- 33:51, 30:03, 34:30, 35:56 "he's a lie" rendered "it is a lie" by sense.
+- 34:41 a Pidgin exclamation after "nothing moves me" is unintelligible in the captions and was omitted, with the surrounding sense kept complete.
+- 35:06 "Madame, I want you in the next five minutes" and 34:59 "holy of holies meeting" kept as spoken; 35:49 "leave this my face" kept as spoken Pidgin.
+- 37:01 captions "Paul we call it holy emotions" rendered "what we call holy emotions"; "Paul" may be a mishearing and is flagged.
+- 37:44 "embo" rendered embargo by sense. 38:55 the borrowed "Abba, Father" sentence is rendered by sense; exact words uncertain.
+- 39:28 an unintelligible fragment was omitted and the following complete point kept; the sentence running over the 40:00 join ("if what you call your father is Papa, you should call God Papa") was completed from the continuation and checked at the join.
+- 41:37–41:48 the "I celebrate you" father example is garbled in the captions and rendered by sense; wording uncertain.
+- 45:41 a friend's name initial in the captions is unrecoverable and was omitted. 46:54 "the IP ality" rendered the principality.
+- 47:23 "mature sons" kept as spoken, her rendering of Romans 8:14.
+- 48:12–48:24 Exodus 3:1 completed to standard wording ("Jethro his father in law, the priest of Midian"); 50:32 "great side" rendered great sight.
+- 51:37 captions "PM 138:2" rendered Psalm 138:2, confirmed by the quotation.
+- 52:12–52:15 "General moo then he was a conel" — a general who was then a colonel; the name is unrecoverable and was not invented. 52:38 "helped in his Thro" rendered "helped in his growth" by sense.
+- 55:04 "by the dickness of man" rendered by the wickedness of man. 55:58 "I am the worldest with this poverty" rendered "I am the one worst hit by this poverty"; exact words uncertain.
+- 56:51 "you can pieces some of these Old Testament folks" rendered "you can answer some of these Old Testament folks"; the verb is uncertain.
+- 57:14–57:23 the Jehovah-names list is badly garbled; rendered Jehovah Shammah, Jehovah Jireh, Jehovah [unclear], Jehovah Tsidkenu, the last secured by "God my righteousness." The first two are best-sense decodes and are flagged; one name is left [unclear].
+- 58:19–58:30 two teaching sentences embedded at the edges of the skipped led prayer were kept and joined; "preeminence" is split across the prayer break in the captions.
+- 59:30 she named Isaiah 14 for the devil's heart-decision; "iniquity was found in him" is Ezekiel 28:15 wording, and both references are noted rather than conflated.
+- 01:00:59 Ephesians 3:20 captions "think or say" rendered to the standard "think or ask."
+- 01:02:18 "call yourself to me him" rendered "call yourself to a meeting," confirmed by "have a family meeting with yourself" at 01:02:21.
+- 01:03:03 "I will give my ti" rendered "I will give my tithe" by sense. 01:03:14–01:03:22 the tongues-wagging and criticising-miracle lines are rendered by sense; a caption "not" was dropped as noise and is flagged.
+- 01:05:16 "Domain Voice" kept as the unit name; 01:05:22 "aquara uniform" rendered ankara uniform.
+- 01:06:55 "list of Futures" rendered list of features. 01:07:51–01:07:56 the tall-children joke is partly unrecoverable and rendered "I would have given birth to [unclear]."
+- 01:09:02 "what the devil wied" rendered what the devil willed. The Hebrews 8:12 quotation running over the 01:10:00 join was merged without duplication.
+- 01:11:06 "taking conscious to line with the word" rendered "taking conscious steps in line with the word of God."
+- 01:11:38 she said "Acts chapter 4"; the flogging and the wording "we ought to obey God rather than men" match Acts 5:29, and the true reference is kept.
+- 01:12:32 "everybody saying" is incomplete in the captions and rendered "everybody saying all manner of things."
+- 01:13:54 "thirteen days' journey" kept as spoken, her figure for Israel's journey.
+- 01:15:36 "you cannot be B, you cannot be bor" rendered "you cannot be bold."
+- 01:16:56 she first said "Romans 6:3" and corrected herself to verse 16 at 01:17:44; only verse 16 is given. 01:17:40 a garbled phrase as she searched for the verse was dropped.
+- 01:18:19 "ordance" rendered ordinance; 01:18:23 "whoever you Ed yourself" rendered whoever you yield yourself.
+- 01:19:33 "sign nature" rendered sin nature.
+- 01:20:55 "if your wife is an Olo… become an Olo" rendered "olodo," Nigerian slang for a dullard; strongly suggested by sense and sound, but flagged as uncertain.
+- 01:21:17 "second and the last up" rendered second and the last Adam. 01:22:15 "present us before him" kept as spoken. 01:23:16 "bone of his Bor" rendered bone of his bone.
+- 01:24:12 "apple" kept as spoken, although she earlier taught that Adam ate no fruit; both are her own words and the tension is hers.
+- 01:24:44 "the man was adjourned to love" rendered admonished to love. 01:24:50 a garbled phrase, possibly "as the weaker vessel" (1 Peter 3:7), was too uncertain to render and was omitted, not guessed; it is therefore not counted as a scripture used.
+- 01:26:46 "inability to exercise your will" kept as her definition of addiction.
+- 01:27:46 "still be drinking the alcohol sh" rendered "still be drinking the alcohol first"; the last word is uncertain. 01:27:53 the object word in the driving example is missing in the captions and rendered "abuse people" by sense.
+- 01:28:22 "say no to make up girls" rendered "say no to makeup," as the makeup example follows immediately.
+- 01:29:24 "it is somehow" kept as spoken Nigerian English. 01:29:51 "has turned into a robot" rendered "has turned you into a robot."

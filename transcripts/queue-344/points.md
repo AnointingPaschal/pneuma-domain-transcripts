@@ -1,0 +1,128 @@
+# Notable Points — Functioning in the Believer's Authority — Part One
+Speaker: Apostle Borngreat Clement · Uploaded 16 January 2025 · Preaching 25:58 – 02:24:29
+
+## Points
+- **Walking with God is a consciousness** — church is where a life is sacrificially yielded and the harvest of destiny pulled out for a generation; whatever is done around church must be done with rapt attention, as if it were the last day on earth.
+- **Sacrifice and burning** — things that must benefit a generation come from the realm of sacrifice; it is in the wounded realm that men eat, as suya and swallow pass through fire, and a man must burn to disseminate energy in his generation, like the sun.
+- **Do not serve grudgingly** — God is not served out of compulsion or grumbling; when a man gladly declines what he cannot do, his blessing remains intact, while grudging service gives the enemy ground against his progress.
+- **Authority needs dominion first** — the subject of the believer's authority cannot be understood without studying the dominion mandate; this teaching therefore begins from dominion before authority.
+- **All power, in earth** — Matthew 28:18: Jesus is still saying it, all power singular is given to Him in heaven and in earth, and "in earth" means in the believer, the vessel from dust in whom Christ now lives, not merely on territory.
+- **A king needs territory and power** — wherever the word of a king is, there is power; a king means domain, territory, rule and reign, there is no kingdom without power, and authority is jurisdiction, not only asking God for things.
+- **Teach all nations** — the commission is to the nation of humanity, people, not to geography; Abraham's great nation likewise meant people.
+- **The anointing has jurisdiction** — Psalm 89:25: God's hand in the sea and right hand in the rivers means anointing over people in cities; people in every city need what the believer carries.
+- **Enemies are not the focus** — Psalm 89:20-24: God found and anointed His servant, His hand establishes and His arm strengthens, the enemy shall not exact, God beats down foes before his face, and faithfulness and mercy accompany him unprayed-for.
+- **Light in gross darkness** — Isaiah 60:1-2: the believer's light has come while darkness covers people's minds; singing alone cannot cure it.
+- **Teach, and teaching to observe** — Matthew 28:19-20: baptism is immersion, soaking into the word and light, and observing is practical, laying hands on the sick and observing recovery; Jesus is with His people always and will never leave nor forsake them.
+- **He dwells in us to enforce it** — point one: God did not just give authority and go away; greater is He that is in us, and He lives in us to see the authority exercised.
+- **Authority and power differ** — a president speaks and military power executes; angels hearken to the voice of God's word and act as agents of authority execution.
+- **Consciousness triggers the supernatural** — point two: Christ in you is not decoration but the climate of the supernatural; joy from winning souls can arrest appetite as it did with Jesus and the Samaritan woman, and yielding decides whose power works in the soul.
+- **Charisma and the carrier** — spiritual gifts are a faculty of the supernatural; the believer is an accredited shrine and carrier of the Holy Ghost, as the Ark before Dagon, with Christ's fullness received and the soul kept updated by meditation; fasting shrinks unbelief while the word increases faith.
+- **Kings and priests** — Revelation 5:9-10 and 1:5-6: redeemed by blood out of every people, made past tense kings and priests; the kingly ministry is authority, the priestly is advocacy, word and prayer; every throne is seated on blood.
+- **Love fuels reigning** — God loved us while sinners, His love is shed abroad by the Holy Ghost, and those who receive grace and righteousness reign in life; bitterness, malice and anger demote a believer, for anger rests in the bosom of fools and light kills anger.
+- **Heavenly backing** — Revelation 5:12-13 and Hebrews 12:22: Jesus received power, honour, glory and dominion at His coronation, and believers have come to innumerable angels; kingly and priestly ministry is demonstrated on earth but supervised from heaven.
+- **Seated in heavenly places** — Ephesians 2:6: raised and seated with Christ on a secured throne, the believer rules, speaks and prays from heaven to earth, unlike Daniel whose earth-to-heaven prayer could be withstood; the fivefold ministry perfects saints to exercise authority themselves.
+- **Function from the unseen** — looking not at things seen but at things not seen, the believer controls and creates the seen from the unseen realm of faith.
+- **The purpose of authority is the Great Commission** — preach the gospel to every creature, not humans alone: to car, pocket, cancer, poverty, demons and blindness, by the stripes that heal and the poverty that makes rich.
+- **Focus generates healing** — Paul shook the viper into the fire and the wilderness looked and lived; look at the size of God, not the problem.
+- **Lift the rod, then stretch the hand** — Exodus 14:16: lift God's word first in meditation and seeing, facing the enemy toward God, then stretch out the hand; genuine apostolic ministry makes men see.
+- **Signs follow believers** — Mark 16:15-18: taking up serpents is taking up impossible matters and breaking protocol; lay hands on the sick and go, for recovery is God's part, and persist in the good fight of faith, standing on "it is done."
+- **Power of attorney** — Jesus gave believers power of attorney to run His mandate on earth; the right to command and be obeyed is authority, backed not from earth but from the heavenly realm, by the throne, the risen Christ, eternal life, the name of Jesus and the blood.
+- **Citizens of heaven** — citizenship is in heaven, believers are ambassadors of light, and David's use of God's name against Goliath was like a postdated cheque beside the name of Jesus.
+- **Advocacy in heaven** — Jesus the Advocate pleads His death and speaking blood before the Father, so there is no condemnation and the accuser has no jurisdiction, for the Advocate is also the Judge; John 16 asking is petition in the court of heaven, reasoning together with scriptural understanding.
+- **Commanding on earth** — John 14:12-14: the other "ask" is a demand that circumstances bow to the power of attorney, calling things that be not as though they were, as Peter commanded in the name and Jesus commanded Lazarus to come forth; demons obey not because of us but because of Jesus.
+- **Authority grows in knowledge** — a hand is too small to lay on everybody; as the work grows from fifty to millions, authority must grow in knowledge and speak more than anointing; this is part one, leading to part two on the name of Jesus.
+
+## Scripture references
+- Matthew 28:18 — named and quoted
+- Genesis 1:1 — named and quoted
+- Matthew 6:10 — named and quoted
+- Ecclesiastes 8:4 — named and quoted
+- Matthew 28:19 — named and quoted in part
+- Genesis 12:2 — quoted in substance, reference not named
+- Psalm 89:25 — named and quoted
+- Psalm 89:20 — named and quoted, his own name inserted as he spoke it
+- Psalm 89:21 — quoted
+- Psalm 89:22 — quoted
+- 1 John 4:4 — quoted, later named
+- Psalm 89:23 — quoted
+- Isaiah 60:1-2 — quoted in substance
+- Psalm 89:24 — quoted
+- Matthew 28:20 — named and quoted
+- Hebrews 13:5 — named (cited as verses 5-6) and quoted in part
+- Psalm 103:20 — quoted
+- John 4:32-34 — quoted in substance, reference not named
+- Romans 6:16 — quoted in substance, reference not named
+- Colossians 1:27 — named and quoted
+- 1 Corinthians 12:1 — named and quoted in part
+- 1 Samuel 5:3-4 — quoted in substance, reference not named
+- Colossians 2:9 — quoted in substance, reference not named
+- John 1:16 — quoted
+- Revelation 5:9-10 — named and quoted
+- Revelation 1:5-6 — named and quoted
+- Revelation 13:8 — quoted in substance, reference not named
+- John 1:29 — quoted in substance
+- Genesis 22:2 — quoted in substance, reference not named
+- Nehemiah 1:3-4 — quoted in substance, reference not named
+- Jonah 1:17 — quoted in substance, reference not named
+- Ephesians 2:2 — quoted in substance, reference not named
+- Romans 5:8 — named and quoted in substance
+- John 3:16 — named and quoted in substance
+- Romans 5:5 — named and quoted in substance
+- Romans 5:17 — named and quoted in substance
+- Ecclesiastes 7:9 — quoted in substance; he named the book of Proverbs
+- Revelation 5:12-13 — named and quoted in part
+- Hebrews 12:22 — quoted in substance, chapter named only
+- Ephesians 2:6 — named and quoted in substance
+- Ephesians 4:11-12 — quoted in substance
+- Luke 10:19 — quoted in substance, reference not named
+- Daniel 10:13 — quoted in substance, reference not named
+- 2 Corinthians 4:18 — quoted in substance, reference not named
+- Mark 16:15 — named and quoted
+- Psalm 2:7 — quoted in substance, reference not named
+- Matthew 3:17 — quoted in substance, conflated with Matthew 17:5 as noted
+- Isaiah 53:5 — quoted in substance, reference not named
+- 2 Corinthians 8:9 — quoted in substance, reference not named
+- Acts 28:3-5 — quoted in substance, reference not named
+- Numbers 21:8-9 — quoted in substance, reference not named
+- Exodus 14:16 — named and quoted
+- Exodus 4:2-4 — quoted in substance, reference not named
+- Ephesians 3:9 — quoted in substance, reference not named
+- Mark 16:16-18 — named and quoted
+- 1 Timothy 6:12 — quoted in substance, reference not named
+- Ephesians 6:13 — quoted in substance, reference not named
+- Matthew 10:8 — quoted in substance, reference not named
+- Philippians 3:20 — named and quoted in substance
+- Matthew 5:16 — quoted in substance, reference not named
+- 1 Samuel 17:45 — quoted in substance, reference not named
+- 1 John 2:1 — quoted in substance, reference not named
+- Hebrews 12:24 — quoted in substance, reference not named
+- Romans 8:1 — quoted in substance, reference not named
+- Revelation 12:10 — quoted in substance, reference not named
+- John 16:23-24 — quoted in substance, reference not named
+- John 14:12-14 — named and quoted
+- Romans 4:17 — quoted in substance, reference not named
+- Acts 3:6 — quoted
+- John 11:41-43 — quoted in substance, reference not named
+- Isaiah 1:18 — quoted in substance, reference not named
+
+## Key quotes
+- "Things that must benefit a generation must come from the realm of sacrifice."
+- "You must burn to disseminate energy in your generation."
+- "Don't do the work of God grudgingly."
+- "There is no kingdom without power."
+- "Enemies should not be my focus; rather, what God said about me should be my focus."
+- "God did not just give us authority; He dwells in us to enforce it."
+- "Authority and power are not the same in the context of Scripture."
+- "Jesus is not inside us for decoration; He is the climate of the supernatural in us."
+- "Fasting does not magnify God; fasting shrinks unbelief."
+- "You cannot walk in bitterness and reign."
+- "Every throne is seated on blood."
+- "We pray from heaven to earth; we do not pray from earth to heaven."
+- "The purpose of authority is to execute the Great Commission."
+- "The gospel is not meant for human beings alone."
+- "Where you focus on is where you generate healing from."
+- "Lay your hand and go; your problem is that you do your part and try to do God's own."
+- "The right to command and be obeyed is what we call authority."
+- "Jesus gave us power of attorney to run His business, His mandate, on the earth."
+- "Your Advocate is the Judge."
+- "Demons obey us, not because of us, but because of Jesus."

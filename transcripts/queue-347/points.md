@@ -1,0 +1,83 @@
+# Notable Points — Functioning in Our Authority as Believers
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 20 January 2025 · Preaching 49:53 – 01:58:45
+
+## Points
+- **Power and authority given** — Continuing the man of God's series on functioning in our authority as believers, she teaches that God gave believers both power, dunamis and exousia, and authority to exercise it, because power without authority is useless; the power is to dominate, rule and be in charge.
+- **The dominion mandate restored** — Genesis 1:28 means subduing oppositions and everything contrary and negative; Adam lost the dominion mandate, and the second and last Adam brought it back and handed it to believers, who may use it at any time, at any level, anywhere, unquestioned.
+- **Heavenly backup** — What backs up the believer's priestly and kingly ministry is from heaven, not from earth or man, unlike those who boast in charms and dibia concoctions and harass believers who do not know their rights; heavenly backup gives boldness to issue commands and decrees.
+- **Delegated authority** — The power is not human or man-made, so there is no room for comparison; unlike human government, where tenure ends and power can be reclaimed, the authority God delegated to believers is forever.
+- **The king's word carries power** — From Ecclesiastes 8:4 and Job 22:28, where the word of a king is, there is power, and a decree made with God's backing is established; believers decide what happens in their jurisdiction and must not keep quiet while things happen anyhow.
+- **Power over all the power of the enemy** — Luke 10:19 is power versus power: Christ's power over all, singular, the power of the enemy, and nothing shall by any means hurt the believer; the scripture cannot be broken.
+- **All authority imparted** — Matthew 28:18 shows all power given to Jesus, and Luke 10:19 shows Him imparting all, not half, of His authority to believers as delegated authority; Jesus is no longer on earth, so if believers do not exercise it, He will not do it on their behalf, and anything subject to God is subject to them.
+- **Nothing can harm you** — Believers trample every demon and overcome every power Satan possesses, including death, sickness and poverty; absolutely nothing can harm them, the enemy is disarmed and cannot retaliate, so they should boldly command demons out without fear of entry or attack.
+- **Address the demon speaking through men** — The devil speaks through people, putting words in their mouths, as he spoke through Peter when Jesus said, "Get behind me, Satan"; believers should be bold to address that demon rather than the person.
+- **Who sends you matters** — Matthew 28:19-20 shows Christ giving both power and Himself, living in believers and with them always; the Almighty sent them, so they go with heavy coverage, as she herself was sent by her father, Apostle Borngreat Clement, and arrows could not touch her even in a shrine.
+- **Activate what is resident** — Everything that made God God is resident in the believer, but it lies dormant until activated by consciousness of who you are and who God is, by worship, by prayer and by studying the word; what God has given must not lie waste.
+- **A year of evangelism** — The nations to be preached to are a nation of individuals, so evangelism is one-on-one; the Holy Spirit convicts the sinner, but the believer must go with the power and personality of the Holy Spirit and lead the person to Christ.
+- **Serpents are negative situations** — Treading on serpents and scorpions does not mean carrying a literal serpent; serpents represent negative situations, challenges, sicknesses and poverty around believers and other people's lives, which believers crush, heavenly defended, with no retaliation possible.
+- **First backup: the throne of God** — God raised believers from the lowest level, that zone of nobody, and made them sit with Christ in heavenly places on the invisible throne as kings; they should talk, pray and exercise authority from that realm, not from the earth, reigning on the earth He gave to the sons of men while their throne is in heaven.
+- **Kings and priests reigning on earth** — Revelation 1:6 and 5:10 show believers made kings and priests who reign on the earth, their jurisdiction; the earth is not the headquarters of spirits, no spirit can molest them where they reign, and their backup is the power-packed throne.
+- **Second backup: the name of Jesus as a person** — Every sickness and condition has a name, but God highly exalted Jesus and gave Him a name above every name, so every other name is subject to it; mention the name and His personality appears and things change, and no name can stand before it.
+- **The name obtained by achievement** — Jesus humbled Himself, came in human form, took the sin nature and man's place, died, went to hell and collected the power back and gave it to believers; at His name every knee bows, so believers use that name to silence anything before them.
+- **David came in the name** — David could not walk in Saul's armour and had no power of his own, yet came in the name of the LORD of hosts, which is the name of Jesus, and defeated Goliath; believers likewise confront their own giants, which differ from person to person, with that name.
+- **Speak to the mountain** — Believers were trained to speak to circumstances, not to call on God to change things or ask God to speak; whosoever says to the mountain, "Be thou removed," with the weapon of the name of Jesus, removes oppositions and discomforts.
+- **Go forward; the rod is the name in the mouth** — From Exodus 14, believers confronted with opposition must go forward, not run backwards, because they are equipped and authorised; Moses' rod of authority is for believers the name of Jesus in the mouth, lifted with the mouth to part any Red Sea, divide anything and make pathways to their destinations, since the promised land is not empty.
+- **The power in the name parts things** — Using the name is not the believer's own power; the authority has been given and the believer's part is simply to call the name, and its power changes situations and makes the sea dry land, as it paved Israel's way.
+- **Carriers of His presence** — The priests bearing the ark at Jordan signified God's presence, and the river parted when their feet stepped in; since Jesus ascended and the Comforter came to indwell believers, they are carriers and custodians of His presence, priests and kings bearing it wherever they go, and things give way when they bring their consciousness to it.
+- **Past results give morale** — Things still staring at a believer do not mean the name is not powerful; results already seen in other areas prove it works and should give morale to keep exercising authority where results are not yet seen.
+- **The name as a location** — Philippians 2:10 shows believers functioning in and speaking from inside the name of Jesus, that realm of location; every knee bows with no exemption, and believers do not just have the name, they are inside it.
+- **A fortified tower** — Proverbs 18:10 shows the name as a strong, fortified tower with no opening for the enemy, like an armoured car whose occupant cannot be hurt by bullets and bombs; inside Jesus there is a shield with no perforation, safe from danger, the nation's economy, sickness and attacks, under the coverage of life and immortality.
+- **The righteous are the made-righteous** — The righteous who run into the tower are not rule-keepers who never did wrong; Jesus, who did nothing bad, was made sin and punished in death so believers could take His place and be made the righteousness of God in Him, already baptised into that name.
+- **Renew the soul; do not break the hedge** — Breaking a hedge lets the enemy bite: an unrenewed soul, for example practising sexual immorality and catching HIV, opens a door through carelessness, so soul transformation and mind renewal, bit by bit until the rapture, are necessary to enjoy what Christ achieved; even a mindset expecting attack after certain prayers draws attack, not because the believer is uncovered.
+- **In Him we live and move** — Acts 17:28 shows believers living, moving and having their being inside Christ, enveloped in Him, exercising dominion through Him where the enemy cannot reach, functioning from the throne and from that location, the name of Jesus, bringing opposition down and speaking into lives with visible change.
+
+## Scripture references
+- Genesis 1:28 — be fruitful, multiply, replenish the earth, subdue it and have dominion (named and read)
+- Ecclesiastes 8:4 — where the word of a king is, there is power (named and read)
+- Job 22:28 — thou shalt decree a thing, and it shall be established (quoted in substance; only "the book of Job" named)
+- Luke 10:19 — power to tread on serpents and scorpions, and nothing shall hurt you (named and read, repeated, including another displayed translation)
+- Matthew 28:18 — all power is given unto me in heaven and in earth (named and read)
+- Matthew 16:23 — "Get behind me, Satan" to Peter (quoted in substance, no reference named)
+- Matthew 28:19-20 — go and teach all nations; lo, I am with you alway (read)
+- Mark 16:15 — go ye and preach the gospel (quoted in substance, no reference named; echoing also Matthew 28:19)
+- Ephesians 2:6 — raised up and made to sit together in heavenly places (named and read)
+- Psalm 115:16 — the earth hath he given to the children of men (quoted in substance, no reference named)
+- Revelation 1:6 — made us kings and priests unto God (named and read)
+- Revelation 5:10 — kings and priests who shall reign on the earth (named and read, repeated)
+- Philippians 2:8-9 — humbled himself to the death of the cross; a name above every name (named and read)
+- Philippians 2:10 — at the name of Jesus every knee should bow (named and read, repeated)
+- 1 Samuel 17:45 — David coming in the name of the LORD of hosts (named and read)
+- Mark 11:23 — whosoever shall say unto this mountain, be thou removed (read; she searched for it as "Luke 11:23")
+- Exodus 14:11-16 — Israel's complaint, go forward, lift up thy rod and divide the sea (read)
+- Exodus 14:17 — I will harden the hearts of the Egyptians (begun in reading, then left)
+- Exodus 14:21-22 — Moses stretched out his hand and the sea went back (read)
+- Joshua 3:11-17 — the ark of the covenant and the priests standing in Jordan (named and read)
+- John 16:7 — it is expedient that I go, or the Comforter will not come (quoted in substance, no reference named)
+- Proverbs 18:10 — the name of the LORD is a strong tower (named and read repeatedly, including other translations)
+- 2 Corinthians 5:21 — made him to be sin for us, that we might be made the righteousness of God (named and read)
+- Ecclesiastes 10:8 — whoso breaketh an hedge, a serpent shall bite him (quoted in substance, no reference named)
+- Acts 17:28 — in him we live, and move, and have our being (named and read, including other translations)
+
+## Key quotes
+- "If we have power without authority, that power is useless."
+- "Authority means you are free to use the power that has been given to you."
+- "Our backup is not from this earth; our backup is from heaven."
+- "Where the word of a king is, there is power."
+- "We are not meant to keep quiet and watch things happen anyhow; we are supposed to be commanding things."
+- "He did not give us half of His authority; He gave us all."
+- "When you do not exercise that authority, He cannot do it on your behalf."
+- "Nothing shall by any means hurt you, and He says, walk in this authority."
+- "Who sends somebody on an errand matters."
+- "Everything, all that made God God, is in us, but it is always dormant until we activate it."
+- "Let us not allow what we have to just lie waste."
+- "Serpents represent negative situations, challenges, sicknesses and poverty."
+- "We are ruling from heaven down on this earth."
+- "Every other name is subject to the name of Jesus."
+- "When you mention the name of Jesus, His personality appears and things change."
+- "We have been trained to speak to circumstances; we were not trained to call on God to change things."
+- "With the name of Jesus, we can part every Red Sea."
+- "We are carriers of His presence; we are custodians of His presence."
+- "We do not just have the name; we are inside that name."
+- "Inside Jesus, we have a shield; nothing can hurt us."
+- "Stay inside Christ; do not come out of Him in your mind."
+- "We are functioning from the name of Jesus."

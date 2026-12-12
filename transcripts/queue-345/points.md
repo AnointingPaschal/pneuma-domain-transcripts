@@ -1,0 +1,115 @@
+# Notable Points — The Ordinances of Sacrifice
+Speaker: Apostle Borngreat Clement · Uploaded 19 January 2025 · Preaching 01:05:21 – 03:24:30
+
+## Points
+- **Grace is for utilising, not routine** — The beauty of God's grace upon men is in utilising it; this mandate is not a religious routine following an order of service, and the prophetic grace interrupting the service is fellowship, not disorder.
+- **The genuine prophetic office** — There are many calls on earth and many altars; a genuine office of the prophetic lets God interrupt, and what sustains a man over years is not gift or title but the ordinance of calling and fixing his eyes on Jesus.
+- **Coming glory and trapped glory** — The coming glory and the glory that has come are interfacing; a contractor illustration shows helpers can be present without giving, and the inner eye must discern opportunity and seasons, lest a helper be mistaken for a hater.
+- **Capacity by process** — Create time for God and soak in messages; do not assume growth. God released Israel little by little lest wild beasts destroy them, and a professorship, unlike an honorary degree, is reached by process; do not joke or play with God.
+- **Heart, mouth and atmosphere** — Out of the abundance of the heart the mouth speaks; the mouth is an outlet like a Bluetooth speaker responding to the phone of the heart. A slip of the tongue is an error of the heart, and thinking is an ordinance, for as a man thinks in his heart, so is he.
+- **Faith is an ordinance, not a miracle** — He teaches ordinances in January and June; faith is an ordinance and a principle, miracles are for unbelievers, and the just shall live by faith, not by miracle. Diabolic people also work the ordinance realm, through chains, ropes, beads and initiation.
+- **Honour and appreciation** — The ordinance of appreciation and honour opens doors; imperfect people demand perfection from others, in marriage and on social media, and a man must learn honour early, as ordinance 101.
+- **Exodus 18:20: ordinances and laws** — Formally opening the teaching, he announces the ordinances of sacrifice: ordinances are principles that governed the earth before Moses and still stand, salvation is the highest miracle, and the earth, once God's property, was willed to man.
+- **Noah's altar and the heart of God** — From Genesis 8, Noah offered without being told, God smelled a sweet savour and said in His heart He would not again curse the ground; believers should verify decisions from within rather than decide without consulting the heart.
+- **Scripture for inspiration, not argument** — The entrance of the word gives light for decision-making; Paul and Apollos never defended themselves against each other, and it takes dead men to carry glory.
+- **Jesus' baptism and temptation** — At the baptism the voice declared the beloved Son and Satan heard it; in the wilderness the tempter brought that word back, asking Jesus to prove it. Whatever God does around you, the devil comes to question it.
+- **Fasting deals with unbelief** — Fasting does not improve God or boost faith; it deals with unbelief, which is why Muslims, herbalists and spiritualists also fast, while the word, worship and prayer boost faith. Faith without works is an aborted process, belief never acted on.
+- **Suspended in the spirit realm** — Jesus was hungry only afterward, suspended during the forty days; Moses on the mountain and Elijah sustained forty days by one meal show the same realm, and no man should brag or compete in fasting, for Jesus was led by the Spirit.
+- **Awareness of opportunity** — God opened Hagar's eyes to the well where she was; the supernatural is awareness, and people sit on gold, money, ideas and direction without seeing them.
+- **Mentoring and original wiring** — Do not brag or compare in spiritual activity; honour is an ordinance, ordinances cannot be dismantled easily, and diabolic people practise them at junctions and they work for them.
+- **Israel's five offerings** — Burnt, sin, peace, grain and guilt offerings were taught ordinances; if sacrifice is not taught, a generation will not understand even giving offering in church.
+- **The soul, the will and corrupted voices** — The will is man's control centre; if the devil tampers with it, a man hears corrupted voices and degenerates. Voices are tested by fruit and by God's nature of peace, and past heartbreak can generate trauma-voices.
+- **Fasting as abstinence** — Withdraw from football finals, phone, social media, favourite programmes and even a spouse for a season; choir discipline under Pastor Ken and professional athletes show that withdrawing from whatever is a lord over you shapes destiny. Sacrifice is not primarily money given to church, and indiscipline is not spirituality.
+- **Honouring fathers** — Honouring a father for years, his picture in the office before they met and sowing into a ministry for twelve years, means the eventual meeting needs only seconds; God transfers things the father himself may not know about.
+- **Prophecy must be walked in** — The devil questions the prophecy over your head as he questioned Jesus; prophecies do not fulfil themselves, so sacrifice, pray and walk in their direction, as a man who wants a passport must apply for one.
+- **Sacrifice pulls back** — Noah's system ran from Adam in him; sacrifice sets up an ordinance so what leaves a man toward God is pulled back to him, and honour given to parents, bosses and ordained men communicates to their hearts whether or not they pronounce a blessing.
+- **Abraham's tenth returned** — Abram gave Melchizedek a tenth of the spoils and God returned it in another system, adding a letter to Abram and Sarai to make Abraham and Sarah and commissioning multiplication. Tithe was material in their civilisation and is assigned to money today.
+- **God of all flesh** — Rain falls on just and unjust, wheat and tares grow together until harvest, and a man must drop retaliation; ordinances bless a whole territory, not private favourites only.
+- **Mantle and kingdom service** — Elisha picked the mantle from the ground; some graces are contacted only by service and humility, and a professor or governor must bend from title and pride to pick up impartation.
+- **No curse problem** — God cursed the ground, not man, and reversed it in Genesis 8 by sacrifice without prayer, so fetching village sand is unnecessary. Christ in you is more real than midnight demon talk, and God magnifies His word above all.
+- **Moses at eighty** — He is still young and ministry is just starting; a man values mercy and grace when he needs them, as a student values a WAEC resit.
+- **Philippians 4 and Romans 8** — All things work together for good when the Spirit intercedes as believers pray in tongues; the Philippians sent once and again to Paul, desiring fruit to their account, and it is more blessed to give than to receive, even to a man who has everything, as in sowing into Davido.
+- **Do not envy prospering men of God** — A man of God who can say, I have all and abound, is not poor; envy and condemnation of men of God break an ordinance and keep people down. Do not give up on people, for David will yet sing for God.
+- **Redeemed from the curse** — Christ hath redeemed us from the curse of the law, being made a curse for us; Jesus' effort was to die and only Christ handles the effect, so annual family-deliverance trips are unnecessary. Deuteronomy's hanged man on a tree prophesied Jesus, and the tree answers the tree in the first garden.
+- **Pairs and the elder brother** — Cain and Abel, Jacob and Esau, Manasseh and Ephraim, Orpah and Ruth show a recurring pattern Satan tried to interrupt; Ruth confessed, Thy people shall be my people, and the risen Jesus called His disciples brethren, for He is the firstborn and elder brother who needs no deliverance.
+- **Glory light** — Arise, shine, for thy light is come; the source of the light is God's glory, and God is bringing many sons unto glory. We are the generation of glory, and we are there now.
+- **Qualification to criticise** — Ordinances of sacrifice qualify a man; Paul named Alexander who did him much harm, harm may be spoken of, and media and government also run by ordinances. Prophecy over a head, systems of advantage and the elasticity of grace mean a man must not give up.
+- **My God shall supply** — Paul said my God, not their God, because realms of dealing differ; do not bless people with a God you do not know. The sacrifice was an odour of a sweet smell, well pleasing to God, though Paul received it.
+- **The Bible is a book of ordinances** — Abraham came from stargazers and idol worship, Terah's line was refurbished and the baton fell to Abraham; the last shall be first, Pharez broke forth before Zerah, and Jacob crossed his hands over Ephraim and Manasseh saying, I know.
+- **Honey in the carcass** — Do not fixate on the carcass of fathers and miss the honey, as Samson fetched honey from the lion; every honey comes in the form of a lion, and what came to kill you, once killed, contains gain.
+- **Isaac the only son** — God called Isaac Abraham's only son in covenant reckoning, yet still gave Ishmael water; the realm of God is ruled and controlled by ordinances, and God permitted Jesus to die as an ordinance.
+- **Honour parents alive** — The living have nothing to do with the dead; familiar spirits trap people after burial, so honour and celebrate parents while alive, kill the cow for them now, and do not wait for the burial.
+- **Submission and the luminaries** — The moon and stars shine by alignment to the sun, and the sun burns itself in sacrifice to give life; parents and pastors burn likewise, and workforce sacrifice unseen by the pastor is seen by God as a sweet-smelling savour, so rejoice and let bitterness not stop the harvest.
+- **Ordinances in the land** — Masquerades, initiation and family ordinances in Igala land and elsewhere bind people who do not know the government of Scripture; a man must curtail inherited traits that exceed his mandate and know his God at the office, unashamed, whether at NNPC or anywhere.
+
+## Scripture references
+- Hebrews 12:2 — fixing eyes on Jesus (in substance)
+- Exodus 23:29-30 — enemies driven out little by little, capacity by process (in substance)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (in substance)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted in substance, Proverbs named)
+- 1 Corinthians 14:22 — signs for unbelievers, miracles not for believers to live by (in substance)
+- Habakkuk 2:4 — the just shall live by faith (quoted in substance)
+- Exodus 18:20 — teach them ordinances and laws (read aloud, named)
+- John 1:14 — God became man, salvation the highest miracle (in substance)
+- Psalm 115:16 — the earth given, willed, to man (in substance)
+- Genesis 8:20-22 — Noah's altar, sweet savour, curse reversed (named and read, returned to throughout)
+- Psalm 119:130 — the entrance of thy word giveth light (in substance)
+- 1 Corinthians 3:4 — I am of Paul, I am of Apollos (in substance)
+- Matthew 3:16-17 — baptism, dove and beloved Son (named)
+- Matthew 4:1-3 — led by the Spirit, fasted, tempter came (named)
+- James 2:26 — faith without works is dead (in substance)
+- Exodus 34:28 — Moses forty days on the mountain (in substance)
+- Genesis 21:19 — God opened Hagar's eyes to the well (in substance)
+- 1 Kings 19:4-8 — Elijah under the juniper, forty days on one meal (in substance)
+- Leviticus 1:2-3 — Israel's five offerings listed (in substance)
+- 1 Corinthians 7:5 — abstinence from a spouse for a season (in substance)
+- Genesis 14:18-20 — Abram's tenth to Melchizedek (in substance)
+- Genesis 17:5 — Abram to Abraham, Sarai to Sarah (in substance)
+- Jeremiah 32:27 — God of all flesh (in substance)
+- Matthew 5:45 — rain on just and unjust (in substance)
+- Matthew 13:24-30 — wheat and tares until harvest (in substance)
+- 2 Kings 2:13-14 — Elisha picked up the mantle (in substance)
+- Genesis 3:17 — ground cursed for man's sake (in substance)
+- Colossians 1:27 — Christ in you (in substance)
+- Psalm 138:2 — God magnifies His word (in substance)
+- Psalm 105:15 — touch not mine anointed (in substance)
+- Exodus 7:7 — Moses eighty when called (in substance)
+- Romans 8:26-28 — Spirit interceding, all things work together (quoted in part)
+- Acts 20:35 — more blessed to give than to receive (in substance)
+- Philippians 4:16-19 — sent once and again, fruit to your account, sweet savour, my God shall supply (read and expounded)
+- Galatians 3:13 — Christ hath redeemed us from the curse of the law (quoted)
+- Deuteronomy 21:22-23 — hanged on a tree (read, reference corrected in notes)
+- Genesis 2:9 — tree of life and tree of knowledge (in substance)
+- Ruth 1:16 — thy people shall be my people (in substance)
+- John 20:17 — go tell my brethren (in substance)
+- Romans 8:29 — firstborn among many brethren (in substance)
+- Isaiah 60:1 — arise, shine, thy light is come (in substance)
+- Hebrews 2:10 — bringing many sons unto glory (in substance)
+- 2 Timothy 4:14 — Alexander did me much harm (in substance)
+- Genesis 11:31 — Terah, Abraham and Haran (in substance)
+- Matthew 19:30 — last first and first last (in substance)
+- Genesis 38:27-29 — Zerah's thread and Pharez breaking forth (in substance)
+- Genesis 48:13-19 — Jacob crossed his hands, I know (in substance)
+- Judges 14:5-9 — honey in the lion's carcass (in substance)
+- Genesis 22:1-2 — take thy only son Isaac (named)
+- Ecclesiastes 9:5 — the living and the dead (in substance)
+- Genesis 1:16-17 — sun, moon and stars, luminaries (in substance)
+
+## Key quotes
+- "The beauty of God's grace upon men is in utilising it."
+- "An ordinance is a principle, and after being born again a man must operate with God by principle, not by daily miracle."
+- "The just shall live by faith, not by miracle."
+- "Fasting does not improve God and it does not boost your faith; fasting deals with unbelief."
+- "Belief that is never acted on is still only belief."
+- "The supernatural is not far away; it is awareness and consciousness."
+- "Prophecies do not fulfil themselves; you must sacrifice, pray and walk in their direction."
+- "Sacrifice sets up an ordinance, so what leaves a man toward God is pulled back to him."
+- "Man has no curse problem, because God cursed the ground and not man, and He reversed it by the ordinance of sacrifice."
+- "Christ hath redeemed us from the curse of the law, being made a curse for us."
+- "Jesus is now our elder brother, and the elder brother needs no deliverance."
+- "Do not bless people with a God you do not know."
+- "Do not fixate on the carcass of fathers and miss the honey."
+- "Every honey comes in the form of a lion."
+- "The realm of God is ruled and controlled by ordinances."
+- "Honour and celebrate your parents while they are alive, not at their burial."
+- "Let them know you for your God."

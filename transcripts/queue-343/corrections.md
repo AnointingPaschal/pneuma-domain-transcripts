@@ -1,0 +1,44 @@
+# Corrections / uncertain decodes — Queue 343
+Caption quality: moderate for speech, poor for singing; "author/auor/alor" = altar throughout, "recing" = rekindling, "MTM" = MTN. Significant decodes below are rendered by sense and flagged, never silently guessed. [unclear] count in teaching text: 42.
+
+- 00:28 "Psalm 992 verse 1" = Psalm 92:1 (skipped opening prayer; quoted wording confirms).
+- 02:23 "point of your knees" = point of your need; 03:46 "no domain worldwide" = Pneuma Domain worldwide; 05:06 choir name "Pneuma Domain Voice" uncertain (all skipped).
+- 42:08–42:59 worship exhortation skipped as worship-leading; its Alpha and Omega / "power belongs to You" allusion is therefore not in scriptures.md.
+- 46:05 "the eights" rendered "the atheist prays" by sense (traditionalist/atheist pairing); uncertain.
+- 47:23–47:30 nation examples: one [unclear] kept, Igbo and Efik rendered plausibly; uncertain.
+- 48:?? "chat room of heaven" kept as spoken, his illustration.
+- 49:30–50:57 prophecy skipped entirely, including "1936 May 14" as captioned.
+- 51:40 "prepare a salmon" = prepare a sermon; 52:49 "Mar sare" = shrines; 53:05 "anest person" = ancestral person.
+- 57:03–57:22 captions say "Elijah" for the bones in the sepulchre; true reference is Elisha (2 Kings 13:21), rendered Elisha and flagged here.
+- 57:36 place name [unclear]; 58:05 "in the monk" rendered "in the mortuary" by sense, uncertain; 58:51 "tune FM" kept.
+- 59:54 "spirit and woman" rendered "spirit and man" by sense; 1:00:28 "alar to alar" = "altar to altar".
+- 1:04:21 "Angels Pi it" = angels pick it; 1:04:43 "they are l d" = they are idle.
+- 1:06:46 armed-robber illustration details uncertain, sense kept; 1:06:55 "home was not B good" = not burgled.
+- 1:08:29 archbishops, bishops, commissioners rendered by sense; 1:09:25 "in 20" rendered twenty [minutes] (he had 25 minutes), uncertain; 1:09:53 [unclear] root of hair.
+- 1:11:43 "AL dang" = Aliko Dangote with family malam servicing the altar; "oil" kept as spoken; 1:12:19 [unclear]; 1:12:24 "hold be" rendered hold [his prayer beads], uncertain; garlic illustration kept.
+- 1:13:31 place [unclear]; 1:14:08 "margin" rendered merging, uncertain; 1:14:11 "mile shine" = mobile shrine.
+- 1:16:31 crusade years and extinguished shrines partly [unclear]; 1:17:55 earrings business [unclear]; 1:18:29 [unclear].
+- 01:20:13 pidgin flourish rendered "talking anyhow"; 01:21:35 "a tread" rendered "a thread", uncertain; 01:23:39 "REM" rendered rhema, plausible.
+- 01:24:22 "even a home cell they can't lead" uncertain; 01:25:57 "land is so exuberant" rendered expensive by sense.
+- 01:26:06 trekking with Android phone as torch rendered by sense, uncertain.
+- 01:27:00–01:27:42 auntie/uncle and lineage father names NOT guessed; [unclear] placeholders kept.
+- 01:28:43 "rod in the hand of Gaz" rendered Gehazi (2 Kings 4 staff), plausible, uncertain; not entered in scriptures.md.
+- 01:28:52 feeding of the five thousand with a three-days detail that belongs to the feeding of the four thousand (Matthew 15:32/Mark 8:2); kept as spoken, discrepancy noted.
+- 01:33:46 "MTM scam" = MTN SIM; 01:35:45 "babala" = babalawo, confident in sense.
+- 01:37:44 "Pastor Dr Paul and Bey" rendered Pastor Dr Paul Enenche; Methodist-mother detail supports it, caption garbled — flagged.
+- 01:40:01 "FKA to FKA" rendered face to face by sense; 01:41:41 "Anambra" and 01:41:44 "palm wine" uncertain.
+- 01:43:25–01:44:56 test-centre and town names [unclear], not guessed; prophetess home-visit details partly uncertain.
+- 01:46:14 "don't [unclear]; you will succeed" kept with [unclear]; 01:47:41 Glo/MTN analogy confident in sense.
+- 01:50:28 Asake/Timaya/Wizkid names decoded, pun sense-based; 01:53:07 and 01:53:55 [unclear], not guessed.
+- 01:54:27 "he didn't tempt Abraham, he tested Abraham" rendered by sense, uncertain; 01:55:07 "god-realm" uncertain.
+- 01:56:43 "my wife Pastor Emma" rendered Pastor Rhema (his wife); caption says Emma — flagged.
+- 01:59:21 "water at the Temple" rendered temple of the Holy Ghost; 01:59:49 "79 [unclear] Street" not guessed.
+- 02:00:03 "confession will Jack you" rendered lift you by sense; 02:00:16–27 place names partly omitted/[unclear]; Abak/Port Harcourt uncertain.
+- 02:01:59 "what Hab is do" rendered herbalists, uncertain; 02:02:32 restaurant soup ("put again" = add more) decoded, one [unclear] at 02:03:42.
+- 02:05:35 "What God gave you, your job may not know about it" uncertain.
+- 02:08:38 "habes" rendered heathen (fits Psalm 2:1 echo); town and family names unintelligible, rendered generically.
+- 02:09:57 Lagos place/procedure [unclear]; 02:11:19 azoospermia/zero motility decoded, lab-report tearing rendered by sense with one [unclear].
+- 02:14:58 and 02:15:19 lineage/impartation names [unclear], not guessed; 02:16:02 "sow a seed" by sense.
+- 02:21:19 "occultic men" uncertain in first phrase; 02:21:30–02:23:17 uncles anecdote partly garbled with several [unclear]; analog/digital contrast kept.
+- 02:23:44 2 Corinthians 5:17 conflated with 3:17 liberty, kept as spoken and noted.
+- 02:26:25 "Angelos" = Angelus; 02:27:52 his account of Islamic prayer timing kept as spoken, call wording [unclear], claim not verified.

@@ -1,0 +1,86 @@
+# Notable Points — Ordinances of Sacrifice: Light, Life and Immortality
+Speaker: Apostle Borngreat Clement · Uploaded 26 January 2025 · Preaching 01:34:56 – 03:08:07
+
+## Points
+- **Sacrifice is not fundraising** — Continuing the ordinances of sacrifice series from Hebrews 2:14-15, he teaches that when the church talks about sacrifice nobody is under pressure to ask for money; people shut down at the word because they assume money will be asked, and if talking about money irritates you, money has become too important.
+- **Money is a friend, God is higher** — Publicly renouncing money and prosperity while privately kneeling and crying to heaven for provision is hypocrisy; 3 John 1:2 wishes prosperity and health even as the soul prospers, physical prosperity enriches the soul and gives peace of mind, and money is needed for evangelism and for missionaries to travel to the interior.
+- **Sacrifice is beyond money** — In African minds sacrifice wrongly evokes Nollywood and human sacrifice, but many sacrifices are beyond money: workers who left home by 5:00 a.m., people serving politicians or in church for years, and students who read sacrificially are all paying a price, and there are ordinances governing the earth so that when the price is paid you can go and sleep.
+- **Sacrifice invites God Himself** — Noah built an altar unprompted in Genesis 8, God smelled the sweet savour and came down uninvited; sacrifices are an invitation God gives Himself and cannot deny, and He responds faster than you can tell, reversing the curse on the ground from Genesis 3.
+- **God never cursed man** — God cursed the ground for Adam's sake, never man directly; men curse themselves by practising anti-covenant and breaking hedges, a causeless curse cannot stand, and Balak hiring Balaam shows an altar can provoke an authority to speak while greed exposes a man.
+- **Sources answer to sacrifice** — Youth who escaped Indian hemp and trouble by being busy with church and school, and children pushed by parents' sacrifice of business, money and discipline, reap what the price purchased; there is no gambling about it.
+- **His mother's sacrifice programmed him** — The 4:00 a.m. Gym-Tonguing was birthed by his biological mother, a workaholic who woke him by 3:00 a.m. with a Jerry can of water for grinding moin-moin corn across villages; do not fight a man in his glory when you do not know his story.
+- **Encounters and the body** — After a night of angelic encounters he teaches that the believer is the light of the world, angels who did not keep their estate became disembodied demons seeking a body because the body is man's licence to the earth, dust returns to dust, a cloud received Jesus, and Satan contended for Moses' body to pirate the system so Jesus' resurrection would not take place.
+- **Seeing God and open eyes** — Moses in Exodus 33 was put in the rock because direct sight would have killed him in that frequency, Moses and Elijah appeared with Jesus at the Transfiguration, Elisha's servant saw when his eyes were opened, and Saul's companions saw light without hearing the conversation; a father can open realms to people.
+- **Meditation joins soul and spirit** — The book of the law shall not depart out of your mouth; Christians murmur and complain instead of meditating while occultic men meditate and get results, and those who used curious arts burnt books they had sacrificed to buy and study.
+- **The true Light lighteth every man** — John 1:9 means every man, not only believers: herbalists have a little light to navigate and manipulate the elemental system and get results, but those results cannot work against the believer who uses the higher light of revelation through study, prayer and meditation; arise, shine, for thy light is come.
+- **Translated into light** — The believer is translated from the kingdom of darkness into the kingdom of God's dear Son, the place of light and ordinances, and his body is the temple of the Holy Ghost, a higher shrine no shrine demand can touch.
+- **Life in Himself given to the Son** — As the Father has life in Himself, so He has given the Son to have life in Himself; Jesus came to give that life, the greater One lives inside the believer, and wherever he is involved life has already entered.
+- **Passed from death unto life** — John 5:24 says the believer is passed, not shall pass, from death unto life, a handover from a death system to a life system already effected at the new birth; eternal life is had now, believers are born of the Lion of the tribe of Judah, and no shrine can accept a lion people's names.
+- **Freely received is not costless** — His sermons came by the sacrifice of preparation, David paid for land dashed to him rather than give God what cost him nothing, and something must come out of you to be used for you; study, sleepless nights and denied pleasures are the price of entering Christ's finished reality.
+- **Children, dedication and gratitude** — He does no morning devotion at home but is in church prayer by five, children are secured by God rather than by anxious parents, baby dedication is by faith and its prophecies should be written down, and the quadruplets and triplets in the church answer to parents and professors who sustained the oil with monthly sacrifice in his early ministry.
+- **Hebrews 2 expounded** — Jesus sacrificially took flesh and blood so that through death He destroyed him that had the power of death, the devil, who has now been stripped of it; Satan stripped Adam in Eden and Jesus stripped Satan and clothed believers with authority, power and the anointing.
+- **Fear of death is bondage** — Fear hath torment and kills faster than death itself; fear, nature and ignorance are the three reasons people sin, and the delivered believer must not live subject to that bondage.
+- **Store the word by sacrifice** — The Holy Ghost reminds you of what you transacted with Him and stored, speaking in tongues while studying; God's Son is Truth against Satan's counterfeit son Lie and lying spirit, a corn of wheat must die to carry glory, and nobody took Jesus' life because death was the ordinance He willingly entered.
+- **Principles govern the world** — Ordinances work for believers and unbelievers alike like gravity, which is why ritualists and herbalists get results; the application of the principle of God releases the blessing of God to believers.
+- **Do good to those who cannot repay** — Grading the community road, solar lights and community water for people who never attend, and giving widows rice, is integrity and charity without camera pride, while the broken alabaster box is still talked about because talking about sacrifice is an ordinance.
+- **Honour seeds and dimensions** — He wired honour seeds to fathers in the faith and asked God for their hunger and consecration, not material things, and was shown dimensions till 5:30 a.m.; 40 Days Gym-Tonguing, mountain prayer and a prayer band are sacrifices of consecration.
+- **He sent His word** — At his present level he need not travel; he speaks and the word is sent, as when rain fell at home within the hour after he declared he had come to pull the rain, and even stubborn relatives began praying for them.
+
+## Scripture references
+- Hebrews 2:14-15 — children partakers of flesh and blood, through death destroying him that had the power of death and delivering those in bondage through fear of death (named and quoted)
+- 3 John 1:2 — prosper and be in health even as thy soul prospereth (quoted)
+- Genesis 8:20-21 — Noah's altar and the sweet savour God smelled (named and quoted in substance)
+- Genesis 3:17 — God cursed the ground for Adam's sake (quoted in substance)
+- Numbers 22:28-30 — Balak, Balaam and the donkey's mouth opened (narrated in substance)
+- Proverbs 26:2 — a causeless curse cannot stand (quoted in substance, unnamed)
+- Matthew 5:14 — you are the light of the world (quoted in substance, unnamed)
+- Jude 1:6 — angels who did not keep their estate (named)
+- Genesis 3:19 — dust returns to dust (quoted in substance, unnamed)
+- Acts 1:9 — a cloud received the ascending Jesus (quoted in substance, unnamed)
+- Matthew 27:52-53 — saints resurrected and seen in Jerusalem (narrated in substance, unnamed)
+- Jude 1:9 — Satan contending for the body of Moses (quoted in substance, unnamed)
+- Exodus 33:18-23 — Moses asking to see God and put in the rock (named)
+- Matthew 17:1-8 — Moses and Elijah appearing with Jesus (narrated in substance, unnamed)
+- 2 Kings 6:17 — the servant's eyes opened to see (quoted in substance, unnamed; he said Elijah, the passage is Elisha)
+- Acts 9:3-7 — Saul knocked down, companions seeing light only (narrated in substance, unnamed)
+- Joshua 1:8 — this book of the law shall not depart out of thy mouth (quoted in part, unnamed)
+- Acts 19:19 — curious-arts books gathered, burnt and counted (quoted in substance, unnamed)
+- 1 Corinthians 6:19 — the body is the temple of the Holy Ghost (quoted in substance, unnamed)
+- 1 Timothy 6:16 — the immortality that dwelleth in the light (quoted in substance, unnamed)
+- John 1:9 — the true Light which lighteth every man (named and quoted)
+- Isaiah 60:1 — arise, shine, for thy light is come (quoted in part)
+- Colossians 1:13 — translated from darkness into the kingdom of His dear Son (quoted in substance, unnamed)
+- John 5:26 — as the Father has life in Himself, so He gave the Son (named and quoted)
+- John 10:10 — Jesus came to give life (quoted in substance)
+- 1 John 4:4 — the greater One lives inside the believer (quoted in substance, unnamed)
+- John 5:24 — is passed from death unto life (named, read and expounded)
+- Revelation 5:5 — the Lion of the tribe of Judah (quoted in substance, unnamed)
+- 1 John 5:13 — that ye may know that ye have eternal life (quoted in substance)
+- Matthew 10:8 — freely ye have received, freely give (quoted in substance, unnamed)
+- 2 Samuel 24:24 — David refusing to give God what cost him nothing (quoted in substance, unnamed)
+- 1 John 4:18 — fear hath torment (quoted in substance, unnamed)
+- Psalm 118:27 — named only, never quoted or expounded in the teaching
+- John 14:26 — the Holy Ghost will teach and remind (quoted in substance)
+- John 14:6 — I am the way, the truth (quoted in part, unnamed)
+- John 8:44 — the devil as father of lies (quoted in substance, unnamed)
+- John 12:24 — corn of wheat falling into the ground and dying (quoted in substance, unnamed)
+- John 10:18 — no man taketh His life, He lays it down willingly (quoted in substance, unnamed)
+- Luke 14:12-14 — do good to those who cannot repay (quoted in substance, unnamed)
+- Matthew 26:6-13 — the alabaster box of ointment broken (narrated in substance, unnamed)
+- Psalm 107:20 — He sent His word (quoted in part, unnamed)
+
+## Key quotes
+- "When the church talks about sacrifice, we are not talking about fundraising."
+- "Money is good, but my God is higher than you."
+- "Sacrifice is a language that heaven cannot deny."
+- "Sacrifice is an automatic invitation to God to come down and intervene."
+- "God never cursed a man, but a man can curse himself."
+- "Sources answer to sacrifice naturally."
+- "You do not fight a man in his glory when you do not know his story."
+- "The body is man's licence to the earth."
+- "The true Light lighteth every man that cometh into the world."
+- "As the Father has life in Himself, so has He given the Son to have life in Himself."
+- "He is passed from death unto life, not shall pass."
+- "I cannot give to my God that which costs me nothing."
+- "Fear of death kills faster than death itself."
+- "The application of the principle of God releases the blessing of God to believers."
