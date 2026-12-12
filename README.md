@@ -11,7 +11,8 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
 - **860 to transcribe** — videos over 1 hour
 - **500 skipped** — videos under 1 hour, including 40 Days Gymtonguing prayer
   videos under 1 hour
-- Batches of **10 in the morning, 10 in the afternoon, 10 in the evening**
+- Batches of **10, non-stop** — batch after batch until all 860 are done
+  (pace changed by the user 2026-12-12; no more morning/afternoon/evening)
 
 ## Rules
 
@@ -23,6 +24,20 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   teaching video over 1 hour.
 - When watching, skip opening prayers, praises and worship and go straight to
   when the preacher starts preaching/teaching. Stop when the teaching ends.
+  Detect the teaching start accurately: he may talk from the beginning
+  (greetings, announcements, testimonies, general talk) before he actually
+  starts teaching — that pre-teaching talk is NOT transcribed. Transcribe
+  only the man of God's teaching.
+- No background/audience sounds in the transcription: no "yes sir", "amen",
+  applause or congregation responses. Only the preacher's own words.
+- When he is prophesying to any individual, do NOT transcribe the prophecy.
+  Skip those segments entirely and resume when the teaching resumes.
+- Every sentence and word written must be complete and have meaning — no
+  fragments, no half-sentences, no cryptic lines that need context.
+- Key quotes: only complete, standalone, meaningful teaching statements.
+  No fragments, no cryptic/context-dependent lines, no meta talk
+  ("I want to show you…", "number one…"), no prophecies/declarations over
+  individuals. If a quote does not make sense on its own, leave it out.
 - Transcribe the full message, then bring out the notable points from it.
 - Each message page shows, in order: the embedded YouTube video first, then
   Notable Points, then the Full Transcription.
