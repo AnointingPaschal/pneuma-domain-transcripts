@@ -236,7 +236,14 @@ def main():
     og_image = messages[-1]["thumbnail"] if messages else None
     write(os.path.join(DIST, "index.html"), T.shell(
         "", T.index_page(messages, data_inline, quotes, cats),
-        assets_v=v, scripts=tag("index.js"), current="home", og_image=og_image))
+        assets_v=v, scripts=tag("index.js"), current="home", og_image=og_image,
+        description=("Every message of Apostle Borngreat Clement on Pneuma DomainTV, in full — "
+                     "Sunday services, Healing and Prophetic meetings, HIRAN and Gym-Tonguing "
+                     "teachings, with notable points and the scriptures he used."),
+        json_ld={"@context": "https://schema.org", "@graph": [
+            {"@type": "WebSite", "name": "Pneuma DomainTV Messages", "url": T.SITE_URL + "/",
+             "inLanguage": "en-NG", "publisher": T.ORG_LD, "about": T.PERSON_LD},
+            T.ORG_LD]}))
 
     write(os.path.join(DIST, "about.html"), T.shell(
         "How this archive works", T.about_page(len(messages)),
@@ -289,25 +296,43 @@ def main():
             groups.append((book, [entry]))
     write(os.path.join(DIST, "scriptures.html"), T.scriptures_page(groups, assets_v=v))
     write(os.path.join(DIST, "404.html"), T.shell(
-        "Page not found", T.not_found_page(), assets_v=v))
+        "Page not found", T.not_found_page(), assets_v=v, path="/404.html", noindex=True))
 
     # ---- detail pages ----
     for i, e in enumerate(messages):
         prev_e = messages[i + 1] if i + 1 < len(messages) else None
         next_e = messages[i - 1] if i > 0 else None
         body = T.detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short)
+        dur = e["duration_sec"]
+        iso_dur = f"PT{dur // 3600}H{(dur % 3600) // 60}M{dur % 60}S"
+        page_url = T.SITE_URL + "/" + e["_file"]
+        ld = {"@context": "https://schema.org", "@graph": [
+            {"@type": "VideoObject", "name": e["display_title"],
+             "description": (e["excerpt"] or e["display_title"])[:300],
+             "thumbnailUrl": [e["thumbnail"]], "uploadDate": e["upload_date"],
+             "duration": iso_dur, "embedUrl": f"https://www.youtube.com/embed/{e['video_id']}",
+             "contentUrl": e["youtube_url"], "url": page_url, "inLanguage": "en-NG",
+             "author": {"@type": "Person", "name": e["speaker"]},
+             "publisher": T.ORG_LD},
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Messages", "item": T.SITE_URL + "/"},
+                {"@type": "ListItem", "position": 2, "name": e["display_title"], "item": page_url}]}]}
         write(os.path.join(DIST, e["_file"]), T.shell(
             e["display_title"], body, assets_v=v, scripts=tag("reader.js"),
-            description=e["excerpt"], path="/" + e["_file"], og_image=e["thumbnail"]))
+            description=e["excerpt"], path="/" + e["_file"], og_image=e["thumbnail"], json_ld=ld))
 
     # ---- robots + sitemap ----
     write(os.path.join(DIST, "_headers"),
           "/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/search.json\n  Cache-Control: public, max-age=300\n")
     write(os.path.join(DIST, "robots.txt"), f"User-agent: *\nAllow: /\nSitemap: {T.SITE_URL}/sitemap.xml\n")
-    urls = ["/", "/series.html", "/scriptures.html", "/preacher.html", "/about.html"] + ["/" + e["_file"] for e in messages]
+    from datetime import date as _date
+    today = _date.today().isoformat()
+    entries = [(u, today) for u in ["/", "/series.html", "/scriptures.html", "/preacher.html"]]
+    entries += [("/" + e["_file"], e["upload_date"]) for e in messages]
     write(os.path.join(DIST, "sitemap.xml"),
           '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-          + "".join(f"  <url><loc>{html.escape(T.SITE_URL + u)}</loc></url>\n" for u in urls) + "</urlset>\n")
+          + "".join(f"  <url><loc>{html.escape(T.SITE_URL + u)}</loc><lastmod>{lm}</lastmod></url>\n"
+                    for u, lm in entries) + "</urlset>\n")
 
     # ---- guard: the public site must never reveal how messages are prepared ----
     banned = re.compile(r"transcri|auto-?caption|faster-whisper|local whisper|whisper (?:tiny|base|small|model|renders?)", re.I)
