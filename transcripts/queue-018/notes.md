@@ -40,3 +40,7 @@ The 'en' (non-orig) VTT track was missing from the original /tmp/caps2 set (HTTP
 ## History note (supersedes the placeholder notes.md)
 
 The placeholder notes.md in this folder (written 2026-12-10 ~15:00 WAT) said this video could not be fetched — YouTube returned HTTP 403 / bot-check on the player API at that time. The block lifted later the same day: captions were re-downloaded 2026-12-10 ~14:34–14:36 WAT (the /tmp/caps2 copies were lost in a VM restart, so they were fetched again from YouTube and match the originals byte-for-byte). The earlier 403 was transient, not permanent.
+
+## Cleanup 2026-12-12 (retroactive, user 2026-12-12 rules)
+Removed audience/background interjections (e.g. [Music]/[Applause] markers, amen/hallelujah and standalone praise exclamations), standalone response prompts (e.g. "Everybody say…/Can I hear you louder", shake-hands and shout-it prompts, "ride on"), prophecy/personal-declaration segments (e.g. "says the Lord" declaration over listeners, prophesying miracles over the ministry, and the wealth/story-change declaration), a sung-song aside, and incomplete fragment lines. Teaching wording otherwise unchanged; [unclear] inside sentences kept.
+Words (wc -w): 9069 before → 8479 after.

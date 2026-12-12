@@ -38,3 +38,7 @@ The prophetic interlude at ~00:27:00–00:30:30 is partly unrecoverable (a name 
 ## Source recovery note (2026-12-10 ~14:36 WAT)
 
 The original /tmp/caps2 caption files supplied for this batch were wiped when /tmp was cleared mid-task (along with the first build of the raw transcripts). All three en-orig SRTs were re-downloaded from YouTube with the venv yt-dlp and verified byte-identical in size to the originals (Q013 61,465 bytes). The `en` track for Q013 also re-downloaded fine. The one spaced retry for the Q014/Q015 `en` tracks was attempted in the same re-download pass and still failed with HTTP 429 — see their notes.
+
+## Cleanup 2026-12-12 (retroactive, user 2026-12-12 rules)
+Removed audience/background interjections and praise exclamations (e.g. "Can I hear you say amen?" prompts with responses, standalone hallelujah/thanksgiving exclamations), response prompts ("say holy ones", "tell your neighbour", "have your seats"), a mid-message prophetic utterance to families/the congregation, the "number five" prophecy to an individual in the studio (including naming/seating that person), a closing prayer/praise segment with speaking-in-tongues markers, personal declarations over the congregation, and incomplete fragment lines. Teaching wording otherwise unchanged; [unclear] markers inside sentences kept.
+Words (wc -w): 4880 before → 4216 after.

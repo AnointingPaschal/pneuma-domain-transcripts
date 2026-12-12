@@ -34,3 +34,7 @@ A few phrases are garbled as captioned and are marked [unclear] or flagged in co
 ## Source recovery note (2026-12-10 ~14:36 WAT)
 
 The original /tmp/caps2 caption files supplied for this batch were wiped when /tmp was cleared mid-task (along with the first build of the raw transcripts). All three en-orig SRTs were re-downloaded from YouTube with the venv yt-dlp and verified byte-identical in size to the originals (Q014 99,443 bytes). The `en` track for Q014 was retried once, spaced, in the re-download pass and still failed with HTTP 429 Too Many Requests — the `en.vtt` therefore does not exist for this queue, as in the original delivery. No content was invented to fill it.
+
+## Cleanup 2026-12-12 (retroactive, user 2026-12-12 rules)
+Removed audience/background interjections woven into sentences (pervasive clause-ending "yes sir"/"sir" responses), praise exclamations and thanksgiving interjections (standalone hallelujah/glory/praise prompts), response prompts ("everybody say", "can I hear you say amen?", "tell/touch your neighbour", "say I am a light" type prompts), a singing segment, personal-declaration/prophecy segments over the congregation (e.g. the "receive result" declaration and "you will spring forth" type words), the closing praise-prompt segment, and incomplete fragment lines. Teaching wording otherwise unchanged; [unclear] markers inside sentences kept.
+Words (wc -w): 9324 before → 8502 after.

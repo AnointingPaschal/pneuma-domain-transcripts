@@ -36,3 +36,7 @@ YouTube auto-captions (en-orig). No punctuation; frequent mishearings of names/p
 
 ## Recovery note (2026-12-10 ~14:34 WAT)
 - The /tmp/caps2 working directory was wiped by a VM/tmpfs reset at ~14:33–14:34 WAT, destroying the first-downloaded SRTs, the raw-body extracts and the in-progress Q003 Whisper run. The Q011/Q012 caption files were re-downloaded the same afternoon into ~/workspace/pneuma-transcripts/work-b2/caps2/ (persistent) and verified byte-identical to the wiped copies (g7GX8dPGPkc.en-orig.srt 109,409 bytes; RH7xO_d1ffk.en-orig.srt 144,210 bytes). The already-written Q011 transcript chunks (in ~/workspace) survived; the raw bodies were regenerated from the re-downloaded SRTs and matched the pre-wipe word counts exactly (10,251 / 13,333 words before the final "bring" trim).
+
+## Cleanup 2026-12-12 (retroactive, user 2026-12-12 rules)
+- Removed: audience/response interjections and prompts (standalone and embedded "yes, sir", hallelujah/praise exclamations and worship prompt, "have your seat"/"sit down", sung interludes, "can we read together"-type prompts, "say ..." response prompts); prophecy/personal-declaration segments (the "generation that abides" prophetic word, battle/hand-over-to-angels declaration, falling-off/commanding-demons declaration, joy/strength/succeeding/marital/job/money declaration prompts, tongues/worship interlude); incomplete fragment lines (standalone [unclear], unfinished closing sentence). Teaching wording otherwise unchanged; [unclear] markers inside sentences kept.
+- Words (wc -w): 10,355 before → 9,316 after.
