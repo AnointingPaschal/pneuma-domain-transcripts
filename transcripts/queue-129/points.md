@@ -1,0 +1,121 @@
+# Notable Points — What to Do When the Brook Dries: Grace, Growth and Trust
+
+Speaker: Apostle Borngreat Clement · Uploaded 20 May 2024 · Preaching 15:19 – 02:30:52
+
+## Points
+
+- **Stir your spirit to receive** — God is not a magician; there are protocols of His presence, of participation in the blessing and of catching the anointing, and assumption is demonic.
+- **Anointing and order** — interrupting an anointed man in his meeting is not about his person but the realm he carries; church is where morals and discipline are learned, for God is a God of order.
+- **Grace is not growth** — mistaking grace for growth breeds pride; ninety-eight percent of ministers depend on grace more than growth, but engaging both gives a three-year ministry a three-hundred-year impact.
+- **Papa Hagin engaged both** — grace plus growth left Rhema Bible Institute, books and tapes still impacting, a beautiful marriage, and a man content to be called Brother Hagin.
+- **Growth checkmates pride** — what boosts pride is grace, what kills pride is growth; people who grow under a commission and then torment their fathers have grace without growth.
+- **Come to church with a demand** — praying on the way places an order; the mandate and oil of the commission hear it, and the preacher is diverted to the area your life is waiting for.
+- **Harvest is calculated, not an accident** — a month of harvest does not happen to you automatically; consecrations govern the things of the Spirit and you must be determined.
+- **Distraction comes as fantasy and routine** — when you seek consecration the devil sends excessive talk and unnecessary visitors; what you call opening or realms may be a distraction.
+- **He prayed out invitations** — told he had two to three years to train for where God is taking him, he withdrew from invitations while others display thirty-nine posters.
+- **Do not become irrelevant while alive** — musicians whose generation passes and who hate the rising Mercy could not manage the grace that came with growth.
+- **Trust is a dimension beyond anointing** — trust people, starting with your wife and your finances, or you will be useless with time; suspicion has replaced the discerning spirit.
+- **Motivation is not the gospel** — "never trust a woman" is a motivational statement; Jesus knew Judas would betray Him yet still sought to rescue him.
+- **Every day is the same to God** — worship was Saturday before Roman Catholicism moved it; Jesus told the Samaritan woman true worshippers worship in spirit and truth, and now is every day.
+- **Programming is a stronghold** — the civil servant waiting for the 25th alert and the dog still stretching at a removed chain show fear, poverty and wrong teaching engraved in the mind.
+- **A brook has no permanent source** — rain-fed and overflow-fed, it dries naturally in dry season; the brook is a picture of relationship, business and financial supply.
+- **God commanded the ravens, not the brook** — the bread and meat never finished; what was not commanded is what dried, because the brook was only an assistant, a means to an end.
+- **Your starting point is not your ending** — the civil service is not your life; sell bread today, own a shopping mall tomorrow; be a cobbler today, a CEO tomorrow.
+- **Commanded things** — a commanded blessing, place, helpers, institution, assignment and jurisdiction; Ephesians 4 gifts have various roles and not the same ranking, so do not talk against ministers who carry rank.
+- **Brook-drying is all over Scripture** — Abraham losing Sarah to Abimelech, separating from Lot, and casting out Hagar and Ishmael with bread and water that finished.
+- **Popularity is not the goal** — he was celebrated the day he was born, as baby Jesus received gifts before the crucifixion; do not be depressed by rejection.
+- **Your prayer cannot stop a brook drying** — God's almightiness did not stop Lucifer rebelling, yet heaven stayed intact and the second Adam was already on the queue.
+- **Sensitivity in a prophetic meeting** — every meeting has its uniqueness; angels of healing and prophetic angels are present, and attention must be fixed to catch the miracle.
+- **Fatherhood needs revelation** — five to six years of prayer to locate a father, a word in Kaduna to build in ninety days fulfilled in eighty-six; confusing fatherhood with daddyship blocks replication.
+- **A unique commandment of mandate** — besides Matthew 28, a command on 4 June 2004 in Kaduna that things he touches do not die off; kingdom prosperity did not begin with Yahoo.
+- **Principle makes a principality** — eating and practising God's principles makes you a principality over a territory; the devil first makes you break God's law and destroy your own consecration.
+- **Pneuma means breath** — vehicles across Enugu carry the name; the industry manufactures eternal life and he is a distributor for the company.
+- **Parents are a natural brook** — at twenty-five, done with NYSC and still fed at home, that brook is dried and a new channel opens.
+- **Do not run back to Egypt** — systems dry because God wants to shift you; Israel longing for garlic and cucumber shows Egypt seeming more comfortable than the journey.
+- **The word is still saying** — Elijah did not complain, and "the word of the Lord came unto him, saying" is continuous present tense; you will hear another word.
+- **Some dry their own brook** — taking an oath or leadership for recognition, or rushing into marriage to escape mockery and then abusing it, is anti-covenant self-drying.
+- **From unknown source to known source** — first ravens, then a commanded widow at Zarephath in Zidon; God is a God of detail and of again and again.
+- **Table it to the One who commanded you** — do not waste energy on bitterness at the manager who sacked you; ask the Lord who gave the initial instruction and relax for "Arise."
+- **The Lagos engineer** — kicked out of an airline job on almost half a million, years on a small university job, he stayed committed to the word and returned on a higher scale.
+- **Rejoice over another's prophecy** — rejoicing when a word comes over someone else lets God transmit it to you; scoring the grammar blocks receiving.
+- **Prophesying healing** — God said, "As you mention it, the sickness will leave"; the Scripture Union brother booked for a liver operation, unbelief in Nazareth caging Jesus, and seeing versus checking it out.
+- **Love the people's language** — only Igbo songs will not penetrate a territory; three French songs learned in three days for Cameroon, and Hausa songs as warfare, not worship.
+- **Wisdom sustains anointing** — you create with power but sustain with wisdom; seventeen years in Redeem brought no car or cash, but imparted wisdom.
+- **Number one: stand still** — Moses at the Red Sea, mountains left and right and Egyptians behind; Psalm 46, "Be still, and know that I am God"; troubled water cannot produce an image.
+- **Number two: reflect on God's goodness** — flash back over primary school, campus, exams and graduation; a father who died before the wedding is replaced by the Father in heaven.
+- **God is a good Father** — religion painted wrath, but He has a New Testament face of love and mercy; the blood that saved two thousand years ago still saves today.
+- **Talk solution, not problem** — big men in faith were trained early not to talk the language of what is happening; Elijah's fire came from God, not from self-promotion.
+- **Sent to Nsukka** — a house in Kano and plans for Abuja set aside at God's word; the evidence of sending is clear every second.
+- **Supply grows with responsibility** — alone at Cherith the supply was for Elijah only; at Zarephath the widow, her son and the prophet all had to live, so another command came.
+- **A national contest** — Baal credited with rain and fertility, Ahab colonised through marriage to Ethbaal's daughter Jezebel; locking heaven proved the living God in Israel.
+- **Number three: do not be offended** — threatening God with backsliding over a husband or a blessing is tormenting God; the blame game is Satanism, a symptom of witchcraft, and rebellion is as witchcraft.
+- **Owls and cats are not witches** — the owl called a witch in Africa is an expensive pet abroad; nocturnal animals move at night, and his wife the animal advocate defends even a pregnant rat.
+- **Rank matters** — his wife's vision of God's general, the envelope and kneeling, and learning he was a prophet; a retired general is a general forever.
+- **A conscience void of offence** — Acts 24:16; do not pick offence at God or men when the brook dries, and you accelerate the next move.
+- **Number four: wait for divine instruction** — the brook dried in verse 7, Elijah was calm, and verse 9 gave Zarephath; do not take a step without instruction or rush into things.
+- **Confirmation and the NYSC story** — Methodist parsonage, a feared praying mother, a green snake worshipped at the corps lodge, Harrison from Delta, and development prophesied over a forest that became a city.
+- **What is on a man influences a territory** — rebels are prayed into starting ministry so they learn pastoring men is harder than running poultry.
+- **Your name is onoma** — personality merged with Christ, one spirit with the Lord; A. A. Allen's name alone made demons check out, and rain obeyed a spoken limit by consciousness, not special anointing.
+- **Number five: rejoice ever** — turn every moment into a praise service; Papa Hagin praised God over two hundred times on one drive, while complainers must discipline their talk and learn stillness.
+- **The five things recapped** — stand still, reflect on God's goodness, do not be offended, wait for divine instruction, rejoice ever.
+- **Valley and utterance** — Ezekiel 37's valley of bones; what is generated on the mountain is displayed in the valley, and the utterance of the mighty gives convincing power to politicians, contractors, lawyers, pastors and soul winners.
+- **Quick-charge songs** — some songs are warmers for emergency, distinct from fasting's long charge; dry bones, dry brooks and dry jobs hear the word of the Lord and live.
+- **Make the valley full of ditches** — 2 Kings 3:16–17 read as opening bank and domiciliary accounts and registering companies before the water comes; no wind, no rain, yet the valley fills for you, your cattle and your beasts.
+- **Communion was supper, not religion** — the lamb eaten in a hurry in Exodus, the remaining bread broken after supper, double bread and double harvest, and the cup of the New Testament for remission of sins.
+
+## Scripture references
+
+- 1 Kings 17:4 — thou shalt drink of the brook; I have commanded the ravens to feed thee there (main text, read)
+- 1 Kings 17:7–9 — the brook dried up; the word of the Lord came saying, arise, get thee to Zarephath; I have commanded a widow woman there to sustain thee (main text, read)
+- John 3:16 — named as what new converts know
+- John 4 — the Samaritan woman, worship in spirit and in truth, the time cometh and now is (retold)
+- Ephesians 4:11 in substance — when He ascended He gave gifts: apostles, prophets, evangelists, pastors and teachers (named and quoted)
+- Genesis 21 — Abraham casts out Hagar and Ishmael with bread and a bottle of water (named and retold)
+- Genesis 20 in substance — Abraham and Sarah taken by Abimelech (retold, not cited by reference)
+- Genesis 13 in substance — Abraham and Lot separate (retold, not cited by reference)
+- Matthew 28 — the Great Commission for every believer (named)
+- Matthew 7:9–11 in substance — a father will not give a stone or serpent for bread; how much more shall your Father give the Holy Spirit (quoted in substance)
+- Hebrews 13:8 in substance — Jesus Christ the same yesterday, today and forever (quoted)
+- Psalm 52:1 — why boastest thou thyself in mischief, O mighty man; the goodness of God endureth continually (named and read)
+- 2 Chronicles 6:9 as cited by him — named alongside Psalm 52:1 (citation as spoken)
+- Exodus 14 in substance — stand still and see the salvation of the Lord at the Red Sea (retold)
+- Isaiah 46:10 as first cited, then corrected by him to Psalm 46 — be still, and know that I am God (named, corrected, quoted)
+- 1 Samuel 15:23 in substance — rebellion is as the sin of witchcraft (quoted)
+- Acts 24:16 — herein do I exercise myself to have always a conscience void of offence toward God and toward men (named and read)
+- 1 Corinthians 6:17 in substance — he that is joined unto the Lord is one spirit (quoted)
+- Ezekiel 37:1, 4–5 — the hand of the Lord, the valley full of bones; prophesy unto these bones; I will cause breath to enter into you and ye shall live (named and read)
+- 2 Kings 3:16–17 — make this valley full of ditches; ye shall not see wind nor rain, yet the valley shall be filled with water (named and read)
+- Exodus 12 in substance — the Passover lamb eaten in haste as a picture of communion (retold)
+- Matthew 26:26–28 in substance — this is My body; this is My blood of the New Testament, shed for the remission of sins (retold and quoted)
+
+## Key quotes
+
+- "God is not a magician; there are protocols of His presence."
+- "If you mistake grace for growth, pride will come later."
+- "What boosts pride is grace; what kills pride is growth."
+- "Harvest is not an accident; harvest is calculated."
+- "Distraction does not come as distraction in the kingdom; it comes as fantasies, it comes as routine."
+- "May you not become irrelevant while alive."
+- "If you do not manage the growth that comes with grace, you will begin to see disgrace."
+- "Trust everybody, starting from your home."
+- "Suspicion has replaced the discerning spirit."
+- "Take every day seriously, and your life will become serious."
+- "The brook is meant to dry, because the brook is not meant to last forever."
+- "God did not command the brook; He commanded the ravens."
+- "Your starting is not your ending."
+- "Why will you kill yourself because the brook has dried? If the brook dried, there is another instruction."
+- "Your prayer cannot stop a brook from drying."
+- "The word of the Lord is still saying something even tonight."
+- "He is the God of again and again and again."
+- "You can create with power, but you sustain with wisdom."
+- "A troubled water cannot produce an image."
+- "It is in that stillness that God comes into action."
+- "Accept the simplicity of the gospel."
+- "Do not be offended at God nor people when the brook dries."
+- "The blame game is a symptom of witchcraft."
+- "Wait for divine instruction; do not take a step without instruction."
+- "What is on a man can influence a territory."
+- "It is easier to run poultry than to pastor men."
+- "When the brook dries, that is when to rejoice."
+- "Whatever you generate on the mountain is for display in the valley."
+- "Jesus did not put a communion service; it was dinner, they had a supper."

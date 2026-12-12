@@ -1,0 +1,73 @@
+# Corrections / uncertain decodes — Queue 125
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (2) or rendered by clear sense / dropped where the garble was a name, place or non-essential modifier:
+
+- Throughout: "ship/shipped" → "shift/shifted" where sense requires; "bay/bale/baale" → "Baal"; "Chariot" → "Cherith"; "KR/KRON" → "Kidron"; "new man domain / num domain" → "Pneuma Domain"; "due" → "dew"; "leaveth" kept in scripture quotation; "exusia" → "exousia"; "simility" → "similitude"; "auction"-type garbles absent here.
+- 06:54–07:20 calling/palace wording rendered by sense; confession prompts rendered once as prose.
+- 08:05 "one king chapter 17" → 1 Kings 17; 08:55–09:02 "manner" → "manna".
+- 09:50–10:03 Revelation 12 completed to standard sense; declaration list skipped.
+- 11:45–12:04 glass cathedral details as captioned; size fragment rendered by sense.
+- 12:28 Isaiah 33:24 inhabitant saying completed to standard wording.
+- 14:33–14:37 Revelation 1:6 and 5:10 as captioned.
+- 15:01–15:07 John 1:12 completed; servanthood/sonship contrast by sense.
+- 16:19–16:35 1 Kings 17:1 completed to standard wording ("Elijah the Tishbite… inhabitants of Gilead").
+- 17:18 "one B gr" → "one Borngreat" by sense; 17:39–17:43 exousia gloss as spoken.
+- 17:47 1 John 3 and 17:50 Hebrews 2:10 as captioned.
+- 19:07–19:25 office/school-fees/car illustration rendered by sense; "11 years ago" as captioned.
+- 20:11–20:18 "that's B on a m go" → "That is boasting and pride" by sense (flagged).
+- 21:51–21:55 "LM most paper test" → "litmus paper test".
+- 22:19 "one AR" → "one naira" by sense (flagged); 22:23 "SC people Hearts" → "scans people's hearts".
+- 23:00–23:19 Ahab/Jezebel/Baal background rendered by sense.
+- 25:14–25:26 "new man mean Spirit" → "Pneuma means spirit" by sense (flagged).
+- 25:30–25:59 Living Faith/Bishop and Deeper Life as captioned; fire pastor's name ("Pastor L") dropped as unresolved, rendered generically.
+- 26:33–26:52 Glo/MTN network illustration as captioned.
+- 28:28–29:10 men-ought-to-pray and intimacy-prayer wording by sense.
+- 29:55–29:58 "Mah El" → rendered by sense as letting them know who is God (flagged).
+- 30:06–30:41 "president" kept as his spoken term for Ahab; "edal" → "Ethbaal" (Jezebel's father, 1 Kings 16:31).
+- 31:27–31:44 1 Corinthians 2:4 completed in substance; "demo/demon" wordplay kept as spoken.
+- 32:37–33:18 family/childbearing illustration as spoken; declarations skipped.
+- 33:19–33:25 "testimony that have man" → rendered generically (flagged).
+- 33:29–34:38 Pastor Andrew gossip/discernment/love wording by sense.
+- 34:42–35:30 "hebble land" → "Igbo land" by sense (flagged); tailoring trainee places dropped as garbled.
+- 35:44–36:27 village/fence/mother illustration by sense; "ki state" → "Kogi State" by sense (flagged).
+- 37:38–38:12 Baal national-god recap by sense; "president of the nation" kept as spoken.
+- 38:55–39:15 fire-on-the-mountain and travelling sister: name dropped, rendered generically.
+- 39:21–40:34 America/Florida/Tulsa drama rendered by sense; "tosa" → "Tulsa" by sense (flagged).
+- 40:56–41:28 Chemosh ("chos"), golden calf, spoiled Egyptians rendered by sense.
+- 42:47 "new man domain" → Pneuma Domain; new-move wording by sense.
+- 43:42–43:56 "Elijah the te B / mosquito bite / Kaya" wordplay kept, Gilead restored.
+- 44:12–44:15 mantle names ("T man… osa and bab") dropped as unresolved, rendered generically.
+- 44:41 "pfn" → PFN as captioned.
+- 45:15–45:48 shrines/masquerades, closed shrine name ("Ora") and territory name dropped as unresolved; nurse-flogging reference as captioned.
+- 46:13 "CPM" kept as his coined abbreviation.
+- 48:31–49:14 Psalm 1, abacha aside, Thursday-series template rendered by sense.
+- 49:53 "Ephesian 13" → Ephesians 1:3; 50:26 "inside a f" rendered generically as a person called Christ (flagged).
+- 50:28 2 Corinthians 5:17, 51:02 Acts 20:32, 51:23 2 Peter 1:3 as captioned; dunamis/dynamite gloss as spoken.
+- 52:20–53:13 signs-follow-believers and heal-the-sick wording by sense; hospital/place name dropped.
+- 54:04–54:22 Romans 8:11 "if" wording completed in substance.
+- 54:42 football club name dropped as unresolved, Chelsea kept as captioned.
+- 55:16–55:27 verse 2 reading completed; take-off garble dropped.
+- 55:57–56:36 protein/milk illustration by sense.
+- 58:20–59:27 daughter/wrapper/obedience picture and malleable-heart prayer by sense.
+- 59:44–01:00:11 professors/CV/shame recollection by sense.
+- 01:00:45 Philippians 2:13 in substance, as spoken.
+- 01:01:01–01:02:46 brook definition and supply-shift wording by sense; salary/business prophecy skipped.
+- 01:03:09 and 01:04:12 House 73 road name ("ADM Road") dropped as unresolved; house number kept as captioned.
+- 01:03:35 passing figure ("w Geo") rendered generically; Revelation 1/4 layers by sense.
+- 01:04:38 "mozu" → "muscle" by sense; think-it-dead encounter as spoken.
+- 01:04:57–01:05:06 Jeremiah thoughts wording completed in substance.
+- 01:05:36 study-to-show-yourself completed in substance.
+- 01:05:59–01:07:26 water/honey encounter as spoken; campus-class and stage garbles rendered generically; "heart BL" rendered by sense (flagged).
+- 01:07:31–01:08:27 Cherith/Kidron/garden/gardener picture by sense.
+- 01:09:04 John 7:38 rivers wording completed; 01:09:31 shop place dropped; 01:09:41 Proverbs 4:18 in substance; garden/Zion modifiers dropped.
+- 01:10:47–01:11:04 pastor/place/brook contrast names dropped as unresolved, rendered generically; Brook Rhema kept as captioned.
+- 01:11:34–01:11:39 school brook name and place unresolved, kept as the 2 [unclear] in the transcript.
+- 01:13:18–01:14:44 Jordan supply/overflow and Elisha wording by sense.
+- 01:15:30–01:16:03 1 Kings 17:4 completed to standard wording; natural/artificial supply wording as spoken.
+- 01:16:08 childhood sickness name dropped, rendered generically; Moses/flag picture by sense.
+- 01:17:11–01:17:36 Habakkuk fig-tree wording completed in substance; modifier dropped.
+- 01:19:11–01:19:57 raven/lawyer/dry-fish illustration by sense; fish places dropped as unresolved.
+- 01:20:12–01:20:35 four air conditioners raven story as spoken.
+- 01:21:01 chief doctor's name dropped as unresolved.
+- 01:21:58–01:22:08 "Resident Pastor Maas OKO" → Resident Pastor Mathias Okoh (named in archive; flagged).
+- 01:22:13–01:23:11 committee/wedding/debt illustration by sense; recording ends mid-sentence, final words rendered as "What you are hearing".

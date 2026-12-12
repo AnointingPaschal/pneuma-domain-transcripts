@@ -1,0 +1,130 @@
+# Notable Points — How to Internalize God's Word Using Prayer
+
+Speaker: Apostle Borngreat Clement · Uploaded 23 May 2024 · Preaching 23:06 – 02:54:15
+
+## Points
+
+- **Discern the operation on a man before you receive from him** — every vessel has a specific assignment and deposit from God; ask "Lord, who is this man, what is your deposit, what do I expect?" rather than being carried away by title, building, crowd or books.
+- **Know what each meeting is for** — Monday is prophetic and healing; Thursday HIRAN is taking time to go through God's word in an apostolic dimension; expectation in the area of the assignment makes receiving faster.
+- **Social-media feeding can unplant you** — programmes online are good, but without prayer to discern what to receive, people lose zeal for the local assembly where God planted them (Psalm 92, the house of planting).
+- **Know your calling and let hunger drive you** — he listens silently to any preacher until the area of his own healing calling is touched; understanding your purpose tells you where to be fed.
+- **A man cannot give what he does not have** — head knowledge can be quoted, but no spirit is transferred; those whose weakness is the area they publicly teach will counter their own assignment when people see their home.
+- **Character before charisma** — God demands character more than charisma; the two must go together even if incubation takes thirty years, because God can announce a man in three days.
+- **Downloading is not installing** — like an Android app, a verse or encounter downloaded in the spirit does nothing until it is internalized and initialized; then the encounter starts working.
+- **Energy answers to energy** — every man standing in the Lord's name has a grace working; even a child's singing activates consciousness of God, for there is no sound without interpretation.
+- **Consecration, not popularity** — the Lagos pastor who wrote over five hundred books and refused marriage, and others sold out to God, invested in their personality; the temptation of young ministers is celebrity and online crowds.
+- **Investment keeps people planted** — children's-church labourers serve quietly for years; those who put in no money, time or energy protest most and gossip most, because their heart is not in the place.
+- **Install a man's dimension, not his handshake** — he bought 137 of that pastor's books for personal consumption; permanent impartation comes from soaking in books and messages for years, not five-minute loyalty and falling under power.
+- **Incubation is the question** — do not spend thirty years in a ministry bragging nothing happened; what do you do with your time while you are here?
+- **Activation is not installation** — this generation collects encounters ("he laid hands on me in 1984") that were downloaded but never internalized, so nothing works.
+- **Prayer is for programming, not only for enemies** — beyond killing enemies and deliverance, prayer installs the word until the verse patrols the body and kills malaria on patrol; fourteen years without sickness is his testimony.
+- **Personal revelation is not doctrine** — what God shows you personally (his "Zoe-globin" picture) must not be forced on others as teaching; knowing God is experiential, like a husband's hug no bachelor can explain.
+- **Copy-and-paste realms do not work** — men like Kumuyi who paid consecration prices provoke reactions in the kingdom; imitating their words without their realm produces nothing.
+- **What has the kingdom cost you?** — maturity is your own responsibility and sacrifice, not only receiving; prosperity is practical, governed by sacrifice and giving more than by fasting to be rich.
+- **Worship and tongues are installation tools** — as a medical student he programmed pathways with worship songs and recalled them in the exam hall by humming; tongues is not for wishing enemies dead.
+- **Every human prays** — elders at traditional weddings, armed robbers, kidnappers, witches: all pray; the question is the energy and frequency behind the prayer, and whether it is dialogue or monologue.
+- **Authorized and unauthorized authority** — the believer is the accredited agent of the Omnipotent, licensed on legalized authority; the sons of Sceva used the name without the realm and were dealt with.
+- **Witches are the least, yet damage most** — like quelea birds destroying a farm in millions, or junior officers staging coups, the lowest cadre does the most damage.
+- **One verse meditated for six months beats sixteen conferences** — a sold-out spirit absorbing one verse gains energy for sixty years; conference-hopping without attention leaves nothing installed.
+- **The church's error is not hearing back** — people finish talking to God and cannot say what He said; the app was downloaded at the prayer meeting but never installed.
+- **The soulish realm must be supervised by the Spirit** — scholastic interpretation arrests the Holy Ghost; submit your thesis to the project supervisor, the Holy Ghost, who marks it with a red biro.
+- **Counselling can transmit the problem** — young ministers who sit all day hearing problems absorb that energy until their sermon comes from people's symptoms; every word heard produces faith, in God or in what the enemy can do.
+- **Spiritual warfare is a battle against knowledge** — strongholds (2 Corinthians 10) are cultural superstitions exalting themselves against the knowledge of God, not only demons.
+- **Head knowledge decorated with affliction** — people quote John 3:16 and Ephesians 1:3 in every version and have read Wommack, Kenyon and Hagin, yet remain sick and poor, because there was no installation.
+- **God is your husband** — "I am married unto you" (Jeremiah 3:14); "thy Maker is thine husband" (Isaiah 54:5); report your physical husband to this husband first, and the negative "spiritual husband" cannot enter where this consciousness lives.
+- **Spirits seek manifestation through ignorance** — shrine and masquerade belief systems form strongholds when you submit your energy to them; creation waits for the manifestation of the sons of God (Romans 8).
+- **Moses handed over to Jesus** — his thesis ended with a reference: "him shall ye hear in all things" (Acts 3:22); the gospel is Christocentric, and who feeds you — Moses, Elijah or Jesus — determines how judgmental or merciful you become.
+- **Jesus' yoke is easy; Elijah's journey is nineteen steps** — "only believe": all things are possible to God and to a believer in Christ; experience must not cage men God gave speed.
+- **Eternal life is now, not after death** — 1 John 5:13: you may know that you have eternal life; John 3:16's "shall" became present when He died and you confessed Him; cancer and diabetes cannot be hosted where Zoe lives.
+- **Tongues intercession goes beyond selfishness** — a name drops in your spirit while praying; do not use English, just supply the utterance; this is the supply of the Spirit of Jesus Christ (Philippians 1:19).
+- **Entering the Spirit changes the song** — when the worshipper loses consciousness of the earthly key, heaven's key supplies energy, the body calibrates to heaven's frequency, and angels respond to alignment.
+- **Circumstances press out what you installed** — storms demand on your word bank; the installed word takes root like a palm tree that bends and stands again, while the uninstalled vanishes.
+- **Partition your Scriptures and digest them** — organise healing, prosperity and power verses in a jotter and meditate each for days; undigested word comes out like undigested rice.
+- **Definition one: praying for the entrance of the word** — internalization is praying for the entrance of the word and the spirit of the word into us, allowing the word a penetrative effect; preaching is not the answer, penetration is.
+- **Entrance, then light, then understanding** — "the entrance of thy words giveth light" (Psalm 119:130); the first encounter is light, and understanding is birthed as the simple, childlike heart soaks in it.
+- **There is a spirit of the word** — "the words that I speak unto you, they are spirit, and they are life" (John 6:63); listening to messages is soaking into the spirit, and homes where messages play constantly carry an atmosphere.
+- **Attention is not listening** — attending every programme does not mean you are blessed; re-listening later, at a higher frequency, you hear the same message in a higher dimension.
+- **Do not monitor the word like a police dog** — uncage the lion and do not teach it what to eat; the word has potency and knows what to do once it enters people.
+- **God sends you to those who respond** — the centurion, the Phoenician woman and the widow of Zarephath were not Jews; do not be tribalistic or limit your greatness to family.
+- **Faith came through Deeper Life and retreats** — Kumuyi's "Prayer Made Easy" (1982), page seventeen, mustard-seed faith put to work; seven-day indoor retreats on La Casera and Gala, not seeing the sun, cooked the vision.
+- **Church money is for God's people** — not for planes and America trips; a world-class restaurant and food bank so people eat physically every Sunday; money must not embarrass anybody into delayed marriage.
+- **Prophecy is exhortation, edification and comfort** — you can be a prophet and not see visions, and see visions and not be a prophet; Adeboye, who calls no names, is a born prophet whose Camp tent is three kilometres by three.
+- **Sweet words carry energy** — words mix with emotion and vibrate people, for good or ill; that is why sweet mouth wins where holiness is silent.
+- **Satan eats time with flimsy excuses** — sudden spirituality about marriage in people who never hear God about anything else can be sponsored to keep them in one spot till forty-five.
+- **The Spirit colonizes the flesh** — Kenyon's impact of the Holy Ghost on the human body: the word patrolling liver, kidney and lungs leaves sickness no room.
+- **Build on your most holy faith** — Jude 20: maintain the realm on the way home with worship and tongues, adding storeys, instead of breaking the building down at every meeting.
+- **Condemnation is not the gospel** — messages that make ministers close their ministries and believers rush to the altar weekly damage the kingdom; apostles never did what some fathers do today.
+
+## Scripture references
+
+- Psalm 92 — planted in the house of the Lord (named in substance)
+- 1 Corinthians 14 — no sound without interpretation; understanding unfruitful in tongues (named in substance)
+- Habakkuk 2:2 in substance — the Lord in His holy temple (quoted)
+- John 3:16 — God so loved the world; whosoever believeth shall have everlasting life (named, read and expounded)
+- Ephesians 1:3 — blessed with all spiritual blessings (named and quoted)
+- Jeremiah 3:14 — turn, O backsliding children, for I am married unto you (named and read)
+- Isaiah 54:5 — for thy Maker is thine husband (named and read)
+- 1 Corinthians 6:17 in substance — he that is joined to the Lord is one spirit (quoted)
+- 1 Corinthians 6:20 in substance — ye are bought with a price (quoted)
+- Romans 8:16, 19 — the Spirit beareth witness; creation waiteth for the manifestation of the sons of God (named and quoted)
+- John 1:11–12 — He came to His own; power to become sons of God (named and quoted)
+- 1 John 3:2 — now are we the sons of God (named and quoted)
+- Hebrews 2:10 — bringing many sons unto glory (named in substance)
+- 2 Peter 1:3–4 — called us to glory and virtue (named in substance)
+- Acts 3:22 — a prophet shall the Lord your God raise up; him shall ye hear in all things (named and read)
+- Matthew 11:28–30 in substance — come unto me; my yoke is easy (quoted)
+- Mark 16:17 in substance — these signs shall follow them that believe (quoted)
+- John 6:28–29 in substance — what shall we do to work the works of God; believe (retold)
+- Mark 9:23 — if thou canst believe, all things are possible (quoted)
+- Genesis 2–3 in substance — two trees, flaming cherubim guarding the tree of life (retold)
+- Ruth 1 in substance — thy God my God, thy people my people (retold)
+- 1 John 5:11–13 — that ye may know that ye have eternal life (named and read)
+- Philippians 1:19 — supply of the Spirit of Jesus Christ (named and quoted)
+- 1 Corinthians 14:2, 14 in substance — we know not what to pray; understanding unfruitful (quoted in substance)
+- Romans 8:26 in substance — we know not what we should pray for as we ought (quoted)
+- John 14:12 — greater works than these shall he do (named and quoted)
+- Psalm 119:130 — the entrance of thy words giveth light (named and read)
+- John 6:63 — the words that I speak unto you, they are spirit and they are life (named and read)
+- Ezekiel 2:2 — and the spirit entered into me when he spake unto me (named and read)
+- Matthew 8 in substance — the centurion, a man under authority (retold)
+- 1 Kings 17 in substance — the widow of Zarephath (named)
+- 1 Kings 17 in substance — when the brook dried (named as his Sunday topic)
+- 1 Corinthians 14:3 in substance — prophecy: edification, exhortation and comfort (taught)
+- Jude 20 — building up yourselves on your most holy faith (named and read)
+- Hebrews 4 in substance — some did not enter because of unbelief; we which have believed do enter into rest (quoted in substance)
+- 2 Corinthians 10:4–5 — strongholds exalting themselves against the knowledge of God (named and quoted)
+- Proverbs 10:22 in substance — the blessing of the Lord maketh rich and addeth no sorrow (quoted in substance)
+- Acts 19 in substance — the sons of Sceva (named and retold)
+
+## Key quotes
+
+- "It is one thing to be in a place, and it is another thing to understand the operation of the Spirit in a place."
+- "Do not be carried away by their title."
+- "The charisma should not be ahead of the character."
+- "That the app is downloaded does not mean you have installed it."
+- "When you internalize it and you initialize it, the encounter will start working."
+- "If you really want to take a permanent impartation from a man, sit with his books and messages, soak in it for years."
+- "What do you do with your time while you are here? It is called incubation."
+- "You can deliver yourself from ignorance by internalization."
+- "Knowing God is experiential."
+- "All your prayers and your fasting to be rich combined together is nothing compared to the principle that governs prosperity."
+- "Prayer is not what we use in getting things from God."
+- "One verse only, one that you meditate on for six months, will give you energy that you can use for sixty years."
+- "The moment they finish talking to God, they lack how to hear back from Him."
+- "Your project supervisor is the Holy Ghost."
+- "Spiritual warfare is a battle against knowledge."
+- "I prefer you report your physical husband to this husband first; He will settle the matter."
+- "Moses handed over to Jesus officially."
+- "If it is Jesus, the yoke is easy."
+- "There are two personalities to whom all things are possible — God, and a believer in Christ."
+- "I am a possessor of eternal life; the life of God is already in me."
+- "Your prayer has gone beyond the selfish zone."
+- "Circumstances of life, when they press you, press out our word bank and place a demand on what we built in, or installed."
+- "God's word being preached is not the answer; it is when it penetrates that is the answer."
+- "The first encounter with the word is light, not understanding."
+- "Attention and listening are not the same."
+- "That you attend every programme does not mean you are blessed."
+- "The word has potency; allow it to enter people; it knows what to do."
+- "Church money is for God's people."
+- "You can be a prophet and not see visions, and you can see visions and not be a prophet."
+- "Any message that cannot make the body stand and build from there, you did not achieve anything; you just damaged the kingdom."

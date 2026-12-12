@@ -1,0 +1,74 @@
+# Corrections / uncertain decodes — Queue 121
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (1) or rendered by clear sense / dropped where the garble was a non-essential modifier:
+
+- Throughout: "auction" → "unction"; "assess" → "access"; "Leger/Vitter" → "legal/vital"; "eggy ball / El gi" → "El Gibbor"; "betting" → "birthing"; "sunship" → "sonship"; "ginion/ginans" → "dominion/Galatians"; "lost" → "lust"; "Recon" kept as his spoken shortening of "reckon"; "baptisma" kept as his spoken Greek term; "esom/esok" → "eiserchomai" by sense of Romans 5:12 (flagged); "hotos" → "huiothesia" by sense of adoption (flagged); "genosco" → "ginosko".
+- 18:28 "high Apostolic Network" → "Higher Realm Apostolic Network" from the video title.
+- 19:02–20:41 Isaiah 9:1–7 completed to standard KJV wording ("zebon/napali/versation" → Zebulun/Naphtali/vexation).
+- 23:58 "desiah" → "Isaiah"; 24:19–24:25 legal/vital garble rendered by sense.
+- 26:24–27:15 Isaiah 9:1–2 NLT completed to standard wording; "zeum" → Zebulun.
+- 29:43–29:50 "salmon 45 minutes" → "sermon forty-five minutes ago".
+- 30:02–30:49 school-run/daughter/biro recollection rendered by sense; "dragging virro" → "dragging biro".
+- 31:44–32:09 Matthew 4:16–17 completed to standard wording.
+- 32:14–32:19 "metanoia" as captioned; 32:52–33:13 Acts 3:22 completed to standard wording.
+- 33:28–33:46 "general ofia" → "general overseer"; "set man" kept as spoken.
+- 33:55–35:15 "usuka land / ealas my forefathers / odeno round about / uzani / Bishop honor of agan / a Gala / Ona" → Nsukka land, forefathers, a roundabout, Bishop Onah of Nsukka, Agala, Onah (flagged; place/name decodes by context of Nsukka diocese, not certain); 1786 date and charm details kept as captioned.
+- 36:50–36:57 shepherd sayings completed by sense; 37:05–37:18 Acts 3:22 TPT rendered by sense.
+- 37:43–38:11 Matthew 4:17 TPT completed to standard TPT wording; "midall of partition" → "middle wall of partition"; Hebrews 4:16 completed.
+- 38:58–39:10 led confessions ("Jesus my assess/advantage/connection/performance") rendered in teaching prose, repetition trimmed.
+- 39:56–41:05 Isaiah 9:3 NLT completed; "EG / l Elohim / El GI" → Gibbor / El / El Gibbor by sense (flagged).
+- 42:28–42:53 "Apostle seron" → "Apostle Selman" by context (flagged); "Jim tonging 40 days" → "Gym-Tonguing, forty days".
+- 43:56–44:12 "Juni in witchcraft / ss1 witchcraft" → "junior in witchcraft / SS1 witchcraft" kept as spoken idiom.
+- 45:31–45:37 "getting jam" → "getting JAMB" by sense.
+- 46:19–46:34 "second king chapter 6" kept as spoken (2 Kings 6); "B Haram in the not" → "Boko Haram in the north".
+- 47:26–47:30 "as aore" → "as El Gibbor" by sense.
+- 48:34–48:39 seed bruising the serpent completed from Genesis 3:15 in substance.
+- 49:29–49:36 "Gaza stream" → "Gaza" by sense; 49:43–49:49 Imo State politician rebuke rendered by sense, no name guessed.
+- 50:19–52:10 prophetic segment mostly skipped per rules (see notes.md); "au that visited your institution" → "aura" by sense in the kept framing sentence (flagged); "SE up" → "shake-up".
+- 53:32–53:53 "near s syndrome" → "near-success syndrome".
+- 54:34–54:49 "Soom Millet / H time" → "sorghum, millet / harmattan".
+- 55:02–55:21 David/kings-go-to-war rendered by sense; "downfall of hisy" → "downfall of his destiny".
+- 58:09–59:05 Elijah cloud/water/altar recollection rendered by sense; "four gallon" kept as spoken; servant's words completed generically.
+- 01:00:23–01:00:43 Isaiah 9:4 NLT completed; 01:02:11–01:02:39 Isaiah 9:4–5 NLT completed, "median" → Midian.
+- 01:03:03–01:03:22 "betting" → "birthing"; labour/raising rendered by sense.
+- 01:03:44–01:04:11 cow-milking illustration rendered by sense ("car" → cow).
+- 01:04:35–01:04:44 "hotos" → "huiothesia" (flagged); palace training details ("hold fake") → "hold a fork" by sense (flagged).
+- 01:05:20–01:06:13 led king's-talk confession rendered once in prose at 01:06:43–01:07:06; the long confession itself trimmed as repetition.
+- 01:06:22–01:06:29 "calabama" → "Calabar man" by sense of "things bad" (flagged).
+- 01:08:17–01:09:45 school-fees/ATM/PIN and campus provisions recollection rendered by sense; "Philly station" → "filling station"; hostel name garbled and dropped.
+- 01:10:07–01:11:36 daughter/final-year fees/harvest-offence illustration rendered by sense; "matching my leg" kept as spoken idiom.
+- 01:12:52–01:15:17 Nsukka assignment, Bishop Onah, charm spot, "Ora/Odo masine/masquerade/police system" → Odo rendered by sense, details flagged as uncertain; John 8:29 completed to standard wording.
+- 01:15:46–01:16:25 "jailbreak where you trade / police college or Gua / mopo / yawa begin to gas" → military-training illustration rendered by sense, place name dropped, MOPOL kept.
+- 01:16:35–01:17:35 Wonderful Counsellor / El Gibbor / Living Faith choir rendered by sense; "agness" → "Gibbor-ness" by sense (flagged).
+- 01:18:55–01:19:01 Romans 5:12 named; 01:21:27–01:22:03 "esom" → eiserchomai (flagged).
+- 01:22:12–01:22:28 2 Corinthians 5:21 completed; 01:22:45–01:23:32 millionaire illustration rendered by sense.
+- 01:23:35–01:23:41 Hebrews 2:14 completed to standard wording.
+- 01:25:03–01:25:10 "Colossians 2:15" captioned; handwriting of ordinances is Colossians 2:14 — rendered as 2:14 and flagged in points.md.
+- 01:26:03–01:26:25 Romans 5:17 NLT completed; 01:26:39–01:27:44 "ginans" → Galatians 6:14 NLT completed.
+- 01:27:52–01:28:24 Romans 6:14 KJV and NLT completed.
+- 01:29:23–01:33:18 Romans 6:1–2 discussion rendered by sense; "in sin" versus "to sin" kept as his argument.
+- 01:33:45–01:34:36 JSS2/JSS3, old class and old yard illustrations rendered by sense; "Gs" → JSS; one road name dropped as unresolved, "Aku Road" kept as captioned.
+- 01:35:43–01:37:08 "baptisma" kept; "vegar" → vinegar; "tongs/cap of tongs" → thorns/crown of thorns; sickness list rendered generically.
+- 01:37:29–01:38:38 Romans 6:4 completed; "barrier" → burial; David named as captioned.
+- 01:38:50–01:39:18 Paul/curse-money rebuke rendered by sense, figures kept as spoken.
+- 01:39:45–01:40:27 Romans 6:5 completed; 01:40:29–01:42:30 Romans 6:6, "genosco" → ginosko, serve/steward rendered by sense.
+- 01:42:49–01:42:57 Romans 6:6 NLT completed; 01:43:10–01:43:35 Job's eyes covenant rendered by sense, town name dropped.
+- 01:44:03–01:45:20 serpent/beholding teaching rendered by sense; John 1:29 and 2 Corinthians 3:18 completed.
+- 01:45:25–01:45:39 Romans 6:6 NLT repeated, kept once; 01:46:47–01:47:14 Romans 6:6 TPT completed to standard TPT wording.
+- 01:48:32–01:48:52 lineage: "son of apostle / grandson of apostle Emmanuel / great grandson of Pastor [unclear]" — first and last names unresolved, 1 [unclear] retained.
+- 01:49:17–01:49:55 seven sons of Sceva ("kba") rendered by sense; nursery/junior-secondary demon illustration kept as spoken.
+- 01:50:03–01:50:40 individual prophecy skipped entirely per rules; not transcribed.
+- 01:51:00–01:52:14 Romans 6:7 KJV and NLT completed; masturbation/smoking/drinking counsel rendered as spoken.
+- 01:53:47–01:54:01 "now are we the sons of God" and Hebrews 2:10 rendered by sense.
+- 01:55:13–01:55:32 Romans 6:7 NLT/TPT completed ("obviously a dead person is incapable of sinning").
+- 01:56:34–01:58:31 choir-song/driving/confession teaching rendered by sense; Romans 1:16 in substance.
+- 01:58:44–01:59:19 gospel-stirring/magma/handkerchiefs and aprons rendered by sense ("April" → aprons).
+- 02:00:17–02:02:01 dead-man/Colossians 3:3/Chelsea/identification teaching rendered by sense; "chess 4" → "Chelsea 4" by context (flagged).
+- 02:03:00–02:04:18 Romans 6:8–9 completed; 02:04:18–02:05:09 Romans 6:10 and Moses/rock retelling rendered by sense; Romans 12:2 named.
+- 02:05:45–02:06:54 Mount Zion/angels, village people, rat/cockroach/chair/kitchen illustrations rendered by sense; "oost street chair" → "upholstery chair" by sense (flagged).
+- 02:07:14–02:08:01 boyfriend/husband worry illustration rendered by sense.
+- 02:08:05–02:08:13 Romans 6:10 completed; 02:08:16 Pastor Rhema named as captioned ("remma").
+- 02:08:25–02:09:29 reckon/Fela glass-coffin/Igbo illustration rendered as spoken; Greek word for reckon not given in this recording (promised for Sunday).
+- 02:09:32–02:11:25 Romans 6:11 NLT completed; conference-of-scriptures and call-versus-call teaching rendered by sense.
+- 02:11:29–02:12:47 Romans 6:12–14 KJV and NLT completed.
+- 02:12:48–02:13:12 five legal areas listed as spoken; teaching ends here.

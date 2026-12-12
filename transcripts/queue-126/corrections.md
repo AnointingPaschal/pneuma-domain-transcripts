@@ -1,0 +1,92 @@
+# Corrections / uncertain decodes — Queue 126
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (16) or rendered by clear sense / dropped where the garble was a non-essential modifier:
+
+- Throughout: "auction" → "unction"; "eposis" → "epignosis"; "ginine / Gom / gomi" → "ginomai"; "Catalano" → "katalambano"; "iosco / genosco" → "ginosko"; "serology" → "soteriology", "soia/Soo" → "soteria/sozo"; "follow come" kept as his spoken idiom; "zooglobin" kept as his coined term ("zlobin"); "Mosesism" from "mosm" (01:25:17).
+- 00:00–29:19 worship lyrics heavily garbled; skipped entirely, no decode attempted.
+- 29:48 "you domain" → Pneuma Domain by sense in skipped exhortation.
+- 31:37 "Isaiah chapter 9" kept as captioned though the healing point is general; no verse supplied.
+- 36:23 "my medical team" → rendered generically as studying; detail dropped.
+- 37:14 "M Ked" → Melchizedek; Genesis 14 as captioned.
+- 37:33 "this postgraduate is yours" kept as spoken (his postgraduate-teaching idiom).
+- 40:42 "eposis of him" → epignosis of Him.
+- 41:00 "John 11:14" → John 1:14 by sense (the Word made flesh; flagged).
+- 44:18 "Jerry" → Jeremiah; 01:18:52 same.
+- 48:02 "asuro" → Aso Rock by sense (flagged).
+- 49:13–49:19 "St Dennis hi s St" saint-name call-and-response rendered generically; names dropped as unresolved.
+- 49:58 "Saint Monica" kept as captioned.
+- 50:32 "higher Apostolic Network" → Higher Realm Apostolic Network (HIRAN) per title; "Iran/Hanan/hm" (01:03:58, 01:11:43) likewise.
+- 53:29 "new domain" → Pneuma Domain by sense (flagged).
+- 54:33 "sell" → Selah; 01:01:52 same.
+- 55:02 "ASA Assa" → Asa kept as captioned (beauty title / Asa the liar joke).
+- 55:28 "zlobin" → zooglobin (his coinage, explained by him).
+- 01:00:25 "make the devil PGE" fragment dropped.
+- 01:01:30 "inhabitant of Zion shall not sin" → "shall not say, I am sick" completed to Isaiah 33:24 wording (flagged).
+- 01:02:11 "bro Gideon… agan… bro Samuel… Baptist" kept as captioned examples.
+- 01:02:27–01:02:36 Psalm reference garble ("Psalm 50 1 to5 or Psalm 50:7 57") → Psalm 50:1–2 by the reading that follows.
+- 01:05:21–01:06:26 handkerchief demonstration: individual names/descriptions dropped; perception teaching kept.
+- 01:09:54 "they have do Resurrection" → rendered by sense (quicken = resurrect/invigorate).
+- 01:12:35 "soteriology soia… Soo" → soteriology, soteria, sozo.
+- 01:13:14 "Muk people" → milk people by sense (flagged).
+- 01:15:12 "59 Kilt" → 59 kilojoules by sense (flagged); "500 and something" kept.
+- 01:16:29 "habal" → herbalist by sense (flagged).
+- 01:18:13 "aoka Crusade" → rendered generically as a crusade; town dropped.
+- 01:18:54 "18K" → rendered as "this body" by sense (flagged).
+- 01:21:53 "follow come" kept; phone-package illustration rendered by sense.
+- 01:25:12 "in jge" place dropped as unresolved.
+- 01:26:40 "zo" → Zoe (his son, named at 01:43:53); 01:27:08 "enu… shopr" → Enugu, Shoprite.
+- 01:28:11 "master degree in Pichu" → name unresolved, kept as [unclear].
+- 01:29:16 Psalm 48:2 completed to standard wording (he attributes it generally to the psalmist).
+- 01:30:55 "Bishop AB" → name unresolved, kept as [unclear] (twice).
+- 01:32:52 "almost water after 5" → almost quarter after five by sense (flagged).
+- 01:33:35 "Creator or a Creator" → creator or creature by sense.
+- 01:34:45 "right jam" → write JAMB by sense; "waiting for [unclear]" kept as [unclear] (admission detail unresolved).
+- 01:35:48–01:36:19 "first Timothy chter 1… 2 Timothy 1 16-17" → 1 Timothy 6:16 by the reading that follows; "son" → sun throughout (Psalm 84:11, he says verse 1; corrected to 11, flagged).
+- 01:36:34 "aoka" → Awka by sense (flagged).
+- 01:37:17 "0s" → atheist by sense (flagged).
+- 01:38:54 "only God that is white" → only God that is wise by sense.
+- 01:39:29–01:39:40 Timothy/Onesiphorus aside ("cv os sanos") dropped as unresolved.
+- 01:40:57 "Nat" → Philip by sense (John 14 exchange; flagged).
+- 01:41:30 "law of heran" → law of hermeneutics by sense (flagged).
+- 01:43:12 "sust" → "Sustain us" song line rendered by sense.
+- 01:43:53–01:44:32 Zoe/Faithful story rendered by sense; "Theon" → the mother by sense.
+- 01:45:02 "don't be calm" contradiction in captions → rendered "be calm" by sense, with [unclear] retained for the garbled phrase.
+- 01:45:51–01:46:20 widow prophecy skipped entirely; name/place not transcribed.
+- 01:48:09 "fero" → phaneroo by sense (flagged).
+- 01:48:49 "obadia 121" → Obadiah 1:21.
+- 01:50:12 "diable" → die-able kept as his spoken coinage.
+- 01:51:54 "5:30" time kept as captioned.
+- 01:52:42–01:53:16 declaration portion skipped; general sentence kept.
+- 01:54:16 "is Zone only to immortality" → rendered by sense from 1 Timothy 6:16.
+- 01:55:22 "Simon heard him" → Simeon held Him by sense; Anna kept.
+- 01:57:05 "adop napping" → adult-napping joke rendered by sense.
+- 02:00:36 "hio" fragment dropped.
+- 02:00:56 "came for mug" → purpose unresolved, kept as [unclear].
+- 02:01:13 "oath of soy" → oath of celibacy by sense (flagged).
+- 02:01:32 "say it B Clement" → Borngreat Clement (speaker evidence).
+- 02:03:13 "M Yi" → Mama [unclear]; name unresolved.
+- 02:04:09 John described as preacher of love, light and life; fourth area he himself drops to three, rendered as spoken.
+- 02:06:58 "put it in your [unclear]" kept as [unclear] (memory/phone unresolved).
+- 02:07:14 "ready for open [unclear]" kept as [unclear].
+- 02:08:35 "gomi" → ginomai; John 1:13 reading completed to standard wording.
+- 02:09:34 "Mary and Mar" → Mary and Martha by sense.
+- 02:12:06 "refuges there's an heart pouring" → outpouring by sense; "water tanker Inka" → Awka (flagged).
+- 02:16:36 "Luke 215" → Luke 21:15 by the quotation.
+- 02:17:27 "Hebrew 21:14" → Hebrews 2:14 by the quotation.
+- 02:20:46–02:22:06 stolen-item prophecy skipped entirely; details not transcribed beyond notes summary.
+- 02:22:31 "jacket that have is St" → kept as [unclear].
+- 02:24:58 beans-soaking illustration rendered by sense; individual ministration skipped.
+- 02:25:44 1 John 5:11–13 completed to standard wording.
+- 02:28:26 "casir" name → kept as [unclear]; Tony kept as captioned.
+- 02:29:59 "darkness can [unclear]" kept as [unclear] (verse 5 completion garbled in delivery).
+- 02:30:40 "great message… fat" → Grail Message, facts, by sense (flagged); "nosis/osis" → gnosis/epignosis.
+- 02:31:28 "Hosea 1213 2 Chronicle 2020" → Hosea 12:13, 2 Chronicles 20:20.
+- 02:32:03–02:32:13 weather/gratitude joke rendered by sense with [unclear] retained.
+- 02:34:22 "apost D" → apostle's name unresolved, kept as [unclear].
+- 02:34:46 "Bonny face" → Borngreat by sense (flagged).
+- 02:34:55–02:35:41 "Church of God Nation paposa Church… inos church… Bishop Benson in Theos" → Church of God Mission and Bishop Benson Idahosa by sense (flagged); host pastor/church name kept as [unclear].
+- 02:36:05 "too cous" → kept as [unclear].
+- 02:36:17–02:36:23 hero/labour garble rendered by sense.
+- 02:37:00 "jao AA Allen" → first general's name unresolved, kept as [unclear]; A. A. Allen kept.
+- 02:37:23 onwards dedication/testimony skipped; baby's name as captioned not transcribed.
+- The 16 [unclear] retained: 01:28:11, 01:30:55 (×2 in one sentence, counted in text), 01:34:47, 01:45:02, 02:00:56, 02:03:13, 02:06:58, 02:07:14, 02:22:31, 02:28:26, 02:29:59, 02:32:09, 02:34:22, 02:35:41, 02:36:05, 02:37:00.

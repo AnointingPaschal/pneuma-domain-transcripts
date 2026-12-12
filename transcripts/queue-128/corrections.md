@@ -1,0 +1,62 @@
+# Corrections / uncertain decodes — Queue 128
+
+Caption quality poor to fair; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (1) or rendered by clear sense / dropped where the garble was a non-essential modifier:
+
+- Throughout: "bet right / BET right / best right / beti" → "birthright"; "vening / Venice" → "venison"; "sing meat / saing meat" → "savoury meat"; "Rebecca head / Rebecca ahead" → "Rebekah heard"; "isau / ISO / hisa" → "Esau"; "pottage / potage" kept; "harest" → "harvest"; "canel" → "counsel"; "dant" → "dormant"; "staring" → "stirring"; "sced" → "manifested" by sense (44:15–44:18, flagged); "sunship" → "sonship"; "hell" → "help" where the sense requires it (01:32:05).
+- 07:53 "Apostle B great climate" → Apostle Borngreat Clement (in skipped opening exhortation).
+- 13:14–13:24 "abiding help" kept as her stated topic, repeated at 17:49–17:52 and 47:44–47:50 ("abiding hell" in captions).
+- 14:16–14:24 and all Genesis 27 readings completed to standard wording; verse numbers she calls (3, 4, 5, 6, 8, 9, 10, 14, 15, 16, 18, 20) checked against the words read.
+- 19:22 "s me this day that I bet right" → "Sell me this day thy birthright" (Genesis 25:31); 20:04–20:19 and 25:24–25:51 likewise completed.
+- 20:29–20:43 yam/dry-fish/vegetables/red-oil illustration: "Obaka and green" → "vegetables" generically; no dish name guessed.
+- 21:22–21:35 "the of Hebrews … qued them to Esau" → "the writer of Hebrews … equated them to Esau" by sense (flagged).
+- 22:57 "like K" → "like Esau" by sense (flagged).
+- 23:38–23:49 singer illustration: "$1,000" and "his sin's voice" → "a thousand dollars", "his voice"; singer unnamed in captions, none guessed.
+- 24:40–24:47 incorruptible-seed saying completed (1 Peter 1:23 in substance, reference not named by her).
+- 26:02–26:07 "trade by B Kai" → "trade by barter" by sense.
+- 27:28–28:11 Hebrews 12:15–17 completed to standard wording; "one muscle of meat" → "one morsel of meat"; her request for a simpler translation noted, KJV wording kept.
+- 29:22–29:27 "they that dwell in there shall not say I am sick" completed (Isaiah 33:24 in substance).
+- 29:50–29:58 "telling with your bet … Tes with your bet" → "tallying/tallies with your birthright" by sense.
+- 32:20–32:35 "they are Papa you be … techon" → rendered by sense (God the Father of the born again; offspring of God); garbled fragment dropped.
+- 35:54–36:13 "when I go born again … when I get filled with the holy spirit" rendered as spoken; the 2011 date at 38:41–38:47 kept as captioned.
+- 36:20–37:10 fellowship/marriage born-again-experience illustration rendered by sense; "something and or hit you" → "something hit you".
+- 38:58–39:13 dormant-grace activation declaration kept once as teaching prose; repetition trimmed.
+- 40:07–41:16 Genesis 1/2 creation/formation teaching rendered as spoken; "make I rest" → "let me rest".
+- 41:23–42:16 Job: "cousin of Abraham", "Proverbs and PM" → "Proverbs and Psalms"; oldest-book claim kept as spoken.
+- 42:41–43:15 "Dr V said this when he came" → name dropped as unresolved ("Adam started farming" kept); "PO Tre" → "pawpaw tree" by sense (flagged); hoe/tilling wordplay rendered by sense.
+- 44:57–45:24 "dream is for old men" kept as spoken (Joel 2:28 in substance, not named by her).
+- 45:37–45:53 results/scores/bank-account vision exercise rendered by sense; led thanksgiving after it skipped.
+- 47:28–47:57 Genesis 27:6–8 reading: she jumps to verse 10 then back to verse 8; transcript keeps the verse 8 words she teaches from.
+- 49:41–50:16 "great men when wait to just that was saying … kaduna for City flame" → "a man of God … needed to go to Kaduna for a meeting"; the man's name and the meeting name dropped as unresolved.
+- 50:27–50:41 Romans 8:14 completed to standard wording.
+- 52:53–52:56 "raised up his night" → "raised up his knife" by sense.
+- 54:10–54:19 "Sarah say obey my voice" → Rebekah's words (Genesis 27:8) by context; name corrected (flagged).
+- 54:51–55:14 verse calls (10, 15, 14) are jumbled in captions; transcript follows the words actually read (Genesis 27:10, 14).
+- 55:37–55:49 "nobody has been to the father except he that came from there" kept in substance (John 3:13).
+- 56:01–56:09 "verse four the word became flesh" → John 1:14; verse number as captioned does not match, reference given in points.md only.
+- 56:35–56:51 Elijah calling down fire rendered as spoken.
+- 58:20–58:24 "he that is in heaven laughs" completed in substance (Psalm 2:4).
+- 59:03–59:14 "make the rra of God … rot of God" → "wrath of God" by sense.
+- 59:31–59:47 penance illustrations (knees/mountain, spiked leg ties) rendered by sense; no church or group named, none guessed.
+- 01:00:41–01:00:51 "Psalm 132 … exalted his word above all his names" → the saying is Psalm 138:2 ("magnified thy word above all thy name"); transcript keeps her wording with the standard verb, points.md lists Psalm 138:2 and flags the caption citation.
+- 01:01:42–01:03:12 offering/worship singing skipped; "Alpha OHA" in captions, song not transcribed.
+- 01:03:36–01:03:43 "Isaiah 55 you see that God is pleased by one sacrifice" → the one-sacrifice teaching is Isaiah 53 in substance; transcript keeps "Isaiah 53", flagged here.
+- 01:04:37–01:04:41 "Reverend Craig is it David Craig" → rendered "Reverend David Craig" as captioned, unverified.
+- 01:05:14–01:05:50 Pidgin passage on Adam in hell rendered into standard English by sense; no words invented beyond the clear meaning.
+- 01:07:43–01:07:47 "there's people that answer K" → fragment dropped as unresolved.
+- 01:07:55–01:08:12 "goodly REM of her he … verse 15 of her eldest son Esau" → Genesis 27:15 completed to standard wording.
+- 01:09:43–01:10:09 Moses/Aaron/Hur: "Aron and H", "not DED" → Aaron and Hur, "not too dull" by sense (flagged).
+- 01:13:51–01:14:19 Genesis 27:17–19 completed; verse 17 words supplied from her reading flow.
+- 01:15:12–01:15:20 "him that knew no sin became sin that we might become" completed (2 Corinthians 5:21 in substance).
+- 01:16:17–01:16:25 "according as thou badest me … eat of my Venice" → Genesis 27:19 completed.
+- 01:17:38–01:18:25 childbirth account: child's name "cheesy" dropped as unresolved; "2 cm", "7:30", "guinea phase transition phase" → two centimetres, 7:30, transition phase by sense; "B three 4 hours" → about three, four hours.
+- 01:19:10–01:19:26 "Elijah GED up his SK and he at Round Ahab" → Elijah girded up his loins and outran Ahab; kilometres-per-hour detail as captioned.
+- 01:20:26–01:20:33 "Hebrews 136" → Hebrews 13:6; reading at 01:21:56–01:22:04 completed to standard wording.
+- 01:20:48–01:21:56 sung lines ("heaven is my help" as captioned) skipped as singing; song not identified.
+- 01:22:51–01:22:59 king's-heart saying completed in substance (Proverbs 21:1).
+- 01:24:27–01:25:28 marriage testimony rendered as spoken; "packing us up" → "backing us up" by sense.
+- 01:25:31–01:25:47 stones/Hosanna saying rendered in substance (Luke 19:40).
+- 01:31:40–01:32:10 prayer-point teaching kept; "voice of their hell" → "voice of their help".
+- 01:34:09–01:34:36 "perception to know NE man had a slave girl" → Naaman and the slave girl (2 Kings 5) by sense.
+- 01:35:11–01:36:06 would-be spiritual-mother illustration rendered by sense; "coroo" fragment dropped; medical-centre detail as captioned.
+- 01:36:24–01:37:12 makeup-artist illustration rendered by sense; "it's no long ago I why because he turned out to be a Viper" is unintelligible in part — kept as [unclear] before "she turned out to be a viper". This is the 1 [unclear] retained in the transcript.
+- 01:37:25 onward: prayer points, decrees, youth-conference announcement ("Pico youth conference" as captioned, name unresolved) and closing blessing/prophecy skipped per rules; not transcribed.

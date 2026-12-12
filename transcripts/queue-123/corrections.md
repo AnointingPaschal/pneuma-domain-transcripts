@@ -1,0 +1,93 @@
+# Corrections / uncertain decodes — Queue 123
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (7) or rendered by clear sense / dropped where the garble was a name, place or non-essential modifier:
+
+- 01:30-01:38 "verse that ke me in" decoded "verse that led me into this message"; the verse itself is not named here (later "after four months comes the harvest" alludes to John 4:35).
+- 02:30-02:35 popular/most sought-after apostle unnamed in captions; kept unnamed, not guessed.
+- 03:09-03:16 "Mommy faith D" garbled; rendered "Pastor Faith" only, garbled modifier dropped.
+- 05:40-05:49 "reading in job" kept as "reading in Job"; prophetic meeting place ("eom") garbled, dropped.
+- 06:25-06:35 hymn fragment decoded "Stand up, stand up for Jesus, ye soldiers..." (standard hymn wording); rest of line unintelligible, not reconstructed.
+- 08:21-08:34 rapture wrongly presented "and whatever" trailing fragment dropped; no [unclear] needed as sense complete.
+- 11:55-12:16 song title/syllables ("SKU") garbled; rendered generically as "that song", behaviour point kept.
+- 12:47 "apost danim" father's name garbled; rendered "my father, the apostle", name not guessed.
+- 14:14 "start in a Bacher" decoded "batcher" (makeshift structure) by sense; uncertain.
+- 16:44-16:47 evaporation call-response rendered as prose.
+- 17:21 "mom yog" mother's name/occasion garbled; rendered "my mum was having an occasion".
+- 17:27-17:35 "when I'm on auction" decoded "under the unction"; apostle referred to unnamed.
+- 19:25/19:34/21:37/27:57 "four gallon(s)" kept as spoken (Scripture: four barrels, 1 Kings 18:33-35); 27:57-28:03 "in the baron because he engaged north south east and west" partly garbled; rendered "in the barrels", north/south/east/west phrase dropped as unintelligible in context.
+- 21:55 "that man camel" decoded "Mount Carmel".
+- 25:14 "sound went and jacked the widow" kept as spoken (Nigerian English for moved/compelled her).
+- 28:48 "go and lentor" decoded "go and learn a trade" by sense; uncertain.
+- 29:43 place name ("karda") garbled, dropped.
+- 29:55-29:58 "he come highest you bless the school" decoded by sense as God blessing the school because he taught there; exact wording uncertain.
+- John 4:35 alluded ("after four months comes the harvest", 02:43 and 26:12-26:17)
+- 1 Kings 18:41-45 (sound of abundance of rain, little cloud like a man's hand, Ahab told to leave)
+- 1 Kings 17:1 (by my word it shall not rain; three and a half years)
+- 1 Kings 18:33-38 (four barrels/gallons of water on wood, fire licked up water)
+- Acts 2:2 cited at 15:39 as introduction, not yet read in this segment
+- Genesis 28:12-13 (Jacob's ladder, angels ascending first)
+- 1 Kings 17:9-10 (widow commanded to feed Elijah, met at city gate)
+- Romans 4:17 alluded ("call those things that be not", 19:18-19:20)
+- Matthew 16:24 alluded ("take your cross and follow Me", 13:43)
+- 30:08 "laan" decoded as Laban (Jacob's father-in-law, Genesis context).
+- 33:26 "Jerry before you were formed" decoded as Jeremiah (Jeremiah 1:5 paraphrase).
+- 35:26-35:51 wealthy cement figure ("dang... distributor of cement"): name not stated in text; rendered generically as "a certain wealthy man" / "that man" to avoid guessing, though sense points to a well-known Nigerian cement magnate.
+- 35:51 "CH PA joh said that any gospel that cannot transform the society...": speaker of quote garbled; quote kept unattributed.
+- 36:?? "Church Gade Road" garbled place/road name dropped; rendered "on the road here".
+- 37:30-37:35 "here is M house but the of the Hidden the Arab" garbled; sense rendered as people outside Christ still God's children as God of all flesh; specific groups dropped.
+- 38:52 "a took off" decoded as Ahab took off.
+- 39:16 "with his leg he at The Chariot" decoded as Elijah outran Ahab's chariot (1 Kings 18:46).
+- 40:34 "out of apostle chap 2:2" decoded as Acts chapter 2 verse 2.
+- 41:54-42:16 secular artiste name in captions ("asake") not kept; rendered "a secular artiste". Song lyric fragment garbled and dropped.
+- 43:04 "a culturation" decoded as acculturation.
+- 44:27-44:43 "Nar... COV... ATM... sell dollars" partly garbled; rendered by sense (capturing movement in spirit, business ideas, packaged sounds); "ATM" rendered "in the natural".
+- 45:31-46:23 song/energy passage decoded by sense; "shacking you" = shaking you; "trap it down in pain" = trapped in writing (pen).
+- 50:33 "roak numma" decoded as ruach, pneuma.
+- 52:20 film actor exclamation garbled, dropped.
+- 54:42 "trailer hit pie bus" decoded as trailer hit a bus; 54:49 "prish" dropped; driver/driver's account 54:58-55:30 decoded by sense, speaker attribution smoothed.
+- 57:54 song line rendered "You will never leave me nor forsake me" (standard wording).
+- 59:17-59:46 "sound of abundant ring", "inspiration Wars" decoded as sound of abundant rain / inspiration, things falling into place.
+- 01:04:51 "I need a better amen" and similar prompts omitted.
+- 01:00:36 "cpcg" garbled in bank/block-supplier illustration — dropped, rendered as reported speech about block supplier.
+- 01:01:19 "that deoo was giving his story" — name/title garbled; rendered "A man was giving his story" (military career, SUV).
+- 01:01:39-42 "wasasa/usasa" place for chicken — not guessed (possibly Wuse, Abuja); rendered generically "going out to buy chicken."
+- 01:02:47 "do Abuja" light source; kept Abuja only (clear later).
+- 01:02:52 "is soosi" garbled — dropped.
+- 01:03:50 "exper from House on the Rock" = experts (sense clear); 01:07:38 "Pastor Matthew" name dropped to "Pastor" (not verified).
+- 01:04:47 "new mechano of 150 or 200 KV" decoded as new generator 150/200 KVA by sense.
+- 01:05:46 "na down" = knelt down (sense).
+- 01:10:05 "your mod P" garbled — dropped; serene-atmosphere illustration kept.
+- 01:11:18 "people like KES... red golf... beautiful Dre" — name garbled, rendered "a brother"; Golf car and praise music kept. "from J you be hearing my love" garbled, dropped.
+- 01:12:22-01:12:49 Friday function food passage heavily garbled ("little cup of water", "in the cop", "pastor we have B") — marked [unclear] x3 in text; consecration point kept.
+- 01:14:03 "apost D message of yesterday" — name garbled, rendered "the message of yesterday about a pure heart."
+- 01:14:39 "give young Pastor Mike they say" — name possibly garbled; rendered "Give a young pastor a mic" (mic/mike sense).
+- 01:15:08-13 children's names ("Z way") garbled — dropped, rendered generically daughter/brother.
+- 01:16:15 "Azu... isand... pmos" = isle called Patmos, Revelation 1:9 standard wording.
+- 01:17:34 "they carry their..." object garbled — [unclear] in text; native-doctor/shrine contrast kept generically. 01:17:42 "okayo" dropped.
+- 01:20:52 "friend in worry" place garbled (possibly Warri) — dropped, "one of my friends."
+- 01:21:28 "RS day" garbled — dropped; dying-daily point kept.
+- 01:23:19 "look at she coming to church" person garbled — rendered "a man coming to church" per following "let this man start seeing money."
+- 01:24:33 "thank you sir for your advice SUV but fer je" garbled — rendered SUV came in January, shared with friend. "one black heav" = one black vehicle.
+- 01:25:09-34 campus woman passage: "advising Us in campus", "lining up for cancer" decoded as counselling by sense; "AO fell everywhere" dropped.
+- 01:26:34-01:27:22 healing-meeting place names garbled ("in on", "Mone", "em road", "IG cabinet", "Thea", "Suka") — all dropped generically. "father was an IG cabinet" not decoded.
+- 01:28:19 "God's servant BR Maas" name garbled — rendered "God's servant." 01:28:40 "are you anony... School in UK" garbled — rendered as recognition/classmates by sense.
+- 01:28:59 "M house / Mom house" — rendered "the house/her house" (woman who advised saving); identity not guessed.
+- Amounts kept as heard: 500,000; technical payment 350,000; AC pair 355,000 x4; daily 15,000. Currency naira only where stated (stage light millions of naira).
+- 01:30:04 "institution" rendered generically as "school" (no institution name given/guessed).
+- 01:30:21 "you can't beat God to eat every day" — rendered "You cannot beat God. [unclear] every day"; the exact clause about daily provision is unintelligible in captions.
+- Money figures kept exactly as captioned (30,000; saved 200; dealer prices 450/400; dropped 200, then another 100) without adding a currency or "thousand" that the captions do not state. "GOL three / golf" decoded as Golf 3 (car model).
+- 01:30:51 "while they are still Gathering their tight I'm still waiting" — rendered "while they are still gathering, I am still waiting"; "tight/tithe" dropped as garbled.
+- 01:31:05 "people you see tring today" decoded by sense as "people you see trekking today."
+- 01:31:07 "don't do gag" decoded as Nigerian Pidgin "do not do gra-gra" (showing off).
+- 01:31:15–01:31:21 "one stage of their face of battle... eh you didn't call them" — rendered "one phase of their battle and begin to brag"; trailing garbled clause dropped.
+- 01:31:57 "B thing my car came out of trouble" decoded as "But think about it: my car came out of trouble."
+- 01:32:12 "force of usuka" — [unclear] in transcript; word unintelligible, not guessed.
+- 01:32:15 "reaction everyy healing meeting the next day bam" — rendered "[unclear] the healing meeting the next day"; connective garbled.
+- 01:32:39–01:32:46 baby crying 10 p.m. till daybreak, "holding M to preach" decoded as holding the microphone; "yet he left" dropped as garbled before "yet I did not take offence at God."
+- 01:32:49 "all that came for job is how job will insult God" decoded as "All that came against Job was about how Job would insult God" (Job reference, no verse quoted).
+- 01:32:59 "you calling it B that's not B it's witchcraft stand for the Heaven" — B decoded as "battle"; "stand for the Heaven" dropped as garbled.
+- 01:33:06 "I want you come up some of you there's no Sky we can talk about here" — dropped as garbled; kept the clear sense "It is too early to give testimony; that is why you see me calm."
+- 01:37:20 "we have hit 90 here" kept as captioned (90, presumably attendance; not specified).
+- 01:37:48 "the upper room was 120 days they waited" rendered "In the upper room there were 120, and they waited for days" (speaker's wording preserved in sense, not corrected to a verse).
+- 01:38:09 "not consciousness of demon but they they well in you need to well up well on it on it" rendered "not a consciousness of demons, but something that must well up in you. You need to well up."
+- 01:38:30 "some people meet battle and they talk batt they die of" rendered "Some people meet battle and they die off"; garbled middle dropped.

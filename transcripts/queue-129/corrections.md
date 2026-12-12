@@ -1,0 +1,69 @@
+# Corrections / uncertain decodes — Queue 129
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (6) or rendered by clear sense / dropped where the garble was a non-essential modifier:
+
+- Throughout: "auction" → "unction"; "bong great / bong" → "Borngreat"; "Puma" → "Pneuma"; "cabash"-type sound effects rendered as prose actions; "steer your spirit" → "stir your spirit"; "seron spirit" (28:16) → "discerning spirit" by sense (flagged).
+- 15:23–16:07 opening exhortation: "protocol of catching up with the anointing" kept as spoken; assumption/science contrast rendered by sense.
+- 17:48–18:54 camera rebuke: "infragement" → interruption rendered by sense; "okija" shrine reference rendered generically as a shrine, no place guessed; "T trees" → trees.
+- 19:00 "Barack Jun" junction name dropped as unresolved.
+- 19:48–20:41 "Papa haen / brother heing" → Papa Hagin / Brother Hagin; "Rema" → Rhema Bible Institute; "watch dishes" → washed dishes.
+- 20:53–21:13 "AER" → usher by sense (flagged); security/media kept.
+- 22:36–22:53 "Angelic being the Mandate... release that ultr" → angelic beings, the mandate, release that utterance, by sense.
+- 25:37–25:56 musician names: "mey / messy" → Mercy by sense (flagged); other musicians not named by him and not guessed.
+- 25:59–26:18 "bong... I Spark all remember b i teaching" rendered by sense; fragment dropped.
+- 27:11–27:15 mechanic/car detail garbled, kept as [unclear].
+- 28:14–28:28 "suspicion replacing the seron spirit" → discerning spirit (flagged).
+- 29:44–30:04 maturity/unction declaration skipped per rules.
+- 30:08 "1 Kings 17: 7 to8" as captioned.
+- 31:36–32:46 Saturday/Sunday worship history and John 4 Samaritan woman rendered as spoken; "Venom" → venue.
+- 33:03–34:16 MTN alert, chained-dog experiment and stronghold teaching rendered by sense; "cumbai" later (01:03:14) → cucumber.
+- 35:40–35:45 "a mil" → Emmaus by sense (flagged).
+- 36:46–37:44 "Brook Chariot" → brook Cherith; ravens/bread/meat completed to 1 Kings 17 sense.
+- 38:29–38:52 Ephesians 4 gifts completed to standard wording.
+- 40:42–41:11 Abraham/Abimelech ("abim"), Lot separation rendered by sense; references not cited by him.
+- 41:19–42:24 Genesis 21 Hagar/Ishmael drama: stage directions skipped; "JCB knifes" student aside garbled, kept as [unclear] in the sentence it belongs to (42:53–43:03).
+- 42:42–42:49 "num domain" → Pneuma Domain; drama unit banned as spoken.
+- 44:42–44:52 "calaba" → Calabar.
+- 45:05–49:28 singing and restoration declaration skipped; "Kong" drum sound not transcribed.
+- 49:49–50:45 Genesis 21 retelling rendered by sense; football score picture kept as spoken.
+- 51:45–53:31 brook-drying teaching; "in the Queue" → on the queue (second Adam) by sense.
+- 54:35–55:25 Kaduna meeting: "Cardona / karduna" → Kaduna; "just Apostolic of a kaduna city flame... not in global flame" rendered generically, meeting name not guessed; ninety days/eighty-six days as captioned (72 also captioned, dropped).
+- 55:44–56:19 1 Kings 17:4 reading completed to standard wording.
+- 56:27–57:21 mandate command date 4 June 2004 as captioned; "announc to Wich is here" rendered by sense; Yahoo boys kept as spoken.
+- 57:34–59:04 door-locking directions kept as teaching on order/time; "beo" crowd word dropped; principle/principality rendered by sense.
+- 59:38–01:00:18 principality territories and names garbled ("OFA", "bo is a principality of P", "apost is a principality of J... come to J") rendered generically, no place guessed.
+- 01:00:20–01:00:52 "enu town" → Enugu town; "new my mean breath" → pneuma means breath.
+- 01:01:36–01:02:36 NYSC, parents as natural brook, 1 Kings 17:7 reading completed to standard wording.
+- 01:03:07–01:04:12 Egypt garlic/cucumber, "saying" continuous tense rendered by sense.
+- 01:04:24–01:06:07 ordination/oath/leadership and marriage anti-covenant teaching rendered by sense; text-message context not in recording.
+- 01:06:09–01:07:48 "zarap... zidon" → Zarephath, Zidon; "KRON / brooka" other brooks dropped as unresolved; unknown/known source rendered by sense.
+- 01:07:51–01:09:50 Lagos engineer: "mut Muhammad airport" → Murtala Muhammad Airport; "Oka" → Nsukka by sense (flagged); salary and 76,000 figures as captioned; "deia" other sources rendered generically.
+- 01:10:06–01:10:45 young-lady marriage prophecy skipped entirely per rules.
+- 01:11:28–01:15:35 Scripture Union brother: liver diagnosis, Medical Centre, lab scientist, Nazareth unbelief rendered as spoken; "handu your gift" → handcuff your gift; "bam bam Blind Eye" rendered as prose; "Imam" kept as captioned.
+- 01:16:52–01:18:19 tribalism/Igbo/Hausa songs, Cameroon French songs, "pi usuka call song" → pick a Hausa song by sense (flagged).
+- 01:18:19–01:18:45 Redeem pastor not named in captions, rendered generically; seventeen years as captioned.
+- 01:18:55 "Isaiah 4610" kept as first cited, with his correction to Psalm 46 at 01:20:09–01:20:12.
+- 01:19:10–01:19:21 places people urge the childless couple to visit garbled, rendered generically.
+- 01:19:35–01:20:07 "Lo in ki State... ite Bridge" → Lokoja in Kogi State, bridge name dropped as unresolved.
+- 01:20:29–01:21:21 "genos Co" → ginosko; basin/face image rendered by sense.
+- 01:22:01–01:30:05 singing, individual declarations and impartation skipped; teaching sentences either side kept.
+- 01:30:44–01:32:26 good Father, blood validity, "CJ" young preacher kept as captioned; "Psalm 52:1 2 Chronicles 66:9" → Psalm 52:1; 2 Chronicles 6:9 as cited by him (flagged, kept as spoken).
+- 01:32:33–01:38:14 personal prophecy to a man skipped entirely; hometown name not transcribed.
+- 01:38:23–01:40:25 chain-and-punk young man, widow/responsibility teaching rendered by sense; declaration skipped.
+- 01:40:36–01:43:09 Psalm 52:1 completed to standard wording; Baal/Ethbaal ("edbar"), Ahab/Jezebel, chronos/kairos ("Kronos / coros / carious") rendered by sense.
+- 01:43:12–01:44:55 offence/blame/witchcraft teaching; "basle" → backslide; owl imported to Saudi and witch cat rendered as spoken.
+- 01:44:55–01:47:53 wife/animal advocate, rat, court, married from the East, courting vision: "Papa n" name garbled, kept as [unclear]; general's uniform supplied in brackets.
+- 01:48:14–01:49:51 Acts 24:16 completed to standard wording; "scandalism" offence message title rendered as "Offence-Free Zone" by sense (flagged); communion on the 20th as captioned.
+- 01:49:51–01:50:28 1 Kings 17:8 ("First Kings 78") and Zarephath/Zidon rendered by sense.
+- 01:50:34–01:55:28 NYSC story: Enugu/Nsukka, Methodist parsonage, Pastor John kept as captioned; senator's name and hometown garbled, kept as [unclear]; "shine / sh her" traditional worship rendered generically; Bright/Society for Family Health as captioned; green snake, Harrison from Delta/Finland, Salem City, eight years forest-to-city as captioned; town of snake worship dropped as unresolved.
+- 01:55:54–01:59:42 poultry/pastoring, snake and water, onoma, A. A. Allen, rain testimony: woman and town names garbled, rendered generically; Wednesday 11:59 p.m. limit as captioned; "caller of money" kept as spoken.
+- 02:00:00–02:02:14 five points recap; Papa Hagin drive story: visitor and bishop names garbled, kept as [unclear] (two instances); seminar place rendered generically; seventy-five/two hundred praise counts as captioned.
+- 02:02:14–02:11:54 praise, singing and prophecy skipped; Yahweh/Messianic and thirty-years eating Christ teaching kept.
+- 02:12:45–02:16:04 Ezekiel 37:1 completed to standard wording; valley/mountain, utterance of the mighty, general's army lectures rendered by sense; personal impartation skipped.
+- 02:16:30–02:21:25 singing and Nsukka cancellation declaration skipped; quick-charge song teaching kept.
+- 02:21:25–02:23:47 Ezekiel 37:4–5 completed to standard wording with his dry-brook application kept; led prayer and individual declarations skipped.
+- 02:23:47–02:24:17 2 Kings 3:16–17 named as "2 King chapter 316-17"; Exodus lamb eaten in a hurry rendered by sense.
+- 02:24:21–02:26:52 ten-digit money prophecy, singing and declarations skipped; five-things reminder kept.
+- 02:26:52–02:28:09 2 Kings 3:16–17 reading completed to standard wording; "dishes" → ditches; domiciliary account currency garbled, rendered as [pounds] by sense (flagged); seven bank accounts as captioned.
+- 02:28:52–02:30:52 communion-as-supper teaching; double bread/double harvest, priestly garment supplied in brackets; closing singing, prayer and blessing after 02:30:52 skipped.
+- The 6 [unclear] retained are at 27:11 (mechanic detail), 42:53 (student-fellowship aside), 01:46:53 (Papa name in wife's vision), 01:51:03 (senator name), and 02:00:35 and 02:01:02 (visitor to Papa Hagin and the bishop in the drive story).

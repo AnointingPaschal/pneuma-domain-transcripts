@@ -1,0 +1,82 @@
+# Corrections / uncertain decodes — Queue 122
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (2) or rendered by clear sense / dropped where the garble was a non-essential modifier:
+
+- Throughout: "auction" → "unction"; "Num domain" → "Pneuma Domain"; "cabash" → praying in tongues; "bulock" → "bullock"; "baron/baring" → "barrel"; "au/ALT" → "altar"; "harest" → "harvest"; "Vibes" kept as his spoken term.
+- 00:00–00:37 opening fragment rendered by sense; recording starts mid-sentence.
+- 00:50–01:06 "Fant … ever water" → coloured drink and water fetched for the drama; brand detail dropped as unresolved.
+- 01:30–02:36 1 Kings 18:30–33 completed to standard wording.
+- 02:41–02:55 "four barrels … one for each pole" kept as spoken (north/south/east/west).
+- 03:37 "Pastor Dave" as captioned; 03:43–03:46 climbing aside rendered by sense.
+- 05:18–05:24 "cleansing of the Water by the word" → Ephesians 5:26 in substance.
+- 06:14 "three bar with water" → barrels of water (1 Kings 18:33–34).
+- 07:16 "I don't have LEF nor transfer" → "I do not have leave nor transfer" by sense (flagged).
+- 08:20–09:24 evening sacrifice / curtain / Colossians 3:16 completed to standard wording.
+- 09:36–09:50 "author in Num domain … weaks are not for burier" → Pneuma Domain; weeks not for burial, by sense (flagged).
+- 10:15 "cave of adulam" → cave of Adullam.
+- 13:26–13:43 1 Kings 18:36 completed to standard wording; chanting after it skipped.
+- 15:43–16:24 UNN registrar / campus class story in skipped personal segment; not transcribed.
+- 17:14–17:22 "Prophet Emmanuel kurri … Apostle Dana" names unresolved, dropped from transcript (segment largely declaration).
+- 20:59 "aposto DS of anient gate Ministry" song reference dropped as unresolved.
+- 21:31–21:48 altar/fire teaching rendered by sense.
+- 22:56–23:20 1 Kings 18:37 completed to standard wording; "B" → Baal.
+- 26:04–26:53 1 Kings 18:38 completed to standard wording.
+- 28:00–28:16 Friday bishop unnamed, kept generic.
+- 29:01–29:49 first-reading satire rendered as spoken; "St Bon great chapter Salem City" kept as his joke.
+- 31:30–32:08 drummer/keyboardist names unresolved, rendered generically.
+- 33:20–33:47 forest churches / thirty-five pastors as captioned.
+- 34:01–34:36 "PT" → Port Harcourt; "recognize the boa" → recognise the man of God / landlord apostle, name dropped as unresolved; "salvation Ministry" → Salvation Ministries (flagged).
+- 35:08–35:18 "consulted AG … Professor" → Assemblies of God and a professor, by sense (flagged).
+- 36:01–36:25 elder-wife ordinance illustration rendered as spoken.
+- 37:35–37:42 servant's little cloud completed from 1 Kings 18:44.
+- 38:04–39:47 Abuja retreat / Apostle Danjuma / young apostle of prayer; lounge details rendered by sense, young apostle unnamed.
+- 39:48–40:47 dollars at airport and ex-governor rendered as spoken, governor unnamed.
+- 41:24–41:46 Philippians "that I may know him" and Luke 18:1 completed to standard wording.
+- 42:20 "apost AR" → Apostle Arome by sense (flagged).
+- 43:27 "Pastor K" → Pastor Kay as captioned elsewhere in archive (flagged).
+- 44:26–44:34 Dominion City encounter rendered as spoken.
+- 46:26–46:51 David / Coniah / Jeremiah rendered by sense.
+- 47:31–48:00 Abuja landlord's mosques / Zaria as captioned.
+- 48:22–48:35 fuel/gas figures as captioned (1,300; one hundred naira offering).
+- 49:35 "unuka" → Nsukka.
+- 50:03–50:36 Acts 2:2 completed; "120 days" rendered as many days (120 is the number of disciples, flagged).
+- 50:39–51:43 Revelation 1:9–11 and 4:1 completed to standard wording; "pmos" → Patmos.
+- 52:28 "habal" → herbal worship by sense (flagged).
+- 53:57–54:18 white-garment church / 6 a.m. sound rendered by sense.
+- 54:40–59:58 mad woman, Don, Amobi, Yoruba drink seller, roundabout portals, seven portals rendered as spoken; place names as captioned or generic where garbled.
+- 01:01:09 roundabout name garbled, dropped; 01:01:27–01:01:45 shrine behind welding company rendered generically.
+- 01:02:26 John 8:29 as captioned; 01:03:21 Romans 8:26 completed to standard wording.
+- 01:04:14 "kalista" → Callista as captioned (flagged).
+- 01:06:10 "Bishop's confession abouta in 17" → bishop's confession about Nsukka in 1786, from 01:53:48–01:53:55 (flagged).
+- 01:06:42–01:07:42 November 26 image / development rendered as spoken; "it3 … B" development names dropped as unresolved.
+- 01:08:16–01:08:28 fifty-two cars as captioned.
+- 01:11:30–01:12:41 African Magic / Igwe's palace / Benny Hinn ("Ben") rendered by sense (flagged).
+- 01:12:54–01:13:02 ultrasound / MRI scan rendered by sense.
+- 01:13:26–01:14:15 bishop's soundtrack and keyboard realm rendered by sense.
+- 01:17:18–01:17:46 "Ancient Word, ever true" hymn as captioned; "aent" → ancient.
+- 01:18:21 "ananas" → Ananias; 01:18:40 "kenos" → Cornelius.
+- 01:19:49–01:19:56 two [unclear] retained (a place and a person in the cultural-sound aside, unresolved).
+- 01:19:59 "New agan Road" → New Agan Road as captioned (flagged); Seventh-day Adventist church.
+- 01:20:17–01:21:21 town, Wukari, Reverend Solomon, Dyna vehicle rendered as captioned/by sense.
+- 01:22:10 "Colossians 1:3" → Colossians 1:13 (translated into the kingdom; flagged correction).
+- 01:22:36–01:26:34 Andrew, lodge bed-dragging, church secretary, Starlet, yam load, Borno/Yola/Askira Uba mission rendered as spoken; several town names generic where garbled.
+- 01:27:51–01:29:33 Boniface baptism name, St Joseph Catholic Church, grandma's name, Kaduna renaming rendered as spoken; hometown name dropped as unresolved.
+- 01:29:50 "NABA" → Naboth by sense of the name-meaning point (flagged).
+- 01:30:00 semi-permeable / semi-impermeable membrane as captioned.
+- 01:32:29–01:34:47 hometown deity name unresolved, rendered "the deity"; James 2:10 as captioned.
+- 01:34:53–01:35:29 Daddy Abraham, Sunday, Theophilus Sunday rendered as captioned.
+- 01:36:03–01:36:44 Enugu melon food / witch producer rendered as spoken; Mark 16:18 in substance.
+- 01:36:50–01:38:29 December 22 rice/cow honouring rendered as spoken; spiritual father in Jos as captioned.
+- 01:39:21–01:39:27 "CH cars and Bishop or ear" → Chris Oyakhilome and Bishop Oyedepo by sense (flagged).
+- 01:39:42–01:41:52 22 December kidnappers / Presco / grasscutter / two million ransom rendered as spoken.
+- 01:42:45–01:43:09 Acts 2, 1 Thessalonians 4:16–17 (captioned 4:1,17–18), John/Revelation recap completed.
+- 01:44:24–01:44:38 branches/Lagos branch rendered generically.
+- 01:45:37–01:46:04 Judges/Gideon retold; 01:47:47–01:48:09 2 Kings 6:24 and 7:1 in substance.
+- 01:49:40–01:50:30 John 4:37–38 TPT/KJV completed; "apostolos" as captioned.
+- 01:50:36–01:51:50 Genesis 8:22, Psalm 1:3 (captioned verse 1), Revelation 22, Hebrews 12:24 completed to standard wording.
+- 01:53:11–01:53:34 Atama family name kept as captioned.
+- 01:55:03–01:55:52 Zechariah 10:1 completed; 2 Kings 3:16–17 named only.
+- 01:56:59–01:58:04 fake-prophet/musician warning and Samson rendered as spoken; names dropped as unresolved.
+- 01:58:54–01:59:07 fourteen years of harvest realm began seven years ago, as captioned.
+- 02:01:06–02:02:41 cultivating spiritual sound list kept; suit/announcement asides condensed.
+- 01:19:49 and 01:19:52 are the 2 [unclear] retained in the transcript.

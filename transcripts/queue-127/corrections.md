@@ -1,0 +1,49 @@
+# Corrections / uncertain decodes — Queue 127
+
+Caption quality poor in worship, fair-to-poor in teaching; Nigerian English and Pidgin heavily misheard. No [unclear] retained in the transcript; uncertain decodes were rendered by clear sense, generically, or dropped where the garble was a non-essential modifier, name or place:
+
+- Throughout: "Chariot" → "Cherith"; "auction" → "unction"; "latan / latan spirit" → "leviathan"; "usuka" → "Nsukka"; "Numa / human domain" → "Pneuma Domain"; "Bor great / bong" → "Borngreat"; "Remma" → "Rhema" (in skipped testimony); "puppet" → "pulpit"; "sauce" → "source" where sense requires; "AA / aor" → "aura".
+- 01:21:52–01:22:26 mission-school/CRK and Salem City bank/school/eatery details rendered by sense.
+- 01:24:28–01:26:29 1 Kings 17 reading completed to standard wording; "teach bite" → "Tishbite", "zaper / zedon" → "Zarephath / Zidon", alternate-verse reading by Pastor Dennis rendered in prose.
+- 01:28:24–01:29:03 "b b a l" → "Baal"; Jezebel's father's name rendered as Ethbaal (1 Kings 16:31) by sense of "name of the Baal" (flagged).
+- 01:32:53–01:33:26 Mount Carmel contest and "400 prophet" kept as spoken (450 in 1 Kings 18); fire prayer completed by sense.
+- 01:33:31–01:33:54 "Bain with God" → "bargain with God"; "Santos" dropped as garbled.
+- 01:38:30–01:42:53 song lines ("inside me, Yahweh inside me", "greater is he") summarised; "AA inside you" → "ulcer inside you" by sense of the sickness list (flagged).
+- 01:44:43–01:45:18 brook names: "G" → "Gihon", "Kishon", "KRON" → "Kidron" by sense (flagged); 1 Samuel 30:7–10 as captioned, Besor supplied later at 03:32:10–03:32:22 by sense.
+- 01:46:41–01:47:09 celestial/garden/Judas-Thomas sequence rendered by sense; fragments dropped.
+- 01:48:44–01:48:53 online-viewer prophecy skipped entirely per rules; city and dates not transcribed.
+- 01:50:10–01:50:33 national-government prophecy skipped entirely per rules.
+- 01:55:38–01:56:21 Baptist/brook and forest-ministry illustrations rendered generically; "one B great" → "one Borngreat".
+- 02:00:53–02:01:02 "Suka Suka high school and urban girls … F Mina … Lagos canel" → Nsukka high school, a far university, people from Lagos; school names dropped as unresolved.
+- 02:01:52 "Ino Cold Stone" → "Cold Stone" ice cream by sense (flagged).
+- 02:05:19–02:07:42 Pastor Mike illustration as captioned; wife's delivery and money appeal summarised, no figures beyond his spoken threshold kept in teaching.
+- 02:10:08–02:10:14 "bought me a cow … given 52" → "bought me a car … given [cars]"; number dropped as garbled (flagged).
+- 02:11:02–02:11:10 accident story: "cast from assulted" → "car somersaulted" by sense.
+- 02:11:30–02:11:56 wife/mother food aside rendered by sense; names dropped.
+- 02:14:35–02:15:20 and 02:23:32–02:24:37 account numbers and BVN reference spoken aloud deliberately omitted (personal identifiers); balance figure omitted.
+- 02:15:22–02:15:57 professor/doctor anniversary story: names and town rendered generically ("a professor", "a doctor", Jos kept as captioned).
+- 02:16:29–02:17:10 South Africa/Soweto recollection: "Sanga" material rendered generically as fake-prophecy era; no name guessed.
+- 02:20:35–02:20:46 "Pastor chrisom / Pastor Chris" → "Pastor Chris" as captioned.
+- 02:22:54–02:23:12 online church/pastor insult words rendered generically in brackets; "Ula" dropped as unresolved.
+- 02:26:01–02:27:14 offering/gas figures kept as spoken (100 naira, 1,300 per litre, 30 litres, 300–400 thousand a month).
+- 02:29:18–02:30:18 herbalist/lookalike and apprenticeship illustrations rendered by sense; "do boy" → apprenticeship.
+- 02:30:27–02:33:28 Dubai visa story: place/name details rendered generically; "broke his FAL" → "broke his leg" by sense; "crotch" → "crutches".
+- 02:34:46–02:39:38 witchcraft/mother-in-law/Igala proverb material rendered by sense; "eala / aqu" → "Igala" by context (flagged); daughter's course rendered as medicine in brackets.
+- 02:42:37–02:42:44 Abuja mindset comparison garble rendered generically.
+- 02:43:01 Job 41:1 as captioned; leviathan water-boiling description kept as spoken.
+- 02:44:53–02:45:03 Job 41:1 quotation completed to standard wording.
+- 02:47:28–02:47:48 Isaac wells: "pour sound" → "poured sand", "rot" → "Rehoboth".
+- 02:52:49–02:53:41 raven meat/Ahab's palace, angels/manna, Genesis 18 and cherubim rendered by sense; "101" kept as his spoken eating pattern.
+- 02:56:01–02:57:33 hotel (40,000 a night) and Shoprite/Chicken Republic favour stories as captioned; "shop price" → "Shoprite".
+- 02:59:20–03:02:04 dollar prophecy figures kept as spoken (185, 25/55/101/52/5.5 million, 400, 1,000); camp-meeting and business-crash details rendered by sense, business name not given.
+- 03:02:04–03:03:04 AC/generator: "tear robber" → "tear-rubber" (brand new), "15 KB / 150 KV" → "150 KVA" by sense.
+- 03:04:10–03:09:57 Igala/Yoruba/Igbo marriage-list material: "a Gala / Euro / eand" → "Igala / Yoruba / Igbo land" by context (flagged); list items (toothpaste, toothpick, wrapper, broom) as captioned; "Rashid" garble dropped.
+- 03:10:53–03:12:15 named unmarried men: most names dropped, Kingsley and Yinka kept as captioned; bribe aside rendered generically.
+- 03:14:15 "house of Callos" → "house of Cornelius"; 03:15:17 "May Dy the brook the S" → "they may dry the brook" by sense.
+- 03:17:03–03:18:24 marriage compatibility/makeup material rendered by sense; "Olo" → a waster, in brackets; "bom bom" kept as spoken idiom.
+- 03:19:41–03:21:11 house-building family: names rendered generically ("a general's family", Jos kept); "Shing room" → guest room in brackets.
+- 03:21:57–03:22:08 "bisz … Bob risky" → "bewitched … Bobrisky" by sense (flagged), kept as spoken.
+- 03:23:11–03:25:20 POS/offering and Mercedes material rendered by sense; "Shan" → "Shoprite" by sense (flagged).
+- 03:26:12–03:29:47 BMW/Corolla/police and Maitama/Kakuri material: "met" → "Maitama", "kaduna kakri" → "Kaduna, Kakuri", "Jonathan Street" kept as captioned; hotel name withheld by him and not guessed; suburb names otherwise dropped.
+- 03:31:36–03:33:11 1 Kings 18:40 completed to standard wording (brook Kishon); five classes of brooks preview rendered by sense.
+- 03:37:51 onwards thanksgiving/testimony and closing declarations skipped entirely; names there not transcribed.

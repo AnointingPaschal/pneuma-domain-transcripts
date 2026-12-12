@@ -1,0 +1,68 @@
+# Corrections / uncertain decodes — Queue 130
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard, with long caption gaps. Uncertain decodes kept as [unclear] in transcript (33) or rendered by clear sense / dropped where the garble was a non-essential modifier:
+
+- Throughout: "higher real / heran / irm Apostolic Network" → HIRAN Apostolic Network; "auction" → unction; "puppet/poop" → pulpit; "cabash"-type tongues renderings dropped; "solish" → soulish; "auction" and "instigation" kept by sense.
+- 23:38–23:45 cooling-system aside kept as spoken; 24:29–24:40 Thursday explanation rendered by sense.
+- 26:47–27:04 "higher R Apostolic Network … had of H heand before October" → HIRAN, heard of HIRAN before October last year.
+- 27:07–27:12 "him Ferdinand and the rest of this pastors" → name dropped as unresolved; "the pastors within" kept.
+- 28:52–28:57 "in 92 … house of planting" → Psalm 92 (planted in the house of the Lord), flagged.
+- 29:51–30:42 marriage-teaching passage rendered as spoken; "Dy 90%" → divorced, ninety percent.
+- 32:11–33:26 Android download/install illustration; captions stop mid-sentence at 33:26 and resume 40:40 — gap documented, not filled.
+- 40:40–42:47 energy/filter/child-singing passage rendered by sense; "agent fully you suce in of denominational sickness" rendered generically.
+- 42:47–43:55 fathers/Zaria/Mummy marriage recollection garbled; rendered by clear sense, names dropped.
+- 44:22–44:56 Lagos pastor: "made himself s Uno from Canon" → made himself a eunuch (flagged); "umu in a local government of Anar State" → a local government in Anambra State, town dropped.
+- 45:06–45:19 "Bishop an" → Bishop Ann (as captioned); children's church passage by sense.
+- 45:56–46:04 "can I use out they're doing barazana" → kept as [unclear]; no guess.
+- 46:51–47:19 "s man" → that man; "speak Grandma" → speak grammar.
+- 47:29–47:52 Elijah/Baal: "deal with well" → deal with Baal; "behind the sco" → behind the scene.
+- 47:52–49:14 137 books recollection; "bongate / bngr" → Borngreat; "Dr PA is coming TOA" → Dr. Paul is coming to town (flagged).
+- 50:14–50:49 incubation/baby recollection by sense; "25 minutes after 12" kept as spoken.
+- 50:51–51:54 activation/1984 encounter; names ("Ben", "bon bon") dropped as unresolved; "Parabola" → parables (flagged).
+- 51:57–52:35 professor/voltage recollection by sense; "bik" → back; "50 vote" → fifty volts.
+- 52:47–54:10 crusade invitations, signboard, campus fellowship; "num domain" → Pneuma Domain; "Holy Ghost campost Fellowship" → campus fellowship.
+- 54:35–55:35 malaria/Zoe-globin: "z globin" → Zoe-globin by sense of Zoe life (flagged); "passional" → personal.
+- 55:43–56:26 newlywed hug illustration by sense; "expiration" → experiential.
+- 56:26–57:16 unmarried pastor/barren women: "Ab" → Aba, "on" → Onitsha (flagged); "Pastor W Kum" → Pastor W. F. Kumuyi; "the Jack started walking" → the lame started walking.
+- 57:16–58:17 copy-and-paste prayer passage by sense; prophecy to individual woman at 58:28–58:46 skipped per rules.
+- 58:46–01:00:15 judgmental grace, witchcraft agenda, sacrifice/prosperity by sense.
+- 01:01:28–01:03:04 keyboard/worship programming, glycolytic pathway ("GIC pathway"), exam hall by sense.
+- 01:03:14–01:04:07 animal/Muslim illustration: land and animal names unresolved, rendered generically.
+- 01:04:21–01:05:10 "accredited agent of the OM poent" → Omnipotent; "sons of ska" → sons of Sceva; "lowest in the car" → lowest in the cadre.
+- 01:05:10–01:06:31 Babangida ("Bang"), coup d'état, quelea birds ("quiller Bears") by sense.
+- 01:06:36–01:09:57 one verse/six months, armed robbers, dialogue/monologue, app download by sense.
+- 01:09:57–01:11:48 scholastic/soulish realm, project supervisor, red biro ("red virro"), diabetic preacher by sense.
+- 01:11:48–01:14:25 counselling transmission, masquerades, faith comes by hearing; "salmon" → sermon.
+- 01:14:25–01:16:04 spiritual warfare, 2 Corinthians 10, left-hand scratching superstition, Dangote ("dang") by sense.
+- 01:16:04–01:17:40 versions of Scripture; "Wok / kenon / Heen" → Wommack, Kenyon, Hagin (flagged).
+- 01:17:40–01:19:59 wife's father in Anambra ("anara"), village house, Jeremiah 3:14 / Isaiah 54:5 (he first says 54:6, then 54:5; 54:5 is the husband verse, used).
+- 01:20:02–01:23:23 spiritual husband, incubus/succubus ("sinus"), shrine/masquerade belief by sense.
+- 01:23:23–01:25:14 Romans 8:16, John 1:11–12, 1 John 3:2, Hebrews 2:10 (he says 2:14; bringing many sons is 2:10, flagged), 2 Peter 1:3–4, Moses thesis.
+- 01:25:14–01:28:37 Acts 3:22 reading completed to standard wording; Peter under unction by sense.
+- 01:28:37–01:31:14 handover note, Moses/Elijah/Jesus, Gilgal/Bethel ("Giga / Better"); intermediate place names kept as [unclear] where unresolved.
+- 01:31:14–01:33:38 five stones, nineteen steps, Peter sinking, first/second Adam by sense.
+- 01:33:54–01:35:58 Naomi/Ruth/Orpah ("Opera"), two trees, flaming cherubim by sense.
+- 01:35:58–01:39:38 1 John 5:13, John 3:16 future/present, witch-at-window recollection partly [unclear], Atlanta award illustration, Zoe ("zo").
+- 01:39:38–01:42:23 symptoms/voltage fragment partly [unclear]; Bishop Ann intercession, 1 Corinthians 14, Philippians 1:19 ("one 19") by sense.
+- 01:42:23–01:45:16 June prayer month, wrapping/smoking Holy Ghost illustration, barracks ("Barack"), entering the Spirit, Bluetooth alignment by sense; singing skipped.
+- 01:45:16–01:48:56 supply of the Spirit, shrine deliverance, bought with a price; worship singing skipped.
+- 01:48:56–02:00:04 led prayer/tongues skipped; constitution declaration at 01:56 rendered in notes only.
+- 02:00:04–02:02:02 traditional sound, "Mom" visit, twelve centimetres dilation, Smith Wigglesworth ("SM one"), Billy Graham ("bil gramar") by sense.
+- 02:02:02–02:04:05 impartation ministration skipped per rules; falling/energy sentences kept.
+- 02:04:05–02:07:32 circumstances/word bank, palm tree, digestion, partitioning Scriptures by sense.
+- 02:07:32–02:10:02 definition one, entrance of the word, Psalm 119:130 (he says 119:120; entrance/light is 119:130, flagged), driving/toilet venues, English teachers by sense.
+- 02:10:02–02:12:44 over-packaging, entrance/light/understanding, nepios ("nepus"), John 6:63 by sense.
+- 02:12:44–02:16:15 atmosphere in the home ("Santos" kept as [unclear]), Ezekiel 2:2, attention vs listening, wife/phone, re-listening, "Good Morning, Holy Spirit" by sense.
+- 02:16:15–02:19:21 lion/police-dog ministry, daughter/monitoring (two [unclear]), military regimentation, centurion, Phoenician woman, widow of Zarephath ("zarat") by sense.
+- 02:19:21–02:23:01 Kumuyi, Deeper Life retreats in Kaduna ("kenden and marabo" partly [unclear]), "Prayer Made Easy" 1982, church location and St. Theresa partly [unclear].
+- 02:23:01–02:26:19 retreat village, okada, La Casera/Gala, Fr. Mbaka ("faka / Baka"), stolen wallet/$100, Port Harcourt ("poot") lady by sense; several place names [unclear].
+- 02:26:19–02:30:48 caption gap; nothing invented.
+- 02:30:48–02:33:49 preaching skill, India/South Africa, brook dried, protest by sense.
+- 02:33:49–02:34:46 personal marriage/money word skipped per rules; name and figure not transcribed.
+- 02:34:46–02:38:22 Resident Pastor Matthias ("Matas"), 73 Road, proposal story; place names ("OBO") kept as [unclear].
+- 02:38:22–02:41:23 forty-eight hours, church money, restaurant/food bank, Bishop Ann, Aba tent; "John apostle John man" name unresolved, rendered generically.
+- 02:41:23–02:44:44 Ezekiel 2:2, John 6:63, prophecy as exhortation/edification/comfort, Adeboye ("Pastor EA Enoch"), Redeemed Camp tent dimensions as spoken.
+- 02:44:44–02:48:17 sweet words, pastor's wife, campus sisters song fragment partly [unclear], Americana/children, Adwa forty-eight hours.
+- 02:48:17–02:50:27 Satan eating time, four definitions promised, Kenyon ("heon / e Kon") "Advanced Bible Study", colonizing the flesh by sense.
+- 02:50:27–02:54:15 Jude 20 ("June 20"), electrons, Hebrews 4 rest/Zion, thirteen ministers, condemnation, closing by sense; "[unclear] smoker" kept as [unclear].
+- The 33 [unclear] retained are mostly unresolved place names, song fragments and short garbled modifiers listed above.
