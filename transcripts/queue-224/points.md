@@ -1,0 +1,151 @@
+# Notable Points — Oneness with the Holy Spirit
+
+Speaker: Apostle Borngreat Clement · Uploaded 5 September 2024 · Preaching 25:37 – 03:06:35
+
+## Points
+
+- **Continuing oneness from John 15** — Opening John chapter 15, he continued the previous week's topical teaching on oneness with the Holy Spirit, insisting teaching must leave understanding to put to work, not merely stir emotion like a thirty-second video.
+- **God is our dwelling place** — From Genesis 2:7, Jeremiah 1:5 and Psalm 90:1, man was in God before coming to earth and God has been our dwelling place; in Him we live, move and have our being, and "in Christ" and "Christ in you" both depict oneness.
+- **Everywhere is God** — The apostolic believer hears God outside a church building; passing a mirror at night should reflect a verse in you, because everywhere you go, everything is God.
+- **Do things through the Holy Ghost** — "I can do all things through Christ" is a consciousness of the Holy Spirit within, incubating every thought around Him, so a lecturer can teach carryover students and a wife can address her husband through the Holy Ghost rather than through anger, and he apologises in the middle of the thought.
+- **Walk with the Friend** — The Holy Spirit is a Friend who has always helped him; the travel illustration that opens the second hour shows the cost of going a day early and the correction, "Return; you have to walk with the person of the Holy Spirit."
+- **Loved while a sinner** — God loved the believer even when he was a sinner, so he need not ask whether God loves him now as a son; put yourself inside the written word and speak it back to God.
+- **Created, then formed** — God created man spiritually in His image first and later formed man as an earth component; Genesis 2 introduces the created spiritual man to the formed man so he can function on earth, and God's regret in Genesis 6 was over the will placed in the soul, not over man himself.
+- **Renewing the mind** — God makes the believer a new creation spiritually while the believer's focus is renewing the mind and yielding to God's word; religion reverses this by making people fight to be spiritual.
+- **One spirit** — "He that is joined unto the Lord is one spirit" should be meditated on over and over rather than chasing higher verses, until oneness consciousness clears problems without even commanding them to go; perfect peace is shalom, prosperity and wholeness, not absence of trouble.
+- **The same life** — The life in the believer is not a different, merely human life from the life in Jesus: partakers of His divine nature, sons given power to become sons, born of the Spirit who is spirit.
+- **Consciousness activates** — Anything God has put in your life, consciousness activates it; fighting to retain that consciousness is the good fight of faith, and the water inside the man of God locates the water and treasure on the ground, as with Isaac's wells.
+- **Fruit by connection** — The fruit of the Spirit is singular, beginning with love, and is borne by connection to the vine, not prayed in as separate items; the branches show how beautiful the plant is.
+- **Lifted, not cut off** — The Father as husbandman does not cut the fruitless branch with a knife; in The Passion Translation He lifts and props it up, ties and tends it to resuscitate it, and the fruitful branch He prunes to yield a greater harvest. "I will never leave you nor forsake you" is the ground of that lifting.
+- **Eyes on the light** — Paul prayed for eyes of understanding enlightened, not for focus on the devil; the eagle flies toward the sun and its eye is charged by the sun, and the believer's spirit charger is God's word, the light. Taking the eyes off light disconnects the branch, and returning to scripture and messages re-sparks understanding.
+- **Study and the word in the mouth** — Growth is deliberate: study to show yourself approved, renew the mind daily, and remember angels hearken to the voice of His command, so visions without scripture to release cannot convert to earthly results.
+- **Servants become friends** — Jesus moves from the plant illustration to relationship: no longer servants but friends, because all things heard of the Father He has made known; friendship grows on knowledge, revelation and obedience, as Abraham was God's friend.
+- **Temptation in comfort** — The real temptation is when you have everything, as Solomon asked wisdom when broke and later imported wives; poverty can masquerade as virtue and faithfulness, and popularity must not replace consecration.
+- **Chosen for fruit that remains** — "Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain"; his own commission, repairers of the breach raising foundations of many generations, came with John 15:16 spoken repeatedly at Pastor Ambrose's house, and fruit comes by teaching, breaking ground and discipling, not hit-and-run.
+- **Utterance from consciousness** — The utterance coming out of your mouth is Him, provided your consciousness is on Him; healing from the glory realm, Peter's shadow, "it pleases the Holy Ghost and us," and a mouth with wisdom all flow from that blending.
+- **The Comforter's three convictions** — Walking John 16, the Holy Spirit convinces the world of sin, because they believe not on Jesus; of righteousness, because Jesus goes to the Father; and of judgment, because the prince of this world is judged. The first personality a sinner meets is the Holy Ghost, not Jesus.
+- **Righteousness is a place** — Righteousness in the New Testament is right standing before right living; "in righteousness shalt thou be established" means in Christ, for Christ Himself is our righteousness, and believers are already seated with Him, born into Mount Zion, as He is so are we.
+- **Rescue mission** — Satan, already judged and awaiting the lake of fire, recruits the young early; believers must get people born again young, let them confess Jesus' lordship and leave the rest to God, giving them the complete gospel rather than teachings of effort that end in condemnation.
+- **No condemnation** — New birth is by confessing Jesus' lordship, for the word "sin" is not in Romans 10, and there is now no condemnation; holiness keeps the walk easy, but salvation rests on Jesus alone.
+- **The Holy Ghost is the memory space** — "I have yet many things to say unto you, but ye cannot bear them now": the large memory space that download requires is the Holy Ghost Himself living in the believer, convincing people to listen.
+- **The Lord's Prayer fulfilled** — Each petition is re-read as already answered in redemption: the Father inside the believer, the kingdom within, daily bread His word, sins already forgiven, and kingdom, power and glory already given.
+- **John 17: perfect in one** — Verse by verse through Jesus' prayer: eternal life is knowing the only true God and Jesus Christ, believers shared His pre-world glory, are kept from evil, sanctified through the truth, sent as He was sent, and given His glory that they may be made perfect in one.
+- **Loved as Christ is loved** — God did not love me as me; God loved me as He loved Christ, so where is condemnation coming from? "I am not love-deficient."
+- **Higher and apostolic** — HIRAN is Higher because we are seated in Christ, Apostolic because we are sent; revelation is retained by sharing, so share the teaching the same night with children and colleagues rather than letting gossip pollute the mind. Quickly share; do not waste time to share.
+
+## Scripture references
+
+- John 15:1-5 — "I am the true vine, and my Father is the husbandman.…" (quoted or in substance in the teaching).
+- Genesis 2:7 — "And the LORD God formed man of the dust of the ground, and breathed…" (quoted or in substance in the teaching).
+- Jeremiah 1:5 — "Before I formed thee in the belly I knew thee; and before thou camest…" (quoted or in substance in the teaching).
+- Psalm 90:1 — "Lord, thou hast been our dwelling place in all generations.…" (quoted or in substance in the teaching).
+- Acts 17:28 — "For in him we live, and move, and have our being; as certain also…" (quoted or in substance in the teaching).
+- 2 Corinthians 5:17 — "Therefore if any man be in Christ, he is a new creature: old things…" (quoted or in substance in the teaching).
+- Colossians 1:27 — "To whom God would make known what is the riches of the glory of…" (quoted or in substance in the teaching).
+- 2 Timothy 1:8-9 — "Be not thou therefore ashamed of the testimony of our Lord, nor of me…" (quoted or in substance in the teaching).
+- James 1:23 — "For if any be a hearer of the word, and not a doer, he…" (quoted or in substance in the teaching).
+- Philippians 4:13 — "I can do all things through Christ which strengtheneth me.…" (quoted or in substance in the teaching).
+- Romans 5:8 — "But God commendeth his love toward us, in that, while we were yet sinners…" (quoted or in substance in the teaching).
+- Genesis 1:26-27 — "And God said, Let us make man in our image, after our likeness: and…" (quoted or in substance in the teaching).
+- Matthew 14:13-21 — "When Jesus heard of it, he departed thence by ship into a desert place…" (quoted or in substance in the teaching).
+- Romans 12:2 — "And be not conformed to this world: but be ye transformed by the renewing…" (quoted or in substance in the teaching).
+- Genesis 6:6 — "And it repented the LORD that he had made man on the earth, and…" (quoted or in substance in the teaching).
+- John 16:1-12 — "These things have I spoken unto you, that ye should not be offended.…" (quoted or in substance in the teaching).
+- 2 Timothy 1:10 — "But is now made manifest by the appearing of our Saviour Jesus Christ, who…" (quoted or in substance in the teaching).
+- Romans 10:9-17 — "That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe…" (quoted or in substance in the teaching).
+- 1 Corinthians 6:17 — "But he that is joined unto the Lord is one spirit.…" (quoted or in substance in the teaching).
+- Isaiah 26:3 — "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because…" (quoted or in substance in the teaching).
+- John 14:16 — "And I will pray the Father, and he shall give you another Comforter, that…" (quoted or in substance in the teaching).
+- Isaiah 11:1 — "And there shall come forth a rod out of the stem of Jesse, and…" (quoted or in substance in the teaching).
+- John 1:1 — "In the beginning was the Word, and the Word was with God, and the…" (quoted or in substance in the teaching).
+- John 1:14 — "And the Word was made flesh, and dwelt among us, (and we beheld his…" (quoted or in substance in the teaching).
+- Ephesians 5:26 — "That he might sanctify and cleanse it with the washing of water by the…" (quoted or in substance in the teaching).
+- John 1:12 — "But as many as received him, to them gave he power to become the…" (quoted or in substance in the teaching).
+- John 4:24 — "God is a Spirit: and they that worship him must worship him in spirit…" (quoted or in substance in the teaching).
+- John 3:6 — "That which is born of the flesh is flesh; and that which is born…" (quoted or in substance in the teaching).
+- 2 Peter 1:4 — "Whereby are given unto us exceeding great and precious promises: that by these ye…" (quoted or in substance in the teaching).
+- John 5:26 — "For as the Father hath life in himself; so hath he given to the…" (quoted or in substance in the teaching).
+- John 10:10 — "The thief cometh not, but for to steal, and to kill, and to destroy…" (quoted or in substance in the teaching).
+- 1 Timothy 6:12 — "Fight the good fight of faith, lay hold on eternal life, whereunto thou art…" (quoted or in substance in the teaching).
+- Genesis 26:12-22 — "Then Isaac sowed in that land, and received in the same year an hundredfold…" (quoted or in substance in the teaching).
+- Haggai 2:8 — "The silver is mine, and the gold is mine, saith the LORD of hosts.…" (quoted or in substance in the teaching).
+- Isaiah 45:3 — "And I will give thee the treasures of darkness, and hidden riches of secret…" (quoted or in substance in the teaching).
+- John 14:26 — "But the Comforter, which is the Holy Ghost, whom the Father will send in…" (quoted or in substance in the teaching).
+- Matthew 5:16 — "Let your light so shine before men, that they may see your good works…" (quoted or in substance in the teaching).
+- Galatians 5:22-23 — "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith…" (quoted or in substance in the teaching).
+- Hebrews 4:16 — "Let us therefore come boldly unto the throne of grace, that we may obtain…" (quoted or in substance in the teaching).
+- Luke 15:11-32 — "And he said, A certain man had two sons…" (quoted or in substance in the teaching).
+- John 7:38 — "He that believeth on me, as the scripture hath said, out of his belly…" (quoted or in substance in the teaching).
+- 1 Corinthians 11:3 — "But I would have you know, that the head of every man is Christ…" (quoted or in substance in the teaching).
+- Psalm 51:11 — "Cast me not away from thy presence; and take not thy holy spirit from…" (quoted or in substance in the teaching).
+- 2 Corinthians 4:4 — "In whom the god of this world hath blinded the minds of them which…" (quoted or in substance in the teaching).
+- Luke 18:1 — "And he spake a parable unto them to this end, that men ought always…" (quoted or in substance in the teaching).
+- Hebrews 13:5 — "Let your conversation be without covetousness; and be content with such things as ye…" (quoted or in substance in the teaching).
+- 1 Samuel 17:34-37 — "And David said unto Saul, Thy servant kept his father’s sheep, and there came…" (quoted or in substance in the teaching).
+- Ephesians 1:18 — "The eyes of your understanding being enlightened; that ye may know what is the…" (quoted or in substance in the teaching).
+- 1 Timothy 6:16 — "Who only hath immortality, dwelling in the light which no man can approach unto…" (quoted or in substance in the teaching).
+- 2 Timothy 2:15 — "Study to shew thyself approved unto God, a workman that needeth not to be…" (quoted or in substance in the teaching).
+- Psalm 103:20 — "Bless the LORD, ye his angels, that excel in strength, that do his commandments…" (quoted or in substance in the teaching).
+- Psalm 19:1 — "The heavens declare the glory of God; and the firmament sheweth his handywork.…" (quoted or in substance in the teaching).
+- Acts 1:1 — "The former treatise have I made, O Theophilus, of all that Jesus began both…" (quoted or in substance in the teaching).
+- John 15:14-16 — "Ye are my friends, if ye do whatsoever I command you.…" (quoted or in substance in the teaching).
+- Isaiah 41:8 — "But thou, Israel, art my servant, Jacob whom I have chosen, the seed of…" (quoted or in substance in the teaching).
+- 1 Kings 11:1-3 — "But king Solomon loved many strange women, together with the daughter of Pharaoh, women…" (quoted or in substance in the teaching).
+- Proverbs 11:30 — "The fruit of the righteous is a tree of life; and he that winneth…" (quoted or in substance in the teaching).
+- Matthew 6:22 — "The light of the body is the eye: if therefore thine eye be single…" (quoted or in substance in the teaching).
+- Isaiah 58:12 — "And they that shall be of thee shall build the old waste places: thou…" (quoted or in substance in the teaching).
+- 1 Samuel 3:10 — "And the LORD came, and stood, and called as at other times, Samuel, Samuel.…" (quoted or in substance in the teaching).
+- Acts 5:15 — "Insomuch that they brought forth the sick into the streets, and laid them on…" (quoted or in substance in the teaching).
+- Acts 5:1-10 — "But a certain man named Ananias, with Sapphira his wife, sold a possession…" (quoted or in substance in the teaching).
+- Acts 15:28 — "For it seemed good to the Holy Ghost, and to us, to lay upon…" (quoted or in substance in the teaching).
+- Luke 21:15 — "For I will give you a mouth and wisdom, which all your adversaries shall…" (quoted or in substance in the teaching).
+- Matthew 20:20-21 — "Then came to him the mother of Zebedee’s children with her sons, worshipping him…" (quoted or in substance in the teaching).
+- John 3:16 — "For God so loved the world, that he gave his only begotten Son, that…" (quoted or in substance in the teaching).
+- John 6:37 — "All that the Father giveth me shall come to me; and him that cometh…" (quoted or in substance in the teaching).
+- John 10:28-29 — "And I give unto them eternal life; and they shall never perish, neither shall…" (quoted or in substance in the teaching).
+- Ephesians 2:6 — "And hath raised us up together, and made us sit together in heavenly places…" (quoted or in substance in the teaching).
+- John 14:3 — "And if I go and prepare a place for you, I will come again…" (quoted or in substance in the teaching).
+- 2 Corinthians 5:21 — "For he hath made him to be sin for us, who knew no sin…" (quoted or in substance in the teaching).
+- Isaiah 54:14 — "In righteousness shalt thou be established: thou shalt be far from oppression; for thou…" (quoted or in substance in the teaching).
+- Isaiah 54:17 — "No weapon that is formed against thee shall prosper; and every tongue that shall…" (quoted or in substance in the teaching).
+- 1 Corinthians 1:30 — "But of him are ye in Christ Jesus, who of God is made unto…" (quoted or in substance in the teaching).
+- Hebrews 12:22-23 — "But ye are come unto mount Sion, and unto the city of the living…" (quoted or in substance in the teaching).
+- 1 John 4:17 — "Herein is our love made perfect, that we may have boldness in the day…" (quoted or in substance in the teaching).
+- 2 Corinthians 5:20 — "Now then we are ambassadors for Christ, as though God did beseech you by…" (quoted or in substance in the teaching).
+- Mark 8:24-25 — "And he looked up, and said, I see men as trees, walking.…" (quoted or in substance in the teaching).
+- Revelation 20:10 — "And the devil that deceived them was cast into the lake of fire and…" (quoted or in substance in the teaching).
+- John 14:6 — "Jesus saith unto him, I am the way, the truth, and the life: no…" (quoted or in substance in the teaching).
+- John 17:1-23 — "These words spake Jesus, and lifted up his eyes to heaven, and said, Father…" (quoted or in substance in the teaching).
+- Romans 8:1 — "There is therefore now no condemnation to them which are in Christ Jesus, who…" (quoted or in substance in the teaching).
+- Matthew 6:9-13 — "After this manner therefore pray ye: Our Father which art in heaven, Hallowed be…" (quoted or in substance in the teaching).
+- John 1:29 — "The next day John seeth Jesus coming unto him, and saith, Behold the Lamb…" (quoted or in substance in the teaching).
+- Matthew 11:2-3 — "Now when John had heard in the prison the works of Christ, he sent…" (quoted or in substance in the teaching).
+- Matthew 14:3-12 — "For Herod had laid hold on John, and bound him, and put him in…" (quoted or in substance in the teaching).
+- Luke 17:21 — "Neither shall they say, Lo here! or, lo there! for, behold, the kingdom of…" (quoted or in substance in the teaching).
+- John 6:35 — "And Jesus said unto them, I am the bread of life: he that cometh…" (quoted or in substance in the teaching).
+- Luke 12:32 — "Fear not, little flock; for it is your Father’s good pleasure to give you…" (quoted or in substance in the teaching).
+- Acts 1:8 — "But ye shall receive power, after that the Holy Ghost is come upon you…" (quoted or in substance in the teaching).
+- 2 Peter 1:3 — "According as his divine power hath given unto us all things that pertain unto…" (quoted or in substance in the teaching).
+- Romans 3:23 — "For all have sinned, and come short of the glory of God…" (quoted or in substance in the teaching).
+- Genesis 3:8 — "And they heard the voice of the LORD God walking in the garden in…" (quoted or in substance in the teaching).
+- Proverbs 4:18 — "But the path of the just is as the shining light, that shineth more…" (quoted or in substance in the teaching).
+- Matthew 5:14 — "Ye are the light of the world. A city that is set on an…" (quoted or in substance in the teaching).
+- John 9:5 — "As long as I am in the world, I am the light of the…" (quoted or in substance in the teaching).
+- John 1:9 — "That was the true Light, which lighteth every man that cometh into the world.…" (quoted or in substance in the teaching).
+- Matthew 4:15-16 — "The land of Zabulon, and the land of Nephthalim, by the way of the…" (quoted or in substance in the teaching).
+- John 1:4-5 — "In him was life; and the life was the light of men.…" (quoted or in substance in the teaching).
+- Hebrews 6:10 — "For God is not unrighteous to forget your work and labour of love, which…" (quoted or in substance in the teaching).
+- Hebrews 2:10 — "For it became him, for whom are all things, and by whom are all…" (quoted or in substance in the teaching).
+- Colossians 2:10 — "And ye are complete in him, which is the head of all principality and…" (quoted or in substance in the teaching).
+- John 1:16 — "And of his fulness have all we received, and grace for grace.…" (quoted or in substance in the teaching).
+
+## Key quotes
+
+- "Your spirit charger is God's word, the light."
+- "Give them the complete gospel."
+- "He that winneth souls is wise."
+- "Quickly share; do not waste time to share."
+- "God did not love me as me; God loved me as He loved Christ."
+- "I am not love-deficient."
+- "Anything God has put in your life, consciousness activates it."
+- "You cannot get through to fruitfulness and results without connection."

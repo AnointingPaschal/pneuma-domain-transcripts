@@ -1,0 +1,126 @@
+# Notable Points — The Anointing
+
+Speaker: Apostle Borngreat Clement · Uploaded 4 September 2024 · Preaching 00:46 – 01:52:31
+
+## Points
+
+- **Not your regular teaching** — He opens by warning that this is teaching on the anointing, not the regular kind, and that they will go deep, so the hearers must pay attention.
+- **The anointing is generous** — From Acts 10:38, Jesus anointed with the Holy Ghost and with power went about doing good and distributing what He carried; genuine oil pushes a man to lay hands, heal and preach, while stinginess, pride and charging for the oil show another spirit.
+- **Unction, the teacher within** — From 1 John 2:20 and 2:27, the unction from the Holy One teaches and moulds character before display; knowing all things is knowing the truth, who is a personality, not knowing everything with the mind.
+- **Within and upon** — The anointing within abides in the believer for himself, teaching and guiding him, while the anointing upon is for ministry to other people; Old Testament figures operated mainly in the upon because the Spirit did not yet indwell man.
+- **Power already resident** — Whoever has received the baptism of the Holy Spirit already has power resident, and need not spend another ninety days seeking what is already within.
+- **Heart of flesh, soulish mind** — The heart of stone cannot host the Holy Ghost; the heart of flesh is the soulish mind made subject to instruction from the Spirit, the gateway where what is in the spirit downloads into the soul and becomes tangible.
+- **Study, do not only wait** — God cannot study or meditate for a man; His Spirit assists once the man initiates study, so believers must study to show themselves approved instead of passively waiting.
+- **Christos: nature, stature, office** — Every born-again believer is born anointed, Christos as a nature, but must grow into Christos as a stature as the word of Christ dwells richly in him, and function in office without keeping the oil to himself.
+- **Discern the fake** — Manifestation may look the same, but the spirit bearing witness with God's Spirit tells a believer when the Christ in him is not clicking with what he is watching.
+- **Tongues plus interpretation** — Old Testament manifestation is summarised as prophecy; New Testament manifestation is tongues plus interpretation, which equals prophecy and can come as healing, deliverance, direction, victory, comfort, edification and exhortation.
+- **Two realms: Word and Spirit** — Charles and Frances Hunter healed thousands by believing the written word before Holy Ghost baptism, so results come through the realm of the Word as well as through the anointing of the Spirit; if unsure of the anointing, engage the Word.
+- **The spreading anointing** — The anointing that spreads and enlarges attracts gossip and name-chanting in the spirit realm, but there is no enchantment or divination against God's people.
+- **Touch not mine anointed** — Psalm 105:10–15 was spoken of all Israel, every child of God, not pastors only; Jacob is the process and Israel the product, 'suffered' means permitted, and touching begins even with a thought.
+- **Personalise God** — David said 'my God' and leaped over the wall, and Paul said 'my God shall supply'; meditative prayer personalises the verse until a man is fully persuaded nothing can separate him from God's love.
+- **Sun and moon spells** — Witches who cannot enchant a believer on earth practise soulish travel and cast spells through the sun, moon and constellations, so Psalm 121:6 must be engaged.
+- **Shorten the distance** — An heir who is a child stays under tutors and governors; growth comes by shortening the distance to the anointed through honour, followership, mentoring and fatherhood, face to face and not only online.
+- **Church: family, army, institution** — The church is family, army and institution, and laying on of hands imparts face to face what a man laboured many years for.
+- **Threefold Jesus, unto glory** — Jesus of Nazareth, the anointed Jesus and the glorified Jesus; the church has perfected anointing but not yet the fullness of glory, though believers are called unto glory and virtue and have been glorified.
+- **Be refilled** — Do not be ashamed to ask to be filled afresh with the Spirit, as a gas cylinder is refilled, because daily activity drains a man; approach the Bible and the anointing humbly.
+- **Behold** — The ark had one window at the roof, John said 'behold the Lamb', God said behold the new thing, and the new creation beholds all things new; beholding the past pollutes the soul and chokes the spirit.
+- **Come up hither** — An encounter cannot take place beyond the boundary of the revelation a man has; even in the light we need light to see higher light, and he came not to describe anointing but to invite hearers into realms of light.
+- **What occupies your mind?** — As long as Lot was around God never came to Abraham; what occupies the mind — phone, achievement, certificate — can block the shift God wants to bring.
+- **Meet the anointed** — David knew the path to Samuel and was taken to Naioth, a ground Saul did not know; God shifts His own to a ground attackers cannot reach.
+- **Full of power** — Micah, under the blood of goats and cows, declared 'truly I am full of power'; a new creation should declare it rather than sing for power to be sent down, and be full in prayer before teaching so teaching burns.
+- **Skill in releasing it** — Those who by reason of use have trained themselves become skillful in releasing the anointing; create platforms and use it, with the Word and demonstration together, not a brain lecture.
+- **A task accompanies the anointing** — Isaiah 61 and Luke 4 show the anointed are sent, and not always to a pulpit: there are kingdom financiers and people anointed to build schools, roads and factories for humanity.
+- **Mercy, not effort** — The anointing and miracles are an expression of God's mercy, as everything that caused problems was kept under the mercy seat and Bartimaeus only cried 'have mercy'; fasting is maintenance and connection.
+- **Role one: enlightenment** — The anointing teaches, renews the mind and perfects the saints; apostles, prophets, evangelists and pastors all teach, and by one offering Jesus perfected forever those being sanctified in spirit, soul and body.
+- **Corn in Egypt** — The anointing is a symbol of corn, and most of it is found in Egypt, in the affliction of a man's coming up; the corn of his experience makes him a leader for scarred people, so he keeps a large heart of forgiveness.
+- **Role two: enforcement** — When the anointed steps in, covenant rights come under enforcement and confessions gain evidence, as the bound daughter of Abraham was loosed.
+- **Role three: establishment** — Paul longed to impart a spiritual gift face to face so believers would be established; believe in the Lord and be established, believe His prophet and prosper.
+- **Role four: enlargement** — God held Cyrus's right hand to subdue nations; holding is strength and subduing is spreading, so the anointed spreads like a branch over the wall, and tithing enlarges capacity rather than merely rebuking a devourer.
+- **Maximise it: perception** — The Shunammite woman perceived Elisha was a holy man of God, while Nazareth could not perceive Christ and received nothing; perception hooks a believer to the anointing.
+- **Maximise it: purge and partner** — Purge the heart of bitterness and offences from past experiences with men of God, blessed is whoever is not offended, and partner in prayer, vision, money and talent in all areas.
+
+## Scripture references
+
+- Acts 10:38 — God anointed Jesus of Nazareth with the Holy Ghost and with power, who went about doing good (quoted; repeated)
+- 1 John 2:20 — ye have an unction from the Holy One, and ye know all things (quoted, with The Passion Translation wording)
+- 1 John 2:27 — the anointing received of Him abideth in you and teacheth you of all things (quoted)
+- Acts 1:8 — ye shall receive power after that the Holy Ghost is come upon you (in substance)
+- Ezekiel 36:26-27 — heart of stone removed, heart of flesh given, My Spirit put within you (in substance)
+- 2 Timothy 2:15 — study to shew thyself approved (in substance, unnamed)
+- Luke 2:52 — Jesus grew in wisdom and stature (in substance, unnamed)
+- Colossians 3:16 — let the word of Christ dwell in you richly (quoted)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (in substance, then named and quoted)
+- Romans 8:16 — the Spirit beareth witness with our spirit (in substance, unnamed)
+- 1 Corinthians 14:3-5 — prophecy edifies, exhorts and comforts; tongues with interpretation (named chapter, in substance)
+- Colossians 1:27 — Christ in you, the hope of glory (in substance, unnamed)
+- Mark 16:18 — they shall lay hands on the sick, and they shall recover (in substance, unnamed)
+- Psalm 23:5 — thou anointest my head with oil (in substance)
+- Numbers 23:23 — no enchantment against Jacob, no divination against Israel (in substance, unnamed)
+- Psalm 105:10-15 — touch not mine anointed, and do my prophets no harm (quoted verse by verse, KJV and The Passion Translation wording)
+- Psalm 18:29 — by my God have I leaped over a wall (in substance)
+- Philippians 4:19 — my God shall supply all your need (in substance)
+- Romans 8:38-39 — nothing shall separate us from the love of God (in substance)
+- Psalm 121:6 — the sun shall not smite thee by day, nor the moon by night (quoted)
+- Galatians 4:1-2 — the heir as a child under tutors and governors (in substance)
+- 1 Thessalonians 3:10 — praying night and day to see your face and perfect what is lacking in your faith (named and quoted)
+- 2 Peter 1:3 — called us to glory and virtue (in substance)
+- Hebrews 2:10 — bringing many sons unto glory (named and quoted)
+- Romans 8:30 — whom He predestinated, them He also glorified (in substance)
+- John 3:8 — the wind bloweth where it listeth; so is every one born of the Spirit (in substance)
+- Ephesians 5:18 — be filled with the Spirit (in substance)
+- 1 Peter 5:6 — humble yourselves under the mighty hand of God (in substance)
+- Genesis 6:16 — a window shalt thou make to the ark (in substance, unnamed)
+- John 1:29 — behold the Lamb of God, which taketh away the sin of the world (in substance)
+- Isaiah 43:18-19 — behold, I will do a new thing (in substance; captioned as Isaiah 53:18-19)
+- Revelation 4:1 — come up hither (in substance)
+- Genesis 13:14-15 — lift up now thine eyes and look (in substance, chapters 13, 15 and 18 named)
+- 1 Samuel 19:18-24 — David fled to Samuel at Ramah and Naioth; Saul pursued (in substance, unnamed)
+- Habakkuk 2:20 — the Lord is in His holy temple: let all the earth keep silence (in substance, unnamed)
+- Micah 3:8 — truly I am full of power by the Spirit of the Lord (quoted)
+- Psalm 82:6 — ye are gods (in substance, unnamed)
+- John 1:12 — as many as received Him, to them gave He power to become the sons of God (in substance; captioned as John 1:1)
+- Hebrews 5:14 — those who by reason of use have their senses exercised (in substance)
+- 1 Corinthians 2:4 — demonstration of the Spirit and of power (in substance)
+- John 6:63 — the words that I speak unto you, they are spirit, and they are life (named, in substance)
+- John 10:27 — My sheep hear My voice (in substance, unnamed)
+- Isaiah 61:1 — the Spirit of the Lord is upon me, because the Lord hath anointed me to preach good tidings (quoted in part)
+- Luke 4:18 — Jesus read the Isaiah prophecy of His anointing (named)
+- Mark 10:47 — Jesus, thou Son of David, have mercy on me (in substance, unnamed)
+- Romans 12:2 — be ye transformed by the renewing of your mind (named and quoted)
+- Ephesians 4:11 — He gave some apostles, prophets, evangelists, pastors and teachers (named and read)
+- Ephesians 4:12 — for the perfecting of the saints (named and quoted)
+- Hebrews 10:14 — by one offering He hath perfected for ever them that are sanctified (quoted in more than one rendering; captioned as Hebrews 10:4)
+- Psalm 119:130 — the entrance of Thy words giveth light (named and quoted in substance)
+- Genesis 42:1-2 — there is corn in Egypt; get you down thither (in substance, unnamed)
+- Psalm 16:7 — my reins also instruct me in the night seasons (in substance)
+- Psalm 110:1 — the Lord said unto my Lord (quoted in part)
+- Psalm 42:7 — deep calleth unto deep (in substance)
+- Proverbs 20:27 — the spirit of man is the candle of the Lord (named chapter, in substance)
+- Luke 13:11-16 — the bound daughter of Abraham loosed (named Luke 13)
+- Romans 1:11 — I long to see you, that I may impart unto you some spiritual gift, to the end ye may be established (quoted; captioned once as Romans 1:1)
+- 2 Chronicles 20:20 — believe in the Lord your God, so shall ye be established; believe His prophets, so shall ye prosper (in substance)
+- Isaiah 45:1 — thus saith the Lord to His anointed, to Cyrus, whose right hand I have holden (named and quoted)
+- Malachi 3:11 — I will rebuke the devourer for your sakes (in substance, unnamed, taught in denial)
+- 2 Kings 4:9 — I perceive that this is an holy man of God (named and quoted)
+- Luke 4:24 — no prophet is accepted in his own country (in substance, unnamed)
+- Luke 7:20-23 — blessed is he, whosoever shall not be offended in Me (named)
+
+## Key quotes
+
+- "The anointing is generous; it comes from a family in the spirit with generosity."
+- "The anointing within is for you; the anointing upon is for people."
+- "Whoever has received the baptism of the Holy Spirit already has power resident in him."
+- "God cannot study for you, but His Spirit assists once you initiate study."
+- "Every born-again believer is born anointed; how one functions in it is what matters."
+- "Touch not mine anointed was spoken concerning all Israel, every child of God, not pastors only."
+- "Touching begins even with a thought."
+- "Your encounter cannot take place beyond the boundary of the revelation that you have."
+- "Even in the light, we need light to see higher light."
+- "Tonight I did not come to describe anointing; I am inviting you."
+- "What is occupying your mind can block the shift God wants to bring."
+- "A task always accompanies the anointing."
+- "The anointing is an expression of the mercy of God, not of effort."
+- "Any anointing that cannot teach and renew minds is doubtful."
+- "The anointing is a symbol of corn, and most of it is found in Egypt, in the affliction of your coming up."
+- "Perception is how you maximise and hook to the anointing."
+- "You partner in prayer, you partner to the vision, you partner in money, you partner with your talent, you partner in all areas."
