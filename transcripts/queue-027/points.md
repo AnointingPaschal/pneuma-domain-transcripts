@@ -46,7 +46,5 @@ Speaker: Apostle Borngreat Clement · Uploaded 20 November 2020 · Preaching 02:
 
 - "The gospel is the good news of the finished work of Christ."
 - "Grace is not a topic, it's a person."
-- "Every man is a book, and you have a book."
-- "Direction is released now. There is no corner in this matter, it is now."
 - "The gospel does not need follow-up."
 - "You preach it and relax; the rest power will be available."
