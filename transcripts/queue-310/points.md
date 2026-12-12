@@ -1,0 +1,152 @@
+# Notable Points — The Authority of the Believer
+Speaker: Apostle Borngreat Clement · Uploaded 5 December 2024 · Preaching 15:15 – 02:16:42
+
+## Points
+- **Authority of a believer** — Opening a HIRAN series from Luke 10:16-19, he teaches that Jesus sent the seventy to experiment with delegated authority, and demons bowed even before they were born again; how much more those who have become authority.
+- **Born for manifestation** — Sonship is not a name or nomenclature; the creatures eagerly wait for the manifestation of the sons of God (Romans 8:19).
+- **The word above gifts and money** — The highest miracle is the word; using a gift does not prove time for God's word, and facing money makes a man poorer while facing Jesus and purpose leaves no lack. No begging or persuasion; walk by faith.
+- **A prophet's atmosphere** — Elisha's heart went with Gehazi to Naaman; a genuine man of God carries an atmosphere that goes with people everywhere.
+- **The testator died** — Matthew to John is still old covenant; the New Testament began when God the testator died and resurrected (Hebrews 9:16-17).
+- **Names describe His nature** — Jesus is an assignment name meaning Saviour; every name for God describes an aspect of His nature, and His real name awaits the rapture.
+- **Glory, angels and the mercy seat** — Revelation 1:1 shows glory between the cherubim's wings and the mercy seat; an angel standing by triggers encounters, and glory leaves a record or testimony.
+- **Seated at Mount Zion** — Believers have already come to Mount Zion (Hebrews 12:22); consciousness of that seat is where power comes from in trouble.
+- **Mercy become grace** — The unapproachable throne became the throne of grace (Hebrews 4:16; 1 Timothy 6:16); what God buried in the ark, let the church not resurrect.
+- **Terrestrial and celestial bodies** — This body is an insulator or resistor keeping the spirit in; angelic beings carry a celestial body, and at the rapture we shall be like Him (1 Corinthians 15:40; Romans 8:23; 1 John 3:2). Fasting lightens the terrestrial body for celestial connection.
+- **Assurance** — Jesus cannot lose those given to Him (John 17:12), while even demons know their timing (Matthew 8:29).
+- **The building of God** — The earthly tabernacle dissolves, but we have a building of God not made with hands (2 Corinthians 5:1); bone is prophetic, from Eve, Joseph, Jesus' unbroken bone, Samson and Ezekiel's army.
+- **Life and immortality voiced** — Life and immortality are a present-tense reality in the spirit (2 Timothy 1:9-10), superior to cancer, aging and the economy; knowing without voicing leaves a man subject to death.
+- **Life in the spirit** — No condemnation and freedom from sin and death are in Christ Jesus (Romans 8:1-2); His words are spirit and life (John 6:63), against flesh-and-blood tradition.
+- **Christ before Jesus in Paul** — Grace was given in Christ Jesus; Paul met Christ in that realm, while the Gospel writers name Jesus first.
+- **Saviours on Mount Zion** — Obadiah 1:21, not only 1:17: saviours plural judge Mount Esau, the law and low life. Anointing can handle deliverance, but knowing you are a saviour is beyond deliverance.
+- **Christ in you, the glory** — Glory is not a hoped-for promise but a present foretaste (Colossians 1:27); believers partake of the divine nature and carry divine DNA.
+- **Already arrived** — New birth is arrival at Mount Zion among innumerable angels (Hebrews 12:22-23); angels' function is activated by consciousness of them (Psalm 91:11).
+- **Made a god, no grave** — Moses was made a god to Aaron and Pharaoh, has no findable grave, and believers are gods who escape as a bird from the snare (Exodus 4:16; 7:1; Psalm 82:6; 124:7).
+- **The mind must host the image** — Satan blinds minds (2 Corinthians 4:4); what the spirit receives, an unrenewed mind chokes. Renew the mind (Romans 12:2), cultivate capacity in giving and hospitality, for what you cannot see cannot manifest.
+- **Testimony versus glory report** — Testimony singular is what Jesus did and taught (Revelation 1:2; Acts 1:1; Revelation 12:11), not breakthrough reports.
+- **Revelation 1:3-5** — Blessed readers and hearers; seven Spirits and the menorah with Christ in the middle; first begotten of the dead means others are begotten too; born again is resurrection from death to life.
+- **Prince of the kings of the earth** — The King stepped down as Prince to deal with the prince of the power of the air, a demotion for our promotion.
+- **The torn veil and Melchizedek** — The veil tore from the top; in Christ there is no higher place, and the Melchizedek priesthood stands ahead of Aaronic forms. No promised land is empty.
+- **Guard the vision** — Paul did not consult flesh and blood, and Zacharias's mouth was shut until the child came; discern hearts before sharing visions.
+- **Loved and washed, not covered** — He loved us while sinners and washed us in His own blood, inside and outside, changing our nature; animal blood only covered for a year. The two goats, Golgotha and Genesis 3:15 complete the picture.
+- **Glory light** — Sun, moon and menorah light cannot sustain the church; the glory risen upon us is the light (Psalm 121:6; Isaiah 60:1; Revelation 21:23).
+- **Blood and water** — The temple outlet, the high priest's rope and nine bells, and John 19:34 witness that He lived; the nine bells picture the nine gifts.
+- **He became the sacrifice** — Instead of demanding it, He became it, obtaining eternal redemption; made sin, He made us righteousness, and by His stripes we were healed. A mind attack is renewed, not bound.
+- **Born King, made kings** — He has made us kings and priests (Revelation 1:6); He is a born King, not a crowned King (Matthew 2:2), and we were in Him before the foundation of the world.
+- **Revelation 1:7-19** — Every eye shall see Him; Alpha and Omega authored and will finish our lives; John in the Spirit on the Lord's day saw candlesticks, white wool, brass feet, many waters, stars and sword, fell as dead, and was told to write what was, is, and shall be. God does not visit once; do not settle with the family story.
+
+## Scripture references
+- Luke 10:16-19 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 8:19 — used in the teaching (see scriptures.md for wording and his explanation)
+- Luke 10:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Kings 5:25-26 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 9:16-17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 19:12 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 12:22 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 4:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Timothy 6:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 9:4-5 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 15:40 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 8:23 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 John 3:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 17:12 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 8:29 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 5:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 2:21-22 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 50:25 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 19:33-36 — used in the teaching (see scriptures.md for wording and his explanation)
+- Judges 15:15-16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ezekiel 37:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 6:19 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 11:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Timothy 1:9-10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 8:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 8:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 16:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 6:63 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 3:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 2:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Obadiah 1:21 — used in the teaching (see scriptures.md for wording and his explanation)
+- Obadiah 1:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 1:27 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Peter 1:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 5:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 91:11 — used in the teaching (see scriptures.md for wording and his explanation)
+- Exodus 4:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Exodus 7:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Numbers 20:11 — used in the teaching (see scriptures.md for wording and his explanation)
+- Deuteronomy 34:5-6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 82:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 124:7 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 60:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 4:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 12:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 2:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 12:11 — used in the teaching (see scriptures.md for wording and his explanation)
+- Acts 1:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:8 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 13:8 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:5 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 John 3:14 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 12:34 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Timothy 2:15 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 2:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 27:51 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 14:18-20 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 7:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Samuel 5:6-8 — used in the teaching (see scriptures.md for wording and his explanation)
+- Galatians 1:16-17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Luke 1:20 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 5:8 — used in the teaching (see scriptures.md for wording and his explanation)
+- Leviticus 16:7-10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 27:24 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 27:33 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Samuel 17:50 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 3:15 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 121:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 60:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 21:23 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 John 5:7-8 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 19:34 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 12:8-10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 9:12 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 5:21 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 53:5 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 2:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 1:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:7 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:9 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:11 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:12 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:13 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:14 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:15 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:18 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:19 — used in the teaching (see scriptures.md for wording and his explanation)
+- Acts 9:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- Acts 26:16 — used in the teaching (see scriptures.md for wording and his explanation)
+
+## Key quotes
+- "The highest miracle is the word."
+- "Demons bow to delegated authority; how much more you who have become authority?"
+- "Every name they call God from Genesis to Revelation is a description of a certain aspect of His nature."
+- "Where your consciousness is when you have a problem is where power comes from."
+- "You cannot carry glory and not see the record."
+- "Whatever God buried, let the church not resurrect it."
+- "This body is an insulator that does not allow your real spirit to come out."
+- "Knowing it alone, without voicing it, you are subject to death. You must voice it for yourself to hear."
+- "Anointing can handle deliverance, but knowing that you are a saviour is beyond deliverance."
+- "What you cannot see here cannot manifest."
+- "Born again is a resurrection: the day you were born again, you came out of a dead system into a life system."
+- "No promised land is empty; get ready to clear the debris to take over."
+- "He is not a crowned King; He is a born King."
+- "Instead of demanding it, He became it."
+- "God does not visit once."
+- "In the eyes of men, they will feel you have ended, but in the eyes of God, you are just starting."

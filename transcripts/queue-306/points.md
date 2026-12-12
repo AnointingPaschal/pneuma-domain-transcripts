@@ -1,0 +1,112 @@
+# Notable Points — Following the Path of Life
+Speaker: Apostle Borngreat Clement · Uploaded 1 December 2024 · Preaching 01:11:11 – 03:38:50
+
+## Points
+- **There is an energy in worship** — Taking the microphone during worship, he rebukes standing like a stick with a hymn book: God hates religion. There is an energy in you and an energy in the realm of God, and they want an interaction, a synchronisation and harmony as you lift your voice.
+- **God came by sound** — The Holy Ghost came to earth by sound, a sound from heaven, and the sound of many waters is how God moves in His realm. In worship you do not just listen, you participate, because your body system needs to hear sound.
+- **Born again by producing sound** — You got born again by confessing the Lord Jesus aloud, as a newborn baby must cry so the sound draws air into the lungs and calibrates independent life. Sound is therefore not decoration in worship but the medium of life.
+- **A principle God can lie on** — Jesus had been eating in Martha and Mary's house and they were living for Him, so when Lazarus was sick He had to come and do the needful. You do not start looking for anointing only in an emergency; relationship and principle must already be in place.
+- **The cost of the demand** — Fresh from days of preaching in Calabar, arriving home without sleep and preparing through the night, he teaches that when a demand of God is on you, you learn you do not need human strength to do the work of God. Life is spiritual, and principles, not noise, govern it.
+- **Disappearing is a biblical lifestyle** — African forefathers who reappeared at home after arrest and sale, Philip caught away to Azotus, Elijah carried by the Spirit so habitually that Obadiah and the sons of the prophets planned around it: the phenomenon is scriptural. Meditation on Scripture produces that kind of sound and technology in the spirit.
+- **The entrance of the word vibrates** — The entrance of thy words giveth light, and that light produces a vibration in the mind generating pictures and a sound that harmonises with the environment. Angelic beings align, and a frequency of breakthrough forms around the hearer.
+- **Liberty, freedom and healing in worship** — Where the Spirit of the Lord is there is liberty, and whom the Son sets free is free indeed, so in worship sickness can hear something and check out without anyone ministering healing directly. Something must come out of the believer's belly alongside the physical sound.
+- **Think things into being** — God is able to do exceeding abundantly above all we ask or think, because thought and talking operate at the same frequency. In the higher realm one thinks things into being, and healing works when something hits the sickness and separates it from the body.
+- **The silence of heaven** — There was silence in heaven, and when Michael wanted God to talk against Lucifer's mess, God refused to talk. God's silence is itself a higher mode of operation than speech.
+- **Christ in you, reigning here** — The heaven of God got into believers when they were born again, and they will reign with Christ on earth a thousand years. Religion deceived believers into enduring poverty and the devil's slaps now while planning to report to God later; get poverty out and enjoy life down here.
+- **Sound as a weapon** — A small spiritual sound can bring more results than five years of prayer: David's harp refreshed Saul, Jericho's wall fell at a shout and trumpet, a sound in the mulberry trees routed an army, and clapping releases energy from the palm. Obey the Bible's sound instructions to the letter.
+- **A path of life and a path of death** — David understood in the wilderness that there is a path of life, and that path brought him out to kill Goliath, while Satan sets a parallel path of death. The Ephesian church once seated with Christ warns the Nigerian church, bewitched and silent, not to lose its place.
+- **Set the Lord before you** — I have set the LORD always before me: set Him before your career, job and waking life, making Him the object of focus, and the path of life becomes clear and fear no longer moves you. He left an academic career, journals and a waiting lectureship when he discovered that path.
+- **Build the next generation** — The resident pastor incubated for years without rushing to preach, and people left the ministry over his appointment. If you do not build the future you are a witch; grandpas still contesting elections and faculties dying with their retirees are the nation's problem, and mortality should humble every present position.
+- **Honour pulls the anointing** — The US-based doctor, baptised in 1969 and discipled by Pa Elton, said the problem of the Igbo is they do not know honour: kinsmen expect dollars instead of giving yam. It takes honour to pull an anointing, and soaking two years in a man's atmosphere shifts knowledge.
+- **Use your authority** — Authority in heaven and earth has been given to you, and the song was sung not for entertainment. Tread on serpents and scorpions on the destiny road, grasp that nothing shall by any means hurt you, and stop knowing so much about how businesses crash when you have not started one.
+- **Value determines reward** — A son who refuses to give his father naira and brings dollars shows the value he places on the oil; you see me as a prophet, you receive a prophet's reward. It is a value system, and discipline is the pedestal on which life shifts.
+- **Spiritual fatherhood is planting** — Do not keep changing fathers; planting under one father for thirteen to fourteen years, through banana-tree rooms and Township Hall beginnings, is how growth comes. The kingdom costs: poor lodges, mosquitoes, and paying students' hotel costs are part of learning to abase and to abound.
+- **Indicator one: steady progress** — The path of the just is as the shining light, shining more and more unto the perfect day. Steady progress from A to B to C is the first indicator you are on the right path; light is the factor responsible for progress, and a shop need not become a mall in a day.
+- **Consecration isolates** — Samson's real problem was consecration and having nobody to talk to, which drove him to Delilah. Tolerate the consecrated, do not quench a child's wiring, tithe accurately, and let honour be the token that draws anointing, as a wife's daughterhood does in marriage.
+- **A beautiful environment** — The twenty-four elders worship a God who changes form so they do not get familiar; likewise change chairs, cars and beauty at home. A serene, beautiful environment traps angels, aids hearing God, and provokes prosperity, for money answereth all things.
+- **Humble, noiseless growth** — Humble yourself under the mighty hand of God and do not feel too important for ministration. Pride makes life go down, while noiseless growth brings demand beyond Nsukka.
+- **Wisdom Way and the Righteous Road** — Proverbs 4:10-15, read in the Message, TPT and KJV: wisdom's directions add years to life, hold tight to instruction, and give Wicked Bypass a wide berth. People die early rejecting the path of life and taking wrong turns in business.
+- **Indicator two: peace** — Peter slept in prison so deeply the angel had to tap him, and the peace of God passeth all understanding. Peace within amid trouble, not absence of trouble or peace from a spouse, is the second indicator, as Jesus slept in the storm.
+- **The sacrifice can change** — Abraham's venue and date for Isaac did not change, but the sacrifice did. So he fixed his wedding date after two years and four months of storm, broke out of human delay with a bold step, and found everywhere quiet; nothing happens when you stand in one spot.
+- **Arrest the year early** — Fast in November and December rather than starting in January, make a covenant with food, and practise genuine visitation that is not about eating. Bold steps, not explanation, deliver.
+- **Every creature waits for you** — Preach the gospel to every creature, for creation waiteth for the manifestation of the sons of God; even harmattan can be addressed, and anointing on a land can change a city's weather. After bold confession, pray like Elijah bent down on Carmel until your voice hooks.
+- **Indicator three: led in righteousness** — He named Psalm 23 verse 1 but used verses 2 and 3: He restoreth my soul and leadeth me in the paths of righteousness. No corrupt business, fake drugs, charms, scamming or compromise; stop explaining yourself, keep transparency, and let the little-beginnings monument stand.
+- **The light of life** — Thou wilt shew me the path of life, in thy light shall we see light, and Jesus is the light of the world whose followers have the light of life. Daily revelation, studying the word to be transformed and not to argue, makes the path easy for you and those who follow you.
+- **Burning and shining** — In Him was life and the life was the light of men; John was a burning and a shining light, and at Cana Jesus manifested forth His glory. Burn in prayer, worship, meditation, preaching, love and kindness, dissipating light, for glory is sponsored by light: arise, shine.
+- **The favour system** — Jacob came to Egypt for food yet blessed Pharaoh. His wife's saying governs his life: the favour system is more superior than the financial system, so he goes to bless Government House rather than seek contracts, and honour must be put on a life.
+- **Guard what you consume** — Faith cometh by hearing, so after watching certain content long enough you desire what you have seen. Watch your consumption, because desire is formed by repeated hearing and seeing.
+- **Maximise your day season** — Are there not twelve hours in the day? Every man has two night seasons, babyhood and old age, with a day season between; build streams of income and companies before strength fails, unlike footballers who wasted their day season. Reject better-yesterday testimonies, for the path shines brighter and brighter.
+- **Do not be fake** — Know your audience and do not over-package yourself for a destiny helper, renting a Prado in Maitama while driving a Corolla at home, or taking a military escort you have not grown into. Do not be fake; maximise your day season honestly.
+- **Pray for your pastor** — To whom much is given, much is expected, so instead of quarrelling over unanswered messages, fast and pray for your pastor and seek his rising. Conspiracy does not work in the body of Christ, and the system he carries is tapped into, not bought from him.
+- **Get emotional in the spirit** — Anointing does not respect anybody, and openness in His presence beats intellect, gossip and posing as Prof and Doc while the anointing moves. We determine things in the spirit realm and angels work, so get emotional in the spirit.
+
+## Scripture references
+- John 11:5 — Jesus loved Martha, Mary and Lazarus (Lazarus narrative retold in substance)
+- Acts 2:2 — there came a sound from heaven as of a rushing mighty wind (named later in the teaching)
+- Revelation 1:15 — his voice as the sound of many waters (in substance; cf. Revelation 14:2)
+- Romans 10:9 — confess with thy mouth the Lord Jesus (in substance)
+- Acts 8:39-40 — the Spirit caught away Philip, and he was found at Azotus (in substance)
+- 1 Kings 18:12 — the Spirit of the LORD shall carry thee whither I know not (in substance)
+- 2 Kings 2:3 — the LORD will take away thy master from thy head to day (in substance)
+- John 7:38 — out of his belly shall flow rivers of living water (alluded to)
+- Psalm 119:130 — the entrance of thy words giveth light (quoted)
+- 2 Corinthians 3:17 — where the Spirit of the Lord is, there is liberty (in substance)
+- John 8:36 — if the Son therefore shall make you free, ye shall be free indeed (in substance)
+- Ephesians 3:20 — able to do exceeding abundantly above all that we ask or think (named, quoted in substance)
+- Revelation 8:1 — silence in heaven about the space of half an hour (in substance; he said one and a half hours)
+- Colossians 1:27 — Christ in you, the hope of glory (in substance)
+- Revelation 20:4 — they lived and reigned with Christ a thousand years (in substance)
+- Revelation 4:10 — the four and twenty elders fall down before him (in substance)
+- 1 Samuel 16:23 — David took an harp and played, and Saul was refreshed (in substance)
+- Joshua 6:20 — the people shouted, the trumpets blew, and the wall fell down flat (in substance)
+- 2 Samuel 5:24 — a sound of going in the tops of the mulberry trees (in substance, with the conflation noted)
+- Psalm 47:1 — clap your hands, all ye people (in substance)
+- Ephesians 2:6 — made us sit together in heavenly places in Christ Jesus (in substance)
+- Psalm 16:11 — Thou wilt shew me the path of life (quoted in part)
+- Psalm 16:8 — I have set the LORD always before me (named and quoted)
+- Proverbs 4:18 — the path of the just is as the shining light (named and quoted)
+- Luke 10:19 — power to tread on serpents and scorpions, and nothing shall hurt you (quoted in substance)
+- Matthew 28:18 — all power is given unto me in heaven and in earth (in substance, applied to believers)
+- Matthew 10:41 — he that receiveth a prophet shall receive a prophet's reward (in substance)
+- Philippians 4:12 — I have learned both to abound and to suffer need (in substance)
+- Judges 13:5 — the child shall be a Nazarite to God from the womb (Samson narrative in substance)
+- Ecclesiastes 10:19 — money answereth all things (quoted phrase)
+- 1 Peter 5:6 — humble yourselves under the mighty hand of God (in substance)
+- Proverbs 4:10-15 — receive my sayings, and the years of thy life shall be many (read aloud)
+- Psalm 65:11 — Thou crownest the year with thy goodness (quoted; reference first misnamed, then corrected)
+- Acts 12:6-7 — Peter was sleeping between two soldiers when the angel smote him (in substance)
+- Philippians 4:7 — the peace of God, which passeth all understanding (in substance)
+- Genesis 22:2 — take now thy son Isaac and offer him for a burnt offering (Abraham and Isaac in substance)
+- Matthew 8:24 — Jesus was asleep in the ship in the tempest (in substance)
+- Mark 16:15 — Go ye into all the world, and preach the gospel to every creature (named)
+- Romans 8:19 — the creature waiteth for the manifestation of the sons of God (in substance)
+- 1 Kings 18:42 — Elijah went up to the top of Carmel and cast himself down upon the earth (in substance)
+- Matthew 17:27 — cast an hook, and take up the fish, and thou shalt find money (applied in substance)
+- Psalm 23:2-3 — he leadeth me in the paths of righteousness (named as verse 1; verses 2-3 used)
+- Psalm 23:4 — though I walk through the valley of the shadow of death (in substance)
+- Psalm 36:9 — in thy light shall we see light (quoted in substance)
+- John 8:12 — I am the light of the world; he that followeth me shall have the light of life (named and read)
+- 1 Timothy 6:16 — dwelling in the light which no man can approach unto (in substance)
+- John 10:10 — I am come that they might have life, and have it more abundantly (in substance)
+- John 1:4-5 — In him was life, and the life was the light of men (in substance)
+- John 5:35 — he was a burning and a shining light (named, clause quoted)
+- John 2:11 — this beginning of miracles did Jesus, and manifested forth his glory (in substance)
+- John 11:9 — Are there not twelve hours in the day? (named and quoted)
+- Isaiah 60:1 — Arise, shine; for thy light is come (in substance)
+- Genesis 47:7 — Jacob blessed Pharaoh (in substance)
+- Romans 10:17 — faith cometh by hearing, and hearing by the word of God (clause quoted)
+- Luke 12:48 — unto whomsoever much is given, of him shall be much required (quoted in substance)
+
+## Key quotes
+- "There is an energy in you, and there is an energy in the realm of God; they want an interaction."
+- "You got born again by producing sound."
+- "The entrance of thy word giveth light."
+- "There is a path of life, but there is a path of death Satan is also setting in parallel."
+- "I have set the Lord before me, because he is at my right hand, I shall not be moved."
+- "If you do not build the future, then you are a witch."
+- "I have an anointing here; it takes honour to pull it."
+- "My path is as a shining light, that shineth more and more."
+- "Nothing happens when you stand in one spot. Take that bold step."
+- "The favour system is more superior than the financial system."
+- "I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life."
+- "Excuse me, I put it to you: don't be fake. Don't be fake."

@@ -1,0 +1,97 @@
+# Notable Points — Receiving from the Anointed
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 28 November 2024 · Preaching 41:44 – 02:30:53
+
+## Points
+- **Men are folders** — It is one thing to stand on the altar and minister and another to know that the altar ministers to you. God created Adam with male and female inside him, so one man's offence affected everybody in that folder, as a virus affects a computer folder; Christ is likewise a folder, and if any man be in Christ he is a new creature, conditionally, not by force. You must walk on the platform of a man to be licensed on the earth, and you cannot receive from stagnant waters.
+- **What the anointing is** — The anointing is the empowerment of the Holy Spirit upon a man (Acts 1:8). Everyone has the anointing within, but there is the anointing upon; to receive from the anointed you must be conscious that this empowerment is on this particular man, for you cannot receive from where you do not see substance.
+- **The purpose of the anointing** — Jesus was anointed with the Holy Ghost and with power, doing good and healing all oppressed of the devil (Acts 10:38), and He announced the purpose from Luke 4:17-19 — preach to the poor, heal the brokenhearted, deliverance to captives, sight to the blind, liberty to the bruised, the acceptable year — so people knew what to expect. If you do not know the graces on Apostle Borngreat Clement you cannot receive from him; expectation draws the provision to you.
+- **Seeing to receive** — The first realm is seeing to receive (Matthew 10:41): receive a prophet in the name of a prophet and you receive a prophet's reward, which is his words over you. Receive the anointed as a football mate, a street person or a classmate and that is the reward you get; receive him as God's sent one for you and nobody can distract you. What you see is what you get.
+- **Gist partners and cultists** — In the Faculty of Engineering around 2008, men in a white V-boot were received as gist partners and gave gist and groundnuts, while the final-year student who received them as cultists received the cultist's reward and was killed the next day. How you see even your neighbour determines what you can receive from him; coming to service for eye service receives nothing.
+- **Gazing and drawing the anointing** — Two people in one meeting see two different things — one sees the healer, another the prophet — and each receives accordingly. Faith can draw the anointing, as the woman with the issue of blood touched the hem of Jesus' garment in a crowd and He asked, "Who touched me?"
+- **The graces on the set man** — Upon Apostle Borngreat Clement are the grace for financial prosperity, the grace for restoration, the grace for speed, and the grace for life and immortality. Pray in line with these ahead of the IGC camp meeting and place a demand on the grace you need; you cannot expect from a man what he does not have.
+- **Understand the love of God** — A man who slept off in midnight prayer beat himself up for two days, until holding his own sleeping baby taught him that God holds him the more, not less. It is easier to be disciplined knowing God's love than under condemnation. The herbalist could not initiate a child whose wickedness level was still low; there is a heart even the devil cannot use. God is not faith, hope or anointing; God is love, and love is putting yourself in a disadvantaged position for the good of another, as Jesus sweated blood and still said nevertheless.
+- **Faith to receive** — The next realm is faith: a focal virtue God gave us to receive anything on earth, being conscious of the word of God and acting like it, the response of the human spirit to the word. Darkness is relative — you may have light for prosperity and be dark about healing — so turn on the light of the word wherever you are in the dark.
+- **Christ is your life** — You are dead and your life is hid with Christ in God; a dead man cannot die again, there is one appointment with death and not two, and Christ, not your heartbeat, is your life. In the Kenneth Hagin illustration a medically dead man met Jesus and was sent back because Brother Hagin would not let him stay: there is a life above the life, and this earth is a downgrade.
+- **A prescription of the word** — Arrange scriptures like a prescription, two in the morning, afternoon and night, and speak them to yourself until you believe: Psalm 1:3, and Philippians 4:19, God supplying all, not some, of your needs according to His riches in glory, not your bank account. In all your getting get understanding, and start from a level rather than despising a starting job.
+- **Which light are you using?** — There is no enchantment against CJ and no divination against Samuel (Numbers 23:23 personalised): shine the light of the word on the charm at the junction and it becomes a toy. Boutique light makes a white polo look blue or green, but under the sun — and the Lord God is a sun — you see the real colour. Never live your life outside the scriptures.
+- **Faith comes by hearing** — Voice the word to yourself in a low voice — "I have the life of God in me; I cannot be down; I do not borrow, I lend to nations" — for faith cometh by hearing, and hearing by the word of God. Do not study in mute; your body, atmosphere and ears must hear the word. Fear likewise comes by hearing the word of this world, as when somebody tells you malaria can kill.
+- **Belief is the key** — Prayer is not the key; belief is key. Jesus said lay hands on the sick and they shall recover, not pray or shout; laying on of hands needs inner consciousness, and you can lay hands on yourself, as in the Archbishop Benson illustration. Faith rests on God's capability — cattle on a thousand hills, the silver and gold are His — and on His integrity, for God cannot lie.
+- **Saved through faith** — By grace are ye saved through faith, and that not of yourselves (Ephesians 2:8): nobody saw Jesus in the flesh, yet we believed the report and are saved. Faith is the substance of things hoped for; two children see the same ingredients and expect meat pie and pancake. Whose report have you believed — that HIV has no cure, or that Jesus paid for all sicknesses, none left behind? He who could command legions of angels became poor that we might be rich and glorified.
+- **Access by faith, without wavering** — Justified by faith we have peace with God and access by faith into this grace; faith is a token for receiving. A wavering man receives nothing, like digging up a planted bean seed to check it until it dies; plant and water the seed with the word.
+- **Prophecy is not magic; honour begins in the heart** — If you are not inspired you do not prophesy, so do not expect the minister to perform like the father. Receiving is by seeing, faith and honour, and honour is first a heart disposition: outward honour with a wrong heart is eye service, and God sees the heart. Consciousness of the Holy Spirit as a person, not a wind or force, cuts off some things instantly and naturally.
+- **Consciousness and imagination** — The Holy Spirit is within you everywhere, yet without attention you do not live conscious of Him; consciousness can end an interview in your favour before it starts. Imagination is a conscious creation higher than dreams — Jon Jones, Babel, where what they imagined could not be stopped, and the roadside half-container shop that became a shopping mall, for with God all things are possible. Money reasoning is the world system; finance is different from money.
+- **Honour by service** — Joshua served Moses from youth and was full of the spirit of wisdom because Moses laid hands on him; Elisha burnt his oxen and yoke, followed Elijah as helper, and was later identified as the one who poured water on Elijah's hands. Some graces come only by service, and service must be to God through a man, not to spirits or for human accolade.
+- **Elisha's double portion** — Elisha asked a hard thing, the firstborn's portion, which Elijah himself could not give; God opened his eyes to see Elijah taken, while the other prophets who knew the day did not receive. The father is a system and realm of possibility, God rewards service, and two people serving the same man receive different things. Be commissioned, not merely on a mission, and come with a definite expectation: if God asked what you want, would you know?
+- **One spirit with the Lord** — He that is joined unto the Lord is one spirit, so He thinks through your thoughts; as you speak, think and imagine, the Lord is speaking, thinking and imagining. Develop an expectation and do not come to IGC like any other service, not knowing what to do with the water that is flowing.
+- **Honour with substance** — If God is a father, where is His honour (Malachi 1:6-8)? What you would not give your governor, neighbour or boss — the remnant — is what people bring to God's house. Cain brought some of his harvest and Abel the first lamb and the best parts; Cain knew the right thing and did not do it, and the excellency of Abel's sacrifice was by faith. Value is what the gift is to the giver: 100,000 of 105,000 is sacrifice, 2 million of 1 billion is a mere offering.
+- **Knowledge, then consciousness** — Paul would say, "Know ye not?", Jesus, "Search the scriptures," and Paul, "Study the scriptures": if you do not know a thing you cannot be conscious of it, so go for knowledge and meditate on it. Believe in your words and do not doubt yourself, for you are somebody in Christ. Eat the scriptures roasted, swim in it, bathe in it, anyhow, in the word of God.
+
+## Scripture references
+- Genesis 1:27 — male and female created He them (quoted in substance; men are folders)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted)
+- Acts 1:8 — ye shall receive power, after that the Holy Ghost is come upon you (named and quoted)
+- Acts 10:38 — God anointed Jesus of Nazareth with the Holy Ghost and with power (named and quoted)
+- Luke 4:17-19 — the Spirit of the Lord is upon me, because He hath anointed me (named and quoted)
+- Matthew 10:41 — he that receiveth a prophet in the name of a prophet shall receive a prophet's reward (named and quoted)
+- Mark 5:25-34 — the woman with the issue of blood; "Who touched me?" (narrated in substance)
+- 1 John 4:8 — God is love (quoted in substance, with verse 16)
+- Matthew 26:39 — let this cup pass from me; nevertheless (quoted in substance, with Luke 22:42, 44)
+- Colossians 3:3-4 — ye are dead, and your life is hid with Christ in God (named and quoted)
+- Hebrews 9:27 — appointed unto men once to die (quoted in substance)
+- 1 Thessalonians 4:13 — sorrow not, even as others which have no hope (quoted in substance)
+- Psalm 1:3 — like a tree planted by the rivers of water (reference named, not quoted)
+- Philippians 4:19 — my God shall supply all your need according to His riches in glory (named and quoted)
+- Proverbs 4:7 — in all thy getting get understanding (quoted in substance)
+- Numbers 23:23 — no enchantment against Jacob, neither any divination against Israel (named and quoted, personalised to CJ and Samuel)
+- Psalm 84:11 — the Lord God is a sun and shield (quoted in substance)
+- Deuteronomy 28:12 — thou shalt lend unto many nations, and thou shalt not borrow (quoted in substance as a confession)
+- Romans 10:17 — faith cometh by hearing, and hearing by the word of God (named and quoted; also inverted for fear)
+- Mark 16:18 — they shall lay hands on the sick, and they shall recover (quoted in substance)
+- Psalm 50:10 — the cattle upon a thousand hills are mine (quoted in substance)
+- Haggai 2:8 — the silver is mine, and the gold is mine (quoted in substance)
+- Numbers 23:19 — God is not a man, that He should lie (quoted in substance as "God cannot lie", cf. Titus 1:2)
+- Ephesians 2:8 — by grace are ye saved through faith (named and quoted)
+- Hebrews 11:1 — faith is the substance of things hoped for (quoted in substance)
+- Isaiah 53:1 — who hath believed our report? (quoted in substance)
+- Matthew 26:53 — more than twelve legions of angels (quoted in substance)
+- 2 Corinthians 8:9 — though He was rich, yet for your sakes He became poor (quoted in substance)
+- Romans 5:1-2 — justified by faith, we have peace with God; access by faith (named and quoted)
+- James 1:6-7 — he that wavereth; let not that man think he shall receive anything (quoted in substance)
+- Ephesians 6:6 — not with eyeservice, as menpleasers (quoted in substance, cf. Colossians 3:22)
+- Matthew 18:18 — whatsoever ye shall bind on earth shall be bound in heaven (paraphrased in substance)
+- Genesis 11:6 — now nothing will be restrained from them, which they have imagined to do (alluded to, Babel)
+- Matthew 19:26 — with God all things are possible (quoted in substance, cf. Mark 10:27)
+- Numbers 11:28 — Joshua the son of Nun, the servant of Moses, one of his young men (named and quoted in part)
+- Deuteronomy 34:9 — Joshua was full of the spirit of wisdom, for Moses had laid his hands upon him (named and quoted)
+- 1 Kings 19:21 — Elisha arose, and went after Elijah, and ministered unto him (named and quoted)
+- 2 Kings 2:3 — knowest thou that the LORD will take away thy master from thy head today? (alluded to, with verse 5)
+- 2 Kings 3:11 — Elisha the son of Shaphat, which poured water on the hands of Elijah (named and quoted)
+- 2 Kings 2:9-12 — let a double portion of thy spirit be upon me; if thou see me when I am taken (named and quoted verse by verse)
+- 2 Kings 6:17 — LORD, I pray thee, open his eyes, that he may see (alluded to)
+- 1 Corinthians 6:17 — he that is joined unto the Lord is one spirit (quoted in substance)
+- Malachi 1:6-8 — if then I be a father, where is mine honour? (named and read)
+- Genesis 4:3-7 — Cain brought of the fruit of the ground; Abel brought of the firstlings of his flock (named and read; verse 7 in substance)
+- Hebrews 11:4 — by faith Abel offered unto God a more excellent sacrifice than Cain (named and read in part)
+- 1 Corinthians 6:19 — know ye not that your body is the temple of the Holy Ghost? (quoted in substance as Paul's "Know ye not?")
+- John 5:39 — search the scriptures (quoted in substance)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (quoted in substance as "Study the scriptures")
+
+## Key quotes
+- "Men are folders, and you must walk on the platform of a man to be licensed on the earth."
+- "The anointing is the empowerment of the Holy Spirit upon a man."
+- "You cannot receive from where you do not see substance."
+- "What you see is what you get; the way you see the anointed determines what you receive from him."
+- "It is easier to be disciplined knowing the love of God than to put yourself under condemnation."
+- "God is not faith, God is not hope, God is not anointing; God is love."
+- "Love is putting yourself in a disadvantaged position for the good of another."
+- "Faith is the response of the human spirit to the word of God."
+- "A dead man cannot die again; Christ is your life, not your heartbeat."
+- "Never live your life outside the scriptures."
+- "Fear comes by hearing, and hearing by the word of this world."
+- "Prayer is not the key; belief is the key."
+- "There is no sickness that Jesus did not pay for; He paid for all, none left behind."
+- "Faith is a token for receiving, and a man who wavers will not receive anything of the Lord."
+- "Prophecy is not magic; if you are not inspired, you do not prophesy."
+- "Honour is first a heart disposition, and God sees the heart."
+- "Some graces come only by service."
+- "If you do not know a thing, you cannot be conscious of it, so go for knowledge and meditate on it."
