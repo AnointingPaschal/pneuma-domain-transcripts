@@ -51,12 +51,14 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   teaching (not skipped prayer/ministration segments); "quoted in substance"
   is stated in the explanation; a chapter-only reference is narrowed to the
   verse(s) he actually used; a misquoted reference keeps the true reference
-  with the discrepancy noted; duplicates merged into one entry. The detail
-  page then shows a "Scriptures Used" section between Notable Points and
-  the Full Message; messages without `scriptures.md` keep the plain
-  reference list until their wave is done.
+  with the discrepancy noted; duplicates merged into one entry. These are
+  gathered onto the SEPARATE page `/scriptures.html` — "Scriptures used by
+  Apostle Borngreat Clement", grouped by book in Bible order, each verse
+  shown once with every message he used it in and his explanation there.
+  They are NOT rendered inside the message pages (user correction
+  2026-12-12); message pages keep only the plain reference list.
 - Each message page shows, in order: the embedded YouTube video first, then
-  Notable Points, then Scriptures Used, then the Full Transcription.
+  Notable Points, then the Full Transcription.
 
 ## How it is built
 
