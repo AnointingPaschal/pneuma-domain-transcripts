@@ -1,0 +1,67 @@
+# Corrections / uncertain decodes — Queue 105
+
+Caption quality poor in worship, fair-to-poor in teaching; Nigerian English and Pidgin frequently misheard. Uncertain decodes kept as [unclear] in transcript (13) or rendered by clear sense:
+
+- 10:19 "celebrate the grace Upon Our Father my own father Apostle B great CL" → "celebrate the grace upon our father, my own father, Apostle Borngreat Clement" (speaker-identification evidence).
+- 12:58 "he collected the Dominion money from the devil" → "He collected the dominion from the devil" ("money" dropped as caption noise).
+- 16:29–16:32 "you put Conn the machine is telling you" → "you put corn in it, the machine is telling you."
+- 17:36 "if you arresting the call the the a born again is called to rest" → "a born-again person is called to rest" (garbled clause dropped).
+- 18:27–18:46 "coming to silence City … refuse to follow Deno … follow Market o Market … get to Salem City" → "coming to Salem City … follow Ochanja Market road … get to Salem City" (place names uncertain decodes; sense clear, flagged in notes.md).
+- 23:45 "Papa hein's book" → "Papa Hagin's book"; 01:20:24 "PUSH started with Papa heing" → "Papa Hagin" (Kenneth Hagin, from context).
+- 25:15–25:21 "backpedaling … do moonwork … Michael Jackson he would do his moonwork" → "back-pedalling … do moonwalk."
+- 25:54–25:59 "a church where they are dozing dozing him with a app feeding that person with the law of Moses" → "a church where they are feeding that person with the law of Moses."
+- 27:57 "dancing with weding girl" → "dancing with a wedding gown."
+- 29:34 "Hebrews 4 … Moses as a servant" kept as spoken (the reference is Hebrews 3:5; not silently changed in transcript, rendered "in Hebrews").
+- 30:03 "go and tell my Breen" → "go and tell My brethren"; 30:11 "realm of sunship" → "realm of sonship."
+- 31:26 "you par participated" → "you participated"; 32:01 "tapped into some RMS" → "tapped into some realms."
+- 33:54–34:01 "cast off the works of darkness and let us put on the armor of God" → "armour of light" (Romans 13:12 as read).
+- 35:47–35:58 "thou shall not kill your neighbor … use life and kill that person" → "use a knife and kill that person."
+- 37:55–38:21 "whitewashed sea a tombstone decorated … Middle Belt … one small heart … grave Stone it is TI" → "whitewashed sepulchres … one small hut … the gravestone is tiled."
+- 39:19–39:44 JAMB story: "one the sendr I was leaving with one in my head was discussing" → "one of the [unclear] I was living with … was discussing this thing" (person unresolved).
+- 40:04–40:09 "turn from holy to HHO" → "turn from holy to [unclear]" (word not guessed).
+- 40:25 "the damic Nature" → "the Adamic nature"; 41:31 "brought out OA … can't say no to OA" → "brought out ofada rice … cannot say no to ofada" (Nigerian dish, clear sense).
+- 42:17 "pregnant with faithful" → "pregnant with Faithful" (child's name; speaker-identification evidence).
+- 42:37–42:52 "perceiving another person's physic … when you finish going abroad don't flush it" → "perceiving another person's [unclear] … when you finish going to the toilet, do not flush it" (noun not guessed).
+- 43:04 "the hon has become a demon" → "the hormone has become a demon"; 43:47 "turn to bash character" → "turned to a bad character."
+- 44:26 "I cannot be man relateded by anything" → "I cannot be manipulated by anything."
+- 46:49 "descend God's will" → "discern God's will" (Passion Romans 12:2).
+- 47:35–47:41 "wear long scars" → "wear long skirts"; 47:55 "js3 … ss3" → "JSS3 … SS3."
+- 49:20–49:25 "a circle of men I won't call them sendr" → "a circle of men — I will not call them [unclear]" (group name not guessed).
+- 50:38 "the devil will be buting you" → "the devil will be buffeting you."
+- 51:34 "Catal lambano" → "katalambano" (Greek, to take hold of, as spoken).
+- 52:04 "light pass light" kept as spoken idiom; 52:24 "everything locking at the edges" → "everything lurking at the edges."
+- 53:06 "multipy Therefore your members" → "Mortify therefore your members" (Colossians 3:5 KJV).
+- 55:51–56:03 market/drugs illustration rendered by sense; "ched her affection today" → "channelled her affection there."
+- 58:09 "trailer laws of bags of rice" → "trailer-loads of bags of rice"; 58:00 "buying a new week" → "buying a new wig."
+- 01:00:04 "this crisis life shall appear" → "when Christ, our life, shall appear."
+- 01:00:30 "evil desire locking in your members" → "evil desire lurking in your members" (Amplified Colossians 3:5); 01:01:22 "Che all those years" dropped.
+- 01:04:43 "the defying of self and deifying of self" → "the deifying of self"; 01:04:50 "definition of Five Dollar Tree" → "definition of idolatry."
+- 01:06:26 "settled on us as the focus of his law" → "focus of His love" (clear sense).
+- 01:08:10–01:08:28 "Pastor will say that fella if you bring out the cups of fella and put one RP ofo that he will not wake up to Smokey … one beautiful vagin" → "Pastor will say that if you bring out the corpse of a dead man and put a wrap of [unclear] for him, he will not wake up to smoke it … one beautiful virgin" (substance not guessed).
+- 01:09:37 "when he was bued and laughed at" → "when he was [unclear] and laughed at."
+- 01:10:06 "the Zo the Holy Ghost The Zo Factory" (41:06) and "receive zo way" (01:11:31) → "the Zoe … we received Zoe."
+- 01:13:37 "T message" → "The Message translation."
+- 01:14:15 "I feel like going to en woo you've gone to en" → "I feel like going to Enugu — you have gone to Enugu" (place decode, clear sense).
+- 01:14:23 "fting does fasting helps us to multif" → "fasting helps us to mortify"; 01:15:12 "like to Wakka Waka" → "like to waka-waka" (Pidgin, kept).
+- 01:16:55 "obstinately opposed to the Divine will" kept (Amplified); 01:17:08 "the boy boy in your house" → "the houseboy in your house."
+- 01:19:46 "normally you go to work by night … 7:30 start going" → "normally you go to work by nine" (sense: earlier than usual).
+- 01:21:10 "for those of us that even went to our father mentioned this" → "for those of us that went to [unclear], our father mentioned this" (place/event not guessed).
+- 01:22:58 "picked Stone and catapult … golat" → "picked stones and a catapult … Goliath."
+- 01:24:57 "you're not a heist" → "you are not a [unclear]" (word not guessed; Gideon context).
+- 01:26:09 "stop waiting for that flee" → "stop waiting for that [unclear]."
+- 01:26:40–01:26:52 "all this bro you know this kind of prayer" → "all these [unclear]" (word not guessed).
+- 01:27:14–01:27:22 "what our father told us in any said if you see something good go for it" → "what our father told us in [unclear]: if you see something good, go for it" (source not guessed).
+- 01:27:59 "something that cheesy does" → "something that Cheesy does" (daughter's name as captioned; speaker evidence).
+- 01:29:30 "he's Jehovah sh" → "He is Jehovah Shammah."
+- 01:30:51 "some came back gruning man" → "some came back [unclear]."
+- 01:33:32 "iron sharpen it iron iron can sharpen stick" → "iron sharpens iron; iron can sharpen a stick."
+- 01:35:54 "when the hum P had that" → "when the company heard that."
+- 01:37:17 "Daniel 21:17" → Daniel 2:17 (corrected from the story; noted in points/notes).
+- 01:38:53 "agreeing and agree green and green" → "agreeing and agreeing and agreeing."
+- 01:40:38 "passed through the best Canal of a woman" → "passed through the birth canal of a woman."
+- 01:43:04 "Kingdom Service cannot be undirected" → "cannot be overemphasised" (clear sense, cf. 01:39:22).
+- 01:43:17 "is it when you are your sisters you will come" → "is it when you are [unclear] that you will come" (word not guessed).
+- 01:44:06 "where in then is boed" → "wherein then is boasting" (1 Corinthians 4:7 sense).
+- 01:45:20 "you match something … you match it" → "you match [step on] something" kept as Nigerian usage "match"; "join Ash" → "join ushering."
+- 01:45:50 "house of planting" kept as spoken.
+- Skipped-segment decodes used only to classify skips: 01:48:23 "meet pra" (meet the pastor), 01:50:32 "ner issue" (nerve issue), 01:52:29 "dickes wives" (deacons' wives), 01:53:41 "I never see this kind go before" (this kind God).

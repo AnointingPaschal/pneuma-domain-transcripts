@@ -1,0 +1,63 @@
+# Corrections / uncertain decodes — Queue 102
+
+Caption quality poor; singing and tongues caption as fragments, Nigerian English, Pidgin and place names heavily misheard. Uncertain decodes kept as [unclear] in transcript (26) or rendered by clear sense:
+
+- 01:01:21 "pack that money if you want 100 bag and he carry 10 bag start you will come true" → "pack that money: if you want one hundred bags and you can carry ten bags, start; you will come through".
+- 01:01:49 "Christianity will asire by Thursday Friday I will pack all the pieces" → "Christianity will expire. By Thursday and Friday I will pack all the pieces" (expire decoded from sense; uncertain).
+- 01:01:56 "then I will TI your mind AR Fresh then give you detergent that you be mobbing" → "then I will turn your mind afresh and give you detergent, that you will be mopping".
+- 01:02:05 "we remove all the tile of Christianity" → "we remove all the tiles of Christianity" (kept as spoken metaphor).
+- 01:04:49 "I'm not a Christian you are not" → kept as spoken.
+- 01:08:59 "they were doing margin of Graces" → "they were doing a merging of graces" (uncertain).
+- 01:09:22 "now every n can carry Ministry" → "now everybody can carry ministry" (rendered by sense).
+- 01:09:39 "in the beginning it was Pine wine they give to him but today he drink Ari Fant" → "in the beginning it was palm wine they gave to him, but today he drinks Fanta" (Ari unresolved, dropped).
+- 01:10:28 "Gideon that Mighty Man of Allah" → "Gideon, thou mighty man of valour".
+- 01:10:33 "the guy went and born Village sh the whole National sh demolish" → "the guy went and burnt the village shrine, demolished the whole national shrine".
+- 01:12:16 "my senior mad man my own mentor" → "my senior man, my own mentor".
+- 01:13:43 "I say I told you bong will not be here" → "I told you, Borngreat will not be here".
+- 01:14:54 "those are the people cashing out" kept.
+- 01:19:21 "lightning M then you actually it is the thunder the sound that came out because of the speed of light because he a heating of that water" → garbled clause simplified; sense kept (lightning manifests first, sound follows).
+- 01:22:55 "you give me the G the prophetic GPR the location I called is not the prophecy" → fragment dropped; "The location I called is not the prophecy" kept.
+- 01:23:50 "that's why inuk you hear only you don't like Baba" → "That is why you hear: 'I do not like Baba'" (inuk unresolved, dropped).
+- 01:24:42 "he'll take it to the kov… my phone to kov" → "he will take it to the coven" (kov decoded as coven throughout).
+- 01:25:08 "he will pack every money that they have to my shine as a shine and to my shine two RMS you have a Sherine and you are a Sherine" → "it will pack every money that they have to my shrine. You have a shrine, and you are a shrine" (shine/Sherine = shrine; "two RMS" unresolved, dropped).
+- 01:25:45 "revelation: 15 let's see one ver five first" → "Revelation chapter 1, verse 5" (the verse then read is Revelation 1:5).
+- 01:29:37 "watch AP it doesn't stand one place for long too he may control himself P" → "watch [unclear]; he does not stand in one place for long too" (name not guessed).
+- 01:31:19 "now me now me the carry give you know those days they SE up the letter let me use my hand give" → simplified; sealed-letter sense kept.
+- 01:31:44 "I drop e for him first" → "I drop [unclear] for him first" (item not guessed).
+- 01:31:58 "revenge over your grandfather's and now you have become charge and bail" → "revenge over your grandfather's [unclear], and now you have become charge-and-bail".
+- 01:32:04 "the intent of your heart does not go with B" → "does not go with [unclear]".
+- 01:35:20 "if he a d priest they bring goat that's why you see a habal if haral is a priesthood" → "if he is a dark priest, they bring goat. That is why you see a herbalist: if herbalism is a priesthood".
+- 01:35:39 "the children of be harist and their wife" → "the children of the herbalist and their wife".
+- 01:36:02 "there's one in that have hot and all of that" → "there is one that has a hut and all of that" (uncertain).
+- 01:36:13 "we could not even enter aoka to preach because of masquer Festival" → "we could not even enter [unclear] to preach, because of the masquerade festival" (place not guessed).
+- 01:36:26 "that crus we shifting it either to is any of this community around yes I'm in it" → simplified; "that crusade, we are shifting it to any of these communities around".
+- 01:36:51 "some of their name un some is AA some is they call some obina" → "Some of their names are [unclear]; some are Obinna" (other names not guessed).
+- 01:37:03 "some of them are man servants or Pastor wording they said in our culture but a certain Church per culture they call it a culturation" → "some of them are men of God, servants or pastors. They say, 'In our culture'… they call it acculturation".
+- 01:38:25 "not love on the surface of pre love that can be offended" → "not love on the surface, [unclear] love that can be offended".
+- 01:38:40 "when you hit AAP you love people" → "when you hit agape, you love people".
+- 01:39:43 "Jesus was shutting of one liter of Blood… they took the general of blood to top of Jesus own" → "Jesus was shedding one litre of blood… they took a gallon of blood to top up Jesus' own".
+- 01:40:19 "what manner of love the word manner mean potos" → "the word 'manner' means potapos [unclear]" (Greek potapos is the word in 1 John 3:1; spelling uncertain in captions).
+- 01:41:27 "the kingdom is a place set and fire that people will not come to this knowledge" → "the kingdom is a place Satan and [unclear] fear that people will come to this knowledge" (uncertain).
+- 01:42:10 "the method which Catholic Worship is different from agan agan different from Methodist" → "the method which Catholics worship is different from Anglican, Anglican different from Methodist".
+- 01:43:27 "the Greek word name is from the Greek word Ona which mean personality" → "onoma, which means personality" (onoma decoded; also at 01:45:38 "SOA mean personality").
+- 01:43:46 "you want another expansion of your business P if you want healing P" → "you want another expansion of your business, [unclear]; if you want healing, [unclear]" (sound-effect word not guessed).
+- 01:44:05 "Joseph was a prosperous man in P's house" → "in Potiphar's house".
+- 01:44:56 "the blessing on your life could be all trans Dimension when you look at end" → "the blessing on your life could be [unclear]. When you look at [unclear]".
+- 01:46:19 "just like Egypt Jacob never went into Egypt to settle he stood at the ra he stood at the Gat" → "Jacob never went into Egypt to settle; he stood at the gate".
+- 01:46:56 "the full they will come to a territory and stay at the Gate of your territory and we after a while they take over strategy they all your Forest they will surrender you and keep you in the" → "The Fulani will come to a territory and stay at the gate of your territory, and after a while they take over — strategy. They own your forests; they will surround you and keep you in [unclear]" (Fulani decoded from "the full"; uncertain).
+- 01:47:27 "put it on your hand pit and be roasting it with sweat your smelling pit" → "put it on your armpit and be roasting it with sweat. Your smelling armpit".
+- 01:48:57 "in the book of thessalonia was writing he said we are members of his body" → kept as spoken ("in the book of Thessalonians"); the quotation is Ephesians 5:30, noted in points.md.
+- 01:49:26 "inm 87 he said the out of Zion the somy of beauty it shall be sa this man is born here" → "in Psalm 87 he said, 'Out of Zion, the perfection of beauty, it shall be said, this man is born here'".
+- 01:49:41 "we have a meeting in AIG and everybody have to be there watch now you came from men we pass through op from different Road from OBO from Bar Road from" → place names not guessed: "we have a meeting in [unclear]… you came from [unclear], we passed through [unclear], from different roads, from [unclear] Road, from [unclear]".
+- 01:50:06 "whether you are Jew you are non Jew Chinese IA" → "whether you are Jew, you are non-Jew, Chinese, Igbo" (IA decoded as Igbo; uncertain).
+- 01:50:11 "every culture Ina hold it to yourself" → "Every culture in [unclear], hold it to yourself".
+- 01:52:57 "God B his religion and I'm happy you are at of religion" → "God birthed His religion, and I am happy you are out of religion" (uncertain; possibly "God hates religion").
+- 01:53:24 "in Isaiah 8 talk about unto us a son is born" → kept as spoken in transcript as "In Isaiah [unclear]"; the quotation is Isaiah 9:6, noted in points.md.
+- 01:53:59 "their problem began the day in Exodus 7 that they asked God they told Moses tell the Lord Our God whatever he asked us to do" → "in Exodus [unclear]" (chapter not guessed; cf. Exodus 19–20).
+- 01:55:20 "you have to walk up the old Constitution and begin a new one Hebrews chap 8:3" → "You have to walk up the old constitution and begin a new one. Hebrews chapter 8, verse 13" (verse then read is Hebrews 8:13).
+- 01:56:15 "that's what the Bible called later 2 Corinthians 36 he said the ler killed" → "That is what the Bible called letter: 2 Corinthians 3:6, he said the letter kills".
+- 01:56:53 "animal short for them God and Abraham C Covenant who is the victim" → "Animal [unclear] for them: God and Abraham cut covenant; who is the victim?"
+- 01:57:11 "God himself became the sh so that now was refer" → "God Himself became the [unclear], so that now was [unclear]".
+- 01:57:20 "so God died for you and shorty that Testament" → "So God died for you and [unclear] that Testament".
+- 01:58:15 "the word righteousness is p appear in Isaiah 64: 6" → simplified; Isaiah 64:6 kept.
+- Prayer/announcement-segment decodes used only to classify skips: 17:51 "numad domain Ministry International" → "Pneuma Domain Ministry International"; 19:18 "high Apostolic Network we call it Hanan" → "HIRAN" (uncertain); 19:56 "hope self Fellowship" → "cell fellowship"; 20:22 "our venue is at o tities close to Kuma hostel" → place names unresolved, not in transcript; 26:11 "sister epistle Esther" → name uncertain; 26:43 "BR emaa" → name uncertain; 28:05 "profor Andrew" → name uncertain; 40:42 "numa domain in a numa domain way" → Pneuma Domain; 47:48 "Apostle bong Clement" → Apostle Borngreat Clement.

@@ -1,0 +1,101 @@
+# Corrections / uncertain decodes — Queue 104
+
+Caption quality poor to very poor over 3h42m; worship fragments, Nigerian English/Pidgin and names heavily misheard. 175 [unclear] remain in the transcript, mostly proper names/places and single garbled words. Key decodes:
+
+- 00:59:00 "night of Glory in a Nole" → "Night of Glory in [unclear]" (place not guessed; possibly a town name).
+- 01:00:33 "white G Church" → "white-garment churches".
+- 01:04:41 "one Sharon from media unit" kept; later "Shon/Shalom" → Sharon. 01:51:13 "GS two" → "JSS two".
+- 01:06:40–01:06:48 Bobrisky passage partly garbled → "[unclear]" for the phrase after "stay in his".
+- 01:07:21 "resurrection of omaa" → "[unclear]"; "White Fire" → "wildfire".
+- 01:10:41 "my topic in any" → "my topic in [unclear]"; "lambano family" kept as spoken.
+- 01:12:39–01:12:43 "P Asha and pent rascar" → "Penta-ashawo and Penta-rascal" (his coinages; uncertain spelling).
+- 01:13:39–01:14:04 government official / 500,000 / 1 million / GT accounts decoded by sense; "SGA ched me" → "[unclear] chatted me".
+- 01:15:06 "obedient of fa" → "obedience of faith" (Romans 1:5 allusion).
+- 01:16:03 "59 C here" → "fifty-nine [unclear] here".
+- 01:17:11 "paric view" → "panoramic view"; 01:17:46 "haral" → "heathen" (also 01:41:29 "pagans", 01:46:50 "haral hidden" → "heathen").
+- 01:18:25–01:18:47 streaming-life illustration partly garbled; [unclear] kept.
+- 01:21:31 "you impal fighting" → "two impalas fighting"; lion detail partly [unclear].
+- 01:22:20–01:22:42 "o23 expir by June… 2024 January is July" decoded as stated; flagged as prophetic content in notes.
+- 01:23:38 "Bo Haram" → "Boko Haram"; 01:25:19 "area boys" kept.
+- 01:26:47 "Chris davan" → "Chris Delvan" (uncertain; a known Nigerian gospel singer, but flagged).
+- 01:27:34 "Christ is my assess" → "Christ is my access" throughout.
+- 01:28:49 "emergency go BR… in any" → "round up the emergency… in [unclear]".
+- 01:29:29–01:30:12 police-letter illustration decoded by sense; place names [unclear].
+- 01:30:51–01:31:20 village food/witch illustration; food name [unclear], not guessed.
+- 01:31:52–01:31:56 "zo pois zo F" dropped as unintelligible.
+- 01:32:08 "him books" → "hymn books" throughout.
+- 01:33:53–01:34:27 market "money market" Pidgin decoded by sense; exact wording uncertain.
+- 01:35:44 "Bam" (Paul) → "bad man"; 01:36:09 "wear tus" → "to Tarsus"; "habes" → "heathen".
+- 01:37:40 "breast is and I Dash had 2,000" → "Breast is [unclear], and I dashed her two thousand".
+- 01:39:43 "Bia Christ unrighteous right was" → "[unclear] Christ, unrighteous, righteousness".
+- 01:40:21 "14 15 years I don't know what is inje and Drug" → "fourteen, fifteen years, I do not know what is injection and drug".
+- 01:42:18 "some I still AR Hebrews 3:1 see one of is happen" → decoded by sense.
+- 01:42:58 "I'm not a Nigeria I'm a" → "I am not a Nigerian; I am a [unclear]" (completion not guessed).
+- 01:43:50 "michelan" → "[unclear]".
+- 01:45:17 "go back to their seron" → "go back to their sermon".
+- 01:46:18 "kept Angels musing" → "kept angels [unclear]".
+- 01:47:14 "num Spirit… over on this man" → "[unclear] spirit… [unclear] on this man".
+- 01:47:53 "Auntie everybody C say p" → garbled clause dropped/[unclear].
+- 01:48:39–01:48:47 name examples garbled → [unclear] (names not guessed).
+- 01:49:02 "na na mean fools" → "Nabal means fool".
+- 01:49:34–01:49:42 circumstance-name example partly [unclear].
+- 01:51:42 "backing" kept as spoken (spiritual backing).
+- 01:52:03 "youth Alive In Living Faith" → "Youth Alive in Living Faith"; "around the flower around Bishop entrance" kept.
+- 01:54:47 "chicken lab" → "chicken" (possibly chicken lap/leg; not guessed).
+- 01:55:07 "religious gole" → "religious [unclear]".
+- 01:56:32 "Pastor W Kum… in ss3" → "Pastor W. F. Kumuyi is not in SS3" (name decoded; flagged).
+- 01:57:51 "kakri Kad lying down at the back of my friend 430" → "[unclear], lying down at the back of my friend, 4:30".
+- 01:58:50 "AAR Pap" → "akara and pap".
+- 01:59:28 "your sh cannot close" → "your [unclear] cannot close".
+- 02:00:10 "when you come around Pap that water come to you" → decoded by sense with [unclear].
+- 02:00:41–02:01:13 affiliation/ordination passage heavily garbled; sense kept, [unclear] where unresolved.
+- 02:03:06 "as he appeared to Heen" → "as He appeared to [unclear]".
+- 02:03:57 "thday Friday Inu" → "Thursday, Friday in [unclear]".
+- 02:05:17 "encounter where P you see pictures" → decoded by sense.
+- 02:07:58–02:08:15 village/school names → [unclear] (not guessed).
+- 02:09:39 "conial" → "[unclear]"; 02:09:55 "aans" dropped.
+- 02:10:46 "word of Prophecy serious" → "take the word of prophecy serious".
+- 02:11:34 "M Lima's daughter… jge" → "Mama Lima's daughter… [unclear]".
+- 02:12:30 "aost big man of God" → "a big man of God"; "mad man gave me that advice" kept.
+- 02:12:47–02:13:19 mango/kidnapper delay illustration decoded by sense.
+- 02:13:38 "testimony ofuna train that b Haram" → "testimony of Kaduna train that Boko Haram [attacked]"; "Dr akami" → "Dr [unclear]".
+- 02:16:37 "intercessors in City can relate" → "intercessors in cities".
+- 02:16:51–02:17:20 professor/bus accident dream decoded by sense; place names [unclear].
+- 02:19:03 "seven lepos men e" → "seven leprous men" (his wording; story has four).
+- 02:19:45 "your name is Fasto" → "your name is [unclear]"; 0-0-1 / one-and-a-half food pattern kept.
+- 02:20:50 "land of Egypt" corrected to "land of Israel" per 2 Kings 6:23 (caption error; flagged).
+- 02:21:44 "I must DET take this" → "I must [unclear] this"; "salad… Gish garish" → "salad… garnish".
+- 02:22:53–02:23:36 India/Jigawa intercession illustration decoded by sense; several [unclear].
+- 02:24:18 "VC" kept (Vice-Chancellor, by context).
+- 02:25:48–02:25:54 "A Familiar spirit… poty is B" → partly [unclear].
+- 02:26:39 "score mean 20" kept; "cab of do D" → "cab of dove's dung" (2 Kings 6:25).
+- 02:27:20 "dollar is 50,000 by one Ira by $1" → "dollar is fifty thousand naira by one dollar".
+- 02:28:24 "God exhausted him and corated" → "God exalted Him and coronated [Him]".
+- 02:29:30 "three pedestral" → "three pedestals".
+- 02:30:03–02:32:28 mad woman / oil / Mate 50 bike anecdote decoded by sense; names [unclear].
+- 02:33:01 "give that son" → "Give thy son" (2 Kings 6:28–29, condensed).
+- 02:34:18 "son of the murderer" kept (2 Kings 6:32).
+- 02:36:29 "Scholastic agent… analyzer of economy" kept by sense; lord's officer insult (2 Kings 7:2) condensed.
+- 02:38:15 "seven of them according to Israel rule" → "[unclear] according to Israel rule".
+- 02:40:36 "whether harist or a pastor" → "whether [unclear] or a pastor".
+- 02:42:49–02:44:07 neighbour girl / JAMB / IMT / Benson anecdotes decoded by sense; names/places partly [unclear].
+- 02:44:42 "chop knuckle… you be correct man" Pidgin kept.
+- 02:45:30 "angels are baners which gate" → "Angels are bouncers, which gate?"
+- 02:46:06 "for he has them to come they tid up" → "[unclear]".
+- 02:50:46 "the moing… Moray teachers" → "the [unclear] move… moreh, teachers" (Hebrew moreh = teacher; flagged).
+- 02:51:06 "revisiting of shiran resoration of idol… masre it" → partly [unclear].
+- 02:52:41 "trailer that carry F from Pac to can… foel" → "trailer that carries fuel from [unclear] to [unclear]… fuel".
+- 02:53:55 "Fire huah mesiah Bard Ministry" → "Fire [unclear] Messiah [unclear] Ministry".
+- 02:55:34 "he came near bras" → "he came near Damascus" (Acts 9:3).
+- 02:58:37–02:59:20 scripture tablet list transcribed as named; "qu with your translation" → "[unclear] with your translation".
+- 03:10:37 "chicken now don't go home" → garbled word dropped.
+- 03:12:02 "lock them in Crick" → "lock them in [unclear]"; "pepper soup and aara" → "pepper soup and akara" throughout.
+- 03:12:28 "prayer is De in prayer you can Bain" → "prayer is [bargaining]; in prayer you can bargain".
+- 03:14:18 "give birth to faithful faithful" → "give birth to Faithful; Faithful cannot be in covenant with me" (child's name decoded; flagged).
+- 03:20:02 "whatever they not be missing the two" → decoded by sense with [unclear].
+- 03:21:05–03:22:49 angel-on-bonnet / seed / Abraham hosting illustration decoded by sense; names [unclear].
+- 03:23:39 "I sang it in any" → "I sang it in [unclear]".
+- 03:25:17–03:26:20 online viewer / atmosphere / levitation illustration condensed; names [unclear].
+- 03:27:36 "PK look for anything" → "[unclear], look for anything".
+- 03:29:03 "canopy then there will beos is a group a before group… 13 yard" → partly [unclear]; LAPO kept.
+- Skipped-segment decodes used only to classify: welfare speakers and Pastor Dennis (28:10), Matthew 15:32 / 25:37–38, women in leadership conference 20 April, Word and Wonders Weekend 27 April 2024, piles healing (03:00:57), assistant director prophecy (03:15:28).

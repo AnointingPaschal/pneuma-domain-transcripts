@@ -1,0 +1,43 @@
+# Corrections / uncertain decodes — Queue 109
+
+Caption quality moderate in teaching, poor in worship/prayer; Nigerian English, Pidgin and proper names heavily misheard. 15 [unclear] remain in the transcript. Uncertain decodes and sense-renderings (generic wording used rather than guessing a name/word):
+
+- 17:19–18:23 alcohol illustration badly garbled ("atmosphere and the your mind of your mind", "B come into your being forance a drunk") → decoded by sense as in transcript.
+- 19:02 "the spirit that control money is M" → "mammon"; 20:50 "buying your gas cylinder... feeling it" → filling/refilling.
+- 22:26 "a reason of views" → "by reason of use"; 23:34–23:50 strong-meat drawing illustration partly dropped.
+- 24:14 "writing bread dead work" → "writing. A dead work..."; definition read from screen, wording stable across repetitions.
+- 26:39 "necros... necrosis" kept; 27:50 "OS slept up... uos" → Eutychus (Acts 20); 31:04 "island of pmos or M" → Malta (Acts 28).
+- 32:09 "meano metanoid m e t a n o i n a i n i a" → metanoia, spelled as he spells it; custard/fried yam illustration kept.
+- 34:19 "John 36" → John 3:6. 35:32 "okoma" and 43:38 "uroma" → ochuroma (2 Cor 10:4 Greek), spelled consistently.
+- 38:27–38:47 Gaza/Palestine/Messianic Jews passage garbled; decoded by sense, flagged.
+- 40:18 "John 663" → John 6:63; 41:12–41:19 song line itself uncaptioned, not guessed; 42:12 "ew Kyon" → E. W. Kenyon; "papa books" kept generic (father not named in captions).
+- 44:11 "average Easter now" → "average Easterner"; 46:29 "tire B... Som assulted" → tyre bursts/somersaults; 47:10 deadly-thing quote kept as spoken (Mark 16:18 sense).
+- 48:14 "car your Bible" → carry your Bible; 49:01 "ster up" → stir up.
+- 50:25–51:29 angel/charm encounter: place and names unresolved, rendered generically; "travel at your thought R" → thought rate. 51:35 "onuka" → Onitsha (uncertain).
+- 52:17–57:27 travellers: "P porot" → Port Harcourt; "toja" → Abuja; "fellow coer" → fellow corps members; second traveller's state/mother details partly garbled, generic rendering; "Bridge" baby → breech.
+- 55:12 "a jakuta 49 people kidnapped" → Ajaokuta (uncertain place decode).
+- 59:03–59:24 houses illustration: names unresolved ("Baris house and John house", "B over uses a passage", "aost Dan") → generic houses/Apostle Dan kept only where caption is clear; flagged weak.
+- 01:01:48 "solic projection" → soul projection; 01:03:15 healing-knowledge clause garbled, sense-rendered.
+- 01:05:12 "choir Raza" → choir rehearsal; coordinator clause and "do Mimi" unresolved, generic rendering.
+- 01:12:29 John 6 crowd ("what can we do to walk the work of God") kept; 01:13:09 series title "don't dig out what was buried" clear.
+- 01:17:57–01:18:15 "Apostle Gideon M... Apostle Dr Solomon... meeting in AA" → Gideon, Dr Solomon, Aba (place uncertain).
+- 01:20:10–01:21:20 sister/Gideon marriage illustration heavily garbled; sense-rendered, several clauses dropped rather than guessed.
+- 01:21:54–01:22:15 Abuja church illustration garbled ("no domain both in Beauty were head inside forest"); sense-rendered, weak.
+- 01:24:15 "Pastor reman" → Pastor Rhema; car figures (55 million 2014 AMG, 150 million 2024) as captioned.
+- 01:26:47 "Auto aor... aois" → auto-destruction/self-destruction, exact medical term unresolved and not guessed.
+- 01:28:30–01:29:40 hotel-room conversation: names withheld/garbled in captions, rendered generically; "99% of fathers" as captioned.
+- 01:29:45–01:34:43 son/roommate abroad: "BN... be in voice note", "Islam or atheist", name-cooking formula ("ice the name, cook the name, fry the name, ton it") partly unresolved; sense kept, name not guessed.
+- 01:34:43 "www world and wonders waken" → Word and Wonders awakening (uncertain); registration details generic.
+- 01:37:21 thirty-hours prayer standard illustration garbled at the edges; sense kept.
+- 01:41:43 "my father D say Bon face" → "my father says, 'Borngreat, just love'" (father unnamed in captions).
+- 01:43:58 "DLB say... churches inoka" → translation name and place unresolved, [unclear] kept (2).
+- 01:45:19–01:46:48 Elisha/firstborn: "PE and a protocol", "moto driving pastors" sense-rendered; Deuteronomy reference supplied from his reading at 01:48:28 (21:16–17).
+- 01:50:22 "opala" firstborn-house practice unresolved, generic rendering. 01:51:12 "Giga" → Gilgal.
+- 01:51:53–01:53:34 toilet-unit brother: name, "graville Christian Center roati unit", "Sanctuary un", "Matas", "global flame" all uncertain decodes (Graceville Christian Centre, Global Flame kept as best decode, flagged weak).
+- 01:57:10 Gilgal sons-of-prophets clause and 01:58:47 "Bame" unresolved, generic rendering.
+- 02:01:12–02:03:48 airport illustration: lounge/Pick-up details garbled ("same Pi up", "collect that minute or", "pull my bag release foreign currency", "ex governor"); sense-rendered, weak.
+- 02:11:34 2 Corinthians 8 capture clause unintelligible; rendered by sense and flagged. 02:12:28 Jacob/Israel process kept.
+- 02:14:52 "John 1111" → John 1:11 (with 1:12); 02:16:17 university/shrine names unresolved, generic rendering.
+- 02:16:46–02:19:57 masquerade village, Plateau curfew corps members, midnight-prayer and roof/land passages: place names and several clauses garbled; sense-rendered, 3 [unclear] kept.
+- 02:21:12 "Supernatural Elia" → supernatural realm (uncertain); 02:21:47–02:22:15 Samson/tithe song: singer name and "e dey work" Pidgin kept as captioned sense, flagged weak.
+- Remaining [unclear] (15): 01:20:53, 01:38:07, 01:39:40, 01:44:01, 01:44:07, 01:47:59, 01:48:12, 01:49:43, 01:58:47, 02:03:14, 02:15:56, 02:16:46, 02:16:49, 02:19:04, 02:19:57 approx. — words/names not guessed.

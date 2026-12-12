@@ -1,0 +1,62 @@
+# Corrections / uncertain decodes — Queue 101
+
+Caption quality poor in worship, fair-to-poor in teaching; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (22) or rendered by clear sense:
+
+- 00:52:06 "celebrate the grace upon our Father Apostle Bor great climate" → "celebrate the grace upon our Father, Apostle Borngreat Clement" (speaker-identification evidence; see notes.md).
+- 00:54:45 "we are willing to chop the life" → kept as spoken idiom (enjoy the life).
+- 00:57:10–00:57:18 "doers of God's word and not obey us" → "doers of God's word, and not obeyers" (her coined term, kept).
+- 00:58:23–00:58:35 "is it h Corinthians… you have become an and Sample" → church name unresolved and dropped ("I do not know the church again; is it Corinthians?"); "ensample" decoded from "an Sample" and her sample explanation.
+- 01:01:12 "dled with darkness" → "dabbled with darkness" (uncertain).
+- 01:02:35 "you even used zon to decorate her body" → "you even used [unclear] to decorate her body" (implement not guessed).
+- 01:03:38 "homogenized with the spirit of the Lord" kept; 01:03:32 "I am not one with God" → "I am now one with God" (sense).
+- 01:04:56 "you are not even a thousand year" → "you are not even a thousandaire".
+- 01:08:09 "the law that's our father said it last week from Exodus to Deuteronomy there are four books of the law" kept as spoken.
+- 01:11:28–01:12:05 dog/rat dream illustration decoded by sense; "present yourself pursuable" kept as her coinage.
+- 01:12:42 "I with stod him" → "I withstood him" (Galatians 2:14).
+- 01:14:46 "that allite man that you entered" → "that [unclear] man that you entered" (possibly a bus conductor; not guessed); "20 naira to complete your change" kept.
+- 01:15:25 "zo life… electricity is The Zo life" → "zoe life… electricity is the zoe life".
+- 01:17:42 "James 2:4" → James 2:14 (she asked for verse 14 at 01:17:37).
+- 01:20:47 "our father will say that it is sweeter to be rich and a preacher than to be poor" kept (speaker evidence).
+- 01:21:33 "One n they will not give" → "One naira they will not give"; "you are stinging" → "you are stingy".
+- 01:22:36 "tinib tinib has finished this country" → "Tinubu has finished this country".
+- 01:23:23–01:23:30 "you told your woman that you are not born again why are still contributing towards the Mena like the village" → "You told your [unclear] that you are now born again; why are you still contributing towards the [unclear] in the village?" (possibly a village levy/age-grade; not guessed).
+- 01:24:39 "in your heart you just do" → "in your heart you just [unclear]" (gesture/verb unresolved).
+- 01:25:02–01:25:14 "El Shai… Jehovah gy… Jehova G is provider El Shai the breasted one" → "El Shaddai… Jehovah Jireh… Jehovah Jireh is provider; El Shaddai, the breasted One".
+- 01:26:13 "there is no 10 na s" → "there is no ten naira".
+- 01:26:34 "faith that doesn't involve action is funny" → "…is phony" (her own gloss "scam… fishy" confirms phony, Passion's wording).
+- 01:27:53 "story of Papa ha" → "story of Papa Hagin" (Mark 11:23 sickbed story; identification by content, flagged).
+- 01:29:49 "fish that was 1,000 is now 5,000… even if it's 100,000 I can buy it" kept as spoken figures.
+- 01:31:37–01:32:00 "Adam lived 939 years… Noah tried he Liv 300 and then" → "Adam lived nine hundred and thirty years… he saw [unclear]… he lived three hundred and [unclear]" (figures as captioned; not corrected to Genesis figures).
+- 01:35:20 "you cannot associate with reaps" → "you cannot associate with [unclear]"; "fra king with poverty" → "frolicking with poverty".
+- 01:40:52 "there is a way our resar should be" → "there is a way our [unclear] should be".
+- 01:43:47 "that man king that they normally put in front of a tellos shop with a clo" → "that mannequin that they normally put in front of a tailor's shop, with a cloth".
+- 01:44:29–01:44:37 "before the coming of AR Bishop Benson Osa… as paor as a church rat" → "before the coming of Archbishop Benson Idahosa… 'as poor as a church rat'" (identification by content, flagged).
+- 01:46:33 / 01:50:25 "married to Lulu M… living with a Lulu M" → "married to [unclear]… living with a [unclear]" (insult word for a disappointing spouse not guessed).
+- 01:46:48–01:47:09 "Prophet kobus… lot of motion" → "Prophet Kobus… Newton's law of motion" (name as captioned).
+- 01:51:43–01:52:02 "fighting over mouth… hiding mouth… packing rice in the waterproof" → "fighting over meat… hiding meat… packing rice in the waterproof" (waterproof = plastic bag, kept).
+- 01:52:34 "biscuit bone" kept as spoken (cheap bone meat); "Brazilian hair and bone straight" kept.
+- 01:54:42 "you come sck your throws" → "you come, [unclear] your trousers".
+- 01:56:43 "discussing something with pastor yesterday" kept (speaker evidence).
+- 01:56:54 "based on the charm in a Gala Land" → "based on the charm in [unclear] land" (place not guessed); "the gas they have the charm" → "they have the charm" (people unnamed).
+- 01:57:43 "don't be a dunde" → "do not be a [unclear]".
+- 01:58:27 "he trained under Galo" → "he trained under Gamaliel".
+- 02:00:29 "the old spon book… Daisy said something" → "the old [unclear] book… Daisy said something" (author surname unresolved; "Daisy" kept from caption at 02:01:13, possibly Daisy Osborn — not asserted in transcript).
+- 02:00:50 "they'll give you bik money 2,000" → "they will give you [unclear] money, two thousand".
+- 02:04:43 "there many that are Christ um that we have all put on that's Galatians 3" → "as many as are Christ's, we have all put on Christ — that is Galatians 3".
+- 02:05:36 "I cannot show my breast and be walking on the road" kept (speaker evidence).
+- 02:07:03–02:07:11 Hebrews 10:14 Message wording rendered as she quoted it.
+- 02:07:51 "becoming like is the solish real" → "becoming like is the soulish realm".
+- 02:09:20 "this culture is not just so men it involves your way" → "this culture is not just [unclear]; it involves your way".
+- 02:13:58–02:14:21 Romans 13:12 Passion wording rendered as she quoted it ("filthy clothes" from "FY clothes").
+- 02:14:48–02:16:16 pastor's-wife workplace story decoded by sense; "they nearly ate my hair" → "they nearly ate my head"; "no be everybody they they buy something for" → Pidgin kept, lightly regularised: "No be everybody dem dey buy something for."
+- 02:17:33 "don't be W from morning till night" → "do not be [unclear] from morning till night".
+- 02:18:50 "the phone will do bam on the ground" kept as spoken.
+- 02:21:51 "you carry bowl of a like this you download it" → "you carry a bowl of [unclear] like this; you download it" (food unresolved).
+- 02:22:43 "your goti… rubbing things for the goti to grow" → "your goatee… rubbing things for the goatee to grow".
+- 02:23:13–02:23:42 1 Corinthians 4:7 wording as read from the screen; reference not named aloud.
+- 02:24:13 "when I now call you ch ch" → "when I now call you, 'Chi Chi'" (name as captioned, uncertain).
+- 02:25:10 "a man was talking on love world" → "a man was talking on LoveWorld" (channel name as captioned).
+- 02:25:48 "you are a pet that God" → "you are a [unclear] that you will give God…" (word unresolved).
+- 02:30:20 Ephesians 4:1 Message wording rendered as she quoted it ("locked up here" from "walked up here").
+- 02:32:20 "God called you a CH but he said no I must be a lecturer" → "God called you a [unclear], but you said, 'No, I must be a lecturer'" (calling unresolved).
+- Closing ministry decodes used only to classify skips: 02:44:58 "I choose to be the b in my family" → "the but in my family"; 02:46:52 "plasmodium is dead" kept in notes summary only.

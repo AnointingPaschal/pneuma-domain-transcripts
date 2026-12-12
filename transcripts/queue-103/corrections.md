@@ -1,0 +1,67 @@
+# Corrections / uncertain decodes — Queue 103
+
+Caption quality poor to very poor; worship captions as fragments, Nigerian English, Pidgin and proper names heavily misheard. Uncertain decodes kept as [unclear] in transcript (85, mostly proper names, place names and single illustration words) or rendered by clear sense:
+
+- 31:56-32:16 keyboard/sound rebuke and office/angel fragment trimmed; teaching sense kept, details not guessed.
+- 32:44 "I beame with Heaven" → "I bargain with heaven" (uncertain).
+- 33:19 "harist" → "herbalists"; 36:18 "forance" → "for instance"; 36:54 "ja on" → "jargon".
+- 38:13 "Leave Act 11 just put me in order Isaiah 14 54:14" → Isaiah 54:14 only; garbled slide direction dropped.
+- 40:14 "hid the rock" → "hit the rock"; 41:36 a named man of God's family rendered generically, name not guessed.
+- 42:33 Romans 10 verse 8 kept as named; 43:02 dog barking rendered by sense.
+- 44:45 "man chees" and nursery fragment dropped; 45:45-45:58 pastor/leaf illustration names rendered generically.
+- 47:34 "only 36" → "only 3:16"; 48:36-48:42 "Goods... market... harist... drunker" → goods/market, herbalist, drunkard.
+- 50:54 "metanor" → "metanoia"; 51:09 "Pope Peter" kept as spoken sense (neither Pope nor Peter).
+- 52:58 "his grandpa Abraham" kept; 53:44 "temporal place" → temporary place; 54:27 "King jite" → "King James".
+- 55:28-55:34 Catholic place names partly unclear; Onitsha/Salem City/Oro/Kano rendered by sense, uncertain.
+- 57:48 "Reverend Father Bon" decoded from "R Father Bon"; baptism name "Bon" kept.
+- 58:06-58:11 hometown/St John's parish rendered by sense; 59:28-59:45 Qur'an/Ibrahim/Moses/Isaac decoded.
+- 59:54 "Genesis 2 21" → Genesis 21; verses 13 and 18 kept as named.
+- 01:00:54 soup/freezer word unresolved → [unclear]; 01:01:10 "typology of Israel" corrected by context to Ishmael (uncertain, flagged here).
+- 01:01:22 "mountain of what s" → Sinai (context; uncertain).
+- 01:02:15 "taba" → Taraba (uncertain); 01:03:42 "biotic mean growth" kept as spoken etymology.
+- 01:05:50-01:06:22 family illustration names/ethnic/place details trimmed; teaching sense kept.
+- 01:07:04 "Dr Tor" rendered generically as "a doctor" (name unresolved).
+- 01:08:22-01:10:13 flight story: Lagos/Abuja/Kaduna, Mando, Mokwa decoded; the Mokwa landmark word → [unclear]; vehicle type rendered generically.
+- 01:10:30-01:12:20 Douala/Cameroon/Togo/Liberia/gate seven and nine decoded; "Dua" → Douala.
+- 01:13:13 professor's name → [unclear]; 01:13:53 "airp ABA" → Air Peace flight to Asaba (uncertain).
+- 01:15:13-01:16:26 tithe/envelope/ATM PIN illustration: Andrew, CJ, Mike kept as captioned names.
+- 01:17:30 "lost 52 cars" kept as spoken; 01:19:10 "inuka" → Onitsha (uncertain, recurring decode).
+- 01:21:10 "600" laws and matriculation/lectures analogy kept; 01:22:20 squirrel/animal at Sinai rendered by sense.
+- 01:23:15 "us" → Uzzah (context); 01:24:54 Greek "hope of glory" claim kept as spoken.
+- 01:25:23 sickle-cell anaemia and HIV decoded.
+- 01:25:50-01:27:02 Udi/Umaga/Ubago/shrine forest place names uncertain, kept as captioned sense.
+- 01:27:19-01:27:45 traffic/police/law illustration partly garbled; sense kept.
+- 01:28:22 village/food illustration name → [unclear]; Exodus demand rendered by sense, chapter number in captions unreliable and dropped.
+- 01:30:17-01:30:43 3,000 died / 3,000 restored kept; Acts 2 named.
+- 01:32:10-01:32:36 prayer order, vlog/Facebook cash-out decoded.
+- 01:35:43-01:36:35 Passover roasting, Sallah, Christ Embassy, Pastor Chris decoded; song fragments trimmed.
+- 01:36:58 "Dr Val OJ" → Dr Val [unclear]; 01:37:48 place word → [unclear].
+- 01:40:49 tortoises/snails/shell decoded, one verb → [unclear]; 01:41:32 "soul of your fish" → sole of your feet.
+- 01:43:48-01:46:13 snake/balcony/maker illustration: "maker" kept as captioned (a worker/helper, possibly a name); neighbour's house rendered generically.
+- 01:47:19-01:48:14 Abraham/swallow/tablet illustration decoded; one phrase → [unclear].
+- 01:50:08 John 1 verses kept as named; 01:51:08 denomination word → [unclear].
+- 01:52:52 ransom/Egypt/Ethiopia kept; one word → [unclear].
+- 01:55:07 middle wall of partition decoded; 01:56:20 "ew Keno" → E. W. Kenyon (uncertain).
+- 01:57:29 singer/sacrifice name → [unclear]; song lines skipped.
+- 01:59:33-02:02:26 forest/herbalist/goat/ram, writer/threat and judgmental-oil passages Pidgin-heavy and partly garbled; several names/places → [unclear], sense kept, threats transcribed as spoken.
+- 02:10:39-02:12:05 "Divine aquator" → divine acquittal; Romans 5:1, Irene/Shalom rendered as peace/shalom.
+- 02:13:02 "senior advocate of Zion" kept; John 1:16-17 kept.
+- 02:14:10 Titus 2:11-12 decoded from "titles 2:11"; 02:16:37 computer word → [unclear].
+- 02:18:12 "Dr Lo born" → Dr Lester Sumrall (context, uncertain); 02:18:37 "bong Clement" → Borngreat Clement; "Dr T" → Dr T. L. Osborn (context, uncertain); bishop/book/friend illustration names → [unclear] where unresolved.
+- 02:19:41-02:20:12 gossip names partly unclear, rendered generically; heaven word → [unclear].
+- 02:22:18-02:26:07 Shoprite/shaving/pregnant daughter illustration decoded; Chicken Republic/KFC/CBN quarters kept; one gift word and one place word → [unclear].
+- 02:26:17-02:32:17 police/area command, pregnant girlfriend, introduction money (21,000/25,000/2,000), Onitsha, 4Runner, traditional marriage: several names, foods and Pidgin phrases → [unclear] or rendered generically; amounts kept as captioned.
+- 02:32:53-02:38:15 cultist/Assemblies of God deaconess, beer confession, Black Axe vigilante in Onitsha decoded; several Pidgin/cult phrases rendered by sense or → [unclear]; Pastor Rhema Clement kept.
+- 02:39:04-02:41:48 military man/smoking husband/wife confession illustration: names → [unclear], sense kept.
+- 02:42:11-02:53:34 Jos/University of Jos/Living Faith, professor and family names, NDLEA arrest of fourteen, Abuja cell, pharmacist/evangelist outcome: names and road/place details → [unclear] where unresolved; Jos decoded from "J/Jorge/just".
+- 02:44:20 word-of-faith book title rendered generically; chemical pathology/diabetes/Walkman decoded.
+- 02:45:22-02:45:51 medical doctors who believe in divine healing: names → [unclear]; Charles and Frances Hunter decoded.
+- 02:48:27-02:52:28 school-fees word of knowledge skipped; clothing/holiness, comedian/medical licence, shoe-polishing, Shoprite CD seller illustrations partly garbled, several words → [unclear].
+- 02:54:29 Hebrews 5:12 kept as named; righteous-word examples kept.
+- 02:57:38-02:58:54 Pastor David and assurance-of-salvation message: surname and meeting minister → [unclear]; John 10:28-29 kept.
+- 03:00:48-03:02:11 Jude 24 in three renderings kept as read; Revelation 1:5 decoded from "revelation: 15".
+- 03:03:05 lady sleeping after three months: place word → [unclear].
+- 03:04:06-03:06:48 Hebrews 10:12,14, Ephesians 2:6, John 14 Comforter, crusade-ground practical: form/queue metaphors partly garbled → [unclear] where unresolved.
+- 03:07:23-03:08:30 wife/mathematics/daughter/common entrance, quick charge/long charge, Bluetooth/flash drive decoded; school place → [unclear].
+- 03:10:52-03:12:32 child/wife night-checking illustration: child's name rendered as captioned sense/[unclear] in notes; 1 John 4:10 kept.
+- Skipped-segment decodes used only to classify skips: 02:04:49 boil/pus, 02:07:04 prophecy, 03:13:49 Jeremiah 5 trap/snare, 03:15:35 Philippians 3:2 beware of dogs, 03:18:02 disease/dis-ease healing declaration.

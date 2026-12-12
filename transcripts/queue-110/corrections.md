@@ -1,0 +1,61 @@
+# Corrections / uncertain decodes — Queue 110
+
+Caption quality moderate to poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (14) or rendered by clear sense:
+
+- Throughout: "dead walks / Dead Walk" → "dead works"; "Recon" → "reckon"; "baptis my / baptis" → "baptisma"; "preure" → "pressure"; "diable/undable" → "die-able/undie-able"; "loss" → "lust" (56:25–57:02); "PGE" → "purge"; "shakara" kept as spoken idiom (showing off).
+- 00:07 "everything vers three the B say the latter end of J" → "Verse three: the Bible says the latter end of Job was greater than the former" (book name decoded from the well-known phrase; flagged).
+- 00:44–00:52 "the passion so that we can go back to Roman 12 I was talking about the peris presentation he said now to the one with enough power to prevent you from stumbling" → Passion-translation presentation passage rendered by sense; exact reference (Jude 24 in substance) not named by him, so not added.
+- 01:15 "sister n n is just laughing" → name unresolved, dropped as a personal aside.
+- 04:27 "the nible again again to fear" → garbled interjection dropped; "God forbid" kept.
+- 06:34–06:47 "baptis mean come that's has to do with water baptism B Po and then ra put him up chai" → rendered by sense as water-baptism contrast; sound effects dropped.
+- 07:20 "sprinkle of water iner baptism using candle" → "sprinkling of water, using a candle" (denominational practice as spoken).
+- 08:27 "first p 55 apost D just taught me this one in Abuja" → "Apostle D just taught me this one in Abuja"; "1 Peter 5:5" is the passage then read, name initial only as captioned.
+- 08:41 "I'm a full of my I don't it's not a ceremonial fatherhood bomber to bomber" → "I am a father; it is not ceremonial fatherhood" (remainder unresolved, dropped).
+- 09:46 "it's not Zo this one is man" → garbled Greek contrast dropped; baptisma sense kept.
+- 10:03–10:21 "you're a chess fan … Arena beat cha … how many zero five or six 5 Z" → Chelsea/Arsenal, 5–0, as captioned; club names uncertain.
+- 11:09 "if you normally rap one rap He will combine Three rap" → smoking "wrap" kept as spoken.
+- 12:51–13:08 marriage illustration kept faithfully as spoken, including "he can't rape you"; Isaiah 54 reference as named by him (verse not named).
+- 16:03 "General moo taught me a song" → name as captioned, uncertain.
+- 20:22–20:53 "you go PE p Arrow … chingon they chop Poison every state have their language an is pin" → deliverance/arrow/pin illustration rendered by sense; state/language names unresolved and dropped.
+- 22:05 "not perform here not m- say" → "It is not performance" (fragment dropped).
+- 23:35 "you went to fante local government education Authority" → place name unresolved, rendered generically as "the local government education authority primary school in the village".
+- 24:50–25:06 "the father work in CBN … the mother drove TI 55 p as had then the father work in CIA" → "her father worked in CBN"; car model unresolved → [unclear]; second employer rendered CBN by consistency (flagged).
+- 26:13 Passion reading and 26:24 Amplified reading completed to standard wording of those translations where captions garble them.
+- 28:09 "from the planning of that Crusade mon didn't come is that few" → "money did not come; is that [unclear]?"
+- 29:07 "Reverend Chris Christian" → name as captioned, uncertain.
+- 30:29 "because be in the law of jurisdiction" → "by the law of jurisdiction".
+- 31:05 "that is making telling you to depend on light" → "depend on [unclear]" (word not guessed).
+- 31:27–31:42 tithe/typhoid illustration: "my February tith … I took 2,000 … money I spent over this tord … over 100 and something" → figures as captioned; "I don't SI" → "I do not [unclear]".
+- 31:48 "he will leave his buses K in heaven" → "leave His [unclear] in heaven" (not guessed).
+- 32:03 "repentance from dead Works Hebrew 5" → rendered "Hebrews 6" (the doctrine list is Hebrews 6:1–2; he elsewhere cites Hebrews 5 for strong meat — flagged as a correction).
+- 33:34 "what an Apostolic" → "What an apostolic [unclear]!"
+- 34:06 "leukemia anemia passy" → "leukaemia, anaemia, palsy".
+- 35:13 "do any pendant" → "do any penance".
+- 36:13 "there is a no genoscope here" → garbled Greek term dropped; "knowing, continuous present tense" kept.
+- 40:45 "teach them in TOT Grace" → "teach them in grace" (fragment dropped).
+- 41:01 "broom service Koko service" → "broom service, coconut service" (flagged).
+- 41:36 Passion reading "has vanished death abolish death" → "has vanquished death".
+- 43:34–43:49 "when you push her … we used to give him our tight on the campose" → personal/audience exchange dropped as non-teaching.
+- 44:03 "you are babe neills wearing Pampers" → "ye are babes, wearing Pampers".
+- 45:41 "he doesn't touch bur him" → "He does not touch [unclear]".
+- 46:29–46:43 jealousy illustration: "this your me sayen now receive it … look for add it to your fo" → "This your motor, I receive it now … look for [unclear], add it to your [unclear]" (amounts not guessed).
+- 49:26 "a wrap of eigo by his cups" → "a wrap of igbo by his corpse" (flagged).
+- 50:27 "I'm out thisa for you no thisa is a character teaching" → "This is character teaching" (fragment dropped).
+- 51:49 "tell United don't joke with an PFC" → "Do not joke with an [unclear]" (flagged).
+- 52:19 "I was in M house" → "my mother's house" by sense (flagged).
+- 53:21 "he's in don't don't tell the devil" → "he is [unclear]. Tell the devil…" (flagged).
+- 54:04 "all those Diversy writing book on marriage" → "all those writing books on marriage" (fragment dropped).
+- 55:12 "they have num the alos paracletus" → "the Allos Parakletos".
+- 57:13 "neither UD your members as instrument" → "Neither yield ye your members as instruments".
+- 58:02 "some people have Repro mind" → "some people have a reprobate mind".
+- 01:01:43 "like Apostle D there is a season" → "Like Apostle D [unclear]: there is a season" (flagged).
+- 01:02:27–01:02:48 personal revealed destinations (South Africa, Kuala Lumpur, Miami as captioned) omitted as personal prophecy detail; general principle kept.
+- 01:03:29 "I told you Su is around the corner" → "I told you [unclear] is around the corner" (not guessed as a name).
+- 01:03:52 "in your review season shakar must be" → "in your revealed season, shakara must be [unclear]".
+- 01:04:02 "ww. no.com" → "www.no-shakara.com" by sense of the joke (flagged).
+- 01:06:40 "you're not above prophecy my my friend" kept; "from anointing can speak" → "another anointing can speak".
+- 01:08:15 "Bacher a Bacher where we be looking everywhere ordination 2016" → ordination recollection summarised to its teaching principle; place/name fragments dropped.
+- 01:10:47 "Isaac … who ended up in what in Z" → place unresolved, dropped; Ishmael/Isaac contrast kept.
+- 01:11:08 "Colossians 26 to8 Hebrew 9:7" → Colossians 2:6–8, Hebrews 9:7.
+- 01:13:14 "The Cutting T from up down" → "the curtain tore from top to bottom".
+- 01:15:49 "the blood of Adon only do the outside but it doesn't take the giftt" → "The blood of animals only does the outside, but it does not take away the consciousness of sin" (flagged).
