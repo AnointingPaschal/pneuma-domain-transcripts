@@ -38,4 +38,3 @@ Speaker: Apostle Borngreat Clement · Uploaded 19 September 2019 · Preaching 02
 - "The knowledge of the glory of the Lord shall cover the earth"
 - "Uniformity is not unity"
 - "The Spirit will make the Word known to you"
-- "Information is the raw material"
