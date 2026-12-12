@@ -1,0 +1,121 @@
+# Notable Points — The Person of the Holy Spirit
+
+Speaker: Apostle Borngreat Clement · Uploaded 27 June 2024 · Preaching 17:57 – 02:08:14
+
+## Points
+
+- **Who is the Holy Spirit?** — the church must go back to the teaching on the Holy Spirit instead of merchandising Him as "Holy Ghost fire" or even "Holy Ghost koboko"; He is a gentle Personality, one of the three Persons of God, in charge of the earth right now, who birthed the church and authored the Bible as its instruction manual (2 Timothy 3:16).
+- **Knowing Him versus knowing about Him** — His gifts and calling are without repentance (Romans 11:29), so a person can demonstrate power while no longer in touch with Him; there is knowing Him, and there is knowing about Him, and those are two different things.
+- **He is the extension of God on the earth** — Jesus introduced the Comforter as a Personality, "whom the Father will send in My name" (John 14:26), wrote His handover note well, and said, "It is expedient for you that I go away" (John 16:7); through the Holy Spirit He never leaves nor forsakes His people (Hebrews 13:5).
+- **Your body is His temple** — He makes your body His temple (1 Corinthians 6:19); you are caretaker, and it is the percentage you allow Him to lead you that He will lead you, for the Holy Spirit will not force you to pray or to do anything.
+- **Presence, not parade** — pride in men of God shows in hairstyle, carriage and vehicle, and even the Nigerian police are not intimidated by the identifying cloth, having seen armed robbers dress like that; but a man carrying His presence, aura and atmosphere passes without being stopped.
+- **He works by involvement** — He lives in you but does not interrupt you if you do not involve Him; "Call unto Me, and I will answer" (Jeremiah 33:3), and among the Trinity He is the Doer, in charge of manifestation and of enforcing all that the Word says.
+- **Eternal life is already in you** — when you got born again you received a seal of that Spirit, which is eternal life, the nature of God and what made God God (Ephesians 1:13–14); the Holy Spirit is the security of that life, so no witch or wizard can take your life.
+- **He has not gone back** — "I will put My Spirit within you" (Ezekiel 36:26) was fulfilled when He came at Pentecost (Acts 1:8; Acts 2), and there was no flight that took Him from the earth; He is here, in you, yet many only call on Him when they need Him, and such friendship is not sweet.
+- **Intimacy frees the heart** — if you allow Him to touch your heart, stinginess and suspicion disappear; if God can trust you enough to live in you, you can trust others, and intimacy is built through His Word, which He authored.
+- **Provision in the wilderness** — Israel walked forty years and their clothes did not fade and their shoes did not spoil, but grew with them (Deuteronomy 29:5); all of it was carried out by the technology of the Holy Spirit, and now He lives in you, so why fear tomorrow?
+- **Personhood, not only power and gifts** — this generation seeks His power and gifts, but the teaching is on His personhood; fellowship with Him begins by believing what is written, and eternal life is the security, the code that runs the Holy Ghost realm in us.
+- **God had given eternal life** — John wrote so believers would know: "God hath given to us eternal life" — not shall give, not will give, but had given — "that ye may know that ye have eternal life" (1 John 5:10–13); it is a present possession, not a promissory thing in the future.
+- **Light became life** — "the Word was made flesh" (John 1:14), ginomai, a change of location and form; unapproachable light (1 Timothy 6:16) became life among men, for "in Him was life" (John 1:4) and He came to give life abundantly (John 10:10).
+- **John's four revelations** — John walked in revelations of love, light and life that made his writing different; Jesus' words are spirit and life (John 6:63), and the entrance of His words gives light (Psalm 119:130).
+- **Soul-winning is giving life** — the devil resists a soul knowing this life, so the gospel must be broken down simply rather than celebrated for ambiguity; no matter your calling, break down the Word so an average person can take it, and listen to such messages again and again until the reality sinks in.
+- **Study, and three kinds of shame** — "study to shew thyself approved unto God, a workman that needeth not to be ashamed" (2 Timothy 2:15); a believer who will not read the Bible or pay attention to teaching cannot stand the devil.
+- **Firstborn by God's making** — he thanks God for making him a firstborn with nobody to depend on after his father died when he was eleven; responsibility forced growth, and the Holy Spirit is a person who lives in him — that is what the teaching establishes.
+- **Not a dove, not Pentecost** — the Holy Spirit is the Spirit of God, not a dove and not merely the Pentecost event; in creation He is God, in redemption He is the Son, Jesus, and in regeneration He is the Holy Ghost.
+- **Confess the Lord, not only sin** — there are spirits of lordship and ministering spirits; salvation attaches to the lordship realm, for "if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart" you shall be saved (Romans 10:9).
+- **Custodians and carriers of life** — believers are custodians of life who speak life to things; Paul walked in this consciousness in the storm, relaxed while others called on their gods, and because one man carried eternal life, everyone on the ship reached the shore alive, not a hair of any head removed (Acts 27).
+- **Extension, not separation** — the Spirit of the Father is the Holy Ghost; the realm of the Father is the realm of the Holy Ghost, and they are not separate; He is the extension of God's life, the continuation of the realm of God, and He is eternal.
+- **Death-conscious preaching** — law, sin and death are a trinity in their own way; the more law is preached, the more sin-consciousness is activated and death is comfortable, but "there is therefore now no condemnation to them which are in Christ" (Romans 8:1).
+- **The law of the Spirit of life** — "the law of the Spirit of life in Christ Jesus hath made me free from the law of sin and death" (Romans 8:2), and what the law could not do, God did (Romans 8:3); what you preach is what you see.
+- **Mercy is a realm** — mercy is not just English; it is a realm you can invoke and see instant results, and a Christian's vocabulary and syntax in the spirit matter — talking Satan with the language while hoping on God inside does not work.
+- **Life extended to others** — that life can be extended to others, as David's spoken words worked in the atmosphere when Saul could not kill him; "Christ in you" (Colossians 1:27) and "greater is He that is in me" (1 John 4:4) are to be talked, meditated and personalised until the consciousness holds.
+- **The prophetic picture of provision** — on the mountain of Isaac's sacrifice a ram with full horns was tangled in the bush, a prophetic picture provided in his place (Genesis 22); and the church is His, for He said, "I will build My church" (Matthew 16:18), so stop claiming the church is your own.
+- **Paul and the unknown God** — Paul claimed ownership of the God Athens worshipped ignorantly, "to the unknown God" (Acts 17:23), and John was told by an angel, "I am thy fellowservant" (Revelation 22:9); angelic fellowship is a level of reality, not mysticism, and believers have grown too careless, criticising the supernatural while carrying a Bible.
+- **Dealing with a territory** — travelling to marry for Patrick, he dealt with a principality whose custodianship was with a Baba in that land; you have to make up your mind to know the person of the Holy Spirit, the author of the supernatural, whose influence is extended from the heavenly realm into the earth.
+- **Stop looking for God elsewhere** — that was what brought him to the forest that today is a city; "I will dwell in them, and walk in them" (2 Corinthians 6:16), and "in Him we live, and move, and have our being" (Acts 17:28), so stop looking for God elsewhere — He lives in you.
+- **Christ in you, the mystery** — the mystery hidden from ages is now revealed: "Christ in you" (Colossians 1:26–27); one encounter with the person of the Holy Ghost changes a story, and a believer of thirty years who never goes deep into knowing Him will keep asking, "God, why?"
+- **Elijah fed twice** — the angel touched Elijah under the juniper tree with a cake baked on coals, and came again the second time (1 Kings 19:5–8), as the risen Jesus roasted fish on a coal of fire (John 21); "the angel of the Lord encampeth round about them that fear Him" (Psalm 34:7).
+- **Prophesying without knowing** — some men prophesy without knowing they are prophesying; you grow to a level where you are a spectator of what God says through your mouth, and pastors who thought anointing was everything do not know the person who reveals the unction in a meeting.
+- **Owner of the church, Spirit of truth** — the three in the Godhead are one and the same God; the Holy Spirit is the current and present reality, not an agent of the past but a divine ambassador for today, the owner of the church and the Spirit of truth, who came to promote both Jesus and the Father (John 14:26).
+- **Hearing from within** — the highest point He communicates is not even audible voice; some external voices are angelic, for angels are ministering spirits, but the Holy Spirit is the Spirit of lordship, and He can teach you God's word without Bible school — you can befriend Him tonight.
+- **Misplaced priority in ministry** — He birthed the church and birthed you in the Spirit, so do not pursue things without Him and then ask Him to come into them; people suffer in ministry calling it wilderness, when they should go back to the Holy Ghost, humble themselves, and ask once in a while, "Lord, am I still in the centre of Your will?"
+- **A God of detail** — He is mindful of every detail, even your hair: "the very hairs of your head are all numbered" (Matthew 10:30), each hair carrying its own serial number; He is a God of administration and order, so your life cannot be scattered.
+- **Idea, administration, manifestation** — God the Father is in charge of idea ("Let Us create man," Genesis 1:26), God the Son is in charge of administration, and the Holy Ghost is in charge of manifestation; when you shout "Jesus," the person manifesting the healing is the Holy Ghost.
+- **Tune to Him** — align your prophetic body into Him and log off from the external thing; worry over news upon news is the work of Satan, but give the Holy Spirit attention and He will calm you down and tell you things about that home and that partner.
+- **Frequency of thought** — the highest frequency of His broadcast is through your thought; a troubled mind chokes the voice, but worship calms the soul atmosphere so the small voice can come from the inner chamber, until as you just bring your thought in, communication has begun.
+
+## Scripture references
+
+- 2 Timothy 3:16 — all Scripture is given by inspiration of God (named and quoted)
+- Romans 11:29 in substance — the gifts and calling of God are without repentance (quoted in substance)
+- John 14:26 — the Comforter, whom the Father will send in My name (named and quoted)
+- John 16:7 — it is expedient for you that I go away (named and quoted)
+- Hebrews 13:5 in substance — I will never leave thee, nor forsake thee (quoted in substance)
+- 1 Corinthians 6:19 in substance — your body is the temple of the Holy Ghost (quoted in substance)
+- Jeremiah 33:3 in substance — call unto Me, and I will answer thee (quoted in substance)
+- Ephesians 1:13–14 in substance — sealed with that Holy Spirit of promise (quoted in substance)
+- Ezekiel 36:26 — I will put My Spirit within you (named and quoted in substance)
+- Acts 1:8 — ye shall receive power, after that the Holy Ghost is come upon you (named and quoted)
+- Acts 2 — Pentecost, He came and has been on the earth (named)
+- Deuteronomy 29:5 — thy clothes waxed not old upon thee, neither did thy shoe wax old upon thy foot (named as "Deuteronomy 29, or thereabout", quoted in substance)
+- John 3:16 in substance — God so loved the world (quoted in substance)
+- 1 John 5:10–13 — God hath given to us eternal life; that ye may know that ye have eternal life (named, read and quoted)
+- 1 Timothy 6:16 in substance — dwelling in the light which no man can approach unto (quoted in substance)
+- John 1:14 — the Word was made flesh, ginomai (named and quoted; he says "John 11:14" in the captions)
+- John 6:63 in substance — the words that I speak unto you, they are spirit, and they are life (quoted in substance)
+- John 1:9 in substance — the true Light (quoted in substance)
+- John 1:4 in substance — in Him was life (quoted in substance)
+- John 10:10 in substance — I am come that they might have life abundantly (quoted in substance)
+- Psalm 119:130 — the entrance of Thy words giveth light (quoted; he says "verse 120" in the captions)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (quoted)
+- Romans 10:9 — confess with thy mouth the Lord Jesus, and believe in thine heart (named and quoted; captions "Romans 108")
+- Acts 27 — Paul in the storm, not a hair lost, all reached shore (told in substance)
+- Acts 16 — requested twice, not read in the teaching (named)
+- John 14:6 in substance — I am the way, the truth, and the life (quoted in substance)
+- Romans 8:1–3 — no condemnation; the law of the Spirit of life; what the law could not do (named, read and expounded)
+- Isaiah 43:18 in substance — remember ye not the former things (quoted in substance)
+- Mark 10:46–52 in substance — blind Bartimaeus, Son of David, have mercy on me (told in substance)
+- 2 Corinthians 5:17 in substance — if any man be in Christ (quoted in substance)
+- Colossians 1:26–27 — Christ in you (named and quoted)
+- 1 John 4:4 in substance — greater is He that is in me (quoted in substance)
+- 1 Corinthians 2:8 in substance — had they known, they would not have crucified the Lord of glory (quoted in substance)
+- Revelation 13:8 in substance — the Lamb slain from the foundation of the world (quoted in substance)
+- Isaiah 46:10 in substance — declaring the end from the beginning (quoted in substance)
+- Genesis 22 — Isaac and the ram in the bush; God will provide Himself a lamb (told in substance)
+- Matthew 16:18 — I will build My church (quoted)
+- Galatians 2:2 in substance — I went up by revelation to Jerusalem (quoted in substance)
+- Acts 17:23 — to the unknown God (told and quoted in substance)
+- Acts 14:11–15 in substance — Lystra, Jupiter and Mercury, oxen (told in substance, blended with Athens)
+- Revelation 22:9 — I am thy fellowservant (quoted; he asks for "Revelation chapter 4" in the captions)
+- Acts 10 — Cornelius's vision and Peter's trance, kill and eat (told in substance)
+- Acts 17:28 — in Him we live, and move, and have our being (quoted)
+- 2 Corinthians 6:16 — I will dwell in them, and walk in them (quoted)
+- 1 Kings 19:5–8 — Elijah under the juniper tree, the angel came again the second time (read and expounded)
+- John 21 in substance — the risen Jesus, a coal of fire and fish (told in substance)
+- Psalm 34:7 in substance — the angel of the Lord encampeth round about them that fear Him (quoted in substance)
+- John 14:12 in substance — greater works than these shall he do (quoted in substance)
+- Romans 1 in substance — a reprobate mind (named in substance)
+- Matthew 10:30 — the very hairs of your head are all numbered (named and quoted)
+- Hebrews 3:1 — requested, not quoted in the teaching (named)
+- Genesis 1:26 — let Us make man (named and quoted)
+- Numbers 6:24–26 in substance — the closing benediction (in the skipped closing)
+
+## Key quotes
+
+- "There is knowing Him, and there is knowing about Him; those are two different things."
+- "He is the extension of God on the earth right now."
+- "The Holy Spirit will not force you to pray."
+- "He lives in you, but most times He does not interrupt you if you do not involve Him."
+- "Among the Trinity, He is the Doer."
+- "Eternal life is the nature of God; it is what made God God."
+- "Any time you feel that your life can be taken on the earth, it is a sign that you have not really known the nature of what you carry."
+- "God had given — not God shall give, not God will give, but God had given to us eternal life."
+- "No matter your calling, break down the Word so that an average person can take it."
+- "What you preach is what you see."
+- "Mercy is not just English; it is a realm you can invoke."
+- "The Holy Spirit is the extension of God's life, the continuation of the realm of God."
+- "Stop looking for God elsewhere; He lives in you."
+- "He is not an agent of the past, but a divine ambassador for today."
+- "Don't pursue things without Him. Don't go and do your things and ask Him to come into it. That is misplaced priority."
+- "He's a God of administration and order."
+- "If you know how to give a woman attention, give the Holy Spirit attention."

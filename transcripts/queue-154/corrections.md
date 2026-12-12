@@ -1,0 +1,50 @@
+# Corrections / uncertain decodes — Queue 154
+
+Caption quality fair-to-poor in the teaching and very poor in the worship and ministration portions; Nigerian English and Pidgin misheard throughout. Thirteen [unclear] markers remain. The decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- 18:16 "everybody have merchadising so we use his fire" → "Everybody has merchandised Him, so we use His fire" (flagged); "Holy Ghost koboko" kept as spoken.
+- 18:40 "one of the three arms of God" → "one of the three Persons of God"; "arms" may be literal (flagged).
+- 19:26 "he's so mesul" → "He is so merciful"; could be "meticulous" (flagged).
+- 20:01–20:04 "they could tell God himself is delighted in them" rendered by sense (flagged).
+- 21:32 "receive this real or follow his Dimension" → "received this revelation and follow this dimension" (flagged).
+- 22:50–23:44 pride/Nigerian-police illustration reconstructed sentence by sentence; details approximate, meaning clear (flagged). 23:47/24:03 "ordera/aor" → "aura".
+- 27:12 flight joke wording uncertain; rendered "There was no flight that took Him from the earth" (flagged).
+- Skipped-section names at 15:19–15:23 ("apost Dana", "Global flame") not verified; only in the skipped range.
+- 31:16 "this is the Bain" dropped as an unintelligible fragment; 32:30–32:40 garbled audience aside omitted.
+- 33:13 delivered lady's present place left [unclear]; 33:49–33:53 "real life opposite FMC" kept as heard (FMC likely Federal Medical Centre, flagged).
+- 36:??–37:22 "Holy Ghostic realm" / "the Cod that run" → "Holy Ghost realm" / "the code that runs" (flagged).
+- 43:56–44:00 garbled "realms" line rendered from sense; 42:33 "Jack the sick body" → "jack up the sick body" (flagged).
+- 46:34–46:37 "he died early, 11 is gone" → his father died when he was eleven; alternative reading possible (flagged).
+- 48:43–48:54 "ancient landmark… beon/Beacon" → "beacon", a survey beacon on a plot (flagged).
+- 52:39–52:52 daughter's name "kalister/cista" → "Callista [unclear]"; spelling unverified.
+- 55:11 "utterance of arotic men" — adjective unintelligible, left [unclear] men.
+- 56:22–56:31 two lordship spirits: the second is not named in the span; kept as stated (flagged).
+- 59:21 "the sentian" in Paul's ship company left [unclear].
+- Reference slips rendered to the passage quoted: "John 11:14" → John 1:14; Psalm 119 "verse 120" → 119:130; "Romans 108" → Romans 10:9; "Revelation chapter 4" → Revelation 22:9 for the fellow-servant line (all flagged).
+- 01:00:32 "he te it to them" → "he transmitted it to them" (flagged); 01:01:15 state name unintelligible, rendered "another state"; 01:01:22 a word lost, rendered with the clear words only.
+- 01:05:48 "inable membrane" → "impermeable membrane"; 01:06:24 "kma" → Greek katakrima, condemnation, his gloss not retained as a definition (flagged).
+- 01:06:48 "they are besting" → "they are best friends" (law, sin and death); 01:07:36 weekend/rapture line best-fit reading (flagged).
+- 01:08:13 "messy Mery is not English" → "Mercy is not just English; it is a realm you can invoke" (flagged).
+- 01:10:57 opening word uncertain, rendered "Everybody gives to his kingdom"; 01:11:14 "can they bring Le for him" → "Can they bring a levy for him?" (flagged).
+- 01:14:44 oath-related word uncertain, rendered "there was something before that day"; 01:16:31 charm ingredients unintelligible, rendered generically (flagged).
+- 01:16:55 "you Tombo… with your mind" → "you tumble in your mind"; 01:17:14 → "their blood pressure begins to shoot up" (flagged).
+- 01:17:29 "bhari government table government" → "the Buhari government and the government of the table"; second phrase uncertain (flagged).
+- 01:19:42 administratively-unstructured line rendered by sense, middle words uncertain; 01:21:10 "a lamp… full horn" → "a ram with full horns" (Genesis 22, flagged).
+- 01:24:35 unintelligible; single [unclear] placed. 01:25:20 "catter from that Feast" → "a scattering from that feast"; 01:26:44 "Prince" kept as spoken, likely a media-team member; 01:27:50 "go to Jer" → "go to Joppa" per Acts 10 (flagged).
+- 01:30:19 companion name "Roti" kept as heard, town name unintelligible and omitted; 01:31:13 "didn't take it for Guarantee" → "did not take it for granted" (flagged).
+- 01:32:00 "Prophet kobus V late cobus" → "Prophet Kobus, the late Kobus"; surname not recoverable, not guessed.
+- 01:32:40 "extension of the godm" → "extension of the Godhead"; 01:33:25–01:33:30 former-occupants/burglar nouns low confidence, rendered generically (flagged).
+- 01:35:59–01:36:15 and 01:37:42 fragmentary/garbled clauses dropped, only complete sentences kept.
+- 01:42:59–01:44:17 "auction"/"ocean" → "unction" throughout (flagged); 01:43:32 and 01:43:56 declaration objects left [unclear] twice.
+- 01:44:13–01:44:23 pastors/anointing sentence partly garbled, rendered to nearest complete sense; 01:45:54 "Divine sh at the presence" → "the divine presence" (flagged).
+- 01:46:31 "Peter was a proposer" garbled; rendered as an allusion to Acts 10 without the garbled noun. 01:47:33–01:47:46 garbled line rendered minimally (flagged).
+- 01:50:59 "don't th with it" → "do not toy with it"; 01:51:46 "you can grip him, you can ver him" → "you can grieve Him; you can vex Him", moderate confidence (flagged).
+- 01:53:00–01:53:24 names list garbled: rendered Benny [Hinn], Papa [unclear], Kenneth Hagin [unclear], Borngreat Clement, [unclear], Rhema Clement, Chizzy Borngreat, Faithful Borngreat; low confidence on the non-family names, three [unclear] markers left.
+- 01:54:03 "what a warness" → "what a oneness"; 01:55:37 external-voices line rendered by sense; 01:56:21 object left [unclear] (flagged).
+- 02:00:00 opening verb rendered "birthed" ("He birthed the church"); "built" is also possible. The following phrase at 02:00:11 is unintelligible and was rendered by its clear conclusion (flagged).
+- 02:00:44 "their destiny will be asked in your hand" kept close to the spoken idiom; 02:01:22 pronoun him/her unclear (flagged).
+- 02:03:38 "that's His domain" — caption word unclear, rendered from context; 02:04:10 "manifesting healing and dimension" kept as spoken, final word uncertain; 02:04:20 "discer" completed as "discerner" (flagged).
+- 02:05:32 "when you touch [unclear]" — object unintelligible, marked [unclear].
+- 02:06:14 news sources rendered "Google news, NTA, Arise, CNN"; "Arise" is a best decode. 02:06:45 "results will be awesome" final word a best decode (flagged).
+- 02:06:53–02:07:06 three-names/partners illustration partly unintelligible; one [unclear] used, clear sense retained.
+- 02:07:11 quoted "Pastor Borngreat" line retained as decoded but ambiguous — possibly a mishearing, possibly quoting people who visited several pastors (flagged; see notes.md).

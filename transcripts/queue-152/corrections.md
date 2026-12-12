@@ -1,0 +1,44 @@
+# Corrections / uncertain decodes — Queue 152
+
+Caption quality fair-to-poor in the teaching and very poor in the worship portion; Nigerian English and Pidgin misheard throughout. Twenty-six [unclear] remain in the transcript. The decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- Throughout: "world" → word where the sense requires it; "addition" → addiction (01:00:14–01:01:04); "form/forming" kept as spoken for pretending; "madam quarrelling," NYSC, Pampers and Corolla decoded from Nigerian English context.
+- 00:02–30:00 worship and exhortation decodes (all in skipped material): "EXT the name" → exalt the name of the Lord; "light and the tribe of Jud" → Lion of the tribe of Judah; "wi Before Time beer" → wisdom before time began; "ERS and the angels B" → elders and the angels bow; 27:32 "technology" and 27:57 "sh in knowledge" uncertain; "steer your spirit" → stir your spirit.
+- 40:35 "inspired of the world" → inspired of the Word (flagged).
+- 40:43–40:46 "class and order of long beer and trying to Bamboo you" → class and order of long beard, trying to bamboozle you (flagged).
+- 41:24–41:29 "churches is come" → slogan "Church is scam" (flagged).
+- 41:57 "your besti" → your bestie, of the devil (flagged).
+- 44:18–44:21 "how useless or short or he's not t" → how useless or short or not tall (flagged).
+- 45:25–45:37 town captioned Uka/Muka/usuka → Nsukka (flagged).
+- 47:40 "concept of submission though it has been baptized" → bastardised (flagged).
+- 47:54 "so Mission 90% is C" → Submission is ninety percent of it; figure as captioned (flagged).
+- 50:42 "quote that in our spine" → quote that in our space (flagged).
+- 52:13–52:14 "get a boss and brown it" → get a place and run it (flagged).
+- 53:38 "having God as a forr as a pivote" → having God as a pivot, as a driving force (flagged).
+- 54:51–54:54 "recent b b b bars around the church" left [unclear]; possibly brouhaha/buzz, not guessable.
+- 55:12–55:36 "reserved to be activity of Heaven" and "you can't come out where there are people God ordained" rendered close to caption; sense flagged. "Hannah and Simeon" rendered Anna and Simeon (Luke 2).
+- 55:50–55:56 "I follow you on the spot" → I unfollow you on the spot (flagged).
+- 56:24–56:29 "the call is okay must do gag and struggle" → the call does not mean I must struggle and sweat to command millions (flagged).
+- 58:12–58:19 travel stop "Maki" on the Taraba–Enugu journey → Makurdi; "three people taking good" → three people taking a chilled bottle (flagged).
+- 59:44 "heaven will say bom" → heaven will respond (flagged).
+- 59:56–01:00:11 join across the chunk boundary rendered: "the beauty of what you submit to. So every spirit seeks submission. Study, for instance, is a spirit…" (flagged).
+- 01:04:49–01:04:52 place of origin of the "small boy" left [unclear].
+- 01:09:49–01:12:17 doctor-son's paper story: institution comparison, exam body ("UAC"?), academic gathering, description of the man of God and the professor's exact words left [unclear]; ninety-five/ninety-six per cent kept as captioned.
+- 01:15:31–01:15:38 "false field Faith FFF" → force field called faith; confident in sense, wording approximate (flagged).
+- 01:16:14–01:16:28 cloth phrase and "wonderful salmon" (likely hairstyle/garment) left [unclear].
+- 01:19:53 place where a girl was abused and 01:21:22 missionary husband's location left [unclear].
+- 01:22:05 "place of M…" and 01:24:15 second imaginary testifier's name left [unclear]; Brother Bright kept as heard.
+- 01:25:32–01:26:23 vehicle/faith sentences, place/burial threat and altar-prayer phrase partly [unclear].
+- 01:28:04 place/threat ("wub") left [unclear].
+- 01:29:59–01:30:03 join across the chunk boundary rendered: "something will tell them, 'Sorry, we are sorry.' Well, just take your land back…" (flagged).
+- 01:30:09 property "almost about 10 whatever" — unit left [unclear].
+- 01:35:09–01:35:18 four-generational lineage sentence tail unclear; core sentence kept only.
+- 01:37:35/01:37:49 fuel 800 and 5,000 decoded as fuel prices (flagged).
+- 01:38:22–01:38:27 mocking words partly unintelligible, one [unclear]; 01:38:42 "Pastor K" name initial uncertain (could be KC/Casey).
+- 01:39:17–01:39:24 "released the sister, road his one city" left [unclear].
+- 01:39:58 "his father is not D go" → his father is not Dangote (flagged).
+- 01:42:52 "someone Ed five times and I did not die" — verb left [unclear].
+- 01:44:07–01:44:14 "the houses and the eurobar… the EOS you are rich" → the Hausas and the Yorubas… the Igbos, you are rich (flagged).
+- 01:44:34–01:44:48 road-grading Pidgin example: place and wording left [unclear] twice.
+- 01:45:44–01:46:19 "soot/suot/S KU" → Sukuk; "J bank" → Jaiz Bank; "buy into constellation" left [unclear] (all flagged).
+- Skipped-segment decodes not in the transcript: 01:40:56 "supposed to be in mon" likely mortuary (prophecy); 01:47:23 loan fragment and 01:49:05 government/prophet fragment unintelligible; 01:53:05 "if you can K ahead" unclear.

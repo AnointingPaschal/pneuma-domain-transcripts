@@ -1,0 +1,103 @@
+# Corrections / uncertain decodes — Queue 151
+
+Caption quality fair in the early teaching, poor in worship and ministration, and degrading badly from about 02:22 onward; Nigerian English and Pidgin misheard throughout. Ten [unclear] markers remain in the body (01:33:58, 01:59:47, and eight in the final stretch). The decodes below were rendered by clear sense and are flagged here rather than guessed silently. Skipped-segment decodes (announcer, testimonies, worship, ministration names and places) are documented in the draft notes and were not rendered.
+
+- Throughout: "bong Clement / bury cling" → Borngreat Clement; "numma / human domain" → Pneuma Domain; "salmon" → sermon (01:24:07); "coffee" → curfew (01:30:20); "cancer" → counsel (01:31:52); "caros / CR" → kairos/chronos (01:43:21); "Capon" → Capernaum (01:44:53); "passy" → palsy (01:47:48); "NYC" → NYSC (01:57:26); "trafficate" and "dash" kept as spoken.
+- 01:19:26–01:20:03 James 4:6–7 reading: the final repetition of verse 7 is cut off at a chunk boundary and completed to the wording he had just led twice; the duplicate opening quotation at the next chunk was removed at assembly so the verse is not repeated an extra time.
+- 01:21:32–01:23:15 morning-season and family-size passages rendered by sense ("play carelessly", "junior staff", "the learned, the professors"); "which babe you will do after the service" kept near-verbatim.
+- 01:25:04–01:26:37 Sosoliso story: "Sol solo Airline" → Sosoliso Airlines; destination rendered Port Harcourt from "po Cod / P" (probable, flagged); "birthdays of our friends", "bathing this early", song "oh what is the Lamb" kept as captioned, "Kaduna" probable. Internal tension kept as spoken: at 01:53:56 he says "lost that woman of God in Lagos".
+- 01:27:33 one unintelligible fragment omitted; 01:27:47 Job principles rendered without adding a reference in the body.
+- 01:30:27–01:31:05 curfew/army illustration (forward roll, guardroom, frog jump, resuscitate, sweep the logos) decoded by sense.
+- 01:32:36–01:34:17 spiritual-father and rebellion passages rendered by sense; "when there is no mercy [unclear]" left at 01:33:58.
+- 01:36:21–01:40:51 ear-pulling, occult coven ("Obubra" a guess), viral economic-hours video, iron benders / destiny benders, "Monday hammer" kept as spoken.
+- 01:41:57 February 2016 ordination word: day number lost in captions, not invented; 01:42:09 "advancement of our message" a guess.
+- 01:44:34–01:48:30 centurion passage: "Global Flame" as captioned, "darling, how now" and "sports department" kept, "What a faith" by sense.
+- 01:50:32–01:59:47 realm-called-Christ kept as spoken; demons passage, spirit-looking-for-you line (weak), frown your face, prayer watch, bribe-squeezing, "Reverend Sister Mary Rose" uncertain, motherless babies' home, friend's name [unclear] and "Gwagwalada" probable.
+- 01:59:47–02:01:00 car-hijacker join: the unfinished fragment at the chunk boundary was completed only by joining directly to "They were worshipping God" in the next chunk; no words invented.
+- 01:21:32 "play cble" → "play carelessly" (guess by sense).
+- 01:21:56 "which babe you do" → kept near-verbatim ("which babe you will do after the service") — crude as spoken.
+- 01:22:23 "driving short / carrying you as a shuttle driver" → shuttle driver (sense).
+- 01:23:02 "genius staff" → "junior staff" (sense; salary context).
+- 01:23:15 "the learn the professors" → "the learned, the professors".
+- 01:24:07 "salmon" → "sermon".
+- 01:25:04 "lost in Sol solo Airline" → "Sosoliso Airlines crash" (2005 Port Harcourt crash; well-known). NOTE internal tension: 01:53:56 says "that's how we lost that woman of God in Lagos" while story has her flying to Port Harcourt (01:25:51 "po Cod", 01:26:22 "go to P… my ticket is ball [bought]"). Draft keeps both as spoken ("in Lagos" kept verbatim at second mention). Assembler: do not harmonise silently.
+- 01:25:51/01:26:22 destination rendered "Port Harcourt" — probable (Sosoliso crash site) but caption only "po Cod"/"P"; flag.
+- 01:25:58 "follow me to B Days of our friends" → "birthdays of our friends" (guess).
+- 01:26:19 "betting this early" → "bathing this early".
+- 01:26:31–01:26:34 song "oh what is the Lamb" — kept as captioned; actual song title uncertain.
+- 01:26:37 "prophet in kardona" → "Kaduna" (probable).
+- 01:27:33 "clamp MTM marks" — unintelligible; omitted (gravity illustration continues without it). No [unclear] inserted there.
+- 01:27:47 "job call it principles" → Job (ordinances of heaven, Job 38:33 in substance; no reference added).
+- 01:28:45 "number two don't submit…" — "number one" presumably before span or implied; kept as spoken.
+- 01:30:20 "where they put coffee officially" → "curfew" (sense: government order).
+- 01:30:27–01:30:43 van/horn speaker, army "forward roll/backward roll… put you in the gut [guardroom]… FR jump [frog jump]… if you fent [faint] will resuscitate" — decoded by sense.
+- 01:31:05 "sweep the logos toally" → "sweep the logos totally".
+- 01:31:52 "your cancer" → "your counsel".
+- 01:32:36 "in reference to God" → "in reverence to God".
+- 01:33:53 "Satan himself met Jesus with scripture" (caption "same thing say himself").
+- 01:33:58 "when there is no mercy" — kept with [unclear] in draft (sense uncertain; possibly "no mess"?).
+- 01:34:17 "druming you to a part" → "drawing you to a path".
+- 01:36:21 "draw it to your own detriment" — ear-pulling illustration, kept near-verbatim.
+- 01:37:06 "I will pces it" → "I will process it".
+- 01:37:21 "even in in atic" → "even in the occult" (witch/coven context follows).
+- 01:37:53 "meeting is in obuka" → "Obubra" (Cross River town; guess — could be another place name).
+- 01:38:09 "fraternize them themselves on the altar of di prayer" → "fraternised themselves on the altar of prayer" ("di" dropped).
+- 01:38:13–01:38:28 viral "don't waste your economic hours in church" pastor video — kept as his characterisation; no names in captions, none added.
+- 01:39:34 "iron Bender… Destiny Benders" → iron benders / destiny benders.
+- 01:40:10 "Temptation next verse" — kept as "Temptation? Next verse:" (possibly responding to congregation; fragmentary but his words).
+- 01:40:38 "may he not use Monday Hammer" → "Monday hammer" (sledgehammer sense; kept as spoken).
+- 01:40:51 "which is they appear location" → "witches, they appear [at] location" (ties to coven point).
+- 01:41:57 "s of of February 2016" → "February 2016" (day number lost in captions; not invented).
+- 01:42:09 "adver of our message" → "advancement of our message" (guess).
+- 01:43:21 "caros… CR Chronos" → kairos/chronos throughout.
+- 01:44:34 "Matthew no temptation to preach any verse chapter 8: 5-1" → "Matthew, no temptation to preach any verse, chapter 8:5-11".
+- 01:44:53 "entered into Capon" → Capernaum.
+- 01:45:36 "follow me to Global flame" → "Global Flame" (church he visits; name as captioned).
+- 01:45:59 "darlon how now" → "darling, how now?" (car-park greeting; Pidgin kept light).
+- 01:46:01 "sport Department" → "sports department" (kept; sense unclear, possibly a church unit joke).
+- 01:47:48 "passy… grievously tormented" → palsy (Matt 8:6 KJV).
+- 01:48:30 "what a fi" → "What a faith".
+- 01:50:32 "seated in that realm called Christ" — kept as spoken.
+- 01:51:46 "the demons are command us to go even we might won't leave" → rendered by sense (demons begging to be commanded quickly).
+- 01:53:13/01:54:16 "you are na my friend an an a spirit is looking for you" → "What you are now, my friend, a spirit is looking for you" (weak).
+- 01:54:45 "FR your face" → "frown your face".
+- 01:55:25 "Dash that money to widows" → "dash" (give away) kept.
+- 01:55:53 "sent test for the V know who gave my number" → rendered "sent text… Who gave my number?" (middle lost).
+- 01:56:25 "taking watches on Tuesday" → "taking watch on Tuesday" (prayer watch).
+- 01:57:26 "enlarge my NYC picture" → "NYSC picture".
+- 01:57:35 "is there anywhere they do you squeeze money for me" — kept near-verbatim (bribe-squeezing illustration); Road Safety reference kept.
+- 01:58:32 "Reverend Sister Mary Rose rever ially one" → "Reverend Sister Mary Rose, Reverend…" (name uncertain; trailing names lost).
+- 01:58:35 "pick one one day to motherless baby home" → "I pick one one day [going] to motherless babies' home" (lift illustration).
+- 01:58:44 "I will trafficate and back" → kept "trafficate" (indicate/reverse, as spoken).
+- 01:59:47 friend's name "bras" — unintelligible; [unclear] in draft. "coming in guag… took it from gual" → "Gwagwalada" (Abuja satellite town; probable but flagged).
+Caption quality degrades badly from ~02:22 onward (long garbled stretches, dropped words). Rendered by sense; assembler should treat 02:22-02:29 as weak.
+- 02:00:11-02:00:20 Pidgin driver exchange decoded by sense ("Oga, speed up; don't allow these small boys to use us to learn work").
+- 02:00:38-02:00:49 place names between which car was to be seized unintelligible — omitted; "hold on to what you have" rendered by sense (caption "hold on to ask BR real life").
+- 02:01:44 caption "John say I specialize" — "John" dropped as mishear of call-and-response.
+- 02:03:40-02:03:49 former neighbourhood name ("auro"/"I backer") unintelligible — rendered "a place"/"when I left there". "Salem City" kept as captioned.
+- 02:04:14-02:04:30 compound/gate illustration partly garbled, rendered by sense.
+- 02:05:00-02:05:30 Greek spelling as spoken ("hypo-eikeo", h-y-p-o-e-i-k-e-o) kept as his rendering, not corrected to standard Greek.
+- 02:06:14 "you bit the baby" decoded "you bathe the baby".
+- 02:06:47 "God used benim to talk to me" — name/place unintelligible, rendered "God spoke to me".
+- 02:07:21 "your HD" decoded "your head of department".
+- 02:09:51-02:10:15 name-dropping passage ("TJ... Cod") unintelligible — condensed to sense, names omitted.
+- 02:10:34 "that Destiny isack" decoded "destiny is attacked there".
+- 02:11:00-02:11:22 village/culture passage partly garbled, rendered by sense.
+- 02:12:32-02:13:00 alcohol/travel passage heavily garbled — condensed to recoverable sense only.
+- 02:13:38-02:14:21 business/ministry/lust passage garbled in places; "409" (~02:14:19-02:14:31) unintelligible, rendered "fully yielded"; "cloud of weakness" rendered "covering".
+- 02:15:35-02:15:55 money/Andrew aside partly garbled.
+- 02:16:38-02:17:02 years/mandate arithmetic garbled, rendered by sense.
+- 02:17:14-02:18:33 encounter/following/marriage-years passage heavily garbled; seven/eleven/fifteen-year points kept, connective detail condensed.
+- 02:18:50-02:19:03 Ruth outcome: "[unclear]" left in draft where caption "her came was lost" could not be decoded (likely about Naomi/Orpah/lineage).
+- 02:19:03-02:19:50 client/handwork/American-woman passage garbled, rendered by sense; "she is a market" kept as captioned sense, uncertain.
+- 02:19:56-02:20:06 "[unclear]" in draft (caption break across chunk boundary).
+- 02:20:27-02:21:00 softness/Joy/evangelist illustration garbled, condensed.
+- 02:21:45-02:22:12 nations/Russia/Germany aside garbled, rendered by sense; possibly humorous wordplay lost.
+- 02:22:28-02:22:44 "go back to your father/mother-in-law" referent unclear (Hagar/Sarai application) — rendered generically.
+- 02:23:00-02:23:43 replication passage unintelligible — one sense sentence kept.
+- 02:24:03-02:25:01 husband/character/village-women passage garbled; one "[unclear]" in draft.
+- 02:25:03-02:26:26 number-two benefit and student/lecturer/money illustration garbled; "[unclear]" in draft at "master and [unclear] defence"; benefactress story condensed, two "[unclear]" markers.
+- 02:26:26-02:28:38 Saturday visit/food/research/CBT/quack/robot-lawyer passage very garbled — condensed to recoverable teaching-adjacent sense; one "[unclear]" at 48-hours-no-light line. Assembler may consider trimming this digression.
+- 02:28:57-02:29:04 peace/prophecy fragment unintelligible — omitted.
+- 02:29:29-02:30:13 leaders/system passage garbled, rendered by sense.
+- 02:30:18-02:31:15 faith/process passage fragmentary — condensed to complete sentences only.

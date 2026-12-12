@@ -1,0 +1,49 @@
+# Corrections / uncertain decodes — Queue 153
+
+Caption quality fair-to-poor in the teaching and very poor in the worship and ministration portions; Nigerian English and Pidgin misheard throughout, densest at 52:00–55:00, 01:09:00–01:11:00 and in the personal-history illustrations. Five [unclear] markers remain in the text, all in the fatherhood-history section. The decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- Throughout: "crystal/statue" → Christos/stature (nature, stature, office; spelling instruction at about 38:10 rendered "put 'os' after it" — his exact spelling steps uncertain); "auction" → unction/anointing (01:52:04); "foel of the oil is from the world" → "fuel of the oil is from the word" (01:38:17); audience amen, applause and call-and-response repetitions removed, his confession instruction kept sparingly.
+- 21:56 "character Ming" → moulding of your character (flagged).
+- 23:53–24:06 Greek point on Acts 10:38 garbled; rendered as his point that "with the Holy Ghost" itself is the power, without asserting a precise Greek derivation (flagged).
+- 27:33 "fall under cashew three" → fall under a cashew tree (low-medium confidence, flagged).
+- 29:25 he says "Ezekiel 26" for the heart of stone/flesh passage; reference corrected to Ezekiel 36:26–27.
+- 30:39–30:48 "Pastor Frank" example — name as heard (flagged).
+- 31:49–31:53 place name for the land enquiry unintelligible; rendered generically as land around here rather than guessing a place.
+- 33:06–33:24 "throw bom/b" → throw bombs; "the last B I waited were the 120" → the last people who waited in that way were the one hundred and twenty; "parks" → packs (all flagged, medium to low confidence).
+- 34:34–35:42 old-man/local-government-chairman anecdote heavily garbled; decoded into coherent sentences preserving the illustration's point (anointing upon versus within), exact wording uncertain — weakest passage in the first span, check against audio before quoting.
+- 36:57 a name ("Nat") uncertain; rendered without the name.
+- 41:11 Maiduguri and Boko Haram forest decoded from garbled captions for the Nigerian Army illustration (plausible, flagged).
+- 47:40–47:55 teachers' names: Charles Capps and Charles and Francis Hunter as heard, Pastor Chris named, one name unintelligible and dropped rather than guessed.
+- 49:06 caption "act 10:28" → Acts 10:38; 49:56–50:08 chunk-boundary garble omitted as unintelligible.
+- 52:36–53:44 "mashach" anointing of spread/enlargement (captions meach/mhach) — Hebrew mashach is the best decode, could be a coined name (flagged weak). The related hearing at 02:39:27–02:39:54 ("Meshach anointing") was rendered without the name as enlargement/expansion anointing.
+- 52:52 and 53:54–54:00 phrases and place names partly garbled; rendered minimally and generically.
+- 54:37–54:44 name-play on Borngreat rendered by sense (flagged).
+- 58:34 kitchen/nightmare/dry fish illustration: sound effects garbled, sense retained.
+- 01:01:17 Psalm 105 Passion Translation wording reconstructed from his reading, not verified against a Passion text; 01:01:52 "open the boss" rendered "open this verse properly" (weak, flagged).
+- 01:09:44–01:10:27 visiting his mentor two or three times a year; mentor unnamed in captions, place names garbled, rendered without inventing names.
+- 01:13:12 "paper soup" → pepper soup (confident in sense).
+- 01:20:15–01:20:31 "latest arties and design" → latest artistes and designs (could be architects); professor/paper/CV lines rendered to the clear sense (both weak, flagged).
+- 01:22:29–01:22:50 Ramah/Naioth passage partly garbled; unintelligible fragments omitted, Ramah/Naioth sense kept. He says David was anointed from Ramah; kept as preached (the anointing was at Bethlehem, 1 Samuel 16).
+- 01:25:36–01:25:49 responding illustration name and federal-government-job detail unintelligible; omitted, teaching kept.
+- 01:32:49 he cites "John 1:1" aloud for power to become sons of God; reference corrected to John 1:12. Micah 3:8 first asked for as "Micah 2:8", corrected on screen.
+- 01:34:09–01:34:19 children-from-the-loins reference rendered closely; underlying scripture not identifiable (weak, flagged).
+- 01:36:06–01:36:19 place name unintelligible; rendered generically as God of this place.
+- 01:41:12 "crystals have grown" kept as spoken; meaning inferred from the hierarchy lines that follow (weak, flagged).
+- 01:45:28 Muslim pay/mosque line decoded by sense (zakat/mosque guess, weak, flagged).
+- 01:47:33 he calls the ark of the covenant "ark of Noah" once; rendered as "the ark" from context.
+- 01:51:16 Christos/Christ-in-you and two-realms lines partly garbled; rendered by sense (weak, flagged).
+- 01:54:01 Greek "kai" claim rendered as his teaching without endorsing the grammar; his "which are teachers" reading of Ephesians 4 kept as preached.
+- 02:08:38 "that's who Bon is" decoded as Bonnke (Reinhard Bonnke) from context of healing and salvation of masses; plausible but verify against audio — if wrong, this is a name error.
+- 02:12:23–02:12:35 vehicle numbers unintelligible; rendered generically as motorcycle (weak, flagged).
+- 02:17:15 seventeen years in Redeemed used consistently (one hearing sounded like "170 years").
+- 02:18:10, 02:25:31–02:25:47, 02:27:08 names unintelligible — [unclear] markers left; "Apostle D.", "Bishop" and "Mommy J." kept as heard and not expanded.
+- 02:21:48–02:22:09 military/regimentation illustration Pidgin-heavy and partly garbled; sense retained, wording approximate. 02:24:20–02:24:28 clipper story wording approximate.
+- 02:26:28–02:26:48 university/posting/PHB Bank sequence garbled; sense retained.
+- 02:31:47–02:32:23 Apostle Selman and Council of the Immortals passage: names of the two men discussed unintelligible and not guessed.
+- 02:35:53–02:36:11 he conflates 1 Thessalonians 3:10 with Romans 1:11 in speech; both references given.
+- 02:40:48–02:41:01 "buy stick and buy and go" decoded as buying things and going back, you will have contact (weak, flagged). Isaiah 45:1 glosses "holden" = strengthen and "subdue" = spread kept as his spoken claim, not verified lexically.
+- 02:42:52–02:43:10 tithing "paining you… pulling it" and devourer wording reconstructed; meaning clear, wording uncertain (flagged).
+- 02:46:10–02:46:15 unrecoverable aside reduced to "Pastor, now you know me" (weak, flagged). 02:46:43 prophet flogging mother with koboko decoded confidently.
+- 02:51:19 "instructing your reign" kept as heard, possibly "your spirit/rain" (weak, flagged). 02:52:12 "career will enter the mud" decoded by sense (weak). "Crushing on her" kept as spoken for a company pursuing her.
+- 02:53:20–02:53:37 "double salary" is an inference from garbled captions (weak, flagged). 02:54:23–02:54:33 Gym-Tonguing/archive fragment partly unrecoverable; unrecoverable part dropped.
+- 02:56:56–02:57:02 fraudsters' "do not tell anybody" password and Satan/Eve/Adam ending: sense confident, exact wording reconstructed.
