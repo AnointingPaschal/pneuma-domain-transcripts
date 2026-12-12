@@ -1,0 +1,48 @@
+# Corrections / uncertain decodes — Queue 330
+Caption quality: poor in singing, testimonies and ministration, where long stretches are only [Music] or fragmentary words; fair in the teaching segment, with Nigerian English and Pidgin misheard throughout. Every kept sentence was decoded by sense; unintelligible fragments were omitted rather than guessed, so no [unclear] markers appear. Significant decodes and uncertainties are flagged below and never silently guessed.
+
+- 01:18–01:23 "Apostle B cl" rendered Apostle Borngreat Clement in notes only; opening prayer skipped.
+- 39:22–39:30 welcome wording decoded by sense against the video title as a welcome to the crossover night / Glory Ride; skipped segment.
+- 02:03:48 / 02:25:00 "IGC" kept as spoken, not expanded; likely the Gym-Tonguing conference.
+- 02:06:12 "all the way from a boy in state" rendered "Ebonyi State" — uncertain; could be another state name misheard. Flagged.
+- 02:06:13 "Pastor bong" rendered "Pastor Bong" as spoken in the pastor's text.
+- 02:06:50 "I will never tell you to Rapture keep wasting your time" rendered by sense as "I will never tell you to keep wasting your time and your energy"; possible original sense "wait for rapture." Flagged.
+- 02:07:49 unintelligible excitement fragment omitted; surrounding complete sentences kept.
+- 02:09:50 word after "direction" unclear; rendered "you will recover" by sense.
+- 02:10:22 "Mec priesthood" rendered "Melchizedek priesthood" (confident by context).
+- 02:10:39 "resurrect back all the ancient worlds" rendered "restore back all the ancient wells" by sense; wells fits the Ezekiel 47 streams context.
+- 02:10:49 "your prayer womb when you were single" rendered "your prayer life when you were single."
+- 02:11:35 number/name before "follow me one morning" unclear and omitted.
+- 02:12:31 tribal names unintelligible (possibly Igala/Igbo); clause omitted rather than guessed, competition point kept.
+- 02:13:15 "Jim tonging" rendered Gym-Tonguing; 02:13:25 "lip" rendered lift (car ride), both confident by context.
+- 02:14:14 greeting names ("Global Flame, Apostle D…") unclear; skipped.
+- 02:15:47 "until you become a fool to follow a man not God" rendered "until you become a fool to follow a man, you cannot follow God" — sense uncertain, flagged; following sentences support this reading.
+- 02:19:04–02:19:11 middle clause uncertain; rendered "pay rapt attention" by sense.
+- 02:19:23–02:19:56 wordplay on 2025/five/fine rendered as heard (2025, five converted to "fine," F-I-N-E); the "2000 of fine" figure is as heard and uncertain.
+- 02:20:47 "py py level" rendered "peer level" — uncertain.
+- 02:21:34 "I come to the east with a certain thing" kept close to captions; possibly "I come to this year with a certain thing." Flagged.
+- 02:21:59 food/"quench" object unclear; rendered by sense as stopping halfway through the food.
+- 02:22:19 "I feel my jitan on time" rendered "I finished my duty on time" — uncertain.
+- 02:22:59 "sharing with aost" rendered "sharing with the Apostle"; 02:23:47 "storyteller like aaz" rendered "like Gehazi," supported by "Gehazi spirit" at 02:24:06.
+- 02:24:15 "you know so much about Osa" rendered "you know so much about others"; word unclear.
+- 02:24:44 "menora/manura" rendered menorah and 02:25:37 "burn your lamb" rendered lamp, both confident by context.
+- 02:24:51 "those who will partner with the anointing will fail this year" kept as heard; sense is terse, possibly "depend only on the anointing." Flagged.
+- 02:25:51 "you do 30 hours St" rendered "you do thirty hours"; final word unclear.
+- 02:29:07 exact words unclear; rendered by sense as looking for a lift from her.
+- 02:29:24 "one orada" rendered "one okada" (motorcycle, confident by Nigerian context); preceding clause omitted as unintelligible.
+- 02:30:19 and 02:30:46 announcement names ("cm watch," "encounter corners") unclear; skipped segment.
+- 02:32:30 garbled aside naming "Evangelist Lawrence" omitted; name not asserted.
+- 02:32:47 captions read waters "to the loin" at the second measurement; standard Ezekiel 47:4 has knees, then loins, so the text says only "the waters were higher" to avoid inventing which stage he read. He lists ankle, knee and loins at 02:46:06.
+- 02:38:58 "about seven zeros" yearly giving amount kept as spoken; no currency or figure stated.
+- 02:39:21–02:39:27 app/banking/data aside simplified; bank name not asserted.
+- 02:39:55 "measuring 8,000" read as "a thousand" by the repeated thousand-cubit routine context.
+- 02:40:10 "back out the ashes" read as "pack out the ashes" by Leviticus 6 sense.
+- 02:40:25 coma lady's place unclear (possibly Jos); place omitted. The illustration has no outcome in the recording.
+- 02:41:58 genotype/marriage aside garbled at the end; omitted, straight-to-the-point principle kept.
+- 02:45:11 names of men to be met garbled; omitted.
+- 02:45:48 / 02:46:29 "steering" read as "stirring" of the water; 02:46:10 "took this man to the brain" read as "to the brink"; 02:46:29 "threes" read as "trees."
+- 02:47:25 "bong Clement" read as "Borngreat Clement" (speaker self-reference).
+- 02:48:25 he says "Psalm one" and captions add "verse one," but the words quoted are Psalm 1:3; the true reference is kept and the discrepancy noted in scriptures.md.
+- 02:48:55 place/word unclear in a skipped aside; omitted.
+- 02:49:25 "crossing the res" read as "crossing the Red Sea"; 02:49:36 verb garbled, rendered "the wind had to move upon the water" by sense.
+- Scripture quotations completed to standard wording where identifiable; figures, names and places above remain as flagged.

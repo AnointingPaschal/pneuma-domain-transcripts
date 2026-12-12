@@ -1,0 +1,100 @@
+# Notable Points — Functioning in Your Authority as a Believer
+Speaker: Apostle Borngreat Clement · Uploaded 19 December 2024 · Preaching 33:20 – 02:17:57
+
+## Points
+- **Endued with power** — Every child of God is equipped and commissioned to a place of functionality; light and power are already available, so believers must utilise the authority given rather than live in defeat expecting God to do magic (Luke 24:49, in substance).
+- **Satan is subtle, not forceful** — Opening Genesis 3, he teaches that the serpent was more subtil than any beast of the field, and Satan did not force Adam and Eve but used subtlety, excuses and gimmicks; a spirit entered the beast and spoke, and spirits can likewise enter people available to demons and give wrong counsel (Genesis 3:1).
+- **Light that the Spirit confirms** — Apostolic teaching puts enough light inside believers that the Spirit in them bears witness and agrees with true information, so they know they are on the right track (Romans 8:16).
+- **Drink long from one man** — Familiarity after years under a pastor is a danger; drinking from a man for six or seven years lets a realm of God enter you, and those who graduated cannot forget the ministry because the word has entered and is still entering.
+- **From ankle to swimming** — In Ezekiel's measured waters the measurement continued from ankle to knees until the water carried the man; in the light dimension you labour, in the water dimension things are brought to you by favour, and people pull out just before it gets better (Ezekiel 47:3-5, in substance).
+- **Excuses show who is in charge** — Adam blamed the woman and Eve blamed the serpent, while God asked the serpent no question and does not negotiate with the devil; anytime you have an excuse why you are wrong, the devil is in charge of your mind (Genesis 3:12-14, in substance).
+- **"Hath God said?"** — God is known for saying, "Let there be," and Satan mimicked Him, echoing truth so the lie could penetrate if Eve gave attention; every temptation targets what God said, what was prophesied and what is written about you (Genesis 1:3; Genesis 3:1).
+- **Communication connects the Bluetooth** — Eve's reply to the serpent connected the pairing, and an exchange of content and nature followed; most of the things people fall into begin with communication, and the ear is the highest doorway to the heart (Genesis 3:2-3).
+- **Disobedience, not sexual sin** — The sin in the garden was disobedience against obedience, pictured by Moses as eating from a tree; by one man's disobedience many were made sinners (Romans 5:19, in substance).
+- **One tree forbidden** — God freely gave every tree except the tree of the knowledge of good and evil, and Satan fixed his interest on the one forbidden thing; he heard the command because he was a creature in the garden who had corrupted his anointing (Genesis 2:16-17).
+- **The tempter comes for the word** — As in the parable of the sower, seed on the wayside is taken by the birds; the devil tempts in the exact area taught or prophesied, often within about forty-eight hours (Matthew 13:4, in substance).
+- **"Neither shall ye touch it"** — Eve added words God did not say, though dressing and keeping the garden required touching; giving attention let a lying nature enter and be supplied back to Satan (Genesis 3:2-3; Genesis 2:15).
+- **Evil communication corrupts** — Communication exchanges realm and nature, so evil communication corrupts good manners; the mind is a womb and grinding machine that produces whatever enters, and the heart must be guarded diligently at the ear, eye and skin gates (1 Corinthians 15:33; Proverbs 4:23, in substance).
+- **Everything seeks your permission** — Sweet words only echo what God already said, that you are wonderfully made; everything that must happen to you, positively or negatively, seeks your permission, so guard the gates and exercise self-control before speaking (Psalm 139:14, in substance).
+- **Sin entered unannounced** — By one man sin entered the world without preparation, as Satan breaks in like a thief who does not announce himself; his real agenda is not the sin but condemnation (Romans 5:12).
+- **"Ye shall not surely die"** — The serpent implied God was a liar; the death threatened was spiritual death, being cut off from God's realm, though Adam lived nine hundred and thirty years after the fall, and a thousand years with God is as one day (Genesis 3:4; Genesis 5:5; Psalm 90:4; 2 Peter 3:8, in substance).
+- **Revived after two days** — He reads "after two days he will revive us" as two thousand years to the resurrection of Jesus, though he attributes the words to Habakkuk or one of those books; the true reference is Hosea 6:2.
+- **Wanting to become who you already are** — "Ye shall be as gods" tempted Eve to become what Genesis 1:26 already said she was, made in God's image and likeness; Satan echoes what God said, and letting it enter the head starts the journey (Genesis 3:5; Genesis 1:26).
+- **Good for food, pleasant to the eyes** — After the serpent's analysis the tree seemed good for food, pleasant to the eyes and desired to make one wise; taking, eating and giving to her husband meant she believed and told him, and they entered Satan's nature by communication, through the lust of the eyes (Genesis 3:6; 1 John 2:16, in substance). Everything boils down to the ear gate and the eye gate.
+- **The inner eye** — The inner eye can be lost without the physical eye, and the physical eye opens communication to the inner eye; pictures planted through the ear resurface in dreams, for a dream comes through the multitude of business (Ecclesiastes 5:3, in substance).
+- **Satanic programming** — After regeneration the mind still suffers the old programming, and transformation comes only by the renewing of the mind; satanic power is broken in Jesus' name, but satanic programming is subject to teaching, and you are responsible for your transformation (Romans 12:2; Romans 10:17).
+- **Authority under authority** — The centurion defined the jurisdiction of authority: to command authority you must be under authority, and nothing strengthens authority like submission (Matthew 8:8-9, in substance).
+- **"Who are ye?"** — The seven sons of Sceva tried to command without being under anyone, and the evil spirit answered, "Jesus I know, and Paul I know; but who are ye?"; a father is a father forever, and manipulation of people is witchcraft (Acts 19:13-16, in substance).
+- **Unauthorised authority kills** — Uzzah reached for the ark out of zeal, but the ark was restricted to the Levites; emotion cannot beat God's instituted rule, and unauthorised authority brought death (2 Samuel 6:6-7, in substance).
+- **Beguiled from simplicity** — Paul feared the Corinthians' minds would be corrupted from the simplicity that is in Christ, as Eve was beguiled through the serpent's subtlety; answering a backward dream by speaking the word is the good fight of faith — head and not tail, seated with Christ, the path of the just shining brighter (2 Corinthians 11:3; 1 Timothy 6:12; Deuteronomy 28:13; Ephesians 2:6; Proverbs 4:18, in substance).
+- **A sent one** — "He that sent me is with me" means the believer is sent into the earth, the family and the place of purpose, and the Sender has not left him alone; fear comes from not knowing you are sent (John 8:29).
+- **Christ already is your life** — Your life is hid with Christ in God, and Christ already is your life, not what He will become if you pray or pay; David's "The Lord is my shepherd" is present-tense consciousness, the prayer of meditation (Colossians 3:3-4; Psalm 23:1; Psalm 18:2, in substance).
+- **Devices, not power** — Satan is full of devices, not full of power, and believers must not be ignorant of his devices; the wiles of Ephesians 6 are his methodology of subtlety, the "have you heard?" and "what if?" language of doubt (2 Corinthians 2:11; Ephesians 6:11).
+- **Dominion is a conferment** — Dominion is not your effort but a conferment: made in God's image and likeness with a human body that licenses you on earth, you are an accredited agent of the Omnipotent, and Satan and his demons can do very little on earth without the help of a man (Genesis 1:26).
+- **Programme your body** — The body is the temple of the Holy Ghost and is not shared with sickness or anger; talk to your body and programme joy, fight the good fight of faith, remember the greater One inside, and let your yes be yes and your nay be nay without flattery (1 Corinthians 6:19; 1 Timothy 6:12; 1 John 4:4; Matthew 5:37, in substance).
+- **Faith by hearing, dominion by heritage** — Faith comes by hearing the word of God, and as light comes, energy and ability to control come; dominion is your heritage for two reasons — God your Father made you like Himself, and you have a body that connects you to the earth (Romans 10:17; Genesis 1:26).
+
+## Scripture references
+- Luke 24:49 — "endued with power" (in substance, unnamed)
+- Genesis 3:1 — the serpent more subtil than any beast; "Yea, hath God said?" (named and quoted)
+- Romans 8:16 — the Spirit beareth witness with our spirit (quoted, unnamed)
+- Ezekiel 47:3-5 — waters to the ankle, knees, and swimming (in substance, unnamed)
+- Genesis 3:12-14 — Adam and Eve make excuses; no question to the serpent (in substance)
+- Genesis 1:3 — "and God said, Let there be light" (in substance)
+- Genesis 3:2-3 — Eve answers and adds "neither shall ye touch it" (quoted)
+- Romans 5:19 — by one man's disobedience (in substance)
+- Genesis 2:16-17 — freely eat, but not of the tree of knowledge (quoted)
+- Matthew 13:4 — seed by the way side devoured by fowls (in substance, parable of the sower)
+- 1 Corinthians 15:33 — evil communications corrupt good manners (quoted in substance)
+- Proverbs 4:23 — keep thy heart with all diligence (in substance)
+- Psalm 139:14 — fearfully and wonderfully made (in substance)
+- Genesis 2:15 — put in the garden to dress it and keep it (quoted)
+- Romans 5:12 — by one man sin entered into the world (quoted)
+- Genesis 3:4 — "Ye shall not surely die" (quoted)
+- Genesis 5:5 — Adam lived nine hundred and thirty years (in substance)
+- Psalm 90:4 — a thousand years as yesterday (in substance)
+- 2 Peter 3:8 — one day as a thousand years (in substance)
+- Hosea 6:2 — after two days he will revive us (in substance; misattributed by the preacher to Habakkuk)
+- Genesis 3:5 — "ye shall be as gods, knowing good and evil" (quoted)
+- Genesis 1:26 — image, likeness and dominion (quoted)
+- Genesis 3:6 — good for food, pleasant to the eyes, desired to make one wise (quoted)
+- 1 John 2:16 — the lust of the eyes (in substance)
+- Ecclesiastes 5:3 — a dream through the multitude of business (in substance)
+- Romans 12:2 — transformed by the renewing of your mind (quoted in substance; chapter named)
+- Romans 10:17 — faith cometh by hearing (quoted)
+- Matthew 8:8-9 — the centurion, a man under authority (in substance)
+- Acts 19:13-16 — the seven sons of Sceva, "who are ye?" (in substance)
+- 2 Samuel 6:6-7 — Uzzah and the ark (in substance)
+- 2 Corinthians 11:3 — beguiled Eve through his subtilty (named and quoted)
+- 1 Timothy 6:12 — the good fight of faith (in substance)
+- Deuteronomy 28:13 — the head, and not the tail (in substance)
+- Ephesians 2:6 — seated together in heavenly places in Christ (in substance)
+- Proverbs 4:18 — the path of the just as the shining light (in substance)
+- John 8:29 — he that sent me is with me (named and read)
+- Colossians 3:3-4 — your life is hid with Christ in God (in substance)
+- Psalm 23:1 — the Lord is my shepherd (quoted)
+- Psalm 18:2 — my fortress and my shield (in substance; exact psalm uncertain)
+- 2 Corinthians 2:11 — not ignorant of his devices (quoted; heard as 2:1, true reference kept)
+- Ephesians 6:11 — stand against the wiles of the devil (chapter named)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (in substance)
+- 1 John 4:4 — greater is he that is in you (in substance)
+- Matthew 5:37 — let your yea be yea and your nay, nay (in substance)
+
+## Key quotes
+- "Every child of God has been commissioned to a place of functionality."
+- "Satan is subtle; he does not force men to do things. He uses subtlety, excuses, gimmicks."
+- "Anytime you have an excuse why you are wrong, the devil is in charge of your mind."
+- "Most of the things you fall into begin with communication."
+- "His agenda is not the sin; the real agenda is condemnation."
+- "Everything that must happen to you, either positively or negatively, seeks your permission."
+- "The mind is meant to produce and process either God's word or Satanic lies."
+- "Satanic programming is more powerful than satanic power."
+- "Nothing strengthens authority like submission."
+- "For you to command authority, you must be under authority."
+- "Do not manipulate people; that is witchcraft."
+- "You are responsible for your transformation."
+- "Satan is full of devices, not full of power."
+- "Dominion is not your effort; dominion is a conferment."
+- "What licenses you to stay on earth is your body."
+- "Satan and his demons can do very little on earth without the help of a man."
+- "If you see Christ, you have seen my life."

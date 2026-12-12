@@ -1,0 +1,91 @@
+# Notable Points — Riding the Glory Through Knowledge
+Speaker: Apostle Borngreat Clement · Uploaded 22 December 2024 · Preaching 43:23 – 03:36:45
+
+## Points
+- **Get excited in His presence** — The teaching opens against depression from the economy and the demonic system: if a man cannot lift his voice in God's presence, where else can he talk? Presence is a place of joy expression.
+- **Passed from death to life** — John 5:24 is the glory realm: everlasting life is aionios zoe, already possessed, and condemnation (katakrima) is an ongoing system of death in business, career, marriage, vision and ministry, not merely ceasing to breathe. The believer has already passed, in the past tense, from death to life.
+- **Fear invites death** — Job was righteous, yet the thing he feared came upon him (Job 3:25); an unrenewed soul living in fear of death invites death, while by God the believer runs through troops and leaps over walls (Psalm 18:29).
+- **Knowledge of the glory** — The earth is filled with the knowledge of the glory of the Lord, not merely with glory (Habakkuk 2:14); glory has already come, and ignorance limits its functionality. That knowledge is to be picked up for career and ministry.
+- **Gift and calling** — Miracles after a condemnation message come from the gifts and calling of God, which are without repentance, not from that knowledge (Romans 11:29); such preaching keeps people babies forever. Archbishop Benson Idahosa's word stands: you were healed before you were sick (Isaiah 53:5).
+- **Grace and peace multiply through knowledge** — From 2 Peter 1:1-4, the multiplication factor is knowledge: anointing does not multiply, so "more grace" is the right prayer, not "more anointing." Tongues inspire and open the eyes, but knowledge multiplies.
+- **Called to glory and virtue** — Divine power hath given all things that pertain to life and godliness through the knowledge of Him who called us to glory and virtue, not to death (2 Peter 1:3); believers have already been brought to glory (Hebrews 2:10), and the glory of the Lord is already risen upon them (Isaiah 60:1-3).
+- **Kings, priests and landlords** — He has made us kings and priests who reign on the earth (Revelation 1:6; 5:10); headship means paying debts and not dodging creditors (Deuteronomy 28:13).
+- **Glory is God's goodness** — When Moses asked to see God's glory, God made all His goodness pass before him (Exodus 33:18-23); glory is the goodness, beauty and excellency of God, the product of Christ's finished work.
+- **Exceeding promises, singular promise** — By the exceeding great and precious promises believers partake of the divine nature and escape corruption through lust (2 Peter 1:4; 1 John 2:16); the promises are the written word, while the singular promise of the Father is the Holy Ghost Himself (Luke 24:49). Grace itself is the teacher (Titus 2:11-12), and great grace rested on the apostles (Acts 4:33).
+- **Inspiration, not motivation** — Holy men spoke as they were moved by the Holy Ghost, and all scripture is given by inspiration (2 Peter 1:21; 2 Timothy 3:16); motivation fades, but the inspired, "mad" spiritual man is used by God before he realises it (Hosea 9:7).
+- **A father buys a seat** — Jesse sent David to Saul laden with bread and wine, prophetically buying his seat (1 Samuel 16:19-20); a father or giver buys a realm and seat of authority for his children, not mere charity.
+- **Brightness of His glory** — Christ, the brightness of God's glory and express image of His person, purged our sins and sat down at the right hand of the Majesty (Hebrews 1:3), breaking down the middle wall (Ephesians 2:14); the altar fire needed human effort, but the light of the Holy of Holies is glory itself (Leviticus 6:12).
+- **Milk of the Gentiles, breast of kings** — When Gentiles and kings come to your light, learn their experience and present ideas to them; do not over-package, beg or talk only about problems, because rich men invest where money multiplies (Isaiah 60:16).
+- **Prayer as incense** — The angel offers much incense with the prayers of the saints (Revelation 8:3-4); Christ the High Priest indwells believers, and prayer utterance supplies incense that activates angelic activity, for angels hearken to the voice of God's word (Psalm 103:20) and understand the language of angels (1 Corinthians 13:1).
+- **You have come to Zion** — Believers are called unto God's kingdom and glory (1 Thessalonians 2:12) and have already come to Mount Sion and an innumerable company of angels (Hebrews 12:22-24), not marching toward a distant heaven.
+- **Christ in you, the hope of glory** — The heavens declare God's glory, but the sky is not His headquarters (Psalm 19:1); the mystery is Christ in you, the hope of glory (Colossians 1:26-27), God manifest in the flesh and now indwelling man (1 Timothy 3:16), sealed by the earnest of the Spirit (Ephesians 1:13-14).
+- **God is not man** — He that spared not His own Son will freely give us all things (Romans 8:32); God is not man, and His mercy is not measured by human judgement (Numbers 23:19).
+- **Spiritual fatherhood and access** — In the closing insert, a father is defined by access one-on-one, not by title: a man reports every step, including marriage, to the father God led him to, and does not fight in one church and quickly get a new father elsewhere.
+- **Two riches** — There are two riches, the riches of His grace and the riches of His glory, and the true riches are in the glory atmosphere, felt even on the skin (Philippians 4:19; Ephesians 1:7).
+
+## Scripture references
+- John 5:24 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 5:26 — used in the teaching (see scriptures.md for wording and his explanation)
+- Acts 1:13-14 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 10:9 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 17:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 21:7-8 — used in the teaching (see scriptures.md for wording and his explanation)
+- Job 3:25 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 18:29 — used in the teaching (see scriptures.md for wording and his explanation)
+- Habakkuk 2:14 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Peter 1:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 11:29 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 53:5 — used in the teaching (see scriptures.md for wording and his explanation)
+- James 5:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 2:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 60:1-3 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Peter 1:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hosea 4:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Peter 1:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 12:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 5:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Deuteronomy 28:13 — used in the teaching (see scriptures.md for wording and his explanation)
+- Exodus 33:18-23 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Peter 1:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- Acts 4:33 — used in the teaching (see scriptures.md for wording and his explanation)
+- Titus 2:11-12 — used in the teaching (see scriptures.md for wording and his explanation)
+- Luke 24:49 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 John 2:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Peter 1:21 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Timothy 3:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hosea 9:7 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Samuel 16:19-20 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 1:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 2:14 — used in the teaching (see scriptures.md for wording and his explanation)
+- Leviticus 6:12 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 1:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 3:7-11 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Thessalonians 2:12 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 60:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 121:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 8:3-4 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 3:20 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 13:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 103:20 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 12:22-24 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 19:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 1:26-27 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 5:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Timothy 3:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 20:4-6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 1:13-14 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 19:24 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 8:32 — used in the teaching (see scriptures.md for wording and his explanation)
+- Numbers 23:19 — used in the teaching (see scriptures.md for wording and his explanation)
+- Philippians 4:19 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 1:7 — used in the teaching (see scriptures.md for wording and his explanation)
+
+## Key quotes
+- "The earth shall be filled with the knowledge of the glory of the Lord, as the waters cover the sea."
+- "Grace and peace be multiplied unto you through the knowledge of God, and of Jesus our Lord."
+- "God is not calling you to glory; He has called you before you were born again."
+- "You were healed before you were sick."
+- "The glory of God is the goodness of God."
+- "What has glory to do with death?"
+- "The true riches are in the glory atmosphere."

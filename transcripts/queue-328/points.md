@@ -1,0 +1,95 @@
+# Notable Points — Things I Must Do to Enjoy a Smooth Ride in the Glory Cloud
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 29 December 2024 · Preaching 01:01:04 – 03:36:11
+
+## Points
+- **The glory year has begun** — On the last Sunday of the year, her ministry slot for many years, she teaches the things I must do to enjoy a smooth ride in the glory cloud in 2025. The theme must stay in consciousness beyond January, or it will not work.
+- **Things I must do, not things God must do** — Religion removes the man aspect and blames God; Adam blamed the woman and Eve blamed the devil (Genesis 3:12-13). God's thoughts are already good (Jeremiah 29:11), so a new creation man must take responsibility.
+- **Point one: arise, shine** — The light has come and the glory of the Lord has risen upon thee, so man's command is to arise and shine (Isaiah 60:1-3). Do not pray for glory like Moses (Exodus 33:18); arising is coming up in consciousness (Revelation 4:1), and shining is man's duty in the work of his hands (Matthew 5:16).
+- **God guides, He does not force** — He instructs, teaches and guides with His eye, lending the believer His eyes and the mind of Christ (Psalm 32:8-9). Man makes the leading difficult by stubbornness; God gives Abraham the first step, not the whole download (Genesis 12:1).
+- **Encounters make men willing** — Moses at the burning bush (Exodus 3:2-4), Saul on the Damascus road (Acts 9:3-5) and Peter at the great catch (Luke 5:4-8) were made malleable by encounter. \"No, Lord\" cannot share a sentence (Acts 10:13-14); God will not work with a man still very much alive to himself.
+- **Unwillingness is unbelief** — They could not enter rest because of unbelief (Hebrews 3:18-19), and the evil heart warned against is an evil heart of unbelief, the foundation of idolatry, witchcraft and immorality (Hebrews 3:12). Excuses must be done away with: Abraham started at seventy-five (Genesis 12:4), grace is not transferable to children, and nobody is laughing at you (Psalm 2:4).
+- **Persecution is not a stop sign** — The hundredfold comes with persecutions (Mark 10:29-30), so opposition does not mean God is not leading. Sickness is not persecution, for by His stripes we are healed (1 Peter 2:24); Israel doubted under daily manna and quail (Exodus 16:4; Numbers 11:31-32).
+- **Belief is shown by action** — Be doers of the word, not hearers only (James 1:22-24). Whatsoever he doeth shall prosper (Psalm 1:3), so start small rather than refuse a recharge-card business while claiming an airline.
+- **Visibility and acceptability** — Shining must be seen, and it is one thing to be seen and another to be accepted. David was ruddy and goodly to look to (1 Samuel 16:12), and Jesus grew in favour with God and men (Luke 2:52); that grace of acceptance is coming upon the believer.
+- **Point two: knowledge** — Grace and peace are multiplied through epignosis, precise and accurate knowledge, through which all things for life and godliness are given (2 Peter 1:1-8). The letter killeth where knowledge is not precise (2 Corinthians 3:6); the path shines brighter (Proverbs 4:18), God declares the end from the beginning (Isaiah 46:10), all blessings are already in heavenly places (Ephesians 1:3) and the table is prepared, but you take as much as you know (Psalm 23:5).
+- **Add virtue and gnosis** — To faith add character, and to character gnosis: have sense, study, get the degree, learn languages and business. Knowledge puffeth up, so add temperance, patience, godliness, brotherly kindness and charity, abounding, or epignosis will be unfruitful (2 Peter 1:5-8; 1 Corinthians 8:1). Upgrade from a vessel of wood to a vessel of gold (2 Timothy 2:20).
+- **The true proof of knowledge is doing** — The son who said yes and did not go did not count; the son who said no and later did it was commended (Matthew 21:28-31). Be anxious for nothing, confessing \"I have all and abound\" (Philippians 4:6, 4:18), as Peter slept in prison the night before execution (Acts 12:6).
+- **Point three: be continually filled** — \"Ever be filled\" is continuous action (Ephesians 5:18-20): the people filled in Acts 2 were filled again in Acts 4:31. The filled speak in psalms, hymns and spiritual songs, make melody in their hearts and give thanks always; tongues mature in weight, not vocabulary.
+- **Joy sharpens others** — A man sharpeneth the countenance of his friend (Proverbs 27:17), and those who hunger and thirst after righteousness shall be filled (Matthew 5:6). Walking in the Spirit means not fulfilling the lust of the flesh (Galatians 5:16), and the believer is accepted in the Beloved (Ephesians 1:6).
+- **The works of the flesh in plain language** — Galatians 5:18-21 is not fornication only: chasing things instead of God, manipulating others, hatred, senseless arguments, resentment when others are favoured, temper tantrums, angry quarrels, being in love with your own opinions, envy, uncontrolled addictions and wild parties are all works of the flesh. Parenting, social media resentment and training sons and daughters without gender roles all belong to this teaching.
+- **Fullness displaces the flesh** — Sexual immorality begins in the heart (Matthew 5:28), but Christ in you, the hope of glory, leaves it no room (Colossians 1:27). When the glory filled the tabernacle Moses could not enter (Exodus 40:34-35), and sin shall not have dominion over you (Romans 6:14); all things are lawful but not all are necessary (1 Corinthians 6:12).
+- **Two hindrances to being filled** — Self-worship, self-pity, pride, inferiority and superiority, instead of looking unto Jesus (Hebrews 12:2; Colossians 3:1-2); and not forgetting the past. God remembers sins no more (Hebrews 8:12), Paul the murderer could say \"we have wronged no man\" as a new creation (2 Corinthians 7:2; 5:17), and the one thing is forgetting what is behind and reaching for what is before (Philippians 3:13), or holding the past will tamper with being filled.
+
+## Scripture references
+- Genesis 3:12-13 — used in the teaching (see scriptures.md for wording and her explanation)
+- Jeremiah 29:11 — used in the teaching (see scriptures.md for wording and her explanation)
+- Isaiah 60:1-3 — used in the teaching (see scriptures.md for wording and her explanation)
+- Exodus 33:18 — used in the teaching (see scriptures.md for wording and her explanation)
+- Revelation 4:1 — used in the teaching (see scriptures.md for wording and her explanation)
+- Matthew 5:16 — used in the teaching (see scriptures.md for wording and her explanation)
+- Psalm 32:8-9 — used in the teaching (see scriptures.md for wording and her explanation)
+- Genesis 12:1 — used in the teaching (see scriptures.md for wording and her explanation)
+- Exodus 3:2-4 — used in the teaching (see scriptures.md for wording and her explanation)
+- Acts 9:3-5 — used in the teaching (see scriptures.md for wording and her explanation)
+- Luke 5:4-8 — used in the teaching (see scriptures.md for wording and her explanation)
+- Acts 10:13-14 — used in the teaching (see scriptures.md for wording and her explanation)
+- Hebrews 3:18-19 — used in the teaching (see scriptures.md for wording and her explanation)
+- Genesis 12:4 — used in the teaching (see scriptures.md for wording and her explanation)
+- Psalm 2:4 — used in the teaching (see scriptures.md for wording and her explanation)
+- Mark 10:29-30 — used in the teaching (see scriptures.md for wording and her explanation)
+- 1 Peter 2:24 — used in the teaching (see scriptures.md for wording and her explanation)
+- Exodus 16:4 — used in the teaching (see scriptures.md for wording and her explanation)
+- Numbers 11:31-32 — used in the teaching (see scriptures.md for wording and her explanation)
+- Hebrews 3:12 — used in the teaching (see scriptures.md for wording and her explanation)
+- James 1:22-24 — used in the teaching (see scriptures.md for wording and her explanation)
+- Psalm 1:3 — used in the teaching (see scriptures.md for wording and her explanation)
+- 1 Samuel 16:12 — used in the teaching (see scriptures.md for wording and her explanation)
+- Luke 2:52 — used in the teaching (see scriptures.md for wording and her explanation)
+- 2 Peter 1:1-8 — used in the teaching (see scriptures.md for wording and her explanation)
+- 2 Corinthians 3:6 — used in the teaching (see scriptures.md for wording and her explanation)
+- Proverbs 4:18 — used in the teaching (see scriptures.md for wording and her explanation)
+- Isaiah 46:10 — used in the teaching (see scriptures.md for wording and her explanation)
+- Ephesians 1:3 — used in the teaching (see scriptures.md for wording and her explanation)
+- Psalm 23:5 — used in the teaching (see scriptures.md for wording and her explanation)
+- 1 Corinthians 8:1 — used in the teaching (see scriptures.md for wording and her explanation)
+- 2 Timothy 2:20 — used in the teaching (see scriptures.md for wording and her explanation)
+- Matthew 21:28-31 — used in the teaching (see scriptures.md for wording and her explanation)
+- Philippians 4:6 — used in the teaching (see scriptures.md for wording and her explanation)
+- Philippians 4:18 — used in the teaching (see scriptures.md for wording and her explanation)
+- Acts 12:6 — used in the teaching (see scriptures.md for wording and her explanation)
+- Ephesians 5:18-20 — used in the teaching (see scriptures.md for wording and her explanation)
+- Acts 2:4 — used in the teaching (see scriptures.md for wording and her explanation)
+- Acts 4:31 — used in the teaching (see scriptures.md for wording and her explanation)
+- Proverbs 27:17 — used in the teaching (see scriptures.md for wording and her explanation)
+- Matthew 5:6 — used in the teaching (see scriptures.md for wording and her explanation)
+- Galatians 5:16 — used in the teaching (see scriptures.md for wording and her explanation)
+- Ephesians 1:6 — used in the teaching (see scriptures.md for wording and her explanation)
+- Galatians 5:18-21 — used in the teaching (see scriptures.md for wording and her explanation)
+- Hebrews 12:2 — used in the teaching (see scriptures.md for wording and her explanation)
+- Matthew 5:28 — used in the teaching (see scriptures.md for wording and her explanation)
+- Colossians 1:27 — used in the teaching (see scriptures.md for wording and her explanation)
+- Exodus 40:34-35 — used in the teaching (see scriptures.md for wording and her explanation)
+- Romans 6:14 — used in the teaching (see scriptures.md for wording and her explanation)
+- 1 Corinthians 6:12 — used in the teaching (see scriptures.md for wording and her explanation)
+- Colossians 3:1-2 — used in the teaching (see scriptures.md for wording and her explanation)
+- Philippians 3:13 — used in the teaching (see scriptures.md for wording and her explanation)
+- Hebrews 8:12 — used in the teaching (see scriptures.md for wording and her explanation)
+- 2 Corinthians 7:2 — used in the teaching (see scriptures.md for wording and her explanation)
+- 2 Corinthians 5:17 — used in the teaching (see scriptures.md for wording and her explanation)
+
+## Key quotes
+- "A new creation man must be a responsible man."
+- "It is possible to have the light, it is possible to be in the glory, and not shine."
+- "God instructs and guides; He does not force."
+- "Unwillingness is a sign of unbelief."
+- "Nobody is laughing at you; people are busy."
+- "The hundredfold comes with persecutions."
+- "It is one thing to be seen; it is another thing to be accepted."
+- "Grace and peace are multiplied through precise and accurate knowledge."
+- "You take as much as you know."
+- "The true proof of knowledge is in doing."
+- "Be anxious for nothing."
+- "Being filled is a continuous action."
+- "Walking in the Spirit means you shall not fulfil the lust of the flesh."
+- "You cannot hold on to the past and reach out to what is in front."
+- "If you do not let it go, it is going to tamper with your being filled."

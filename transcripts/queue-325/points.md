@@ -1,0 +1,99 @@
+# Notable Points — Riding the Glory Through Knowledge
+Speaker: Apostle Borngreat Clement · Uploaded 22 December 2024 · Preaching 34:14 – 02:06:39
+
+## Points
+- **Focus, not distraction** — The teaching opens on hooking a realm without distraction: the church is a place of focus and continuous receiving, and no glory men give, and no title, should deviate a man in the house of God.
+- **The Lamb system before creation** — In the pre-creation God became the Lamb, because as God He does not die and had foreseen man's fall; the Lamb slain from the foundation of the world is a structure of God's wisdom (Revelation 13:8), and Christ was there in the beginning in the form of the Lamb before the name Jesus (Hebrews 9:14).
+- **Worship is not choir entertainment** — The choir must not entertain the church from the bed of fornication with a natural voice; the spirit stirred by worship meets the fire of the word, and gifts and calling without repentance mean anointing moving does not prove a man is in touch with God (Romans 11:29).
+- **Consecration and discipline** — Consecration is beyond staying holy; it is the discipline of building a life, as the Igbo man builds from a small amount over two years. Discipline is what is lacking in the body of Christ, where everybody wakes up blaming human beings and blaming Satan, who has no business with your destiny.
+- **Coded into creation** — God coded instruction and sound into creation in advance (Genesis 1:1), breathed into man formed from the dust (Genesis 2:7), and gave man dominion (Genesis 1:26-28), so the born-again man speaks to his body, to mountains and to the elements, which still carry the Creator's voice (Mark 11:23).
+- **Life and immortality as a belief system** — The eighty-year-old celebrant who said, "This Apostle here gave me life and immortality," illustrates a belief system beyond witchcraft: we do not die here, with no coffin budget and no headaches (2 Timothy 1:10).
+- **Light of the world, as He is** — Believers are the light of the world (Matthew 5:14), and as He is, so are we in this world (1 John 4:17); religion keeps calling God to do what He authorised believers to do, and fake programmes upon programmes cannot replace that knowledge.
+- **Riding the glory through knowledge** — The topic is announced at 52:32: riding the cloud of glory, riding the glory, through knowledge. The eyes of your understanding must be enlightened (Ephesians 1:18), because things work when you see God has already done it.
+- **Knowledge of glory, not knowledge of sin** — The earth has no glory problem, only a knowledge-of-glory problem (Habakkuk 2:14); knowing Christ is in you is not enough without knowing why He is in you (Colossians 1:27), and "Ye are gods" (Psalm 82:6) remains stranded without that knowledge.
+- **Servant, friend, brother** — In 2 Peter 1:1, "servant" is one rendering service, not a servanthood mentality, and "apostle" is an office, not a title. Jesus no longer calls His disciples servants but friends (John 15:15), and after the resurrection, brethren (John 20:17), so who God is to Him is now who God is to believers.
+- **Multiplied through knowledge** — Grace and peace are multiplied, not easily imparted, through the knowledge of God and of Jesus our Lord (2 Peter 1:2); ordinary knowledge too — water, food classes, hygiene — keeps a man from breaking down without prayer.
+- **Hath given all things** — His divine power, God's DNA, hath given all things that pertain to life and godliness through the knowledge of Him who called us, past tense, to glory and virtue (2 Peter 1:3); the full package was given at new birth, and knowledge gives access to the accessories, as with an iPhone carton or a hotel buffet already paid for.
+- **Glory is goodness, virtue is excellence** — Moses asked to see God's glory and God said His goodness would pass by (Exodus 33:18-19), so glory is not death; believers have passed from death unto life (John 5:24), and virtue, excellence, marks ministry, marriage and children by consciousness.
+- **Exceeding great and precious promises** — The promises are plural and already given, and by these we partake of the divine nature (2 Peter 1:4); great grace (Acts 4:33) and greater is He that is in you (1 John 4:4) belong to that nature, so holiness and righteousness are by nature, not performance.
+- **Righteousness singular, law collapses** — All our righteousnesses are as a filthy rag (Isaiah 64:6), but Christ has been made our righteousness (1 Corinthians 1:30); keep the whole law and offend in one point and you are guilty of all (James 2:10), so comparative holiness is rebuked and the new creation's standard is Christ (2 Corinthians 5:17).
+- **Learn Christ, word dwelling richly** — "Ye have not so learned Christ" (Ephesians 4:20); let the word of Christ dwell in you richly (Colossians 3:16), and the supernatural then defies physics, as the iron axe head floated (2 Kings 6:5-6) and a man walked on water (Matthew 14:25-29).
+- **Glory deposit and the tabernacle within** — The glory deposit made Moses' face glitter and the body can absorb glory against sickness (Exodus 34:29-30). He who is joined to the Lord is one spirit (1 Corinthians 6:17): outer court body, holy place soul, holies of holies spirit, with Christ the high priest merged within, under a better covenant (Hebrews 8:6).
+- **Incense generates the cloud** — We have come to Mount Zion and an innumerable company of angels (Hebrews 12:22), and incense, the prayers of the saints (Revelation 8:3-4), given by worship, tongues, prayer and confession, generates a glory cloud; angels hearken to the voice of His word (Psalm 103:20), so a closed mouth is a closed destiny.
+- **Melchizedek priesthood, no seminary** — The priesthood of humanity in Genesis 14, bread and wine, is not Aaronic, Levitical or seminary-bound; Jesus collapsed the clergy and laity structure and gave gifts unto men (Ephesians 4:8, 4:11), confirming every believer's priesthood without Bible school.
+- **Loved, washed, crowned** — Jesus Christ, the faithful witness and prince of the kings of the earth, loved us and washed us from our sins in His own blood (Revelation 1:5): already loved before birth (John 3:16), brought to repentance by goodness (Romans 2:4) as Peter was by the fish (Luke 5:8-10), washed not covered, and made kings and priests unto God (Revelation 1:6).
+- **Maturity, angels and the locked box** — Peter, restored by love (John 21:15-17), slept in prison while the angel tapped him (Acts 12:6-7); angels charged over you (Psalm 91:11) move when you worship and speak the word. God locked manna, rod and tablets under the mercy seat (Hebrews 9:4) after three thousand died (Exodus 32:28), so the high priest's eye sees only love, and the joy of the Lord is our strength (Nehemiah 8:10).
+- **A global message** — Jesus is the same yesterday, today and everywhere (Hebrews 13:8), so a Moses message sells only in Africa while the revelation of Jesus is received by every humanity; the sermon closes on grace and peace multiplied through knowledge (2 Peter 1:2) and the exceeding great and precious promises (2 Peter 1:4).
+- **Resumed exhortation: farm and produce** — After closing ministration he resumes: the glory has come to ride because of the darkness coming next year (Isaiah 60:2), so farm, be productive, learn from Africa's credit and mortgage contrast with Europe and America, and do not let the devil make your town feel like a disadvantage; that is an error from the pit of hell.
+
+## Scripture references
+- Revelation 13:8 — in substance
+- Romans 11:29 — in substance
+- Hebrews 9:14 — in substance
+- Genesis 1:1 — quoted
+- Genesis 2:7 — in substance
+- Genesis 1:26-28 — in substance
+- 2 Timothy 1:10 — in substance
+- Matthew 5:14 — quoted
+- 1 John 4:17 — quoted
+- Mark 11:23 — in substance
+- Ephesians 1:18 — named
+- 2 Peter 1:4 — named and quoted
+- Habakkuk 2:14 — named, in substance
+- Colossians 1:27 — in substance
+- Psalm 82:6 — quoted
+- 2 Peter 1:1 — quoted
+- John 15:15 — named
+- John 20:17 — in substance
+- Jeremiah 33:3 — in substance
+- 2 Peter 1:2 — quoted
+- 2 Peter 1:3 — quoted
+- Colossians 1:12 — in substance
+- Exodus 33:18-19 — named, in substance
+- John 5:24 — named, in substance
+- Acts 4:33 — in substance
+- 1 John 4:4 — in substance
+- Isaiah 64:6 — in substance
+- 1 Corinthians 1:30 — in substance
+- James 2:10 — named and quoted
+- 2 Corinthians 5:17 — in substance
+- Ephesians 4:20 — named and quoted
+- Colossians 3:16 — named and quoted
+- 2 Kings 6:5-6 — in substance
+- Matthew 14:25-29 — in substance
+- Exodus 34:29-30 — in substance
+- 1 Corinthians 6:17 — named and quoted
+- Hebrews 8:6 — in substance
+- James 4:6 — in substance
+- Luke 24:26 — in substance
+- Hebrews 12:22 — in substance
+- Revelation 8:3-4 — named and quoted
+- Psalm 103:20 — named, in substance
+- Genesis 14:18-20 — named, in substance
+- Revelation 1:5 — named and quoted
+- Ephesians 4:8 — in substance
+- Ephesians 4:11 — in substance
+- John 1:12 — in substance
+- John 3:16 — named and quoted
+- Romans 2:4 — in substance
+- Luke 5:8-10 — in substance
+- Revelation 1:6 — named and quoted
+- John 21:15-17 — named, in substance
+- Acts 12:6-7 — in substance
+- Psalm 91:11 — in substance
+- Hebrews 9:4 — in substance
+- Exodus 32:28 — in substance
+- Numbers 17:8-10 — in substance
+- Nehemiah 8:10 — in substance
+- Hebrews 13:8 — in substance
+- Isaiah 60:2 — in substance
+
+## Key quotes
+- "It is the knowledge of glory that can make you function in the glory."
+- "His divine power, the DNA of God, hath already given unto us all things that you are praying for."
+- "Discipline is what is lacking in the body of Christ, and everybody is waking up daily, blaming human beings, blaming Satan, the devil who has no business with your destiny."
+- "The servanthood mentality has kept the church in defeat."
+- "That means I have holiness by nature."
+- "And the church has not started teaching the knowledge of glory."
+- "There is nothing I can do now, no amount of holiness and righteousness, that will make God love me more than He already loved me, even while I was a sinner."
+- "Washed, so we were not covered."

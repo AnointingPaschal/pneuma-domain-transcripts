@@ -1,0 +1,101 @@
+# Notable Points — Riding the Glory Through Knowledge II
+Speaker: Apostle Borngreat Clement · Uploaded 23 December 2024 · Preaching 42:52 – 02:44:20
+
+## Points
+- **Bold in His presence** — The communication of faith becomes effectual in how a believer worships, in the language of faith: bold in prayer, worship and talking about Jesus, not inferior or secretive (Philemon 1:6). No living man can carry glory; like a seed he must die to some things for others to have expression (John 12:24), and a loud voice stills the internal noise that chokes attention.
+- **Train and replicate** — Worship is not entertainment and believers are not mere listeners who call their leader to produce a sound for every problem. Paul kept back nothing and taught in secret and public (Acts 20:20); people must be trained in three or four years to stand and replicate, under discipline and discipleship.
+- **Imagination before establishment** — With a sad report, sit down and bring a picture opposite to what you are passing through into your imagination, voice it in tongues and praise, and spirit energy stamps it. Imagination comes before doing (Genesis 11:6); past experiences must not hold the mind and make a man misjudge people God has placed for him now.
+- **Knowledge activates functionality** — Resuming the series, he teaches that until you know the knowledge of a thing you cannot function in it. The broad way is the law of Moses and religion, the grace road is narrow (Matthew 7:13-14), assumption is not faith, and Christ Consciousness is knowing Him daily, not celebrating a birthday of One you do not know (Philippians 3:10; John 10:10).
+- **You are Jesus Christ on earth** — Jesus came from realms and was before heaven and earth (Genesis 1:1); do not cage God into bottled oil and mantles. Jesus is head and the church is body (Colossians 1:18), so speak to the case now instead of deferring it to Tuesday's service.
+- **Joining heaven's song** — His worship life bursts into angelic frequency mid-song rather than always starting from the beginning, fetching fire already burning. The four faces John saw are, in his mapping, the four Gospels: lion Matthew with its genealogy (Matthew 1:1), ox Mark the action gospel (Mark 1:1-4), man John of life, love and light (John 1:4; Matthew 5:16), eagle Luke deferred (Revelation 4:6-7).
+- **Your assigned angel** — Every man born has an assigned angel, a personal secretary and interpreter (Revelation 3:1; Matthew 18:10); unregenerate, that work appears as familiar spirit and diabolic inheritance. Angels hearken to the voice of His word and pick up what you voice (Psalm 103:20), so a silent Christian dies quietly.
+- **Worry deactivates the glory** — A mind of worry, offence and bitterness deactivates angelic operation and attracts demons; be anxious for nothing (Philippians 4:6). The earth has no glory problem; it is the knowledge of the glory that makes it function (Habakkuk 2:14), and grace and peace multiply through knowledge of Him (2 Peter 1:2).
+- **Sweep yesterday's ashes** — A new layer must be sustained by higher consecration. The priest's first assignment is removing yesterday's ashes, testimony and pride, before fresh wood and fresh fire every morning (Leviticus 6:10, 6:12-13), as his grandmother swept ashes before fresh firewood. Drop the mentality that will not lift holy hands before students.
+- **Receivers in the kingdom** — Jesus is the brightness of God's glory and the fullness of God dwells in Him bodily (Hebrews 1:3; Colossians 2:9); of His fullness we have all received (John 1:16). The new creation is programmed into receiving abundance of grace as bride from the groom (Romans 5:17; John 1:12), while a man gives to his wife who is created to receive (Genesis 3:16).
+- **Wages versus entering labours** — Wages mean involvement, as a salary is valued for the sweat in it (Romans 6:23), and civil-service language waits thirty days for an alert. Lift up your eyes: the fields are white already, one soweth and another reapeth, and Christ sent His own to reap where they bestowed no labour (John 4:35-38).
+- **Riches in glory, not a curse** — Solomon's daily provision exceeded a local government's yearly food budget though he was not born again (1 Kings 4:22-23). My God shall supply according to His riches in glory (Philippians 4:19), God does it exceedingly abundantly (Ephesians 3:20), and stinginess is unbelief that God can give back; touching humanity preserves a man.
+- **Discipline to read** — Search every deficient area and ride in knowledge there; he reads a chapter before attending to anybody and wakes at night to read. Glory is light risen (Isaiah 60:1), knowledge in the light activates functionality, and a book or an hour's sermon lets a man enter others' labour and escape forty years of ignorance.
+- **Christ in you, the glory** — The real riches are the atmosphere of glory, the riches of the glory of the mystery (Colossians 1:27). As he renders it, Christ in you, the glory: you cannot hope for what you already have. Be proud of the church and speak well of her; the church builds universities and gives light to the world.
+- **What led to Philippians 4:19** — Paul personalised "my God" from tasted reality; supply is according to riches in glory, not the man given to. The Philippians communicated with his affliction, gave when no other church did, sent again and again, and their gift became fruit to their account and an odour of a sweet smell (Philippians 4:14-18), converted by angels as incense rises (Revelation 8:3-4).
+- **Noah's savour and the reversed curse** — Noah's sacrifice was smelled by God as a sweet savour and blessing followed instantly (Genesis 8:19-21). The ground, not Adam, was cursed (Genesis 3:17) and that curse was reversed, so compound-sand deliverance is ignorance; honour fathers, mechanic and relationships with gifts, and keep one father.
+- **Dust or rock** — Man was made from dust (Genesis 2:7), the serpent's assigned food (Genesis 3:14; Micah 7:17), so dust-functioning people are lickable. Believers are rock, born of the Rock and unmovable; leadership discipline puts the sheep first until heaven approves a man for millions.
+- **A glorified personality** — Those He called He glorified (Romans 8:30); Christ in me is the hope of glory and the source of light is glory, not the sun. The Father of glory fathers glorious men (Ephesians 1:17); shift beyond anointing breaking yokes (Isaiah 10:27) to the glory atmosphere, called unto glory and virtue (2 Peter 1:3), arise and shine (Isaiah 60:1), and activate "such as I have" with gifts and seed (Acts 3:6).
+- **Access, light, preservation, speed** — Knowledge of the glory gives access to what we have in Christ, strengthened with dunamis in the inner man (Ephesians 3:16) while the outward man perishes (2 Corinthians 4:16), each in his dispensation (Colossians 1:25). Announce in the light what charm hides in darkness; glory preserves as it preserved the ark's contents (Hebrews 9:4; 1 Samuel 5:1-2), and glory sponsors speed, as Elijah outran Ahab's chariot (1 Kings 18:42-46).
+- **The mantle is on the ground** — Elijah disappeared at will (1 Kings 18:12), Philip imitated him (Acts 8:39), and the sons of the prophets saw only the whirlwind while Elisha saw the chariot of fire and cried, "My father, my father, the chariot of Israel" (2 Kings 2:9-14). No mantle is handed over or inherited; it falls on the ground and is picked up by serving, humility and sowing into the ground.
+
+## Scripture references
+- Philemon 1:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 12:24 — used in the teaching (see scriptures.md for wording and his explanation)
+- Acts 20:20 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 11:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 7:13-14 — used in the teaching (see scriptures.md for wording and his explanation)
+- Philippians 3:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 10:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 1:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 1:18 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 4:6-7 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 1:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Mark 1:1-4 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 1:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 5:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 3:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 18:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 103:20 — used in the teaching (see scriptures.md for wording and his explanation)
+- Philippians 4:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Habakkuk 2:14 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Peter 1:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Leviticus 6:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Leviticus 6:12-13 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 1:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 2:9 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 1:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 3:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 5:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 1:12 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 6:23 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 4:35-38 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Kings 4:22-23 — used in the teaching (see scriptures.md for wording and his explanation)
+- Philippians 4:19 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 3:20 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 60:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 1:27 — used in the teaching (see scriptures.md for wording and his explanation)
+- Philippians 4:14-18 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 8:3-4 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 8:19-21 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 3:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 2:7 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 3:14 — used in the teaching (see scriptures.md for wording and his explanation)
+- Micah 7:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 8:30 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 1:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 10:27 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 21:23 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Peter 1:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- Acts 3:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 3:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 4:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 1:25 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 9:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Samuel 5:1-2 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Kings 18:42-46 — used in the teaching (see scriptures.md for wording and his explanation)
+- Acts 8:39 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Kings 18:12 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Kings 2:9-14 — used in the teaching (see scriptures.md for wording and his explanation)
+
+## Key quotes
+- "No man who is alive can carry glory."
+- "Until you know the knowledge of a thing, you cannot function in that thing."
+- "It is knowledge that activates functionality."
+- "How can you celebrate who you do not know?"
+- "The earth has no problem of glory; it is the knowledge of that glory that makes it function."
+- "A silent Christian dies quietly."
+- "Ashes are pride; ashes can be testimony; ashes can be the glory of yesterday."
+- "We are receivers in the kingdom."
+- "Other men have laboured, and ye are entered into their labours."
+- "The real riches are in the atmosphere of glory."
+- "You cannot hope for what you have."
+- "When you give to God, you do not receive according to the man you gave to; you receive according to the riches in glory that are in Christ."
+- "Glory is a preservative."
+- "Glory sponsors speed."
+- "No mantle can be given to you; every mantle is on the ground."
+- "They do not hand it over; it is not an inheritance thing."

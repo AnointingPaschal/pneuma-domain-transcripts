@@ -1,0 +1,106 @@
+# Notable Points — Recovering Lost Territories
+Speaker: Apostle Borngreat Clement · Uploaded 16 December 2024 · Preaching 45:52 – 02:32:08
+
+## Points
+- **Recovering lost territories, spiritual and physical** — He opens on the word he received that day, "You will recover all" and "Recovered territories for your people," and teaches that a gift that has gone off does not return by assumption; recovery is a deliberate thing.
+- **Passion for evangelism keeps the gift alive** — People who win souls daily need the gift of healing and of prophecy on the street; men are tired of theory and of a God who postpones what He has already done on the cross. Something must be wrong with the carrier of that grace, and it is time to wake up.
+- **Tongues until words come out of your spirit** — Quoting Pastor Chris through Pastor Matthew's status, he teaches sustained speaking in tongues as the way territories are recovered, not tongues converted to show while chewing gum and looking everywhere.
+- **Career can take over the prayer life** — His protocol's psychology, and a doctor of philosophy who is born again, illustrate a scholastic realm that can create another system negating the word of God; the one you host in your mind determines how your life rolls in the natural realm (2 Corinthians 10:3-5).
+- **The attack is on the mind** — The devil cannot attack your spirit, where you are seated with Christ; the mind of your soul is where he can still have access, and he must be kicked out of the mind.
+- **Set your mind where Paul set his** — Paul knew he would stand before kings, was stoned and left for dead, and rose to preach in the next place, because his mind was set on God's word and not on the pain (Acts 9:15; Acts 27:24; Acts 14:19-20). God will not set the joy before you; you set your mind by revelation (Hebrews 12:2).
+- **Strongholds are mental patterns** — The weapons are mighty through God to the pulling down of strongholds, and strongholds are not first of all demons but perceptions built by stories, culture and fear, cast down by bringing every thought into captivity to the obedience of Christ (2 Corinthians 10:3-5).
+- **Fear conceives calamity** — The market illustration and Job's confession show fear built into a stronghold attracting the very thing feared (Job 3:25); the gospel-formed mind knows no enchantment stands against it, no weapon formed shall prosper, and it is made the righteousness of God in Christ (Numbers 23:23; Isaiah 54:17; 2 Corinthians 5:21).
+- **Protocol breaker is Scripture** — All things are possible to them that believe, as He is so are we in this world, in Him we live and move and have our being, and I can do all things through Christ who strengthens me, with dunamis might installed within (Mark 9:23; 1 John 4:17; Acts 17:28; Philippians 4:13; Ephesians 3:16). Minimising yourself and pushing everything onto God is not humility.
+- **Voice the word against the thought** — Jesus answered the Pharisees' thoughts aloud; negative thoughts are aborted by vocalising the word, as his "I live and I do not die" answered the death-thought before the April 28 accident (Matthew 9:4; Psalm 118:17).
+- **God speaks through thought** — "For I know the thoughts that I think towards you" proves God speaks from within the believer, not mainly by audible voice to brag with (Jeremiah 29:11). Christ in you, the hope of glory, is the confession fear displaces when knowledge goes down (Colossians 1:27).
+- **Keep light up, strongholds down** — Men ought always to pray, study to show yourself approved, keep charger verses in a notebook instead of crying over the song, and stay sharp through iron sharpening iron (Luke 18:1; 2 Timothy 2:15; Psalm 25:1-3; Proverbs 27:17).
+- **Defend the simplicity of redemption** — O foolish Galatians: the Spirit and miracles came by faith, not law, and many-step teachings confuse believers in trouble (Galatians 3:1-3). Gabriel would not argue reasoning with Mary; the Holy Ghost overshadows (Luke 1:34-35).
+- **Mercy economy** — The Lord is not afraid of your mistake but of your not returning; come boldly to the throne of grace, obtain mercy, and retake lost territory instead of staying in depression (Hebrews 4:16).
+- **Teach people who they are** — Deliverance that gathers the same people from August to December is a cycle of cashing out; when the water of God's word enters and people are taught who they are in Christ, they mature beyond needing it. Ministers who look into people's pockets, sell oil and demonstrate power for a crowd are finished as ministers.
+- **The cure is simple** — A lustful thought is arrested at once and replaced, every thought made prisoner to the obedience of Christ, rather than harboured until guilt and condemnation follow (2 Corinthians 10:5).
+- **Hidden in Christ in God** — A life hid in Christ, and Christ in God, cannot be touched by arrows unless they first penetrate God, then Christ; this is the victory that overcometh the world, even our faith (Colossians 3:3; 1 John 5:4).
+- **Recovery is a system of bouncing back** — One covenanted man rescued many, and other territories recover along with him (Genesis 14:14-16); God reconciled the world to Himself in Christ, so what He gives a believer is not for them alone but to live for people (2 Corinthians 5:19).
+- **Wisdom is higher** — The foolish virgins' problem was leaving to compete for oil instead of staying and confessing; Christ has been made our wisdom for home, children, ministry and nation, sought in simplicity rather than complaint (Matthew 25:1-13; 1 Corinthians 1:30).
+- **Point one: self-realisation** — Until you realise you are on the wrong track you cannot trace the right track; the prodigal came to himself, returned, and was embraced without the past being rehearsed (Luke 15:11-17). A man who will go far is both a father and a son at the same time.
+- **Point two: retrace your steps** — Recovery requires going back over where the territory was lost and returning by the same road of realisation, rather than rushing forward in pride.
+- **Point three: avoid past mistake, focus on the new** — Do not rush from heartbreak into a new relationship, church or marriage and repeat the cycle; the Samaritan woman found stability when Jesus came and brought her whole city (John 4:16-18, 28-30). Remember not the former things; behold, He will do a new thing, and the mind is engaged with beholding it (Isaiah 43:16-19).
+- **Avoid the voice of condemnation** — There is therefore now no condemnation to them which are in Christ Jesus; Satan cashes out through condemnation over past mistakes, so answer that voice and keep joy (Romans 8:1). Jesus came with a different mission from the thief and did not come to condemn the world (John 10:10; John 3:16-17).
+- **Nothing separates from His love** — He that spared not His own Son will not condemn you over a mistake, and nothing can separate us from the love of God (Romans 8:32, 35-39).
+- **Point four: see and accept the love of God for you** — He that loveth not knoweth not God, for God is love; knowledge in God's realm is attached to love, and the width, length, breadth and height of that love are known in Christ (1 John 4:8; Ephesians 3:18-19).
+- **Love and Christ name the same realm** — Grace and truth came by Jesus Christ, if any man be in Christ he is a new creature, and Christ in you is the hope of glory, read by substitution as love in you (John 1:17; 2 Corinthians 5:17; Colossians 1:27).
+- **Manifested love, Jesus in the flesh** — God sent His Son into the world, not the church, that we might live through Him; God was manifest in the flesh, and every spirit not confessing Jesus come in the flesh is not of God (1 John 4:9; 1 Timothy 3:16; 1 John 4:2-3). True teaching points to Jesus, author and finisher (Hebrews 12:2).
+- **The direction of love has changed** — Herein is love, not that we loved God, but that He loved us; while we were yet sinners Christ died for us, and the love of God is shed abroad in our hearts by the Holy Ghost (1 John 4:10; Romans 5:8, 5:5). In Him, in love, we live and move and have our being (Acts 17:28).
+- **Love one another: the take-home verse** — Beloved, if God so loved us, we ought also to love one another; do not give the love back to God, for He counts love given to men as given to Him, as in whatsoever you do to the least of my brethren (1 John 4:11; Matthew 25:40). Saul was persecuting Jesus Himself in His disciples (Acts 9:4-5), and the blood of Jesus cleanseth us from all sin, so the cure preached is grace (1 John 1:7).
+
+## Scripture references
+- 2 Corinthians 10:3-5 — weapons not carnal, mighty through God, casting down imaginations, every thought captive (named and quoted; anchor text, TPT reading of verses 4-5 also used)
+- Acts 9:15 — bear my name before kings (in substance)
+- Acts 27:24 — thou must stand before Caesar (in substance)
+- Acts 14:19-20 — Paul stoned, rose and preached (in substance)
+- Hebrews 12:2 — joy set before Him; author and finisher (quoted in part)
+- Job 3:25 — the thing I feared is come upon me (quoted)
+- Numbers 23:23 — no enchantment against Jacob (in substance)
+- Isaiah 54:17 — no weapon formed shall prosper (in substance)
+- 2 Corinthians 5:21 — made the righteousness of God in Christ (in substance)
+- Mark 9:23 — all things possible to them that believe (quoted)
+- 1 John 4:17 — as He is, so are we in this world (quoted)
+- Acts 17:28 — in Him we live and move and have our being (quoted)
+- Philippians 4:13 — I can do all things through Christ (quoted)
+- Ephesians 3:16 — strengthened with might, dunamis within (named; verse 20 in substance)
+- Matthew 9:4 — Jesus knowing their thoughts (in substance; Luke 5:22 the same account)
+- Psalm 118:17 — I shall not die, but live (in substance)
+- Jeremiah 29:11 — thoughts that I think towards you (named and quoted in part)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted)
+- Luke 18:1 — men ought always to pray (in substance)
+- 2 Timothy 2:15 — study to show yourself approved (quoted)
+- Psalm 25:1-3 — unto Thee, O Lord, do I lift up my soul (quoted/sung)
+- Galatians 3:1-3 — O foolish Galatians, who hath bewitched you (in substance)
+- Luke 1:34-35 — how shall this be; the Holy Ghost shall overshadow thee (in substance)
+- Proverbs 27:17 — iron sharpeneth iron (quoted)
+- Hebrews 4:16 — come boldly to the throne of grace (quoted)
+- Colossians 3:3 — your life is hid with Christ in God (in substance)
+- 1 John 5:4 — this is the victory, even our faith (quoted)
+- Genesis 14:14-16 — Abram rescued Lot and the goods (chapter named, in substance)
+- 2 Corinthians 5:19 — God reconciling the world to Himself (in substance)
+- Matthew 25:1-13 — wise and foolish virgins and oil (in substance)
+- 1 Corinthians 1:30 — Christ made unto us wisdom (in substance)
+- Luke 15:11-17 — two sons; when he came to himself (named and quoted)
+- John 4:16-18, 28-30 — five husbands; the city came to Jesus (in substance)
+- Isaiah 43:16-19 — remember not the former things; a new thing (named and quoted)
+- Romans 8:1 — no condemnation in Christ Jesus (named and quoted)
+- John 10:10 — the thief, and Jesus' different mission (in substance, reference not named)
+- John 3:16 — God so loved the world (named and quoted)
+- John 3:17 — sent not to condemn the world (quoted as verse 17)
+- Romans 8:32 — spared not His own Son (in substance)
+- Romans 8:35-39 — nothing separates from the love of God (in substance)
+- 1 John 4:8 — he that loveth not knoweth not God, for God is love (quoted)
+- Ephesians 3:18-19 — breadth, length, depth, height; know the love of Christ (in substance)
+- John 1:17 — grace and truth came by Jesus Christ (quoted; heard as John 17)
+- 2 Corinthians 5:17 — if any man be in Christ, new creature (in substance)
+- 1 John 4:9 — manifested love; live through Him (quoted)
+- 1 Timothy 3:16 — God was manifest in the flesh (in substance)
+- 1 John 4:2-3 — confess Jesus Christ come in the flesh (in substance)
+- 1 John 4:10 — not that we loved God, but He loved us (quoted)
+- Romans 5:8 — while we were yet sinners, Christ died for us (named, in substance)
+- Romans 5:5 — love of God shed abroad in our hearts (named and quoted)
+- 1 John 4:11 — if God so loved us, love one another (quoted; take-home verse)
+- Matthew 25:40 — to the least of my brethren (quoted through school song)
+- Acts 9:4-5 — Saul, Saul, why persecutest thou me (named and quoted)
+- 1 John 1:7 — blood of Jesus cleanseth from all sin (in substance)
+
+## Key quotes
+- "Men are tired of theory."
+- "I am tired of that God that postpones what He has already done in Himself on the cross."
+- "The devil cannot attack your spirit; he cannot come in there, because you are seated there with Christ."
+- "Strongholds are not demons."
+- "We abort things by vocalising it, and then we establish good imagination by also vocalising it."
+- "God does not glory in talking audibly, neither does the devil glory in talking audibly."
+- "If you are going to look into people's pockets, you are finished as a minister."
+- "Recovery is a system of bouncing back from a wounded or damaged area of life."
+- "Until you realise you are on the wrong track, you cannot recover."
+- "The Lord is not afraid of your mistake, but He is always afraid when you make it and you do not return back."
+- "If you cannot consider the old, the new is open."
+- "Avoiding the voice of condemnation: well, this is where Satan cashes out."
+- "Any message you hear that you cannot sleep in genuine joy, reconciling to your Father and moving on, is not from God."
+- "In the realm of God, knowledge is attached to love."
+- "Do not give the love back to God."

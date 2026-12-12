@@ -1,0 +1,93 @@
+# Notable Points — The Glorious Thanksgiving
+Speaker: Apostle Borngreat Clement · Uploaded 15 December 2024 · Preaching 43:42 – 02:12:11
+
+## Points
+- **Revelation behind thanksgiving** — The revelation behind a thing is why people partake of things beyond human imagination; anything that is a source of victory for believers, the devil hijacks and turns into religion, as with the tithe, God's multiplication system, where love gives beyond ten percent.
+- **Thanksgiving, not thank-receiving** — The Bible calls it thanksgiving: you give it back to Him, honouring fathers, elders and even juniors according to the honour God conferred.
+- **Rejoice in the Lord** — Psalm 33:1 is the main text: rejoice *in*, inside, the Lord, not outside Him; David was seeing the new-creation man, and praise is comely for the uncompromisingly righteous (Psalm 33:1).
+- **Compromised praise** — Many believers have compromised their thanksgiving by bitterness, worry and complaining over what they feel God has not done yet; every thanksgiving can be constructed, and whatever you will thank God for tomorrow, you can create today.
+- **Thanksgiving before manifestation** — Kenneth Copeland, Brother Hagin and the woman with the issue of blood all show thanksgiving as a faith principle exercised before the result appears; anxiety is the enemy of thanksgiving, and every prayer must be escorted with thanksgiving (Philippians 4:6; Philippians 4:4).
+- **All spiritual blessings** — Believers are blessed with all spiritual blessings in heavenly places, and thanksgiving clears them from the spiritual realm into the natural like goods through customs (Ephesians 1:3); God is a Spirit, worshipped in spirit and truth, and those born of the Spirit relate with Him as spirit (John 4:24; John 3:6).
+- **Faith has a language** — The communication of faith becomes effectual in faith language, not the enemy's language (Philemon 1:6); a man is ensnared by the words of his mouth, and out of the abundance of the heart the mouth speaks (Proverbs 6:2; Matthew 12:34). A man cannot sound below who he is in the spirit.
+- **Knowledge and ingratitude** — The lawyers took away the key of knowledge (Luke 11:52); thanksgiving is a multiplier and a seed that unlocks heaven, while expecting from men and ingratitude shut a man down.
+- **Jonah and thanksgiving in distress** — Jonah's prayer inside the fish brought revelation; the whale was assigned before his birth, and his full message is deferred to later in the teaching (Jonah 2).
+- **Calling things that be not** — God calleth those things which be not as though they were, so genuine thanksgiving is carried out in faith before manifestation, as Abraham and Sarah were renamed with nothing to show (Romans 4:17).
+- **Worship is sacrifice** — God called Isaac Abraham's only son, disclaiming the journey of the flesh (Genesis 22:2), and the first mention of worship involved sacrifice: "I and the lad will go yonder and worship" (Genesis 22:5). Praise is not music; worship is a sacrifice, giving God your best.
+- **It is well** — The Shunammite woman, an old-covenant woman taught no faith, invented "It is well" without complaint and pulled her dead child back to life (2 Kings 4:26); by faith women received their dead raised to life again (Hebrews 11:35).
+- **Fruit of lips** — Thanksgiving entails rejoicing and the fruit of our lips; saying "Thank You, Jesus" is the New Testament equivalent of Solomon's thousand rams and cows, because God wants recognition, not money (Hebrews 13:15).
+- **He hath said, we boldly say** — Our saying must match His saying, not the enemy's: He hath said, that we may boldly say (Hebrews 13:5-6). Thanksgiving precedes manifestation; talk it until you see it.
+- **Careful who you pray for** — God's word sown does not return void (Isaiah 55:10-11), so be careful who you pray for, lest you anoint an enemy to fight you more; people hail you while eating from you, so make sure you remain rich.
+- **Rejoicing, then substance** — Thanksgiving is rejoicing and the fruit of lips, then honouring the Lord with your substance (Hebrews 13:15; Proverbs 3:9); a life of thanksgiving eliminates selfishness and multiplies gratitude.
+- **Dying to live** — Except a corn of wheat fall into the ground and die, it abideth alone; ministry is dying to live, and you cannot be alive and carry glory (John 12:24).
+- **Anointing in material things** — Aprons and handkerchiefs from Paul's body carried healing (Acts 19:12); what touches the prophet or believer can carry anointing to another.
+- **Why people cannot thank God** — They that observe lying vanities forsake their own mercy (Jonah 2:8); mercy in the old covenant is grace today, and observing symptoms, reports, dreams and storms makes the voice of thanksgiving cease.
+- **Mercy and grace economy** — Peter before and after the envelope, Ananias and Sapphira, silver and gold have I none, the chosen generation and royal priesthood, and Peter later heeding Paul's hard sayings all show the shift from law to grace (Acts 5:1-11; Acts 3:6; 1 Peter 2:9; 2 Peter 3:15-16). Only Paul explains why Jesus died and the believer's present seat with Christ (Ephesians 2:6; Colossians 1:27), and it is the goodness of God that leads men to repentance (Romans 2:4).
+- **Teaching before impressing** — Prophets and teachers at Antioch, Paul's two years in the school of Tyrannus, and continuing the class after Eutychus fell show teaching has priority over impressing people (Acts 13:1; Acts 19:9; Acts 20:7-12).
+- **Fulfil, not succeed** — Ananias, sent to open Paul's eyes in the street called Straight, finished his assignment without becoming Paul's spiritual father (Acts 9:17); we are not called to succeed in ministry, we are called to fulfil ministry.
+- **Throne of grace** — Come boldly unto the throne of grace, to obtain mercy and find grace to help in time of need (Hebrews 4:16); mercy is an economy, treasure God saved for His children, withdrawn daily for career, home and business, not for sinners only.
+- **Blood as repellent and security** — The punishment Jesus took, the blood on the lintel repelling death, eternal redemption obtained once for all, Jesus the same yesterday, today and forever, and the Lamb slain from the foundation of the world secure the believer's future (Isaiah 53:4-5; Exodus 12:13; Hebrews 9:12; Hebrews 13:8; Revelation 13:8). He cited the Passover blood as Exodus chapter 7; the content is Exodus 12.
+- **Voice of thanksgiving** — Jonah instead sacrificed with the voice of thanksgiving and paid his vow, for salvation is of the LORD (Jonah 2:9); Peter walked on water until he observed the storm and sank, and was restored by mercy (Matthew 14:28-31); no other foundation can be laid than Christ, the solid Rock (1 Corinthians 3:11).
+- **Jonah, a picture of Jesus** — The LORD spake unto the fish and it vomited Jonah upon dry land (Jonah 2:10); Jonah returned to Nineveh, and his three days in the fish typify Jesus received by the earth and vomited out, both preaching repentance. All that Satan took was vomited out in redemption.
+
+## Scripture references
+- Psalm 33:1 — "Rejoice in the LORD, O ye righteous: for praise is comely for the upright" (quoted, KJV and Amplified)
+- Mark 5:34 — the woman with the issue of blood, her faith made her whole (in substance, story retold)
+- Philippians 4:6 — be careful for nothing, with thanksgiving let requests be made known (quoted in substance)
+- Philippians 4:4 — rejoice in the Lord alway (quoted in substance)
+- Ephesians 1:3 — blessed with all spiritual blessings in heavenly places (quoted; captions heard "Ephesians 3:13")
+- John 4:24 — God is a Spirit, worship in spirit and truth (quoted)
+- John 3:6 — that which is born of the Spirit is spirit (quoted)
+- Philemon 1:6 — the communication of thy faith (quoted)
+- Proverbs 6:2 — ensnared with the words of thy mouth (in substance)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (quoted)
+- Luke 11:52 — ye have taken away the key of knowledge (quoted in substance)
+- Jonah 2 — Jonah's prayer inside the fish (story retold, verses below)
+- Romans 4:17 — calleth those things which be not as though they were (quoted)
+- Genesis 22:2 — thine only son Isaac (quoted in substance)
+- Genesis 22:5 — I and the lad will go yonder and worship (quoted)
+- 2 Kings 4:26 — "It is well" (quoted; story of the Shunammite woman)
+- Hebrews 11:35 — women received their dead raised to life again (quoted in substance)
+- Hebrews 13:15 — the fruit of our lips giving thanks (quoted)
+- Hebrews 13:5-6 — He hath said, so that we may boldly say (quoted, named)
+- Isaiah 55:10-11 — as the rain cometh down, my word shall not return void (in substance)
+- Proverbs 3:9 — honour the LORD with thy substance (in substance)
+- John 12:24 — except a corn of wheat fall into the ground and die (quoted in substance)
+- Acts 19:12 — handkerchiefs or aprons from Paul's body (in substance)
+- Jonah 2:8 — they that observe lying vanities forsake their own mercy (quoted, Amplified and KJV)
+- Acts 5:1-11 — Ananias and Sapphira (story retold)
+- Acts 3:6 — silver and gold have I none (quoted)
+- 1 Peter 2:9 — a chosen generation, a royal priesthood (quoted in substance)
+- 2 Peter 3:15-16 — some things in Paul's epistles hard to be understood (in substance)
+- Ephesians 2:6 — seated together in heavenly places in Christ Jesus (in substance)
+- Colossians 1:27 — Christ in you, the hope of glory (in substance)
+- Romans 2:4 — the goodness of God leadeth thee to repentance (in substance)
+- Acts 13:1 — prophets and teachers at Antioch (in substance)
+- Acts 19:9 — disputing daily in the school of Tyrannus (in substance)
+- Acts 20:7-12 — Eutychus fell and was taken up dead, Paul continued (story retold)
+- Acts 9:17 — Ananias sent that Paul might receive sight (story retold)
+- Hebrews 4:16 — come boldly unto the throne of grace, obtain mercy (quoted)
+- Isaiah 53:4-5 — Himself took our infirmities, by His stripes we are healed (quoted in substance)
+- Exodus 12:13 — the blood on the houses, I will pass over you (in substance; cited as Exodus chapter 7)
+- Hebrews 9:12 — having obtained eternal redemption (quoted in substance)
+- Hebrews 13:8 — Jesus Christ the same yesterday, today and forever (quoted)
+- Revelation 13:8 — the Lamb slain from the foundation of the world (quoted in substance)
+- Jonah 2:9 — I will sacrifice with the voice of thanksgiving (quoted)
+- Matthew 14:28-31 — Peter walks on water, observes the wind, sinks (story retold)
+- 1 Corinthians 3:11 — other foundation can no man lay than Jesus Christ (in substance)
+- Jonah 2:10 — the LORD spake unto the fish, it vomited Jonah on dry land (quoted)
+
+## Key quotes
+- "Anything that is a source of victory for believers, the devil comes to hijack it and turn it into religion."
+- "Every thanksgiving can be constructed. Whatever you are going to thank God for tomorrow, you can create it today."
+- "Anxiety is the enemy of thanksgiving."
+- "You can never get from God what you have not thanked Him for before it arrived."
+- "Faith has a language."
+- "A man cannot sound below who he is in the spirit."
+- "Genuine thanksgiving is done and carried out in faith before the manifestation."
+- "Praise is not music; worship is not music. Praise is a sacrifice; worship is a sacrifice."
+- "Thanksgiving is God's multiplication system."
+- "A life of thanksgiving eliminates selfishness; it multiplies gratitude."
+- "We are not called to succeed in ministry; we are called to fulfil ministry."
+- "Mercy is an economy where God saved treasure for His children."
+- "Stop observing lying vanities."
+- "Be careful who you pray for; if you are not careful, you are anointing your enemy to have energy to fight you more."
