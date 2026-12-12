@@ -1,0 +1,87 @@
+# Notable Points — Dealing with the Altar of Witchcraft (Part 2)
+Speaker: Apostle Borngreat Clement · Uploaded 25 November 2024 · Preaching 29:34 – 02:24:53
+
+## Points
+- **Addicted to prayer and the word** — He opens by charging believers to go back and listen to messages online again and again: the way people are addicted to cocaine and smoking and carry them from prayer house to prayer house, his addiction is prayer and the word, and no day breaks without a message playing in his home. Those who have come to the point of not reading the Bible have come under a witchcraft spell.
+- **Witchcraft is daily activity, not animals** — Witchcraft is not first birds, owls and cats, which are pets in Europe and America; in Africa the imagery of cat, rats, cockroach, mosquitoes and bird is tagged witchcraft, meanwhile the activity of witchcraft is daily. Kings deal with witches, and your duty is to say amen and take the message.
+- **Simon bewitched Samaria** — One man bewitched a whole city and was hailed as a man of God, even God himself (Acts 8:9-11); in the same way wizards bewitch a nation under the name of prophetic ministry, and churches bewitch people.
+- **Witchcraft is envy at progress** — Witchcraft is you waking up one day after you have arrived and resenting another's testimony: pastors tagging rising young ministers, competitive billboards, house-building rivalry, and chieftaincy-title domination where nobody wants to be number three. It is ingratitude, double-mouthedness and circular movement without progress.
+- **Dominion, authority and character** — Dominion is not controlling people; character kills anointing, and his own protocol and administration show it — he has never ordered his protocol about, because if you know what is good, do it. Every church has witches, and so much discipline will come into the house.
+- **Witchcraft begins as a work of the flesh** — Galatians 5 lists witchcraft among the works of the flesh: it is not first a spiritual affair but first of all the work of the flesh, and people who do not deal with the fleshly character open the door to the demonic system, which possesses it and channels the grace they carry. Idolatry in the same list is anything prioritised above God — phone, money, shop or car.
+- **Jesus is a born King, not a crowned King** — Saul was a crowned king with a limited anointing, but Jesus was not crowned: He is the original King of Kings. "Where is he that is born King of the Jews?" (Matthew 2:2) — born King, not coronated by any man, and believers likewise are born victors, not struggling to become.
+- **Kingly and headship anointing** — There is a kingly and priestly anointing and a headship anointing in the family; God is a God of order who respects kings and authority (1 Corinthians 14:33), and by utterance kings make decrees (Ecclesiastes 8:4). Do not count what you do for God.
+- **Elements in every miracle** — Anywhere there is a miracle in Scripture, one element or two must be involved: Jesus walked on water, Elijah pulled down rain, and the little boy's lunch involved elements. Witches divert elements — moon, menses, air, water, light, sound — so prayer always (Luke 18:1) is constant dominion over the elements, and the prayer that works is prayer in normal time, when there is no problem.
+- **Sit under a ground** — Kingdom growth does not come by hitting any man and running: sit down under a ground and soak the anointing, even a year or two, before you move. Church-hopping and church hook-up are witchcraft, and repetitive, constant listening to messages is fellowshipping with the atmosphere of a man's anointing.
+- **Saul, Samuel and the witch of Endor** — Saul as crowned king single-handedly chased witches from Israel under Moses' command, "Suffer not a witch to live" (Exodus 22:18). Eating with Samuel, he entered his morning and was crowned; eating with the witch of Endor, he entered his night and his life ended. Do not return to what you destroyed.
+- **The prophetic name Borngreat** — His name is not just a name but a prophetic name: his father never gave it, Jesus gave it, and children are now being named Borngreat. Some of us are born great; we are not born small.
+- **Solution one: seek and remain in the light** — You are the salt of the earth and the light of the world (Matthew 5:13-16): light puts darkness where it belongs and salt preserves territory, as Jacob's presence preserved Laban's house (Genesis 30). Witches are experts in fasting and prayer but hate light, because light exposes them.
+- **Darkness cannot seize the light** — "In him was life; and the life was the light of men. And the light shineth in darkness; and the darkness comprehended it not" (John 1:4-5). Comprehend is katalambano, to seize: darkness cannot diminish, extinguish, absorb or seize your job, promotion, contract, destiny or ministry. A witchcraft spell works beyond medical science, which is why doctors find nothing yet the person cannot sleep.
+- **Do not re-pray what God has done** — Thank God healing is already done and no weapon formed against you can prosper (Isaiah 54:17), rather than re-binding what God has finished; the devil wants you to redo what God has done. In all these things we are more than conquerors (Romans 8:37); do not pray that trouble will not come.
+- **Solution two: maintain the simplicity of the gospel** — "O foolish Galatians, who hath bewitched you?" (Galatians 3:1-3). Bewitchment needs foolishness and darkness: leaving the prayer altar over offence, coming late to prayer and disobedience open the door, while in wisdom you cannot fall victim. Having begun in the Spirit, do not seek to be made perfect by the flesh; what the law could not do was weak through the flesh (Romans 8:3).
+- **The hedge and the serpent** — "He that breaketh an hedge, a serpent shall bite him" (Ecclesiastes 10:8): a spell first gets a man to soil his hands through flesh and mind, then witchcraft can strike. God sent His word and healed them (Psalm 107:20), while witch-doctors send words and invoke people in a mirror.
+- **The mistress of witchcraft sells nations** — The wellfavoured harlot, the mistress of witchcraft, selleth nations and families through her witchcraft (Nahum 3:4), mastering seduction and manipulation as Delilah did with Samson. A whole nation and church can be bewitched, as Simon bewitched Samaria, and apostolic authority discerns what pastoral and prophetic anointing alone could not break.
+- **Spirit, soul and flesh** — Your spirit is serviced from God's Word and your soul from knowledge; transfer the knowledge in your spirit to your soul so the flesh comes under alignment. Pump the tyre of your mind with the vulcaniser of God's Word: "Study to shew thyself approved unto God" (2 Timothy 2:15). Works of the flesh build Satan an airport, a landing ground.
+- **Faith cometh by hearing** — Faith does not come by reading alone: read the Bible aloud so there is hearing and vibration, because sound escorts the Holy Ghost to earth, as at Pentecost (Acts 2:1-2). The bubbling in the spirit gives a second hearing that drives the word into your spirit (Psalm 110:1).
+- **Speak the Word, do not complain** — Always be talking it out: "I am the light of the world." A word kept in the mind is potential energy; spoken, it becomes kinetic and scatters mountains. Talking about the problem is complaint, and complaint gives room for witchcraft; while we look not at the things which are seen (2 Corinthians 4:18), speaking what God said is speaking light.
+- **Simplicity against subtlety** — The serpent beguiled Eve through subtlety, not force, corrupting minds from the simplicity that is in Christ (2 Corinthians 11:3); Satan, the god of this world, has blindfolded the mind (2 Corinthians 4:4). Guard the mind, renew the soulish atmosphere with the Word daily, scan yourself by the Word — by His stripes I was healed, I am the head and not the tail, born of incorruptible seed — and do not make the gospel fifteen steps when Jesus himself took our infirmities.
+- **Offence-free and walking in love** — Point three is an offence-free, bitterness-free life, since hatred and malice are works of the flesh; point four is constantly walking in love, for perfect love casts out fear and love covers a multitude of sins. Forgive because of Jesus, not because of the person: God is love, so I am love, and if any man be in love he is a new creation.
+- **Avoid another gospel and retain God** — Point five is avoiding another gospel (Galatians 1:6-7): train the eye to see the goodness of God in the land of the living and refuse to see demons. Point six is retaining God in your consciousness, the opposite of those who did not like to retain God in their knowledge (Romans 1:28); those who retain Him are not easily distracted, and as a man thinks in his heart, so is he (Proverbs 23:7).
+
+## Scripture references
+- Galatians 5:19-21 — now the works of the flesh are manifest; idolatry, witchcraft, hatred (named, quoted in part and list paraphrased)
+- Acts 8:9-11 — Simon used sorcery and bewitched the people of Samaria (quoted in substance)
+- Revelation 19:16 — KING OF KINGS, AND LORD OF LORDS (quoted in substance)
+- 1 Corinthians 14:33 — God is not the author of confusion (quoted in substance)
+- Ecclesiastes 8:4 — where the word of a king is, there is power (quoted in substance)
+- John 18:37 — to this end was I born (quoted in substance)
+- Matthew 2:2 — where is he that is born King of the Jews? (named, quoted)
+- 1 Samuel 28:3 — Saul put away those with familiar spirits and wizards (quoted in substance)
+- Matthew 14:25-33 — Jesus walking on the water (quoted in substance)
+- James 5:17-18 — Elijah prayed and the heaven gave rain (quoted in substance)
+- John 6:9 — the lad's five barley loaves and two small fishes (quoted in substance)
+- Luke 18:1 — men ought always to pray (quoted in substance)
+- Exodus 22:18 — thou shalt not suffer a witch to live (quoted)
+- Galatians 5:22-23 — the fruit of the Spirit is love, joy, peace (quoted in substance)
+- Matthew 6:34 — take no thought for the morrow (quoted in substance)
+- Matthew 5:13-16 — ye are the salt of the earth, the light of the world (named, quoted in substance)
+- Genesis 30:27-30 — Jacob and Laban: because of me you have plenty (named, quoted in substance)
+- John 1:4-5 — in him was life, and the life was the light of men; the light shineth in darkness (named, quoted)
+- Matthew 4:16 — the people which sat in darkness saw great light (quoted in substance)
+- John 8:12 — I am the light of the world (quoted in substance)
+- Isaiah 54:15 — they shall gather together, but not by me (quoted in substance)
+- Romans 8:37 — in all these things we are more than conquerors (quoted in substance)
+- Isaiah 54:17 — no weapon that is formed against thee shall prosper (quoted in substance)
+- Galatians 3:1-3 — O foolish Galatians, who hath bewitched you? (named, quoted)
+- Psalm 107:20 — he sent his word, and healed them (named, quoted)
+- Ecclesiastes 10:8 — whoso breaketh an hedge, a serpent shall bite him (quoted)
+- Nahum 3:4 — the mistress of witchcraft, that selleth nations (quoted; he guessed the book as Micah)
+- Judges 16:4-5 — Delilah, hired to entice Samson (quoted in substance)
+- Zechariah 9:9 — thy King cometh, riding upon an ass (quoted in substance; he said Nehemiah)
+- Romans 8:3 — what the law could not do, in that it was weak through the flesh (named, quoted)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (quoted)
+- Romans 10:17 — faith cometh by hearing (named, quoted in substance)
+- Acts 2:1-2 — a sound from heaven as of a rushing mighty wind (quoted in substance)
+- Psalm 110:1 — the LORD said unto my Lord (quoted in substance)
+- 2 Corinthians 4:18 — while we look not at the things which are seen (quoted in part)
+- 2 Corinthians 11:3 — corrupted from the simplicity that is in Christ (named, quoted)
+- 2 Corinthians 4:4 — the god of this world hath blinded the minds (named, quoted in substance)
+- Isaiah 53:5 — with his stripes we are healed (quoted in substance)
+- Deuteronomy 28:13 — thou shalt be the head, and not the tail (quoted in substance)
+- 1 Peter 1:23 — born again of incorruptible seed (quoted in substance)
+- Matthew 8:17 — himself took our infirmities (quoted in substance)
+- Galatians 1:6-7 — removed to another gospel, which is not another (quoted in substance)
+- 1 John 4:18 — perfect love casteth out fear (quoted in substance)
+- 1 Peter 4:8 — charity shall cover the multitude of sins (quoted in substance)
+- 1 John 4:8 — God is love (named, quoted)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted, deliberately paraphrased)
+- Psalm 27:13 — to see the goodness of the LORD in the land of the living (quoted in substance)
+- Romans 1:28 — they did not like to retain God in their knowledge (quoted in substance)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted in part)
+
+## Key quotes
+- "So witchcraft is not first a spiritual affair; witchcraft is first of all the work of the flesh."
+- "Jesus was not crowned on earth; He was a born King."
+- "Kingdom growth does not come by hitting any man and running."
+- "Darkness cannot seize your job."
+- "When you talk about the problem, you have given room for witchcraft, which is complaint."
+- "Somebody looks for your trouble, and because of the person, you know you cannot forgive, but because of Jesus, you forgive."

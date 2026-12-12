@@ -1,0 +1,135 @@
+# Notable Points — Functioning in Your Authority as a Believer
+Speaker: Apostle Borngreat Clement · Uploaded 21 November 2024 · Preaching 23:47 – 02:39:33
+
+## Points
+- **The highest thing to know** — The teaching opens at 23:47: the highest thing you should know in the Kingdom is that you are anointed.
+- **Hearing God begins from giving** — Your giving life is the platform where you and God become acquainted with His voice. Satan can never tell you to give towards the Kingdom or for the benefit of humanity, because it is not in his nature to give; if he gives, he takes back one hundred percent. God's blessing makes rich and adds no sorrow (Proverbs 10:22).
+- **Stand in the gospel** — Recapping "Staying in Victory" from 1 Corinthians 15:1-4: the gospel is a standing position, "the" gospel not "a" gospel, wherein ye stand and by which ye are saved. Do not stand in the law of Moses or on the God of Deborah, Elijah, Gideon or any man; in Christ we are no longer estranged from God in sin.
+- **Glory is not grammar** — Paul did not come with enticing words of man's wisdom but in demonstration of the Spirit and of power (1 Corinthians 2:4); he planted, Apollos watered (1 Corinthians 3:6). The glory is not grammar-, age- or education-sensitive, and pride — the firstborn's, the young minister's Prado, refusing to respect fathers — is what stops it.
+- **Functioning, not just possessing** — The new series, named at 37:29, is not the authority of the believer but functioning in the authority already possessed, with up to twenty series planned. Authority you have and do not use is equivalent to not having it; kept in your custody it is the same measure and capacity as it was with God, for whatever is of God is forever.
+- **Behold: see your authority** — Luke 10:19 begins "Behold" — see. "Power" and "enemy" are singular: one common enemy, the devil, behind witchcraft, charms and hatred, so do not chase his methods or fight the human vessels; pray in the Spirit (Ephesians 6:18), for we wrestle not against flesh and blood (Ephesians 6:12).
+- **All authority imparted** — Reading the Passion Translation of Luke 10:19: Jesus imparted all His authority to trample over Satan's kingdom, leaving nothing for eleven-step formulas. Harm comes when you walk outside the authority; Satan's authority is unauthorized and illegal, needing man's consent to operate.
+- **Power against unclean spirits** — Matthew 10:1: power was given at the calling, no three steps or midnight formulas. If Christ is in me, power is in me, and it is against unclean spirits, not for partnership with the devil — which is why two kingdoms at war can stir hatred in a family. Jesus asked Legion's name only for a glimpse (Mark 5:9); do not build doctrine on a lying spirit claiming to be forty-nine.
+- **Work while it is day** — John 9:4: life is a day season between two night seasons, infancy and old age. Do not joke with your day season; settle things in prayer, invest prayer for the next generation, and plan your destiny in your afternoon season, for weeping may endure for a night (Psalm 30:5).
+- **Pattern of twelve and seventy** — Luke 10:1: Jesus followed pattern — twelve disciples, then seventy appointed, as Moses picked seventy elders from twelve tribes (Numbers 11:16-17) and met seventy palm trees and twelve wells at Elim (Exodus 15:27). Build according to the pattern of the elders with kindred oil; no modernization. Go where He in you will speak, for He must do the talking.
+- **Harvest, lambs and no scrip** — The harvest is great, the labourers few, and the Lord of the harvest is the Holy Ghost (Luke 10:2). Sent as lambs among wolves, carry neither purse nor scrip and salute no man by the way (Luke 10:3-4): do not share God's vision with discouragers, and carry no scrip means listen to preachers to be charged but do not copy them word for word — know your unique vision. Jesus' yoke is easy (Matthew 11:30), not Elijah's hard road.
+- **Release peace first** — Into whatsoever house you enter, first say, "Peace be to this house" (Luke 10:5-7): release peace before the food and before the relationship, and affliction shall not rise up the second time (Nahum 1:9). If the son of peace is not there, your peace reverses to you like a bank reversal; God has programmed evil to reverse to the enemy. Remain in the same house, for the labourer is worthy of his hire.
+- **Heal, do not beg** — Eat what is set before you, heal the sick therein, and say the kingdom of God is come nigh (Luke 10:8-9). Jesus never said pray for the sick; lay hands and declare, "Be healed" (Mark 16:18). Then the kingdom was at hand; now Christ is in you, the hope of glory (Colossians 1:27), so the Lord's prayer lines are fulfilled in redemption — kingdom come, bread supplied (Philippians 4:19), sins remembered no more (Hebrews 8:12).
+- **The kingdom within** — The disciples who left John for Jesus (John 1:29, 35-37) asked to be taught to pray (Luke 11:1), but the kingdom is now within you (Luke 17:21), you are complete in Christ (Colossians 2:10), called to glory and virtue and partakers of the divine nature (Hebrews 2:10; 2 Peter 1:3-4). The devil who made the earth tremble is less than a cockroach in the light (Isaiah 14:16), for greater is He that is in you (1 John 4:4).
+- **Fast by leading, be blessed by the greater** — Jesus was led by the Spirit to fast (Matthew 4:1-2) and answered, "Get thee hence, Satan" (Matthew 4:10); fasting by imitation only brings ulcer. The lesser is blessed by the better (Hebrews 7:7), so approach greater men with openness, not envy, for ranking in the spirit is not wealth. When the devil left Jesus, angels ministered unto Him (Matthew 4:11) — ministering to a man and ministering for a man are two realms.
+- **Dominion runs authority** — Until you take dominion, people will not know authority; the dominion realm is what runs authority (Genesis 1:26-28). Teach authority without Genesis dominion and Satan will still molest you. Having dominion is having the power or right to rule, and the person who rules decides what happens in his domain.
+- **Jesus stationed at the gate** — Jesus left Nazareth and dwelt in Capernaum by the sea, in Zebulun and Naphtali, fulfilling Isaiah 9:1-3: the people in darkness saw great light. He met the Gadarene demoniac at the gate (Mark 5:1-5), preached "Repent, for the kingdom of heaven is at hand," and called Simon Peter and Andrew, "Follow me, and I will make you fishers of men" (Matthew 4:12-19). There is no follower Jesus will not make.
+- **You are the light** — Jesus is the true light (John 1:4-5, 9) and you are the light of the world (Matthew 5:14); stir authority-light by studying, for witches fast and pray but flee word teaching. Ordained from the womb (Jeremiah 1:5), God-carried light spoils charms. Arise, shine, for thy light is come — it is not coming (Isaiah 60:1).
+- **Initial and final velocity** — "That I may know him, and the power of his resurrection" (Philippians 3:10): given power is initial velocity, knowledge of Him is final velocity and acceleration. Seeing determines becoming — Elisha saw the chariot of fire (2 Kings 2:9-11), Abraham saw as far as his eye could reach (Genesis 13:14-15), Moses was told "See, I have made you a god unto Pharaoh" (Exodus 7:1). See the new creature (2 Corinthians 5:17) or the old life continues.
+- **Heal, raise, and eternal life** — Jesus slept through the storm and walked on water (Matthew 8:23-27; 14:25-27); marine demons cannot stop those who follow Him. "Raise the dead" (Matthew 10:8) — He did not say pray for the dead. Lazarus died again (John 11:43-44), but believers carry eternal life now (John 10:10; Romans 8:11; 1 John 5:13), and Jesus is the way, the visa to heaven (John 14:6). Eutychus fell during Paul's teaching, was raised, and the teaching continued (Acts 20:7-12).
+- **Dust, woes and imagination** — Wipe off the dust of a rejecting city, yet the kingdom has come nigh; more tolerable for Sodom, Tyre and Sidon than for Chorazin, Bethsaida and Capernaum exalted to heaven and thrust down to hell (Luke 10:10-20). At Babel imagination was already doing (Genesis 11:4-6); Jesus' standard makes thinking it doing it (Matthew 5:27-28), harder than Moses, yet grace is sufficient (2 Corinthians 12:9). As a man thinketh, so is he (Proverbs 23:7) — calculate the data spending and you will find nobody ate your salary.
+- **He that hears you hears Me** — Luke 10:16 changed his life: he that hears you hears Me, and he that despises you despises Me and Him that sent Me — how much more now that Christ lives in the believer. Despising such a believer is anti-covenant, so pray that people hear you, for if their heart hears you they hear Jesus.
+- **Satan already fallen** — The seventy returned rejoicing that devils were subject through His name, but results do not prove intimacy; the gift can operate despite sin on the conscience. Jesus answered, "I beheld Satan as lightning fall from heaven" (Luke 10:17-20): rejoice rather that your names are written in heaven. Revelation 12:7-9 shows what He was watching — the dragon cast out, whose weapon is deception, not power.
+- **Decree, do not be spelled** — Say to the mountain (Mark 11:23): God rules by decrees and His written word is a decree, so promulgate your own, for witches work by enchantment, as Balak hired Balaam to spell Israel into sin (Numbers 22:5-6). Come boldly to the throne of grace (Hebrews 4:16), but grow beyond sin-consciousness; God stores treasures in darkness and in light (Isaiah 45:3), and in His light we see light (Psalm 36:9).
+- **Beguiled through the mind** — The teaching closes on 2 Corinthians 11:3: the serpent did not force Eve, for he has no power, but beguiled her through subtlety, and added steps with no root in Christ's finished work beguile believers out of authority. Take note of the word "mind" — they are beguiled through their mind.
+
+## Scripture references
+- Proverbs 10:22 — the blessing of the LORD maketh rich, and addeth no sorrow (quoted in substance)
+- 1 Corinthians 15:1-4 — the gospel wherein ye stand, by which ye are saved; Christ died and was buried (named, quoted in substance in part)
+- 1 Corinthians 2:4 — not with enticing words of man's wisdom, but in demonstration of the Spirit and of power (quoted in substance)
+- 1 Corinthians 3:6 — I have planted, Apollos watered (quoted in substance)
+- Luke 10:19 — Behold, I give unto you power to tread on serpents and scorpions (named, quoted; also read in the Passion Translation)
+- Ephesians 6:18 — praying always with all prayer and supplication in the Spirit (quoted in substance)
+- Ephesians 6:12 — we wrestle not against flesh and blood (quoted in substance)
+- Matthew 10:1 — He gave them power against unclean spirits (named, quoted)
+- John 9:4 — I must work the works of him that sent me, while it is day (quoted in substance)
+- Mark 5:9 — My name is Legion (quoted in substance)
+- Psalm 30:5 — weeping may endure for a night (quoted in substance)
+- Luke 10:1 — the Lord appointed other seventy also (named, quoted)
+- Numbers 11:16-17 — seventy elders, and I will take of the spirit which is upon thee (quoted in substance)
+- Exodus 15:27 — twelve wells of water, and threescore and ten palm trees at Elim (quoted in substance)
+- Luke 10:2 — the harvest truly is great, but the labourers are few (quoted)
+- Luke 10:3-4 — lambs among wolves; carry neither purse, nor scrip, nor shoes (quoted)
+- 1 Kings 18:38 — the fire of the LORD fell (alluded to, Elijah calling down fire)
+- Matthew 11:30 — my yoke is easy, and my burden is light (quoted in substance)
+- Luke 10:5-7 — Peace be to this house; the son of peace; the labourer is worthy of his hire (quoted)
+- Nahum 1:9 — affliction shall not rise up the second time (quoted in substance)
+- Philippians 4:12 — I know both how to be abased, and I know how to abound (quoted in substance)
+- Luke 10:8-9 — eat such things as are set before you; heal the sick; the kingdom of God is come nigh (quoted)
+- Mark 16:18 — they shall lay hands on the sick, and they shall recover (quoted in substance)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted in substance)
+- Matthew 6:9-13 — the Lord's prayer (quoted in substance, line by line)
+- Philippians 4:19 — my God shall supply all your need (quoted in substance)
+- Hebrews 8:12 — their sins and iniquities will I remember no more (quoted in substance)
+- John 1:29 — Behold the Lamb of God (quoted in substance)
+- John 1:35-37 — the two disciples heard him speak, and they followed Jesus (quoted in substance)
+- Matthew 8:20 — the Son of man hath not where to lay his head (quoted in substance)
+- Mark 2:1-4 — the four friends uncover the roof at Capernaum (quoted in substance)
+- Isaiah 9:1-3 — the people that walked in darkness have seen a great light (named, read)
+- Acts 19:20 — so mightily grew the word of God (quoted in substance)
+- Luke 11:1 — Lord, teach us to pray, as John also taught his disciples (quoted in substance)
+- Luke 17:21 — the kingdom of God is within you (quoted in substance)
+- Hebrews 2:10 — bringing many sons unto glory (quoted in substance)
+- 2 Peter 1:3-4 — called us to glory and virtue; partakers of the divine nature (quoted in substance)
+- Colossians 2:10 — ye are complete in him (quoted in substance)
+- Isaiah 14:16 — Is this the man that made the earth to tremble? (quoted in substance)
+- 1 John 4:4 — greater is he that is in you (quoted in substance)
+- Matthew 4:10 — Get thee hence, Satan (quoted in substance)
+- Matthew 4:1-2 — Jesus led up of the Spirit into the wilderness to be tempted (quoted in substance)
+- Hebrews 7:7 — the less is blessed of the better (quoted in substance)
+- Genesis 19:26 — Lot's wife looked back (quoted in substance)
+- Genesis 1:26-28 — let them have dominion; be fruitful, and multiply, and subdue the earth (quoted in substance)
+- Matthew 4:11 — angels came and ministered unto him (quoted)
+- Matthew 4:12-19 — Capernaum, Zebulun and Naphtali, light sprung up; Follow me, and I will make you fishers of men (read)
+- Philippians 2:5 — let this mind be in you (quoted in substance)
+- Mark 5:1-5 — the man with an unclean spirit among the tombs (quoted in substance)
+- John 1:4-5 — the life was the light of men; the light shineth in darkness (quoted in substance)
+- John 1:9 — the true Light, which lighteth every man (quoted in substance)
+- Matthew 5:14 — ye are the light of the world (quoted in substance)
+- Jeremiah 1:5 — before thou camest forth out of the womb I sanctified thee (quoted in substance)
+- Isaiah 60:1 — Arise, shine; for thy light is come (quoted in substance)
+- Philippians 3:10 — that I may know him, and the power of his resurrection (quoted in substance)
+- 2 Kings 2:9-11 — if thou see me when I am taken from thee; chariot of fire (quoted in substance)
+- Genesis 13:14-15 — as far as thou seest, to thee will I give it (quoted in substance)
+- Exodus 7:1 — See, I have made thee a god to Pharaoh (quoted in substance)
+- Joshua 1:3 — every place that the sole of your foot shall tread upon (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted in substance)
+- Matthew 8:23-27 — Jesus asleep in the ship; He rebuked the winds and the sea (quoted in substance)
+- Matthew 14:25-27 — Jesus went unto them, walking on the sea (quoted in substance)
+- Matthew 10:8 — heal the sick, raise the dead (quoted in substance)
+- John 11:43-44 — Lazarus, come forth (quoted in substance)
+- John 10:10 — I am come that they might have life (quoted in substance)
+- Romans 8:11 — He shall also quicken your mortal bodies (quoted in substance)
+- 1 John 5:13 — that ye may know that ye have eternal life (quoted in substance)
+- John 14:6 — I am the way, the truth, and the life (quoted in substance)
+- Acts 20:7-12 — Eutychus fell down dead; Paul raised him and teaching continued (quoted in substance)
+- Luke 10:10-20 — dust wiped off, woes on the cities, he that heareth you heareth me, Satan as lightning fall, names written in heaven (read)
+- Genesis 11:4-6 — let us build us a city and a tower; this they begin to do (quoted in substance)
+- Matthew 5:27-28 — whosoever looketh on a woman to lust after her hath committed adultery already (quoted in substance)
+- 2 Corinthians 12:9 — my grace is sufficient for thee (quoted in substance)
+- Matthew 5:22 — whosoever shall say, Raca (quoted in substance)
+- Matthew 5:29 — if thy right eye offend thee, pluck it out (quoted in substance)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted in substance)
+- Philippians 4:13 — I can do all things through Christ (quoted in substance)
+- Revelation 12:7-9 — Michael and his angels fought against the dragon; the great dragon was cast out (quoted)
+- 2 Kings 4:29-31 — Gehazi laid the staff upon the face of the child, and there was no voice (quoted in substance)
+- Luke 15:20-24 — the prodigal son received by his father (quoted in substance)
+- Mark 11:23 — whosoever shall say unto this mountain (quoted in substance)
+- Numbers 22:5-6 — Balak sent for Balaam to curse Israel (quoted in substance)
+- Hebrews 4:16 — let us therefore come boldly unto the throne of grace (quoted in substance)
+- Isaiah 45:3 — the treasures of darkness, and hidden riches of secret places (quoted in substance)
+- Psalm 36:9 — in thy light shall we see light (quoted in substance)
+- 2 Corinthians 11:3 — as the serpent beguiled Eve through his subtilty, so your minds should be corrupted (read)
+
+## Key quotes
+- "The highest thing you should know in the Kingdom is that you are anointed."
+- "Hearing God begins from giving."
+- "Satan can never tell you to give towards the Kingdom or to give for the benefit of humanity, because it is not in his nature to give."
+- "The authority that you have and do not use is equivalent to not having it."
+- "If Christ is in me, power is in me."
+- "Do not joke with your day season."
+- "Carry no scrip; just be the way God sent you."
+- "Release peace before you enter that relationship."
+- "Until you take dominion, people will not know authority."
+- "Dominion realm is what runs authority."
+- "When you see the fire, you will become the fire."
+- "In the kingdom, what you see is what you become and have."
+- "He said, "Raise the dead." He didn't say pray for the dead."
+- "Nobody ate your salary, not even God."
+- "Results do not prove intimacy with God."
+- "The serpent did not force Eve, because he has no power, but he beguiled through his subtlety."

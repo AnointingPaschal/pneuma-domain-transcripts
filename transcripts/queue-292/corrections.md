@@ -1,0 +1,14 @@
+# Corrections / uncertain decodes — Queue 292
+
+Caption quality: poor in the led-prayer, worship and testimony spans (heavy call-and-response repetition, singing as fragments, Nigerian English/Pidgin misheard), fair in the teaching blocks, which were decodable sentence by sentence. Four [unclear] markers remain in the body. Significant decodes below, by timestamp; full chunk-level lists are in work-b30/draft292-a-notes.md, work-b30/draft292-b-notes.md and work-b30/draft292-c-notes.md.
+
+- 35:20–35:53 1 Corinthians 15:3-4 restored to standard wording from his reading; 39:13–39:27 1 Corinthians 15:1 likewise.
+- 37:34–37:36 "expose the set game of Satan" decoded as "expose the game of Satan"; exact adjective uncertain. 38:28–38:31 seashore place name (caption "around Isis") unintelligible, marked [unclear], not guessed as Capernaum.
+- 38:53–38:55 "he wasn't just called in humanity straight" kept close to caption; sense is that Jesus deliberately worked on His mind, wording uncertain. Isaiah 9:2 (38:07) and Matthew 4 (38:15) entered as Isaiah 9:2 and Matthew 4:16 from the wording; he named the chapter only for Matthew.
+- 39:40–40:06 film illustration partly garbled; decoded conservatively to complete sentences ("men are bad" as negative faith; "that fear will be the bedrock of those crashes" for caption "bedlock"). 40:28–40:31 an uncertain noun phrase dropped rather than guessed.
+- 42:49–42:53 "ideological demons according to Reverend Chris Christian" — surname uncertain, rendered "Reverend Chris [unclear]". 42:55–42:58 "teach yourself daily to be myel" — final word unintelligible, [unclear].
+- 43:09–43:17 "remain humble loyer" decoded as "remain humble and loyal" (best effort); caption "the two can't go together" decoded as "the two can go together", matching the sense of greatness with humility.
+- 58:33–58:53 Muslim philanthropist illustration: "grading and tarring roads for communities" and "they do not need land where they can build their mosque" decoded by sense from garbled captions; no place name invented.
+- 01:00:23–01:00:26 "that is what some of us receive within two days" — verb supplied from context. 01:01:05–01:01:12 an uncertain "a shield" dropped; sense kept. 01:01:40–01:01:46 connective wording reconstructed ("instead of walking in the principle of prosperity"), sense following the fear-versus-faith contrast.
+- 01:01:46–01:01:54 the bishop's name (caption "Bishop dollar") is unintelligible and marked [unclear]; no name guessed. "Bong Clement" decoded as "Borngreat Clement" (self-reference). 01:02:11–01:02:13 "put his coin in the Bo" decoded as "put his coin, that money, in the box" (tithe box).
+- Skipped-span decodes not entering the body: "in Suka enugu" = Nsukka, Enugu (22:56); "seah 3:1 17" = Zephaniah 3:17, identified from the quotation (29:05); "Gate of hi" = "gate of hell" (01:05:04); testimony names and prophecy name-letters garbled and unverified.

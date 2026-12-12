@@ -1,0 +1,84 @@
+# Notable Points — Functioning in Your Authority as a Believer
+Speaker: Apostle Borngreat Clement · Uploaded 24 November 2024 · Preaching 01:25:21 – 03:19:40
+
+## Points
+- **A spell and a blessing** — Opening a Thursday series lightly for Sunday from Luke 10:19, he teaches that the enemy's highest weapon through witchcraft is the spell: a negative utterance that energises an atmosphere of evil over a nation, community or family, keeping family patterns in place. Blessing is the opposite utterance, lifting a person in line with light; both work on the same frequency, and the heart behind the utterance decides which it is.
+- **Light dispels darkness effortlessly** — A child of light does not intercede to switch on a light; he touches the button. God's light system is His Word, so negligence and rejection of the Word is absolute submission to darkness. Witches love fasting and prayer but hate light, and prayer whose vocabulary has nothing to do with what is written is a warning sign.
+- **Ask the direction of prayer offered for you** — When people say, "We are praying for you," ask for the prayer point and direction before echoing it. First Timothy chapter 2 says pray for those in authority without specifying the point, so an undisclosed prayer could even be moving a politician out of office; wisdom makes enquiries in the spirit.
+- **"Behold" is the emphasis** — "Behold, I give unto you power to tread on serpents and scorpions, and over all the power of the enemy: and nothing shall by any means hurt you" (Luke 10:19). His apostolic role, he says, is to draw full detail out of popular verses like John 3:16 and to make men see what they already have (Ephesians 3:9). The topic is functioning in your authority as a believer: having a car is not the same as its engine functioning.
+- **Believers ask for what they already have** — Many are not functioning in the authority given; they pray for God to do what He told them to do and what He already did. Peter knew what he had: "Silver and gold have I none; but such as I have give I thee" (Acts 3:6). Poverty limits the gospel, and he tells the church plainly, "I hate poverty" — never try to be poor.
+- **The mind is the target** — If the mind of the soul is captured, the conscience in the spirit comes into alignment, so the devil attacks people's minds and turns them against church, teaching and light. The eye of the gazer sees a wife, a business or a territory by what God has put there, not by its present trouble.
+- **"See" precedes functioning** — God's principle runs through scripture: "See, I have made thee a god to Pharaoh" (Exodus 7:1); "See, I have given into thine hand Jericho" (Joshua 6:2); "Behold, I will do a new thing" (Isaiah 43:19, cited by him as 43:18); and "behold, all things are become new" (2 Corinthians 5:17). God does not behold for you; the beholding part is the believer's responsibility.
+- **Opened eyes see what is already there** — Enugu land is not dry; dryness is lack of sight and control. God opened Hagar's eyes and she saw a well of water already in the wilderness (Genesis 21:19). Likewise Moses forgot the rod God had loaded at the burning bush, and at the Red Sea God called his consciousness back to what was in his hand (Exodus 4:2): God refers you back to what He has done rather than doing something new.
+- **Power singular, serpents plural** — He gave power, singular, to tread on serpents and scorpions, plural, and over all the power of the enemy; "nothing shall by any means hurt you" means any means. Christians beg God for what they carry while others name and package their powers; talk about Jesus until He becomes real, as Enoch walked with God and was not (Genesis 5:24).
+- **He will never leave you** — Against rapture-abandonment fear he sets "I will never leave thee, nor forsake thee" (Hebrews 13:5) and "of them which thou gavest me have I lost none" (John 17:12, quoted in substance); forsakenness is condemnation in the mind, and religion covers eyes so people do not see what God is saying. Enjoy marriage on earth, for in the resurrection they neither marry nor are given in marriage (Matthew 22:30).
+- **God is already there** — Jehovah Shammah, "The LORD is there" (Ezekiel 48:35): angels travel at the realm of thought, and God is already at the destination, so there is no fear on kidnap-prone roads. A spirit is not killable; when this light hits you, you budget to enter the village and face the witch aunties without fear.
+- **Satan fights teaching and the prophetic** — "The god of this world hath blinded the minds of them which believe not" (2 Corinthians 4:4), so his attack is on the mind. The two ministries Satan fights are the teaching ministry and the prophetic ministry, which work together — prophets and teachers in the church (Acts 13:1; he says "in Jerusalem," though Acts locates them at Antioch) — while healing alone can be reversed the next day.
+- **Instruments are not the power** — Handkerchiefs and aprons from Paul worked (Acts 19:11-12), and mantles and oil have their place, but an emergency may find you without them. Religion is a product of the comfort zone — covering the head with a chair, a Bible or paper when prayer is announced — while greater is He that is in you (1 John 4:4), He will never leave you, and Christ in you is the hope of glory (Colossians 1:27). Do not waste the blood of Jesus as a panic formula; Jesus never used it that way.
+- **Exousia against dunamis** — Luke 10:19 holds two powers: the power given to the believer is exousia, delegated authority; the enemy's power is dunamis, now stuck in reverse gear since his rebellion, making people go backward in barrenness, joblessness and economic decline. A petrol tanker has dunamis, but a policeman's raised hand stops it by authority; God did not match Satan power for power but used His authority as Creator, which is the teaching of dominion.
+- **David's post-dated cheque** — A big Goliath was brought down by a small David who came in the name of the LORD of hosts (1 Samuel 17:45), using authority like a post-dated cheque before the cross; now that cheque has matured for the believer.
+- **Never be fatherless** — Never grow to a point where nobody is speaking over you; that is a satanic agenda, because Satan himself is fatherless and makes people fatherless. Respect fathers even in their weakness and trial, for insulting fathers brings suffering by principle, not by curse.
+- **Beholding changes you** — "Behold" and become: beholding as in a glass the glory of the Lord, we are changed into the same image from glory to glory (2 Corinthians 3:18). Behold money, favour, blessing, power, beauty, exploits and increase; do not behold failure, evil or iniquity.
+- **The anointing is a vector** — The anointing of the Holy Ghost has both magnitude and direction; it is not a scalar quantity. A witch says, "You go see," giving a scalar; convert it to a vector and answer, "I will see the glory of God; I will see prosperity." Imagination is God's official stamp: "nothing will be restrained from them, which they have imagined to do" (Genesis 11:6), and the awake dream is superior to the sleep dream. The sluggard's lion is in his mind (Proverbs 26:13).
+- **Power is "against"** — Jesus gave the twelve power against unclean spirits, to cast them out and to heal all manner of sickness and disease (Matthew 10:1). Power unused turns: what you should oppose begins to oppose you.
+- **Sound moves the spirit** — In the realm of the spirit, sound moves the spirit: the Holy Ghost came with a sound from heaven as of a rushing mighty wind (Acts 2:2), and blessed is the people that know the joyful sound (Psalm 89:15). Do not be too pious and holy to make sound; religion is bad.
+- **Chairmanship anointing** — He does not do excavation or drilling; he speaks from one spot and angels go, for "He sent his word, and healed them, and delivered them from their destructions" (Psalm 107:20). His father told him in Lafia to stop going about doing all those things because God had elevated him, and from that moment he entered chairmanship anointing: exousia quenches Satan's noise with "In Jesus' name."
+- **Prophetic timing and obedience** — A prophet may give a prophetic action, and if you miss it, you miss it: told to meet at six, leave home at five. The obedient lawyer who drove him and accepted being sent back to the village was called by his senator classmate and made a commissioner; obedience to timing and instruction, not self-promotion, opened the door.
+- **Lineage and backing** — He is not a minister without backing: seventeen years a worker and Sunday-school teacher in the Redeemed Christian Church of God, loyal, never rebelling, under a lineage of fathers to the fourth generation. Baba, who could not read or write, received the church's name written on sand; glory is not education. His biological father died when he was eleven, so every elder is a father figure to him, and he still travels to see his father in the Lord two or three times a year, even on Christmas night journeys.
+- **Territorial commanders** — The anointing of a lineage manifests as DNA in grandchildren: Apostle Emmanuel Kure walked barefoot among rebels in Congo and reconciled them where the United Nations could not, and prophets are territorial commanders who sweep territories. A son of a rainmaker is a rainmaker: at his Douala crusade the rain hung until he released it to escort the people home.
+- **Giving without noise** — A machine and pipe project of over four million naira was installed without the giver calling him, while a five-thousand-naira giver flashed and called at midnight, 3 a.m. and 6 a.m. Do not talk too much; focus on the thing God called you to do, do not insult ministers online, and be busy with your life.
+- **There must be a system you believe in** — Do not try to do it on your own; stand on the anointing and call things. The seed is designed to continue: trace it back and you meet the first Adam (1 Corinthians 15:45, alluded to). You may invent, but on the strength of the previous generation.
+- **Agreement in the home** — In a teaching aside during the dedications: do not marry a carnal believer. The husband fought the good fight of faith (1 Timothy 6:12) for the prophesied baby, and husband and wife must have understanding and agreement so both are in alignment with God; that is how God joined marriage, so that either the wife talks or the man talks, they are all one. To young ministers he adds that in a power ministry the unction can hit a microphone and seize the network; a failing mic in such a service is not necessarily the devil.
+
+## Scripture references
+- Luke 10:19 — behold, I give unto you power to tread on serpents and scorpions, and over all the power of the enemy (named, quoted repeatedly; the message text)
+- 1 Timothy 2:1-2 — prayers for kings and all that are in authority (chapter named, quoted in substance)
+- John 3:16 — God so loved the world that He gave His only begotten Son (named, referenced, not quoted)
+- Ephesians 3:9 — to make all men see what is the fellowship of the mystery (quoted in substance)
+- Acts 3:6 — silver and gold have I none; but such as I have give I thee (quoted)
+- Exodus 7:1 — see, I have made thee a god to Pharaoh (quoted)
+- Joshua 6:2 — see, I have given into thine hand Jericho (quoted)
+- Isaiah 43:19 — behold, I will do a new thing (quoted; cited by him as Isaiah 43:18)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature; behold, all things are become new (quoted)
+- Genesis 21:19 — God opened her eyes, and she saw a well of water (quoted in substance)
+- Exodus 4:2 — what is that in thine hand? A rod (quoted in substance)
+- Genesis 5:24 — Enoch walked with God; and he was not, for God took him (quoted)
+- Song of Solomon 2:1 — I am the rose of Sharon, and the lily of the valleys (quoted in substance as "Lily of the Valley")
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (quoted)
+- John 17:12 — those that thou gavest me I have kept, and none of them is lost (quoted in substance)
+- Matthew 22:30 — in the resurrection they neither marry, nor are given in marriage (quoted in substance)
+- Ezekiel 48:35 — the name of the city shall be, The LORD is there (Jehovah Shammah; quoted in substance)
+- 2 Corinthians 4:4 — the god of this world hath blinded the minds of them which believe not (named, quoted)
+- Acts 13:1 — certain prophets and teachers in the church at Antioch (quoted in substance; he says "in Jerusalem")
+- Acts 19:11-12 — handkerchiefs or aprons brought from Paul's body to the sick (alluded to)
+- 1 John 4:4 — greater is he that is in you, than he that is in the world (quoted)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted)
+- 1 Samuel 17:45 — I come to thee in the name of the LORD of hosts, whom thou hast defied (quoted)
+- 2 Corinthians 3:18 — beholding as in a glass the glory of the Lord, changed from glory to glory (named, quoted in substance)
+- Genesis 11:6 — nothing will be restrained from them, which they have imagined to do (quoted)
+- Proverbs 26:13 — the slothful man saith, there is a lion in the way (quoted in substance)
+- Matthew 10:1 — he gave them power against unclean spirits, to cast them out and to heal (named, quoted)
+- Acts 2:2 — suddenly there came a sound from heaven as of a rushing mighty wind (quoted in substance)
+- Psalm 89:15 — blessed is the people that know the joyful sound (quoted)
+- Psalm 107:20 — he sent his word, and healed them, and delivered them from their destructions (quoted)
+- 1 Corinthians 15:45 — the first man Adam was made a living soul (alluded to as "the first Adam")
+- 1 Timothy 6:12 — fight the good fight of faith (quoted in substance)
+
+## Key quotes
+- "Negligence and rejection of God's Word is absolute submission to darkness."
+- "Witches love fasting and prayer, but they don't like light."
+- "That you told someone you are praying for him is not a guarantee for him to rejoice."
+- "Many people have power, but they are not beholding it."
+- "God does not behold for you; the beholding part is your responsibility."
+- "He gave you power, singular, to tread on serpents and scorpions, plural."
+- "Religion is a product of the comfort zone."
+- "Never grow to a point where there is nobody speaking over you."
+- "Satan is fatherless, and he is going about making people fatherless."
+- "The anointing of the Holy Ghost is a vector quantity: He has both magnitude and direction."
+- "In the realm of the spirit, sound is what moves the spirit."
+- "I speak from one spot and angels will go."
+- "Glory is not education."
+- "Prophets are territorial commanders."
+- "Do not try to do it on your own; stand on the anointing and call things."
+- "There must be a system you believe in."
+- "Agreement is important in the home."
