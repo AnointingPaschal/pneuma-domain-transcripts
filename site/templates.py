@@ -259,50 +259,84 @@ def series_page(messages, data_json, assets_v=""):
                  current="series", path="/series.html")
 
 
+NT_BOOKS = {"Matthew", "Mark", "Luke", "John", "Acts", "Romans", "1 Corinthians", "2 Corinthians",
+            "Galatians", "Ephesians", "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians",
+            "1 Timothy", "2 Timothy", "Titus", "Philemon", "Hebrews", "James", "1 Peter", "2 Peter",
+            "1 John", "2 John", "3 John", "Jude", "Revelation"}
+
+
 def scriptures_page(groups, assets_v=""):
-    """Separate page (user instruction 2026-12-12): every scripture used by
-    Apostle Borngreat Clement, grouped by book in Bible order. Each verse
-    shows its complete text (KJV) once, then every message he used it in,
-    with what it is talking about from his own explanation there.
+    """Separate page: every scripture used by Apostle Borngreat Clement, by book
+    in Bible order, with Old / New Testament tabs, a book picker and a filter.
+    Each verse is a compact collapsible card (complete KJV verse, then every
+    message it was used in with his explanation).
     groups: [(book, [{ref, verse, uses: [{title, file, date, note}]}])]"""
+    def tst(book):
+        return "nt" if book in NT_BOOKS else "ot" if book != "Other" else "x"
     total_refs = sum(len(refs) for _, refs in groups)
-    total_uses = sum(len(r["uses"]) for _, refs in groups for r in refs)
-    chips = "".join(f'<a class="topic" href="#book-{slugify(book)}">{esc(book)}</a>'
-                    for book, _ in groups)
+    n_ot = sum(len(r) for b, r in groups if tst(b) == "ot")
+    n_nt = sum(len(r) for b, r in groups if tst(b) == "nt")
+    chips = "".join(f'<button type="button" class="bk" data-book="{slugify(book)}" data-t="{tst(book)}" aria-pressed="false">'
+                    f'{esc(book)}<i>{len(refs)}</i></button>' for book, refs in groups)
     sections = ""
     for book, refs in groups:
         cards = ""
         for r in refs:
             uses = ""
             for u in r["uses"]:
-                note = (f'<p class="scr-note"><strong>What the Apostle taught from it:</strong> '
-                        f'{esc(u["note"])}</p>') if u["note"] else ""
+                note = f'<p class="scr-note">{esc(u["note"])}</p>' if u["note"] else ""
                 uses += (f'<div class="scr-use"><a class="scr-use-t" href="/{esc(u["file"])}">'
                          f'{esc(u["title"])}</a><span class="scr-use-d">{esc(u["date"])}</span>{note}</div>')
             search = esc((r["ref"] + " " + r["verse"] + " "
                           + " ".join(u["title"] + " " + u["note"] for u in r["uses"])).lower())
-            cards += (f'<article class="scr" data-search="{search}"><h3>{ico("book")}{esc(r["ref"])}</h3>'
-                      f'<blockquote>{esc(r["verse"])}</blockquote>{uses}</article>')
-        sections += (f'<section class="scr-book" id="book-{slugify(book)}">'
-                     f'<h2 class="scr-book-h">{esc(book)}</h2><div class="scr-list">{cards}</div></section>')
+            n = len(r["uses"])
+            cards += (f'<details class="scr" data-search="{search}"><summary>'
+                      f'<span class="scr-top"><b>{esc(r["ref"])}</b><span class="scr-n">{n} message{"s" if n != 1 else ""}</span>'
+                      f'<span class="scr-chev">{ico("down")}</span></span>'
+                      f'<span class="scr-v">{esc(r["verse"])}</span></summary>'
+                      f'<div class="scr-body">{uses}</div></details>')
+        sections += (f'<section class="scr-book" id="book-{slugify(book)}" data-t="{tst(book)}" data-book="{slugify(book)}">'
+                     f'<h2 class="scr-book-h">{esc(book)}<span class="tnum">{len(refs)}</span></h2>'
+                     f'<div class="scr-list">{cards}</div></section>')
     body = f"""
-<section class="phero"><div class="wrap"><div class="copy">
+<section class="phero scr-hero"><div class="wrap"><div class="copy">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Messages</a>{ico("chevron")}<span>Scriptures used</span></nav>
 <h1 class="display sm">Scriptures used by <em>Apostle Borngreat Clement</em></h1>
-<p class="lead">Every scripture the Apostle uses in his teaching, gathered in one place: the complete verse (King James Version), and what it is talking about, from his own explanation in the message where he used it. {total_refs} scriptures from {total_uses} teachings so far, and the page grows as more messages are added.</p>
-<div class="scr-filter">{ico("search")}<input id="scr-q" type="search" placeholder="Filter by reference, verse or teaching&hellip;" autocomplete="off" aria-label="Filter scriptures"></div>
-<nav class="topics scr-books" aria-label="Books of the Bible">{chips}</nav>
+<p class="lead">Every scripture he uses in his teaching &mdash; the complete verse (King James Version) and what it is talking about, from his own explanation. {total_refs} scriptures so far, and the page grows as more messages are added.</p>
 </div></div></section>
-<section class="sec"><div class="wrap">{sections}
+<div class="scr-bar"><div class="wrap">
+<div class="scr-row">
+<div class="scr-tabs" role="tablist" aria-label="Testament">
+<button type="button" role="tab" data-tab="all" aria-selected="true">All<i>{total_refs}</i></button>
+<button type="button" role="tab" data-tab="ot" aria-selected="false">Old Testament<i>{n_ot}</i></button>
+<button type="button" role="tab" data-tab="nt" aria-selected="false">New Testament<i>{n_nt}</i></button></div>
+<div class="scr-filter">{ico("search")}<input id="scr-q" type="search" placeholder="Filter by reference, verse or topic&hellip;" autocomplete="off" aria-label="Filter scriptures"></div>
+</div>
+<div class="scr-books" id="scr-books" role="group" aria-label="Books of the Bible">{chips}</div>
+</div></div>
+<section class="sec scr-main"><div class="wrap">
+<div class="scr-meta"><span id="scr-count" class="tnum" aria-live="polite"></span><button type="button" id="scr-all" class="scr-link">Expand all</button></div>
+{sections}
 <p class="scr-none" id="scr-none" hidden>No scripture matches that filter.</p>
 </div></section>
-<script>(function(){{var q=document.getElementById('scr-q');if(!q)return;
-q.addEventListener('input',function(){{var t=q.value.trim().toLowerCase();var any=false;
-document.querySelectorAll('.scr-book').forEach(function(sec){{var vis=false;
-sec.querySelectorAll('.scr').forEach(function(c){{var show=!t||c.dataset.search.indexOf(t)>-1;
-c.style.display=show?'':'none';if(show)vis=true;}});
-sec.style.display=vis?'':'none';if(vis)any=true;}});
-document.getElementById('scr-none').hidden=any;}});}})();</script>"""
+<script>(function(){{
+var tab='all',book='',qs=document.getElementById('scr-q'),secs=[].slice.call(document.querySelectorAll('.scr-book')),
+chips=[].slice.call(document.querySelectorAll('.bk')),tabs=[].slice.call(document.querySelectorAll('[data-tab]')),
+cnt=document.getElementById('scr-count'),none=document.getElementById('scr-none'),tog=document.getElementById('scr-all'),expanded=false;
+function apply(){{var t=qs.value.trim().toLowerCase(),shown=0;
+chips.forEach(function(c){{var ok=tab==='all'||c.dataset.t===tab;c.hidden=!ok;c.setAttribute('aria-pressed',c.dataset.book===book?'true':'false');}});
+secs.forEach(function(sec){{var ok=(tab==='all'||sec.dataset.t===tab)&&(!book||sec.dataset.book===book),vis=0;
+sec.querySelectorAll('.scr').forEach(function(c){{var m=ok&&(!t||c.dataset.search.indexOf(t)>-1);c.hidden=!m;if(m){{vis++;if(t&&vis<=6)c.open=true;}}}});
+sec.hidden=!vis;shown+=vis;}});
+cnt.textContent=shown+' scripture'+(shown===1?'':'s');none.hidden=shown>0;}}
+tabs.forEach(function(b){{b.addEventListener('click',function(){{tab=b.dataset.tab;book='';
+tabs.forEach(function(x){{x.setAttribute('aria-selected',x===b?'true':'false')}});apply();}});}});
+chips.forEach(function(c){{c.addEventListener('click',function(){{book=(book===c.dataset.book)?'':c.dataset.book;apply();
+if(book){{var s=document.getElementById('book-'+book);if(s)window.scrollTo({{top:s.getBoundingClientRect().top+scrollY-150,behavior:'smooth'}});}}}});}});
+qs.addEventListener('input',apply);
+tog.addEventListener('click',function(){{expanded=!expanded;document.querySelectorAll('.scr:not([hidden])').forEach(function(c){{c.open=expanded}});tog.textContent=expanded?'Collapse all':'Expand all';}});
+var h=location.hash.match(/^#book-(.+)$/);if(h){{var c=chips.filter(function(x){{return x.dataset.book===h[1]}})[0];if(c){{tab=c.dataset.t;book=h[1];tabs.forEach(function(x){{x.setAttribute('aria-selected',x.dataset.tab===tab?'true':'false')}});}}}}
+apply();}})();</script>"""
     return shell("Scriptures used by Apostle Borngreat Clement", body, assets_v=assets_v,
                  description="Every scripture used by Apostle Borngreat Clement in his teaching, "
                              "with the complete verse and his own explanation of what it is talking about.",
