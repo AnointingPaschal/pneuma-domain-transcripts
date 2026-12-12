@@ -262,22 +262,30 @@ def index_page(messages, data_json, quotes, cats):
     # ---- hero ----
     stack = ""
     if latest:
-        trio = newest[:3]
+        # Reshuffling poster stack: 3 visible cards cycling through the 6 newest
+        # messages (index.js rotates them). Images are build-verified (_hires).
+        import json as _json
+        stack_msgs = newest[:6]
         cards = []
-        for i, m in enumerate(trio):
-            hi = yt_hires(m["video_id"], m["thumbnail"]) if i == 0 else f'src="{esc(m["thumbnail"])}"'
-            overlay = ""
-            if i == 0:
-                overlay = (f'<span class="shade"></span><span class="ovt"><span class="badge on-dark"><span class="dot"></span>Latest transcribed</span>'
-                           f'<span class="ovtitle">{esc(m["display_title"])}</span>'
-                           f'<span class="ovmeta">{fmt_date_short(m["upload_date"])} &middot; {fmt_dur_short(m["duration_sec"])}</span></span>'
-                           f'<span class="play"><svg viewBox="0 0 24 24"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z"/></svg></span>')
+        for i, m in enumerate(stack_msgs[:3]):
+            badge = '<span class="badge on-dark"><span class="dot"></span>Latest transcribed</span>' if i == 0 else ""
+            overlay = (f'<span class="shade"></span><span class="ovt">{badge}'
+                       f'<span class="ovtitle">{esc(m["display_title"])}</span>'
+                       f'<span class="ovmeta">{fmt_date_short(m["upload_date"])} &middot; {fmt_dur_short(m["duration_sec"])}</span></span>'
+                       f'<span class="play"><svg viewBox="0 0 24 24"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z"/></svg></span>')
             cards.append(f'<a class="sk sk-{i + 1}" href="/{m["_file"]}" tabindex="{0 if i == 0 else -1}" aria-label="{esc(m["display_title"])}">'
-                         f'<img {hi} alt="" decoding="async" {"fetchpriority=high" if i == 0 else ""}>{overlay}</a>')
+                         f'<img src="{esc(m.get("_hires") or m["thumbnail"])}" alt="" decoding="async" {"fetchpriority=high" if i == 0 else ""}>{overlay}</a>')
+        stack_data = _json.dumps(
+            [{"href": "/" + m["_file"], "img": m.get("_hires") or m["thumbnail"],
+              "title": m["display_title"],
+              "meta": f'{fmt_date_short(m["upload_date"])} \u00b7 {fmt_dur_short(m["duration_sec"])}',
+              "badge": i == 0} for i, m in enumerate(stack_msgs)],
+            ensure_ascii=False).replace("</", "<\\/")
         stack = (f'<div class="stack" data-stack>{"".join(reversed(cards))}'
                  f'<span class="fchip c1">{ico("list")}Notable points</span>'
                  f'<span class="fchip c2">{ico("book")}Full transcription</span>'
-                 f'<span class="fchip c3">{ico("search")}Search everything</span></div>')
+                 f'<span class="fchip c3">{ico("search")}Search everything</span></div>'
+                 f'<script type="application/json" id="stack-data">{stack_data}</script>')
     topic_bases = list(series.keys())[::-1][:5]
     topics = "".join(f'<button type="button" class="topic" data-open-search data-q="{esc(b)}">{esc(b)}</button>' for b in topic_bases)
 
