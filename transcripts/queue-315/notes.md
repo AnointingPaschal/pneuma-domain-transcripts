@@ -1,0 +1,26 @@
+# Notes — The Glory Light (Queue 315)
+- Video MJkh9qlgbeE, uploaded 8 December 2024, duration 05:00:47, title "DAY 1 INTERNATIONAL GYMTONGUING CONFERENCE (IGC) WITH PASTOR BORNGREAT CLEMENT", category IGC.
+- Speaker: Apostle Borngreat Clement throughout the teaching. Evidence: host who officially opens IGC (01:40:53), refers to "my sons" and chapter pastors, says a woman of God will minister tomorrow (01:42:38, 02:20:00) so Day 1 teaching is his; father brought Catholicism to St John's, Ofante, and he was programmed to be its first priest (02:07); calling landed on Clement then left him, "now it's with me" (02:08); self-reference "Pastor B" (02:38:09); self-identifies "gave it to Borngreat Clement and you" (03:47:02); "my church… my altar… my home" colours (04:16), wife Pastor Rhema (captioned "Pastor Emma", 04:09). One chunk worker read 02:40–03:20 as a guest from garbled lines ("your resident Pastor", "reason why I came here" — the latter is coming to the diagram/board, cf. 03:18–03:20 continuity into 2 Peter 1:3); teaching is continuous across every chunk join with no introduction of another teacher, so a single speaker is credited.
+- Teaching start: fragments from 01:11:52 amid healing ministration ("I am not here for a joke. Destinies — things are happening at the speed of the glory we are talking about"), further fragments 01:17:42 and 01:19:00 (Revelation 12), interleaved teaching/prophecy to ~01:40:41; formal session 01:42:48 ("tonight I want to share with us briefly on what God ask us to share in with the coming year"), subtopic named "the glory light" under the theme of riding the glory.
+- Teaching end: about 04:39:57, closing on five as multiplication by the law of first mention, not grace; altar call, healing, impartation, testimonies and covenant-breaking prayer then run to the end of the recording, cut off mid-ministration.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality poor in places (Nigerian English/Pidgin, names, place names, singing over speech); 82 [unclear] markers remain in the body. Body word count 24,983.
+
+## Skipped segments (not transcribed)
+- 00:00–~14:12 worship/singing; ~14:12–19:27 led opening thanksgiving/expectation prayer; ~19:27–21:07 singing.
+- ~21:07–25:46 welcome/MC: Pneuma Domain Ministry introduction, graces in the house, tongues prayer, announcements (workers conference, camp sacrifice; brief offering-vs-sacrifice explanation treated as announcement).
+- ~25:46–38:36 "Pastor Kuku" [spelling uncertain] welcomed; worship and led prayer (outpouring, set time of favour, Nigeria, prayer for Apostle Borngreat).
+- ~38:26–53:20 choir presentation and worship singing/exhortation.
+- 53:20–59:52 MC and children's presentation (songs and recitations 1 John 4:10, Philippians 4:7, Romans 14:17).
+- 59:52–01:09:58 worship singing/exhortation.
+- 01:10:01–01:11:52 healing call, strange-animal word of knowledge, eyesight testimony (Genesis 1:2 read as a sight test).
+- 01:12:51–01:14:46 singing; 01:14:46–01:17:12 album talk and prophetic declarations (seraphim, rivers drying/heat, fire on small ministers, 2025 angelic support); 01:17:19–01:17:42 testimony; ~01:18:08–01:19:00 healing praise and renewed word-of-knowledge call.
+- 01:20:01–01:40:41 interleaved individual/nation/year prophecies, declarations, led money prayer, seating and politician talk, healing testimony report — teaching sentences only kept (detail in work-b32/draft315-c-notes.md).
+- 01:40:42–01:42:47 IGC opening, greetings/recognition, tomorrow's arrangements.
+- Throughout the session: audience responses, applause, music and singing (e.g. 02:18:16–02:21:09 declarations/singing, 03:25, 03:35, 03:48, 03:52, 04:04–04:06, 04:19, 04:32 singing), prophecies/declarations to individuals and nations, greeting/recognition talk, mentorship-class and slide/phone logistics, T-shirt instruction kept only as prophetic-garment exhortation, place-name travel digression largely skipped.
+- 04:40:00–05:00:47 closing declaration, altar call including addiction invitation, healing of the person with a crutch, salvation and anti-addiction prayer, impartation/deliverance and brand/West-Africa prophecy, healing declarations and individual prophecies, pastor-reported testimonies, written-names instruction, covenant-breaking prayer and an unintelligible place-name prophecy, ending mid-sentence. Romans 10:9-10 / 2 Corinthians 5:17 allusions there were in the led confession, not teaching, so excluded from scriptures.md.
+
+## Gaps and uncertainties
+- Speaker's claims kept as spoken where they are his teaching (Hebrew 'h' equals five/multiplication; Red Sea name-shape argument; sun polluted/manipulated; Genesis fifth-day quotation conflating days 3, 5 and 6 at 04:37–04:39 — preserved, flagged in corrections).
+- Misquoted references corrected to the true reference with the discrepancy noted: Psalm 107:20 (said 106), Psalm 80:1 wording (said Psalm 99), Judges 15:1 wife (said Delilah).
+- HIV healing story (04:00–04:02) and marriage testimony (04:08–04:13) kept as the preacher's own teaching illustrations, which he explicitly frames as conference teaching.
+- 2025/"025" for the coming year and "IGC 2024" opening kept as spoken. Names/places uncertain in places are listed in corrections.md; nothing was guessed silently.

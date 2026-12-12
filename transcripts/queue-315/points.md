@@ -1,0 +1,159 @@
+# Notable Points — The Glory Light
+Speaker: Apostle Borngreat Clement · Uploaded 8 December 2024 · Preaching 01:11:52 – 04:39:57
+
+## Points
+- **Prayer does not work at the level of glory** — Teaching fragments amid the opening ministration: miracles were happening before he had prayed or preached, because in the glory atmosphere you do not talk, you watch things happen; those at the level of anointing and gift will shift.
+- **Three and a half days** — The conference is a prophetic symbol of Jesus' three-and-a-half-year ministry; Revelation 12's man child is Jesus, who escaped Herod into Egypt, the wilderness, so John was testifying of what had already taken place.
+- **Five is multiplication, not grace** — By the law of first mention, what God created and blessed on the fifth day proves five means bringing forth and multiplying; the added 'h' in Abraham and Sarah is five and five, making ten, a great opening.
+- **The glory light introduced** — The formal session opens on what God asked him to share for the coming year: glory cloud implies surrounding darkness and a scriptural light to partner with, the growing glory light, not menorah or candle light.
+- **Deliverance by the sent word** — He sent His word and healed them (Psalm 107:20); digging up charms in a village makes a man a herbalist, not a pastor, and the word in the pastor's mouth delivers.
+- **Sons brought into glory** — Receiving Christ makes sons (John 1:12), but sonship runs on knowledge; Jesus' mission is bringing many sons into glory (Hebrews 2:10), and Moses' refusal of Pharaoh's house shows identity knowledge releasing mandate.
+- **Treasures in darkness, light that blinds** — God stores treasures in darkness (Isaiah 45:3); glory light blinded Paul's physical eye and opened his inner eye, and believers should be blinded to demons and opened to angelic frequency.
+- **Revelation, not training** — Paul received the gospel by revelation and went into Arabia (Galatians 1); attendees will likewise live and advance by revelation.
+- **Angels before and behind** — The angel before Israel moved behind them at the Red Sea and removed the chariot wheels (Exodus 14); God delays enemies by removing the source of their motion.
+- **Jacob, Judah, Samson and the goat** — Jacob wrestled and his joint shifted; Judah traded his staff for a goat and Samson carried a goat as a price, so Scripture says Lamb of God, not goat of God; believers are sheep of His pasture.
+- **Knowledge of the glory** — The earth has no glory shortage; the knowledge of the glory must cover the earth (Habakkuk 2:14), like water under a compound that must be drilled.
+- **Christ in you, the glory** — The mission of Jesus is to bring back glory to the earth; Christ in you is the glory itself, not merely its hope (Colossians 1:27), and the devil hides glory because there he has no say.
+- **Anointing corrupted, glory untouched** — Satan was the anointed cherub that covered (Ezekiel 28:14); his anointing was corrupted but not removed, so he has a say in anointing but none in glory.
+- **Paul after the light** — Least of the apostles, speaking in tongues more than all, doing all things through Christ: Paul's powerful statements came after the glory light shrank his scholastic largeness.
+- **The soul, the mind and the land** — The soul can carry weight and is subject to death (Ezekiel 18:20); renewing the mind heals the land, for there is no spirit of fornication to cast out of a land.
+- **Ark typology: wood and gold** — Acacia wood and gold are Jesus, God and man, and a typology of the believer as the temple of the Holy Ghost with Christ the High Priest inside the spirit.
+- **Body, memory and frequency** — Man formed from dust (Genesis 2:7); silicon from sand stores memory, and the body stores the confessed word as memory and frequency.
+- **Abraham believed** — Despite Lot and Hagar, Abraham believed God and it was counted for righteousness (Genesis 15:6), operating grace, not law.
+- **The torn veil and ministry style** — God tore the veil from the top where priests' hands could not reach (Matthew 27:51); do not lose your originality in ministry — spirit search, spirit style, spiritual language.
+- **Sun, moon and stars manipulated** — Outer-court lights are manipulated by astrologers and witches; the sun shall not smite thee (Psalm 121:6), for the original Sun of righteousness arises with healing in His wings (Malachi 4:2).
+- **Partitions of light** — Sun, moon and stars are outer court; menorah and anointing oil are the Holy Place; glory is the Holy of Holies. Isaiah 60:1 has a comma, not 'and shine': no gap of struggle between arising and shining, for burning is shining.
+- **Candle prayer is occult** — Burning candles to the queen of heaven (Jeremiah 44) was idolatry; results are not proof of a walk with God, for demons produce results.
+- **Resurrection and manifestation of glory** — Lazarus: thou shalt see the glory of God (John 11:40); Cana manifested His glory (John 2:11); the anointed-Jesus realm of Acts 10:38 is distinct from the post-resurrection glory realm.
+- **Angels around, Christ within** — He that dwelleth between the cherubims, shine forth (Psalm 80:1, said as Psalm 99); angels behold the Father's face (Matthew 18:10) but do not live inside the believer as Christ does.
+- **True Light and testing spirits** — Christ lighteth every man (John 1:9); do not seek lower occult light, astrology or horoscopes. Test spirits by the confession that Jesus Christ is come in the flesh (1 John 4:2-3), and run toward the devil as David ran toward Goliath.
+- **Called to glory, not to death** — Called to glory and virtue (2 Peter 1:3) belongs to living believers; 'called to glory' as a death announcement is an insult to the subject of glory.
+- **Authority to come and go** — The centurion's come and go (Matthew 8:9) is authority to call money and send trouble back; having done all, stand on the finished work (Ephesians 6:13).
+- **Noah's ark and the first church** — Animals two by two, lifted hands, one roof window looking up to God only; the tabernacle of the congregation (Exodus 33) was the first church, and the believer is now a carrier of glory.
+- **The Ark's two layers** — Upper layer: mercy seat, cherubim, Shekinah glory. Locked box: manna, Aaron's rod and the law, items of rebellion and death. Preachers who broke the box dish out what God sealed away.
+- **Remission, not covering** — One sacrifice perfected for ever the sanctified (Hebrews 10:12-14); animal blood covered, Jesus' blood remits and changes nature.
+- **Angels learn through men** — The manifold wisdom of God is made known through men to angels (Ephesians 3:10); angels attend teaching to learn the God they walk with.
+- **Manna, rod and law** — Double manna that did not decay, Aaron's rod budding with almonds, and tablets broken over the golden calf with three thousand dead: every box content caused death, while the upper-layer glory gives life. The law is the ministration of death (2 Corinthians 3:7).
+- **Gods who cannot be buried** — Ye are gods (Psalm 82:6), partakers of the divine nature (2 Peter 1:4); nothing shall by any means hurt you (Luke 10:19), and harm comes only by permission.
+- **Dominion reclaimed and given** — Jesus refused to prove Himself in the temptation, reclaimed the dominion Adam lost, and gave it to believers; all power in heaven and earth is given to Him (Matthew 28:18).
+- **Light that attracts angels** — Ye are the light of the world (Matthew 5:14); angels hearken to the voice of His command (Psalm 103:20), not complaint, so give thanks in all things (1 Thessalonians 5:18) during pre-breakthrough attacks.
+- **Priests and kings** — Made priests and kings in the kingdom of Zion (Revelation 1:6), free from religious bondage; the believer as ark makes Jordan flee.
+- **Carrier of eternal life** — Christ in you is the resurrected life carried in the person; handkerchiefs from Paul and Elisha's bones raising the dead show life transmitted by contact, and the gifts and calling of God are without repentance (Romans 11:29).
+- **Moses manual, Joshua automatic** — God invested in Moses' hand and told him to stretch the rod; Moses is law and manual, Joshua the Holy Spirit and automatic, the template of New Testament ministry. Obey first and every other thing is added (Matthew 6:33).
+- **Jordan driven back** — The sea saw it and fled, Jordan was driven back (Psalm 114:3), shifted backward to its source; the blue covering of the ark is the colour of Jesus and the sky, and believers look beyond the blue into glory.
+- **Joshua 3 read and applied** — Priestly feet, not the rod, touched Jordan; waters heaped at Adam beside Zaretan, so the first Adam's fall and 'their distress' are shifted backward by redemption. Where Elijah stopped at Jordan, Elisha started.
+- **Tent, tabernacle, temple** — Abraham in tents looked for a city whose builder is God (Hebrews 11:9-10); kingdom men do not build monuments of religion, for the goal is the believer as God's temple.
+- **Glory is goodness is presence** — Moses asked for glory and God promised His goodness would pass (Exodus 33:18-19), previewing the next segment; and five, by first mention, is multiplication and bringing forth, not grace.
+
+## Scripture references
+- Revelation 12:5 — man child caught up to God (quoted in substance)
+- Exodus 14:21 — sea driven back, dry land (in substance)
+- Genesis 1:20-23 — fifth day, be fruitful and multiply (named)
+- Genesis 17:5 — Abram renamed Abraham (in substance)
+- Genesis 17:15 — Sarai renamed Sarah (in substance)
+- Psalm 121:6 — sun shall not smite thee by day (quoted)
+- Acts 1:15 — the hundred and twenty waiting (in substance)
+- Psalm 107:20 — sent His word and healed them, said as Psalm 106 (quoted)
+- Genesis 1:2 — Spirit moving over the waters (in substance)
+- Hebrews 12:22 — innumerable company of angels (in substance)
+- Isaiah 60:1 — arise, for thy light is come (quoted)
+- Hebrews 2:10 — bringing many sons unto glory (in substance)
+- John 1:11-12 — power to become sons of God (in substance)
+- Hebrews 11:24 — Moses refused Pharaoh's daughter's son (in substance)
+- Exodus 2:12 — Moses slew the Egyptian (in substance)
+- Isaiah 45:3 — treasures of darkness (in substance)
+- Acts 9:3-4 — light from heaven, Saul blinded (in substance)
+- Galatians 1:11-12 — gospel by revelation of Jesus Christ (in substance)
+- Exodus 23:20 — angel sent before thee (in substance)
+- Exodus 14:19 — angel removed behind Israel (in substance)
+- Exodus 14:25 — chariot wheels taken off (in substance)
+- Genesis 32:24-28 — Jacob wrestled, joint touched (in substance)
+- Genesis 38:18 — signet, bracelets and staff as pledge (in substance)
+- Judges 15:1 — Samson carried a kid to his wife, said as Delilah (in substance)
+- John 1:29 — Lamb of God (in substance)
+- Psalm 100:3 — sheep of His pasture (quoted)
+- Habakkuk 2:14 — knowledge of the glory covering the earth (in substance)
+- 2 Corinthians 5:17 — new creature in Christ (in substance)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted)
+- Ezekiel 28:14 — anointed cherub that covereth (in substance)
+- 1 Corinthians 15:9-10 — least of the apostles, by grace (in substance)
+- 1 Corinthians 14:18 — speak with tongues more than ye all (in substance)
+- Philippians 4:13 — can do all things through Christ (in substance)
+- Leviticus 16:7-10 — two goats, scapegoat (in substance)
+- Matthew 26:38 — soul exceeding sorrowful (in substance)
+- Ezekiel 18:20 — soul that sinneth shall die (in substance)
+- Romans 12:2 — renewing of the mind (in substance)
+- 1 Corinthians 6:19 — temple of the Holy Ghost (in substance)
+- Genesis 2:7 — man formed from dust (in substance)
+- Genesis 1:16 — two great lights (quoted in substance)
+- 1 Corinthians 15:41 — glory of sun, moon and stars (in substance)
+- Genesis 16:2 — Sarai gave Hagar to Abram (in substance)
+- Genesis 15:6 — believed, counted for righteousness (in substance)
+- Matthew 27:51 — veil rent in twain (in substance)
+- Ephesians 2:6 — seated together in heavenly places (in substance)
+- Malachi 4:2 — Sun of righteousness with healing (quoted)
+- Matthew 2:2 — wise men saw His star (in substance)
+- Malachi 3:10 — bring ye all the tithes (in substance)
+- Revelation 1:12-13 — seven candlesticks, Son of man (in substance)
+- Jeremiah 44:17 — burn incense to queen of heaven (in substance)
+- John 11:40 — thou shalt see the glory of God (in substance)
+- John 2:11 — manifested forth His glory (in substance)
+- Acts 10:38 — anointed Jesus with Holy Ghost and power (in substance)
+- Psalm 80:1 — dwelleth between the cherubims, shine forth, said as Psalm 99 (quoted in substance)
+- Matthew 18:10 — angels behold the Father's face (in substance)
+- John 1:9 — true Light lighteth every man (in substance)
+- 1 John 4:2-3 — confess Jesus Christ come in the flesh (in substance)
+- 1 Samuel 17:48 — David ran toward the Philistine (in substance)
+- 2 Peter 1:3 — called to glory and virtue (quoted in substance)
+- Matthew 8:9 — say to this one, Come (in substance)
+- Ephesians 6:13 — having done all, to stand (in substance)
+- Genesis 7:9 — two and two into the ark (in substance)
+- Exodus 33:7 — tabernacle of the congregation (in substance)
+- Hebrews 10:12-14 — one sacrifice, perfected for ever (in substance)
+- Hebrews 12:2 — author and finisher of faith (in substance)
+- Ephesians 3:10 — manifold wisdom known by angels (in substance)
+- Exodus 16:22 — double manna on sixth day (in substance)
+- Numbers 17:8 — Aaron's rod budded with almonds (in substance)
+- Psalm 82:6 — ye are gods (quoted in substance)
+- 2 Peter 1:4 — partakers of the divine nature (in substance)
+- Luke 10:19 — nothing shall by any means hurt you (quoted in substance)
+- Matthew 4:3-4 — command stones be made bread (in substance)
+- Matthew 28:18 — all power given unto me (in substance)
+- Exodus 32:28 — three thousand men fell (in substance)
+- 2 Corinthians 3:7 — ministration of death (in substance)
+- Psalm 99:1 — sitteth between the cherubims (in substance)
+- Matthew 5:14 — ye are the light of the world (in substance)
+- Psalm 103:20 — angels hearken to His command (in substance)
+- 1 Thessalonians 5:18 — in every thing give thanks (in substance)
+- Revelation 1:6 — made us kings and priests (in substance)
+- Acts 19:11-12 — handkerchiefs and aprons (in substance)
+- 2 Kings 13:20-21 — dead man revived at Elisha's bones (in substance)
+- Romans 11:29 — gifts and calling without repentance (quoted)
+- John 14:12 — greater works (in substance)
+- Exodus 4:2 — what is that in thine hand (in substance)
+- Matthew 6:33 — all these things shall be added (in substance)
+- Psalm 114:3 — sea fled, Jordan driven back (quoted)
+- Hebrews 9:4 — golden pot of manna, rod, tables (in substance)
+- Numbers 4:5-6 — covering of blue cloth (in substance)
+- Joshua 3:15-17 — priests' feet, waters heaped at Adam (read aloud)
+- 2 Kings 2:8 — Elijah smote the waters (in substance)
+- Hebrews 11:9-10 — city whose builder is God (in substance)
+- Genesis 18:2 — three men stood by Abraham (in substance)
+- Exodus 33:18-19 — shew me Thy glory, goodness pass (in substance)
+
+## Key quotes
+- "Prayer does not work at the level of glory."
+- "In the glory atmosphere, you do not talk; you watch things happen."
+- "Five is not the number of grace; five is the number of multiplication."
+- "Deliverance by digging up charms makes a man a herbalist, not a pastor; God sent His word and healed them."
+- "The mission of Jesus to the earth is to bring back glory to the earth."
+- "Christ in you is the glory itself, not merely the hope of it."
+- "Satan has a say in the realm of anointing, but he has no say in the realm of glory."
+- "The earth has no shortage of glory; it is the knowledge of the glory that must cover the earth."
+- "There is no gap of struggle between arising and shining, for burning is shining."
+- "Results are not proof of a walk with God, for demons also produce results."
+- "Glory is not a death announcement; called to glory belongs to the living believer."
+- "What God locked in the box, let the church not dish out."
+- "Nothing shall by any means hurt you, and any means means any means."
+- "Moses is law and manual; Joshua is the Holy Spirit and automatic."
+- "The glory of God is the goodness of God, and the goodness of God is the presence of God."

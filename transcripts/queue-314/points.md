@@ -1,0 +1,106 @@
+# Notable Points — The Glory Story
+Speaker: Apostle Borngreat Clement · Uploaded 8 December 2024 · Preaching 49:59 – 03:02:07
+
+## Points
+- **Corporate grace** — God partitioned graces among everybody; we are members one of another (Ephesians 4:25), nobody has everything and nobody is independent — not even a native doctor, whose children still need school, tailors and mechanics.
+- **The glory story** — The earth has no glory problem since Jesus resurrected; the believer's problem is the knowledge of the glory. A soft, malleable heart receives more of God than tribal pride or offence.
+- **Participators, not spectators** — Monthly prognosticators plan attacks while believers snore; ministers assist but cannot pray for you — men ought always to pray (Luke 18:1). Ride the glory; God will not ride you.
+- **Desire before grant** — God does not grant what is not a desire; convert need and want into desire within His will, for the desire of the righteous shall be granted (Proverbs 10:24).
+- **Glory cannot be taken** — Christ in you is the glory, so no witch can carry your glory; witchcraft can only manipulate elements and soulish ignorance to hinder its manifestation, as external factors could have hindered Cana (John 2:11).
+- **Chi, conscience and condemnation** — Before Jesus came his people already had Chi; Paul permits eating with thanksgiving where conscience does not condemn, and forbids condemning the one who eats. God hates the ministry of condemnation.
+- **Quarter to six** — Like the labourers hired at quarter to six for the same shilling (Matthew 20), he is a quarter-to-six agent with no pastoral parentage, picked from the street of the great feast by grace, not by power or might.
+- **The sound of new birth** — A newborn's cry draws air and cuts the placental connection; confessing Jesus' lordship (Romans 10:9-10) disconnects a man from flesh into Spirit, and the new creation's mind must be educated daily with the Word (2 Corinthians 5:17).
+- **God's testimony is greater** — Men believe an ultrasound report, yet must believe God's greater record of eternal life (1 John 5:9-11); our testimony of Jesus must not contradict the Father's.
+- **Born King, born kings** — Jesus was a born King, not a crowned Eze (Matthew 2:1-2); washed in His blood, believers are made kings and priests (Revelation 1:6), and where the word of a king is, there is power (Ecclesiastes 8:4).
+- **Seated in a large place** — There is a seat for everybody in Christ (Ephesians 2:6); the throne is in Christ, not a physical chair, so there is no competition and no envy — in Christ is in Christ.
+- **Treasure in darkness** — God stores treasure in darkness and in light (Isaiah 45:3); He commanded light to shine out of darkness (Genesis 1:3; 2 Corinthians 4:6), in His light we see light (Psalm 36:9), and Jesus lights every man (John 1:9).
+- **Humility and honour** — Great men are humble — the bike rider may own the houses; honour people, do not fight over members, and glory enhances educated and uneducated alike, for demons know only what is on the man.
+- **The throne is an atmosphere** — The Lamb in the midst of the throne feeds, shepherds and leads to living fountains (Revelation 7:17; Psalm 23:1); the river, street and tree of life yield fruit every month (Revelation 22:1-2).
+- **Glory light and Moses** — Physical eyes go off in God's realm, as Paul's did at Damascus; glory light, not X-ray, puts in new bone and womb. Moses, covered in the rock (Exodus 33), saw creation — Genesis 1 as the encounter record, in his teaching.
+- **Forgive without forcing flow** — Do not initiate fighting a man of God; forgive offenders without forcing renewed flow, let healing work, and endure for the joy ahead as Jesus endured the cross (Hebrews 12:2). Grow up about sickness and visitation (James 5:14).
+- **Respect the anointed** — Learn respect — greet pastor, doctor and prof; Christ Embassy excels by honouring, while disrespect in the heart blocks progress. Cult colours and boyfriend-reform projects are messes to come out of.
+- **Blessed before the earth** — David saw a blessed man, not a beggar (Psalm 1:1-3), because man was blessed in God's realm in Genesis 1:26-28 before earth, water or devil; no enchantment can tamper with it (Numbers 23:23) once it becomes light in the mind.
+- **Created man, formed man** — The created spirit man and formed natural man amalgamated into a living soul (Genesis 2:7); likeness — functionality, not resemblance — was hung on cool-of-the-day fellowship, and Adam's fall was met with Where are you (Genesis 3:9), not retaliation.
+- **Knowledge sponsors glory** — Grace is multiplied through knowledge (2 Peter 1:2); anointing and gift do not take a man far, fasting masters appetite, and love that gives is what serves glory (John 3:16).
+- **Sensing and retaining** — You need not be a prophet to sense danger ahead; in the glory realm of the resurrected Jesus the net does not break and nothing is lost (John 21:11, against Luke 5:6).
+- **Beholding transforms** — As in a mirror, beholding transforms into the same image (2 Corinthians 3:18); Moses see (Exodus 7:1) and Joshua see (Joshua 6:2) make seeing man's assignment, and the new creation must behold all things new.
+- **Male and female versions of man** — The female is the womb-man version of man with extra storage to incubate; dominion was given to man, not male or female, so women can be rich, pilots, presidents and ministers, with respect retained and dominion not over-exercised.
+- **Renew the mind, ride the Word** — The soul is transformed by renewing the mind (Romans 12:2) and the spirit exercised (1 Timothy 4:7); confessing head-not-tail (Deuteronomy 28:13) and all things are mine (1 Corinthians 3:21-22) is riding.
+- **Creator, not creature** — Balaam answered a donkey because money had taken his mind (Numbers 22); the believer existed in God first and was blessed in heavenly places (Ephesians 1:3), so Lucifer the creature cannot dictate to a creator.
+- **Already in glory** — Moses set up the tabernacle of the congregation and the cloud came there (Exodus 33:7-11); Jesus has brought many sons into glory (Hebrews 2:10), so there are no nineteen steps — we are there now.
+- **Angel drives them out** — God sends His angel to drive out the Jebusite and the rest (Exodus 33:1-3); stubborn Jebusites who set lame and blind against David must go (2 Samuel 5:6-8) before good can be seen.
+- **Milk, honey and the lion** — The land flowing with milk and honey is Zion's dimension: drinking the Word as milk generates honey, and honey was found in Samson's lion (Judges 14:8-9) — what came to kill you can yield your glory. Offence held in the mind chokes encounter and vision.
+
+## Scripture references
+- Ephesians 4:25 — used in the teaching (see scriptures.md for wording and his explanation)
+- Habakkuk 2:14 — used in the teaching (see scriptures.md for wording and his explanation)
+- Luke 18:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Proverbs 10:24 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 2:11 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 8:12-13 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 20:9-10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 10:9-10 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 5:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 John 5:9-11 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 2:1-2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 1:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ecclesiastes 8:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 2:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 5:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 45:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 1:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 4:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 36:9 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 5:14 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 1:9 — used in the teaching (see scriptures.md for wording and his explanation)
+- Zechariah 4:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 22:9-10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 7:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 23:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Revelation 22:1-2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Acts 9:3-4 — used in the teaching (see scriptures.md for wording and his explanation)
+- Exodus 33:20-23 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 1:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 12:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- James 5:14 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 1:1-3 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 1:26-28 — used in the teaching (see scriptures.md for wording and his explanation)
+- Numbers 23:23 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 2:7 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Peter 1:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 3:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 3:9 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 21:11 — used in the teaching (see scriptures.md for wording and his explanation)
+- Luke 5:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 3:18 — used in the teaching (see scriptures.md for wording and his explanation)
+- Exodus 7:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Joshua 6:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Romans 12:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Timothy 4:7 — used in the teaching (see scriptures.md for wording and his explanation)
+- Deuteronomy 28:13 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 3:21-22 — used in the teaching (see scriptures.md for wording and his explanation)
+- Numbers 22:28-30 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 1:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- Exodus 33:7-11 — used in the teaching (see scriptures.md for wording and his explanation)
+- Exodus 33:18 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 2:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- Exodus 33:1-3 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Samuel 5:6-8 — used in the teaching (see scriptures.md for wording and his explanation)
+- Judges 14:8-9 — used in the teaching (see scriptures.md for wording and his explanation)
+
+## Key quotes
+- "Your glory cannot be taken, but the manifestation of the glory of God in your life can be hindered."
+- "God does not grant what is not a desire."
+- "The earth has no problem of glory, because Jesus already resurrected."
+- "Jesus was not crowned; He was a born King."
+- "In the same way, in Christ is in Christ."
+- "Until you can see God in that dark situation, you cannot come out into the light realm."
+- "Anointing doesn't take people far."
+- "In glory realm, you don't lose anything."
+- "If you don't see, God cannot see."
+- "And the dominion mandate was not given to male or female; the dominion mandate was given to man."
+- "So you are not waiting for God to come and ride you; you are wasting your time."
+- "Jesus has brought you in, bringing many sons into glory."
+- "That means what came to kill you, you can kill that thing and take your glory from there."
+- "He didn't meet a man that is crying for blessing, because man was not blessed on the earth; therefore the forces on the earth cannot stop a man who knows he was blessed before coming to the earth."
+- "Lucifer is a creature, so how can a creature dictate for a creator?"

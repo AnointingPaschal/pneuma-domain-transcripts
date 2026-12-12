@@ -1,0 +1,23 @@
+# Notes — Appreciation Brings Multiplication (Queue 311)
+- Video T_tAtbXnO3A, uploaded 2024-12-05, duration 01:32:41 (5561s), title "DAY 35 OF 40 DAYS GYMTONGUING PRAYER MEETING WITH PASTOR BORNGREAT CLEMENT", category 40 Days Gymtonguing Prayers.
+- Speaker: Apostle Borngreat Clement. Evidence: title; at 49:49 he quotes reaction to himself ("Borngreat said this, Borngreat did not say"); at 1:03:03 he thanks God for Pneuma Domain as the church where he can be; first-person references to his children, school runs and his earlier "We don't die here" declaration; testimonies read aloud repeatedly address "my father, Apostle Borngreat Clement" (01:11:22, 01:18:16, 01:22:42, 01:23:28); he hosts, refers to "my secretary" and announces day 35. A second, unidentified voice reads the written testimonies and prayer points; that voice is entirely skipped.
+- Teaching start 44:28: "Hallelujah, praise God. John chapter 6 verse 11: 'And Jesus took the loaves; and when he had given thanks…'" He frames it as continuing the previous day's teaching on thanksgiving. No teaching occurs before this; the first 44 minutes are worship and led prayer points.
+- Teaching end 01:27:50: "God is everywhere, but there are allotted atmospheres that can unlock your own mystery." After that come a declaration, a last testimony and the prophetic closing word to the end of the recording, with no teaching resuming.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality poor (tongues and singing collapse into "[Laughter]" and fragments; Nigerian English, names and places heavily mangled); 3 [unclear] markers remain where truly unintelligible. Body 5,042 words.
+
+## Skipped segments (not transcribed)
+- 00:00–13:05 — opening worship/prayer (captions mostly "[Laughter]", i.e. tongues/prayer vocalisation) and "Hosanna in the highest" singing.
+- 13:05–40:00 — led prayer points for the International Gymtonguing Conference, each anchored on a read scripture (Matthew 14:20-21, Hebrews 12:22, Genesis 30:30, Exodus 31:3, Acts 2:41, Matthew 8:26, Matthew 10:41, with Psalm 81:10 and Ephesians 3:20 in substance): supernatural provision, angelic assistance, guests met at the point of need, wisdom and right attitude for PDM members, strength to finish well, wisdom to utilise occasions with the anointed, impact on Nsukka, clement weather, and right perception towards the anointed; with singing at 21:01–22:14, 29:02–30:28 and 35:51–37:44. These scriptures fall in skipped prayer and are excluded from scriptures.md.
+- 40:14–44:27 — closing of a prayer point, worship in the Holy Ghost and congregational singing.
+- 50:06–50:11 — short general declaration; 52:26–53:40 — declarations and tomorrow's three prayer points (doors of destiny, opportunity and provision for 2025); 56:01–56:06 — short prayer over hearers.
+- 1:05:31–1:09:28 — led prayer for gratitude, singing, restoration declarations, a prophecy to an individual lady about marriage before March, and healing declarations. Romans 8:37 at 1:06:16 falls here and is excluded from scriptures.md.
+- 01:10:01–01:10:08 and 01:10:49–01:11:11 — declaration fragments and a led declaration; 01:11:11–01:12:21 and 01:14:41–01:15:19 — announcements (days remaining, Sunday evening meeting).
+- 01:13:07–01:13:24 — prophetic insight concerning his secretary's family; 01:15:19–01:16:35 and 01:17:41–01:18:08 — prophecy to the pharmacist about a bakery and prayer for her.
+- 01:18:08–01:19:46, 01:22:27–01:25:37 and 01:28:06–01:28:42 — testimonies read aloud, with his prophetic interjections; 01:19:58–01:20:16 and 01:20:37–01:20:56 — led neighbour declarations; 01:26:28–01:26:44 — recounted prophecies to the "stubborn brother".
+- 01:27:50–01:32:38 — closing declaration, last testimony, then the prophetic closing word and led prayer to the end. Genesis 39:21 read at 01:28:42 launches that prophetic word and Matthew 5:14 appears in substance in the led confession at 01:30:21; both fall in skipped segments and are excluded from scriptures.md.
+- Audience responses, applause and music markers throughout.
+
+## Gaps and uncertainties
+- 3 [unclear] markers: 45:30 ("Miss [unclear]"), 58:36 (Pastor Kumuyi's invited guest) and 01:14:13. See corrections.md.
+- Pastor W. F. Kumuyi and Pastor E. A. Adeboye identifications rest on caption fragments plus context (Deeper Life; the tithe-apology story) and are flagged in corrections.md; their reported apologies are kept as his telling, not independently verified quotations.
+- Several names and figures are kept as spoken where uncertain (Chris Royalty, Pastor CJ, Badagry bales, Edu/Unu nicknames, nineteen brothers, thirty-nine stickers), flagged in corrections.md.

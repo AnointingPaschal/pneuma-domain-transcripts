@@ -1,0 +1,162 @@
+# Notable Points — The Glory Light and the Melchizedek Priesthood
+Speaker: Apostle Borngreat Clement · Uploaded 10 December 2024 · Preaching 01:03:13 – 03:37:44
+
+## Points
+- **Back to the Melchizedek priesthood** — Pastor Rhema had taught the Aaronic, Levitical priesthood the day before; tonight God directed him to take the people to the Melchizedek priesthood, because that is where it all began, and every priesthood would be activated from the meeting.
+- **Disciple the next generation** — if you cannot mentor the teenagers now, your gifting cannot grow; fathers of faith must stop coaching and then joining the eleven on the pitch while the players sit on the bench.
+- **The genuine prophetic office teaches** — only Pharisees called Jesus a prophet; He magnified His teaching office and was addressed as Rabbi, and the church Christ is coming to rapture was formed by that rabbi dimension, the priesthood of teaching.
+- **Counsel to ministers' wives** — pursue God as if you have nobody titled around you, because the things of the Spirit do not come by inheritance or by marrying a titled man, but by humility under the Holy Spirit.
+- **The glory light enhances dominion** — one function of the glory light is to enhance the dominion mandate of Genesis 1:26-28; likeness is functionality and image is God's nature and realm, and dominion, not merely earning a living, is the original template.
+- **No more waiting for an angel** — the angel troubling Bethesda was an old-covenant limitation and a prophetic picture of rivers of living water now in Holy Ghost carriers, who stir the gift of God within instead of waiting from outside.
+- **Born a spirit, not insultable** — that which is born of the Spirit is spirit (John 3:6); the dual nature has ceased, a spirit cannot be kidnapped, sick or insulted, and if God is a Spirit and your Father, His children are spirits by definition (John 4:24).
+- **Cast your spirit on the future** — like a photocopying machine, cast your spirit upon a marriage proposal, a relationship or January itself and brood on it as the Spirit hovered upon the waters (Genesis 1:2); prayer is not only for getting things from God.
+- **Glory light brings rest** — eternal life is superior to Lazarus's resuscitation because Lazarus died again, and Christ's yoke gives rest (Matthew 11:28-29); restoration comes from rest, not striving.
+- **John 3:16 is the proposal, 3:17 is the gospel** — verse 16 is a business proposal (world the market, Son the product, whosoever the customer, everlasting life the profit); Jesus was sent into the world, not to the church, and not to condemn, so do not destroy God's customers.
+- **Do not stop at the colonised verse** — people stop at Romans 3:23 and never enter verse 24; popular verses must be read whole, and coded joyful noise (Psalm 100:1) and the sound of Acts 2:2 show everything in the kingdom works by sound and suddenness.
+- **Isaiah 59:19 re-punctuated** — when the enemy shall come in, comma, like a flood: the flood-like rush is the Spirit's action and ours, not the enemy's, and the church has quoted it wrongly for years.
+- **2 Corinthians 4:4, the core text** — glorious light is embedded in the gospel of Christ, not doctrine, and Satan blinds minds lest that light shine in; Jesus was sent into the world to disrupt the blinding.
+- **Choose which light you believe** — glory light or the X-ray, microscope and scan light that reports fibroids and broken bones; none of His bones was broken (Psalm 34:20), and Isaiah 60:1-2 distinguishes darkness covering the land from gross darkness on minds.
+- **Isaiah saw the solution** — Genesis 1:2 darkness on the face of the deep, the Spirit moving on the waters, and Isaiah answering with great light (Isaiah 9:2), the virgin conceiving (7:14) and the government on His shoulder (9:6); Ezekiel was lifted by the Spirit and saw dry bones live, and Jesus was the light of the world (John 9:5).
+- **Abroad is not the mandate** — credit-card and mortgage indebtedness enslaves many abroad while relatives at home will employ returnees; chemical food and cancer belong to that system, while the gospel brings life and immortality to light (2 Timothy 1:9-10, said as 1 Timothy).
+- **One-and-zero, the binary pattern** — ten commandments, Abraham's tenth to Melchizedek (Genesis 14:18-20), the H (five) added to Abram and Sarai making ten, Noah the tenth generation, animals two by two: ten percent is not money but God's system of productivity and multiplication, and Abraham gave, he did not pay, before any law of giving.
+- **Blessed before the earth** — God blessed man before he was on the earth (Genesis 1:28), Psalms opens with a blessed man (Psalm 1:1), and Ephesians 1:3 is past tense: already blessed with all spiritual blessings in heavenly places in Christ, so witches cannot tamper with it.
+- **Light and favour, even in families** — Jacob and Esau struggling in the womb (Genesis 25), El Elyon the Most High God known in every tribe, the believer as God's temple (1 Corinthians 6:19), ye are gods (Psalm 82:6), and Paul at Athens announcing the unknown God with demonstration instead of condemnation (Acts 17).
+- **John and Genesis, one template** — chapter by chapter, in the beginning, chaos and repair, man a living soul, the fall and the Word made flesh, worship, God's grief and Jesus feeding humanity: the Bible is one template opened by God, an endless knowing.
+- **Experience over certificates** — Samuel and Eli, humility in housemanship, Melchizedek's bread and Abraham's rescue mission picturing Jesus rescuing fallen man from the king of Sodom, who pictures Satan.
+- **Kings and priests, sonship that cannot pass** — Revelation 1:6, prophecies shall fail (1 Corinthians 13:8) but the Melchizedek priesthood is for ever (Psalm 110:4); new creation (2 Corinthians 5:17) wipes out forefathers' records, Abraham represents all humanity, and the spirit of antichrist already fights Christ and miracles (1 John 4:2-3).
+- **Your Maker is your husband** — Jeremiah 3:14 and Isaiah 54:5: God is already married to His people, so stop singing as though the Husband is absent; forgive before the sun goes down (Ephesians 4:26), for even Paul and Barnabas had sharp contention and later needed John Mark again.
+- **Grace brought the Gentiles in** — Jesus came only for the lost sheep of Israel (Matthew 15:24), His own received Him not (John 1:11), the invited guests refused the feast, so He formed the folder called Christ into which Jew and Gentile enter as new creation (Galatians 3:28).
+- **Sound mind, word of Christ dwelling richly** — study to show yourself approved, warm the sound mind with the sound word, let the word of Christ dwell in you richly (Colossians 3:16) so Christ increases and the glory light activates; grace lacks nothing (Acts 20:32) and no foundation stands but Christ (1 Corinthians 3:11).
+- **What God buried, man uproots** — law, Aaron's rod and manna in the box (Hebrews 9:4), the strength of sin is the law (1 Corinthians 15:56), and Jesus nailed that barrier to His cross (Colossians 2:14-15; Ephesians 2:14); Mary Magdalene, the elder brother Jesus (John 20:17), friends not servants (John 15:15) and sons led by the Spirit (Romans 8:14) replace the servanthood mentality.
+- **Tithe as ordination, not payment** — Melchizedek initiated Abraham through bread and wine, Abraham refused the king of Sodom's goods, the H in Abraham and Sarah makes ten, and ten is new beginning; do not pay tithe, give tithe, and giving must not be religionised or performed on camera.
+- **The Lion is coming for a lionic church** — Revelation 5:5, brethren not in darkness so that day will not overtake them as a thief (1 Thessalonians 5:2-4), life and immortality, love that does not puncture because of men (Romans 5:5; 1 John 4:8), in His light we see light (Psalm 36:9), the empty box prospering Obed-Edom, Christ in you the hope of glory, and the Spirit quickening mortal bodies (Romans 8:11).
+- **Eternal redemption, plan A not plan B** — the pure heart is dirty before God (Psalm 130:3) and only mercy purifies; know your meeting point with Him who chose you (John 15:16); Christ obtained eternal redemption once and for all (Hebrews 9:12), the Lamb of God (John 1:29) wounded and marred (Isaiah 53; 52:14) so by double jeopardy the believer must not take what Jesus already took.
+- **Justice and mercy, lifted hands, faith powers the prophetic** — Jesus affirmed tithing's principle of justice and mercy (Matthew 23:23), lifted hands make one-and-zero and the shape of H (1 Timothy 2:8), Moses was made a god and Aaron his prophet (Exodus 7:1), and rejecting family responsibility buys poverty while glory light does not know grammar.
+- **A royal priesthood that can teach** — a kingdom of priests and kings (Revelation 5:10), a chosen generation, a royal priesthood (1 Peter 2:9), and where the word of a king is, there is power (Ecclesiastes 8:4): a prophetic ministry that can teach sound doctrine and not continue confusing people.
+
+## Scripture references
+- John 5:2-4 — angel troubling Bethesda (in substance)
+- John 7:38 — rivers of living water (in substance)
+- 2 Timothy 1:6 — stir up the gift of God (quoted, with 1 Timothy 4:14 wording joined)
+- Genesis 1:26-28 — image, likeness and dominion mandate (named, verse 26 quoted)
+- John 3:6 — born of the Spirit is spirit (named and quoted)
+- Exodus 16:33-34 — manna preserved in the pot (in substance)
+- John 6:35 — Bread of Life living inside you (in substance)
+- John 4:24 — God is a Spirit (chapter named, quoted in substance)
+- Genesis 1:2 — earth without form, Spirit hovering (quoted)
+- John 11:43-44 — Lazarus raised, died again (in substance)
+- Matthew 11:28-29 — come unto me, I will give you rest (in substance)
+- John 3:16 — God so loved the world (quoted)
+- John 3:17 — not sent to condemn the world (in substance)
+- Romans 3:23-24 — all have sinned; justified freely (verse 23 quoted)
+- Psalm 100:1 — make a joyful noise (in substance)
+- Acts 2:2 — sound from heaven, rushing mighty wind (in substance)
+- Proverbs 24:1 — do not envy a wicked man (in substance)
+- Isaiah 59:19 — enemy come in, like a flood (quoted, re-punctuated)
+- Hebrews 7:17 — priest for ever after Melchizedek (in substance)
+- 2 Corinthians 4:4 — god of this world blinded minds (in substance, core text)
+- Psalm 34:20 — none of his bones broken (in substance)
+- Isaiah 60:1-2 — arise, shine, thy light is come (quoted)
+- Isaiah 9:2 — people in darkness saw great light (named, in substance)
+- Isaiah 7:14 — a virgin shall conceive (in substance)
+- Isaiah 9:6 — government upon his shoulder (in substance)
+- Ezekiel 2:2 — spirit entered me and lifted me up (in substance)
+- Ezekiel 37:3 — can these bones live (in substance)
+- John 9:5 — I am the light of the world (in substance)
+- 2 Timothy 1:9-10 — life and immortality to light (quoted; said as 1 Timothy)
+- Acts 13:1 — prophets and teachers together (in substance)
+- Exodus 20:1-17 — ten commandments in ten (in substance)
+- Genesis 14:18-20 — Melchizedek, Abraham's tenth (in substance)
+- Genesis 17:5, 15 — Abram to Abraham, Sarai to Sarah (in substance)
+- Genesis 5:32 — Noah, tenth generation (in substance)
+- John 8:58 — before Abraham was, I am (in substance)
+- Hebrews 7:9-10 — Levi paid tithes in Abraham (in substance)
+- Genesis 6:19-20 — animals two by two (in substance)
+- Psalm 1:1 — blessed is the man (in substance)
+- Ephesians 1:3 — blessed with all spiritual blessings (quoted)
+- Genesis 8:22 — seedtime and harvest (in substance)
+- Genesis 25:23, 28 — two nations in thy womb; Isaac loved Esau (in substance)
+- Genesis 14:19 — blessed be Abraham of the Most High God (in substance)
+- 1 Corinthians 6:19 — temple of the Holy Ghost (in substance)
+- Psalm 82:6 — ye are gods (in substance)
+- Acts 17:22-23 — altar to the unknown God (in substance)
+- John 1:1; Genesis 1:1 — in the beginning (in substance, paired)
+- Genesis 2:7 — man became a living soul (in substance)
+- John 1:14 — Word made flesh (in substance)
+- John 2:11 — beginning of miracles at Cana (in substance)
+- Genesis 4:4 — worship system introduced (in substance)
+- Genesis 6:6 — it repented the Lord (in substance; placed in Genesis 5 as spoken)
+- John 6:11 — feeding of the multitude (in substance; spoken as John 5)
+- 1 Samuel 3:10 — Samuel and Eli (in substance)
+- Genesis 14:14-16 — Abraham rescuing Lot (in substance)
+- Revelation 1:6 — kings and priests unto God (in substance)
+- 1 Corinthians 13:8 — prophecies shall fail (in substance)
+- Psalm 110:4 — priest for ever after Melchizedek (in substance)
+- 2 Corinthians 5:17 — new creature in Christ (quoted)
+- Genesis 14:11 — goods of Sodom and Gomorrah (slide read aloud)
+- Galatians 5:6 — neither circumcision nor uncircumcision avails (in substance)
+- Colossians 3:11 — Christ is all, and in all (in substance)
+- 1 John 4:2-3 — spirit of antichrist (in substance)
+- Jeremiah 3:14 — I am married unto you (named and read)
+- Isaiah 54:5 — thy Maker is thine husband (named and read)
+- Acts 15:39 — sharp contention, Barnabas and Paul (in substance)
+- 2 Timothy 4:11 — bring John Mark, he is profitable (in substance)
+- Ephesians 4:26 — let not the sun go down upon wrath (in substance)
+- John 4:22 — salvation is of the Jews (in substance)
+- Matthew 15:24 — lost sheep of the house of Israel (in substance)
+- Matthew 22:9 — wedding feast, go to the streets (in substance)
+- John 1:11 — his own received him not (named and read)
+- 2 Timothy 2:15 — study to show yourself approved (in substance)
+- 2 Timothy 1:7 — sound mind (in substance)
+- Galatians 3:28 — neither Jew nor Gentile (in substance)
+- Hebrews 12:2 — author and finisher (in substance)
+- Ephesians 4:20 — ye have not so learned Christ (in substance)
+- Colossians 3:16 — word of Christ dwell in you richly (quoted)
+- Acts 20:32 — word of his grace able to build you up (quoted)
+- 1 Corinthians 3:11 — no other foundation but Christ (in substance)
+- Hebrews 9:4 — ark contents: manna, rod, tables (in substance)
+- 1 Corinthians 15:56 — strength of sin is the law (in substance)
+- Colossians 2:14-15 — law nailed to His cross (named)
+- Ephesians 2:14 — middle wall of partition (in substance)
+- Luke 8:2 — Mary Magdalene, seven demons cast out (in substance)
+- John 20:17 — touch me not; my brethren (in substance)
+- John 15:15 — no longer servants, but friends (in substance)
+- Romans 8:14 — led by the Spirit, sons of God (in substance)
+- John 8:44 — father of lies (in substance)
+- John 10:10 — thief cometh to steal (in substance)
+- Revelation 5:5 — Lion of the tribe of Judah (in substance)
+- 1 Thessalonians 5:2-4 — not in darkness, day as a thief (read)
+- Philippians 3:10 — power of his resurrection (in substance)
+- 1 John 4:8 — he that loveth not knoweth not God (in substance)
+- Psalm 36:9 — in thy light shall we see light (in substance)
+- Romans 5:5 — love of God shed abroad (named and quoted)
+- 2 Samuel 6:11 — ark in Obed-Edom's house (in substance)
+- Colossians 2:9 — fullness of the Godhead bodily (in substance)
+- Colossians 1:27 — Christ in you, hope of glory (in substance)
+- Romans 8:11 — Spirit shall quicken mortal bodies (in substance)
+- Malachi 3:10 — tithe into the storehouse (in substance)
+- Psalm 130:3 — if thou mark iniquities, who shall stand (in substance)
+- John 15:16 — ye have not chosen me (in substance)
+- Genesis 2:9 — tree of life, tree of knowledge (in substance)
+- Hebrews 9:12 — eternal redemption once and for all (in substance)
+- John 1:29 — behold the Lamb of God (named and quoted)
+- Isaiah 53:4-5 — wounded for our transgressions (in substance)
+- Isaiah 52:14 — visage marred beyond recognition (in substance)
+- Matthew 23:23 — tithing, justice and mercy (in substance, screen text)
+- 1 Timothy 2:8 — lift up holy hands (in substance)
+- Genesis 12:3 — in thee shall all families be blessed (in substance)
+- Exodus 7:1 — I have made thee a god to Pharaoh (in substance)
+- Revelation 5:10 — kingdom of priests and kings (in substance)
+- 1 Peter 2:9 — chosen generation, royal priesthood (in substance)
+- Ecclesiastes 8:4 — where the word of a king is, there is power (named and quoted)
+
+## Key quotes
+- "The church is going back to the Melchizedek priesthood, because that is where it all began."
+- "Jesus did not present Himself as a prophet; He magnified His teaching office, so they addressed Him as Rabbi."
+- "The glory light has a lot of functionality, and one of such functions is that it enhances the dominion mandate."
+- "If you are born again, you are not insultable."
+- "The glory light brings you to a place of rest."
+- "You either live by glory light or you live by any other source of light."
+- "The Melchizedek priesthood is where the Messiah was birthed into humanity, because He came to die for humanity."
+- "The Melchizedek priesthood is an eternal one; it existed before the Aaronic."
+- "We are looking forward to a prophetic ministry that can teach as well, and not continue confusing people."

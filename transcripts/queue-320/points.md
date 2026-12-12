@@ -1,0 +1,107 @@
+# Notable Points — Functioning in Your Authority as a Believer
+Speaker: Apostle Borngreat Clement · Uploaded 12 December 2024 · Preaching 33:44 – 02:29:25
+
+## Points
+- **Called unto authority** — Opening from Luke chapter 10, he teaches that a believer has authority, is in authority, is with authority and is authority himself; functioning in that template is the believer's calling, and the teaching can make the supernatural out of a man.
+- **Inferiority, eye service, ignorance, wickedness** — Believers who talk well but shrink where they must act for heaven are held back by these templates, and by religion that keeps them relaxed under the word.
+- **Faith must be communicated** — Faith is the response of the human spirit to the word of God, and the communication of faith becomes effectual when it is spoken in faith language, not merely felt (Philemon 1:6). He speaks from what God told him — blessed going out and coming in — not from his pocket or government (Deuteronomy 28:6), and the mind of the soul must align with the mind of Christ and of the spirit (1 Corinthians 2:16).
+- **Speak to the mountain** — Believers are calibrated to speak to the mountain, not about it; speaking about the problem does not solve it (Mark 11:23). Knowledge enhances authority, and acting on it activates it: when you know, you function.
+- **Delegated authority before the cross** — Jesus sent the seventy and they returned with demons subject in His name before He had died (Luke 10:1, 10:17, 10:19). Miracles do not prove God's approval — Judas the thief and Thomas without faith got results — because obedience to "Go" activated the authority (Matthew 28:19).
+- **Signs identify believers** — "These signs shall follow them that believe" means this is how you identify believers: in His name they cast out devils and blind eyes and deaf ears open (Mark 16:17). Authority is not confined to pastors while the laity are talked out of the supernatural.
+- **Baptised into His name** — Israel was baptised unto Moses and we are baptised unto Christ, so His name is your name and the devil sees you as Christ (1 Corinthians 10:2; Galatians 3:27). Names written in heaven mean accredited, registered agents, not merely people hoping to make heaven (Luke 10:20); introduce heaven to earth now.
+- **Heaven cannot contain Him** — The heaven of Genesis 1:1 is the covering Moses captured, and God existed before it; heaven is His throne and earth His footstool, and no auditorium can contain Him (Isaiah 66:1). A physical building cannot contain Him, but your body can.
+- **The mystery: Christ in you** — The mystery hidden from ages is Christ in you, the hope of glory (Colossians 1:26-27; 1 Timothy 3:16). Abraham looked for a physical city (Hebrews 11:10), David's hands were full of blood and Solomon built the temple as a type of Christ (1 Chronicles 28:3; 2 Samuel 12:18; 1 Kings 3:4-5), yet Solomon's wisdom is nothing beside the wisdom the believer now is (1 Corinthians 1:30).
+- **Fullness, not property** — The fullness of the Godhead dwells in Christ bodily and He entered us with that fullness, so there is no room for fight or competition with the same God in another person (Colossians 2:9). Material things cannot fill man's vacuum; of His fullness we have received grace upon grace, something more than money and gold (John 1:16).
+- **Freely received, freely given** — His calling is to train men, not hide information or chase titles of canon, venerable or bishop (Matthew 10:8). Authority was given not to keep and brag with, but to keep government and society in order.
+- **Under authority** — Authority does not work where a man is not fully under one: the centurion was a man under authority (Matthew 8:9), the seven sons of Sceva failed because Paul acted under Jesus and Jesus under God (Acts 19:15-16), and Moses needed the name I AM as his cover before Pharaoh (Exodus 3:13-14). The unsubmitted authority becomes unauthorised authority.
+- **The answer is in the question** — "Who do men say I am?" carries the I AM of sonship, and Peter picked it up (Matthew 16:13-17); Ezekiel, asked whether the bones could live, said he did not know instead of picking the answer from the question (Ezekiel 37:3). That is how to dialogue with God.
+- **Encounter, simplicity and the carrier** — His morning encounter, the addiction clinic burden and the simplicity of telling the devil to go without negotiation all serve one point: stand on the word (Mark 16:17). The spirit on Moses was shared with the seventy (Numbers 11:17), and Elijah's portion on others caused commotion where he was calm, because the carrier's personality and capacity matter (1 Kings 19:16-17; 2 Kings 2:9).
+- **Decree, blended by meditation** — God rules by decrees and gave believers the assurance to decree a thing and see it established (Job 22:28-29), but the word must be blended into the human spirit by meditation, like a homogenised smoothie. Meditate on John 3:16 instead of circumstances, and look unto Him (Psalm 34:5); the last meditation before sleep gates dreams (Ecclesiastes 5:3).
+- **Practise His presence, voice it** — Brother Lawrence and Saint Francis of Assisi practised and confessed Christ's presence everywhere. What you do not voice cannot be established on the earth; authority must be spoken over and over until it becomes part of you.
+- **A generation must take over** — Children, families, institutions, ministry and the nation all need a trained generation to succeed; ex-politicians still in government and miracle-centre parenting show what happens when process is bypassed. Do not joke with any nation that can pray.
+- **Authority and decree over the nation** — Every tribe is big enough to be a nation, pastors must know history, and there is no tribalism in the kingdom; the only fight is the good fight of faith (1 Timothy 6:12). God rules by "let there be" decrees (Genesis 1:3), and the believer's decree, stood upon, shall stand.
+- **Host divinity, not sickness** — The body is the temple of the Holy Spirit, so sickness is commanded out before it shows up, not only in emergencies (1 Corinthians 6:19). The ability to raise the dead must be exercised by confession for forty days beforehand, because there is no bluffing in the kingdom (Matthew 10:8).
+- **Boldness** — Satanic agents advertise boldly while believers hide a pocket Bible; whoever is ashamed of Jesus in public, He will deny (Mark 8:38). He looks for a generation that will leave its phone number at the teaching hospital for impossible cases, because authority was given to man, not to lion or goat (Luke 10:19).
+- **Image is the extra** — Man and animals were created the same day and animals have a soul, which is why their blood could appease in sacrifice (Genesis 1:24-28; Leviticus 17:11), but God put His image in man as the extra that grounds authority. Dominion is the power or right to rule, and the ruler decides what happens in his domain.
+- **Honour known, or beasts** — The Pharisees asked by whose authority Jesus acted (Matthew 21:23), and a man in honour who does not know it is like the beasts that perish — he cited it as Proverbs; the wording is Psalm 49:20. The seventy's demons were subject, and the believer is God's accredited, fully licensed agent (Luke 10:17-20).
+- **Power, which is authority** — The "and" means "which is": power which is authority, and God's absolute instructions make the believer's instructions in His stead absolute (Luke 9:1; Luke 10:19). Do not talk failure; submit to the authority of God's word and your eyes will see yourself as you are.
+- **Religion versus becoming authority** — Catholic upbringing, mass serving and the name Boniface are his own story, and the point is not fighting a church but refusing to remain under religion. A man cannot bind authority; he becomes authority, as apostolic authority discerned the damsel with the spirit of divination using church language (Acts 16:16-18).
+- **Eyes opened to unsearchable riches** — Ephesians 3:9 is the apostolic template, to make men see; that is why people are warned not to come and learn. Authority has been given over the very thing troubling you, so exercise it in Jesus' name instead of running to candle prayer houses.
+- **Beyond fellowship** — The aim of God in creating man is beyond fellowship; fellowship and meditation generate power to move in absolute dominion, so that God sees you do what He does. Parenting, his mother's coins, the soup and his police uncle's marked schnapps bottle all illustrate training, process and a brain cleared by being talked to, not only by flogging.
+- **Giving, sincerity and God's nature** — The Kogi State University function, checkpoint and car-giving stories teach that stinginess does not manifest God's nature, for God so loved the world that He gave (John 3:16). Image is God's nature and character, likeness is functionality, and man was made someone like God Himself (Genesis 1:26-28); God neither sleeps nor slumbers (Psalm 121:4), and Lazarus "sleeps" (John 11:11).
+- **Master of the earth** — Whoever God is, is how He made you: authority on earth, master of all life on earth, in sky and sea (Genesis 1:26-28). Adam named the animals and God did not obstruct him (Genesis 2:19-20), because the dominion mandate applies whether born again or not.
+- **Only access, yet God of all flesh** — Jesus is the way, the truth and the life, the only access to the Father (John 14:6), yet God is God of all flesh and cannot be customised by giving (Jeremiah 32:27). In Christ a man is a new creation (2 Corinthians 5:17), translated into the kingdom of His dear Son (Colossians 1:13), and Christ, not denominational labels, is the common factor.
+- **"Over" eight times** — The word "over" in the Living Bible rendering appeared eight times, meaning on top, in control, in charge of destiny, territory and family, until you become the prophet of your family (Genesis 1:26-28). Creation is meant to obey you, and the recording ends mid-teaching on the rain obeying when we speak.
+
+
+## Scripture references
+- Philemon 1:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Deuteronomy 28:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 2:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Mark 11:23 — used in the teaching (see scriptures.md for wording and his explanation)
+- Luke 10:19 — used in the teaching (see scriptures.md for wording and his explanation)
+- Luke 10:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Luke 10:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 28:19 — used in the teaching (see scriptures.md for wording and his explanation)
+- Mark 16:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 10:2 — used in the teaching (see scriptures.md for wording and his explanation)
+- Galatians 3:27 — used in the teaching (see scriptures.md for wording and his explanation)
+- Luke 10:20 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 1:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Isaiah 66:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 1:26-27 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Timothy 3:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Hebrews 11:10 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Chronicles 28:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Samuel 12:18 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Kings 3:4-5 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 1:30 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 2:9 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 1:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 10:8 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 8:9 — used in the teaching (see scriptures.md for wording and his explanation)
+- Acts 19:15-16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Exodus 3:13-14 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 16:13-17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ezekiel 37:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- Numbers 11:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Kings 19:16-17 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Kings 2:9 — used in the teaching (see scriptures.md for wording and his explanation)
+- Job 22:28-29 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 3:16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 34:5 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ecclesiastes 5:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Timothy 6:12 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 1:3 — used in the teaching (see scriptures.md for wording and his explanation)
+- 1 Corinthians 6:19 — used in the teaching (see scriptures.md for wording and his explanation)
+- Mark 8:38 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 1:24-28 — used in the teaching (see scriptures.md for wording and his explanation)
+- Leviticus 17:11 — used in the teaching (see scriptures.md for wording and his explanation)
+- Matthew 21:23 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 49:20 — used in the teaching (see scriptures.md for wording and his explanation)
+- Luke 9:1 — used in the teaching (see scriptures.md for wording and his explanation)
+- Acts 16:16-18 — used in the teaching (see scriptures.md for wording and his explanation)
+- Ephesians 3:8-9 — used in the teaching (see scriptures.md for wording and his explanation)
+- Exodus 14:15-16 — used in the teaching (see scriptures.md for wording and his explanation)
+- Psalm 121:4 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 11:11 — used in the teaching (see scriptures.md for wording and his explanation)
+- Genesis 2:19-20 — used in the teaching (see scriptures.md for wording and his explanation)
+- John 14:6 — used in the teaching (see scriptures.md for wording and his explanation)
+- Jeremiah 32:27 — used in the teaching (see scriptures.md for wording and his explanation)
+- 2 Corinthians 5:17 — used in the teaching (see scriptures.md for wording and his explanation)
+- Colossians 1:13 — used in the teaching (see scriptures.md for wording and his explanation)
+
+## Key quotes
+- "Faith is the response of the human spirit to the word of God."
+- "Speaking about the problem does not solve the problem, but speaking to the problem the word of God brings that mountain down."
+- "What enhances a believer's authority is knowledge."
+- "That you do miracles does not mean you have God's approval."
+- "A physical building cannot contain Him, but your body can contain Him."
+- "You do not just have wisdom; you are wisdom."
+- "It takes a man under authority to command authority."
+- "The unsubmitted authority becomes unauthorised authority."
+- "What you do not voice cannot be established on the earth."
+- "There is no bluffing in the kingdom."
+- "Having dominion is having the power or right to rule."
+- "The aim of God in creating man is beyond fellowship; it is to move in absolute dominion."
+- "Creation is meant to obey you."

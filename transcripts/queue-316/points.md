@@ -1,0 +1,112 @@
+# Notable Points — Riding the Cloud
+Speaker: Apostle Borngreat Clement and Pastor Rhema Clement · Uploaded 9 December 2024 · Preaching 01:06:29 – 04:31:53
+
+## Points
+- **Custodians of glory** — Apostle Borngreat opens the teaching: camp meetings hear God in another dimension, and believers are the embodiment and custodians of His glory, revealed to themselves in the finished work so they escape religion.
+- **"Why persecutest thou me?"** — Jesus identified with His people in Acts 9, calling persecution of them persecution of Himself; religion says "we are nothing" and adds nineteen steps toward what Jesus already accomplished (Hebrews 2:10, bringing many sons to glory).
+- **Peter's shadow** — The early apostles were powerful because they saw themselves in the picture and reality of redemption (Acts 5:15).
+- **A childish heart** — Glory requires a childlike, malleable heart, free of "man-eria", his coined word for consciousness of men that blocks receiving from God.
+- **One-on-one compassion** — Illustrated by the sick, hungry girl he helped personally: be sensitive and attentive; love does not need a platform or a second invitation.
+- **Timing of entrance** — Territories seen in encounters may take ten to fifteen years to enter physically; do not rush for a platform, and an impartation (his day-thirty-six encounter in a forty-day fast, followed by two deaths in a week) is not instant manifestation.
+- **Servitude pumps impartation** — Serve loyally in a local assembly and unit where the flesh is handled; impartation is pumped into the natural realm through servitude, and seventeen years of deposit cannot be taken by attending one programme.
+- **Faith by hearing** — Hearing his pastor's million-naira phone calls as a student upgraded his faith (Romans 10:17); an envious heart blocks realms.
+- **Riding the glory cloud** — Pastor Rhema's main message: the glory cloud is the presence of I AM, not a physical cloud; Adam and Eve were born into it and became spiritually naked when it lifted at sin (Genesis 3:7; Romans 3:23).
+- **Presence through blood** — God appears in the cloud upon the mercy seat (Leviticus 16:2); the cloudy pillar descended and the Lord talked with Moses (Exodus 33:9); David saw there is nowhere to flee from His presence (Psalm 139:7).
+- **A better dispensation** — The Holy Ghost birthed the church (Acts 2:2); Israel under the cloud ate and drank from the rock that was Christ yet many died (1 Corinthians 10:1-5), but believers are baptised with the Holy Ghost and fire (Matthew 3:11), feed on Jesus the bread of life (John 6:35), and carry rivers within (John 7:38).
+- **Blood generates the cloud** — Passover blood on the lintel preceded the pillar of cloud (Exodus 12:7); incense and blood within the veil made the cloud over the mercy seat (Leviticus 16:12-14); entering anyhow killed Aaron's sons (Leviticus 10:1-2); Solomon's sacrifice brought glory that filled the temple (2 Chronicles 7:1-2).
+- **Sons, not servants** — Moses was a servant, Jesus the Son (Hebrews 3:5-6); God took of Moses' spirit for seventy men (Numbers 11:25); believers are the joy set before Jesus (Hebrews 12:2), children of the laughing Father (Psalm 2:4), accepted in the Beloved (Ephesians 1:6), boasted of more than Job (Job 1:8).
+- **The veil torn by God** — God Himself tore the veil at Jesus' death (Matthew 27:51), waiting for the new creation; He who spared not His Son will freely give all things (Romans 8:32), and the cross proves His love.
+- **Animal blood could not finish sin** — The blood of bulls and goats cannot take away sins (Hebrews 10:4); heavenly things needed better sacrifices (Hebrews 9:23); Jesus entered once by His own blood (Hebrews 9:12) and put away sin (Hebrews 9:26).
+- **Born into presence** — New creatures in Christ (2 Corinthians 5:17), saints raised and Abraham redeemed by blood reaching back and forward (Matthew 27:52-53), joint-heirs (Romans 8:17), believing and confessing (Romans 10:10).
+- **God's kind** — Kind after kind (Genesis 1:24) and His word above His name (Psalm 138:2) mean God cannot birth mere men; now are we the sons of God (1 John 3:2), beholding with open face (2 Corinthians 3:18), as He is so are we (1 John 4:17), unlike veiled Moses (Exodus 34:33-35); train the body (1 Corinthians 9:27) and come boldly to the throne of grace (Hebrews 4:16).
+- **Constant presence** — "I will never leave thee, nor forsake thee" (Hebrews 13:5): goat's blood gave one year's assurance, Jesus' blood gives eternal assurance; condemnation dulls sensitivity but does not remove presence.
+- **Separation, consecration, preservation** — Goshen spared the plagues (Exodus 8:22); Sinai consecrated by presence (Exodus 19:12-13); the cloud behind Israel, light to them and darkness to Egypt (Exodus 14:19-20); first light was presence (Genesis 1:3); manna preserved in the ark (Exodus 16:33-34).
+- **Ride, do not wait** — With the mind of Christ (1 Corinthians 2:16), health and prosperity (3 John 1:2), dominion (Genesis 1:28) and a seat with Christ (Ephesians 2:6), sons direct the cloud and follow its leading (Exodus 40:36-38; Romans 8:14).
+- **Paths of righteousness** — Righteousness has many paths (Psalm 23:3; Proverbs 8:20): marketplace, pulpit or kingdom finance; the Samaritan woman shows God's kingdom strategy (John 4:39); love constrains (2 Corinthians 5:14); abide in your calling (1 Corinthians 7:20); planted like a tree (Psalm 1:3).
+- **In Him we live** — Paul used the unknown-God altar for the kingdom (Acts 17:23) and confessed "in him we live, and move, and have our being" (Acts 17:28); the wicked have no peace (Isaiah 57:21), while Samson's authority and dunamis (Judges 15:15; 16:3) picture sons under the cloud.
+- **Build men, give freely** — Apostle Borngreat closes to ministers: ministry is not public need; build men for permanent fruit and freely give what was freely received (Matthew 10:8).
+- **Camp-ground consecration** — Camp meeting is not comfort; the battle you pass through reveals where God is taking you, so consecrate for the coming year.
+- **Breath, signs and celebration** — God's breath made dust live (Genesis 2:7) and He gives a new heart (Ezekiel 36:26); signs follow believers (Mark 16:17), so recognise your grace, celebrate the gift in others, defend the gospel, and practise prosperity by giving rather than only praying.
+- **Street evangelism** — Evangelism is winning people to Christ and blessing them, not moving people between churches.
+
+## Scripture references
+- Acts 9:4-5 — "why persecutest thou me?" (in substance)
+- Hebrews 2:10 — bringing many sons unto glory (in substance)
+- Acts 5:15 — Peter's shadow healing the sick (in substance)
+- Romans 10:17 — faith cometh by hearing (in substance)
+- Genesis 3:7 — they knew that they were naked (in substance)
+- Romans 3:23 — come short of the glory of God (named)
+- Leviticus 16:2 — I will appear in the cloud upon the mercy seat (named)
+- Exodus 33:9 — the cloudy pillar descended (named)
+- Psalm 139:7 — whither shall I flee from thy presence? (named)
+- Acts 2:2 — the Holy Ghost came (in substance)
+- 1 Corinthians 10:1-5 — under the cloud; that rock was Christ (named)
+- Matthew 3:11 — baptize with the Holy Ghost, and with fire (in substance)
+- John 6:35 — I am the bread of life (in substance)
+- John 7:38 — rivers of living water (in substance)
+- Exodus 12:7 — blood on the door posts (in substance)
+- Leviticus 16:12-14 — incense cloud and blood on the mercy seat (named)
+- Leviticus 10:1-2 — Aaron's sons and strange fire (in substance; cited as Leviticus 16:1-2)
+- 2 Chronicles 7:1-2 — the glory of the LORD filled the house (in substance)
+- Hebrews 3:5-6 — Moses a servant, Christ a son (in substance)
+- Numbers 11:25 — of Moses' spirit upon seventy men (in substance)
+- Hebrews 12:2 — for the joy set before him (in substance)
+- Psalm 2:4 — he that sitteth in the heavens shall laugh (in substance)
+- Matthew 27:51 — the veil of the temple was rent (in substance)
+- Ephesians 1:6 — accepted in the beloved (in substance)
+- Job 1:8 — hast thou considered my servant Job? (in substance)
+- Romans 8:32 — he that spared not his own Son (named)
+- Hebrews 10:4 — blood of bulls and goats cannot take away sins (named)
+- Hebrews 9:23 — patterns purified, heavenly things with better sacrifices (named)
+- Hebrews 9:12 — by his own blood he entered in once (named)
+- Hebrews 9:26 — put away sin by the sacrifice of himself (named)
+- 2 Corinthians 5:17 — a new creature in Christ (in substance)
+- Matthew 27:52-53 — saints arose (in substance)
+- Romans 8:17 — joint-heirs with Christ (in substance)
+- Romans 10:10 — believeth unto righteousness, confession unto salvation (in substance)
+- Genesis 1:24 — kind after kind (in substance)
+- Psalm 138:2 — magnified thy word above all thy name (in substance)
+- 1 John 3:2 — now are we the sons of God (named)
+- 2 Corinthians 3:18 — beholding with open face (named; mis-said once as 3:8)
+- 1 John 4:17 — as he is, so are we in this world (in substance)
+- Exodus 34:33-35 — Moses' veiled, shining face (in substance)
+- 1 Corinthians 9:27 — body brought into subjection (in substance)
+- Hebrews 4:16 — throne of grace (in substance)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (cited as 13:6)
+- Exodus 8:22 — Goshen spared the plague (in substance)
+- Exodus 19:12-13 — Sinai set apart (in substance)
+- Exodus 14:19-20 — pillar of cloud behind Israel (named from verse 17)
+- Genesis 1:3 — let there be light (in substance)
+- Exodus 16:33-34 — manna laid up before the LORD (in substance)
+- 1 Corinthians 2:16 — we have the mind of Christ (in substance)
+- 3 John 1:2 — prosper and be in health (in substance)
+- Genesis 1:28 — dominion mandate (in substance)
+- Ephesians 2:6 — seated together in heavenly places (in substance)
+- Exodus 40:36-38 — cloud taken up, Israel journeyed (in substance)
+- Romans 8:14 — led by the Spirit of God (named)
+- Psalm 23:3 — paths of righteousness (named)
+- John 4:39 — Samaritans believed through the woman (in substance)
+- 2 Corinthians 5:14 — the love of Christ constraineth us (in substance)
+- Proverbs 8:20 — I lead in the way of righteousness (named)
+- 1 Corinthians 7:20 — abide in the same calling (in substance)
+- Psalm 1:3 — tree planted by the rivers of water (named by reference)
+- Acts 17:23 — altar to the unknown God (named)
+- Acts 17:28 — in him we live, and move, and have our being (named)
+- Isaiah 57:21 — no peace to the wicked (in substance)
+- Judges 15:15 — jawbone of an ass, a thousand men (in substance)
+- Judges 16:3 — Samson carried the gate (in substance)
+- Matthew 10:8 — freely ye have received, freely give (in substance)
+- Genesis 2:7 — breathed into his nostrils the breath of life (in substance)
+- Ezekiel 36:26 — a new heart will I give you (in substance)
+- Mark 16:17 — these signs shall follow them that believe (in substance)
+
+## Key quotes
+- "We are the custodians of this glory."
+- "God may put it on you by impartation, but to pump it into the natural realm, go for servitude."
+- "The glory cloud is the presence of I AM; it is not the physical cloud."
+- "The presence is generated by the blood."
+- "God has proved His love; the proof is the cross that Jesus died there."
+- "I am the love of God."
+- "Is the blood of Jesus lesser than the blood of a goat?"
+- "God does not drag; He does not kick."
+- "Evangelism is you winning people to Christ, blessing them and going."
