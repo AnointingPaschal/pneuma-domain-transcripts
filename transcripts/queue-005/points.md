@@ -23,5 +23,3 @@ Speaker: Apostle Borngreat Clement · Uploaded 11 November 2020 · Preaching 03:
 
 ## Key quotes (as captioned)
 
-- "come, let us reason together"
-- "the eyes of your understanding being enlightened"
