@@ -244,3 +244,8 @@
     }
   }
 })();
+
+/* hero photo slideshow */
+(function(){var w=document.querySelector("[data-slides]");if(!w)return;var s=w.querySelectorAll(".hs");if(s.length<2)return;
+if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;var i=0;
+setInterval(function(){s[i].classList.remove("on");i=(i+1)%s.length;s[i].classList.add("on")},6500)})();

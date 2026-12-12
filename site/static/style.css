@@ -633,7 +633,9 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;back
 /* ---------- dark hero with the preacher's photograph ---------- */
 .hero{background:#061326;color:#fff;overflow:hidden;border-radius:0 0 36px 36px;padding-bottom:64px}
 .hero-photo{position:absolute;inset:0;z-index:-2;overflow:hidden;background:#061326}
-.hero-photo img{position:absolute;right:max(0px,calc((100vw - 1100px)/2 - 40px));top:0;height:100%;width:auto;min-width:62%;object-fit:cover;object-position:50% 0%;filter:saturate(.92) contrast(1.04);opacity:.9}
+.hero-photo .hs{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%;opacity:0;transform:scale(1.04);transition:opacity 1.6s ease,transform 8s ease-out;filter:saturate(.95) contrast(1.04)}
+.hero-photo .hs.on{opacity:.92;transform:scale(1.12)}
+@media(prefers-reduced-motion:reduce){.hero-photo .hs{transition:opacity .01s;transform:none!important}}
 .hero-photo::after{content:"";position:absolute;inset:0;background:
   linear-gradient(90deg,rgba(6,19,38,.98) 0%,rgba(6,19,38,.9) 34%,rgba(6,19,38,.58) 62%,rgba(6,19,38,.5) 100%),
   linear-gradient(180deg,rgba(6,19,38,.55) 0%,rgba(6,19,38,.05) 34%,rgba(6,19,38,.7) 100%),
@@ -656,5 +658,21 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;back
 .hero .p-glass{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.34);box-shadow:none}
 .hero .p-glass:hover{background:rgba(255,255,255,.22);color:#fff}
 .hero .sk{border-color:rgba(255,255,255,.92)}
-@media(max-width:979px){.hero-photo img{right:0;min-width:100%;object-position:50% 8%;opacity:.55}}
+@media(max-width:979px){.hero-photo .hs{object-position:55% 30%}.hero-photo .hs.on{opacity:.55}}
 @media(max-width:700px){.hero{border-radius:0 0 26px 26px}.hero-photo::after{background:linear-gradient(180deg,rgba(6,19,38,.82),rgba(6,19,38,.78) 55%,rgba(6,19,38,.92))}}
+
+/* ---------- compact series accordion ---------- */
+.sgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;align-items:start;margin:24px 0 14px}
+.sacc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh-1);overflow:hidden}
+.sacc[open]{border-color:rgba(45,114,183,.35);box-shadow:var(--sh-2)}
+.sacc summary{list-style:none;display:flex;align-items:center;gap:11px;padding:10px 13px;cursor:pointer}
+.sacc summary::-webkit-details-marker{display:none}
+.sacc .series-thumb{width:52px;border-width:2px}
+.sacc-t{flex:1;min-width:0}
+.sacc-t b{display:block;font-weight:600;font-size:13px;line-height:1.2;color:var(--ink);text-wrap:balance}
+.sacc .count-pill{margin-top:3px}
+.sacc-chev{width:22px;height:22px;flex:none;display:grid;place-items:center;border-radius:50%;background:#eef3fa;color:var(--blue,#2D72B7);transition:transform .3s}
+.sacc-chev svg{width:12px;height:12px}
+.sacc[open] .sacc-chev{transform:rotate(180deg)}
+.sacc-body{padding:0 13px 8px;border-top:1px solid var(--line)}
+@media(max-width:760px){.sgrid{grid-template-columns:minmax(0,1fr)}}

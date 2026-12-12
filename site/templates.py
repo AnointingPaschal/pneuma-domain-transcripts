@@ -188,13 +188,42 @@ def note_box(text=NOTE):
     return f'<div class="note">{ico("info")}<div><b>A note on accuracy.</b> {esc(text)}</div></div>'
 
 
+_NUM = r"(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)"
+
+
+_ALIASES = {"the creativity of faith": "Creativity in Faith"}
+
+
+def _series_base(title):
+    t = re.sub(r"\s*\(\s*(?:part|pt)\s*" + _NUM + r"\s*\)\s*$", "", title, flags=re.I)
+    t = re.sub(r"\s+(?:part|pt)\s*" + _NUM + r"\s*$", "", t, flags=re.I)
+    t = re.sub(r"\s+\d+\s*$", "", t)
+    t = t.strip()
+    return _ALIASES.get(t.lower(), t)
+
+
 def group_series(messages):
+    """Group by title family. Every message lands in some group; use
+    real_series() for the groups that are genuinely series (2+ messages)."""
+    bases = [(m, _series_base(m["display_title"])) for m in messages]
+    # "Topic: subtitle" titles join the topic's series when others share the topic
+    prefix_count = {}
+    for _, b in bases:
+        if ": " in b:
+            k = _ALIASES.get(b.split(": ", 1)[0].strip().lower(), b.split(": ", 1)[0].strip())
+            prefix_count[k] = prefix_count.get(k, 0) + 1
     series = {}
-    for m in messages:
-        base = re.sub(r"\s+(?:part|pt)\s*(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s*$", "",
-                      m["display_title"], flags=re.I).strip()
-        series.setdefault(base, []).append(m)
+    for m, b in bases:
+        if ": " in b:
+            k = _ALIASES.get(b.split(": ", 1)[0].strip().lower(), b.split(": ", 1)[0].strip())
+            if prefix_count.get(k, 0) >= 2:
+                b = k
+        series.setdefault(b, []).append(m)
     return series
+
+
+def real_series(messages):
+    return {b: ms for b, ms in group_series(messages).items() if len(ms) >= 2}
 
 
 def srow(m, right=None):
@@ -210,17 +239,20 @@ def pagehead(kicker, title, lead=""):
 
 def series_page(messages, data_json, assets_v=""):
     blocks = []
-    for base, ms in group_series(messages).items():
+    items = sorted(real_series(messages).items(), key=lambda kv: kv[1][-1]["upload_date"], reverse=True)
+    for base, ms in items:
         ds = [m["upload_date"] for m in ms]
-        dr = fmt_date_short(ds[0]) + (f" – {fmt_date_short(ds[-1])}" if ds[0] != ds[-1] else "")
+        dr = fmt_date_short(ds[0]) + (f" \u2013 {fmt_date_short(ds[-1])}" if ds[0] != ds[-1] else "")
         links = "".join(srow(m) for m in ms)
         thumb = f'<img src="{esc(ms[0]["thumbnail"])}" alt="" loading="lazy" decoding="async">'
         blocks.append(
-            f'<section class="series-panel reveal" id="{slugify(base)}"><div class="series-head">'
-            f'<div class="series-thumb">{thumb}</div><div><h2>{esc(base)}</h2>'
-            f'<span class="count-pill">{len(ms)} message{"s" if len(ms) != 1 else ""} · {dr}</span></div></div>{links}</section>')
-    body = (f'<section class="wrap">{pagehead("Teaching series", "Messages grouped by <em>series</em>", "Messages grouped by the teaching they belong to, in the order they were preached.")}'
-            f'<div class="series-list">{"".join(blocks)}</div></section>')
+            f'<details class="sacc" id="{slugify(base)}"><summary><span class="series-thumb">{thumb}</span>'
+            f'<span class="sacc-t"><b>{esc(base)}</b><span class="count-pill">{len(ms)} messages \u00b7 {dr}</span></span>'
+            f'<span class="sacc-chev">{ico("down")}</span></summary><div class="sacc-body">{links}</div></details>')
+    body = (f'<section class="wrap">{pagehead("Teaching series", "Messages grouped by <em>series</em>", f"{len(items)} multi-part teachings, newest first. Open one to see its messages in order.")}'
+            f'<div class="sgrid">{"".join(blocks)}</div></section>'
+            '<script>(function(){function o(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var d=document.getElementById(h);'
+            'if(d&&d.tagName==="DETAILS"){d.open=true;setTimeout(function(){d.scrollIntoView({block:"center"})},60)}}o();addEventListener("hashchange",o)})();</script>')
     return shell("Teaching series", body, assets_v=assets_v,
                  description="The preaching of Apostle Borngreat Clement, grouped by teaching series.",
                  current="series", path="/series.html")
@@ -266,7 +298,7 @@ def index_page(messages, data_json, quotes, cats):
     n = len(messages)
     latest = messages[-1] if messages else None
     newest = list(reversed(messages))
-    series = group_series(messages)
+    series = real_series(messages)
 
     # ---- filter chips: years (and categories when there is more than one) ----
     years = sorted({m["upload_date"][:4] for m in messages}, reverse=True)
@@ -302,11 +334,14 @@ def index_page(messages, data_json, quotes, cats):
                  f'<span class="fchip c2">{ico("book")}Full message</span>'
                  f'<span class="fchip c3">{ico("search")}Search everything</span></div>'
                  f'<script type="application/json" id="stack-data">{stack_data}</script>')
-    topic_bases = list(series.keys())[::-1][:5]
+    topic_bases = [b for b, _ in sorted(series.items(), key=lambda kv: kv[1][-1]["upload_date"], reverse=True)][:5]
     topics = "".join(f'<button type="button" class="topic" data-open-search data-q="{esc(b)}">{esc(b)}</button>' for b in topic_bases)
 
+    slides = "".join(
+        f'<img class="hs{" on" if i == 1 else ""}" src="/assets/hero-{i}.webp" alt="" width="1600" height="762" '
+        + ('fetchpriority="high"' if i == 1 else 'loading="lazy"') + ' decoding="async">' for i in range(1, 7))
     hero = f"""
-<section class="hero"><div class="hero-photo" aria-hidden="true"><img src="/assets/apostle-borngreat.jpg" alt="" width="480" height="520" fetchpriority="high"></div><div class="hero-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
+<section class="hero"><div class="hero-photo" aria-hidden="true" data-slides>{slides}</div><div class="hero-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
 <div class="wrap hero-grid">
 <div class="hero-copy">
 <span class="eyebrow"><span class="dot"></span>{n} message{"s" if n != 1 else ""}</span>
@@ -320,7 +355,7 @@ def index_page(messages, data_json, quotes, cats):
 </div></section>"""
 
     # ---- ribbon ----
-    ribbon_items = "".join(f'<span>{ico("flame")}{esc(b)}</span>' for b in series.keys())
+    ribbon_items = "".join(f'<span>{ico("flame")}{esc(b)}</span>' for b in list(series.keys())[:12])
     ribbon = f'<div class="ribbon" aria-hidden="true"><div class="ribbon-track">{ribbon_items}{ribbon_items}</div></div>'
 
     # ---- latest rail ----
@@ -343,19 +378,20 @@ def index_page(messages, data_json, quotes, cats):
 
     # ---- series bento ----
     tiles = ""
-    for i, (base, ms) in enumerate(series.items()):
+    featured = sorted(series.items(), key=lambda kv: kv[1][-1]["upload_date"], reverse=True)[:6]
+    for i, (base, ms) in enumerate(featured):
         dates = fmt_date_short(ms[0]["upload_date"])
         if ms[-1]["upload_date"] != ms[0]["upload_date"]:
             dates += f" &ndash; {fmt_date_short(ms[-1]['upload_date'])}"
         thumbs = "".join(f'<img class="t{j + 1}" src="{esc(m["thumbnail"])}" alt="" loading="lazy" decoding="async">' for j, m in enumerate(ms[:3]))
-        tiles += (f'<a class="tile tint{i % 3}{" wide" if len(ms) >= 4 else ""}" href="/series.html#{slugify(base)}">'
+        tiles += (f'<a class="tile tint{i % 3}{" wide" if i == 0 else ""}" href="/series.html#{slugify(base)}">'
                   f'<span class="tthumbs">{thumbs}</span>'
                   f'<span class="tbody"><span class="tag">Series</span><h3>{esc(base)}</h3>'
                   f'<span class="s">{len(ms)} message{"s" if len(ms) != 1 else ""} &middot; {dates}</span></span>'
                   f'<span class="tgo">{ico("arrow-up-right")}</span></a>')
     series_html = f"""
 <section class="sec reveal" id="series"><div class="wrap">
-<div class="rh"><div><span class="tag">Browse by series</span><h2 class="h2">Teaching <em>series</em></h2></div><a class="pill p-line" href="/series.html">All series {ico("arrow-right")}</a></div>
+<div class="rh"><div><span class="tag">Browse by series</span><h2 class="h2">Teaching <em>series</em></h2></div><a class="pill p-line" href="/series.html">All {len(series)} series {ico("arrow-right")}</a></div>
 <div class="bento">{tiles}</div>
 </div></section>""" if tiles else ""
 
