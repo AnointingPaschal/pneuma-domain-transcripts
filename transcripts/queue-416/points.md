@@ -1,0 +1,102 @@
+# Notable Points — The Didaskalia of Resurrection
+Speaker: Apostle Borngreat Clement · Uploaded 27 April 2025 · Preaching 00:21:39 – 02:13:05
+
+## Points
+- **Son of God, God in the flesh** — The songs on Jesus the Son of God carry the realm that made Him man: God became flesh, sat nine months in Mary's womb as the mystery of godliness, because only in flesh could He solve man's problem in the flesh.
+- **Numbered hairs, mindful God** — God tags each hair rather than merely totalling them, so He knows the particular one that falls; a God mindful of hair in that detail has not forgotten the spirit being, whatever men are doing.
+- **Latter rain and the last move** — The former and latter rain point to the last phase introducing men back to Christ; the end-time move is every believer, even a vulcaniser warning of a plotted accident, not only bishops with episcopal caps.
+- **Redemption is buying back** — As a son buys back his father's sold land and hands it over, Christ bought us back, not with money but with one drop of His blood; the name activated at Calvary is so sweet for that reason.
+- **Didaskalia of resurrection** — Didaskalia is Greek for doctrine or teaching; resurrection from the dead is a doctrinal system in the apostles' template, used through almost every chapter of Acts, not an Easter ceremony hijacked into rabbits, eggs and candles.
+- **Every day good** — If Friday is good, Sunday to Thursday are permitted to be good too; selecting one day a year to target good lets somebody use your brain, while the resurrection's implication belongs to daily life.
+- **Chapters and verses are signposts** — The Bible was not written in chapters and verses; scholars partitioned it for easy reference, like naming streets in a former forest, so Hebrews 5 flows straight into Hebrews 6 and must not be chopped into private doctrines.
+- **Ought to be teachers** — By this time hearers ought to be professors instructing others, yet still need the first principles of the oracles of God; foundation school is repeated, pastors must read again, and refusing to unlearn errors is the new illiteracy.
+- **Prophets who teach** — The real goal of the prophetic is teaching: prophets and teachers stood in Jerusalem, and a prophet without insight into Scripture to nurture men makes members unable to trust God even to buy a car.
+- **Milk, meat and nepios** — Milk users are unskilful in the word of righteousness; righteousness is God's gift through death, burial and resurrection, obtained once for all, not legalistic work, earring rules or marriage-committee witchcraft.
+- **By reason of use** — Strong meat belongs to those who by reason of use have their senses exercised to discern good and evil; an unused healing gift, waiting for Bible school or a spectacular call, never grows, and spectacular does not confirm spirituality.
+- **The six doctrines of Christ** — Repentance from dead works, faith toward God, baptisms (water, into the body, Holy Ghost and fire), laying on of hands, resurrection of the dead and eternal judgment are the Bible's doctrines, not hair-covering, white garments or church rules.
+- **Resurrection of the dead versus Jesus raised** — Resurrection of the dead is the belief system Sadducees and Pharisees disputed; Jesus' resurrection validated it, as saints rose in Jerusalem that day, while Lazarus, raised earlier, died again.
+- **Fear cometh by hearing** — Faith cometh by hearing, and so does fear: news of killings and diagnoses deposits fear in advance and kills more than the virus; greater is He that is in you, and no spiritual-husband fasting should end in ulcer.
+- **Three deaths and eternal judgment** — Physical death can be reversed, spiritual death can be restored, but eternal judgment is permanent for Satan and those who refuse Jesus; teaching against it, and testimonies or results alone, do not validate a message, as Moses striking the rock still got water.
+- **Cross is burying ground, tomb is life** — Law, sin and death were nailed and buried at the cross; a cross necklace recalls that burying ground, while the rolled-away stone recalls resurrection and life, where the born-again life came from.
+- **Jesus and the resurrection** — Paul preached two messages in Acts 17:18; churches that talk Jesus without resurrection lose the miracles, because death, not Satan or sickness, is man's highest enemy, and resurrection gives dominion over death.
+- **Kings and priests without seminary** — Washed, not covered, in His own blood, believers are already made kings and priests unto God; kings decree, priests pray, preach, worship, give thanks, witness and teach, and where a king's word is, there is power.
+- **Priestly garment, in Christ** — Aaron escaped Miriam's leprosy through the priestly garment; in Christ is a clothing where diabetes, poverty and rejection cannot stand, because the believer is accepted in the beloved.
+- **A royal priesthood, a holy nation** — Peter combines royalty and priesthood and calls believers a holy nation, not America or Egypt but the nation called Christ, as Abraham was promised a great nation of sons and daughters.
+- **Lively hope by resurrection** — God begat us again to a living, energetic hope through the resurrection of Jesus Christ from the dead; if He did not resurrect there would be nothing to profess, and life in John 10:10 was made available there.
+- **Sensitive to wordings** — Enemies prophesy their own doom: "over my dead body" and Haman's wife on Mordecai show believers must say amen to the wording instead of quarrelling; the seed of Christ is greater than the seed of the Jews.
+- **As He is, so are we** — Our King is not die-able, so He coronated everybody: kings, priests, lords over poverty and sickness, masters over circumstances and sons brought to glory, with every attribute of His manifestable on earth.
+- **Confess the Lord, believe the raising** — Romans 10:8–9 is the core: confess the Lord Jesus and believe God raised Him from the dead; confessing sin, deleting names from hell or writing names in the book are jargon that leaves converts without genuine life.
+- **Names already in the book** — Moses could ask to be blotted out before Jesus came, so names were in the book before birth; prayer is a bargain realm where a believer who knows God's word can, like Moses, change outcomes on heaven's behalf.
+- **Read before you agree** — Lawyers took the key of knowledge; believers must read Bible, bank forms, app terms and contracts line by line, go to school even for NCE, and let their own field, mechanic or histopathology, illuminate the word.
+- **Raised, resurrected, resurrection** — The three words are one action, and Acts repeats it chapter after chapter: witness of His resurrection, God raised Him loosing death's pains, the Prince of life raised, the God of our fathers raised up Jesus.
+- **Death could not hold Him** — It was not possible for death to hold Him; that pull works against stone, grave, witchcraft spell and community limits, so marital, ministry and destiny limits are broken for those with this consciousness.
+- **Raised us up, seated together** — Ephesians 2:6 brings believers into the equation: raised up and seated in heavenly places in Christ, where bullets do not come and the devil's death attacks cannot reach.
+- **Christ's resurrection is my resurrection** — Firstfruits of them that slept, in Adam all die and in Christ all are made alive; He did it with me and as me, so certificate, career, wedding and destiny cannot be held down, and the believer functions from a place superior to witches and limitation.
+
+## Scripture references
+- 1 Timothy 3:16 — quoted in substance (mystery of godliness, God manifest in the flesh)
+- Matthew 10:30 — quoted in substance (hairs of your head numbered)
+- Joel 2:23 — quoted in substance (former and latter rain)
+- Mark 16:17–18 — quoted in substance (signs follow believers; deadly thing shall not hurt)
+- 1 Corinthians 6:20 — quoted in substance (bought with a price)
+- Matthew 28:12–15 — narrated in substance (money paid to soldiers to lie)
+- Matthew 27:52–53 — quoted in substance (saints arose in Jerusalem)
+- Hebrews 5:10–14 — read and expounded (ought to be teachers; milk and strong meat)
+- Jeremiah 12:5 — quoted in substance (footmen and horses)
+- 2 Timothy 2:15 — quoted in substance (study to show thyself approved)
+- Hebrews 9:12 — quoted in substance (eternal redemption once for all)
+- Romans 5:17 — quoted (gift of righteousness shall reign)
+- Romans 10:1–4 — named, not opened (own righteousness versus God's)
+- Ecclesiastes 10:16 — quoted in substance, attributed to Proverbs in teaching (woe when king is a child)
+- Hebrews 6:1–2 — read and expounded (principles of the doctrine of Christ)
+- 1 Corinthians 11:3–10 — named in substance (submission, not hair covering)
+- Matthew 3:11 — quoted in substance (baptize with Holy Ghost and fire)
+- Acts 17:18 — read (Jesus and the resurrection)
+- Revelation 1:5–6 — read and expounded (first begotten of the dead; kings and priests)
+- Ecclesiastes 8:4 — quoted in substance (where the word of a king is, power)
+- Numbers 12:1–10 — narrated in substance (Miriam and Aaron; leprosy)
+- Ephesians 1:6 — quoted in substance (accepted in the beloved)
+- 2 Corinthians 5:17 — quoted in substance (if any man be in Christ)
+- 1 Peter 2:9 — quoted (chosen generation, royal priesthood, holy nation)
+- Genesis 12:2 — quoted in substance (make of thee a great nation)
+- 1 Peter 1:3 — read (begotten again to a lively hope by resurrection)
+- John 10:10 — quoted in substance (I am come that they might have life)
+- Esther 6:13 — narrated in substance (Mordecai, seed of the Jews)
+- Isaiah 43:3 — quoted in substance (Egypt and Ethiopia as ransom)
+- 1 John 4:17 — quoted in substance (as he is, so are we)
+- John 1:12 — quoted in substance (as many as received him, power)
+- Hebrews 2:10 — quoted in substance (bringing many sons to glory)
+- Romans 10:8–9 — read and expounded (confess the Lord Jesus; God raised him)
+- Exodus 32:32 — narrated in substance (blot me out of thy book)
+- Luke 11:52 — quoted in substance (key of knowledge taken away)
+- Acts 1:22 — read (witness of his resurrection)
+- Acts 2:22–24 — read (whom God hath raised up, loosed pains of death)
+- Acts 3:12–15 — read (Prince of life, whom God raised from the dead)
+- Acts 5:30 — read (God of our fathers raised up Jesus)
+- 1 Corinthians 15:12–13 — read (if Christ be preached that he rose)
+- 1 Corinthians 15:16 — read (if the dead rise not, Christ not raised)
+- Ephesians 2:6 — read (raised us up, sit together in heavenly places)
+- 1 Corinthians 15:20–22 — read (firstfruits; in Christ shall all be made alive)
+- 1 Corinthians 15:32 — read (if the dead rise not, eat and drink)
+- Romans 5:12 — quoted in substance (by one man sin and death)
+- 1 Peter 1:23 — quoted in substance (born of incorruptible seed)
+
+## Key quotes
+- "Son of God means God in the flesh; if He does not become flesh, He cannot solve the problem of man in the flesh."
+- "Redemption means to buy back; you have been bought, not with money, but with His blood."
+- "Resurrection from the dead is a system of doctrine, not an Easter ceremony."
+- "If your Friday is good, every day of the week is permitted to be good."
+- "The illiterates of the twenty-first century are those who have read and refused to read again."
+- "Anyone who does not know the righteousness of God in its simplicity is a babe."
+- "Spectacular does not confirm spirituality."
+- "Faith cometh by hearing; so also fear cometh by hearing."
+- "The highest enemy of man is not Satan and not sickness; it is death."
+- "He washed us in His blood; we do not cover in the new covenant, we had remission."
+- "Once you are born again, you are born as a priest; you do not need seminary to be a priest."
+- "The church is powerless today because they do not know they are kings."
+- "As He is, so are we; our King is not die-able, so He coronated everybody."
+- "Confess the Lord Jesus and believe God raised Him from the dead; that is the core."
+- "Every believer must be sensitive to wordings, not just the talking."
+- "It was not possible that death should hold Him down."
+- "I am raised with Christ; I cannot be down."
+- "Christ's resurrection is my resurrection; He did it with me and as me."

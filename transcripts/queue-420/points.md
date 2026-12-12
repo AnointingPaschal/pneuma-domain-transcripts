@@ -1,0 +1,113 @@
+# Notable Points — The Law of the Spirit of Life in Christ Jesus
+Speaker: Apostle Borngreat Clement · Uploaded 1 May 2025 · Preaching 00:40:18 – 02:49:57
+
+## Points
+- **Value for the word, inevitable growth** — When you have a value system for God's word, your growth is inevitable, and growth is the solution to the prayers people jump here and there for; the devil has nothing against a believer consistent with growth rather than problems.
+- **Ministry is assignment, not result** — Old ministers asking for his secret show they see ministry from results; God called us to fulfil the assignment, and knowing it removes competition, comparison and depression, since herbalists also heal.
+- **Attention to the word is victory** — Thursday HIRAN teaches God's word in detail upon detail; you cannot study the Bible, but when God studies you and you give Him attention, you grow, unlike a Sunday school that ends till another Sunday.
+- **A part-time Christian, a full-time devil** — The devil goes about full-time, accommodationless, bringing suggestions and running assignments for months and years; a part-time Christian cannot stand a full-time devil.
+- **The devil believes and trembles** — Satan added action to belief, while believers believe without acting; stock yourself with light, because God lives in the realm of light and no one can be naked around light.
+- **Stripped naked and paraded** — Colossians 2:14–15: the devil was stripped naked and paraded defeated before hell; fear of him is ignorance of who you are, because the church presented the cross religiously without expanding its revelation.
+- **Resurrection is daily life, not Easter ceremony** — Preaching resurrection once a year misses that the life of God springs from it and there is no Christianity without it; nothing drives Satan out like the resurrected life and its utterance.
+- **Three days and three nights** — Jesus died on Wednesday, not Friday, was buried towards Thursday morning and rose Sunday morning; John 19:31 speaks of preparation for a high Sabbath, and twelve hours make a day in the spirit realm.
+- **Not one bone broken** — Psalm 34:20 saw it ahead; His blood had nothing to do with Mary's blood, the placenta is the barrier, Mary was a surrogate mother, and the Bible interprets science, not science the Bible.
+- **Born of incorruptible seed** — Seed is sperma; the word spoken by Gabriel fertilised Mary's womb, the Word in whom was life and light that darkness cannot seize, so naked Satan is exposed by a believer loaded with scripture.
+- **Jonah and Joseph types** — Jonah's three days in the fish and Joseph sold by Judah for thirty pieces, as Jesus was sold by Judas, show the old covenant as type and shadow; now the reality has come, so stop celebrating the picture while John is seated in the parlour.
+- **Nail the symptom back to the cross** — Jesus died so you are not supposed to have a headache; arm yourself with light and the devil cannot be naked around you, for Satan naked the first Adam and Jesus naked Satan.
+- **Position over experience** — Positionally seated in heavenly places, experientially standing on earth; what you pass through cannot replace your position, as in Douala where rain was suspended by ascension and what came to destroy was used to promote.
+- **Princes who do not know they are gods** — Servants ride horses while princes walk, a man in honour who does not know it is like a beast, and Psalm 82 says they know not that they are gods; restoration comes through light of knowledge.
+- **Clothed with Christ, death died** — Christ is our clothing; if any man be in Christ he is not in church, religion or holiness steps, and on the cross sin and shame were dealt with and death died.
+- **No condemnation, two laws** — Romans 8:1–2: no condemnation in Christ Jesus, and the law of the Spirit of life in Christ Jesus frees from the law of sin and death; the Bible's pairs, two trees, Cain and Abel, Jacob and Esau, flesh and Spirit, are one typology journey.
+- **One verse for ten years** — Quoting a hundred verses in an hour measures nothing; God told him in medical school not to go to Bible school but be His revelator, and the Holy Spirit is a person, more than power and gift, who whispers and tells things.
+- **In the Spirit line, not bloodline** — Born again, you are in the Spirit line, so bloodline and nursery-school dreams are recording and subconscious memory, not your position; retain your position in meditation until it dictates experience, for you need word deliverance, not deliverance.
+- **Voices verified by light** — Many voices are audible, feelable or fleshly, like hunger and a filled bladder; light differentiates flesh, soul and Spirit, and study to show yourself approved, not to preach, acclimatises you to His voice.
+- **Fuel the right law** — Jesus' words are spirit and life and fuel the law of the Spirit of life; the letter, thou shalt not, killeth and supplies death daily, for new wine bursts old wineskins and grace is a person, not a message.
+- **Abraham the stargazer, Lot not a mistake** — Abraham was an idol worshipper and astrologer whom God addressed by stars; carrying Lot was disobedience, yet without Lot there is no Moab, no Ruth, and Jesus came through that genealogy of grace and mercy.
+- **Preach Jesus and be quiet** — People lived anyhow before you preached and before you were born; preaching Jesus ministers spirit and life, and the word of His grace builds up, while another message in the same Bible builds down into the grave.
+- **Sincerity, not assisting God** — When you know God you allow Him; helping Him leaves you with the consequences, so meet Him in sincerity about the ministry or marriage you started without Him and ask the way forward instead of the blame game.
+- **Jesus is the Sabbath rest** — Neither Saturday nor Sunday is holy in itself; the Samaritan woman's mountain argument, the mixed multitude, Rahab the prostitute married by Salmon, and the four women of Matthew 1 show God wiping out bad family memory.
+- **Condemnation presented, price already paid** — Preaching ourselves and holiness presented condemnation the blood already paid for; the letter killeth, the Spirit giveth life, God gave Jesus to the world and the Holy Ghost to His church.
+- **Hid with Christ, seated in Zion** — Jesus naked on the cross clothed believers with anointing; life hid with Christ in God cannot be touched by a witch, the bride says come up higher, heaven is a realm in Christ, and in Him we live and move and have our being.
+- **Born into glory, beholding transforms** — Moses' fading glory and veil against the unfading glory believers are born into; beholding in the mirror of the word transforms into the same image, kills sickness, and is a journey of self-discovery.
+- **Spirit cannot be tied** — Born of the Spirit is spirit, so a spirit witch cannot torment a spirit; the Bible is an instruction manual and mirror of destiny, not a code of conduct, and growth is personal under tutors until the father's appointed time.
+- **Hospitals inject solutions** — Churches preach the problem without solution; the permanent solution is God's word, and the grace the church rejects is the pharmaceutical unit Jesus brought.
+- **Came short, not emptied** — All came short of the glory but were not emptied of it; Jesus plugged believers into glory, called to glory and virtue, excellence, so one man with the anointing turns a forest into Salem City.
+- **Know your dispensation** — Job's man born of a woman was before redemption; the man born of the Spirit is born into blessing, so talk generational blessing, for confession is made unto possession.
+- **Plainness of speech, angels hearken** — With such hope, step out in freedom and boldness; demons execute negative words and angels hearken to God's word, so talk your position when broke, refuse sickness, and know all things are yours, including the devil.
+- **Title without mantle** — Great men know themselves and do not fight; building from scratch differs from inheriting a crowd, so keep consecration, do not cut corners, cultivate humility, and do not be quick to call people sons and daughters.
+- **Follow the vehicle with light** — Mentoring is following a good headlamp until you arrive; fatherhood is one father with many mentors, filtering every mentor's voice through your father's, else ministry confusion and a scattered Corinth follow.
+- **The veil done away in Christ** — Their minds were blinded and the veil remains in reading the old testament; preaching law brings a veil and hypocrisy, preaching Christ tears it away and makes hearts sincere before God.
+
+## Scripture references
+- 2 Timothy 4:5 — quoted in substance (fulfil thy calling and assignment)
+- James 2:19 — quoted in substance (the devil believes and trembles)
+- Colossians 2:14–15 — quoted and read in Passion and Message renderings (stripped naked, paraded)
+- Matthew 12:40 — quoted in substance (three days and three nights; Jonah the type)
+- John 19:31 — read and expounded (preparation; high Sabbath; legs broken)
+- John 11:9 — quoted in substance (twelve hours in the day)
+- Psalm 34:20 — quoted (he keepeth all his bones)
+- 1 Peter 1:23 — quoted in substance (born again of incorruptible seed)
+- Luke 1:34–35 — narrated in substance (how shall this be; overshadowed)
+- John 1:1–5 — quoted (the Word; life and light; darkness cannot seize)
+- John 1:9 — quoted in substance (lighteth every man)
+- Genesis 3:7 — narrated in substance, with verse 21 (naked, fig leaf, skins)
+- Ecclesiastes 10:7 — quoted in substance (servants on horses, princes walking)
+- Psalm 49:20 — quoted in substance, attributed to Samuel in the teaching (man in honour, beast)
+- Psalm 82:5–6 — quoted (they know not; ye are gods)
+- Galatians 3:27 — quoted in substance (put on Christ, our clothing)
+- 2 Corinthians 5:17 — quoted in substance (if any man be in Christ; old things passed away)
+- Romans 8:1–2 — read and expounded (no condemnation; law of the Spirit of life)
+- Genesis 2:9 — narrated in substance (two trees; typology pairs)
+- 2 Timothy 2:15 — quoted in substance (study to show yourself approved)
+- John 6:63 — quoted (words are spirit and life)
+- 2 Corinthians 3:6 — read and returned to (able ministers; letter killeth, Spirit giveth life)
+- Matthew 9:17 — quoted in substance (new wine, old wineskins)
+- John 1:17 — quoted (law by Moses, grace and truth by Jesus Christ)
+- Genesis 15:5 — narrated in substance (count the stars; so shall thy seed be)
+- Genesis 12:1–4 — narrated in substance (come out; go alone; Lot carried)
+- Genesis 19:30–38 — narrated in substance (Lot's daughters; Moab and Ammon; Ruth's line)
+- Acts 20:32 — quoted (word of his grace, able to build you up)
+- Matthew 11:28 — quoted in substance (come unto me, I will give you rest)
+- John 4:20–24 — narrated in substance (Samaritan mountain argument)
+- Exodus 12:38 — quoted in substance (mixed multitude)
+- Joshua 2:1 — narrated in substance (Rahab the prostitute; scarlet cord)
+- Matthew 1:3–6 — narrated in substance (Tamar, Rahab, Ruth, Uriah's wife in the genealogy)
+- Romans 8:11 — quoted in substance (Spirit of him that raised up Jesus)
+- John 3:16 — quoted in substance (God so loved the world, gave Jesus)
+- Colossians 3:3 — quoted in substance (life hid with Christ in God)
+- Ephesians 2:6 — quoted in substance (seated in heavenly places)
+- Revelation 22:17 — quoted in substance (the bride says come)
+- Revelation 4:1 — narrated in substance (come up hither)
+- Hebrews 12:22–23 — quoted in substance (come to Mount Zion, heavenly Jerusalem)
+- Acts 8:27–35 — narrated in substance (Ethiopian eunuch; Philip joins the chariot)
+- Acts 17:28 — quoted in substance (in him we live, move, have our being)
+- 2 Corinthians 3:10–11 — read and expounded (glory that excelleth; that which remaineth glorious)
+- 2 Corinthians 3:18 — quoted in substance (beholding as in a mirror, transformed)
+- John 3:6 — quoted, with Message and Passion renderings (born of flesh, born of Spirit)
+- Galatians 4:1–2 — narrated in substance (heir under tutors)
+- Romans 3:23 — quoted (come short of the glory)
+- Hebrews 2:10 — quoted in substance (bringing many sons to glory)
+- 2 Peter 1:3 — quoted in substance (called to glory and virtue)
+- Job 14:1 — quoted in substance (man born of a woman, few days, trouble)
+- 2 Corinthians 3:12–14 — read in King James and Passion renderings (plainness of speech; veil; minds blinded)
+- Psalm 103:20 — quoted in substance (angels hearken to his command)
+- 2 Corinthians 8:9 — quoted in substance (rich, became poor, that ye might be rich)
+- 1 Corinthians 3:21–23 — quoted in substance (all things are yours)
+- Isaiah 45:1 — named in the teaching as Isaiah 42 (Cyrus)
+
+## Key quotes
+- "When you have a value system for God's word, your growth is inevitable."
+- "A part-time Christian cannot stand a full-time devil."
+- "The devil is the naked entity now, and that is why he moves inside darkness."
+- "It is the Bible that should interpret science; if you carry science to interpret the Bible, you become an atheist."
+- "Your experience has nothing to do with your position in Christ."
+- "You do not need deliverance; you need word deliverance."
+- "Grace is not a message; it is a person."
+- "If you attack the message of grace, you are attacking Jesus."
+- "Jesus is the rest; there is nothing holy about the day Saturday or the day Sunday."
+- "Heaven is not a place to go; it is a realm that exists in Christ."
+- "Anytime you read your Bible, you are on a journey of self-discovery."
+- "Spirit cannot be tied, and a spirit witch cannot torment a spirit."
+- "Confession is made unto possession; you must train yourself to talk well."
+- "A title without mantle will attract a battle you cannot handle."
+- "Preaching law brings a veil; preaching Christ tears it away."

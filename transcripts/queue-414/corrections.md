@@ -1,0 +1,24 @@
+# Corrections / uncertain decodes — Queue 414
+
+Caption quality: fair over speech and poor over singing, prophecy and ministration, with Nigerian English and Pidgin misheard throughout ("bets/betting" for birth/birthing, "Newman" for Pneuma, "kumu" for Kumuyi, "bet" for birth). Every kept sentence was decoded by sense and completed; scripture quotations were completed to standard wording. Seven [unclear] markers remain in the body; weak decodes are listed below instead of being silently guessed.
+
+## Significant decodes by sense
+- 00:00:19, 00:25:29, 00:36:43 — "bets/betting/bet" decoded birth/birthing/birth throughout; the sermon's central term.
+- 00:02:42–00:02:46 — Sonship-class sentence garbled, rendered in sense. 00:03:34 "first Thessalonians" kept as spoken in sense; the words are Ephesians 4:27. 00:08:34–00:08:40 territory sentence partly unintelligible, rendered generally.
+- 00:09:36–00:09:38 — "Newman doain" decoded Pneuma Domain. 00:09:58 "mania" decoded Mount Zion from Hebrews 12:22. 00:13:14–00:15:27 omu/palm passage: "omu" and "palm front" kept as spoken; cultural detail rendered in sense.
+- 00:20:12–00:20:21 — Viper passage rendered in sense. 00:21:47 "Newman" decoded Pneuma. 00:22:01–00:22:19 "kumu" decoded Kumuyi; the prayer-man illustration is unnamed in the captions and kept generic. 00:24:52–00:25:09 eleven-points passage rendered in sense.
+- 00:26:51 — Sister's name heard as Joanna, kept with [unclear]. 00:28:31 Matthew reference heard as 13:35, true verse 55. 00:29:38–00:29:44 special-pet sentence unrecoverable in detail, generalised. 00:31:45 Gabriel's "bow" kept with [unclear].
+- 00:32:54–00:33:21 — "numaticos/sukiko" decoded pneumatikos/psychikos; the soulish man's "leg" phrase unrecoverable, generalised. 00:33:27–00:34:48 borehole illustration rendered in sense, pump/generator detail uncertain.
+- 00:41:04 — "radio" phrase unrecoverable, omitted. 00:44:47–00:45:29 sonship recap partly garbled, rendered in sense. 00:45:42–00:46:14 online-ministers passage garbled, rendered generally. 00:47:31 "solar crystals" kept with [unclear].
+- 00:48:00–00:48:20 — Borehole/foundation sentences rendered in sense. 00:51:36 male-anatomy word unrecoverable, generalised. 00:52:43 vibration sentence partly unintelligible, rendered in sense. 00:54:29 Seth-after-Cain wording rendered by sense.
+- 00:55:10 — Romans reference unrecoverable, generalised; the declaration teaching is kept. 00:58:14–00:58:19 character sentence rendered in sense. 00:58:42–01:00:08 kidnapping testimony: names, ranks and places partly garbled (David Mark, justice, commissioner kept as heard), rendered in sense; "bulletable" kept with [unclear].
+- 01:00:21–01:01:28 — Anointing-magma and Elisha-bones passage rendered in sense; burial detail uncertain. 01:02:18–01:02:34 Samson jawbone rendered in sense, number as preached. 01:03:26–01:03:37 Joseph's bones and legal-ground sentence rendered in sense.
+- 01:04:56 — Film title unrecoverable, kept with [unclear]. 01:06:46–01:06:55 frequency sentence partly unintelligible, rendered generally. 01:07:33–01:08:50 sons-of-the-prophets and prophetic-office passage rendered in sense.
+- 01:09:59–01:11:17 — Herbalist, Soludo and disappearing-charm passage: names kept as heard (Soludo), several phrases generalised. 01:11:37–01:13:11 daughter/wrapper illustration rendered in sense.
+- 01:14:02–01:28:02 — Marriage testimony is the weakest stretch: Chika, Sabina, Evangelist John, Sophie, Nsukka, Odim gate and UBA kept as heard; many place names, family details and Pidgin phrases unrecoverable and rendered faithfully in sense, with [unclear] retained at the programme and face-me phrases. Wording here should not be quoted verbatim.
+- 01:28:05 Acts reference heard as Acts 19, true 1:9. 01:29:04–01:30:27 cloud/paradise/hell-classes passage rendered in sense; rich man and Lazarus locations reversed as spoken. 01:30:35–01:32:59 amniotic-fluid and sound-kingdom passage rendered in sense.
+- 01:34:27–01:37:11 — Venerable's daughter testimony: names and places garbled and generalised, rendered in sense. 01:39:52 Acts reference heard as Acts 18, true 1:8. 01:40:41–01:41:34 Bonnke/Kano passage rendered in sense, place detail uncertain.
+- 01:44:54–01:47:11 — Car illustration: road and place names garbled and generalised. 01:48:53–01:49:56 Galilee song and white-garment passage rendered in sense. 01:53:56 Matthew reference heard as 10:44, true 10:41.
+- Reference corrections are documented in notes.md. Praise interjections and congregation responses were omitted throughout as non-teaching; no congregation words remain in the body.
+
+- Public-wording adjustment (batch assembly): the Apostle's own word "transcribe/transcribed" in the venerable's-daughter illustration was rendered "write out/wrote out" so the public site never carries transcription wording (site rule); sense unchanged.

@@ -1,0 +1,96 @@
+# Notable Points — Witnessing to His Resurrection
+Speaker: Apostle Borngreat Clement · Uploaded 24 April 2025 · Preaching 00:41:41 – 03:07:43
+
+## Points
+- **Loved in advance** — Lack of knowledge of God's love makes men live in fear of witches and the unknown; while we were yet sinners, under the fall of the first Adam, He died in advance, and the Lamb was slain before the foundation of the world.
+- **Absorb, don't perform** — Stop trying to love God in the flesh to win His love; absorb His love in worship and meditation, log out of the flesh daily, and enjoy the full benefit of resurrection.
+- **God is love, love is knowing** — He that loveth not knoweth not God; seeing people with God's eye, as those Jesus already died for, is how gaseous, undirectional love reaches even those meant to be hated.
+- **Witnessing to His resurrection** — The Easter message title: the Holy Ghost was given not for noise or healing alone but for witnessing and populating God's kingdom.
+- **Beloved, in whom He is pleased** — 'This is my beloved Son, in whom I am well pleased': in Christ you are in the location where God is pleased, so obey as a son, not to please Him; like the donkey carrying Jesus, you carry Him inside.
+- **Dead works are self-help** — Hebrews 6 repentance from dead works is turning from salvation by self-help and being saved by being good; shame comes from shying away from knowledge.
+- **Lay hands, it flows** — Christ in you flows through your hand to the sick and cannot flow back, as with Jesus touching the leper; disobedience and sin-consciousness, not qualification, stop believers.
+- **Witness means martyr** — Martus/martyria is dying for the truth; by identification you died, were buried and raised with Christ and are seated with Him, so you cannot stay quiet or at home.
+- **Jehovah's Witnesses' zeal** — They knock every gate, disciple their children on the street and visit on Sunday mornings; if the church picked their principle it would take over, though their paradise message is rejected.
+- **Cross buries, tomb gives life** — Law, sin and death were buried at the cross; the empty tomb produced life. The cross is not enough; resurrection life is already available, not still processing.
+- **But God, protocol breakers** — Nobody rose from the dead before He came; He broke that limit, so where men think you are they will not meet you there.
+- **Dead to sin, confession kills habits** — Romans 6: dead to sin means dead to the old nature; preaching Christ, not sin or condemnation, cures sin, and confession outgrows smoking, drinking and fear.
+- **Win with love** — The alcoholic young man was won by love and money for beer with a confession to the beer, not condemnation; you kill faster with love than judgmental prayer, grading roads and lighting streets.
+- **Confession and vocabulary** — Confession is made unto possession; speak what you want to see, school your mouth, and exalt a father over you under scriptural ordinance.
+- **Promise of the Father** — Luke 24:49 and Acts 1:8: the Holy Ghost is the promise, a person, given for witnessing; win men on your knees first in active power evangelism.
+- **Three jobs of the Holy Spirit** — John 16: He convinces the world of sin, reminds believers of righteousness, and gives Satan judgment; the first personality a sinner meets is the Holy Ghost, then Jesus, then the Father.
+- **Righteousness old and new** — Old: right living for right standing under Moses' law, the high priest with rope and bells; new: ability to come boldly without guilt because Jesus, the Lamb, obtained eternal redemption once.
+- **Christ in you, high priest inside** — Your spirit is the Holy of Holies; Christ lives in you, the mystery hidden from ages, so you are priest, king, temple and mobile church.
+- **Made sin, made righteous** — 2 Corinthians 5:21 and Romans 10: two kinds of righteousness, God's gift versus self-made legalism and salvation shops; established in righteousness, no weapon prospers.
+- **Confess Jesus, raised** — Romans 10: confess the Lord Jesus, not sin, and believe God raised Him; your name is already in the book of life and receiving Jesus retains it.
+- **Custodians, double jeopardy** — Angels cannot carry the gospel; we are custodians of good news that sickness and poverty were paid for, and a criminal cannot be punished twice for the same offence.
+- **Witness with life, lips, light, love** — Your life and character first, then your mouth, then light through study, then love shown to mechanic, neighbours, widows and orphans; church money is for people.
+
+## Scripture references
+- Romans 5:8
+- Revelation 13:8
+- 1 Corinthians 2:8
+- Ephesians 2:14
+- 1 John 4:8
+- John 3:16
+- Matthew 3:17
+- 2 Corinthians 5:17
+- Colossians 3:3
+- Hebrews 6:1-2
+- Mark 16:17-18
+- John 12:24
+- Luke 24:49
+- Acts 1:8
+- John 16:6-10
+- John 14:26
+- Matthew 27:52-53
+- John 14:6
+- 1 John 5:16
+- John 1:29
+- Hebrews 4:16
+- Hebrews 9:12
+- 1 Corinthians 6:17
+- Revelation 1:6
+- Colossians 1:25-27
+- 2 Corinthians 5:21
+- Romans 10:1-4
+- Isaiah 54:14
+- Isaiah 54:17
+- Romans 5:17
+- John 6:28-29
+- Mark 9:23
+- Acts 17:28
+- 1 John 4:17
+- John 10:10
+- Colossians 2:14-15
+- Colossians 3:4
+- John 5:26
+- Romans 6:1-2
+- Romans 10:8-10
+- Exodus 32:32
+- Luke 10:19
+- Matthew 28:18
+- 2 Timothy 4:2
+- Isaiah 61:1
+- John 1:4-5
+- John 1:9
+- Zechariah 1:17
+- Proverbs 28:1
+- Nahum 1:9
+- Genesis 27:22
+
+## Key quotes
+- "Your love for Him is not a parameter of the blessing; it is His own love for you."
+- "God is not trying to love you while you are giving Him tithe and using religion to please Him so that you can win His love. It is a waste of time."
+- "The purpose of God giving His Spirit to man is for witnessing. That is the end goal."
+- "Stop trying to please God. Just know where you are placed after you have been born again."
+- "In our kingdom, what brings your productivity or functionality is revelation."
+- "The gospel doesn't place the responsibility of pleasing God on you; it places it on what Christ has done."
+- "Preaching sin doesn't cure sin; preaching Christ cures sin."
+- "You kill with love faster than judgmental prayer."
+- "What you don't say with your mouth, you cannot possess, and what you say is what you have."
+- "You win men on your knees first."
+- "The first personality that a sinner meets is not Jesus. The first personality a sinner meets is the Holy Ghost."
+- "Righteousness is a gift; it's not what you do."
+- "You didn't get born again by confessing sin."
+- "A dead man cannot die twice."
+- "Church money is for people."

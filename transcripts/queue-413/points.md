@@ -1,0 +1,230 @@
+# Notable Points — The Realm of Glorified Sonship
+Speaker: Apostle Borngreat Clement · Uploaded 20 April 2025 · Preaching 01:25:37 – 04:18:28
+
+## Points
+- **Resurrection is daily, not Holy Week** — Do not talk resurrection only on Easter; it is a daily preaching and a daily life, and a church locked up in religion waiting for one week a year to call Holy Week is a shame, because every day of the believer's life is a resurrection day.
+- **Christ is a place we already live** — Recapping "Who is Jesus?", Jesus is God's Son (that arm of God functioning as a Son, deliberate and intentional to bring man back), the Son of God (that aspect of God become flesh to die for humanity), and the Son of man (who after the resurrection took the believer out of the risky earth realm).
+- **Seated in heavenly places** — The real you is a born-again spirit seated with Christ in heavenly places; only your bodily atmosphere is seated in church on earth.
+- **A chosen gene** — 1 Peter 2:9's chosen generation is a chosen gene, isolated, a peculiar people and holy nation; you are a priest and a king now, functioning after the order of Christ as His express image, as He is the express image of the Father.
+- **Carrier of His presence** — There is Christ as a place you are born into and Christ as a presence, the clothing of God's realm; unlike Moses begging for God's presence to go with them, you carry His atmosphere as a mosquito carries plasmodium, and places change in your favour.
+- **Three days in the belly of the earth** — A Friday death and Sunday resurrection contradict Scripture; somebody invented the Friday killing, because prophetically He had to spend three days in the belly of the earth, Jonah in the fish being a prophetic symbol of redemption.
+- **Vomited out together** — The grave vomited Him out on the third day, and when He was vomited out, you were vomited out; when they nailed Him, they nailed both of you together — the law of identification, "I am crucified with Christ", though Paul was only present holding clothes at Stephen's killing.
+- **The twelve ran, the friend showed up** — Nicodemus and Simon of Arimathea brought Him down while the twelve He fed were nowhere to be found; know the season when men who matter leave you alone, and may God open your eyes to secret admirers who love you from afar.
+- **His throne is in your heart** — Theology taught that He lived in heaven, but His throne is now in your heart; Christ in you dwells in your spirit, enlightens your soul, can be learned and must be taught, and the throne of God is not a chair.
+- **The throne is a location, not a seat** — inside it one navigates between realms; believers operate in the Spirit in zones by assignment, anointing and rank.
+- **The realm of glorified sonship** — sons in the Bible are not human beings alone; the topic is resurrection, not another sermon to wait for.
+- **Inside-out gospel** — old covenant signs worked outside in and never worked; God puts His Spirit within, so His life is lived from within out.
+- **Bringing many sons to glory** — glory is not on the cross, death is not "called to glory"; the glory life begins at the new birth.
+- **Beyond birth, death and burial** — resurrection, ascension and Pentecost follow; Pentecost came so believers could carry the glorification life, not remain at Christmas level.
+- **Sonship is a product of resurrection** — the cross handled sin and nailed the law; the flogging and stripping clothed believers with anointing.
+- **Adam came short, not empty, of glory** — Romans 3:23 read with its context; Jesus came to top up glory man never wholly lost.
+- **Don't preach your experience** — fasting-until-a-car and similar stories are the gospel according to one's daddy, not the gospel; apostolic harvest is entering others' labour.
+- **Upon this rock** — the rock is spiritual response to Christ, not physical Petra; church is the born-again people, and born again is a product of resurrection.
+- **Confess Jesus, not sin** — sin-consciousness has destroyed the church; looking unto Jesus, like looking at the serpent on the pole, is the principle of freedom and healing.
+- **Teaching aims at understanding** — the entrance of the word gives light to babes (nepios), who grow by milk to strong meat through a process in Zion.
+- **Righteousness is a person** — singular, by the faith of Jesus Christ, not rules and regulations; a personality achieved it.
+- **Crucified with Christ, living by His faith** — Paul switched off his own faith and installed Jesus' faith; same container, new engine, the life of God.
+- **Zoe life defined** — not psuche (soulish), bios (plant/animal/flesh) or anastrophe (general life), but the very life of God run by agape, not phileo or eros; the same life that was in God is now in the believer.
+- **Knowledge activates the God realm** — results lag because the soulish mind is not yet equipped with the revelation; meditation on it starts functioning.
+- **Anointing does not multiply** — grace multiplies through knowledge; "more anointing" does not exist.
+- **Double portion = firstborn position** — Deuteronomy inheritance law and Igbo first-son custom explain Elisha's request; miracle-counting (16 vs 32) and name-linking without proof are rebuked.
+- **The kingdom is all about seeing** — Exodus 7:1, Joshua 6:2, Isaiah's "behold", 2 Corinthians 5:17; God cannot behold for you.
+- **Meditation is worry redirected** — occultic people and Indian programmers practise it; pick a resurrection verse, research/think/talk/pray/Google it and enter the realm within days; fasting and studying to know Him, not only when attacked or preaching.
+- **Spirit of holiness = the Holy Ghost** — no seven protocols; "Holy Ghost" is a description, not a name; His presence makes a place/person holy, as Sinai became holy.
+- **Holiness is given, then maintained** — indwelling Spirit makes one holy first; righteousness retains the property; ring/dress doctrines separate people from the anointing.
+- **Man was God's focus before creation** — Genesis 1:1 challenged; everything created/restored for man, then man placed there.
+- **Realms of sonship** — angels, Adam, and Jesus declared Son with power; angelic corruption and Adam's fall vs incorruptible-seed sonship from Jesus' lineage; Abba cry ends sickness/poverty/lack.
+- **Live by faith, not miracle** — salvation the highest miracle; create by utterance governed by daily Word time.
+- **Sonship is not maleness** — Igbo male-child pressure rebuked; a daughter is male and female in the spirit; raise her so society cannot deny your impact.
+- **Image established, likeness reserved** — Genesis 1:26 proposal vs 1:27 execution; likeness through face-to-face beholding (cool of the day, interrupted in the garden, resumed in 2 Corinthians 3:18).
+- **Manhood is maturity** — not biological maleness; knowing God's purpose and will, giving a template to your home.
+- **Adam is mankind** — Adam is God's name for mankind (male and female), not only the first man in the garden; animal kind and angelic kind are other classes.
+- **Renovation, not creation** — Genesis 1:2's void/water and Psalm 104 show God renovating a collapsed earlier realm; dinosaurs and fossil petroleum belong to that gap.
+- **Three classes of sons** — the Bible records three classes of sonship; the believer's lineage is neither the angelic one nor Adam's.
+- **Angelic sonship first** — Job 1:6's sons of God are angels; Satan attended as an anointed cherub whose celestial nature remains.
+- **Satan homeless** — cast out in Revelation 12, going to and fro seeking whom to devour; give him no place.
+- **Kept in Christ** — the new creation is saved in Christ, life hid with Christ in God, born of incorruptible seed; sickness, poverty, failure and fear are kicked out.
+- **Job's real problem** — not chapter 1 but chapter 3: fear, Adamic sin nature and sin consciousness; sin-conscious disciplers throw offenders to a back seat where Satan keeps them.
+- **Doer God vs being God** — Moses showed a doer God, John a being God; Genesis 1:1 is Moses' encounter beginning, and Paul's "that I may know him" is the cure for miracle-only Christianity.
+- **Angels before earth** — Job 38:6-7: morning stars/sons of God sang while God laid earth's foundations; angelic sound-echoing still stirs creativity, prophecy and healing.
+- **Heaven already inside** — the end goal is manifestation, not escape: already come to Mount Zion; Christ in you empties hospitals and wins souls.
+- **Christ realm above fire** — not church, religion, Moses or Elijah realm; Jesus rebuked the fire-calling spirit — love is the manner of spirit, though enemies are dealt with.
+- **Genealogy to Adam** — Luke 3 is read in full from Joanna to Adam, son of God; no portion should be left because the revelation is coming.
+- **Two corrupted sonships** — Angels (Job 1:6; 38:7) and Adam are both sons of God, but Lucifer's realm and Adam's realm were both corrupted; believers are born after another realm.
+- **Silver cord and witches** — The unregenerate travel out of body by a silver cord (Ecclesiastes); the born-again cord is cut, the word separates spirit from soul (Hebrews 4:12), and seated-with-Christ authority deals with projections without fasting.
+- **Beloved Son** — At baptism the Spirit descended like a dove (a person, not a dove) and the voice named Jesus the beloved Son, unlike angels and Adam; John the Baptist's work was only to identify the Messiah.
+- **Power and witness** — Declared Son according to power (Romans 1:4); endued with power (Luke 24:49; Acts 1:8) to be witnesses (*marturia*), knowing one's location so provision follows vision.
+- **Incorruptible birth** — Born of God who so loved the world, given power to become sons (John 1:12), begotten by the word of truth (James 1:18) of incorruptible seed (1 Peter 1:23), so nothing corruptible should corrupt the believer.
+- **Similarities of the three sons** — Angels are ministering spirits (Hebrews 1:14; John 3:6); Adam became a living soul by God's breath (Genesis 2:7); Jesus/the believer carries the Holy Ghost, the Spirit of God Himself.
+- **Renew the soul** — The fallen soulish realm must be transformed by renewing the mind (Romans 12:2) while exercising the spirit, so soul and spirit agree in faith.
+- **Glory realm of love** — Grow above anointing/competition into glory, where love runs the economy and young ministers are helped to succeed.
+- **Summary of sonship** — Sonship is spirit realm, not flesh activity; no sonship without resurrection or the Holy Ghost; sons witness, carry His DNA/nature (2 Peter 1:4), and heal the oppressed now (Acts 10:38).
+- **Eleven marks of a son** — Believer in Christ; full of the word; ambassador/citizen of Zion; mind of Christ; led by the Spirit; fears God; prayerful; full of faith; full of power; full of wisdom; glorified.
+- **Easter summary** — Supernatural birth, strategic death bearing our peace, burial by only two men in a borrowed tomb, resurrection with Him, ascension and Pentecost; John 14 mansions are believers as Holy Ghost temples, works already finished.
+
+## Scripture references
+- 1 Peter 2:9 — Cited and quoted in substance (chosen generation, peculiar people, holy nation) at 01:29:39.
+- Ephesians 2:6 — Quoted in substance, not cited by reference (01:28:44): the real you, a born-again spirit, is seated with Christ in heavenly…
+- Hebrews 1:3 — Quoted in substance, not cited (01:30:18): Jesus is the express image of His Father, while the believer is the express image…
+- Exodus 33:15 — Quoted in substance, not cited (01:30:52): Moses begging, "If Your presence does not go with us..." Believers still pray that…
+- Matthew 12:40 — Quoted in substance, not cited by reference (01:32:11, 01:33:02, 01:36:19): He spent three days in the belly of the earth, so…
+- Jonah 1:17 — Narrated in substance, not cited (01:33:10): Jonah spent three days in the belly of the fish and was vomited out; on the third…
+- Galatians 2:20 — Quoted ("I am crucified with Christ") at 01:33:57, reference not named.
+- Acts 7:58 — Narrated in substance, not cited (01:34:03): Paul (Saul) held the clothes of the men killing Stephen.
+- John 19:38-39 — Narrated in substance, not cited (01:36:24): Jesus was brought down/buried by Nicodemus and "Simon of Arimathea" (as…
+- John 3:1-2 — Chapter cited ("Go to John chapter 3", 01:38:00), narrated in substance: Nicodemus, a rabbi who taught the Torah system of…
+- Colossians 1:27 — Quoted in substance, not cited (01:39:10): "Christ in you." He does not stay in the flesh or in the soul; where He dwells is…
+- Ephesians 4:20 — Quoted ("Ye have not so learned Christ"), addressed to "the Ephesian church", reference not numbered (01:39:22).
+- Colossians 3:16 — Cited and quoted at 01:39:28: "Let the word of Christ dwell in you richly in all wisdom and understanding." Flag: he adds "and…
+- Revelation 7:17 — Cited only, not quoted in this segment (01:39:50), in support of "the throne of God is not a chair." Exposition of the verse…
+- Revelation 1:10 — Substance: John was in the Spirit on the Lord's day.
+- James 2:19 — Substance: the devils also believe and tremble (he says "Satan also believes").
+- Psalm 29:3 — Substance: the voice of the Lord is upon the waters.
+- Ezekiel 36:26-27 — Quoted/substance: God will put His Spirit within them and cause them to walk in His ways (he cited verse 26).
+- Acts 4:31 — Substance: when they had prayed, the place was shaken.
+- Hebrews 2:10 — Quoted: "in bringing many sons to glory." God's goal is not only Christ's death or taking believers to heaven, but bringing…
+- Romans 1:4 — Cited, not quoted: sonship read through this verse.
+- Colossians 2:14 — Substance only, not cited: the cross nailed the law of Moses there.
+- Romans 3:23 — Quoted: "For all have sinned, and come short of the glory of God." The first Adam was not empty of glory; he only came short…
+- Genesis 24:2-4 — Narrative substance: a servant was sent to pick a wife for Isaac, who stayed at home and had the wife brought to him.
+- Genesis 29:15-30 — Narrative substance: Jacob's years of service for his wives in Laban's house, retold as fourteen years of labour.
+- John 4:37-38 — Quoted/substance (he cited verse 37): sent to reap whereon ye bestowed no labour; other men laboured, and ye are entered into…
+- 1 John 1:8-10 — Substance: if we say we have no sin, we deceive ourselves and make God a liar.
+- Matthew 16:13-18 — Substance/quotation: "Who do men say I am?"; answers named prophets (John the Baptist, Elijah); Peter confessed the Christ,…
+- Romans 10:8-9 — Substance: if thou shalt confess with thy mouth.
+- Hebrews 12:2 — Substance: looking unto Jesus.
+- Numbers 21:8-9 — Substance: the bitten Israelites who looked at the serpent on the pole lived; some were too bitter to look and died.
+- John 3:14 — Quoted/substance: as Moses lifted up the serpent in the wilderness, so must the Son of man be lifted up.
+- John 12:32 — Quoted/substance: "If I be lifted up...
+- Acts 8:29-31 — Substance: Philip joined the Ethiopian eunuch's chariot and asked, "Understandest thou what thou readest?"; the eunuch needed…
+- Psalm 119:130 — Quoted: "The entrance of thy word giveth light" and understanding unto the simple.
+- 1 Peter 2:2 — Substance: the sincere milk of the word.
+- Hebrews 5:14 — Substance: strong meat belongs to men of full age.
+- Isaiah 28:10 — Substance only: precept upon precept, line upon line, a little here and a little there.
+- 1 John 1:1 — Substance: that which was from the beginning, heard, seen with eyes, looked upon, and handled by hands, of the Word of life.
+- Genesis 3:8 — Substance: Adam heard the voice of God walking in the garden.
+- Romans 3:22 — Substance (verse 22 of the Romans 3 reading): the righteousness of God, singular, by faith of Jesus Christ.
+- Exodus 3:14 — Substance: "I AM that I AM," God's answer when Moses asked who sent him.
+- Romans 6:6 — Chapter-only mention (Romans 6 and 7, "crucifying the flesh"), narrowed here to the old man crucified with Him; he deferred…
+- 2 Peter 1:2 — Quoted substance: grace and peace be multiplied unto you, through the knowledge of Jesus Christ (cited by preacher as 2 Peter…
+- Deuteronomy 21:17 — Substance: the firstborn's double portion of inheritance.
+- 2 Kings 2:9 — Substance: Elisha asking Elijah for a double portion, and Elijah replying that he had asked a hard thing, conditional on…
+- Exodus 7:1 — Quoted substance: "See, I have made thee a god to Pharaoh." Used as first in a chain of "see/behold" texts proving the kingdom…
+- Joshua 6:2 — Quoted substance: "See, I have given into thine hand Jericho." Second "see" text in the chain: the gift is presented to sight…
+- Isaiah 43:19 — Quoted substance: "Behold, I will do a new thing" (cited as 43:18).
+- 2 Corinthians 5:17 — Substance: behold/see, all things are become new.
+- Exodus 19:12-13 — Substance: the animal that touched the foot of Mount Sinai would drop dead while God met Moses there.
+- Hebrews 12:22-23 — Substance: we have come to Mount Zion, the heavenly Jerusalem, the church of the firstborn, an innumerable company of angels.
+- 2 Corinthians 3:14-16 — Substance: unto this day, when Moses is read, the veil is upon the heart, but when it turns to Christ the veil is done away.
+- Exodus 7:10-12 — Substance: Moses' rod turned serpent swallowed the magicians' serpents and became a rod again.
+- Genesis 1:1 — Quoted: "In the beginning God created the heaven and the earth" — then challenged: what God created first was not heaven and…
+- Psalm 8:3-4 — Mentioned on slide as the sonship-realm text ("what is man, that thou art mindful of him?") but not expounded in this segment.
+- John 1:12 — Substance: as many as received Him, to them He gave power to become sons.
+- Romans 1:3 — Substance: Jesus made of the seed of David according to the flesh, traceable to David, yet declared Son of God with power.
+- 1 Peter 1:23 — Substance: born again of incorruptible seed.
+- Romans 8:15 — Substance: the spirit of sonship/adoption whereby we cry, Abba, Father.
+- Genesis 1:26 — Substance: the proposal — "let us make man in our image, after our likeness" — with the dominion mandate given to man (not…
+- Genesis 1:27 — Quoted: "So God created man in his own image, in the image of God created he him; male and female created he them." Man is not…
+- 2 Corinthians 3:18 — Substance: beholding as in a glass the glory of the Lord, we are changed/transformed into the same image.
+- James 1:25 — Phrase substance: looking into the perfect law of liberty.
+- Matthew 19:6 — Substance: "Let no man put asunder" after the Enugu wedding anecdote.
+- Genesis 5:1 — Quoted: book of the generations of Adam; in the day God created man, in the likeness of God made He him.
+- Genesis 1:2 — Substance: the earth was void, water covered its face after a collapse.
+- Psalm 104:30 — Substance: "Thou renewest the face of the earth" (he located it loosely in Psalm 104).
+- Genesis 5:2 — Quoted: male and female created He them, blessed them, and called their name Adam.
+- Genesis 1:28 — Substance: the dominion mandate given to man.
+- Genesis 5:3 — Quoted: Adam lived 130 years and begat Seth in his likeness, after his image.
+- Genesis 5:4 — Quoted: Adam's days after Seth were 800 years, and he begat sons and daughters.
+- Genesis 5:5 — Quoted: all Adam's days were 930 years, and he died.
+- Job 1:6 — Quoted: the sons of God came to present themselves before the LORD, and Satan came also among them.
+- Job 1:7 — Quoted: Satan answered, "From going to and fro in the earth, and from walking up and down in it." Satan defined his assignment…
+- 1 Peter 5:8 — Substance: the devil goes about seeking whom he may devour (he attributed it to Paul writing to the Thessalonians).
+- Ephesians 4:27 — Substance: "Give no place to the devil." Because Satan is homeless since his expulsion, believers must not give him accommodation.
+- Revelation 12:7-9 — Substance: Michael and his angels kicked Satan out of heaven.
+- Colossians 3:3 — Substance: "Your life is hid with Christ in God." The believer's life is stored in Christ, and Christ in God — a realm that is…
+- Job 38:6 — Quoted: "Whereupon are the foundations thereof fastened?
+- Job 3:25 — Quoted: "For the thing which I greatly feared is come upon me." Job's real problem was fear — a software of Satan — alongside…
+- John 1:1 — Quoted: "In the beginning was the Word, and the Word was with God." John, like Moses, reported what he saw; John shows a being…
+- John 1:3 — Substance: nothing was created without the Word.
+- Philippians 3:10 — Substance: Paul's "That I may know him." Paul met a being God, not merely a problem-solver, and in that frequency you never…
+- Psalm 84:11 — Quoted: "For the LORD God is a sun." Set against scientific limits (Bermuda Triangle, travelling to the sun): God Himself is…
+- Job 38:7 — Quoted: "When the morning stars sang together, and all the sons of God shouted for joy." Morning stars and sons of God here…
+- 1 Corinthians 14:32 — Substance: the spirit of a prophet is subject to a prophet.
+- 1 Timothy 3:16 — Substance: the mystery of godliness — God manifest in the flesh.
+- Romans 8:19 — Substance: the earnest creature eagerly waits for the manifestation of the sons of God.
+- Hebrews 12:22 — Substance: "Ye are come unto mount Sion," the heavenly Jerusalem.
+- Matthew 9:37-38 — Substance: the harvest/work is plenteous but the labourers are few.
+- Romans 8:33 — Substance: "Who shall lay any thing to the charge of God's elect?" Accusation cannot bring down God's elect; do not give up…
+- Luke 9:54-55 — Substance: disciples wanted Jesus to command fire down; He answered, "Ye know not what manner of spirit ye are of." There is a…
+- Luke 3:23 — Quoted: Jesus began to be about thirty, being (as was supposed) the son of Joseph, son of Heli.
+- Luke 3:24 — Quoted: son of Matthat, son of Levi, son of Melchi, son of Janna, son of Joseph.
+- Luke 3:25 — Quoted: son of Mattathias, son of Amos, son of Naum, son of Esli, son of Nagge.
+- Luke 3:26 — Quoted: son of Maath, son of Mattathias, son of Semei, son of Joseph, son of Juda.
+- Luke 3:27-38 — Read aloud as the genealogy tracing Jesus back through David, Abraham and Seth to "Adam, which was the son of God." He pauses…
+- Matthew 1:5 — Cited by reference (he said "Matthew chapter 1") for the genealogy mentioning Rahab the prostitute.
+- Joshua 2:18-21 — Alluded to, not cited: the red rope/cord on Rahab's wall as a picture of the blood.
+- 1 Corinthians 11:27-29 — Alluded to in "partook of it unworthily." He redefines unworthily as drinking without revelation of the blood and of…
+- Genesis 5:3-4 — Cited for Adam begetting Seth after Cain killed Abel.
+- Ecclesiastes 12:6 — Alluded to ("in the book of Ecclesiastes") for the silver cord.
+- Hebrews 4:12 — Quoted in substance: the word is a two-edged sword separating spirit from soul.
+- Matthew 3:16 — Quoted: Jesus baptized, heavens opened, Spirit of God descending like a dove and lighting on Him.
+- Luke 23:43 — Alluded to: the thief at Jesus' right told "today you will be with me in paradise." He went straight to heaven with no baptism…
+- Matthew 3:17 — Quoted: "This is my beloved Son, in whom I am well pleased." Angels and Adam were sons, but Jesus is the beloved Son, so…
+- Luke 24:49 — Quoted in substance: tarry in Jerusalem until endued with power from on high (caption "Luke 14:249" corrected).
+- Acts 1:8 — Quoted in substance: ye shall receive power after the Holy Ghost comes, and be witnesses.
+- Genesis 27:22 — Alluded to: "The voice is Jacob's voice, but the hands are the hands of Esau" in Isaac's house.
+- John 3:16 — Quoted in substance: God so loved the world that He gave His only begotten Son.
+- James 1:18 — Quoted in substance: of His own will He begat us with the word of truth.
+- Hebrews 1:13-14 — Cited and quoted in substance: are they not all ministering spirits?
+- John 3:6 — Quoted: born of flesh is flesh, born of Spirit is spirit.
+- John 20:19-27 — Alluded to: the risen Jesus showing His hands to doubting Thomas, eating with them, and passing through shut doors/wall.
+- Genesis 2:7 — Cited: God breathed into Adam and man became a living soul.
+- Romans 12:2 — Quoted in substance: be not conformed, but transformed by renewing of the mind.
+- 1 Timothy 4:7 — Alluded to: exercise yourself unto godliness.
+- Luke 1:35 — Cited by reference for the Holy Spirit coming upon Jesus (he applies it to the Jordan anointing/rank of Christ the Messiah).
+- John 14:12 — Cited: greater works shall ye do because I go to the Father.
+- Acts 2:1 — Cited in passing with Acts 1:8 among the sonship/power texts ("they are all there").
+- 2 Peter 1:4 — Cited: partakers of His divine nature.
+- Acts 10:38 — Quoted in substance (caption "Act 10:35" corrected): God anointed Jesus of Nazareth with the Holy Ghost and power, going about…
+- Isaiah 28:16 — Quoted: foundation stone in Zion, tried/precious corner stone, sure foundation; he that believeth shall not make haste.
+- 2 Timothy 2:15 — Quoted: study to show yourself approved, a workman not ashamed, rightly dividing the word of truth.
+- Philippians 3:20 — Cited: our citizenship/conversation is in heaven; Greek *politeuma* — citizens of Zion.
+- 1 Corinthians 2:16 — Quoted in substance: "For we have the mind of Christ." Point 4: a son in the kingdom has the mind of Christ.
+- Romans 8:14 — Quoted: as many as are led by the Spirit of God, they are the sons of God.
+- Isaiah 11:2-3 — Cited as "Isaiah 11" for the fear of the Lord resting on the Son.
+- Malachi 3:16 — Cited with Isaiah 11 for those who feared the Lord.
+- Luke 18:1 — Cited: men ought always to pray.
+- Acts 6:3-4 — Quoted in substance: select seven men full of the Holy Ghost; "we will give ourselves" to prayer (and fasting, as he adds).
+- Micah 3:8 — Quoted in substance: "I am full of power by the spirit of the LORD" (caption reference "Malachi 3:4" is his/caption error;…
+- Luke 4:14 — Cited with the full-of-power point: Jesus returned in the power of the Spirit.
+- Romans 8:30 — Quoted in substance: whom He predestined, He called; whom He called, He glorified.
+- Isaiah 53:5 — Alluded to: the chastisement of our peace was upon Him.
+- Psalm 46:1 — Alluded to: God is our refuge/help, a very present help in trouble (he phrases "the Lord is my help… in time of need").
+- John 14:2-3 — Quoted in substance: "I go to prepare a place for you… In my Father's house are many mansions." He teaches this is not…
+- Hebrews 4:3 — Alluded to in the final teaching sentence: the works were finished from/before the foundation of the world.
+
+## Key quotes
+- "Every day of your life is a resurrection day."
+- "There is a place called Christ."
+- "The real you is a born-again spirit, seated with Christ in heavenly places."
+- "The good news is that when He was vomited out, you were vomited out."
+- "His throne is now in your heart."
+- "The throne is not a seat; the throne is a location."
+- "Belief powers anointing, but love powers glory."
+- "Glory is not on the cross."
+- "Sonship is a product of resurrection."
+- "If you are not careful, you will preach your experience and not the gospel."
+- "Born again is a product of resurrection."
+- "Righteousness is a person."
+- "When you got born again, your face did not change; your height did not change; but there is a change of engine."
+- "In our kingdom, what activates your God realm is knowledge."
+- "Your position swallows your condition."
+- "The presence of the Holy Ghost in you automatically makes you holy."
+- "Believers are not meant to live by miracle. Miracle brought us to God; we are meant to live by faith."
+- "Resurrection is not just a day; it is a realm... a life that should be lived daily."
+- "Adam is not the name of the first man, rather a name of mankind."
+- "Genesis 1:1 is not the beginning of God; it is the beginning of Moses' encounter with God."
+- "I am not going to make heaven; I already made it."
+- "Sonship is the realm of the spirit and not flesh activity."
+- "There cannot be sonship without resurrection."
+- "The church needs to grow above the anointing; the church needs to step into the realm of glory, because in the glory realm we walk in love."

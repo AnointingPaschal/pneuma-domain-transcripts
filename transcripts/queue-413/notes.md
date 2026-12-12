@@ -1,0 +1,78 @@
+# Notes — The Realm of Glorified Sonship (Queue 413)
+- Video mZmx3LqbtzE, uploaded 20 April 2025 (Easter Sunday), duration 04:25:56, title "THE REALM OF GLORIFIED SONSHIP WITH APOSTLE BORNGREAT CLEMENT", category Teaching / Other.
+- Speaker: Apostle Borngreat Clement, on internal evidence, not the title alone. Earlier speakers refer to him in the third person (announcer: "my father, your father, Apostle Borngreat Clement" 00:13:59; intercession leader praying to "strengthen him" 00:54:32). He refers to teaching "Who is Jesus?" the previous week (01:28:06, Queue 410), leads "Say, I, Borngreat, refuse to be sick" (about 01:52), and recounts telling a man "you gave to Apostle Borngreat, and he blessed you" (about 02:08). No guest teacher appears; the pre-teaching thanksgiving, announcements, testimonies and intercession are other speakers and are skipped.
+- Teaching start: 01:25:37, "But I want to pray for you, that you will not be that person that will talk resurrection only today." He takes the microphone during the worship for led adoration, song and board requests and choir reminiscence (01:23:44–01:25:37, general talk, skipped), then turns to substantive exposition — resurrection as daily life, not a Holy Week observance — announcing "I am going to teach Christ today mercilessly" at 01:26:23. His remark at about 01:39:55, "When I catch myself, I will start my teaching," refers to settling into the formal sermon, well after substantive teaching began.
+- Teaching end: 04:18:28, "The Bible says the works were finished before the foundation of the world," completing the final expositional summary (supernatural birth, death, burial, resurrection, ascension and Pentecost; John 14 mansions as believers, temples of the Holy Ghost). From about 04:18:38 it is media appreciation, a "to be continued" check, announcement of the next day's topic and praise; all of 04:20:01–04:25:56 is closing exhortation, prayer and decrees, a first-timers call and farewell, with no new substantive exposition.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality poor over singing and fair over speech, with Nigerian English and Pidgin misheard throughout; 15 [unclear] markers remain in the body, mostly names in illustrations. Body word count 25,770 in 108 paragraphs.
+
+## Skipped segments (not transcribed)
+- 00:00:04–00:02:28 — thanksgiving exhortation and opening prayer for the second service (other speaker), placing a demand on God, praying for the man of God.
+- 00:02:28–00:13:05 — praise singing ("Jesus, You are the most high God", "You are a mighty God") with applause/music.
+- 00:13:05–00:25:10 — announcements (April 2025): welcome, vision, weekly activities (Monday healing/prophetic service, Thursday HIRAN, Sunday services, home cells, campus fellowship, School of the Supernatural, teenage church, Domain Movies, partnership, membership/units, sharing messages, Daughters Foundation, Epico Youth, wedding process and a named couple's wedding dates, palliative support for outreaches, April-born registration). Names/dates in announcements not transcribed.
+- 00:25:10–00:30:10 — "glory report" testimonies read by Pastor Emmanuel [surname garbled in captions] and Deaconess Clara, with closing prayer over testifiers.
+- 00:30:10–00:39:47 — choir worship ("In Christ Alone"), tongues/internalising the song, welcome of online viewers and first-timers, church vision explanation, welfare offering.
+- 00:39:47–00:49:57 — worship singing ("You have won the victory / You are the risen King", "I want more", "I'm in love with Jesus") with spoken thanksgiving for sonship.
+- 00:49:57–00:54:58 — led intercession (not the Apostle): Proverbs 4:11 read, prayer/declarations for youth drawn into "diabolism"/traditions, Isaiah 40:30 read, declarations of rescue/strength, "this is my service" led declaration, prayer to strengthen the Apostle. Scriptures here are NOT in the teaching and are excluded from the scripture list below.
+- 00:54:58–01:23:44 — extended worship singing ("Now to the Lamb upon the throne", "Yahweh, from everlasting to everlasting", "You are worthy of my worship", etc.) with worship exhortations.
+- 01:23:44–01:25:37 — Apostle's led resurrection adoration/prayer in the Holy Ghost, request for "In Christ Alone" and for his board, celebrating the choir, reminiscence of singing the song while ministering in another church (general talk before teaching).
+- Inside teaching, skipped: 01:26:03–01:26:23 board/marker stage directions ("draw it close, get a double board... wipe the board as a class rep"); 01:31:32–01:31:42 "have your seat" + short opening prayer ("Father, we receive Your word again..."); 01:34:14–01:35:06 choir singing "In Christ Alone" (his exhortation to sing/meditate kept, singing skipped); 01:35:12–01:35:35 choir singing the next phrase (his "they have not sung my own phrase" kept); 01:38:06–01:38:56 media instruction to display the sermon, choir singing "Worthy to be praised, the Lamb upon the throne", greeting a visiting man of God. Audience responses ("yes sir" 01:26:00, 01:33:14, etc.) removed throughout. No prophecies/declarations to individuals and no led confessions occurred inside the teaching in this segment.
+- ~01:41:37–01:41:40 led line ("I must escape") and audience responses throughout.
+- ~01:42:52–01:42:58 stage/music direction ("raise that key").
+- ~01:43:48–01:43:53 led confessions (divine health / eternal life).
+- ~01:46:14–01:46:29 singing/music.
+- ~01:48:56–01:49:37 marker/PA business, Chima's wife, Andrew's Easter chicken-leg announcement.
+- ~01:52:06–01:52:42 led "I refuse to be sick" confession with names (teaching around it kept).
+- ~01:53:33–01:53:40 audience "amen" exchange.
+- ~01:56:41–01:56:50 music.
+- ~01:58:02–01:58:17 singing (Pidgin "see the way you love me").
+- ~01:59:01–01:59:23 prophecy/declaration of a car and house coming this week.
+- ~02:00:01–02:00:24 singing ("why you ask / this is the way you follow me").
+- ~02:03:34–02:04:38 seed-at-apostle's-feet offering exhortation and celebration of Jonas and his wife for buying his clothes.
+- ~02:07:18–02:07:50 prophecy to an individual ("less than 33 days") and clapping talk; the following realm/seed-envelope anecdote kept as teaching illustration.
+- ~02:08:42–02:08:48 stage directions (pick him up, sit him down).
+- ~02:12:56–02:13:02 stage/reference business.
+- ~02:15:08–02:15:35 declarations of healing, deliverance and supply to individuals.
+- ~02:15:52–02:15:58 closing-time/Easter-bonus joke.
+- ~02:17:41–02:17:47 led line ("I live a life of glory").
+- 02:20:25–02:20:32 led congregation confession ("say I am Zoe life...") — led lines skipped, teaching statement kept.
+- 02:22:54–02:24:02 singing ("See the way you love me..."), applause, and personal teasing/declarations over the couple/people wedding on the 26th (Saturday wedding, travel-to-Lagos/Abuja jokes) — skipped entirely; teaching resumes 02:24:05.
+- 02:31:05 "Tell your neighbour" and 02:32:33–02:32:50 led "say I'm loud / say..." lines — led lines skipped, his own Zionite teaching statement kept.
+- 02:33:58 "Today you will swallow poverty" — declaration to audience skipped; swallowing-darkness teaching kept.
+- 02:39:57–02:40:00 stage direction ("Give me slide now") skipped.
+- 02:46:45–02:47:10 declarations over sickness/poverty in the service condensed to the general teaching point (diabetes/sickness illegal, Abba ends hypertension etc. kept as teaching claim, service-specific declaration framing dropped).
+- 02:49:27–02:51:46 aside about buying a Hilux/healer vehicle for the church, year-of-comfort and coming-year declarations/prophecy over men of God online — skipped as announcement/declaration aside; the resurrection-realm teaching sentence within it (02:51:25–02:51:45) kept in place.
+- 02:53:36–02:53:40 stage direction (sending someone upstairs to tell his wife) skipped; wife/Easter-chicken humour kept as teaching flow.
+- 02:57:04–02:57:17 declarations over women's homes/marriages ("your home is resurrecting today...") skipped; dominion teaching kept.
+- 02:59:52–end personal address to the couple wedding on the 26th — left for next segment / declaration portion.
+- 03:01:04, 03:19:12, 03:28:54, 03:32:49, 03:37:24 — [Music] markers / background music only.
+- 03:02:53–03:03:04 — general declarations over congregation ("May money rush you… I give wing to your miracle") skipped; teaching point on gentleness/smartness kept from 03:03:04.
+- 03:05:19–03:05:25 — "Amen" audience response and declaration form trimmed; teaching statement kept.
+- 03:17:35–03:17:42 — led shout ("Somebody shout power / Power of the Holy Ghost") skipped.
+- 03:19:10–03:19:14 — led neighbour line ("push your neighbor say…") skipped; Job 1:7 completed to KJV.
+- 03:22:24–03:22:44 — prophetic declaration over congregation (new wind bringing partners/lasting men to build the apostolic centre) skipped as prophecy; teaching resumed at angelic frequency.
+- 03:23:11–03:23:21 — fragmentary aside ("Have you seen my daughter Modesta?") skipped as incomplete/non-teaching.
+- 03:28:39–03:29:16 — led neighbour Easter-rice joke lines skipped.
+- 03:32:20–03:32:37 — led shout ("somebody shout Jesus") and rice/poison joke lines trimmed; one teaching-adjacent line kept.
+- 03:34:39–03:35:09, 03:35:59–03:36:22 — hymn singing / led hymn lines ("In Christ alone…", "Here in the power of Christ I stand", "Amen") skipped; surrounding teaching kept.
+- 03:35:23–03:35:31 — led neighbour line form skipped; substance (few labourers) kept as teaching.
+- 03:37:20–03:37:28 — "Touch that key" stage direction and music skipped.
+- ~03:44:52–03:45:17 — Declaration/prophecy over hearers built on Seth replacing Abel ("your Seth has come… revival… you are the Seth of that family"); teaching content (Seth replaced Abel) kept, declaration skipped.
+- ~03:47:48–03:47:59 — Audience response / "your enemy is in trouble" declaration framing (shoe-removal stage direction partly kept only as lead-in to witchcraft teaching; audience "Amen" dropped).
+- ~03:51:18–03:51:22 — Led line "Say, I know who I am" (content kept as declarative teaching sentence).
+- ~03:55:04–03:55:11 — Prophecy "God will open your eyes to where you ought to be" (location/provision teaching kept).
+- ~03:57:12–03:58:06 — Singing ("He loved me so much…") and music.
+- ~03:59:23–04:00:04 — Singing "I live for Jesus, day after day" (incl. drummer aside ~03:59:34); chunk 12 opening tail of song to ~04:00:08 also skipped, body resumes at "There was a 'beloved' added to His name."
+- ~04:02:03–04:02:18 — Sung line "No power of hell, no scheme of man…" and music; aside "You're on your own" dropped.
+- ~04:10:14–04:10:16 — Led line "Say, Christ in me…" (content kept declaratively).
+- ~04:11:52–04:12:30 — Barefoot declarations/prophecies over families, ordinances, a Plateau State court case, and household agenda; teaching resumes at "Have your seat… Who is a son?"
+- ~04:16:37–04:17:00 — Prayer/declaration for secret admirers/helpers to come this week (burial exposition kept).
+- ~04:18:38–04:19:56 (end of chunk 12) — Media appreciation, "to be continued" check, tomorrow's topic announcement ("Witness to His Resurrection"), Easter Monday/Thursday/Friday remarks, praise/celebration, "I've soaked something in your spirit," closing banter.
+- ~04:20:01–04:25:56 (all of chunk 13) — Closing exhortation to appropriate healing/lack at home, building-oneself exhortation, win-a-soul charge, stretched-hand prayer and decrees against death/shame, praying-mother/wife anecdote (brigadier-general mentor), decrees of escape/favour/helpers, Happy Easter thanks, first-timers call, bye-bye over music. No teaching exposition kept from chunk 13.
+- Throughout teaching — Congregation responses, applause, shouts and neighbour repetitions removed.
+
+## Gaps and uncertainties
+- Segment joins checked at 01:40 (courtroom of Zion / "I'm not a lecturer, I'm a prophet"), 02:20 (change of engine / Zoe life defined), 03:00 (marriage counsel continued), and 03:40 (Luke 3 genealogy continued from Joanna); no overlap or gap.
+- He says "Simon of Arimathea" for Joseph of Arimathea (01:36:24 and again later); kept as spoken/captioned and flagged, not silently corrected. Other reference discrepancies are documented in corrections.md and in the scripture explanations: Colossians 3:16 quoted with added "and understanding"; Revelation 1:10 merged with the spirit of prophecy of Revelation 19:10; Isaiah 43:19 cited as 43:18; 2 Peter 1:2 cited as 1:3; Micah 3:8 carried an erroneous "Malachi 3:4" reference; Acts 10:38 corrected from 10:35; the devouring-devil line is 1 Peter 5:8 though attributed in the teaching to Paul/Thessalonians; Psalm 104 "renewest" is verse 30.
+- Genesis 24 was narrated as a whole chapter (the servant sent to fetch Isaac's wife); the scriptures entry is narrowed to Genesis 24:2-4, the verses carrying what he actually used. Genesis 29:15-30 and Luke 3:23-26 / 3:27-38 were read or narrated at length and are kept as ranges.
+- Scriptures occurring only in skipped segments (Proverbs 4:11 and Isaiah 40:30 in the pre-teaching intercession; Jude 1:20 and Isaiah 54:17 alluded to in the closing) are not teaching scriptures and have no entry on the scriptures page.
+- Uncertain decodes are listed in corrections.md; [unclear] markers are retained where names and places could not be recovered rather than guessed.

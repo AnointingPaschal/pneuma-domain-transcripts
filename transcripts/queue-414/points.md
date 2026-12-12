@@ -1,0 +1,116 @@
+# Notable Points — The Birth and Ascension of Jesus
+Speaker: Apostle Borngreat Clement · Uploaded 21 April 2025 · Preaching 00:00:15 – 01:56:00
+
+## Points
+- **Christ lives in your spirit** — Angels live outside you and do not carry God's word; Christ lives in your spirit, your heart, not your soul, and you are a spirit being in the class of God, an associate of the God-kind.
+- **Make the devil homeless** — Satan told God he goes to and fro in the earth, so do not make your mind his home; give him no place, because as a man thinketh in his heart, so is he.
+- **Fullness in spirit, unit in soul** — Your spirit is one with the Lord and already God-class, but manifestation is the unit of God you welcome into your soul through meditation on the word.
+- **Angels because of the boss inside** — The innumerable company of angels surrounds the believer not because of his effort or good works, but because of Christ inside him, like security around a governor.
+- **Christ in me is the gospel** — The gospel is Christocentric and excludes human effort; Jesus entered people before they were good enough, even in a beer parlour, and a nobody becomes somebody because Somebody lives in him.
+- **Omu is not palm** — Palm Sunday's omu belongs to invoking the dead and appeasing gods, and light confronts the darkness of error that culture planted in the system.
+- **Greater is He in you** — Knowing who is inside your spirit gives victory over what you address outside, and the name of the LORD is a strong tower and a city of refuge.
+- **Covenant company** — Jonathan died with Saul because he stayed with his father against his covenant with David; by covenant you become who you are in covenant with.
+- **Eternal life exceeds their timing** — Paul shook the viper into the fire and exceeded the barbarians' timing for his death, because eternal life is not ordinary life.
+- **Balanced diet, not one mandate** — Every mandate links its teaching to its own emphasis, so believers should also hear other men of God and not become iron breakers from one environment.
+- **God loved you first** — Religion asks you to love God and you fail; Zion's reality is that God loved you so much, and seeing that love is the equation.
+- **Birth it by the Holy Ghost** — The birth of Jesus is a technology: conceive the job, the idea or the business and birth it into being by the Holy Ghost, instead of waiting for breakthrough.
+- **Mary is not still a virgin** — Mary conceived as a virgin, bore Jesus without caesarean, and had other children, James, Joses, Simon and Judas; religion's perpetual virginity programs the mind against liberty.
+- **The hovering seed word** — The Genesis 3:15 seed prophecy hovered for thousands of years until Gabriel pushed it into Mary's womb; angels execute the spoken word, they do not carry it.
+- **War your prophecy** — Prophetic words over a family hover still, and believers trap and manifest them by warring a good warfare and praying always against negative atmospheres.
+- **Natural, soulish, spiritual** — The psychikos and pneumatikos differ as borehole drilling differs from reaching the main water: intimacy with God, not asking for things, sustains exploits.
+- **From outside in, now inside out** — God no longer reaches man through oil, handkerchiefs and seeds from Jerusalem; by Ezekiel's promise His Spirit lives within and flows from inside out.
+- **Do not focus on weakness** — Weakness is Satan's investment and focusing on it is his cashing out; getting up again, like the righteous who falls seven times, aborts his profit.
+- **Be careful for nothing** — Anxiety and imagined mockery empower the devil; thanksgiving is a strongest weapon, and every news has already been called nothing by the Lord.
+- **The Holy Ghost is the cure** — The cure to impossibility, admission, money or going abroad, is knowing the ability of the Holy Ghost, not a village spirit.
+- **Beloved Son, not corrupted sonship** — At the Jordan the voice said, this is my beloved Son; angelic sons and Adam fell, but Christ's sonship and the declared sonship of believers are of another class.
+- **Job's creation account** — Job 38 shows angels singing before heaven and earth were laid, so son means supernatural birthing, not male gender, and John 1:12 sonship is declared, not biological.
+- **Declared righteousness, decree atmosphere** — Righteousness is a declaration, not merited by works, and faith declares and stands with roots in scripture, calling things that be not as though they were.
+- **No root, aborted declaration** — Declarations without scripture root are aborted by doubt; a renewed mind lets the root enter the soul so confession is sustained.
+- **Bones carry reality** — Elisha's bones raised a dead man with no prayer, Samson's jawbone, Joseph's bones and Jesus' unbroken bones show a prophetic realm of bone that even the old era sustained.
+- **Born of incorruptible seed** — Peter's born-again sons are not of corruptible seed, so witches and village demons cannot kill or limit them except through ignorance.
+- **We died there, past tense** — Jesus became sin in exchange, said it is finished, and believers died, were buried and rose with Him and are seated with Christ; we do not die here.
+- **Prophets report from His heart** — The genuine prophetic office reports from God's heart and can change what the gift of prophecy sees, as Elisha followed the sons of the prophets.
+- **Location and legislating in Zion** — Maturity stops begging Baba to do it and says, Daddy, I am here, catapulted by light to Zion's negotiating table as a legislator.
+- **Ask God, do not give Him names** — From his own marriage testimony: God rebuked giving Him names to choose, answered in forty-eight hours, and opposition after God's word does not mean God did not speak.
+- **The cloud that received Him** — Acts 1:9's cloud was the dead saints who rose with Jesus; He emptied paradise, Abraham's bosom, and closed it, leaving heaven and hell.
+- **A different atmosphere** — Like a baby in amniotic fluid, the believer in Christ carries Christ's life and cannot be sick, but must voice it daily, because prayer is declaration and Zion is a kingdom of sound.
+- **Think on things above** — Ascending in imagination out of poverty shifts consciousness and reality, and a man of God is rated by light anchored in God, not by people falling.
+- **Light, not title** — The devil fears light in you, not your title or ceremony; believers matriculated as light of the world in Matthew 5 and convocated at Pentecost.
+- **Witness means martyr** — Acts 1:8's witness is dying to live, rescuing men from the dead into life with your life, lips, language and love, not merely filling church seats.
+- **King of glory at the gate** — Psalm 24's gatekeepers knew Him only as Lord of hosts, because resurrection births glory; the ascended Christ was not recognised in His new dimension.
+- **Speak to things** — You can speak to your car, house and circumstances as Jesus spoke to storm and cancer, because the same Holy Ghost in Him is in you, and all things are possible if you believe.
+- **Found with the word** — Mary was found with child of the Holy Ghost, and believers will be found with the new job, promotion, calling and divine health after speaking.
+- **Ascension gave the gifts** — Ephesians 4:8: He ascended, led captivity captive and gave gifts; without ascension there is no fivefold office, and ascension seated believers in heavenly places by identification.
+- **The man is the gift** — God gave the prophet, apostle, evangelist and teacher himself, his office and personality, as the gift, and receiving him in that name carries the reward.
+
+## Scripture references
+- Luke 1:34-35 — read and expounded (the Holy Ghost shall come upon thee)
+- Job 1:6-7 — quoted in substance (sons of God; Satan homeless)
+- Ephesians 4:27 — quoted in substance, named as First Thessalonians (give no place to the devil)
+- Proverbs 23:7 — quoted (as a man thinketh)
+- 1 Corinthians 6:17 — quoted in substance (joined to the Lord, one spirit)
+- Hebrews 12:22-23 — quoted in substance (Mount Zion, innumerable angels)
+- Ephesians 2:14 — quoted in substance (middle wall of partition)
+- Colossians 1:27 — quoted in substance (Christ in me)
+- 1 John 4:4 — quoted (greater is he that is in you)
+- Proverbs 18:10 — quoted in substance (name of the LORD a strong tower)
+- 2 Samuel 9:1-3 — narrated in substance (any left of Saul's house for Jonathan)
+- Acts 28:3-6 — narrated in substance (viper shaken into the fire)
+- Matthew 13:55 — quoted, heard as 13:35 (his brethren James, Joses, Simon, Judas)
+- Genesis 3:15 — quoted in substance (thy seed and her seed)
+- 1 Timothy 1:18 — quoted in substance (war a good warfare by prophecy)
+- Luke 18:1 — quoted in substance (men ought always to pray)
+- 1 Corinthians 2:14-15 — quoted in substance (natural, soulish and spiritual man)
+- Ezekiel 36:26-27 — quoted in substance (my Spirit within you)
+- Genesis 4:25-26 — narrated in substance (Seth; men call on the LORD)
+- Proverbs 24:16 — quoted in substance (righteous falls seven times, rises)
+- Philippians 4:6 — quoted in substance (be careful for nothing; thanksgiving)
+- Matthew 3:16-17 — narrated in substance (this is my beloved Son)
+- Psalm 139:14 — quoted in substance (wonderfully made)
+- Job 38:4-7 — read and expounded (foundations; morning stars; sons of God)
+- John 1:12 — quoted in substance (power to become sons of God)
+- Luke 3:38 — quoted (Adam, son of God)
+- Genesis 5:1-3 — read aloud (generations of Adam; Seth)
+- 2 Corinthians 5:21 — quoted in substance (declared righteousness; made sin)
+- Job 22:28 — quoted in substance (decree a thing, established)
+- Romans 4:17 — quoted in substance (calleth things that be not)
+- 2 Kings 13:21 — narrated in substance (dead man touched Elisha's bones)
+- Judges 15:15 — narrated in substance, number as preached differs (jawbone of an ass)
+- Genesis 50:25 — narrated in substance (carry up my bones)
+- Psalm 34:20 — quoted in substance (none of his bones broken)
+- 1 Peter 1:23 — quoted in substance (not of corruptible seed)
+- Ezekiel 37:1-3 — narrated in substance (valley of dry bones)
+- John 19:30 — quoted in substance (it is finished)
+- Ephesians 2:6 — quoted in substance (seated with Christ)
+- 2 Kings 6:1-7 — narrated in substance (sons of the prophets; borrowed axe)
+- Acts 1:9 — quoted, heard as Acts 19 (cloud received him)
+- Matthew 27:52-53 — narrated in substance (dead saints arose)
+- Luke 16:22-23 — narrated in substance (rich man and Lazarus; Abraham's bosom)
+- Colossians 3:2 — quoted in substance (think on things above)
+- Matthew 5:14 — quoted in substance (light of the world)
+- Acts 1:8 — quoted, heard as Acts 18 (ye shall be witnesses)
+- Psalm 24:7-10 — narrated in substance (King of glory; Lord of hosts)
+- Mark 9:23 — quoted in substance (all things possible if thou canst believe)
+- Matthew 1:18 — quoted in substance (found with child of the Holy Ghost)
+- Ephesians 4:8 — read and expounded (ascended, gave gifts)
+- Matthew 10:41 — quoted, heard as 10:44 (receiveth a prophet)
+
+## Key quotes
+- "Angels do not live inside you; Christ lives in your spirit."
+- "You are a spirit being in the class of God, an associate of the God-kind."
+- "Make the devil accommodation-less around your mind."
+- "The angels are around you not because of you, but because of who you are carrying."
+- "Christ in me: this is the gospel."
+- "Jesus never waited for you to be good enough before He came into you."
+- "Conceive that job and birth it into being by the Holy Ghost."
+- "Angels do not carry the word; they only execute the word."
+- "Do not focus on your weakness; focusing on it is Satan's cashing out."
+- "The cure to impossibility is in knowing the ability of the Holy Spirit."
+- "Sonship is a supernatural birthing, not a male gender."
+- "Righteousness is a declaration, not something merited by works."
+- "We died there, on the cross, past tense; we do not die here."
+- "Prayer is declaration of your status, not only binding Satan."
+- "The devil fears light in you, not your title."
+- "Witness means dying to live and rescuing men from the dead into life."
+- "Without ascension, there is no fivefold office."
+- "God gave the man himself as the gift to the church."

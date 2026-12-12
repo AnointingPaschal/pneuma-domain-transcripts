@@ -1,0 +1,126 @@
+# Notable Points — The Doctrine of Resurrection
+Speaker: Apostle Borngreat Clement · Uploaded 28 April 2025 · Preaching 00:49:46 – 03:23:51
+
+## Points
+- **Didaskalia, not Easter** — Resurrection from the dead is a doctrine to live daily, not a one-week Easter event; practising and talking the kingdom perforates layers of the supernatural and exercises the senses to discern good and evil.
+- **One God, the man Christ Jesus** — There is one God and one mediator; unveiling Jesus, not many named gods of prayer houses, is all a believer needs to know.
+- **Four dimensions** — God's Son in the Godhead, the Son of God as God in flesh, the Son of man representing man in heaven, and the Christ as God's presence and place man can now host.
+- **Christ is a presence** — If any man be in Christ means in God's presence Moses craved; the veil tore from the top and that presence saturated the earth, so Christ is access to heaven's boardroom and believers are His access to earth.
+- **Milk, babes and righteousness** — Milk users are unskilful in the word of righteousness; righteousness is a person and right standing without guilt, not rules about trousers, rings or hair, and right living follows right standing.
+- **Temple, not tent** — God's goal moves man from tent through tabernacle, sanctuary and synagogue into temple; God lives in the believer, who goes home with Him.
+- **Resurrection validates doctrine** — Jesus did not resurrect alone; the same Spirit vitalises career, business, ministry and family, so destiny cannot be tied down.
+- **Beholding transforms** — Looking into the word transforms a person into the same image; Paul's inner picture differed from the islanders', so the viper's venom died in him.
+- **Use piles up** — Gifts grow by use and spiritual accumulation; quoting scripture and talking Jesus gain energy, talking rubbish loses it; belief system, not title, keeps a person in health.
+- **Dead works and perfection** — Hebrews 6 continues chapter 5 without a break; dead works are trying to establish what Christ already solved, including trying to be righteous.
+- **Witchcraft begins as flesh** — Unforgiveness, bitterness, offence, competition and pride are works of the flesh and early witchcraft; hosted long, they become a landing site for a spirit — the innocency of Satan.
+- **Addiction's stages** — Lust, drink, porn and drugs begin small as temporary cures, then a spirit takes over and addiction controls; the permanent cure is the Holy Ghost and the word, while it is still flesh, talk to your flesh.
+- **Tree, not cross** — Prophecy and epistles say tree; two thieves died so redemption would be justified, and Roman civilisation must not form religion in the mind.
+- **Hath redeemed, past tense** — Christ bought back what Adam lost, translated believers into His Son's kingdom, and was made a curse on a tree; no seeds, steps or thirteen hallelujahs are needed for freedom.
+- **Life at the empty grave** — On the cross law, sin and death were dealt with; at resurrection life was given, so Christianity began at the empty tomb, not the cross, and Acts' emphasis is raised, raised, raised.
+- **More than conquerors** — He fought and kept victory waiting; His resurrection is my resurrection, lived by His faith, and the stone could not block destiny.
+- **Death, the real enemy** — Satan pushes men towards death through offence and works of the flesh; death of career, marriage and love is his end goal, and death is a person as life is a person.
+- **Man asked for the law** — Under grace Sarah laughed unpunished; excited utterances and vows put people under implication, so do not speak in anger or over-excitement.
+- **Law for Jews, Jesus the standard** — The law was given to Jews, not Gentiles; He came to His own, and as many as received Him became sons, a new creation neither Orthodox nor Pentecostal.
+- **Far above** — Deuteronomy promised on high above nations; in Christ believers are seated far above principalities, condition inferior to position, the devil under their feet.
+- **Three deaths, one escape** — Spiritual, physical and eternal death all flow from spiritual death; getting a person born again makes them escape three deaths at once, for the answer to death is life, not only healing.
+- **Life carrier** — Resurrection life in the believer speaks to businesses, pets, plants and trees; man keeps the universe, and value system and ordinary wisdom about food, fasting and rest preserve the body.
+- **Death reigned** — Romans 5 says death reigned, not Satan; death enters when word, worship and fellowship stop and offence begins, so maintain joy and build life outside critics.
+- **Disconnection and departure** — Adam was disconnected and reconnected by the last Adam; a believer's physical death is departure to arrival, not loss.
+- **Spirit born to travel** — Philip appeared in Azotus, God never slumbers, and the believer's spirit does not sleep; prophetic detail, as with Elijah and Gehazi, must end in solution, joy and peace.
+- **No condemnation, katakrima** — Romans 8:1 means no death to business, family, career or ministry; the Spirit supervises the resurrection system and quickens mortal bodies.
+- **Raised and seated** — Ephesians 2:6 and Colossians 3:1: Christ's resurrection is your resurrection; seek things above, not office gossip below, and rise out of every limitation.
+- **Final resurrection** — Acts 24:15 promises resurrection of just and unjust; Jesus' resurrection validates the Hebrews 6 doctrine, and this generation may be caught up alive.
+- **Judgmental grace** — Resurrection did not stop judgment on occultic powers; prophecy is known by joy and peace, Moses the god could not be buried by men, and a believer's words pile up in the spirit.
+- **Sonship declared** — Romans 1:4 declares Jesus Son of God with power; angelic sons and Adam's sonship fell, but our sonship from incorruptible seed cannot be penetrated.
+- **Raised, therefore God** — If raised with Christ, raise life, businesses, men and situations; desire results, not oratory, for Jesus is real.
+- **Sins forgiven, justified** — The highest New Testament revelation is sins forgiven; condemnation, not only sin, kills, and Romans 4:25 says He was raised for our justification, declared not guilty.
+- **Blotted out, glorified** — Colossians 2 blots out the handwriting of ordinances with no trace; law, sin and death crashed, and believers have come to glory above anointing.
+- **Flawless by transfer** — Romans 5:1 in Passion: faith transfers God's righteousness and He declares believers flawless, with lasting peace, not by performance or tithe but by grace; resurrection is God satisfied, Lord over death, absolute victory.
+
+## Scripture references
+- Hebrews 5:12-14
+- 1 Timothy 2:5
+- Hebrews 12:2
+- Philippians 2:6-8
+- John 1:14
+- 2 Corinthians 5:17
+- Hebrews 4:16
+- Matthew 27:51
+- Acts 17:28
+- Romans 10:3
+- Mark 16:17
+- Hebrews 6:1-2
+- Romans 8:11
+- 2 Corinthians 3:18
+- Acts 28:3-6
+- Hebrews 6:18
+- Galatians 5:19-21
+- John 10:10
+- Deuteronomy 21:22-23
+- Galatians 3:13
+- Colossians 1:13
+- 1 Peter 1:3
+- John 12:24
+- 2 Timothy 2:15
+- 1 John 1:1
+- Romans 8:37
+- Galatians 2:20
+- Genesis 2:17
+- Genesis 18:9-15
+- Ephesians 4:26
+- Matthew 15:24
+- John 1:11-12
+- Deuteronomy 28:1
+- Ephesians 1:21
+- 1 Corinthians 15:26
+- Romans 5:14
+- Nehemiah 8:10
+- Acts 8:39-40
+- Psalm 121:4
+- 2 Kings 5:25-27
+- Romans 8:1
+- Ephesians 2:6
+- Colossians 3:1
+- Acts 24:15
+- Philippians 3:10
+- Romans 1:4
+- Matthew 3:17
+- Job 1:6
+- Job 38:7
+- Luke 3:38
+- 1 Peter 1:23
+- James 1:18
+- Romans 4:25
+- Colossians 2:14-15
+- Hebrews 9:12
+- Hebrews 10:14
+- 2 Corinthians 5:21
+- Hebrews 2:10
+- 2 Peter 1:4
+- Romans 8:30
+- Romans 5:1
+- Psalm 23:5
+- Jeremiah 1:10
+- Hebrews 2:14
+- 1 Corinthians 15:55
+
+## Key quotes
+- "Resurrection from the dead is a doctrine; it is not just an event that we do and call Easter."
+- "Christ is a place; Christ is a presence."
+- "Christ is my access to the boardroom of heaven, and I am His access into the physical realm."
+- "In the New Testament, righteousness means right standing in His presence without guilt, without condemnation and inferiority complex."
+- "When you refuse to accept simplicity, you meet complexity."
+- "Witchcraft does not begin as witchcraft; you begin with works of the flesh."
+- "If you are not informed early, you will be deformed easily."
+- "His resurrection is my resurrection; He did it for me."
+- "The devil is not your problem; the real enemy of man is death."
+- "When you are angry, do not say anything; when you are over-happy, do not talk."
+- "Your condition is inferior to your position; your position is in Christ."
+- "The answer to death is not healing but life."
+- "You get anybody born again, you make them escape three deaths at once."
+- "Death reigned, not Satan."
+- "If the end goal cannot bring peace, it is not of God."
+- "Christ's resurrection is your resurrection too."
+- "The highest revelation in the New Testament is that your sins have been forgiven."
+- "To be justified means to be declared not guilty."
+- "Now we have absolute victory over death."

@@ -1,0 +1,18 @@
+# Corrections / uncertain decodes — Queue 411
+
+Caption quality: very poor over the long worship singing before the teaching (lyrics garbled and fragmentary, all skipped) and fair over speech, with Nigerian English and Pidgin misheard throughout ("sunship" for sonship, "dieable/diable/dable" for die-able, "suk" for psuche, "bias" for bios, "mash/crystals" for Mashiach/Christos, "talking product/aba product" kept as spoken). Every kept sentence was decoded by sense and completed; scripture quotations were completed to standard wording. Six [unclear] markers remain in the body, mostly unrecoverable names and places in illustrations; weak decodes are listed below instead of being silently guessed.
+
+## Significant decodes by sense
+- Before teaching, inside skipped segments — "glammed/luded" likely "glad/loaded" (00:04–00:12); "setment" decoded set man (00:35); worship choruses 01:17–33:04 largely unintelligible; "teenagers waiting upon him to this Tuesday" kept in sense in notes only (34:40–34:48); "hotel your shina" likely "your Shekinah" (36:35–36:43). These affect no teaching text.
+- 38:13 — "sunship" decoded sonship. 38:44–38:47 the Apostle's own name as the example is garbled ("Apostle Bri"), kept with [unclear] rather than guessed.
+- 41:09–41:14 — Hearer's name heard as Nathaniel and kept as spoken; John 14:9 addresses Philip (see notes.md). 42:39–42:44 "Ibraim/MS" decoded Ibrahim and Musa. 42:50–42:56 "Anabi/Ani/noi" decoded Anabi/navi.
+- 44:18–44:24 — "prostitution/Ishma" decoded as spoken sense, Ishmael. 44:55–45:00 "talking product/aba product" kept as spoken; wording uncertain. 45:23–45:26 the Genesis 6 item decoded as a will to choose, as preached.
+- 46:52–46:55, 48:09–48:15 — "diable/dable" decoded die-able. 49:39–49:57 wife/Easter/wedding passage rendered in sense; "a four five" decoded father of five, "a join" decoded a journey.
+- 50:58–51:13 — "suk/Soish" decoded psuche/soulish, "Leveticus" Leviticus, "bias" bios. 51:56–53:38 John boiling-oil, horse and Patmos details rendered as preached; "tie him to a h" decoded horse tentatively. 52:29–52:31 "cops" decoded corpse.
+- 54:19–54:42 — Evil-forest charm and goat passage rendered in sense; "Gohead taught us" decoded "God had taught us" tentatively. 55:30–55:51 Good Friday meat passage kept as preached.
+- 56:38–56:45 — "the mash, the crystals" decoded the Mashiach, the Christos. 58:31–58:45 Muhammad tomb passage partly garbled, one phrase kept with [unclear]; crowd and media details rendered in sense.
+- 01:00:04–01:00:22 — "a wine/adada river/shir" decoded a wine, Adada River, shrines; chi passage rendered in sense, one sentence left trailing as spoken sense requires. 01:03:22–01:04:32 Nicodemus passage rendered in sense; "a lawyer" kept as spoken.
+- 01:06:07–01:06:22 — Son's name heard "Ze", decoded Zion tentatively from the school-fees context; school passage rendered in sense. 01:08:01–01:09:18 okada boy's name, years, junction name and cash amount unrecoverable, kept with [unclear]; "40kh 40 85 / 25" not guessed.
+- 01:09:50–01:10:23 — "unknowing God" decoded unknown God, "manabas" Barnabas (see notes.md on Acts 17). 01:11:33–01:12:21 street-threat story rendered in sense; "wind down" decoded wound down, "messy you" had mercy on you; recording ends mid-sentence at 01:12:21 and the fragment is omitted.
+- Reference corrections are documented in notes.md: John 14:9 hearer, 2 Peter 1:2 wording, Acts 17 companions, and the ninety-nine sheep parallel.
+- Praise interjections and congregation responses were omitted throughout as non-teaching; no congregation words remain in the body.

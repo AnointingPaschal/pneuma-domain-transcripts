@@ -1,0 +1,105 @@
+# Notable Points — Who Is the Christ? Christos: Presence, Place and Rank
+Speaker: Apostle Borngreat Clement · Uploaded 17 April 2025 · Preaching 00:00:00 – 01:08:13
+
+## Points
+- **Christ in you is immunity** — The recording opens mid-illustration: bulldogs released inside a compound bring intruding thieves under arrest, and Christ in your spirit is that immunity; knowing who lives in you shifts the focus from "enemy, enemy" every night.
+- **Gather your bullets first** — Your life is hid in Christ and Christ in God, and greater is He that is in you, so gather your scriptures before rushing into prayer; a soldier who jumps out in uniform without gun, magazine and bullets, shouting "Holy Ghost fire," has nothing to fight with.
+- **Do not waste bullets on geckos** — A hunter with sixteen bullets on his way to an elephant must not waste one on a wall gecko; Christians binding what they are not supposed to bind, out of fear and ignorance, make him weep.
+- **Died for you, and died as you** — He died as you by being made sin and carrying the nature of sin on the cross; He died for you by dying the death you were to die so you can live, and He defeated the devil as a man, not as God.
+- **Son of God, Son of man, the Christ** — The Son of God, God in the flesh, underwent redemption and became the Son of man, taking man to sit in heavenly places far above principalities and powers; then the teaching asks who the Christ is.
+- **Christos, two in one** — Christ is from the Greek Christos, the Anointed One, the Messiah, and His anointing, and the role of Christ splits into dimensions: Christ as a presence, Christ as a place, and Christ as a rank.
+- **In Christ is a location** — If any man be in Christ he is a new creation; the name of the Lord is a strong tower, and we are baptised unto the name of Jesus, a location in the spirit where you need not shout the name for things to work, even asleep or travelling.
+- **While you sleep, God works** — God never sleeps nor slumbers, does not go on leave or retirement, and is in the business of maintenance so no shame or reproach comes your way; you have come to a place of rest in the Christos.
+- **Jesus Christ and Christ Jesus** — Matthew, Mark, Luke and John write Jesus before Christ because they met Jesus; Paul, who met Christ after the resurrection on the Damascus road, writes Christ before Jesus and gave us the detail.
+- **Raising, not looking for, millionaires** — God told him in university not to rush to Bible school but to be made an example of His kindness and wealth; his ministry does not look for made millionaires, it raises them, and he teaches revelation to his generation.
+- **Free from religious siege** — Some preachers have messages in their spirit they cannot preach because a denominational order outside the Holy Ghost's order besieges them; he has no president or head to transfer him, so a petition goes to the President of Pneuma Domain Ministry International.
+- **Every man has his realm** — One man opens First and Second Kings with light, he opens the epistles; God did not give one man the whole gift, every destiny is interconnected, and recognising graces in others is the beginning of lifting.
+- **Men are there** — Testimonies of armed robbers withering under a word of leprosy, a man drinking poison as tea, and a minister raised after seven calls of his name show that men carrying real power exist, popular or not.
+- **The believer's anointing** — The highest anointing that can work in your life is the believer's anointing: these signs shall follow them that believe, and in His name they shall cast out devils; it is not in a long or round cap or a bishop's title.
+- **The presence Moses prayed for** — Moses said if God's presence did not go with them he would not take a step; that place is where the believer now enters Christ by redemption, a carrier of God's presence whose phone cannot be seized on the street.
+- **We do not die here** — What happens in a ministry is the belief system of the minister; he believes in life and immortality, has never lain in a hospital or known an injection, and if he does not beg, his people will not beg.
+- **How much more the Holy Spirit** — Even the demon behind a mad person's condition keeps them alive and unageing to showcase Satan's wretchedness; how much more will the Holy Ghost in a believer who knows He is inside showcase God's glory daily.
+- **Christos as a rank** — A general's rank is not given without war; He left His position of authority, and Philippians 2 shows how He became flesh, laying aside mighty power and glory and taking the disguise of a slave.
+- **A married Peter and a hungry Jesus** — Peter's mother-in-law was sick of fever in his house and cooked after her healing, so Simon Peter was a married man; Jesus needed food, yet after the Samaritan woman He had food the disciples did not know about.
+- **Create from the enlightened realm** — The Creator could not be dominated by the water He created; whatever you create from the light of revelation in your spirit is sustained, and a testimony's durability comes from that creativity.
+- **I refuse to be sick** — Meditating, he heard that if sickness were God's will there would be a hole left for the needle and cannula; from that day he refused sickness, a realm moulded by meditation, not by what anybody said.
+- **As He is, so are we** — Jesus would not fail to pay a landlord or be rejected for marriage, so it is not possible with the believer either; that does not need binding, you apply it, because if it is written it is practicable.
+- **Light came, the baby held** — A daughter bleeding in pregnancy was told the blood and the baby come by different systems, and another wife who had miscarried twice held her baby when faith light came from studying; do not joke with studying God's word.
+- **Immunity and jurisdiction** — Herbalists arrested by the Anambra governor could not disappear from the cell because the governor's word and immunity outrank theirs; Aaron's priesthood garment preserved him from Miriam's leprosy, and a deliverer must know the boundary of his jurisdiction.
+- **Let the idolater alone** — We do not force people to be born again; it is a choice, and Scripture says to leave the man given to idols alone, instead of making yourself cheap in the family looking for a peace that does not exist.
+- **Moses, the rod and the I AM** — Moses wanted to kill Egyptians by his own strength and ran away, then returned after the burning bush with a rod that became a serpent, made a god unto Pharaoh, asking who to say had sent him: I AM THAT I AM.
+- **The answer is in the question** — When Jesus asked who men said He was, the answer was "I am"; Peter confessed the Messiah, yet could also hear "Satan, get behind me," until the Holy Ghost blocked the flesh and Peter dominated Simon.
+- **Jesus the door into Christ** — If any man be in Christ, not in Jesus; Jesus as humanity was the sacrifice who suffered on the cross, and Christ is the divinity realm, the presence, essence, atmosphere and location.
+- **Humility, obedience, the name** — Made of no reputation, He endured the cross for the joy ahead; through humility and obedience unto death God exalted Him and gave Him the greatest of all names, Christ, a rank of honour He laboured for.
+- **Communion, not carrying crosses** — What He asked us to do in remembrance of Him was the communion, not acting His flogging in the street; people sign phone and land documents without reading, and likewise will not read the Bible to see the finished work.
+- **Thirty minutes to a preacher** — Give him an addicted smoker for thirty minutes of listening and in one week he will preach, as with the chain-smoking corps member sent to preach on his eighth day; a demon coming out will not enter the one carrying greater energy.
+- **I am dangerous** — There is a fire burning inside you like a street transformer; say "I am dangerous" and the devil keeps his distance, but if it is not taught like this your faith cannot come out.
+- **Raising men who carry it** — A soldier spared when attackers passed his checkpoint, a kidney patient healed through his pastor in Port Harcourt, and a Gambian captain's wife conceiving after eight years show why he raises men instead of forcing relevance.
+- **The Holy Ghost is a person** — Prayer is communication, not religion; He is not fire and not a dove, though He appeared as a dove, but God Almighty living in you, whom you can talk with on the highway.
+- **A realm recognises a realm** — A policeman with a realm of his own recognised the man of God and his good heart; the God you serve is not in the sky, your home is the realm of Christ in you, and the fullness of the Godhead dwells in you.
+- **The Christ stepped in at Jordan** — The Christ hung over Jesus waiting for Him, stepped into Him at His baptism, and the Holy Ghost led Him into a forty-day retreat where the tempter could not come until He had fasted.
+- **Meditation stabilises the realm** — Keep meditating on scripture until the soulish mind is subdued and doubt cannot appear; others meditate into the second heaven to inflict, while the church only prays, and Abraham the stargazer was located by mercy and grace.
+- **You are the city and the temple** — Abraham looked for a city whose builder and maker is God, and that destination is you, the temple of the Holy Spirit; know ye not is a knowing, because prayer cannot make you a temple, you already are.
+- **Zion, place and person** — Mount Zion, the perfection of beauty, is a place and a person, Christ the Christos, the place of beauty and presence, and in that place your life is hid in Christ and Christ in God, a mystery to darkness.
+- **Royal priesthood, two in one** — The mashach oil anointed kings, priests and prophets in Elijah's day; in Christos believers receive a priestly and a kingly anointing together, a chosen generation and a royal priesthood, and all He did was for my sake.
+
+## Scripture references
+- Colossians 3:3 — your life hid in Christ and Christ in God, quoted in substance
+- 1 John 4:4 — greater is He that is in you
+- 2 Corinthians 5:21 — He was made sin, died as you, quoted in substance
+- Ephesians 2:6 — seated together in heavenly places, quoted in substance
+- Ephesians 1:21 — far above principality and power, quoted in substance
+- 2 Corinthians 5:17 — if any man be in Christ, a new creation
+- Proverbs 18:10 — the name of the Lord a strong tower, quoted in substance
+- Acts 2:38 — baptised unto the name of Jesus, quoted in substance
+- Psalm 121:4 — He never sleeps nor slumbers, quoted in substance
+- Acts 9:3-5 — Paul's Damascus encounter with Christ, referred to in substance
+- Mark 16:17 — signs follow them that believe, quoted in substance
+- Exodus 33:15 — if Your presence does not go with us, quoted in substance
+- Numbers 12:9-10 — Miriam's leprosy and Aaron preserved, quoted in substance
+- Philippians 2:6-9 — form of God, slave's disguise, obedience, exalted name
+- Matthew 8:14-15 — Peter's mother-in-law healed of fever
+- John 4:32 — food you do not know about, quoted in substance
+- Matthew 14:25-27 — Jesus walking on the water, quoted in substance
+- 1 John 4:17 — as He is, so are we, quoted in substance
+- Hosea 4:17 — given to idols, let him alone, quoted in substance
+- Exodus 4:3-4 — the rod become a serpent, quoted in substance
+- Exodus 7:1 — made a god unto Pharaoh, quoted in substance
+- Exodus 3:14 — I AM THAT I AM, quoted in substance
+- Matthew 16:13-16 — who do men say I am; Peter's confession
+- Matthew 16:23 — Satan, get behind me, quoted in substance
+- Hebrews 12:2 — for the joy ahead He endured the cross, quoted in substance
+- 1 Corinthians 11:24-25 — communion in remembrance of Him, quoted in substance
+- Colossians 2:9 — fullness of the Godhead bodily, quoted in substance
+- Matthew 3:16 — the Christ stepping in at Jordan, quoted in substance
+- Matthew 4:2 — when He had fasted, the tempter came, quoted in substance
+- Genesis 12:1 — come out of your kindred, quoted in substance
+- Hebrews 11:10 — a city whose builder and maker is God, quoted in substance
+- 1 Corinthians 3:16 — know ye not, the temple of the Holy Spirit
+- 1 Corinthians 6:19-20 — bought with a price, quoted in substance
+- Psalm 50:2 — Mount Zion, the perfection of beauty, quoted in substance
+- 1 Kings 19:15-16 — anoint Hazael, Jehu and Elisha, quoted in substance
+- 1 Peter 2:9 — a chosen generation, a royal priesthood
+
+## Key quotes
+- "Christ in you, in your spirit — what an immunity! If you know this, your focus will shift from 'enemy, enemy' every night."
+- "He died as you is different from died for you. They are two different things."
+- "Jesus did not defeat the devil as God; He defeated the devil as a man."
+- "You do not need to shout the name of Jesus for things to work."
+- "While you are sleeping, God is working. While you are awake, God is still working, because He never sleeps nor slumbers."
+- "I do not look for a made millionaire; I raise one."
+- "God did not give one man the whole gift. The day you realise this, that is the beginning of your lifting."
+- "The highest anointing that can work in your life is the anointing of a believer."
+- "The place Moses was praying for is where you enter Christ by reason of redemption. We are not praying for it; we live there now."
+- "What happens in a ministry is the belief system of the minister."
+- "Whatever you create from the enlightened realm is sustained till eternity."
+- "I am a man of faith: if it is written, then it is practicable."
+- "Do not joke with studying God's word."
+- "A deliverer that does not know the boundary of his deliverance may be killed before his time."
+- "Any time God asks you a question, the answer is in the question."
+- "Jesus was the door that ushered us into Christ."
+- "What He asked you to do in remembrance of Him was the communion."
+- "The Holy Ghost is not fire; He is a person. He is God Almighty, and now He lives in you."
+- "The God you are serving is not in the sky. Your home is now the realm of Christ in you."
+- "Your prayer cannot make you a temple; you already are, the day you were born again."
+- "Royal is kingly: priesthood and kingship, two in one, and we have achieved that through Christos."
