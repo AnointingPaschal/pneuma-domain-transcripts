@@ -24,6 +24,4 @@ Speaker: Apostle Borngreat Clement · Uploaded 20 November 2020 · Preaching 00:
 ## Key quotes
 
 - "The things in the realm of the Spirit are in layers."
-- "There are dimensions of prayer."
 - "Power is not given, power is taken."
-- "You are Kings and Kings and Kings and Kings."
