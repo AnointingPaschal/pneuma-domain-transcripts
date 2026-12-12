@@ -1,0 +1,45 @@
+# Corrections / uncertain decodes — Queue 147
+
+Caption quality poor in the worship portion and fair-to-poor in the teaching; Nigerian English and Pidgin misheard throughout. No [unclear] remain in the transcript; the decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- Throughout: "auction" → unction; "Wars/Words" → words (Hosea 14:2); "bden/bing" → burden; "gonging/Jim tonging" → Gymtonguing; "prood" type errors for prayer/priesthood rendered by sense; "Danel" → Daniel; "Moda" → Mordecai; "tinubu/tinu" → Tinubu; "shedrach mesach and ab" → Shadrach, Meshach and Abednego; "Hana shedrach Mish mishak and Azaria" → Hananiah, Mishael and Azariah.
+- 17:29–17:34 "keep prophesying to people every day at night I do that like tomorrow no day" → "like tomorrow no dey" (Pidgin, flagged).
+- 18:59–19:14 "the last move of God is on two head Realms… Nigeria is beheading that Revival… ushering in a certain pH of the mor the last pH teaching Grace" rendered by sense as two head realms / beheading the revival / last phase teaching grace (flagged).
+- 20:16–20:26 "coming to the PO with three JS with J my Samsung is loaded" → pulpit with three jotters (flagged).
+- 22:29–22:34 "where will a witch byut him in you" → bypass (flagged); 23:43–23:46 "you have become a Sherine" → shrine (flagged).
+- 24:47–25:01 religious compendium / two bags of cement illustration rendered by sense (flagged).
+- 25:05–25:23 "if I love hares… Pastor love hares" → harlots (flagged).
+- 25:38–26:13 keyboard/come-and-pray interruption compressed; "prophetic body is alive… you are not your daughter you are born in spirit in a body" rendered by sense (flagged).
+- 26:51–28:08 baby/atmosphere analogy rendered by sense; "eating Gala" kept as captioned (flagged).
+- 29:25–32:44 online critic and sleep-encounter rendered by sense; son's name "Ifine" → Ifeanyi, "noo" → Nsukka, "Eder in ki state" → Ede in Kogi State, "tosuka/took her" → to Nsukka, "barrier" → burial (all flagged). "maintain your good hand" → good heart (flagged).
+- 33:09–33:47 doctor daughter illustration rendered by sense; name not captioned, left unnamed (flagged).
+- 34:43–35:22 Daniel/Arioch rendered by sense; "ashuro" → Arioch (flagged).
+- 35:36–36:58 Bishop/Covenant University/NUC accreditation rendered by sense; "Nu" → NUC, "BBE" → bribe (flagged). Bishop not named in captions; left as "Bishop" (flagged).
+- 37:01–39:58 hard-heart/loyalty/Mai Unguwa section rendered by sense; "meang/m key/siki" → Mai Unguwa / Mai Anguwa / Sarkin, "sutan or emia" → Sultan or Emir, "soo or canu" → Sokoto or Kano, "euroba" → Yoruba, "hebble" → Igbo (all flagged).
+- 40:38–42:39 capacity/miracle/internal build-up rendered by sense; "Ming your thought" → moulding (flagged).
+- 42:58–44:15 school-run dialogue and silence-as-answer rendered by sense (flagged).
+- 44:38–46:46 Hosea 14:2 named early; twin son/South Africa/Abuja/"Apostle Dana" → Apostle Danjuma, "Pastor de" → Pastor Adeboye (flagged; names uncertain).
+- 47:17–49:57 Daniel 2 / watchers / sack letter / "jet bank" → Zenith Bank / CBN / destiny benders rendered by sense (flagged).
+- 50:00–52:27 neighbour complaint, Esther/Mordecai, joint account rendered by sense; "new domain" → Pneuma Domain, "Enigma" kept (flagged).
+- 52:27–53:35 PDM/Dunamis/Global Flame/Living Faith and favour system rendered by sense (flagged).
+- 53:38–56:50 Jacob/Laban "Yahoo/Yahoo Plus", Genesis 30:30, "amenu" → Amenu, uncle/NYSC/Rivers/promotion embargo/circular, son's wife and church land rendered by sense and compressed; several names/places unrecoverable and left generic (flagged).
+- 57:02–58:04 Jacob/Genesis 28/Abraham Genesis 12/John 4:37–39 rendered by sense (flagged).
+- 58:04–01:00:26 prodigal-son picture/"Oro"/Dr Paul, mother/neighbour covering, lion/impala isolation, culture sensitivity test rendered by sense; names uncertain (flagged).
+- 01:00:26–01:04:09 grace early/UK/Japa/911, early-ministry error, publicly corrected son, Nsukka forest-city rendered by sense; "Suka" → Nsukka (flagged).
+- 01:04:09–01:10:47 Taraba rain/kidnapping/PFN/CAN/Emir/spiritual father/security/Hilux ("hoses")/ordination rendered by sense (flagged).
+- 01:10:51–01:14:56 Daniel 2:14–17 reading, family intercession, boldness/interview/"incidence of schizophrenia" rendered by sense (flagged).
+- 01:14:58–01:20:06 living together/friendship 18–19 years/campus lady/Grace View/St. Theresa classmate/Igbo lesson/Moses story rendered by sense and compressed; friend's and classmate's names unrecoverable (flagged).
+- 01:20:06–01:23:42 principalities/unsubscribe/Acts image-sellers/"Alexander the Smith" (Acts 19 is Demetrius; rendered as spoken and flagged), prayer-house/fake prophets, phototropism/hydrotropism/thigmotropism/"prayertropism" rendered by sense (flagged).
+- 01:23:42–01:28:38 Romans 8:26–28, malaria/plasmodium, groanings, Kaduna uncle, NEPA-to-solar switch rendered by sense; several tongue/groaning sound effects omitted as non-words (flagged).
+- 01:28:38–01:34:06 Acts 12 James/Peter, fallen traditionalist remarks compressed, manger/foolish things, knife-and-yam, Daniel's team, parents' labour rendered by sense (flagged).
+- 01:34:06–01:39:59 Hosea 14:2 take words, David's five stones/2 Samuel giants, Jeremiah 29:11, lawyer/Supreme Court parchment, parakletos/Advocate/SAN criteria rendered by sense (flagged).
+- 01:39:59–01:44:17 unity/no fight/interference, calves of our lips, scripture thanksgiving rendered by sense; "agan" → Anglican, "newa domain" → Pneuma Domain, "carals/Cs" → calves (flagged).
+- 01:44:17–01:49:25 landlord/jurisdiction/landed property/owing/debt rendered by sense and compressed; cement-bag supplier illustration garbled (flagged).
+- 01:49:25–01:54:38 consistency/eternity/time compression/Isaiah 46:10/students' results/seventy men/Melchizedek rendered by sense (flagged).
+- 01:54:38–01:59:55 Shunammite woman/Elisha/"It is well", inheritance vs African poverty mentality, imagined Atlanta/Canada/private-jet conversation rendered by sense; children's names garbled (flagged).
+- 01:59:55–02:04:06 debt-free by September declaration kept as general statement; intensity vs consistency, Peter and John hour of prayer, tithe aside, accuracy/petition/Balak rendered by sense (flagged).
+- 02:04:06–02:09:16 Red Sea/Canaan/rod, Joshua/holistic ministry, 2 Corinthians 13:14, John 1:17, will/testator/Hebrews 9 rendered by sense (flagged).
+- 02:09:16–02:14:16 agreement prayer/two or three/Psalm 133/denominations/Ephesians 4:11 rendered by sense (flagged).
+- 02:14:16–02:16:32 Revelation 8/4 incense, Catholic Mass/Angelus/altar servant, 1 Corinthians 13:1, Psalm 103:20, two languages angels hearken to rendered by sense (flagged).
+- 02:16:32–02:21:27 doors/AC/waters/neatness/Honda/rats in cars/apostolic administration/provoked annoyance/Lot/blood on lintel rendered by sense and compressed as teaching-framed asides (flagged).
+- 02:21:27–02:24:36 time/burden/praise at home, closing keys with inconsistent numbering rendered as spoken (flagged).

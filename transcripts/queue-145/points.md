@@ -1,0 +1,127 @@
+# Notable Points — Failure Is Reversible
+
+Speaker: Apostle Borngreat Clement · Uploaded 9 June 2024 · Preaching 01:00:26 – 03:19:21
+
+## Points
+
+- **Designed for victory, against every system** — God has designed the believer for victory and to live a legacy for a generation; a failure system programmed into one person can extend to generations, as with the first Adam, and is reversed by receiving the second and last Adam.
+- **The blame game is a failure statement** — "My father did not make the money, my uncle did not help me, I wish I went to Harvard" are statements this service came to remove from people's mouths; eyes must open to realities.
+- **Seeing with the eye of the future** — Nsukka was a dry land and the church site a thick forest when he came; those with myopic eyes would not follow him down from the campus.
+- **"A kidnapper does not kidnap from kidnappers"** — warned that kidnapping would close the church, he logged off from humanity into divinity and received this word, then found Colossians 1:13: Christ has already kidnapped us out of the kingdom of darkness.
+- **Failure systems in a lineage** — greedy, selfish parents who sell off their properties when sick and old, pick offence with everybody and leave debt for their children are a programmed failure system — and it is reversible.
+- **Two nets: Luke 5 broke, John 21 did not** — Peter's first miracle broke the net and some fish were lost; Jesus can give you a miracle and you can still lose the miracle. By John 21 the same Peter drew 153 great fish and the net was not broken; the difference is the process in between, because at first Peter's mind was empty and he could retain nothing.
+- **Grace, not condemnation, brings repentance** — Peter did nothing; Jesus simply did a miracle, and Peter fell down saying "Depart from me; for I am a sinful man, O Lord." Jesus never pushed him away; Peter was pushing himself away.
+- **Grace qualifies; grammar and CV do not** — he is not the most qualified to pastor the church; it is grace. Ministry does not switch off the brain: being a pastor is not a sentence to poverty.
+- **Do not step on your foundation** — giving his seat unknowingly to the wife of Dr Zik at a university function illustrates ordinances: you cannot look down on the foundation that made a place possible and then become anything.
+- **Jealousy is a symptom of failure** — being unable to accommodate other people's progress is smallness; big minds love to see progress around them, and fathers must not envy their children.
+- **Fatherhood that establishes, not exploits** — he redirected a young man from a second car into buying land, because he wants his young men married on time, schooled and established; hard counsel is fatherhood, not hatred.
+- **Near-failure syndrome** — against the popular "near-success syndrome", he installs the opposite: just before you would have been broke, mocked, shamed or dead, God shows up; destiny is on a recovery mission.
+- **Remember one good thing before taking permanent offence** — meditating on one good thing a person has done brings healing to the heart within hours; short memory is an end-time agenda.
+- **Plan your own life** — taking loans for school fees so that children must maintain the parents in old age programmes failure; leave an inheritance for your children's children and settle family administration openly while alive.
+- **Failure is reversible, and identity can shift** — Abram to Abraham, Jacob to Israel, Simon to Peter, and Jephthah the rejected fighter made head over Israel.
+- **Capacity determines retention** — Peter was not expecting a daytime catch and could not retain it because the word had not yet entered; bitterness toward the past, without growth, makes failure repeat as "rising and falling."
+- **Frustration can become fruitfulness through love** — Ruth's love for Naomi and her covenant choice reversed her failure and put her in the line of Obed, Jesse, David and Jesus; walking in love gives permanent victory over failure.
+- **Only one reverse gear** — however many forward gears a car has, there is a single reverse; failure need not be a permanent stay.
+- **Two sets of people around Jesus** — the pressing multitude who learn but do not follow, and Peter in the boat; the boat is a picture of the believer as the temple of the Holy Ghost.
+- **Popular verses lose their content** — John 3:16 without verse 17, Romans 3:23 without verses 22 and 24, and 2 Corinthians 13:14 as a closing formula; do not chase popularity or the "best man of God in town" race.
+- **Three cardinal points of Christianity** — grace from Jesus, love from God, and fellowship from the Holy Ghost (2 Corinthians 13:14); face God, not man, to operate in love.
+- **Of His fullness have we all received** — not half or quarter but the full package, received at the moment of receiving Him (John 1:12, 16); believers mismanage it by carnal reasoning.
+- **Enter by miracle, continue by faith** — miracle is an attraction and a sign, but God targets growth and training so believers become instruments of blessing.
+- **Anointed Jesus, glorified Jesus** — the church in this generation knows more of the anointed Jesus of Luke 4 and Isaiah 61 than the glorified, resurrected Christ.
+- **Prophecy rearranges circumstances** — a census was caused so that Mary, in the "wrong location", would be moved for the prophecy to be fulfilled; when things work opposite prophecy, relax, know God's integrity, sleep and praise.
+- **Consecration can be tampered with, and restored** — Samson's Nazarite template was undone when he was shaved, yet God is a God of a second chance; the gift and calling of God are without repentance, but they can be bargained with.
+- **Falling is not final** — Micah 7:8: "when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me."
+- **Effort without grace fails** — Peter's all-night failure was not laziness or lack of expertise; he had met everything except grace.
+- **No chapter is closed until you close it** — people close their own chapters with bitterness, holding to the past, or competition; there is no competition in destiny.
+- **Commanded provision meets at the gate** — when the brook dried, God commanded a widow, not a king or businessmen; prophet and widow, each needing the other, met at the gate, and the oil and flour refused to finish.
+- **Do not tie failure to dollars** — those without dollars complain most about dollars; dollars or no dollars, failure must not be tied to the economy, and speech must not give Satan excuses.
+- **Faith is an atmosphere and a network** — like signals unseen yet received by a gadget, faith commands in the spirit; blind Bartimaeus was made whole by his faith without a touch.
+- **Trouble your faith, not heaven** — study to show yourself approved and engage the word; academic pursuit is not the same as faith, and in the school of faith risk is the subject.
+- **Wisdom is more than anointing** — anointed men without wisdom fail on mission; the laws of mission and jurisdiction — eating the people's food, learning their song and language, honouring the eldest man and asking permission — determine whether what you carry can penetrate.
+- **Know the law of jurisdiction** — power demonstrated without recognising the authority over a territory produces nothing; honouring the king's jurisdiction opened the crusade and reconciled a divided town.
+- **Money is not evil** — the love of money is evil; money makes preaching and life easier, and believers should not talk against what they pray for in secret.
+- **Leave religion, impact humanity** — God is the God of all flesh; denominational mindset must give way to kingdom thinking that serves Muslims and Christians alike.
+- **Principles work like gravity** — ordinances of honour and respect for authority operate whether or not you see or feel them; disobedience to a curfew is foolishness, not persecution.
+- **The land matters more than the house** — a house can be broken and redesigned, but land cannot; and God can speak through anybody, as a son's suggestion about the land behind was confirmed by a phone call the next morning.
+- **Cast disappointment and hurt behind you** — stop rehearsing the problem, confess what you want to see, and pour out pain before the Holy Ghost for healing.
+- **The Nazareth system can be overcome** — Jesus put His background and rejection behind Him and converted failure into fruitfulness; what did not begin in Nsukka cannot end there.
+- **Division loses opportunities** — autonomous-community selfishness blocks unity, while practical dominion and unity achieve results.
+- **A good heart opens doors** — free tutorials for Christian and Muslim students alike made him unopposed faculty president; excellence and neatness are marks of the Holy Spirit.
+- **Rehoboth legacy** — Isaac dug until a well could not be seized; there is a generational legacy that men cannot seize.
+- **Unity opens doors** — in the university orientation story the deputy took him straight to the Vice-Chancellor and approval was in hand within two hours; "Behold, how good and how pleasant it is for brethren to dwell together in unity" (Psalm 133:1).
+- **Do not use position to wicked people** — there is no progress in the midst of envy, and revenge does not work on the mission of greatness; go because God is sending you.
+- **Man demanded the law** — Israel asked for a law no man could keep, and Jesus came as the substitute for the rules; solve your problem first before fighting another person, and do not fear politics.
+- **Integrity before and after office** — politicians are humble when power leaves; be the same person, and do not let any power enter you.
+- **Overcoming the Nazareth system** — Jesus knew who He was, where He was coming from, why He was here, and His destination, the cross (2 Corinthians 5:21); he announced five things and listed four, with the carryover message to follow the next day.
+- **The personal evaluation system** — when a problem is known to you, solving it will not be a problem; ask close friends what they dislike and where you should push, do not take offence, and table it before the Holy Spirit, the Helper.
+
+## Scripture references
+
+- Colossians 1:13 — Christ has kidnapped us from the kingdom of darkness into the kingdom of His dear Son (named and retold; captions read "Colossians 13")
+- Luke 5:1–6 — the people pressing upon Him, two ships, launch out into the deep, the net brake (named and read together)
+- Luke 5:8 — "Depart from me; for I am a sinful man, O Lord" (called for and quoted)
+- John 21:11 — 153 great fishes, yet was not the net broken (named and read together)
+- 2 Corinthians 13:14 — the grace of our Lord Jesus Christ, the love of God, and the communion of the Holy Ghost (named and taught)
+- Proverbs 13:22 in substance — a good man leaveth an inheritance to his children's children (alluded to, not named)
+- Romans 5 / 1 Corinthians 15 in substance — the first Adam and the last Adam (retold, not named)
+- Romans 2:4 in substance — the goodness of God leadeth thee to repentance (quoted in substance, not named)
+- Judges 11 in substance — Jephthah rejected and made head over Israel (retold, not named)
+- Ruth 1–4 in substance — Orpah, Ruth and Naomi; "thy people shall be my people, and thy God my God"; Boaz, Obed, Jesse, David (retold and quoted in substance)
+- John 3:16–17 — God so loved the world; God sent not His Son into the world to condemn the world (quoted and completed)
+- Romans 3:22–24 — all have sinned, and come short of the glory of God (verse 23 quoted; verses 22 and 24 referenced)
+- John 1:12, 16–17 — of His fulness have all we received, and grace for grace; the law was given by Moses (quoted and taught)
+- Acts 7:35 in substance — Moses, whom they refused, sent by the hand of the angel which appeared to him in the bush (retold)
+- Genesis 1:26 in substance — the image of God and dominion (alluded to, not named)
+- Luke 4 / Isaiah 61 — Jesus in the synagogue and the Messianic anointing (named and taught)
+- Judges 13 in substance — Samson a Nazarite from the womb, no razor to come on his head (retold, not named)
+- Romans 11:29 in substance — the gifts and calling of God are without repentance (quoted in substance, not named)
+- Micah 7:8 — "Rejoice not against me, O mine enemy: when I fall, I shall arise" (quoted in full)
+- Psalm 127:1 as cited — used for "while I am sleeping, God is working" (the sleeping wording is closer to Psalm 127:2; his cited reference is retained)
+- Philippians 4:13 in substance — I can do all things through Christ which strengtheneth me (quoted in substance, not named)
+- 1 Kings 17 in substance — the brook dried up, Elijah sent to the widow of Zarephath, the oil and flour not finishing (retold, not named)
+- Mark 10 / Luke 18 in substance — blind Bartimaeus: "thy faith hath made thee whole" (retold, not named)
+- 2 Timothy 2:15 in substance — study to shew thyself approved unto God (quoted in substance, not named)
+- Joshua 1:5 — "there shall not any man be able to stand before thee all the days of thy life" (quoted)
+- Jeremiah 32:27 in substance — the God of all flesh (alluded to, not named)
+- 1 Timothy 6:10 in substance — the love of money is the root of all evil (alluded to, not named)
+- Proverbs 28:1 — "the righteous are bold as a lion" (quoted)
+- Hosea 4:6 — "My people are destroyed for lack of knowledge" (named and quoted)
+- Romans 13:1–7 in substance — respect for governing authority (alluded to, not named)
+- John 1:46 — "Can there any good thing come out of Nazareth?" (quoted)
+- Matthew 13:54–58 / Mark 6:1–6 in substance — Jesus rejected at Nazareth, the carpenter's son (retold)
+- Genesis 26:22 in substance — Isaac's wells and Rehoboth (retold and quoted in paraphrase)
+- Psalm 133:1 — "Behold, how good and how pleasant it is for brethren to dwell together in unity" (quoted)
+- Exodus 19–20 / Deuteronomy 5:27 in substance — Israel asking Moses to speak with God, undertaking to obey (retold; he says "Exodus chapter 7", see notes.md)
+- Deuteronomy 22 in substance — the bird and the eggs, mixed materials (retold as examples of the law)
+- John 18:36 in substance — "My kingdom is not of this world" (quoted in substance, not named)
+- 2 Corinthians 5:21 — "For he hath made him to be sin for us, who knew no sin" (quoted)
+- Micah 7:7, 7:11 — read aloud during the closing prayer point only; read during the closing prayer, after the teaching ended
+
+## Key quotes
+
+- "You have been designed against every system to succeed, and also to live a legacy for a generation."
+- "Jesus can give you a miracle and you can still lose the miracle."
+- "We preach every other thing except Jesus in our generation."
+- "Do not dream that it is your children that will take care of you."
+- "Failure is reversible."
+- "It is the goodness of God that brings men to salvation, not the wrath of God."
+- "One of the ingredients that can really give you permanent victory over failure is walking in love."
+- "It does not matter how many gears they put in your car; there is only one single reverse gear."
+- "Once any verse becomes popular, just know that the real content of it will be lost."
+- "You are to enter by miracle and continue living with God by faith."
+- "It is unfortunate that the churches in our generation know more of the anointed Jesus than the glorified Jesus."
+- "The gift and calling of God are without repentance, but they can be tampered with if you choose to bargain with them."
+- "What you have not met is grace. You have met every other thing outside grace."
+- "No chapter is closed until you close it yourself."
+- "Do not bother troubling heaven; trouble your faith."
+- "Wisdom is more than anointing."
+- "When you have knowledge, you see more effective results in ministry. You do not need to struggle."
+- "It is the love of money that is evil. Who told you money is evil?"
+- "Do not talk against what you should be praying for in secret."
+- "Do not look down on anybody. God can use anybody to talk to you."
+- "It did not begin here, so it cannot end here."
+- "You can't progress in the midst of envy in your family, anywhere."
+- "Don't use revenge on the mission of greatness; it doesn't work. Go because God is sending you."
+- "If you have big men in your family, you may end up poor, so leave them alone; go and do your own hustle."
+- "Maintain your integrity before office and after office; be the same."
+- "When a problem is known to you, solving it will not be a problem."

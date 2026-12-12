@@ -1,0 +1,64 @@
+# Corrections — Building Capacity for Abundant Life (Queue 148)
+
+Uncertain decodes rendered by sense and flagged; no [unclear] remain in the transcript.
+
+- 29:39–29:43 "my father Apostle B CL" → Apostle Borngreat Clement (speaker evidence).
+- 30:21 "apost B Clement" → Apostle Borngreat Clement; 30:33 "Pastor Rema Clement" → Pastor Rhema Clement.
+- 32:20 "dangerous PE" → "dangerous pills" (flagged).
+- 33:06 "because of what man must work" → "because of what man must eat" (flagged; Nigerian idiom).
+- 34:08 "baffing a lady" → "bathing a lady" (flagged).
+- 34:22 "higher L" → "hireling" (flagged).
+- 34:41–34:44 "Christians with badge" kept as spoken sense (flagged).
+- 35:11–35:37 "KH Church… prayer to St Joseph in khur" → Catholic Church / Saint Joseph prayer, rendered by sense (flagged).
+- 36:24 "if buting of Satan" → "the buffeting of Satan" (flagged).
+- 37:52 "what is this one I beg" → "Abeg, I will do it later" (Pidgin kept).
+- 39:37 "the baring woman AB" → "the barren woman" (flagged).
+- 40:58–41:10 "Jack that flesh" kept as spoken (flagged).
+- 42:42–42:57 "God will never bring the glory every Destiny now" → "upon a destiny that has no capacity" by sense (flagged).
+- 44:00 "God will have bought the building process" → "bypass the building process" (flagged).
+- 45:00–45:14 "suan AP man… pass the CES" → a man of God; "pass the courses" (name not recoverable, rendered generically; flagged).
+- 45:20 "we the B man" → campus waiver, rendered by sense (flagged).
+- 46:15–46:18 "cooked in J" → cooked in Jos (flagged; confirmed by 47:22–47:28 "building phas in j").
+- 46:21 "human domain" → Pneuma Domain (also 01:21:39, 01:27:46).
+- 46:38–46:42 "brother joet" dropped as garbled address (flagged).
+- 46:51–46:57 "no sign post there's no hand" → "no signpost, no handbill" (flagged).
+- 49:37–49:44 "DOI on 3 minutes" → Indomie in three minutes (flagged).
+- 50:50 "unra character" → "unrefined character" (flagged).
+- 51:11 "Facebook p man" → Facebook post, rendered generically (flagged).
+- 52:24–52:52 "match on her toes… three hot slabs" → stepped/matched on her toes; three hot slaps (flagged).
+- 53:15–53:22 "preparing Gary you just carry son for to eat" → garri/sand illustration by sense (flagged).
+- 54:12–54:20 "John of blessed memory" → a man of God of blessed memory (name uncertain; flagged).
+- 55:31 "21 good times" kept as spoken.
+- 56:19 "I had Bop will say" → Bishop Oyedepo (flagged; also 01:22:26 "Bishop will shouting").
+- 57:57–58:02 "Ela Mountain" → Ede mountain (flagged).
+- 58:16–58:20 "observatory in unn" → observatory in UNN (flagged).
+- 58:56–59:07 "board the plane… Juju" rendered by sense (flagged).
+- 59:44–59:49 "the rod the C of harvest" → the law of harvest (flagged).
+- 59:52–59:57 "I can never be you… sick board" → "I can never be poor"; sick bed (flagged).
+- 01:02:35–01:02:44 "spam cells" → sperm cells.
+- 01:04:59–01:05:08 "shik shik some n is losing it" rendered by sense (flagged).
+- 01:07:52 "life for k plan" → life of Kenneth Copeland (flagged); 01:08:00–01:08:08 "kagin Crusade all Faith crusade in Us" → Kenneth Hagin faith crusade in the US (flagged).
+- 01:08:25–01:08:38 "Europe call it advanced level… Advanced CA in poverty" → advanced certificate in poverty joke by sense (flagged).
+- 01:09:46–01:10:11 "bring money go nitrate… agoni nitrate" → his money joke "agoyin nitrate", kept as heard (flagged).
+- 01:10:37–01:11:13 "office of Ken… K came out… K Copan… k h" → Kenneth Hagin / Kenneth Copeland (flagged).
+- 01:13:35–01:14:03 "a babala… areab Baba" → Apostle Joseph Ayo Babalola (flagged).
+- 01:15:14–01:15:22 Exodus/Numbers glory verse left as he stated it, not identified.
+- 01:18:09–01:18:13 "he ate the food of Christ for 30 biological years" kept as spoken (flagged).
+- 01:19:00–01:19:09 capillaries/pores/Gethsemane ("at gu") rendered by sense (flagged).
+- 01:21:32–01:21:43 ten floors/South Africa headquarters kept as spoken; see notes.md.
+- 01:22:31 "hotel room in ela" → Ede (flagged).
+- 01:24:04 "penectomy" → appendectomy (flagged); 01:24:22 "I know go do" → "I no go do" Pidgin.
+- 01:26:13–01:26:40 Dominion City pastor name garbled ("pacifi"); rendered generically (flagged).
+- 01:27:59–01:28:31 Living Faith white-and-white/cult picture rendered by sense (flagged).
+- 01:31:59 "1 Peter 1:3" then reads verse 23; rendered as spoken, noted in points.md.
+- 01:36:14–01:36:21 IDM Internet Download Manager kept.
+- 01:38:31–01:40:29 Pastor Mike / Sister Esther / "samuela" / lamp / kabashing story rendered by sense (flagged).
+- 01:42:55–01:43:13 "remember me in prayer… are you salt" joke rendered by sense (flagged).
+- 01:44:10 "join the Chariots" → join the chariot (flagged).
+- 01:46:14 "hook to the other r" → other realm (flagged).
+- 01:47:16–01:47:35 Pharmacy lecturer/office kept; speaker evidence.
+- 01:47:37 "First Corinthians okay let's read out" → Romans 8:26 read; rendered as spoken, noted in points.md.
+- 01:48:39–01:48:47 thief "chaned on you" → chanced on you (flagged).
+- 01:50:13–01:50:20 "from mimo MIM" dropped as garbled (flagged); small frying pan illustration kept.
+- 01:52:11–01:52:26 "Robert L… I saw heaven" → Robert Liardon, "I Saw Heaven" (flagged).
+- 01:53:29–01:53:32 "function with omnipotent" → function with Omnipotence (flagged).

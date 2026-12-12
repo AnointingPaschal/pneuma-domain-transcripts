@@ -1,0 +1,57 @@
+# Corrections / uncertain decodes — Queue 146
+
+Caption quality very poor in worship and fair-to-poor in the teaching; Nigerian English and Pidgin misheard throughout. No [unclear] remain in the transcript; the decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- Throughout: "usuka/anuka" → Nsukka; "Sherine/shiran/shan" → shrine; "salmon/Salon" → sermon; "poopit/puppet" → pulpit; "reison" → reason; "CIP" → courtship (01:49:48, flagged).
+- 20:22 "I will never be furious with land" → "I will never be furious with this land" (flagged).
+- 20:47–20:50 "not changing from usuka dialect to English" → Nsukka dialect (flagged).
+- 23:05–23:08 "as my Mana is I the message here is so thick" → "As my manner is, the message here is so thick" (flagged).
+- 25:17–25:24 "metamorph… metamorpho" → metamorphosis / metamorphoo (flagged).
+- 27:37–27:46 "Natan contains such a f" → "Nathanael contained such a file" (flagged).
+- 28:42–28:44 "going under the Cobo" → "going under the cupboard" (flagged).
+- 29:50 "Pastor bong" → "Pastor Borngreat" (flagged).
+- 31:41–31:45 "didn't go straight to my salmon… appetizer" → sermon / appetiser (flagged).
+- 32:24–32:27 "he hearded over the M" → "he handed over the microphone" (flagged).
+- 33:13–33:16 "given a ling sight to Enchantment" → "given a landing site to the enchantment" (flagged).
+- 34:57–35:00 "seeking home" → "seeking whom he may devour" (1 Peter 5:8; flagged).
+- 35:58–36:02 "institution that Eastern aair is sh" → "one of the institutions that easterners fear is a shrine" (flagged).
+- 36:52–36:58 "up up wine… Kut" → "hot wine… kola" (flagged).
+- 39:51–39:54 "seven sons of CA" → seven sons of Sceva (flagged).
+- 41:33–41:37 "fet go with Cola that items you brought in sign you in" rendered by sense (flagged).
+- 42:52–42:57 "licking t… packet of T" → Tom-Tom sweets (flagged).
+- 44:20–44:22 "e so now me they carry" → Pidgin "Eh, so na me dem carry?" (flagged).
+- 45:39–45:43 "lake of gar" → lake of Gennesaret (flagged).
+- 48:43–48:47 "Peter was more of a PA and nurse in command" → "more of a PA, a number two in command" (flagged).
+- 51:07–51:11 "quietly go even with Cass" → "even with a cast net" (flagged).
+- 53:23–53:26 "you an evangelist teacher Prophet" rendered by sense (flagged).
+- 54:32–54:43 meditation passage rendered by sense (flagged).
+- 55:22–55:27 "sent Peter to go to the river and catch a fish when he was asked to pay" → pay tax (Matthew 17; flagged).
+- 56:36–56:39 "the flag by the basket" kept as his word "flag" (flagged).
+- 57:38–58:14 "zarya's daughter… Gyro's daughter… garus" → Jairus' daughter (flagged).
+- 58:42–58:47 "the dunam me" → the dunamis (flagged).
+- 01:02:50–01:03:06 "function in J… AP D mommy… Jonah came down conf front of a white hos" → Jos; Apostle and Mummy; Jonah in front of a white house (flagged).
+- 01:04:35–01:04:47 "native doctor… man Muslim already demonstrating power online" rendered by sense (flagged).
+- 01:10:21–01:10:25 "when he gave to Giga prophecy came" → "when he got to Gilgal, prophecy came" (flagged).
+- 01:11:35–01:11:43 "woman was bured and folded for 38 years or what 18 years" → bowed, eighteen years; another of thirty-eight (flagged).
+- 01:17:23–01:17:30 "is a processor" → "is a process" (flagged).
+- 01:17:44–01:17:48 "you fail w" → "you failed WAEC" (flagged).
+- 01:18:22–01:18:32 "BK teachers fail CK pastors children fail CK" rendered generically as bank teachers / pastors' children (flagged).
+- 01:18:35–01:18:41 "study economics or business admin from harand" → Harvard (flagged).
+- 01:19:00–01:19:16 "if remma is not coming… conc the htic and the exes" → Rhema; concordances, hermeneutics and exegesis (flagged).
+- 01:22:32–01:23:06 phileo/agape passage rendered as spoken, including "an erotic love" (flagged).
+- 01:26:41–01:27:30 son-at-the-gate story rendered by sense; names "zo/vom" omitted as unintelligible, "anti Sophi" → Aunty Sophie (flagged).
+- 01:28:57–01:29:18 "first mention of blood was when King killed" → Cain killed Abel (flagged).
+- 01:30:37–01:30:43 "go and C K in his presence only two flogging" → "go and cane him… only two floggings" (flagged).
+- 01:33:28–01:33:34 "you say kalista" → Callista (flagged).
+- 01:34:28–01:34:34 "pick another orada" → okada (flagged).
+- 01:36:03–01:37:26 pet/affection passage rendered by sense; "baar Spirit… pism" rendered generically as "that spirit" (flagged).
+- 01:38:43–01:38:49 "lady called Zena from Ben state… first ping" → Zainab, Benue State, first ping (flagged).
+- 01:39:33–01:39:44 "daughter in M… make her hair" rendered by sense (flagged).
+- 01:40:00–01:40:14 Zainab arrest passage rendered by sense (flagged).
+- 01:42:17–01:43:12 song passage ("BMW… Rose rust") rendered by sense as BMW / Range / Rolls-Royce (flagged).
+- 01:44:01–01:44:06 "booki exchange… access bank" → bureau de change; Access Bank (flagged).
+- 01:44:48–01:44:52 "do uh uh a Goosey soup" → egusi soup (flagged).
+- 01:45:15–01:45:20 "didn't make you die of misu" → measles (flagged).
+- 01:46:28–01:46:39 "suffer them not to leave" → "Thou shalt not suffer a witch to live" (Exodus 22:18; flagged).
+- 01:46:57–01:47:14 "balac who testify" → Balaam (flagged).
+- 01:47:44–01:47:53 "you're on S 3 if you wear s" → stilettos (flagged).

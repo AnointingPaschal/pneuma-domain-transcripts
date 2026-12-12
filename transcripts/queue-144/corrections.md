@@ -1,0 +1,46 @@
+# Corrections / uncertain decodes — Queue 144
+
+Caption quality very poor in the opening, fair-to-poor in intercession and fair in the teaching; Nigerian English and Pidgin misheard throughout. No [unclear] remain in the transcript; the decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- Throughout: "Jim tongin / gym tonging" → Gymtonguing; "EMCC / ufcc" → EFCC; "peining" → pinning; "hling" → hireling (52:11); "weth TR / wealthy" → wealthy ministry (52:31).
+- 50:55–50:57 "God gave me the right white people" → "the right people" (flagged).
+- 52:06 "called Laban system" kept as captioned (Laban, Genesis 29–31 sense; flagged).
+- 53:49–53:58 public-yard neighbour illustration rendered by sense; "hearing sh then the aroma" → frying something, aroma everywhere (flagged).
+- 54:21 "starting from Salem City" kept as captioned (flagged; place name).
+- 54:36–54:44 "I'm talking from Zion I'm talking to a l all we are waiting for his here" rendered by sense (flagged).
+- 55:03–55:08 "this word is not my own that's not scriptural" → "that is scriptural" by sense (flagged).
+- 55:18–55:36 stranger/dominion passage rendered by sense (flagged).
+- 56:34 "God bless you D moo" → Daddy Adeboye (flagged; context: prosperity mindset, young men, NDA).
+- 56:53 "partnering with Gloria and kopan" → Gloria Copeland (flagged).
+- 57:03–57:08 "all his allowance in NDA" kept as captioned (Nigerian Defence Academy; flagged).
+- 57:32 "troubling everywhere like alist" → "like a lister" (generator; flagged).
+- 57:51 "only usuk church" → "only in a cursed church" (flagged; uncertain).
+- 58:24–58:32 "a realm of prosperity that just Dro… one just downloaded one face" rendered by sense (flagged).
+- 59:01–59:10 "everybody is y… how ufcc B into one of my son" → Yahoo / EFCC burst into (flagged).
+- 59:21–59:26 "I prayed in 2021… so that EMCC will look for him" kept by sense (flagged).
+- 01:00:00–01:00:14 "Tel second Tel change to senatoria… they form all their blog" → term/senatorial/bloc (flagged).
+- 01:00:20–01:00:38 witchcraft-technology/rat passage rendered by sense (flagged).
+- 01:00:47–01:00:58 "they went through every document they leave alone left the guy" rendered by sense (flagged).
+- 01:01:42–01:01:53 "my state Governor Ki State Governor yahay… EMCC cannot arres him" → Kogi State Governor Yahaya (flagged).
+- 01:02:41–01:02:48 "leave di I don't pass because nobody will follow you seek your sickness" rendered by sense (flagged).
+- 01:03:56–01:04:24 "when I was Teresa… man in this odoo market… pking firewood from mu in empty taper" → Teresa / Odo market / packing firewood, rendered by sense (flagged; place names uncertain).
+- 01:04:35–01:04:40 "the nest of King" → next of kin (flagged).
+- 01:05:47–01:05:52 "Daddy that money is for your good money" rendered by sense (flagged).
+- 01:06:16–01:06:21 "a man that is no charity and giving" → "that has charity and giving" (flagged).
+- 01:06:55–01:07:00 "even 100,000 in B" → "in bulk" (flagged).
+- 01:07:25–01:07:58 raven illustration rendered by sense; sensor/dry fish details flagged.
+- 01:08:04–01:08:10 "this season is a see the prosperity of the season is a commanded blessing" rendered by sense (flagged).
+- 01:09:14–01:09:41 raven-young passage ("tell her that…") rendered by sense; possibly quoting a nature source (flagged).
+- 01:10:15–01:10:27 firstborn/Africa passage rendered by sense; "that which CRA must stop" → "that witchcraft must stop" (flagged).
+- 01:10:40–01:10:47 "say in a new this morning said Prosperity is a m" → "prosperity is a must" (flagged).
+- 01:13:44–01:13:57 "last day of Jim tonging of 4 a.m.… I invoke Prosperity on you I receive Spirit soul and Body" rendered by sense (flagged).
+- 01:14:13–01:15:07 car/bike and spoilt-soup illustrations rendered by sense; "jalop" → jalopy, "ping" → purging, "T three of money" → three times the money (flagged).
+- 01:15:19–01:15:22 "today I confide on you the anointing" → "I confer on you" (flagged).
+- 01:15:27–01:15:41 baba picture passage rendered by sense (flagged).
+- 01:15:45–01:16:23 car-wash illustration rendered by sense; "mechanic Village missu… car fresh now" → car freshener (flagged).
+- 01:16:56–01:17:18 "oliv twist" → Oliver Twist; chicken/fish illustration rendered by sense (flagged).
+- 01:17:38–01:17:55 children saving passage rendered by sense; "cuckoo and Mommy C" left generic (flagged; names uncertain).
+- 01:18:36–01:19:47 school-award passage rendered by sense; "Faith clear award… Cal mathematic she came T in the whole Nigeria" → third (flagged).
+- 01:20:42–01:20:45 "am I here on carer talk" → "career talk" (flagged).
+- 01:21:14–01:22:05 treasure/heart and visitor passage rendered by sense (flagged).
+- 01:22:27–01:22:36 Genesis 47:15–16 "when money failed in Egypt" completed to standard wording (flagged).

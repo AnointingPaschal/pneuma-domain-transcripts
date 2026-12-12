@@ -1,0 +1,127 @@
+# Notable Points — Prayer
+
+Speaker: Apostle Borngreat Clement · Uploaded 13 June 2024 · Preaching 16:30 – 02:24:36
+
+## Points
+
+- **A teacher lifts a generation** — any time God wants to lift a generation He gives them a rabbi (teacher), the most neglected office in the body; prophecy and healing alone cannot build Christians, who will be sick, broke and bound again without teaching.
+- **Teaching balances the offices** — Acts speaks of prophets and teachers together; evangelists, pastors and prophets are all expected to teach, because God's goal is to bring people to a place of knowledge.
+- **A prayer movement is rising** — thirteen days into thirty days of camping and praying day and night, a burden of prayer for territorial and national change, not materialism, has been increasing since the beginning of the year, with Nigeria at the head of the revival and a teaching-grace phase to follow.
+- **Prayer requires knowledge** — "My people perish for lack of knowledge" (Hosea 4:6); knowledge of God's word enhances prayer, giving it clue and direction.
+- **Prayer is dialogue, not monologue** — God wants prayer as communication in which you talk and let Him talk back; reciting prayer without hearing Him is boring, and His silence is also an answer.
+- **God lives in you, not in the sky or a building** — Christ's burial and resurrection made your body the temple of the Holy Spirit; you are the house of God, a shrine of the Almighty, so no witch can bypass Him in you to kill you.
+- **Discernment picks atmospheres** — the prophetic ministry is beyond vision; like an innocent baby who refuses some hands and reaches for strangers, a mature believer picks evil presence and must burst into tongues and be sensitive.
+- **The devil attacks prayer first** — if he wants to kill a believer in four years he starts weakening prayer energy three years earlier; neglect of the gathering of the brethren is his strategy, isolating one like lions isolate a single impala.
+- **Maintain your good heart** — in a brief sleep-encounter God taught him that passion and selfless love for Him are criteria for promoting men, illustrated by his son Ifeanyi who left his father's burial in Nsukka to preach a crusade in Ede, Kogi State, the same day.
+- **Two things happen in prayer** — divine intervention (miracle) and internal construction and capacity building on the altar of prayer; God does not want you to live by the miraculous aspect, and capacity takes time and is not visible.
+- **Daniel's capacity** — Daniel, a slave in Babylon, told the king "give me time" to pray and bring the interpretation, and the king agreed; prayer builds spirit energy, courage and boldness for interviews, project defences and pressure.
+- **Bishop and the NUC team** — Bishop, a man of knowledge and prayer building Covenant University, refused the accreditation team's expectation of an envelope: "You devil, stand up; we do not bribe anybody here"; they apologized and approved the university.
+- **Character and value system** — teaching prayer and anointing on top of no character is a disgrace; malleability of heart lets anointing pass to the next generation, and loyalty structures (Mai Unguwa, Sarkin, Emir in the North) show why unity cannot be built overnight.
+- **Prayer is fellowship and investment** — prayer is more fellowship than getting things, an atmosphere and medium of exchange; no time in God's presence is wasted, as God told him after his twin son died despite fasting and intercession that the prayer energy would be used much later.
+- **Destiny benders** — prayer agents bend situations from the negative realm to the positive, as Esther fasted and changed the verdict before appearing before the king; believers who complain and gossip but will not pray for two hours miss their title.
+- **God depends on a vessel** — without God you can do nothing and without you God cannot do anything on earth; it is a joint account, and there must be a consecrated vessel carrying the womb to birth nations.
+- **Permanent hunger and favour systems** — churches like PDM, Dunamis, Global Flame and Living Faith keep investing in prayer beyond need; men carry a favour system into offices and families, as Jacob told Laban, "It was little which thou hadst before I came" (Genesis 30:30).
+- **Entering fathers' labours** — Jacob slept where Abraham had laboured and saw angels ascending and descending; "Other men laboured, and ye are entered into their labours" (John 4:37–38), so keep no fight with fathers and maintain covering.
+- **Privilege must balance responsibility** — teaching grace and rights in Christ early without responsibility produces rebels, as in the UK where government owns the children; his own early-ministry error was over-teaching identity until nobody respected anybody.
+- **Prayer energy gives unusual confidence** — in Taraba he declared rain would fall that day or he was a fake prophet, ate calmly while PFN and CAN feared shame, and rain fell for over forty minutes; his spiritual father wisely stopped a return trip where kidnapping was planned.
+- **Intercede for your family** — if you are the only believer or the only educated one, help cousins through school and get four or five born again to join your camp, with wisdom, lest their darkness team up against you.
+- **Prayer made Daniel's team live together** — Hananiah, Mishael and Azariah were renamed in Babylon, but circumstances must not rename you; permanent friendship is God's institution, and hit-and-run friendships are an attack on your future.
+- **Knowing is loving** — do not struggle to love God, know His word; love is a product of fellowship, tolerance and understanding, and the template is Christ dying for enemies while we were yet sinners.
+- **Principalities are disarmed by knowledge** — you do not cast out principalities as an individual; you destroy their structures and unsubscribe their subscribers by getting herbalists, chief priests and bad boys born again, as Paul's teaching stopped patronage of images until Alexander the smith conspired against him.
+- **Prayertropism** — as plants grow by phototropism and hydrotropism, use prayer to bend things in your favour, from satanic direction to God's direction.
+- **Groanings of the Spirit** — "Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered" (Romans 8:26); when the Holy Ghost Himself takes over, utterance changes like a switch from NEPA to solar.
+- **"All things work together" is not an excuse** — losing a baby or a job did not "work together"; believers use Romans 8:28 to massage laziness and keep losing battles, whereas in Acts 12 the brethren made prayer and Peter was released after James was killed.
+- **Knife and yam** — God has given you the ability of prayer; how you cut it matters, so shape destinies, shape favour in your direction, cut off nonsense and establish reality.
+- **Labour rewards another generation** — Daniel shone alone and was promoted while his prayer team did not complain; parents who slept in church left a harvest their children activate by loving the same God, so draw children up in the way of the Lord before school fees.
+- **Take words with you** — "Take with you words, and turn to the Lord" (Hosea 14:2); prepare before the prayer hour, gather scriptures like David gathered five smooth stones, and reason with God by His word as a lawyer argues by case law, not sentiment.
+- **The Holy Ghost is Advocate** — *parakletos* means the most intelligent being in the universe lives in you, so consult Him in prayer for wisdom; a Holy Spirit series would follow the next Thursday.
+- **No fight in the body** — one heaven, one God; there is no heaven of Catholic, Anglican, Pneuma Domain, Dunamis or Global Flame, and what bloggers amplify is intellectual clash, like interference between radio stations.
+- **The calves of our lips** — in the old covenant calves were slaughtered, but in the new creation your tongue is the equivalent of a cow; thanking God with scripture — "all things work together for my good", "I have not seen the righteous forsaken" — is taking words to Him.
+- **Do not pray for your landlord to die** — you are under his jurisdiction and his next of kin will still collect rent; think of owning your house early, because landed property is a first law of territorial taking and of jurisdiction in prayer.
+- **Do not owe people** — a pastor in debt cannot pray others out of debt; if you owe, call and be at peace rather than dodging and switching off your phone, which is wickedness.
+- **Consistency, not intensity** — what brings beauty in prayer is consistency: regular times, even two minutes maintained, valued by heaven above thirteen hours of tongues followed by seven months of silence; Peter and John went to the temple at the hour of prayer.
+- **Eternity controls time** — the new creation stepped back into the eternal realm at the new birth and can compress ten months into ten seconds in prayer, declaring the end from the beginning (Isaiah 46:10) and speaking from what has happened into the time zone.
+- **Honour draws from fathers** — the Shunammite woman built a house for Elisha and received a son from the womb of honour, then declared "It is well" over the dead boy, investing New Testament language in the Old Testament.
+- **Leave inheritance, do not pile bills** — a wise man leaves inheritance for his children's children; African poverty mentality loads ungraduated children with debts and expectations that drive them to Yahoo, smoking and depression.
+- **Accuracy in prayer** — prayer is not tautology or repetition out of line with God's will; among about thirteen or fourteen classes of prayer, petition must know God's will one hundred percent and take His written word back to Him.
+- **The will and the testator** — a will only takes effect at the testator's death; God used Himself as testator, so the written will — healing by His stripes, head and not tail — is now effective property to carry in petition prayer.
+- **Agreement prayer needs two** — "where two or three are gathered" can be you and Christ in you, so you are never lonely; faith is not required, only agreement, which is why the devil keeps husbands, wives, siblings and churches from agreeing (Psalm 133; Ephesians 4:11–13).
+- **Angels hearken to two languages** — tongues and scripture (1 Corinthians 13:1; Psalm 103:20); "I am broke" is not written in the Bible and nothing happens, while the incense of Revelation 8 is the utterance of the saints in prayer.
+- **Church is a place of learning** — lock the doors for the AC, keep cars neat with air freshener, and let prophetic eyes see disorder and poverty and get provoked; annoyance in prayer, and the blood on the lintel that kept a quarrelling household, show redemption is deep.
+- **Prayer requires time** — check in the spirit until peace shows the burden is lifted; if prayer alone does not lift it, organize praise at home or in the car, because nothing scatters satanic cloud like praise and worship.
+- **Keys to quick answers** — always pray in the name of Jesus (John 16:23, 26); pray in harmony with God's word (John 15:7); pray in faith without wavering (James 1:6); thank God in advance for the answer (Philippians 4:6).
+
+## Scripture references
+
+- Hosea 4:6 — my people perish for lack of knowledge (named and quoted)
+- John 3:16 in substance — for God so loved the world (quoted in substance)
+- 1 Corinthians 6:19 in substance — your body is the temple of the Holy Spirit (quoted in substance)
+- Daniel 2:14–17 — Daniel answered with counsel and wisdom to Arioch; desired of the king that he would give him time; made the thing known to Hananiah, Mishael and Azariah (named and read)
+- Esther in substance — Esther fasted and changed the verdict before the king (retold)
+- Genesis 30:30 — it was little which thou hadst before I came (named and quoted)
+- Genesis 28 in substance — Jacob, angels ascending and descending (retold)
+- Genesis 12 in substance — Abraham at that spot earlier (named)
+- John 4:37–38 — other men laboured, and ye are entered into their labours (named as verses 37–39 and quoted)
+- Romans 8:26 — the Spirit helpeth our infirmities, groanings which cannot be uttered (named and quoted)
+- Romans 8:28 in substance — all things work together for good (quoted in substance)
+- Acts 12 in substance — Herod killed James, arrested Peter, prayer was made (retold)
+- Hosea 14:2 — take with you words, and turn to the Lord; render the calves of our lips (named and quoted)
+- Jeremiah 29:11 — named as a scripture to gather for prayer
+- 1 Samuel 17 and 2 Samuel 21 in substance — David's five stones and the five Philistine giants (retold)
+- Isaiah 1:18 in substance — come now, and let us reason together (quoted in substance)
+- Psalm 37:25 in substance — I have not seen the righteous forsaken, nor his seed begging bread (quoted in substance)
+- Numbers 23:23 / Isaiah 54:17 in substance — no enchantment against God's children; no weapon formed shall prosper (quoted in substance)
+- Isaiah 46:10 — declaring the end from the beginning (named and quoted)
+- Numbers 11 in substance — seventy men, the spirit of Moses on the sixty-eight and the two at home (retold)
+- Genesis 14 in substance — Abraham gave tithe to Melchizedek (retold)
+- 2 Kings 4 in substance — the Shunammite woman, Elisha, "It is well" (retold)
+- Proverbs 13:22 in substance — a wise man leaves inheritance for his children's children (quoted in substance)
+- Acts 3:1 in substance — Peter and John at the hour of prayer (retold)
+- Luke 18:1 in substance — men ought always to pray (quoted in substance)
+- Numbers 22–24 in substance — Balak could not curse Jacob's children (retold)
+- Exodus 14 in substance — Moses and the Red Sea (retold)
+- 2 Corinthians 13:14 — the grace of our Lord Jesus Christ, the love of God, and the fellowship of the Holy Ghost (named and quoted)
+- John 1:17 — the law was given by Moses, but grace and truth came by Jesus Christ (named and quoted)
+- Hebrews 9 in substance — a testament involves the death of the testator (named)
+- Isaiah 53:5 / Deuteronomy 28:13 in substance — by whose stripes you were healed; the head and not the tail (quoted in substance)
+- Matthew 18:20 in substance — where two or three are gathered (quoted in substance)
+- Amos 3:3 in substance — can two walk together except they be agreed (quoted in substance)
+- Psalm 133:1 — how good and pleasant for brethren to dwell together in unity (named and quoted in substance)
+- Ephesians 4:11–13 — apostles, prophets, evangelists, pastors and teachers, for the perfecting of the saints (named and quoted)
+- Revelation 8:4 and Revelation 4 in substance — the prayer of the saints and incense (named)
+- 1 Corinthians 13:1 — though I speak with the tongues of men and of angels (named and quoted)
+- Psalm 103:20 — angels hearkening to the voice of His word (named)
+- Hebrews 11:6 in substance — he that cometh to God must believe that he is (quoted in substance)
+- Genesis 19 in substance — Lot saved because of Abraham (retold)
+- Exodus 12 in substance — the blood on the lintel (retold)
+- John 16:23, 26 — pray in the name of Jesus (named)
+- John 15:7 — pray in harmony with God's word (named)
+- James 1:6 — pray in faith, nothing wavering (named)
+- Philippians 4:6 — thank God in advance (named)
+
+## Key quotes
+
+- "Any time God wants to lift a generation, He gives them a rabbi."
+- "You cannot build any Christian with prophecy."
+- "It takes knowledge to pray."
+- "Prayer is communication, and God wants prayer to exist in the realm of dialogue, not monologue."
+- "The house of God in the New Testament is you."
+- "If the devil wants to kill a believer, he will attack your prayer life."
+- "Maintain your good heart."
+- "God does not want you to live by the miraculous aspect of prayer."
+- "Prayer is divine investment; you are investing energy for the days that are ahead."
+- "Prayer agents are destiny benders in the realm of the spirit."
+- "Without God you can do nothing, and without you God too cannot do anything on earth."
+- "If you over-know your right in Christ without knowing the responsibility in the house of God, there will be a problem."
+- "Do not struggle to love God; just know His word. When you know Him, love becomes easy."
+- "You do not bind principality as an individual; you bind principality as a corporate body."
+- "God has given you the ability of prayer; go and shape destinies."
+- "Do not turn to the Lord without words."
+- "You do not reason with God with your brain; you reason with God with His word."
+- "There is no heaven of Catholic, there is no heaven of Anglican; one heaven, one God."
+- "What brings beauty in prayer is consistency, not intensity."
+- "Consistency is what God values, not even the length."
+- "The blessing you get from a father from honour is more superior than impartation service."
+- "That you are alone does not mean you are lonely; He lives in you."
+- "Nothing scatters satanic cloud like praise and worship."
+- "Give yourself time; give God time; spend time in the place of prayer, and then spend time to receive an answer from Him."

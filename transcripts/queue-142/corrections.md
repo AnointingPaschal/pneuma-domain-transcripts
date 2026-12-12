@@ -1,0 +1,54 @@
+# Corrections / uncertain decodes — Queue 142
+
+Caption quality very poor in worship and fair-to-poor in teaching; Nigerian English and Pidgin misheard throughout. No [unclear] remain in the transcript; the decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- Throughout: "higher" → HIRAN (Higher Apostolic Network); "bar / bow / Bal" → Baal; "zarap / zaret" → Zarephath; "zidon / Zenon" → Sidon/Sidonian; "J" → jotter; "jongin / gym tonging" → Gymtonguing; "instolation / instore" → installation/install; "NEP / nepill" → nepios; "wahala" kept as spoken (01:34:29).
+- 20:51 "habac chapter two" → Habakkuk chapter 2 (flagged; chapter named but not read in captions).
+- 21:49–22:16 great-man-of-God anecdote rendered by sense; "play with any IM and enter Mo" → play with any imam and enter a mosque (flagged).
+- 22:33–22:57 "a man that have a w... Angelic activity he created a traffic" rendered by sense (flagged).
+- 25:32–25:46 "the name that call us Christian Christlike... to Rapture" rendered by sense (flagged).
+- 28:58–29:20 adjective illustration rendered by sense (flagged).
+- 29:35–30:24 governor/Commissioner for Justice illustration; "executive governor of Fu State" rendered generically as "of the state" (flagged; state name garbled).
+- 32:05–32:08 "bring the fruit in and goggle" → google it (flagged).
+- 33:24–33:49 "baba de" → Baba Adeboye (flagged).
+- 35:17–35:34 "Lagos and tooto" → Lagos and Sokoto (flagged).
+- 36:36–36:46 "new my mean Spirit domain" → Pneuma Domain (flagged).
+- 39:53–39:59 "eye of Gaza" → eye of the gazer (flagged).
+- 41:47–41:54 "medular obligant" → medulla oblongata (flagged).
+- 43:09–43:46 MTN/Glo/satellite passage rendered by sense; "El more satellite" rendered generically (flagged).
+- 44:50–44:55 "ping witches masquerade" → pinning witches and masquerades (flagged).
+- 48:07–48:10 he cites "John 11:14" for the Word became flesh; correct reference John 1:14 used (flagged).
+- 48:18–49:21 "kopan... Bishop... Daddy moo... Captain moo... Pastor G... Ben... apost my inch" rendered as Daddy Moo/Captain Moo, Pastor G, Benny, Apostle (flagged; identities uncertain).
+- 49:50–50:02 Samuel/Hophni and Phinehas rendered by sense ("opening and Finas" → Hophni and Phinehas; flagged).
+- 52:25–52:34 "God of obadah" → God of Obadiah (flagged).
+- 53:40–53:58 "Jesus was a traveling Secretary of su... wedding in canana" rendered by sense, secretary phrase dropped as garbled (flagged).
+- 55:38–56:00 church-without-walls passage rendered by sense (flagged).
+- 58:55–59:34 nepios biscuit illustration rendered by sense (flagged).
+- 01:00:01–01:00:42 conference/"glory Tom" passage rendered by sense (flagged).
+- 01:02:34–01:03:16 daughter's invitation; place names ("Shanah", "quot", "white G church") rendered generically/Catholic fellowship and White Garment church (flagged).
+- 01:04:33–01:04:37 "fugent of the glory" → effulgence of the glory (flagged).
+- 01:05:05–01:06:15 Evangelist Sunday / East Africa well / Uganda passage rendered by sense (flagged).
+- 01:10:16–01:11:45 hot-metal and Isaac's wells/Rehoboth ("reot") rendered by sense (flagged).
+- 01:15:26–01:16:28 Google/prophetic-archive passage rendered by sense (flagged).
+- 01:17:21–01:17:49 he asks for "first Samuel chapter 11 King 11"; read as 1 Kings 11 (flagged).
+- 01:23:33–01:24:24 wives list order as spoken (Moabite, Ammonite, Edomite, Sidonian fifth); Sidon "capital of Zarephath" as spoken (flagged).
+- 01:24:53–01:25:58 South Africa/sangoma ("Sanga")/Pretoria ("Petoria") passage rendered by sense (flagged).
+- 01:30:44–01:31:55 Solomon's children: "three sons" then "only two children" both as spoken (flagged).
+- 01:32:40–01:34:11 Rachel/Laban ("laam")/Ben-oni ("benon/bony") rendered by sense (flagged).
+- 01:35:02–01:36:29 Benjamin/Samson/Jonathan passage rendered by sense (flagged).
+- 01:40:59–01:41:35 "bassi... Hallelujah challenge" → Pastor Nathaniel Bassey (flagged).
+- 01:42:53–01:43:08 "spaband project" → spiral-bound project (flagged).
+- 01:44:14–01:44:38 Ebola ("people say was coming")/salt passage rendered by sense (flagged).
+- 01:47:42–01:49:56 Holy Spirit gisting/lecturer illustration rendered by sense (flagged).
+- 01:50:02–01:50:39 red biro ("red viral")/school of witchcraft passage rendered by sense (flagged).
+- 01:53:09–01:53:26 brother's name garbled; rendered generically (flagged).
+- 01:58:42–01:59:59 late professor / early Pneuma Domain fellowship passage rendered by sense (flagged).
+- 02:00:03–02:01:19 limousine/Bright/protocol and Global Flame journey (Nasarawa, kidnappers, forest) rendered by sense (flagged).
+- 02:02:25–02:02:56 he names Isaiah 54, quotes Isaiah 50:4; rendered as Isaiah 50 (flagged).
+- 02:04:12–02:04:19 "Oak... Pastor chrisop" → Oyedepo, Pastor Chris Oyakhilome (flagged).
+- 02:08:32–02:08:54 Acts 20:32 ("act 20232") and Jude reference rendered by sense (flagged).
+- 02:11:07–02:12:16 first sermon jotter/"Sit Down" topic rendered by sense (flagged).
+- 02:12:21–02:17:23 2007 corper story: place/personal names (Ogbano, Pastor John Abodo, Israel, Enugu, Jos, ETI) rendered by sense and flagged; song fragment at 02:12:53–02:13:14 not transcribed.
+- 02:18:21–02:19:58 Evangel Theological Institute Jos, Reverend Gabriel Michael, Awka ("Uka") rendered by sense (flagged).
+- 02:23:28–02:24:25 Bishop newspaper story rendered by sense (flagged).
+- 02:26:54–02:27:23 singer comparison names garbled ("do soon... do Andi"); rendered generically without names (flagged).

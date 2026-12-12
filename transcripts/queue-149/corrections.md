@@ -1,0 +1,47 @@
+# Corrections / uncertain decodes — Queue 149
+
+Caption quality poor in the worship/prayer portions and fair-to-poor in the teaching; Nigerian English and Pidgin misheard throughout. No [unclear] remain in the transcript; the decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- Throughout: "bangre/bong" → Borngreat; "numma" → Pneuma; "auction" → unction; "Jim tonging/gym tonging" → Gymtonguing; "hair" → heir; "Galan/galant" → Galatians; "Rema" → rhema; "sunship" → sonship; "word" → world where the elements-of-the-world sense requires it (02:21:00–02:21:14).
+- 01:41:24–01:41:29 "God of Nazareth and God of OB" → God of Oba (flagged).
+- 01:42:52 "go to his jur Cher" → go to his chamber (flagged).
+- 01:44:21–01:44:47 "talking to them in any church… get to with Pastor a church there" → Enugu church (flagged; he later speaks of Enugu shops at 02:28:52).
+- 01:45:07–01:45:12 "repent from your days this your father's day don't send me those jagon" rendered by sense (flagged).
+- 01:46:36–01:46:49 "UNESCO UNICEF you who T" → UNESCO, UNICEF, UN (flagged).
+- 01:47:09 "wife to is using piston" → pestle (flagged).
+- 01:50:44–01:51:01 sound-engineer aside ("thank you blessed… go into cont") rendered by sense; "Blessed" kept as captioned name (flagged).
+- 01:53:16–01:54:36 dream testimony names withheld by him; "young man from in" → from Enugu; "shakara man" kept as spoken (flagged).
+- 01:55:52–01:57:32 disruptive-person aside rendered by sense; "unuka Cloud" kept as captioned, sense uncertain (flagged).
+- 02:02:56 "when I climb the pit" → pulpit; 02:03:23 "switch from Nea to Jen and from Jen to solar" → NEPA to gen to solar (flagged).
+- 02:05:03–02:05:27 "Rangers… charge them to pay five fine of 5,000… population is competitive" rendered by sense (flagged).
+- 02:05:31–02:05:37 "shines are rising omena is rising" → shrines are rising, omenala is rising (flagged).
+- 02:08:52–02:09:11 "I Grace confin me… download in JS" rendered by sense (flagged).
+- 02:11:26 he cites "John 1:1" for sons of God; verse is John 1:12 — corrected reference in points.md. 02:11:38 he cites "1 John 3:8"; verse is 1 John 3:2.
+- 02:11:35 "theia" → exousia (flagged).
+- 02:13:36 "firstborn among the creat in postgraduate" rendered by sense (flagged).
+- 02:16:31–02:16:45 "your Trower… your shoe will hear Rema" → trouser/shoe (flagged).
+- 02:17:02 "angel of the basket" kept as captioned (flagged).
+- 02:19:38–02:19:49 "prepare sh and eat then 19 suitors" → prepare sharwama and eat (flagged).
+- 02:20:05–02:20:15 "husband coming from Ab… man from abak… face look like ODU… come from IMO" → abroad / Abak / Odu / Imo (flagged).
+- 02:21:28–02:22:10 eight-minute homily passage: "every home will be 8 minutes… The Mask" → homily / Mass (flagged).
+- 02:23:20 "alista" → Callista; 02:23:36 "right from akad" → Akwa Ibom; 02:23:38–02:24:25 "Ki" → Kachi (flagged).
+- 02:27:02–02:27:15 "CH was car… dated one ctis" → Chi / cultist (flagged).
+- 02:27:54 "abom" → albumen (flagged).
+- 02:31:01–02:31:07 boundary-marker names in the ground not recoverable; rendered generically (flagged).
+- 02:31:36 "real of Janos" → realm of Janus (flagged).
+- 02:31:45 "escorted Ki to that atmosphere Ki escorted himself" kept by sense (flagged).
+- 02:33:48–02:34:02 "36 are appear in of fante straight to Oran… old man with pointed nose" rendered as captioned (flagged; place/number uncertain).
+- 02:35:14–02:35:21 "stock your house… cussing of food in Nigeria from October till February" → scarcity of food (flagged).
+- 02:36:41–02:39:06 Callista testimony: "volum" → volume; "ohad/Ohad tree" → oha tree; Deuteronomy 33:23 "oh kalist" → O Naphtali (flagged).
+- 02:39:21–02:40:21 heaven-drum and Kafanchan/Apostle Kure passage rendered by sense; "Rampart Street" kept as captioned (flagged).
+- 02:44:18 "miss history of days" → mystery of days (flagged).
+- 02:45:35–02:47:03 cursed-ground passage: "cost" → cursed; "8us 3" → 8 minus 3; "seller" rendered by sense (flagged).
+- 02:52:42–02:54:36 Galatians 4:8–9 Passion reading rendered in substance as read (flagged).
+- 02:55:20–02:55:28 "1 million is 60" kept as captioned (flagged; likely a rate aside).
+- 02:56:01–02:57:14 children/Father's Day passage rendered by sense; "Wandering Sunday" kept as captioned (flagged).
+- 02:58:18–02:58:28 "them know your wrong… Chris will say" rendered by sense (flagged).
+- 03:01:05–03:02:44 stolen-money/passport/biscuit passage rendered by sense; "aan go tell hiss aane" → aunty go tell his aunty (flagged).
+- 03:02:57–03:05:02 travel story: "Dua" → Douala; "benam no Togo" → Togo; "Kine B" → Guinea-Bissau; "ski Airline… asle" → Asky airline (flagged).
+- 03:06:10–03:07:05 Galatians 4:10 in other translations rendered in substance as read (flagged).
+- 03:08:25–03:11:13 wedding-list passage: "bonga fish", "mammy-water skin", "snu" → snuff, "daring" → dowry, "lapo" → LAPO (flagged).
+- 03:12:52–03:13:03 "Kingsley… glorify single" → glorified singles (flagged).

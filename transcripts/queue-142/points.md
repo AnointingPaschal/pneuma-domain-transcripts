@@ -1,0 +1,121 @@
+# Notable Points — The Benefits of Installation
+
+Speaker: Apostle Borngreat Clement · Uploaded 6 June 2024 · Preaching 20:41 – 02:27:53
+
+## Points
+
+- **HIRAN is for detailed teaching** — Thursday Higher Apostolic Network is not a Sunday service for shouting; Scripture is taken page by page and questions are welcome, because half-messages produce babies on the pew.
+- **Good works cannot save** — he rejects the claim that a week in a mosque makes a better Christian; except the Bible is not real, good work would have saved.
+- **You can trap angels** — generate angelic traffic and host them around your ministry, office and finances, putting your testimony on loop like a computer program.
+- **Abraham was not a Christian or a Jew** — neither were Isaac or Jacob; "Christian" means Christlike, and you are either Him now or never till the Rapture.
+- **Let the word dwell richly** — you entered Christ automatically by confession, but eating more of His word lets you transact realities on earth (Colossians 3:16 in substance).
+- **You are responsible for your results** — purpose discovery handed to men who will not manifest it keeps believers confused; even a true prophetic word needs your participation.
+- **New creation versus Christian** — the Christian's highest goal is to make heaven; the new creation is in heaven now, functioning from there.
+- **"Holy Spirit" is a description, not His name** — an adjective qualifying a spirit of holiness; His name is Jesus, sent by the Father in Jesus' name (John 14), as a commissioner represents a governor.
+- **Prayer is a follow-up of the word** — do not come to the altar without word energy, or other spirits will fake God's voice; test "the Lord told me" by its fruit.
+- **Beware brain-messages** — leaders absent from the 30 days of prayer watches will teach from their brain to your brain; cooked prayer gives heart blaze and voltage behind utterance, as with Baba Adeboye.
+- **Installation defined** — using prayer, especially tongues, to move God's word from brain/mental faculty into the spirit and subconscious, where it moulds character; downloaded is not installed, like a phone app.
+- **Spirit and soul merge on the altar** — the distance is like Lagos and Sokoto; Pastor Glory's scream at the 3 p.m. watch was her spirit touching her soul; falling is emotion touching spirit energy, not proof of receiving.
+- **Humility is prayer's first criterion** — ministers who retire to prayer warriors and newspapers kill themselves; men who change generations talk to heaven for hours before 45 minutes on stage.
+- **Exercise your spirit** — Christ connects you to the divine realm, you connect Him to earth; renew the mind, boost discernment and antenna like moving from MTN/Glo masts to satellite (1 Corinthians 6:17).
+- **Meditate verse by verse with tongues** — baptize John 3:16 line by line until you quote it in dreams; imagine flogging witches for six months and nothing will pursue you in dreams again.
+- **Benefit 1: the word works you** — installed word becomes flesh in you (John 1:14); you become a mobile Scripture, speaking for hours without rehearsal, as Jesus before the council.
+- **Keep relationships and commanded ground** — he followed Captain/Daddy Moo from lieutenant days and will not use-and-dump; Samuel grew uncorrupted under Eli because God commanded that ground, so those not commanded here should quietly go.
+- **Jeremiah's burning word** — "his word was in mine heart as a burning fire" (Jeremiah 20:9); the internalized word drove him out against his soul's intention.
+- **Jesus internalized** — at Cana His mother put word in His mouth; miracles were done outside camera long before cameras, unlike mountain prophets typing amen on Android.
+- **You are the church** — the born again, not the building, is the temple; installed archives let God pass exact words through your mouth unconsciously.
+- **Entrance gives understanding** — Psalm 119:130; sleep with a message three nights, then jot; nepios babies cry for biscuit, scatter it and never bring it in, like conference note-takers who stand for the senior pastor and catch nothing.
+- **Installation produces speed** — voracious daily word intake gives urgency in utterance and projects; his young daughter, under a year with him, was already invited to preach.
+- **Shut down to the oil-giver** — invitations lined up for years, yet he chose a year of the Lord over missing the man of eight years ago; a pastor a week without fasting/study depends on gift and will manifest gift without glory.
+- **Minister to ministers with depth** — ministering before Evangelist Sunday, the East Africa well prophecy and Uganda call; study to show yourself approved (2 Timothy 2:15), knowledge is not immunization.
+- **Prophetic should interrupt, not become the ministry** — healing and word of knowledge interrupt, then return to the main word; running with gift quenches like hot metal in water; Isaac's third well was Rehoboth.
+- **Guard the heart at heights** — fake prophets were called, then other spirits came for affiliation like companies courting a vice chancellor; Solomon's fifth wife, the Sidonian, introduced Baal (1 Kings 11).
+- **Do not hate prosperity** — he studied a big God of excess; pastors insult prosperity publicly and pray for it privately; do not talk against a principle you should pray for, nor mock seasons you have not entered.
+- **Jesus read Deuteronomy** — every temptation answer came from Deuteronomy; He read in the temple (Luke 4), so who are you to arrive by His name alone?
+- **Baal was defeated at Zarephath, not Carmel** — Sidon, capital of Zarephath in his telling, was Baal's root; Elijah was sent to eat from that city to silence the source; Ahab was a victim of Solomon's altar.
+- **Teaching grace is returning** — Gymtonguing prayer conferences worldwide, untelevised, telling people who they are; men are tired of prophecy.
+- **Solomon's seed was limited** — 700 wives and 300 concubines yet few children, lest evil propagate; each wife brings her father's god, as Rachel stole Laban's and shut Jacob's mouth until Benjamin.
+- **Stolen gods and copied systems destroy** — stay on your consecration; better one God-given thing for 29 years than a six-month breakthrough into wahala.
+- **Benjamin, Samson, Jonathan** — Ben-oni renamed Benjamin, son of the right hand; Samson removed a city gate and his hair grew again; Jonathan died for not knowing jurisdiction; wisdom must be higher than anointing.
+- **Benefit 2: live above sin** — Psalm 119:9, 11; the antidote to sin is the hidden word, not remorse; create word, prayer, meditation and quiet retreats with a timetable.
+- **Symptoms of falling word energy** — anger and offence, foolish emergency decisions, compromising old noes, dodging authorities; top up with retreat as students meet a three-week project deadline; admit yourself to the ICU of the spirit.
+- **Salt does not drink salt** — during Ebola even pastors drank salt; installed Scripture is what surfaces in emergency (Romans 6:14).
+- **Watches convert prayer to victory** — the Nathaniel Bassey Hallelujah Challenge encounter; hourly watches prompt direction open by the fourth gate.
+- **Benefit 3: great peace** — Psalm 119:165, nothing shall offend them; offence-free service, and a warning not to withdraw a husband whose love language is kingdom service, lest you become an early widow.
+- **Write what God says** — carry pen and jotter; God gists when He sees pen and paper; record good done to you, not only offences in red biro.
+- **Benefit 5: enhanced fellowship** — Colossians 3:16; Scriptures and tongues bubble instead of complaints, against competition over limousines and protocol; go up to download, come down to upload.
+- **Benefit 6: a word for emergencies** — Isaiah 50:4, tongue of the learned; Proverbs 15:23, joy by the answer of the mouth; consecration demarcates meetings, Christmas retreats for over ten years, no everywhere-presence like Oyedepo or Chris Oyakhilome.
+- **Benefit 7: built up with inheritance** — Acts 20:32, the word of His grace builds you up and gives inheritance.
+- **Two joys** — fermented installed word intoxicates speaker and hearer with permanent peace, unlike the shallow joy of merely receiving the word (Luke 8:13); keep old jotters accessible.
+- **Value your encounters** — his first sermon "Sit Down" (2001), 59 topics in two hours; 1 June 2007 miracle-ministry birthday as a corper in Methodist Church, power falling, house-to-house deliverance, running from Enugu, the eastern mandate and Awka direction.
+- **God answers inside the question** — Moses and "I AM THAT I AM"; Jesus, "Who do men say I am?"; go back to early consecrations, for the latter house glory is greater.
+- **Storms and installation** — anointing brings storms, but the installed man may not notice them, like Bishop busy with Bible not newspapers; John the Baptist, who installed Messiah, was offended in prison expecting a Spiderman Messiah — blessed are the unoffended.
+- **Heart-to-heart penetration** — mark pastors absent from prayer; singers who hate prayer have head knowledge; disciplers of nations raise men, they do not chase fans like footballers.
+
+## Scripture references
+
+- Habakkuk 2 — named at the opening as his text (not read in the captions)
+- Genesis 18 — Abraham hosting angels (named and retold)
+- Colossians 3:16 — let the word of Christ dwell in you richly (quoted in substance, twice)
+- John 14 — the Comforter, the Holy Ghost, whom the Father will send in my name (quoted in substance)
+- 2 Chronicles 7:14 in substance — if my people who are called by my name shall humble themselves (quoted in substance)
+- John 3:16 — for God so loved the world (named and meditated on)
+- 1 Corinthians 6:17 — he that is joined unto the Lord is one spirit (named and quoted)
+- John 1:14 — the Word became flesh (quoted; he cites it as John 11:14)
+- Jeremiah 20:9 — his word was in mine heart as a burning fire (named and quoted)
+- Psalm 119:130 — the entrance of thy words giveth light/understanding (named and quoted)
+- 2 Timothy 2:15 in substance — study to shew thyself approved (quoted in substance)
+- 1 Kings 11:1-4 — Solomon loved many strange women; 700 wives, 300 concubines (named and read)
+- 1 Kings 17 in substance — arise, go to Zarephath, I have commanded a widow there (quoted in substance)
+- Genesis 26 in substance — Isaac's wells and Rehoboth (retold)
+- Genesis 31, 35 in substance — Rachel stealing Laban's god; Ben-oni renamed Benjamin (retold)
+- Judges in substance — Samson carrying the city gate, hair growing again (retold)
+- Psalm 119:9, 11 — wherewithal shall a young man cleanse his way; thy word have I hid in mine heart (named and quoted)
+- John 6:63 in substance — the words are spirit and life (named)
+- Romans 6:14 — sin shall not have dominion over you (named and quoted in substance)
+- Psalm 119:165 — great peace have they which love thy law (named and quoted)
+- Matthew 11:1-6 — named for great peace and John's question from prison (named)
+- Isaiah 50:4 — the Lord God hath given me the tongue of the learned (named as Isaiah 54/50 and quoted)
+- Proverbs 15:23 — a man hath joy by the answer of his mouth (named and quoted)
+- Matthew 4:3-4 — man shall not live by bread alone (named and read)
+- Acts 20:32 — I commend you to God and to the word of his grace (quoted)
+- Luke 8:13 — receive the word with joy (named and quoted)
+- Exodus 3 in substance — I AM THAT I AM hath sent me (retold)
+- Matthew 16 in substance — who do men say I am (quoted in substance)
+- Luke 4 in substance — Jesus reading in the temple (retold)
+
+## Key quotes
+
+- "Your good work cannot save you."
+- "You can trap angels."
+- "You are responsible for the results you have on the earth."
+- "The Holy Ghost is not His name; His original name is Jesus."
+- "Prayer is a follow-up of the word of God."
+- "Do not come to the altar of prayer if there is no word energy in you."
+- "The first criterion on the altar of prayer is the heart of humility."
+- "That you downloaded does not mean you have installed."
+- "At that phase, you become a mobile Scripture."
+- "It is not you trying to work the word again; God's word starts working you."
+- "If that ground is not commanded for you by the Lord, you waste your years there."
+- "The problem is not the devil; the problem is the message and the focus."
+- "You are the church; the born again is the church."
+- "The goal of the entrance of God's word is understanding."
+- "When you begin to welcome God's word in installation, it produces speed in your life."
+- "Drop your pride, swallow your pride, give yourself time."
+- "Knowledge is not immunization; God cannot inject it in you."
+- "The prophetic should be interrupting you; do not make it a ministry."
+- "Do not talk against a principle that you should pray for later."
+- "Baal was not defeated in Mount Carmel; Baal was defeated at Zarephath."
+- "Wisdom in you must be higher than anointing."
+- "The antidote to sin is the word."
+- "When prayer is converted into watches, your victory has come."
+- "How can salt drink salt?"
+- "Great peace have they which love thy law, and nothing shall offend them."
+- "Any time God sees pen and paper, He talks."
+- "In ministry, there must be where you go to upgrade, so that when you return, you return in the power of the Spirit."
+- "A man hath joy by the answer of his mouth."
+- "Allow God's word to ferment inside you."
+- "If you do not value it, you cannot go far with God."
+- "Go back to those consecrations; go back to those disciplines."
+- "You can teach something and still be offended at that, if your root is not deep in word installation."
+- "We are disciplers of nations; we are meant to raise men."
