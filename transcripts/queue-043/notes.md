@@ -26,3 +26,10 @@
 - Several personal names in illustrations and prophetic interludes could not be recovered with confidence and are flagged rather than guessed (see corrections.md).
 - Some references are kept exactly as spoken even where the reference itself appears mistaken (1 Corinthians "chapter 7" for the head-covering passage; Psalm 118 requested as verse 1 but verse 10 read) — flagged in points.md and corrections.md.
 - A few context-based decodes (e.g. "Wi-Fi router in UNN", Pastor Olukoya, Apostle Johnson Suleman) are plausible but should be audio-checked before being quoted as exact.
+
+## Cleanup — 2026-12-12
+
+- Removed audience/background interjections and call-and-response prompts (e.g. "yes sir", amen prompts/responses, "somebody shout fire", clapping/seating/neighbour prompts).
+- Removed prophecy/ministration to individuals and personal declarations (e.g. the healing call-out to a specific woman, a specific woman's baby declaration, general "I prophesy" declarations interrupting teaching) and the closing prayer/deliverance ministration after the teaching ended.
+- Removed song/worship fragments and incomplete fragment lines; joined paragraphs split mid-sentence. No pre-teaching talk was present (transcript already began at the teaching). Teaching wording otherwise unchanged; [unclear] markers kept.
+- Word count (whole transcript.txt, python split): before 21809, after 17937.

@@ -25,3 +25,7 @@
 
 - The final section (about 59:32–01:13:02) is the weakest part: captions drop most of the shouted 2 Corinthians 3:18 exposition, leaving fragments joined with [unclear] markers; nothing was invented to fill the gaps.
 - Several names and asides (the "strong writer" quotation at 03:17, the rolling-on-the-floor account at 40:02, names around 44:35) could not be recovered with confidence and are flagged rather than guessed.
+
+## Cleanup — 2026-12-12
+- Retroactive cleanup per the 2026-12-12 rules. Removed: pre-teaching greeting/thanks at the start and a studio-church announcement; audience/call-and-response prompts ("Can I hear you say amen?", tell/touch-your-neighbour prompts, slap-yourself/say prompts, blessed-tonight checks, stand-up exercise) and standalone interjections/[Music] markers; prophecy/declaration segments to individuals (the March 2021 marriage word, repositioning and voice-of-strangers declarations, the word over his son, the three-weeks word, "I see your future/greatness", and the named-person aside); incomplete meaningless fragments, especially the garbled early paragraph and the fragmentary closing minutes (complete sentences kept).
+- Word count (split): 9,254 before → 8,128 after.

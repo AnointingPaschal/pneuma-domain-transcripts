@@ -25,3 +25,9 @@
 
 - Several place and personal names could not be recovered with confidence and are flagged rather than guessed (see corrections.md).
 - The announced topic in the message is "Understanding and Creating Your Own Atmosphere" (19:16), while the video title says "Understanding and Controlling your Atmosphere"; both are kept as spoken/titled.
+
+## Cleanup 2026-12-12 (retroactive, user 2026-12-12 rules)
+
+- Removed: opening have-your-seats/praise talk and foundation-school announcement/school-fees talk before the reading; audience interjections (standalone and woven "yes, sir", Amen/Hallelujah responses, exclamations); audience prompts (say-amen, everybody-say, attention prompts); stage demonstration directions (seating/jotter/camera talk and the read-back of the written sentence); personal-declaration/prophecy asides (the "separate for me" UK/America/dollars declarations, the helpers/knowledge prophecy, the honourable-tenure declaration opening, the rod-to-sceptre prophecy declarations, and the hand-of-God declaration over an individual); incomplete fragment lines, with split paragraphs rejoined.
+- Teaching wording otherwise unchanged; [unclear] markers and metadata header kept. Remaining "amen"/"prophesied" instances are the preacher teaching about atmosphere (saying amen to a song/prophecy versus to the Word, and expecting little amen in this teaching); no "yes sir", hallelujah, applause, ride-on or laughter remains.
+- Words (whole file, split count): 11,364 → 10,553.

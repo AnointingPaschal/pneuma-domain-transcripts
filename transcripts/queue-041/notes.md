@@ -27,3 +27,9 @@
 - The series title is decoded as "My Resurrection, My Reality" from garbled captions ("my resurrection my real"); worth confirming against the audio.
 - Several personal names, place names and short asides in the prophetic interludes could not be recovered with confidence and are flagged rather than guessed (see corrections.md).
 - The Scripture mapping for Sinach's "I Know Who I Am" near 02:45 is partly unresolved (see corrections.md); re-listen before quoting those references.
+
+## Cleanup 2026-12-12 (retroactive, user 2026-12-12 rules)
+
+- Removed: pre-teaching opening talk (sleep/travel anecdote, appreciation and introduction talk) and studio-church/June prayer announcements interrupting the teaching; audience interjections (standalone and woven "yes, sir", Amen/Hallelujah responses, exclamations); audience prompts (say-amen, everybody-say, tell/touch your neighbour, read-together/count-go, have-your-seat and attention prompts); prophecy/personal-declaration and ministration segments to individuals (the marriage/husband callout and its continuation, the bank/financial-issue callout, the political-prophecy asides, the baby callout, the car callout, the women/rumour callout, the two-people anointing ministration, the abroad callout, the prayer over the chart volunteer, and corporate returning-with-testimony declarations); stage directions (chart handling, lady-distraction talk, water request); incomplete fragment lines, with split paragraphs rejoined.
+- Teaching wording otherwise unchanged; [unclear] markers and metadata header kept. Remaining "amen" instances are the preacher recounting/teaching (a past office prayer anecdote and "nobody shouting amen" in the love teaching); no "yes sir", hallelujah, applause, ride-on or laughter remains.
+- Words (whole file, split count): 26,533 → 22,357.

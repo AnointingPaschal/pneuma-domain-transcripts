@@ -26,3 +26,7 @@
 - The opening sentence is a fragment in the recording itself.
 - Several personal names, school/place names and the names in the Rome-bishop and deliverance asides could not be recovered with confidence and are flagged rather than guessed (see corrections.md).
 - The "shalach" teaching (41:19 onwards) is his own term for a sent word; the spelling follows the captions' "shalak/shall act" and is flagged in corrections.md.
+
+## Cleanup — 2026-12-12
+- Removed: opening and other incomplete fragments; audience/call-and-response prompts (standalone Amen, say-after-me and neighbour prompts, clap/media/screen prompts, blessing check-ins, closing stand-up call); prophecy/ministration to individuals (cloud impartation to a man, woman sent to the pole, warning to a man, Ferdinand commissioner prophecy, troublers/14-days declaration, America and personal rising prophecies, indebted-son ministration, overshadowing miracle declaration). Teaching wording otherwise unchanged; [unclear] markers kept.
+- Word count (split): 9,524 before → 8,241 after.

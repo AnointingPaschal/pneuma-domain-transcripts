@@ -27,3 +27,7 @@
 - Chunk 05 (~50:01–59:58) is noticeably more garbled than the rest, especially ~55:56–57:10 (prayer-friend passage) and the missing minister's name at ~51:20; an audio re-check would help before quoting those parts.
 - Ecclesiastes 3:11 (eternity in the heart) is cited in the captions as "chapter 11" and kept as spoken; likewise the 1 John reference at ~01:28:39 was rendered as 5:9 from the quoted text. See corrections.md.
 - Several personal names and place names in illustrations and prophetic interludes could not be recovered with confidence and are flagged rather than guessed.
+
+## Cleanup — 2026-12-12
+- Removed: opening mid-prophecy fragment before the teaching; audience/call-and-response prompts (Amen calls, neighbour prompts, blessing check-ins, standalone Hallelujah/praise exclamations); prophecy/declaration and ministration segments (hand-of-God declaration, discern-men prophecy, stand-up/decree and 24-hour achievement ministration, house-building declaration, change-of-heart/repair ministration and closing stand-up call); radio phone-number announcement interlude; incomplete fragments. Teaching wording otherwise unchanged; [unclear] markers kept.
+- Word count (split): 15,011 before → 13,776 after.
