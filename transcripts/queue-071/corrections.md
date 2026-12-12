@@ -1,0 +1,79 @@
+# Corrections / uncertain decodes — Queue 71
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (11) or rendered by clear sense:
+
+- 20:08–20:47 "you are your way" → "You are Yahweh" (skipped singing; confident by sense).
+- 23:28 "Apostle B Clement" → Apostle Borngreat Clement.
+- 23:35 "not taking it for Guarantee" → "not taking it for granted" (skipped segment).
+- 24:49/26:10 "new domain / Numa domain" → Pneuma Domain (skipped segment).
+- 25:36–25:44 "the je… bate is not richer… B gate" → Bill Gates anecdote (skipped segment; "the je" unresolved, possibly a named preacher).
+- 26:38 "thought to swow" → "taught to sow" (skipped segment).
+- 27:56 "you s oversized" → "you sew oversized [clothes]".
+- 29:47 "Zenit Bank" → Zenith Bank.
+- 31:40 "scooping bow" → scooping bowl.
+- 33:37 "if I not respond we go day here" → Pidgin "If una no respond, we go dey here" (kept in Pidgin).
+- 34:06 "kale leg" → K-leg.
+- 34:17 "it's now L for you" → "it's now left for you".
+- 34:59/35:19 "solish sh / solish friend" → "soulish frame" (uncertain; fits the shape theme and "renew it" that follows).
+- 36:34 "manifestation rain" → "manifestation realm".
+- 37:50 "I don't they fear you" → Pidgin "I don dey fear you" (kept in Pidgin; jocular).
+- 38:25 "our lordes Jesus" → "our Lord Jesus".
+- 40:08 "something will Pro prpt" → "something will prompt in your spirit".
+- 40:22 "Pastor damina" → Pastor Damina.
+- 42:08 "finished baiting for us" → "finished bathing for us".
+- 42:16 "lazying about" → "lazing about".
+- 43:05 "is spair" → "a sphere".
+- 43:21/44:08 "gotten this have knowledge / this s knowledge" → "gotten this half knowledge" (uncertain but strongly supported by "full knowledge" contrast at 43:49).
+- 43:56 "easier to K into the realm of God" → "easier to key into the realm of God" (uncertain; Nigerian idiom "key into").
+- 44:40 "there is a label" → "there is a labour".
+- 45:24 "washing of generation Reg generation" → "washing of regeneration" (Titus 3:5).
+- 46:43 "a wood that he was burning" → kept as "wood" (captions twice; sense is fuel for shining, then identified with the word of God — possibly the speaker said "word" first; flagged weak).
+- 49:21 "the Ping of sins" → "the purging of sins".
+- 50:21 "redemp" → redemption (Eph 1:7); 51:29 "solish" → soulish; 51:44/51:52 "crutch/crch" → trash (Pidgin sense: present worry is trash vs hell's torment).
+- 53:13–53:45 "P/PGE/PCH/punch your conscience… dead walks" → purge your conscience from dead works (Heb 9:14).
+- 54:41 "tempers" → tampers; 55:07 "goats and cows" → goats and calves (Heb 9:12 KJV).
+- 55:49 "have your sin" → have your seat (prompt, skipped); 56:31–56:39 "prize" → price.
+- 58:00 "one NAA" → one naira; 58:10 "that K" → that cloth; 58:18 "public yard" kept (compound).
+- 58:58 "devil will yiz you" → [unclear] (verb unintelligible; sense is harm/overpower, not guessed).
+- 59:28–59:50 gun/wife joke garbled in captions; rendered by sense, wording approximate — weak spot.
+- 01:03:22 / 01:07:08 "Romans 51" → Romans 5:1; 01:03:33–01:04:21 "scratch/scratched" kept as speaker's metaphor for a verse stirring/touching one.
+- 01:04:55 "things he did" → things we did (offences ours, by sense).
+- 01:05:31 "went out to pay" → went down to pay; 01:07:41 "quel" → quarrel; 01:08:51–01:09:24 crying/"come"/"debing" → debasing.
+- 01:09:45 "Lord Brethren" → brethren (uncertain); 01:10:31–01:10:42 Aaron-as-prophet aside garbled, rendered by sense — weak spot.
+- 01:11:07 "you L with" → you learn with (uncertain); 01:11:38 "Abby" → abi (Pidgin); 01:12:07 "mam" → Miriam.
+- 01:12:35–01:12:38 "respects other" → respects order (×2); 01:12:52 "lepos" → leprous; Aon → Aaron throughout.
+- 01:13:30 "mod" → mud; 01:13:36 "py party" → paddy (uncertain); "robbing mind" → rubbing minds.
+- 01:14:05 "canal" → channel; 01:14:17 "given bir to" → given birth to; 01:13:54 "kept by time" → kept by God (uncertain, by sense).
+- 01:15:35 "eposis" → exposition; 01:15:53 "toage" → tutelage; 01:16:03/01:16:21 "other" → order.
+- 01:16:24 "as long as the E is concerned" → [unclear]; 01:16:42 "pride goe before it fall" → pride goes before a fall.
+- 01:18:11–01:18:17 Pidgin "me I for dey Canada, I for dey enjoy the snow" → I would be in Canada enjoying the snow.
+- 01:19:54 "match another person" → step on another person; chunk ends mid-sentence at 01:19:56, completed minimally as "enjoy where [you are]" in brackets.
+- 01:21:36 "foring" — unintelligible (possibly "suffering"); rendered [unclear].
+- 01:23:09 "Pastor Benny" — kept as heard (presumably Benny Hinn, not asserted).
+- 01:24:00 "church is calm" → "church is scam" (sense of whole passage).
+- 01:24:12 "don't look at new Anglican" — unclear referent (possibly a denomination/church name); rendered [unclear].
+- 01:27:19 "Mount Zion fil" → Mount Zion films.
+- 01:31:46 "jump/jam" → JAMB (Nigerian admissions exam; result-checking context).
+- 01:32:03 "looking for Etna" → decoded by sense as "looking for another school"; exact word uncertain.
+- 01:34:33 "zionic economy" — kept as coined term as heard.
+- 01:36:28 "manai UND" — unintelligible name/word; rendered [unclear].
+- 01:37:58 "you are ly to" → "you are aligning to" (he repeats "align" at 01:38:33).
+- 01:39:29 "rent the heavens" → "rend the heavens" throughout.
+- 01:41:29 "CBM manager" → CBN manager (Central Bank of Nigeria; naira-printing illustration).
+- 01:46:12–01:46:23 children-naming illustration partly garbled ("sister this thing that is happening what are you doing about"); rendered minimally as naming children after "God's time is the best" — weak spot.
+- 01:47:35 "na my brother get here" — kept in Pidgin as heard (hospital-ownership sense uncertain).
+- 01:50:39 "become Mumu" kept as Nigerian Pidgin for a fool/simpleton (sense clear).
+- 01:50:41 "Daddy drive car" — mocking refrain, exact wording uncertain.
+- 01:50:53–01:51:02 man five years older "not looking like Grandpa because Daddy will take the woman to market" — decode uncertain; one [unclear] placed.
+- 01:52:01 "they will tell you to do something I will just your face" — verb unintelligible; [unclear] placed.
+- 01:54:07 "if I marry I'm dber" decoded as "if I marry an armed robber" from the following sentences (confirmed at 01:54:15).
+- 01:54:58 "your life don't get K" — Pidgin phrase unintelligible; [unclear] placed.
+- 01:55:35 "there is a SE finish has taking place" — noun unintelligible; [unclear] placed.
+- 01:56:30 "primary to mathematics" decoded as "Primary two mathematics".
+- 01:59:43 "Vicky James" decoded as Veekee James (Nigerian fashion designer; sense fits clothes/trending context).
+- 02:00:35 "i Guru" decoded as "IT guru"; 02:00:47 "disc question" as "discussion".
+- 02:01:25 wig passage: "sponge his punch that they just stretched" — partly unintelligible; [unclear] placed, "fibre" and "highest 10,000" kept.
+- 02:03:19 "Kenneth and Gloria cand" decoded as Kenneth and Gloria Copeland.
+- 02:03:50–02:04:09 "waste trainer / artificial bom bom" decoded as waist trainer / artificial bum-bum.
+- 02:06:12 "I know my what I am what the almighty" decoded as "I know my worth. I am [unclear] the Almighty" — final phrase unintelligible; [unclear] placed.
+- 02:17:36 "Pastor CH" (skipped segment only) — name not decoded, not transcribed.

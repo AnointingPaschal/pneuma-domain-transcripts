@@ -1,0 +1,44 @@
+# Corrections / uncertain decodes — Queue 77
+
+Caption quality very poor in prayer sections, poor in teaching; Nigerian English heavily misheard. Uncertain decodes kept as [unclear] in transcript (50) or rendered by clear sense:
+
+- 13:16 "Romans 12:1… not slothful in business, fervent in spirit" — decoded Romans 12:11 by content (prayer section, skipped).
+- 15:07 "nemiah 8:10" — decoded Nehemiah 8:10 (skipped).
+- 18:15 "more feny/fency of the spirit" — decoded "more fervency of the spirit" (skipped).
+- 26:36 "sharpen designment" — decoded "sharpened discernment" (skipped).
+- 37:25 "SP power of Alliance" — decoded "spirit and power of Elias" (Luke 1:17, skipped).
+- 41:53 "our set man Apostle B great Clement" — decoded Apostle Borngreat Clement.
+- 43:24 "hosiah 6:3" — decoded Hosea 6:3 (skipped).
+- 52:41 "1 peter8" — decoded 1 Peter 1:8 by content at 01:04:46.
+- 53:10 "everything around God is back until a man M it" — rendered "is [unclear] until a man moulds it".
+- 53:50 "full-time Priestess of a Marine whatever" — rendered "priestess of a marine [unclear]".
+- 55:37 "oh k no I have no temptation" — sense-rendered.
+- 56:00 "white government churches" — decoded white-garment churches.
+- 56:59 "this case here this is 18 vessel" — [unclear] kept.
+- 57:29 "you under his SP" — [unclear] kept.
+- 57:51 "Celestial Church of christum lumba H sarap" — decoded Celestial Church of Christ, Cherubim and Seraphim.
+- 58:53 "some say there I don't want to know" — number [unclear].
+- 01:01:44 "make this a John to make a wife John happy" — partly [unclear].
+- 01:01:52 "very is on joh will give that woman trouble" — [unclear] kept.
+- 01:07:01 "prophet kobos rebor of spirit Embassy or spiritual Channel" — decoded Prophet Kobus, founder of Spirit Embassy [unclear].
+- 01:08:22–01:09:10 childhood places/names ("um um", "bar", "amach", "kick Stone", "gring Eng", "P front") — [unclear]s remain; sense kept.
+- 01:09:29 "who this know where I'm coming from" — [unclear] kept.
+- 01:10:07–01:10:36 geographical aside — several [unclear]s; sense kept.
+- 01:11:02 "when wife why not hard on you" — [unclear] kept.
+- 01:11:14 "we have sting you up" — [unclear] kept.
+- 01:11:31 "growing into atmosphere" — [unclear] kept.
+- 01:12:37 "ches call sometime you come and be the mother" — [unclear] kept.
+- 01:13:48 "when Li do tell me I love you" — [unclear] kept.
+- 01:14:36 "the people in your office doesn't come" — [unclear] kept.
+- 01:15:20 "it will P the atmosphere" — [unclear] kept.
+- 01:15:44 "see IM might know this" — [unclear] kept.
+- 01:16:45 "you st is anointing it to begin to" — [unclear]s kept.
+- 01:17:43 "brought the one inside you and P in that territory" — [unclear] kept.
+- 01:18:37 "fruit of the recreated" — completed "[spirit]" by sense.
+- 01:18:41 "effect of his day" — [unclear] kept.
+- 01:19:27 "a brid version of love" — [unclear] kept.
+- 01:21:08 "when we stay Al of prayer" — [unclear] kept.
+- 01:21:22 "do rapper once he take off" — [unclear] kept.
+- 01:21:31 "you must know your so I inherited this one join" — completed "[takeoff point]"; [unclear]s kept.
+- 01:21:36 "three effort in the spirit" — [unclear] kept.
+- 01:21:51 "po I'm off" — [unclear] kept.

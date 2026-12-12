@@ -1,0 +1,69 @@
+# Corrections — Queue 75
+
+Uncertain decodes and sense-renderings (auto-captions corrected sentence by sentence; no [unclear] markers remain in the body — unresolvable fragments were dropped or sense-rendered as noted).
+
+- 40:56 "Faith comeing" — Romans 10:17 decoded.
+- 41:26 "Adam had the voice… working" — heard/walking decoded.
+- 42:28 "the balls are speaking" — decoded birds.
+- 43:20 "the B the habal" — decoded herbalists.
+- 44:14–45:19 Moses hearing protest — narration sense-rendered; governor escort place name dropped.
+- 45:41–46:31 Finland/NYSC friend — name dropped, dialogue sense-rendered.
+- 49:36 "Wars" throughout — decoded words; "password Animal" — passworded animals.
+- 50:54 "dog Wizzle" — decoded dog whistle; place name dropped.
+- 51:53 "pneumaticos" — kept pneumatikos.
+- 52:22 "conver the end Escape" — sense-rendered covet it by submitting.
+- 52:50 "Matthew 12 Matthew chap 13 verse 36" — corrected Matthew 12:36 by content.
+- 53:42–54:20 idle-word accusation dialogue — Pidgin/name/place sense-rendered, fragments dropped.
+- 55:15 "pseudos logos… pseudopodia" — kept pseudologos, false words.
+- 56:22 strand list — sense-rendered; 56:51–57:08 DNA base-pairing garbled, sense-rendered.
+- 58:16 Greek word for manifested — dropped, sense kept.
+- 59:57–01:00:12 Colossians 2 law/sin/death — sense-rendered.
+- 01:02:38 Holy Spirit measure comparison — sense-rendered.
+- 01:04:19 "Bon vit" — decoded Bournvita; tea/Lipton/Jovita/Milo illustration sense-rendered.
+- 01:07:38 bird-creation passage — sense-rendered.
+- 01:08:32 Job decree — Job 22:28 by content.
+- 01:09:41 "Mayu chess" — decoded Manchester United, Chelsea.
+- 01:10:16 meditating object — dropped; 01:11:44 promotion route names dropped.
+- 01:14:19–01:14:48 ancient landmark/beacon — sense-rendered, wording uncertain.
+- 01:16:18 marriage-law father illustration — names/message title dropped.
+- 01:17:18 dining-table dialogue — sense-rendered.
+- 01:19:39 Genesis 2:7 breath word — dropped; tongues phrase sense-rendered.
+- 01:20:46–01:21:30 Abia governor prophecy narration — sense-rendered.
+- 01:24:46 crusade practice dialogue — other speaker's lines folded into narration.
+- 01:26:52 water-company name — dropped, sense kept.
+- 01:27:56 smoking substance — dropped.
+- 01:29:12 book "The Message That Works" author — name dropped.
+- 01:30:16–01:32:34 DPO illustration — dialogue sense-rendered.
+- 01:34:27–01:37:32 missing-girl and prophet-consecration narration — places/names dropped, sense kept.
+- 01:40:38 "tius 2:1" — corrected Titus 2:11 by content.
+- 01:41:58 law/grace song reference — sense-rendered.
+- 01:42:21 grandma's word for oppression — sense-rendered.
+- 01:44:26 campus virginity-boast passage — sense-rendered.
+- 01:45:38 Pastor John correction story — surname/place sense-rendered.
+- 01:47:44 Samaritan woman "whale/tilapias" — kept as spoken metaphor, sense-rendered.
+- 01:49:30 tattoo/engraved palms — Isaiah 49:16 by content, fragment dropped.
+- 01:51:06 Philippians 3:20 versions — kept; "poluma" decoded politeuma.
+- 01:52:22 polygamous God / Ephesians 3:14–15 — kept as spoken.
+- 01:53:57 heaven-language water example — garbled, sense-rendered.
+- 01:54:59 Psalm 24 sea/fullness — sense-rendered.
+- 01:55:56 monthly speakers / lunar cycle passage — sense-rendered, wording uncertain.
+- 01:57:15 territory decree — place/king names dropped, sense kept.
+- 01:58:24–01:59:20 weeping-versus-faith dialogue — fragments dropped, sense kept.
+- 02:00:03 Pastor Chris divorce-talk passage — names dropped, sense kept.
+- 02:01:02 Togo/green passport travel — next place name dropped.
+- 02:03:58 Passion Translation colony — sense-rendered.
+- 02:05:02 kidnappers passage — kept as spoken metaphor.
+- 02:06:23–02:07:23 armed-robber road narration — places dropped.
+- 02:07:28 "Marcus" — decoded Malchus throughout.
+- 02:09:37 Ephesians 3:20 meditation diary — page count/name dropped; "dunam" decoded dunamis/dynamite.
+- 02:10:06 Acts 19 occult books — sense-rendered; bookshop/place names dropped.
+- 02:11:36–02:12:15 charged-words dialogue — names/fragments dropped, sense kept.
+- 02:13:18 Passion Translation homeland — sense-rendered.
+- 02:15:40 pastor's wife hair/earrings illustration — sense-rendered.
+- 02:17:44 counselling basket technology — sense-rendered.
+- 02:20:02 assignment/calling names — dropped, sense kept; "B Clement" decoded Borngreat Clement.
+- 02:22:12 guest-ministry church/youth tongues — place dropped, dialogue sense-rendered.
+- 02:23:31–02:27:23 friend/angels/stew/car narration — names, places, singer and song title dropped or sense-rendered; weakest stretch.
+- 02:28:37 witchcraft-children passage — sense-rendered.
+- 02:29:42 Charles and Frances Hunter — decoded by sense.
+- 02:31:53 Sunday continuation place — dropped.

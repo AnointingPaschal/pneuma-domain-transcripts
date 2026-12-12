@@ -1,0 +1,65 @@
+# Corrections / uncertain decodes — Queue 79
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (38) or rendered by clear sense:
+
+- 01:22:42 "Bishop Benson inosa" — decoded Bishop Benson Idahosa; "25 seting" = 25,000 seating.
+- 01:23:10 "water aara and peer soup" — decoded water, akara and pepper soup (Genesis 18).
+- 01:24:14 "back to AAR" — place undecodable, [unclear] kept/dropped.
+- 01:24:33 "Dr Paul and buil 100 C capacity" — rendered Dr Paul built 100,000 seating capacity; surname not guessed.
+- 01:25:52 "chak was in that meeting" — name [unclear], not guessed.
+- 01:26:36 "first lady... from NYC" — place dropped/[unclear].
+- 01:27:59 "EUR marriage" — [unclear] kept.
+- 01:28:02 "Apostle danan" — decoded Apostle Danjuma by context (uncertain).
+- 01:28:35 "travel too I was in with brti" — place/person dropped.
+- 01:29:30 "BR myed crying" — sense-rendered, name dropped.
+- 01:30:10 "aboki will cut a rber and form the shape and G it" — decoded aboki cut rubber, formed shape, gummed it.
+- 01:31:44 "Mark 11:23... Matthew 17:21" — corrected to Matthew 17:20 by content (verse read at 01:42:29).
+- 01:34:57 "his gag have taken him to the forest" — [unclear] kept.
+- 01:35:25 "agrical priest" — decoded Anglican priest.
+- 01:37:02 "medary obligant" — decoded medulla oblongata.
+- 01:40:53 Pidgin cream passage — sense-rendered, partly [unclear].
+- 01:41:13 "kante... player from senal" — rendered Kante / Senegal by sense (uncertain).
+- 01:42:08 "ascas the man" (Isaiah 65) — [unclear]/dropped.
+- 01:42:54 "mud water... Jiva" — place dropped.
+- 01:43:24 "pharmacognosy... Prof is clinical" — dialogue with wife/audience sense-rendered.
+- 01:46:57 "Jesus spoke to fctory/viory" — decoded fig tree.
+- 01:48:37 "fish with Keno... sheep" — decoded canoe / ship.
+- 01:50:53 widow's mite illustration — sense-rendered, partly dropped.
+- 01:51:11 stinginess/safari passage — partly [unclear].
+- 01:52:23 "starers" — decoded stammerers.
+- 01:53:21 "de moo... in NDA... parall a" — name/course result [unclear], not guessed.
+- 01:54:02 "normal Sal... 1 gram in 99 mil" — rendered normal saline illustration as heard.
+- 01:56:44 "I don't Seck you say I can't be sick ick" — sense-rendered.
+- 01:58:12 "Dr sodik" — rendered Dr Sodik as heard.
+- 01:59:12 "not an aboat" — [unclear] kept.
+- 02:00:03 car-part seller names ("andd", "unu", "H boss") — [unclear]/dropped.
+- 02:02:04 "one room in auro" — place dropped.
+- 02:02:29 "not even in Suka" — place dropped/[unclear].
+- 02:03:38 "system of Vibes" — [unclear] kept.
+- 02:05:36 faith heroes list ("wiglesworth... am me MF cine K Jack... arish Bing in Theos") — Wigglesworth and Smith Wigglesworth decoded; other names [unclear]/dropped, not guessed.
+- 02:06:28 "Zoe of faithful" — children names sense-rendered (uncertain).
+- 02:07:01 "smoke him" — substance dropped/[unclear] throughout smoking illustration.
+- 02:09:02 "joh secet Dimension... transport people in Realms" — minister name [unclear], not guessed.
+- 02:14:28 "My Father which is in me" — kept as taught (his distinction), not corrected.
+- 02:15:06 "AK Maria" — decoded Ave Maria.
+- 02:16:17 "Gabriel did not produce that word... Genesis chapter 3" — kept as taught.
+- 02:17:16 "episo/Epicor" — decoded Greek episkiazo (overshadow).
+- 02:17:56 "first Peter 1:18... John 11:18... John 11:14" — corrected to 1 Peter 1:23, James 1:18, John 1:14 by content.
+- 02:18:14 "Luke 18 Luke 8:11" — corrected Luke 8:11.
+- 02:18:56 "John 663" — corrected John 6:63.
+- 02:20:25 Niger/ECOWAS airspace illustration — "military J", "ner", "Echo" decoded by sense.
+- 02:21:38 married/atmosphere names — [unclear]/dropped.
+- 02:22:11 "run to JN... Pampers" — place dropped.
+- 02:23:22 "this Rema have released Rema" — decoded Rhema/rhema wordplay.
+- 02:24:06 one-room/mother-in-law passage — sense-rendered, partly [unclear].
+- 02:25:22 Passion Translation Matthew 1:18 reading — rendered as spoken.
+- 02:27:10 "Mansions Pula... cap bud" — [unclear]/dropped.
+- 02:28:33 "alazar news CNN... Mr IU died" — decoded Al Jazeera; name dropped.
+- 02:30:15 "habal advertising" — decoded herbalists advertising.
+- 02:30:55 "we C ciles We Care dark color we care rising and falling" — sense-rendered piles/dark colour/rising and falling.
+- 02:32:31 "that we came I Over My Dead Body" — sense-rendered.
+- 02:33:59 land deed passage — sense-rendered.
+- 02:34:57 Hausa Fulani/market illustration — sense-rendered; "tanus", "Faruk OB" dropped/[unclear].
+- 02:41:25 "P 5504" — decoded Peugeot 504.
+- 02:42:01 "student zakos" — car nickname [unclear].
+- 02:42:40 "gasu product... Global flame... lul" — Lulu = anyhow husband as he defines it; other names dropped.

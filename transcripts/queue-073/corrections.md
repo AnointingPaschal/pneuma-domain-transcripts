@@ -1,0 +1,73 @@
+# Corrections / uncertain decodes — Queue 73
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard, worship lyrics largely unintelligible (wholly skipped). Uncertain decodes kept as [unclear] in transcript (55) or rendered by clear sense:
+
+- 36:08 "in a Nole" (meeting place) — [unclear].
+- 36:55, 38:24 "blind say say / blood btim / BL bimus" — decoded blind Bartimaeus.
+- 37:44 "did not impute his strength passes" — decoded trespasses (Psalm 32:2 sense).
+- 37:55 "PhD in hology" — decoded theology.
+- 40:49 "Prof could relate when cheesy was a CH B" — child name [unclear]; sense kept.
+- 42:09 "Pastor bong" — decoded Pastor Borngreat.
+- 42:44 "in chch chapter… human domain" — chapter/place [unclear]; rendered "[unclear] chapter", "[Pneuma] Domain".
+- 43:12 "met me in celing" — place [unclear].
+- 43:39 "sell all their bses out even if they are cable" — items [unclear].
+- 44:30 "not showing SE" — [unclear].
+- 45:24 "change that base" — [unclear].
+- 46:14 "know DD moo" (faith-family name) — [unclear].
+- 47:45 "what in F" (baby clothes) — fragment dropped.
+- 47:54 "sat food at the dining" — rendered "sat [unclear] at the dining".
+- 48:36 "day will talk came mom y in the hospital" — sense-rendered labour/hospital; name [unclear].
+- 49:26 "catching the here" — [unclear].
+- 50:57 "I'm M was there I drove off to a de Road boy hot water" — sense-rendered; road [unclear].
+- 51:11 "F ring on her ear" — rendered "[put] ring on her ear".
+- 52:39 "religious folk a 32 years old boy 16 I went to NE" — ages/place partly [unclear]; story sense kept.
+- 52:45 "friend re lost his boy… GS3 a star" — name [unclear], JSS3 decoded.
+- 53:06 "carry my p p p p he say he done" — [unclear] keystrokes dropped.
+- 54:07 "basally imposant" — declaration segment skipped.
+- 54:52 "man in Domino" — decoded dominion.
+- 55:35 "remember any of the choir song" — song title not given; sense kept.
+- 56:30 "never one day on your app" — rendered "[opened] your app".
+- 58:20 "become an election of spirit" — [unclear].
+- 59:56 "sit down on the same seat with benim" — decoded Benny (Hinn by context); prophecy segment skipped.
+- 01:00:47 "men who slept in the bed of apostle s" — name dropped.
+- 01:00:51 "that tayor who just youed between 9 and 10" — tailor decoded, verb [unclear].
+- 01:00:59 "equivalent to the noun" — [unclear].
+- 01:01:10 "God can CH through that man" — rendered "[channel]".
+- 01:01:15 "S code of Heaven" — [unclear] code.
+- 01:04:41 "ring bell you do" (herbalist illustration) — [unclear].
+- 01:05:03 "have you ever seen a har that is De and dumb" — decoded herbalist, deaf and dumb.
+- 01:07:50 "big man from godov" / AFCON prophet story — names/country [unclear].
+- 01:09:04 "denying the devil of exteral thing" — [unclear].
+- 01:10:27 "I'm a this" (forth-telling example) — [unclear].
+- 01:11:50 "Mar spirit" — rendered "marry spirit" as heard (mock prayer).
+- 01:12:21 "Andrew one sign board… Trav to K… hold C A" — name/place [unclear], catapult decoded.
+- 01:18:25 "you have never t on that Holy Ang" — [unclear]; holy anger decoded.
+- 01:18:41 "trying to disgu to look down" — [unclear].
+- 01:19:17 "there was a too… toou and boho that's noil" — decoded tohu/bohu, null and void; first word [unclear].
+- 01:20:30 "that dup is inside Pastor Frank Spirit" — decoded duplex.
+- 01:22:13 "finished work of growth" — corrected to finished work of Christ by context.
+- 01:24:59 "you are ring it" — rendered "[birthing] it".
+- 01:25:53 "Satan steer the water" — decoded stirs.
+- 01:27:19 "in along this… H speaker" — road/speaker [unclear]; sense kept.
+- 01:27:49 "let go b g Bala then the pastor will come I come toe" — [unclear] singing/chant dropped to sense.
+- 01:28:04 "you b a faith" — rendered "[birth] a faith".
+- 01:28:16 "in nury school" — decoded nursery school.
+- 01:29:36 "take his Ser" — [unclear].
+- 01:29:44 "when you begin to releaseing" — [unclear].
+- 01:30:40 "Breo Genesis 26" — corrected Genesis 1:26 by content.
+- 01:31:19 "the Sansan" (formed component) — [unclear].
+- 01:31:36 "LORD in capital is the only God" — partly [unclear].
+- 01:31:43 "god called ad… trapped by aluno" — names [unclear]; Okija shrine decoded.
+- 01:32:25 "I know still lose cuz" — [unclear].
+- 01:32:39 "followed me to K… get to fante… follow theug… got TOA" — places [unclear].
+- 01:33:01 "kidnappers kill two EV men and they par a lot of people" — [unclear] men, rendered "[took]".
+- 01:33:22 "we don't push team anyhow" — rendered "[things]".
+- 01:34:39 "produced Biza and Z" — decoded Bilhah and Zilpah.
+- 01:36:10 "when never enter a pistol that you attack so much also" — Epistle decoded, rest [unclear].
+- 01:37:20 "formation is from sound… because it's from sound" — corrected to dust by Genesis 2:7 context.
+- 01:38:59 "if I match him leg" — Pidgin, rendered "[step on] his leg".
+- 01:40:17 "came to the invers" — decoded university.
+- 01:41:11 "no Jam no W no P me straight then he must be Ojo God play partiality" — JAMB/WAEC decoded, rest [unclear]/sense.
+- 01:41:25 "Peter T all the night" — decoded toiled.
+- 01:43:16 "advertising drug that can make you last for 5 hours" — kept as heard.
+- 01:44:22 "biologist call sight" — kept as heard (sense organ).

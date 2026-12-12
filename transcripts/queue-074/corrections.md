@@ -1,0 +1,54 @@
+# Corrections / uncertain decodes — Queue 74
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (85, mostly names/places) or rendered by clear sense:
+
+- 00:12 "shooting G" — decoded shooting a gun; 00:30 "they had M" — [unclear].
+- 00:41 "ulating" — rendered ululating.
+- 01:00 "konut" — decoded kolanut; 01:30 "book of J... effectual fent" — decoded James, effectual fervent.
+- 02:14 "Shilo... shot her wom" — decoded Shiloh, shut her womb; 02:33 "benina" — decoded Peninnah.
+- 03:13 "CH answer... chin answer" — rendered Chinaza (name uncertain).
+- 03:37 "Hilo... Santos... fleshy Ali" — decoded Shiloh, sanctuary, fleshy Eli; 03:53 "Bing in my heart" — burden.
+- 04:43 "Inspire an Anna carry" — sense-rendered Samuel/Eli partnering.
+- 06:21 "Galan church... solish" — decoded Galatian, soulish; 06:47 "Hebrew 135" — corrected Hebrews 13:8 by content.
+- 09:45 "Gary... black leater... cboard" — decoded garri, black leather, cupboard; "fcmb 200k" kept.
+- 13:24 "Mark 11 23:24" kept; 14:05 "nose of Tony H" — Tony [unclear].
+- 14:42 "job in POS instead of Central Bank" — kept as heard.
+- 16:27 Nairobi stadium years and driving place — [unclear]s remain; 16:40 wheelchair man sense-rendered.
+- 19:10 "reach pet" — [unclear]; transport Pidgin sense-rendered.
+- 20:00 "calling others Sam" — song line sense-rendered; 21:09 "companion and Nazareth" — decoded Capernaum.
+- 22:09 "allo paracletos" — decoded allos parakletos; following names [unclear]; 22:18 "apostle danuma" — decoded Apostle Danjuma.
+- 22:24 birthday segment skipped (father turning 82 on 2 March; name not decoded with certainty, not guessed).
+- 23:47 "John 17:22" — corrected John 17:3 by content; 24:06 "Luke chapter 8 vers one" kept as heard.
+- 24:23 "8 digit" seed and hospital story sense-rendered.
+- 27:13 fasting/sealing phrase — two [unclear]s remain.
+- 28:36 "admission in UN" — rendered UNN [unclear]; 29:07 neighbour/bread/Italy names [unclear].
+- 30:14 "genosco" — decoded ginosko; 30:03 1 John 5:14–15 supplied by content ("next 15").
+- 31:19 lines of other ministers — names [unclear]; 31:39 village/market names [unclear].
+- 32:59 "Roman 8 5 58" — corrected Romans 5:8 by content.
+- 34:06 "hello Frank Frank Rush" — sense-rendered phone-call illustration.
+- 35:24 "talk from empty eye... carry eye" — [unclear] noun kept; sense is empty/unprepared.
+- 35:55 "Dr T The Bu of Pentecost" — rendered Dr T. L. Osborn [unclear] (book title not guessed); Bishop/Shiloh 1982 story sense-rendered.
+- 37:32 "father in K State... medre... Yola" — rendered Kogi State [unclear], Maiduguri [unclear]; airport/lounge/shuttle details sense-rendered, several [unclear]s.
+- 40:33 poster names — Evangelist Sunday [unclear]; 41:19 "pass through O" — [unclear] place.
+- 41:34 "Reverend Chris Christian... Ace... Pastor sh and shim" — name kept as heard with [unclear]; companions [unclear].
+- 42:31 book/plane envelope illustration — [unclear]s remain; sense kept.
+- 43:00 paralysed hand blessing — sense-rendered, [unclear]s remain.
+- 45:35 Bishop range/[unclear] left; 45:53 "apost D Man dry" — decoded Apostle Danjuma, rest [unclear].
+- 46:14 "just with GP tank... City tank" — place [unclear], tank contrast kept.
+- 48:52 app name "Bashan kit Bashan kation" — [unclear]; not guessed.
+- 50:16 "Mo Mo/Moo" — decoded moin-moin; 50:48 2 Corinthians 10 pulling-down-imaginations kept.
+- 53:01 Genesis 1:9–10 reading restored by content; verse-12/13 confusion kept as narrated.
+- 55:08 Isaiah 61 trees of righteousness; Psalm 1 and Revelation 22 restored by content.
+- 56:33 river encounter place/time — place [unclear].
+- 58:53 angel/match and name — [unclear]s remain; hierarchy teaching kept.
+- 59:21 "Apostle Dan or Johns Suman" — decoded Apostle Danjuma, Johnson Suleman.
+- 01:00:49 restricted place/city names [unclear]; Salem City kept; 01:01:15 park name [unclear] (twice), Sophie kept as heard.
+- 01:01:42 five-plots land giver and domain name [unclear]; old women/firewood vision sense-rendered.
+- 01:03:36 "call me m" — decoded call me a minstrel (2 Kings 3:15 sense).
+- 01:04:20 "my Cora" — decoded my Corolla; duplex walk-through sense-rendered, [unclear]s remain.
+- 01:06:04 "Nea take light" — decoded NEPA takes light.
+- 01:07:21 "apost Dan g" — decoded Apostle Danjuma Gaksu; impartation/watching teaching sense-rendered.
+- 01:08:03 slide titles sense-rendered; slide administration skipped.
+- 01:11:35 Isaiah 55:8; 01:11:54 "one Corinthians 216" — decoded 1 Corinthians 2:16.
+- 01:12:51 "Psalm 10 before" — rendered Psalm 103 [unclear] (Moses/ways content); not certain.
+- 01:13:08 Isaiah 55:10–11 rain/snow/watereth restored by content.

@@ -1,0 +1,50 @@
+# Corrections / uncertain decodes — Queue 78
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (23) or rendered by clear sense:
+
+- 30:44 "every day will build a Consciousness for you" — kept as heard; sense uncertain, possibly part of a sentence begun before the seats instruction.
+- 30:49 "the r which people love God's word is diminishing" — rendered "The rate at which people love God's word is diminishing."
+- 31:21 "people do attention around the things of the spirit" — rendered "people lose attention."
+- 31:26–31:37 "the news of the economy the City… the spot news… government did both the knowing and un knowing government" — rendered economy news / sports news / "government did this and government did that"; tail dropped.
+- 31:57 "that's why God Aller me in January" — decoded "God alerted me."
+- 32:06 "Pastor David O of domino City" — decoded Pastor David Ogbueli of Dominion City (surname inferred from Dominion City's founder; caption gives only "David O").
+- 33:33 "he brought the issue of the victory" — decoded "the fig tree" (Mark 11/Matthew 21 context).
+- 34:37 "one of the tenant of faith" — decoded "tenets of faith."
+- 35:06 "God is not going to use your hand to touch javalin… take a b step" — rendered "hold your hand to throw the javelin… take a bold step"; closing "bow" supplied to complete cut-off sense (reconstructed).
+- 35:21–35:29 "the zarap… arve go down to zarap" — decoded Zarephath / "Arise, go down to Zarephath."
+- 38:30 "attention sinking personality" — decoded attention-seeking personality.
+- 39:04–39:25 "you in your sh… buy things in BX… look up that shop" — decoded shop / buy in bulk / lock up that shop.
+- 39:47 "this is where prayer is is being understood" — rendered "being misunderstood" (sense requires the negative).
+- 42:52 "vosis is my realm" — rendered "theosis is my realm" (uncertain).
+- 43:43 / 01:15:38 "Sophia" — name kept as heard, uncertain.
+- 47:24 "he told God 11 years to stop me" — rendered "God told me eleven years ago to stop talking about it" (uncertain).
+- 48:50 "the ATM is a neutral ground" — decoded "the atmosphere is a neutral ground."
+- 49:08 "focus on him book" — decoded hymn book.
+- 53:03 "Matthew 13:36" — corrected to Matthew 12:36 by content; 53:14 "pudos… Sho" rendered "pseudos" (etymology is the preacher's own).
+- 53:35 "beautiful dancer Su were coming" — decoded "Suitors were coming."
+- 55:07–55:11 "me iala hey Gala men" — rendered "'Me, I am a Gala man'" (uncertain).
+- 56:08 "carry that Ur" — decoded "carry that aura."
+- 57:19–57:24 "Pastor Deo… apost d" — rendered Pastor Adeboye / Apostle [Johnson] Suleman (both names uncertain); 1:00:12 "somebody like d" rendered [Pastor] Adeboye (uncertain).
+- 58:20 "we wrote first class check" — kept near-verbatim, sense unclear.
+- 59:27 "I wish I both 14" — corrected to 3 John 2 wording.
+- 1:01:44 "how F three spoke to Jesus" — decoded Pharisees.
+- 1:03:08–1:03:14 "their talk delay as staras in St" — marked [unclear] in text.
+- 1:04:48 "give them fr sness" — dropped as unintelligible fragment.
+- 1:07:18 "the enemy die put die Rose" — rendered "'The enemy die, put fire, die, roast.'"
+- 1:09:58 chunk ends mid-sentence — completed "and this is how I [identify them]."
+- 01:13:29 "burger homeless useless devil" — decoded "beggar, homeless, useless devil."
+- 01:16:37 "that is her bism" — decoded herbalism.
+- 01:17:49 "teaching dr's children" — rendered "Doctor's children" (whose is unclear).
+- 01:21:37–01:22:23 Yoruba prophetic-name examples — specific names unintelligible; rendered generically (names meaning joy/wealth, a name meaning "begging death").
+- 01:23:26 "stayed in church in karda" — rendered [Kaduna] (bracketed guess).
+- 01:32:42 "stayed in Aur Rock" — rendered Aso Rock (uncertain).
+- 01:37:45 "soo ice cream" — [unclear] ice cream.
+- 01:38:00 "they went and Carri my Prophet" — rendered "carried my [unclear]."
+- 01:39:17 "pick one in K State" — [unclear] State.
+- 01:39:56 "my engine talk to me" — rendered "my [unclear] talked to me."
+- Headlamp illustration place-names (chunk10) — [unclear].
+- "atic man" — rendered "ritual man"; daily-confession phrases "earnest creatures" / "emerging the best" kept by sense.
+- School name in Papa Hagin segment — [unclear]; "the software left you" kept as heard.
+- Son inheriting phrase, "my [unclear] will kill you," duplex/atmosphere phrase, landlady/Papa's-house aside, Ghana father's phrase, Faithful introduction aside — partly [unclear], sense kept.
+- Palliative-system terms ("agoro"-type words, chunk13) — rendered [unclear].
+- ~02:14:03 closing fragment "but wait for June" — omitted as unintelligible transition into closing prayer.
