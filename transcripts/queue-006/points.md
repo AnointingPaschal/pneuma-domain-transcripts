@@ -22,5 +22,3 @@ Speaker: Apostle Borngreat Clement · Uploaded 11 November 2020 · Preaching 04:
 
 ## Key quotes (as captioned)
 
-- "shall I hide from Abraham that thing which I do"
-- "wilt thou also destroy the righteous with the wicked"
