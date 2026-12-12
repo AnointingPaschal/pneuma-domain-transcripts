@@ -17,6 +17,8 @@ import html
 import re
 from datetime import date
 
+from bio import BIO_FACTS, BIO_INTRO, BIO_SECTIONS, BIO_TITLE
+
 SITE_URL = "https://pneuma-domain-transcripts.pages.dev"
 YT_CHANNEL = "https://www.youtube.com/@pneumadomaintv"
 MINISTRY = "https://pneuma-domain-ministry.pages.dev/"
@@ -234,15 +236,30 @@ def preacher_page(messages, data_json, assets_v=""):
         glinks = "".join(srow(m, f'{m["speaker"]} · {fmt_date_short(m["upload_date"])}') for m in guest)
         guest_note = (f'<section class="series-panel reveal"><div class="series-head"><div><h2>Guest ministers</h2>'
                       f'<span class="count-pill">{len(guest)} message{"s" if len(guest) != 1 else ""}</span></div></div>{glinks}</section>')
-    body = f'''<section class="wrap">{pagehead("The preacher", "Apostle Borngreat <em>Clement</em>")}
+    intro = "".join(f'<p class="lead">{esc(p)}</p>' for p in BIO_INTRO)
+    facts = "".join(f'<div class="fact"><span>{esc(k)}</span><strong>{esc(v)}</strong></div>' for k, v in BIO_FACTS)
+    bio_html = ""
+    for i, (heading, blocks) in enumerate(BIO_SECTIONS, 1):
+        inner = ""
+        for kind, content in blocks:
+            if kind == "p":
+                inner += f"<p>{esc(content)}</p>"
+            elif kind == "h3":
+                inner += f"<h3>{esc(content)}</h3>"
+            elif kind in ("ul", "ol"):
+                inner += f"<{kind}>" + "".join(f"<li>{esc(x)}</li>" for x in content) + f"</{kind}>"
+        bio_html += (f'<section class="bio-sec reveal"><h2><span class="bio-no tnum">{i:02d}</span>{esc(heading)}</h2>{inner}</section>')
+    body = f'''<section class="wrap">{pagehead("About", "Apostle Borngreat <em>Clement</em>", esc(BIO_TITLE))}
 <div class="preacher">
-<div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement" width="480" height="520"><span class="arch-chip">{ico("flame")}Pneuma Domain Ministry, Nsukka</span></div>
-<div class="preacher-txt"><p class="lead">Host of Pneuma Domain Ministry, Nsukka &mdash; and the voice behind every message in this archive. His preaching is transcribed here in full, from the very first message on the channel, beginning with the preaching itself.</p>
+<div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement" width="480" height="520"><span class="arch-chip">{ico("flame")}Pneuma Domain Ministry International</span></div>
+<div class="preacher-txt">{intro}
+<div class="facts">{facts}</div>
 <p class="lead">Watch the full channel on <a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV</a>.</p></div></div>
+<div class="bio">{bio_html}</div>
 <div class="series-list"><section class="series-panel reveal"><div class="series-head"><div><h2>His messages</h2><span class="count-pill">{len(mine)} messages</span></div></div>{rows}</section>
 {guest_note}</div></section>'''
-    return shell("Apostle Borngreat Clement", body, assets_v=assets_v,
-                 description="Apostle Borngreat Clement, host of Pneuma Domain Ministry, Nsukka — his messages, transcribed in full.",
+    return shell("About Apostle Borngreat Clement", body, assets_v=assets_v,
+                 description="Apostle Borngreat Boniface Clement, Founder and President of Pneuma Domain Ministry International — biography, ministerial profile and his messages transcribed in full.",
                  current="preacher", path="/preacher.html")
 
 
@@ -388,9 +405,9 @@ def index_page(messages, data_json, quotes, cats):
 
     preacher_html = f"""
 <section class="sec reveal"><div class="wrap"><div class="split2">
-<div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement preaching" width="480" height="520" loading="lazy"><span class="arch-chip">{ico("flame")}Pneuma Domain Ministry, Nsukka</span></div>
+<div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement preaching" width="480" height="520" loading="lazy"><span class="arch-chip">{ico("flame")}Pneuma Domain Ministry International</span></div>
 <div class="txt"><span class="tag">The preacher</span><h2 class="h2">Apostle Borngreat <em>Clement</em></h2>
-<p>Apostle Borngreat Clement is the host of Pneuma Domain Ministry in Nsukka. His messages on Pneuma DomainTV &mdash; Sunday services, Healing &amp; Prophetic meetings, the Higher Realm Apostolic Network and the Gym-Tonguing conferences &mdash; are being transcribed here, newest first, preaching only.</p>
+<p>Apostle Borngreat Boniface Clement is the Founder and President of Pneuma Domain Ministry International, headquartered in Enugu State. His messages on Pneuma DomainTV &mdash; Sunday services, Healing &amp; Prophetic meetings, the Higher Realm Apostolic Network and the Gym-Tonguing conferences &mdash; are being transcribed here, newest first, preaching only.</p>
 <div class="btns"><a class="pill big p-ink" href="/preacher.html">About the preacher {ico("arrow-right")}</a><a class="pill big p-line" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("arrow-up-right")}</a></div></div>
 </div></div></section>"""
 
