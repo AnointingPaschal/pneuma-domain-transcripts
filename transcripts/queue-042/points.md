@@ -39,13 +39,9 @@ Speaker: Apostle Borngreat Clement · Uploaded 28 November 2020 · Preaching 08:
 
 ## Key quotes
 
-- "Understanding and controlling — not just to understand that there is an atmosphere; you are going to be in charge and control."
 - "Prayer can only stir an atmosphere of more attack to a man who doesn't know God's Word."
 - "The Holy Spirit cannot speak to you beyond the knowledge."
 - "You can create a spiritual atmosphere in your home that can trap angels."
-- "your mouth is a converter."
 - "I know you cannot stop them from pursuing you, but you can get into a spiritual technology when you create your atmosphere: tag them with goodness and mercy."
-- "Don't be too quick to blame Satan, but to this point I'm exposing you"
 - "God doesn't know when you joke, and God does not know when you are serious."
 - "The atmosphere is aware that there's no money, but the atmosphere is strong enough to bring money."
-- "Until your rod becomes a sceptre, you can't preach and people pick."
