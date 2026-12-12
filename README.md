@@ -39,8 +39,24 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   ("I want to show you…", "number one…"), no prophecies/declarations over
   individuals. If a quote does not make sense on its own, leave it out.
 - Transcribe the full message, then bring out the notable points from it.
+- Scriptures used (user instruction 2026-12-12): every message also gets a
+  `scriptures.md` integrating every scripture the preacher used in the
+  teaching — the reference, the COMPLETE verse text (King James Version,
+  via `python3 site/verse_lookup.py "Book C:V"`; never type verse text from
+  memory), and what the verse is talking about from the preacher's own
+  explanation in that message (2–4 complete sentences, faithful to the
+  transcript; no generic commentary, no invented theology). Format:
+  `## Book C:V` heading, verse in `> ` lines (ranges: every verse, numbered),
+  then the explanation paragraph. Rules: only scriptures used in the
+  teaching (not skipped prayer/ministration segments); "quoted in substance"
+  is stated in the explanation; a chapter-only reference is narrowed to the
+  verse(s) he actually used; a misquoted reference keeps the true reference
+  with the discrepancy noted; duplicates merged into one entry. The detail
+  page then shows a "Scriptures Used" section between Notable Points and
+  the Full Message; messages without `scriptures.md` keep the plain
+  reference list until their wave is done.
 - Each message page shows, in order: the embedded YouTube video first, then
-  Notable Points, then the Full Transcription.
+  Notable Points, then Scriptures Used, then the Full Transcription.
 
 ## How it is built
 
@@ -50,8 +66,13 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   the site only when it is in this file.
 - `transcripts/queue-NNN/` — per message: `transcript.txt` (cleaned
   preaching-only text; metadata header, then body), `points.md`
-  (Notable Points as `- ` bullets, then a `## Key quotes` section),
-  `notes.md` (preaching start/end, source, caption quality).
+  (Notable Points as `- ` bullets, a `## Scripture references` list, then a
+  `## Key quotes` section), `scriptures.md` (every scripture used, complete
+  KJV verse text + the preacher's explanation; see Rules), `notes.md`
+  (preaching start/end, source, caption quality), `corrections.md`.
+- `site/verse_lookup.py` — complete KJV verse text by reference (ranges and
+  `--chapter` supported); text cached in `kjv.json` beside the project root
+  (re-downloaded automatically if missing).
 - `site/static/app.js` — global behaviour incl. the Ctrl/Cmd+K full-text search palette
   (reads `dist/search.json`, built from titles, excerpts, notable points, scripture, key quotes).
   `index.js` = home archive/rail/quotes; `reader.js` = message page reader tools.
