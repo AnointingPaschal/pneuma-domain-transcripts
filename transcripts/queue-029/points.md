@@ -44,7 +44,5 @@ Speaker: Apostle Borngreat Clement · Uploaded 20 November 2020 · Preaching 02:
 - "The gospel is Christocentric; it's centred on Christ."
 - "Euangelion means nearly too good to be true."
 - "He first removed condemnation, then He instructed her, 'Go, and sin no more.'"
-- "Jesus didn't come through good family."
 - "Choice can take a man far in life. Even Satan cannot stand your choice."
-- "Holiness is a follow-come charger."
 - "Herein is love, not that we loved God, but that he loved us."
