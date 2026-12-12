@@ -30,11 +30,11 @@ Speaker: Apostle Borngreat Clement · Uploaded 24 November 2020 · Preaching 00:
 
 ## Key quotes
 
-- "there is a spiritual DNA that every child of God possesses."
-- "knowledge activates your office in the realm of the spirit."
+- "There is a spiritual DNA that every child of God possesses."
+- "Knowledge activates your office in the realm of the spirit."
 - "I am the accepted of the Beloved."
 - "You do not beg to be accepted."
-- "I have been chosen in Him even before the foundation of the world;"
-- "grace is a ground you can operate from."
-- "Jesus is my access to acceptance;"
-- "do not localize your vision, because the blood that bought you is not localized."
+- "I have been chosen in Him even before the foundation of the world."
+- "Grace is a ground you can operate from."
+- "Jesus is my access to acceptance."
+- "Do not localize your vision, because the blood that bought you is not localized."
