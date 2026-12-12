@@ -1,0 +1,39 @@
+# Corrections / uncertain decodes — Queue 193
+Caption quality is poor to fair throughout: Nigerian English and Pidgin are badly misheard ("salmon" for sermon, "auction" for unction, "colians" for Cornelius, "Numa" for Pneuma, "Cana/canal" for carnal), music sections are mostly [Music]/[Applause] markers, and names, places and Greek terms are frequently garbled. Every included sentence was decoded by sense; the items below are rendered by sense, kept as spoken, or left [unclear] rather than silently guessed. 41 [unclear] markers remain in the body.
+
+- 22:27 — "because of the apostol…" rendered "because of the apostolic [unclear]".
+- 23:21–23:27 — "I disappoint doctors and medical personnel to that extent" rendered by sense; uncertain.
+- 23:58 — "when they say, 'Fire, enemy'" rendered by sense; uncertain.
+- 24:19, 24:52, 25:42, 25:50, 26:08 — short phrases left [unclear], including what he emptied from his pocket at Shanahan (likely money, not stated).
+- 24:27–24:47 — hospital name rendered Shanahan; spelling not confirmed from captions.
+- 27:31 — "he did not preach what God [unclear]" left uncertain.
+- 32:31 — "driving one jeep" rendered by sense.
+- 33:08–33:12 — "herbalist" rendered by sense from charm context; the objects carried are [unclear].
+- 33:25–33:48 — Ministers' Conference brokenness course wording partly [unclear].
+- 35:23, 35:31 — senior prophet illustration details partly [unclear]; "other [side]" supplied in brackets.
+- 41:00–41:05 — Psalm 119 rendered verse 130 from a caption like "ver10"; "giveth understanding" matches verse 130, alternative 119:105 noted; verify against audio if possible.
+- 41:08–41:16 — "glimmering light… convert a testimony into another product or business" rendered by sense; exact phrase uncertain.
+- 42:39 — "Daddy Freeze" kept as heard, a named public figure.
+- 44:16 — qualifier after "eye of" unintelligible, left [unclear].
+- 45:41–46:22 and elsewhere — figures kept as spoken and unverified: four buildings in one year, land twelve million, seven million paid, ten-million and five-million seeds, hundreds of millions, fifty-four cars, five-hundred-naira seed.
+- 50:56, 53:40–53:47, 56:07, 58:30, 59:21, 01:07:38, 01:07:53–01:07:56 — place names left [unclear] rather than guessed (hotel town, primary-school trekking places, hometown places, Enugu place, possible Abak not asserted).
+- 54:48 — "teach Bible study… somebody is vomiting" kept by sense: the word is for application.
+- 56:29–56:51 — "front up / background" wordplay rendered as spoken; Pidgin/English pun, sense preserved.
+- 59:02–01:00:02 — hometown meeting details and speed in five years versus fifty partly [unclear], rendered by sense.
+- 01:02:21 — "perforated into the [unclear]" left uncertain, possibly a spirit-realm term.
+- 01:03:10 — daughter "from Abuja" rendered from a clipped caption; probable, flagged.
+- 01:04:42–01:05:27 — churches and meditation groups along the road are garbled (possibly Eckankar-like names); not guessed, rendered [unclear]/generic. Do not name these groups without an audio check.
+- 01:06:35–01:06:52 — 2 Corinthians 5:17: he insisted as spoken on "a new Creator, not creation"; kept as spoken in the body, true text "new creature" noted in scriptures.md.
+- 01:09:26–01:09:31 — Proverbs 4:23 reworded by him as "out of your mind are the issues of life"; kept as spoken, text reads heart.
+- 01:11:15–01:13:59 — screen/packaging wording, old car model and evil-forest names partly garbled or [unclear], sense kept.
+- 01:14:14–01:14:51 — Jacob and Laban cited by him as Genesis 32; true reference Genesis 30:37–43, noted in scriptures.md.
+- 01:17:29–01:18:33 — Greek terms for carnal/spiritual man partly [unclear]; ochyroma rendered from caption "okura/okoma".
+- 01:19:23–01:19:26 — adjective in "no future for a [unclear] man who does not save" left [unclear].
+- 01:20:01–01:20:32 — relative's description and hospital/place names left [unclear] (possibly a teaching hospital, not asserted); "Pastor B" kept as captioned, likely Borngreat shortened.
+- 01:21:43–01:22:12 — "my life is turned" and the enemy/trouble exchange rendered by sense; uncertain.
+- 01:23:16–01:23:22 — final point number unclear ("and finally, brethren…"); number omitted rather than guessed, and a fragmentary clause before "I live in wealth" dropped.
+- 01:52:55–01:53:02 — "visionary of MGM" kept as captioned; the name was deliberately withheld by the speaker for security.
+- 01:53:21 — "ripple effect" confirmed by congregation repetition in captions.
+- 01:53:47 — "around seven" time of day uncertain.
+- 01:54:21–01:54:48 — Isaiah 32:14–15 wording completed to standard King James wording.
+- 02:24:42 and 02:48:50 (skipped ministration) — "I'm not an assistant pastor" and the garbled third-person reference to Apostle B. Great suggest the later ministration may be a guest minister; flagged, not asserted, and that span is excluded from the teaching.

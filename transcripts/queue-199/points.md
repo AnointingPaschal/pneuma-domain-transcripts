@@ -1,0 +1,131 @@
+# Notable Points — The Custodians of His Name
+
+Speaker: Apostle Borngreat Clement · Uploaded 11 August 2024 · Preaching 42:39 – 04:59:12
+
+## Points
+
+- **Custodians of the name** — God gave us His name, so believers are its custodians and bearers, with authority conferred on it to profit with; the name was given officially for use, not merely to be admired.
+- **Three ways Jesus obtained the name** — by birth (Isaiah 9:6 with Emmanuel, Isaiah 7:14, programmed before the foundation of the world), by inheritance (Hebrews 1:4, a more excellent name than the angels), and by achievement through humility and obedience unto death on the cross (Philippians 2:6-9).
+- **He defeated the devil as a man** — in the clothing of humanity He humbled Himself and obeyed, so believers face challenges from a vantage position because somebody already achieved the ranking of the name for them.
+- **The name works by investment, not effort** — the seventy cast out demons in His name before being born again (Luke 10:17-20); the name works because something has been invested in it, not by the user's own strength, energy or status.
+- **Onoma means personality** — the Greek word for name is onoma, personality; the personality of a man is wrapped up in his name, and a custodian appearing in a situation is respected by demons as Jesus appearing.
+- **Bearers of the name** — Acts 9:15: Paul was a chosen vessel to bear the name before the Gentiles, kings and Israel; preservation lies inside the God-given jurisdiction of the assignment, and no length of holiness must first be reached before using it.
+- **Sealed writing that cannot be reversed** — Esther 8: writing in the king's name sealed with the king's ring may no man reverse; the custodian carries God's seal, honoured anywhere as the king himself, and must intercede for family and territory as Esther did.
+- **'At the name' is location** — Philippians 2:10 and Proverbs 18:10: the name is a strong tower and a realm to run into and live inside, being in Christ, not a word merely mentioned or shouted; song lyrics are not always scriptural.
+- **Power versus authority** — power is energy, authority is permission; custodians have authority to use the name, and the enemy checks the authority a man speaks from, as with the sons of Sceva (Acts 19) and the questioning of Jesus and the disciples.
+- **The ATM-card illustration** — another man using John's card with the PIN draws as John; the naira notes carry Murtala and Azikiwe, whose personality the paper bears; so the believer uses the name by faith without ceremony.
+- **Faith in the name, not holiness** — Acts 3:12, 16: Peter refused the earnest look, because it was faith in the name, not their own power or holiness, that made the lame man strong.
+- **Grace, not mechanical shaking** — Zechariah 4:6-7, 'Grace, grace unto it': the supernatural is not by power nor by might and need not be vibrating and shaking; that same grace is what people abuse and teach against.
+- **A name can invoke a presence** — baptised into that name, the believer grows into its revelation until he need not mention it; he appears in the personality of the name and answers manifest.
+- **Channel one: the name as channel of salvation** — Matthew 1:21, Romans 10:9, Acts 2:21, Acts 10:43 and Acts 4:12: whosoever calls on the name and confesses the Lord Jesus is saved, not by stopping bad habits or by a formulated altar-call addition.
+- **Do all in the name** — Colossians 3:17: a consciousness for daily life, driving, cooking, preaching and the opening of the week, submitting ordinary acts to His authority until it registers in consciousness; that is the victory and the supernatural.
+- **Equipping replaces the one-man champion** — Ephesians 4:11-12: the fivefold gifts equip the saints so the saints do the work of ministry and heal one another in Jesus' name; every minister also needs an equipping system.
+- **The Word is a person** — John 1:1, 14: reading the Bible for bragging is not meeting the Word; one real encounter with the personality of the Word changes a life forever.
+- **Only let us be called by thy name** — Isaiah 4:1: seven women are a prophetic picture of the church wanting only the name and covering while doing their own thing, without obedience, intimacy or submission; the name working for a man does not prove intimacy (Matthew 7:22-23).
+- **Second service: custody defined** — a custodian holds something in custody for its owner; Jesus' name is in the believer's custody, as David came in the name of the LORD of hosts (1 Samuel 17:45) and Moses received I AM THAT I AM (Exodus 3:13-14).
+- **The cup and the tree** — Matthew 26:39 with Genesis 40 and Deuteronomy 21:22-23: Jesus asked for the method of death to change, then submitted to the written will and hung on the cross, after which the force backing the name was crowned into it.
+- **Upholding all things** — Hebrews 1:3: no pillar holds the sky; God's word upholds all things and will keep the believer's life, career and future, and believers share Christ's seating (Ephesians 2:6).
+- **Angels, worship and Christophany** — angels worship the Son (Hebrews 1:6) and refuse worship themselves (Revelation 22:8-9); the captain of the host who accepted Joshua's worship was the Lord Himself (Joshua 5:13-15), met through meditation and being rooted and grounded in love.
+- **Intercessors for the territory** — Esther 4:14: who knows whether you are in church for such a time as this; men and fathers must stand, fast, study and intercede while wickedness resurges, instead of leaving the territory to others.
+- **Focus on Jesus, not the devil** — Luke 10:18-20, Revelation 12, John 14:1 and Acts 26:16-18: see Satan falling, rejoice that your names are written in heaven, and begin ministry with light and opened eyes, not demon-focused prayer.
+- **Dominion is offensive** — Genesis 1:28 and 1 Corinthians 3:21: God gave man the earth to subdue and all things are yours, so 'take the whole world and give me Jesus' surrenders the mandate; believers repair on the defensive what they should have spoken to at the first entrance.
+- **Horizontal and vertical use** — John 14:13 is demand on the authority invested in the name, man to man, and Jesus does it; John 16:23-24 is asking the Father in Jesus' name; balance is needed between them (the labels are introduced the other way round and then explained this way).
+- **Signatures and discovery** — fathers carry signatures like 'great grace' (Acts 4:33) and 'God honour you'; discovery and recovery keep the gospel Christocentric, looking unto Jesus the author and finisher (Hebrews 12:2), not motivation.
+- **Dimension two: the name as instrument** — John 10:25 and John 5:43: Jesus did works in His Father's name and came in His Father's name, in stewardship and partnership, not self-ownership; believers are complete in Him (Colossians 2:10) and must not build self-named ministries.
+- **Dimension three begun: taming demonic beings** — Luke 10:17-19 named at the end: use the name to tame demons and circumstances, the same name for cancer and headache, neither growing nor shrinking; the recording cuts off mid-illustration before this point is developed.
+
+## Scripture references
+
+- Philippians 2:6-10 — He announced verses 6 to 8, read through verse 9, and later used verse 10 in substance
+- Isaiah 9:6 — Quoted in substance, and he named it loosely as 'Isaiah 8 or 9, or thereabout', merging it with Emmanuel from Isaiah 7:14
+- Isaiah 7:14 — Quoted in substance together with Isaiah 9:6, from which he took the government upon the shoulder; the Emmanuel name itself is from this verse
+- Hebrews 1:1-6 — He announced Hebrews chapter 1, verses 1 to 6, and read and returned to it in both services
+- Luke 10:17-20 — Quoted in substance; he named Luke chapter 10 in the first service and Luke 10:17-19 near the end of the second, where the passage was named but not read before the recording cut off
+- John 5:19 — Quoted in substance
+- Matthew 5:14 — Quoted in substance
+- Acts 9:15 — He taught that the name is something a man can bear and be custodian of, as Paul was a chosen vessel to bear it before the Gentiles, kings and Israel
+- Acts 3:12 — Quoted in substance in the first service and read in the second
+- Acts 3:16 — His name through faith in His name hath made this man strong
+- Esther 8:1-8 — He read Esther chapter 8 at length in the first service and returned to verses 1 and 5 to 8 in the second
+- Proverbs 18:10 — Quoted in substance
+- 1 John 4:17 — Quoted in substance
+- Psalm 121:3-4 — Quoted in substance
+- Genesis 1:26-27 — Quoted in substance
+- Psalm 82:6 — Quoted in substance
+- Acts 19:13-16 — Quoted in substance
+- Matthew 21:23 — Quoted in substance
+- Acts 4:7-10 — Quoted in substance
+- Hosea 4:6 — Quoted in substance
+- Ephesians 3:9 — He stood on apostolic authority to make all men see the revelation of the name
+- Zechariah 4:6-7 — He quoted verse 6 and named verse 7, 'Grace, grace unto it'
+- Acts 16:25 — Quoted in substance
+- John 3:16 — Named only, not quoted
+- Acts 4:12 — Quoted in substance and then quoted in full in the first service, and read again in the second
+- 2 Kings 5:2-3 — Quoted in substance
+- Matthew 1:21 — He stressed JESUS spelled in capitals: He shall save His people from their sins
+- Romans 10:9 — He named it Romans chapter 10 verse 8, but the words quoted are verse 9, and the true reference is kept here
+- Acts 2:21 — Simply calling on the name of the Lord brings salvation
+- 2 Corinthians 5:17 — Quoted in substance, at first only the fragment 'if any man be in Christ'
+- Acts 2:2 — Quoted in substance
+- Acts 10:43-44 — He read verse 43 in both services and named verse 44 in the second
+- Acts 4:18 — Quoted in substance; he said 'chapter 4 verse 2' in the first service, but the sense, disciples commanded not to speak at all nor teach in the name of Jesus, is this verse, and he returned to Acts 4 in the second service
+- Colossians 3:17 — Whatsoever is done in word or deed must be done in the name of the Lord Jesus, as a consciousness for daily life: driving, cooking, preaching, the opening of the week, month and year
+- Ephesians 4:11-12 — Quoted in substance from Ephesians chapter 4
+- John 1:1 — Quoted in substance
+- John 1:14 — Quoted in substance
+- Isaiah 4:1 — Seven is not literal women or a gender-ratio prophecy but a prophetic picture of the church, the bride in union and intimacy with Christ
+- Revelation 1:4 — Quoted in substance
+- Matthew 7:22-23 — Quoted in substance
+- Revelation 12:7-9 — Quoted in substance from Revelation chapter 12
+- 1 Samuel 17:45 — Quoted in substance
+- Exodus 3:13-14 — Quoted in substance
+- Matthew 26:39 — Quoted in substance
+- Genesis 40:11-13 — Quoted in substance
+- Deuteronomy 21:22-23 — He named Deuteronomy 21:22 and quoted it in substance
+- Matthew 12:34 — Quoted in substance
+- Romans 12:2 — Quoted in substance
+- Ephesians 2:6 — Quoted in substance
+- Isaiah 6:6-7 — Quoted in substance
+- Joshua 5:13-15 — Quoted in substance from the book of Joshua
+- Ephesians 3:17 — Quoted in substance
+- Revelation 22:8-9 — Quoted in substance from the book of Revelation
+- Esther 4:14 — Quoted in substance
+- Romans 11:29 — Quoted in substance
+- Nehemiah 2:7-9 — Quoted in substance
+- Acts 10:34 — Quoted in substance
+- John 14:1 — Quoted in substance
+- Acts 26:16-18 — Quoted in substance
+- Genesis 3:9-19 — Quoted in substance
+- Genesis 1:28 — Quoted in substance
+- 1 Corinthians 3:21 — He named First Corinthians and quoted it in substance: all things are yours
+- Matthew 22:21 — Quoted in substance
+- Matthew 28:18 — Quoted in substance
+- John 14:13 — He read verse 13 of John chapter 14: whatsoever ye shall ask in my name, that I will do
+- John 16:23-24 — Quoted in substance from John chapter 16
+- Galatians 5:16 — Quoted in substance
+- Acts 4:29-31 — Quoted in substance from Acts chapter 4
+- Acts 4:33 — Quoted in substance
+- Hebrews 12:2 — Quoted in substance from Hebrews
+- John 1:11-12 — Quoted in substance from John chapter 1
+- Romans 11:17 — Quoted in substance
+- John 5:26 — Quoted in substance
+- 1 John 5:12 — Quoted in substance
+- Colossians 2:10 — He named Colossians 2:10: ye are complete in Him, which he spoke as complete in the spirit in Christ
+- John 10:25 — Jesus did the works in His Father's name, and they bore witness of Him
+- John 5:43 — Jesus came in His Father's name and was not received, while another coming in his own name would be received
+- 1 Peter 2:9 — Quoted in substance
+- 2 Peter 3:15-16 — Quoted in substance
+- 1 Kings 18:38 — Quoted in substance
+
+## Key quotes
+
+- "God gave us His name, so we are the custodians of His name."
+- "That name is going to work not by your own effort; the name is going to work because it has been given to you and something has been invested in it."
+- "The personality of men is wrapped up in their name."
+- "When you appear in a situation, the demons will respect you as Jesus who has appeared."
+- "The Bible says, 'At the name of Jesus' — 'at' — he is talking of location, the placement of that name."
+- "For the writing which is written in the king's name, and sealed with the king's ring, may no man reverse."
+- "The name of Jesus as a channel, and basically it is a channel of salvation."
+- "We believers should be on the offensive and not on the defensive."
+- "It is not Borngreat, it is the name, that is healing you."
+- "Whatever you do, if you start doing things in His name and that thing registers in your consciousness, yeah, that is the victory."

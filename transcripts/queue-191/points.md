@@ -1,0 +1,133 @@
+# Notable Points — Living in the Reality of the New
+
+Speaker: Pastor Borngreat Clement · Uploaded 4 August 2024 · Preaching 45:43 – 03:44:40
+
+## Points
+
+- **The spirit realm is organised, so sit with rapt attention** — a unit of anointing can be allocated to a meeting like a federal budget; the same angels and unction released in a service come on you whenever you listen, even ten years later, and the same applies to the written word.
+- **The mind is the exchange link** — distraction in church is warfare programmed to the mind; people meet the practicals during the week and fail, carrying over in the kingdom year after year.
+- **Honour the anointing allocated to you** — Psalm 16:6: when you know the man of God is anointed for you and your generation, the lines are already falling in pleasant places; it is consciousness, and yokes are already broken.
+- **Jesus is the same, so no message is stale** — Hebrews 13:8: the same fire and angelic allocation in an old meeting or Bible passage come afresh to a listener fifty years later; calling it an old meeting is the mental realm that keeps people in the old.
+- **Living in the reality of the new** — Isaiah 43:19 is the anchor: God does a new thing that springs forth; the new season is entered by consciousness and awareness of the anointing, not by struggle, and the word carries the same encounter Isaiah felt writing it.
+- **Rejoice before you see it** — that is the New Testament: believe God and take your newness, living in the reality, not the shadow or the hope of it.
+- **Do not keep a short memory** — 1 Samuel 3:19: God told him in Jos He would never let his word fall; hunting for one little mistake to erase years of God's goodness through a man is demonic short-memory wickedness.
+- **The promise is received by faith** — Romans 4:16-17: the new is received by faith, not sight, wishing, crying or regret; receive God's word and walk, speak and act in it, because God calls things that are not as though they were. Unbelieving believers exist through ignorance, unpersuadability and familiarity.
+- **Behold all things new** — 2 Corinthians 5:17: a new creature is a new creator; your daily duty is to behold healing, level and promotion already new with the inner eye until you shift, and renewing the mind keeps that eye alive.
+- **Riches need God to sustain them with joy** — Proverbs 10:22: people can be rich without God, but bitterness and unforgiveness are imported devices that tamper with the joy of salvation.
+- **Let the word of Christ dwell richly** — Colossians 3:16: the Bible contains the word of God; it also records robbers, Lot's daughters and the golden calf, so the word of Christ, not every incident, governs the believer.
+- **Your past is God's future** — Isaiah 46:10: God declares the end from the beginning, so your end is God's beginning; the devil attacks early to block entry into God's future.
+- **Nahum saw cars from the old** — Nahum 2:1-4: chariots with flaming torches raging in the streets are cars with headlamps on highways and expressways; a prophet in the old lived in the reality of the new by the Holy Ghost.
+- **A childlike heart sees the future** — Matthew 18:3: children carry no bills and forgive in minutes; bitterness, unforgiveness and complaint cloud the inner eye.
+- **Fathers do not fight** — Genesis 13:7-8: it was the herdsmen who fought, not Abraham and Lot; discipline and tutorship are not hatred.
+- **Joy is realm-operating strength** — Nehemiah 8:10: the joy of the Lord is not muscle but the ability to operate freely in the realms; worry blocks seeing the future.
+- **Isaiah and David lived in the future in the now** — Isaiah 7:14 and 9:6 saw Christ ahead; Isaiah 53:5 settled peace and sickness; David in Psalm 22 chanted the cross, then saw the resurrected One and announced Psalm 23, "I shall not want."
+- **Money and fame close genuine gifts** — Numbers 22: Balaam argued with a talking donkey because wages had captured his soul; anything that stops you hearing God's voice is evil.
+- **Enabling grace, not only saving grace** — 1 Corinthians 15:10: saving grace all believers have; enabling grace on a man makes things happen, and it is what you go for on a carrier.
+- **Still waters mirror the believer** — Psalm 23:2-3 with James 1:23 and Isaiah 26:3: a troubled heart cannot behold; the mind stayed on God finds perfect peace and every water becomes still. Soul restoration is salvation's aftermath, hence soul winning (Matthew 11:28-29).
+- **Stop praying for what is already open** — Revelation 3:7-8: Christ opens a door no man can shut; a past encounter remains open, so enter its reality instead of asking again.
+- **Imagination creates** — Genesis 11:6: God restrained Babel because of what they imagined to do; announce first, as in Genesis 1:3, then wait for the action.
+- **Signs follow believers, not only pastors** — Mark 16:17: believe and act before manifestation, without waiting for spectacular confirmation; other people's encounters must not replace the Word.
+- **Already died, buried and raised** — Galatians 2:20 and Romans 6:4: the new birth day is the burial date; consciousness of the new replaces memory filled with the old life, and new wine needs a renewed mind (Matthew 9:17).
+- **A balanced spiritual diet** — Isaiah 28:10: no pastor has every grace; receive what yours lacks from others, filtered through Christ, instead of marasmus from one food class.
+- **You have already come to Zion** — Hebrews 12:22 and Ephesians 2:6: believers have entered and are seated with Christ in heavenly places; stop perpetually trying to enter what you have entered, like the besieged city in 2 Kings 7 while lepers found the supply.
+- **See it first, and God stamps it** — Genesis 13:14-15: no future is entered without first seeing it; all some people see is demons and charms, and every charm works on imagination.
+- **Teaching is superior to prophesying** — John 4: Jesus taught the Samaritan woman and only moved to prophesying when she doubted; enter the new by revelation, as Paul went up by revelation (Galatians 2:2).
+- **Perception detects the new season** — Luke 19:41-42: behold the future God shows you and rejoice over it; Paul in the storm, stoned at Lystra, and Stephen seeing Jesus standing all lived from the word already given (Acts 27:24; 14:19-20; 7:55-60; 2 Timothy 1:10).
+- **Do not despise the prophet or the little** — 2 Kings 6: Elisha saw what armies could not; the widow's oil (2 Kings 4) and Elisha's bones (2 Kings 13:21) show an economy of the anointing to manage and partake of.
+- **Understanding of the times** — 1 Chronicles 12:31-32: Issachar knew what Israel ought to do; God gives ability to know what to do in the new realm.
+- **Spiritual initiative** — 1 Samuel 11:6-7 and Nehemiah: God has put ability in you and is not always speaking first; what others gossip about, the kingdom wells up in you to answer.
+- **Do as occasion serves you** — 1 Samuel 10:6-10: when the signs come, take initiative, for God is with you; the sign itself is small — two loaves of bread (1 Samuel 10:3-4), a little cloud (1 Kings 18:44-45), a little lunch (Matthew 14:17-21) — so evaluate the sign, not the size, and value the little.
+- **Knowledge of the new** — 2 Peter 1:2: grace and peace multiply through knowledge; study the new realm and office, with a CEO's discipline, because prior knowledge gives possession in the atmosphere of the new.
+- **Prophetic action backs the new** — Luke 5:4 and Matthew 14:28-29: Peter launched into the deep and stepped onto the water; you cannot keep old lazy methods after God has shifted you, and mentality must shift with the realm.
+- **Family may not see where you are going** — Matthew 13:57: a prophet is without honour at home; love your family but keep a gap so you can shift, and run ministry as business, not family sentiment.
+- **God's word, not manifestation, determines your life** — Romans 4:17: speak "too much money, too much favour" from the realms before it shows; faith is boldness, so start working on your faith and stirring the word, and it will give you audacity to talk.
+
+## Scripture references
+
+- Psalm 16:6 — the lines falling in pleasant places (in substance)
+- Isaiah 43:19 — behold, I will do a new thing (named and read, twice)
+- Hebrews 13:8 — Jesus Christ the same yesterday, today and forever (quoted)
+- 1 Samuel 3:19 — none of his words fell to the ground (in substance)
+- Romans 4:16-17 — the promise by faith; calleth those things which be not (named and read)
+- 2 Corinthians 5:17 — new creature, behold all things new (named and quoted)
+- Genesis 1:26-27 — man in God's image and likeness (in substance)
+- Proverbs 10:22 — the blessing of the LORD maketh rich (quoted)
+- Colossians 3:16 — let the word of Christ dwell in you richly (quoted)
+- Genesis 19:30-38 — Lot's daughters (in substance)
+- Exodus 32:1-4 — the golden calf (in substance)
+- Isaiah 46:10 — declaring the end from the beginning (in substance)
+- Nahum 2:1-4 — chariots with flaming torches raging in the streets (named and read)
+- Matthew 18:3 — become as little children (in substance)
+- Genesis 13:7-8 — herdsmen of Lot and Abraham fought (in substance)
+- Nehemiah 8:10 — the joy of the LORD is your strength (quoted)
+- Isaiah 7:14 — a virgin shall conceive, Emmanuel (quoted, twice)
+- Isaiah 9:6 — the government upon his shoulder (in substance)
+- Isaiah 53:5 — the chastisement of our peace was upon him (quoted)
+- Psalm 22:1-3 — my God, my God, why hast thou forsaken me (named and read)
+- Matthew 27:46 — Jesus' cry on the cross (in substance)
+- 2 Timothy 3:16 — scripture given by inspiration, profitable (in substance)
+- Numbers 22:28-30 — Balaam and the talking donkey (in substance)
+- 1 Corinthians 15:10 — I am what I am by the grace of God (quoted)
+- Psalm 23:1-3 — the Lord is my shepherd, still waters, restoreth my soul (named and read)
+- Philippians 2:13 — God worketh in you to will and to do (in substance)
+- Philippians 4:13 — I can do all things through Christ (quoted)
+- Ephesians 2:10 — created for good works (in substance)
+- James 1:23 — beholding his face in a mirror (in substance)
+- Isaiah 26:3 — perfect peace, mind stayed on thee (in substance)
+- Matthew 11:28-29 — come unto me, rest unto your souls (in substance)
+- Revelation 3:7-8 — he that openeth and no man shutteth (in substance)
+- Genesis 11:6 — that which they have imagined to do (quoted)
+- Ezekiel 36:26 — I will give you a new heart (in substance)
+- Genesis 1:3 — let there be light (quoted)
+- Mark 16:17 — these signs shall follow them that believe (quoted, repeatedly)
+- Galatians 2:20 — I am crucified with Christ (quoted)
+- Romans 6:4 — buried with him, walk in newness of life (in substance)
+- 1 Thessalonians 4:17 — caught up together in the clouds (in substance)
+- Matthew 9:17 — new wine into new bottles (in substance)
+- Hebrews 12:1 — so great a cloud of witnesses (in substance)
+- Isaiah 28:10 — precept upon precept, here a little (in substance)
+- Hebrews 12:22 — ye are come unto mount Zion (quoted)
+- 2 Kings 7:1 — by this time tomorrow (quoted)
+- 2 Kings 7:3-10 — the leprous men find the camp (in substance)
+- Ephesians 2:6 — seated together in heavenly places (named and read)
+- Genesis 13:14-15 — as far as your eye can see (in substance)
+- John 4:17-19 — the Samaritan woman perceives a prophet (in substance)
+- Galatians 2:2 — Paul went up by revelation (in substance)
+- Luke 19:41-42 — he beheld the city and wept (named and quoted)
+- Acts 9:15 — a chosen vessel before kings (in substance)
+- Acts 27:24 — thou must be brought before Caesar (in substance)
+- Acts 14:19-20 — Paul stoned, preaching in the next town (in substance)
+- Acts 7:55-56 — Jesus standing at the right hand of God (in substance)
+- Acts 7:59-60 — Lord Jesus, receive my spirit (in substance)
+- 2 Timothy 1:10 — Christ hath abolished death (in substance)
+- 2 Kings 6:8-23 — Elisha reveals the enemy's plans (in substance)
+- 2 Kings 1:9-12 — fire on the captains and their fifties (in substance)
+- 2 Kings 4:1-7 — the widow's oil multiplied (in substance)
+- 2 Kings 13:21 — the dead man revives at Elisha's bones (in substance)
+- 1 Chronicles 12:31-32 — Issachar, understanding of the times (named and read)
+- 1 Samuel 11:6-7 — Saul cuts the oxen in pieces (in substance)
+- Nehemiah 4:1-3 — Sanballat and Tobiah mock the wall (in substance)
+- 1 Samuel 10:6-10 — turned into another man; do as occasion serve thee (named and read)
+- 1 Samuel 10:3-4 — two loaves of bread as the sign (in substance)
+- 1 Kings 18:44-45 — a little cloud rising out of the sea (in substance)
+- Matthew 14:17-21 — five loaves and two fishes feed five thousand (in substance)
+- 2 Peter 1:2 — grace and peace multiplied through knowledge (named and quoted)
+- Luke 5:4 — launch out into the deep (quoted)
+- Matthew 14:28-29 — Peter walks on the water (in substance)
+- Matthew 13:57 — a prophet without honour in his own country (in substance)
+
+## Key quotes
+
+- "When you begin to understand that the spirit realm has a structure and an organized system, you will come to church and sit with rapt attention."
+- "You have to rejoice before you see it; that is the New Testament."
+- "Living in the new, that is my topic, in that reality, not the shadow, not the hope of it."
+- "Don't be a generation with a short memory; it is wickedness."
+- "Your past is God's future, and God's future is your past."
+- "Fathers don't fight."
+- "Anything that stops you hearing God's voice is evil."
+- "There is no future that you can step into without first of all seeing it."
+- "Every charm works on imagination."
+- "Some are begging God and crying to make it where God has already made them."
+- "Evaluate the sign, not the size."
+- "God's word determines what is in your life, and not manifestation."
+- "Start working on your faith, start stirring the word; it will give you audacity to talk."

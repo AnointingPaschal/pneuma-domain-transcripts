@@ -1,0 +1,45 @@
+# Corrections / uncertain decodes — Queue 199
+
+Caption quality moderate: Nigerian English, Pidgin, names and anecdotes misheard throughout, worship worst. Decoded sentence by sentence by sense; scripture quotations completed to standard wording. 12 [unclear] markers kept where truly unintelligible. Significant decodes below are rendered by sense and flagged, never silently guessed.
+
+- 42:59–43:15 "he gave it to us on the at to profit with it" — "on the at" unintelligible, possibly "on earth"; rendered "He gave it to us to profit with it."
+- 45:13–45:19 weekend study topic "Ste worship" unclear and dropped; "He chose to play low despite who He is" kept.
+- 45:57 "ASA or weapon" rendered "asset or weapon". 46:07 supernatural line garbled; only the clear sense kept.
+- 46:41 "Isaiah 8 or 98 or thereabout" rendered "Isaiah 8 or 9, or thereabout"; the quotation conflates Isaiah 9:6 with Emmanuel from Isaiah 7:14.
+- 48:37 "without Authority" rendered "with that authority" by context. 49:13 "jurisdiction of the spirit" phrase uncertain; clear sense kept.
+- 00:51:31 and 01:17:01 "Nora" rendered Greek onoma, personality. 01:30:34 "aoral custodian" decoded "The Onoma Custodian"; plausible, not certain.
+- 00:51:46 name of the man of God in an illustration unintelligible; rendered generically. 00:58:48 "Jesus telling Paul" corrected by sense to Jesus telling Ananias (Acts 9:15).
+- 01:14:04 "s s of" sons of Sceva; 01:15:05 "original Gade" original Greek. 01:16:40 "Pastor CJ" kept as heard.
+- 01:18:28 ATM card given to Andrew, then held by Pastor Ezekiel, owner John; kept as spoken. At 01:44:26 the same illustration names "Jonah" (captions "John a"); uncertain, kept as rendered there.
+- 01:24:34–01:28:13 currency illustration: "five mutala" five Murtala (on the ₦20 note); "Nam" on ₦500 rendered Azikiwe; dollar figures garbled and rendered approximately, no precise figure asserted.
+- 01:31:18 "every night V" every night vigil; 01:32:23 "Cava FL Theo" cassava flour (fufu). 01:34:30 "musuka Villages" Nsukka villages; the feared name invoked there unintelligible and rendered generically.
+- 01:37:18–01:37:37 late man of God who cast out demons using his own name: name unintelligible, rendered "late [unclear]". Do not guess.
+- 01:40:00 join: "bring that altar down" supplied from the chunk 09 tail; duplicate fragment at the join removed. 01:40:45 and 01:40:57 rendered by sense, uncertain.
+- 01:42:15 Naaman sentence compressed in captions; rendered by sense, detail uncertain.
+- 01:46:23 Romans reference named verse 8, words quoted are verse 9. 01:48:57 "strong power" restored to "strong tower" (Proverbs 18:10).
+- 01:49:20 "leave all the back, back" kept as spoken, meaning uncertain. 01:50:09 and 01:50:13 kept close to captions, sense partly uncertain.
+- 01:51:49 "at 10:43" identified as Acts 10:43 from the quotation. 01:52:40 "chapter 4 verse 2" rendered as spoken; sense is Acts 4:18.
+- 01:54:37 ministry-gift list captioned "some blah blah blah"; standard Ephesians 4:11 list restored. 01:54:59 "saint" could be "sent one"; uncertain.
+- 01:57:05 road-grading agency name uncertain. 01:59:46 "walk to fight people" rendered "walk to five people", uncertain.
+- 02:00:45 "through Beth" rendered "through birth". 02:01:41 captions "Isaiah 7:7", Emmanuel context rendered Isaiah 7:14.
+- 02:02:11 "Callista" spelling uncertain. 02:03:28 "calabashes" uncertain. 02:04:31 "Pastor Den" kept as captioned.
+- 02:07:41 captions "the 17 return", Luke 10 context restored to the seventy.
+- Skipped-segment names (announcements, testimonies, campus venues, "DMG building", youth ministry name) are garbled in captions and not rendered, since those segments are not transcribed.
+- 03:33:27 "Papa Haagen… Heen rise Copan rice bngr rise" rendered "Papa Hagin… Hagin rise, Copeland rise, Borngreat rise"; sense clear, exact chant wording uncertain.
+- 03:35:42 "custodian of seat / seity" rendered "custodianship of seating"; exact coined term may be "seat". 03:37:05 "their feet is a CO of fire" rendered "a coal of fire", uncertain image. 03:37:25 cherubim "four-winged, of which Lucifer belonged to one" kept as spoken, uncertain.
+- 03:42:27 "that's Christopher" rendered "that is a Christophany". 03:42:03 Hebrew aside garbled; rendered by sense without inventing words.
+- 03:49:51 "woman is resurrecting" rendered "wickedness is resurrecting" by context; flagged. 03:51:56 "commant" rendered "conversant".
+- 03:57:19, 04:06:59 and 04:09:11 place names [unclear]; Douala, Cameroon at 04:09:31 is clear.
+- 04:00:06 "CHS Authority in three world" rendered Charles Capps, "Authority in Three Worlds". 04:01:55 house-building name unintelligible, rendered by sense, not invented.
+- 04:02:53 AK-47 and wooden-gun Pidgin rendered by sense. 04:04:16 Bishop Oyedepo bus story: outcome verb not clearly captioned and not invented. 04:04:44 "born as miracle workers" uncertain.
+- 04:10:47 rain story town and person names unintelligible, rendered generically. 04:11:19 "announce your real" rendered "announce your realm". 04:12:12 "buying F" buying fuel.
+- 04:18:33 "command to the Bon" command to the bank. 04:22 "Abu Dubai" rendered "Abu Dhabi or Dubai". 04:23:34 "an AG in the name" rendered "an edge in the name", uncertain.
+- 04:25:12 "young man in UK Tod Bentley" rendered Todd Bentley, UK omitted as uncertain; tattoo and healing context fits, but verify before quoting the name.
+- 04:27:51 food illustration: garri, akpu and moi-moi decoded; two phrases unintelligible and rendered by sense. 04:28:51 "I do software thing" kept as spoken, uncertain.
+- 04:30:09 sentence incomplete in captions, rendered by sense. 04:30:16 father's name captioned "Apostle Dana", unintelligible; rendered "my father's signature" without a name. 04:30:45 "Heen Copan" Kenneth Copeland; Pastor Chris surname not spoken and not added.
+- 04:34:26 rendered "instruction is the avoidance of destruction" from his next sentence; exact wording uncertain. 04:35:58 "law of stash" rendered "law of [unclear]".
+- 04:39:35 "white Olive Tree" wild olive tree. 04:40:08 ethnic list rendered Igbo, Hausa, Yoruba, Fulani by sense; exact list uncertain. 04:40:20 "new Creator, not creation" kept as spoken.
+- 04:43:57 territory names rendered [unclear] twice. 04:45:55 first word uncertain. 04:46:26 "gather with Magoo" rendered mago-mago (trickery). 04:46:58 "sold almost oil and her cief" sold anointing oil and handkerchiefs.
+- 04:51:52 "it was partition" kept as spoken, uncertain. 04:53:29 and 04:53:50 rendered with [unclear] where titles are unintelligible.
+- 04:57:26 medical-personnel story largely unintelligible, rendered with [Unclear]; details not guessed. 04:57:49 "Pastor David [unclear]"; surname not guessed.
+- 04:59:12 recording cuts off mid-sentence; closing dash kept.
