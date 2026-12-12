@@ -42,6 +42,5 @@ Speaker: Apostle Borngreat Clement · Uploaded 15 November 2020 · Preaching 00:
 
 ## Key quotes (as captioned)
 
-- "Light, be"
 - "You are the light of the world"
 - "For God, who commanded the light to shine out of darkness, hath shined in our hearts"
