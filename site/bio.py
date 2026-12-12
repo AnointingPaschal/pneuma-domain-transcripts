@@ -1,0 +1,187 @@
+"""Biography of Apostle Borngreat Boniface Clement.
+
+Supplied by the user on 2026-12-12 for the "About Apostle Borngreat Clement"
+page. Keep his wording; formatting only.
+"""
+
+BIO_TITLE = "Founder and President, Pneuma Domain Ministry International"
+
+BIO_INTRO = [
+    "Apostle Borngreat Boniface Clement is a Nigerian Christian minister, apostolic leader, teacher of the Word and the Founder and President of Pneuma Domain Ministry International, an Apostolic and Prophetic ministry headquartered in Enugu State, Nigeria.",
+    "His ministry is characterised by biblical teaching, apostolic leadership, prophetic ministry, spiritual impartation and practical Christian development — revealing Christ, restoring lives and raising believers into maturity, spiritual understanding and the realities of life in the Spirit. His preaching is transcribed in this archive in full, from the very first message on the channel.",
+]
+
+BIO_FACTS = [
+    ("Born", "Ofante Ogugu, Olamaboro LGA, Kogi State, Nigeria"),
+    ("Background", "Medical science (Histology and Cytology); Information Technology, NIIT Nigeria"),
+    ("Ministry", "Founder and President, Pneuma Domain Ministry International"),
+    ("Headquarters", "Enugu State, Nigeria"),
+    ("Married to", "Pastor Rhema Clement — married 15 February 2014"),
+]
+
+# Each section: (heading, [blocks]); block = ("p", text) | ("h3", text) |
+# ("ul", [items]) | ("ol", [items])
+BIO_SECTIONS = [
+    ("Early life and background", [
+        ("p", "Apostle Borngreat Boniface Clement is a Nigerian Christian minister, apostolic leader, teacher of the Word and the Founder and President of Pneuma Domain Ministry International, an Apostolic and Prophetic ministry headquartered in Enugu State, Nigeria."),
+        ("p", "He was born in Ofante Ogugu, Olamaboro Local Government Area of Kogi State, Nigeria, as the first son among seven children of Mr. and Mrs. Clement Omeje."),
+        ("p", "Raised in a devoted Roman Catholic family, his early years were characterised by an unusual interest in the things of God. From childhood, he demonstrated a deep spiritual curiosity and a growing desire to understand God and His ways."),
+        ("p", "His spiritual journey began within the Catholic Church, where he developed an early appreciation for worship, service and the things of God. As a young boy, he aspired to become a Catholic priest, driven by an earnest desire to serve God and minister to people. Although he may not have fully understood the significance of those childhood aspirations at the time, they would eventually become an important part of the story of his divine calling."),
+        ("p", "Beyond his spiritual interests, Apostle Borngreat developed an appreciation for intellectual growth, knowledge and professional development. His background reflects a combination of medical science, information technology and Christian ministry."),
+    ]),
+    ("Educational and professional background", [
+        ("p", "Apostle Borngreat Boniface Clement has a background in the medical field, with specialisation in Histology and Cytology."),
+        ("p", "His exposure to medical science provided him with an appreciation for precision, observation, analytical thinking and attention to detail. These intellectual foundations have contributed to his approach to learning, research and ministry."),
+        ("p", "His pursuit of knowledge also extended into Information Technology. He received professional IT training at NIIT in Nigeria, where he acquired skills and exposure in software programming and technological systems."),
+        ("p", "His educational and professional interests reveal a personality committed to continuous learning and the integration of knowledge across different fields."),
+        ("p", "His background in medical science and technology, alongside his commitment to Christian ministry, represents an interesting dimension of his personal and ministerial development."),
+    ]),
+    ("Salvation experience and spiritual encounter", [
+        ("p", "Although his early childhood was spent in a Christian home, Apostle Borngreat's journey into ministry was marked by a defining encounter with the grace of God."),
+        ("p", "This encounter became a turning point in his spiritual life, ushering him into a deeper understanding of God's purpose and the realities of the Christian faith."),
+        ("p", "What began as a childhood desire to serve God developed into a more defined spiritual conviction and a commitment to the Gospel of Jesus Christ."),
+        ("p", "His encounter with God's grace became the foundation of a journey that would eventually lead to the establishment of Pneuma Domain Ministry International."),
+        ("p", "His ministry has since been characterised by an emphasis on revealing Christ, communicating the realities of the Gospel and helping believers grow into spiritual maturity."),
+    ]),
+    ("His calling into ministry", [
+        ("p", "Apostle Borngreat's journey into ministry represents the development of a childhood desire into a defined apostolic assignment."),
+        ("p", "His early aspiration to become a Catholic priest was an expression of his desire to serve God. However, his subsequent spiritual experiences and encounter with God's grace introduced him to a broader understanding of his calling."),
+        ("p", "Over time, his commitment to the things of God developed into a ministry assignment focused on revealing Christ, restoring lives and raising believers into maturity, spiritual understanding and the realities of life in the Spirit."),
+        ("p", "His ministerial emphasis reflects a burden for the spiritual development of believers, the demonstration of the power of God and the establishment of a Christ-centred understanding of the Christian faith."),
+    ]),
+    ("Ministerial journey and development", [
+        ("p", "Apostle Borngreat Boniface Clement has developed a ministry characterised by biblical teaching, apostolic leadership, prophetic ministry, spiritual impartation and practical Christian development."),
+        ("p", "Through his ministry, he has pioneered several programmes and platforms designed to address different dimensions of Christian growth and human development."),
+        ("p", "His ministerial activities extend across several Nigerian states, including Enugu, Rivers, Ebonyi and Abia, with growing ministry expressions in Imo State and the Federal Capital Territory, Abuja."),
+        ("p", "His ministry gatherings have attracted people seeking biblical understanding, spiritual renewal, healing and encounters with God."),
+        ("p", "His ministerial journey reflects a commitment to building believers, equipping ministers and creating platforms through which people can experience spiritual growth and meaningful transformation."),
+    ]),
+    ("Founding and vision of Pneuma Domain Ministry International", [
+        ("p", "Apostle Borngreat Boniface Clement is the Founder and President of Pneuma Domain Ministry International, an Apostolic and Prophetic ministry headquartered in Enugu State, Nigeria."),
+        ("p", "Pneuma Domain was established as an expression of his divine assignment and commitment to revealing Christ, restoring hearts and raising believers into maturity, spiritual power and understanding."),
+        ("p", "The ministry is committed to creating an atmosphere where the Word of God is taught, the Holy Spirit is honoured and believers are equipped to understand and live out the realities of their identity in Christ."),
+        ("p", "Through its various programmes, conferences, mentorship platforms and outreach initiatives, Pneuma Domain Ministry International seeks to advance the Gospel and contribute to the spiritual and practical development of individuals."),
+        ("p", "Under his leadership, the ministry has developed different expressions designed to serve believers, ministers, young people and communities."),
+    ]),
+    ("Major ministry platforms and initiatives", [
+        ("p", "Apostle Borngreat has pioneered several ministry platforms under Pneuma Domain Ministry International, each designed to address particular areas of spiritual development, leadership, mentorship and human advancement."),
+        ("h3", "Healing and Prophetic Encounters"),
+        ("p", "These meetings provide opportunities for people to receive biblical teaching, prayer, prophetic ministry and spiritual encouragement."),
+        ("p", "They reflect his emphasis on the ministry of the Holy Spirit and the demonstration of God's power in the lives of people."),
+        ("h3", "HIRAN – Higher Realm Apostolic Network"),
+        ("p", "HIRAN, meaning Higher Realm Apostolic Network, is one of the ministry's major platforms."),
+        ("p", "It provides an environment for spiritual development, apostolic teaching, fellowship and encounters centred on the Word and the Spirit."),
+        ("p", "The platform reflects his interest in raising believers into deeper spiritual understanding and maturity."),
+        ("h3", "Healing and Restoration Service"),
+        ("p", "This is another significant expression of his ministry, focusing on healing, restoration, prayer and spiritual renewal."),
+        ("p", "The meetings are designed to minister to people in need of divine intervention, encouragement and restoration."),
+        ("h3", "Word and Wonders Weekend"),
+        ("p", "Apostle Borngreat is the convener of Word and Wonders Weekend, an intensive ministry gathering characterised by extended sessions of biblical teaching, demonstrations of the Spirit and spiritual impartation."),
+        ("p", "The programme typically involves approximately eight to ten hours of uninterrupted ministry activities."),
+        ("p", "It provides an environment for deeper engagement with the Word of God, spiritual instruction and the demonstration of the power of the Holy Spirit."),
+        ("h3", "Minister's Kitchen"),
+        ("p", "Minister's Kitchen is an advanced mentorship and ministerial development platform established for pastors, church workers and spiritual leaders."),
+        ("p", "The platform is designed to provide deeper biblical understanding, apostolic grounding and spiritual development for those involved in Christian leadership."),
+        ("p", "It reflects his commitment to strengthening ministers and helping them develop a sound foundation for effective ministry."),
+        ("h3", "Life After School Initiative"),
+        ("p", "Recognising the importance of guiding young people through significant transitions in life, Apostle Borngreat established the Life After School initiative."),
+        ("p", "The programme is strategically designed for students, National Youth Service Corps members and young people entering important stages of adulthood."),
+        ("p", "Its focus includes purpose discovery, spiritual development, personal growth and life direction."),
+        ("p", "Through this initiative, he seeks to help young people navigate life beyond formal education with a clear sense of purpose, responsibility and spiritual grounding."),
+        ("h3", "Foundation School"),
+        ("p", "His passion for biblical instruction also gave rise to Foundation School, a platform established to ground believers in Christian doctrine and biblical understanding."),
+        ("p", "The school is designed to equip believers with the knowledge and understanding necessary for consistent spiritual growth and maturity."),
+        ("p", "It reflects his conviction that believers must be properly grounded in the Word of God and established in their understanding of the Christian faith."),
+    ]),
+    ("Theological teachings and doctrinal emphasis", [
+        ("p", "Apostle Borngreat Boniface Clement's ministry places considerable emphasis on the revelation of Christ and the spiritual realities of the Christian faith."),
+        ("p", "His ministerial orientation reflects a strong interest in helping believers understand the Gospel beyond religious traditions and develop a deeper appreciation of their identity and life in Christ."),
+        ("p", "His theological emphasis includes:"),
+        ("ul", [
+            "The centrality of Jesus Christ and the Gospel.",
+            "The grace of God and the realities of salvation.",
+            "The person and ministry of the Holy Spirit.",
+            "Spiritual authority and the believer's identity in Christ.",
+            "Biblical understanding and sound Christian foundations.",
+            "Spiritual maturity and the development of believers.",
+            "The demonstration of the power of God.",
+            "The restoration and transformation of lives.",
+        ]),
+        ("p", "He has also been described in some ministry circles as a controversial grace teacher because of his bold approach to communicating the realities of Christ and challenging certain established religious traditions and interpretations."),
+        ("p", "Nevertheless, his stated ministerial conviction remains centred on revealing Jesus Christ and bringing people into a deeper understanding of the Gospel."),
+    ]),
+    ("Leadership, mentorship and ministerial development", [
+        ("p", "Beyond his responsibility as the Founder and President of Pneuma Domain Ministry International, Apostle Borngreat demonstrates a commitment to developing people and strengthening Christian leadership."),
+        ("p", "His mentorship activities extend to ministers, pastors, church workers, young believers and individuals seeking clarity concerning their spiritual and personal assignments."),
+        ("p", "Through Minister's Kitchen, he provides a platform for ministerial development and apostolic instruction."),
+        ("p", "Through Foundation School, he contributes to the establishment of sound biblical foundations among believers."),
+        ("p", "Through Life After School, he invests in the development of young people and helps prepare them for the responsibilities and opportunities of adulthood."),
+        ("p", "His leadership approach, as reflected in these initiatives, places emphasis on teaching, mentorship, spiritual growth and the development of people."),
+    ]),
+    ("Family and personal life", [
+        ("p", "Behind the ministry and public responsibilities of Apostle Borngreat Boniface Clement is his family, which forms an important part of his personal life."),
+        ("p", "He is married to Pastor Rhema Clement. Their marriage was solemnised on February 15, 2014."),
+        ("p", "Their union is characterised by shared faith, ministry partnership and a commitment to serving God."),
+        ("p", "Pastor Rhema Clement is herself a minister of the Gospel, an intercessor and a significant support in the ministry's development."),
+        ("p", "Beyond her role as his wife, she has contributed to the spiritual and ministerial environment of Pneuma Domain Ministry International."),
+        ("p", "Together, they are raising their children in a home founded on Christian values, faith, love and spiritual guidance."),
+        ("p", "Their family life reflects the importance of partnership, unity and shared commitment to God's purpose."),
+    ]),
+    ("Philanthropy and humanitarian contributions", [
+        ("p", "Apostle Borngreat Boniface Clement's commitment to human development extends beyond the pulpit."),
+        ("p", "He is also described as a philanthropist with a concern for the welfare, advancement and restoration of people."),
+        ("p", "His humanitarian activities include:"),
+        ("ul", [
+            "Educational assistance to individuals in need.",
+            "Business empowerment and support for entrepreneurs.",
+            "Assistance to individuals and families.",
+            "Support for people from different social and economic backgrounds.",
+            "Initiatives aimed at improving lives and creating opportunities.",
+        ]),
+        ("p", "His humanitarian disposition reflects an understanding that ministry should not be limited to spiritual instruction alone but should also demonstrate practical love, compassion and concern for human welfare."),
+        ("p", "His desire to see people healed, restored and advanced forms an important part of his approach to Christian service."),
+    ]),
+    ("Major conferences, programmes and recognitions", [
+        ("p", "Through Pneuma Domain Ministry International, Apostle Borngreat has been involved in several ministry gatherings and development initiatives."),
+        ("p", "His major ministry platforms include:"),
+        ("ol", [
+            "Healing and Prophetic Encounters.",
+            "HIRAN – Higher Realm Apostolic Network.",
+            "Healing and Restoration Service.",
+            "Word and Wonders Weekend.",
+            "Minister's Kitchen.",
+            "Life After School Initiative.",
+            "Foundation School.",
+            "International GYMTONGUING Conference.",
+        ]),
+        ("p", "In 2024, he received recognition at the Values for Daily Living International Annual Conference for his commitment to youth empowerment and community transformation."),
+        ("p", "The recognition forms part of his public record of contribution to Christian ministry and society."),
+        ("p", "His ministry activities have extended across different parts of Nigeria, with ministry expressions and gatherings in Enugu, Rivers, Ebonyi and Abia States, as well as growing activities in Imo State and Abuja."),
+    ]),
+    ("Contributions to Christianity and society", [
+        ("p", "Apostle Borngreat Boniface Clement's contributions can be understood through his commitment to spiritual development, ministerial mentorship, youth empowerment and humanitarian service."),
+        ("p", "Through Pneuma Domain Ministry International, he has created platforms for biblical instruction, spiritual encounters and Christian development."),
+        ("p", "His initiatives have also extended to people outside traditional church gatherings through programmes designed to address the needs of students, young graduates, ministers and families."),
+        ("p", "His contributions include:"),
+        ("ul", [
+            "Promoting biblical understanding and spiritual maturity.",
+            "Creating platforms for ministerial mentorship and leadership development.",
+            "Encouraging young people to discover purpose and direction.",
+            "Promoting healing, restoration and spiritual renewal.",
+            "Supporting educational and business advancement.",
+            "Providing humanitarian assistance to individuals and families.",
+            "Expanding Christian ministry activities across different Nigerian communities.",
+        ]),
+        ("p", "These initiatives reflect a ministry philosophy that places importance on both spiritual transformation and practical human development."),
+    ]),
+    ("Legacy and ministry vision", [
+        ("p", "Apostle Borngreat Boniface Clement represents a generation of Christian ministers committed to communicating the Gospel, developing believers and creating platforms for spiritual and practical transformation."),
+        ("p", "His journey from Ofante Ogugu in Kogi State to the leadership of Pneuma Domain Ministry International reflects a life shaped by faith, learning, spiritual conviction and a commitment to service."),
+        ("p", "His ministry vision centres on revealing Christ, restoring lives and raising believers into maturity, power and spiritual understanding."),
+        ("p", "Through his various ministry platforms, he continues to invest in believers, ministers, young people and communities."),
+        ("p", "His emphasis on the Word of God, the Holy Spirit, ministerial development, mentorship and humanitarian service forms the foundation of his public ministry identity."),
+        ("p", "His desire is not merely to gather people but to see lives transformed, believers established in the truth of the Gospel and individuals equipped to fulfil their God-given purposes."),
+        ("p", "As the Founder and President of Pneuma Domain Ministry International, Apostle Borngreat Boniface Clement continues to carry the responsibility of advancing the ministry's assignment and developing platforms that contribute to the spiritual growth and transformation of people."),
+        ("p", "His story is one of faith, learning, divine purpose, ministry development and an enduring commitment to revealing Jesus Christ and bringing life to people through the Gospel."),
+    ]),
+]
