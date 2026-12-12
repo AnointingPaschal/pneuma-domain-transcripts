@@ -22,3 +22,7 @@ Moderate. The captions follow the speech closely enough to decode sentence by se
 ## Gaps / uncertainties
 
 18 [unclear] markers remain where the captions are truly unintelligible (see corrections.md), notably a short fragment at about 03:25, the seer illustration names/places at about 50:44–51:12, the forefather travel places at about 52:18–52:23, and one name at about 52:42. No audio verification was done in this task; decodes are context- and Scripture-based, with uncertain ones flagged in corrections.md.
+
+## Cleanup 2026-12-12 (retroactive, user 2026-12-12 rules)
+
+Removed: audience/preacher standalone interjections (hallelujah, praise God, glory to God, amen response, "thank you, Jesus/Holy Spirit/Lord" praise asides, "Oh, Jesus!"); audience prompts (say amen, read-together/count-go, touch/tell your neighbour, somebody shout, clap hand, look up at me, stand up/give praise, declaration-repeat prompts); stage/media directions (verse navigation, remove-this-verse, studio talk); a sung refrain marker; prophecy/personal-declaration segments (confusion-out decree at the start, "it's your season", whirlwind-husband and eyes-opening declarations, marriage-this-month prompt); incomplete fragment lines. Teaching wording otherwise unchanged; [unclear] markers kept. Words (whole file, wc -w): 10124 → 9307.

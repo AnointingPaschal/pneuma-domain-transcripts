@@ -23,3 +23,9 @@
 - Scripture readings were restored to the actual KJV text quoted (mainly Judges 6:1–26); the speaker's own paraphrases and asides are kept as spoken.
 - Weak spots: fast asides, names of people/places, prophecy segments (about 01:14:45–01:16:00, 01:25:20–01:26:10), and a few illustration details (sugarcane story about 01:06:00, watermelon illustration about 35:10) are partly unrecoverable from captions alone and are flagged [unclear] rather than guessed. 149 [unclear] markers in total, mostly single words/names inside otherwise recovered sentences.
 - The message contains dated political/prophetic asides (election postponement, APC/Buhari, Islamization) and personal claims (kidnap attempts, a politician warned about governorship); these are transcribed as spoken, not endorsed or verified.
+
+## Cleanup 2026-12-12 (retroactive, user 2026-12-12 rules)
+
+- Removed: opening have-your-seat/God-bless-you and long-reading talk; audience interjections (standalone Amen, Glory to God/hallelujah, woven "yes sir", "Oh Jesus", "Hey, hey, hey"); audience prompts (count/read-together/read-louder, touch/slap/don't-tell your neighbour, attention and hand-raising prompts); stage/technician directions (verse-navigation, lining up 21 people for the tithe demonstration, shadow demonstration, stand-up prayer leading); the corporate-prayer interlude and declaration wording at the end; general declarations and prophecy/personal-declaration segments to individuals (the wife-issue callout, the 24-people angel declaration, the named-woman/Amity callout with the following counselling segment, and the Baghdad/New York personal prophecy); incomplete fragment lines.
+- Teaching wording otherwise unchanged; [unclear] markers and metadata header kept.
+- Words (wc -w, whole file): 15,090 → 13,379.

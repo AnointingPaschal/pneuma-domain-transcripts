@@ -26,3 +26,9 @@
 - The opening sentence is a fragment in the recording itself.
 - Several personal names and place names in the prophetic interludes could not be recovered with confidence and are flagged rather than guessed (see corrections.md).
 - The ischus section is only introduced at the end; he says he will continue from ischus next time, so this Part 1 covers dunamis, exousia and kratos in depth and ischus briefly.
+
+## Cleanup 2026-12-12 (retroactive, user 2026-12-12 rules)
+
+- Removed: the incomplete mid-sentence opening fragment; singing interludes (repeated "There is power" and "There is nothing my God cannot do" choruses); audience interjections (standalone Hallelujah/Glory to God, woven exclamations); audience prompts (everybody-say/say-amen/shout, tell/say-to your neighbour, read-together/count-go, stand-up/sit-down and prayer-leading prompts); stage/technician directions (board/marker/tablet requests, falling/dancing stage talk); announcements/personal talk interrupting the teaching; prophecy/personal-declaration and ministration segments to individuals (the purse demonstration, the twins' mother prophecy and deliverance segment, the supermarket/house prophecy, the called-out woman healing, the private-part/manhood altar-call segment, and the Abigail phone-testimony reading); incomplete fragment lines, with split paragraphs rejoined.
+- Teaching wording otherwise unchanged; [unclear] markers and metadata header kept. The quoted "There is power" line inside the teaching illustration about songs believers sing was kept.
+- Words (wc -w, whole file): 12,623 → 7,735.

@@ -28,3 +28,8 @@
 - See corrections.md for timestamped uncertain decodes, names not guessed, and references kept as spoken.
 - The segment around 51:07–54:23 (a story about a man Christians thought was powerful because he prayed much, witches needing a "licence" over a territory) is one of the weakest stretches; several clauses are [unclear].
 - The IBB passage around 01:02:30–01:03:15 is partly unrecoverable and is flagged rather than reconstructed.
+
+## Cleanup 2026-12-12 (retroactive, user 2026-12-12 rules)
+
+- Removed: standalone praise interjections ("Praise God", "Hallelujah", "Thank you, Lord Jesus/Holy Spirit", "Oh Jesus", standalone "Amen"/"Yes, Amen"); audience prompts (read-together/one-two-go and repeat-reading prompts — scripture text kept, tell/touch your neighbour declarations, say-Amen/Eirene/Shalom prompts, repeated "Am I talking to somebody?", say-it repeat declaration); stage/scripture-request directions (let-me-have/give-me scripture, look up, sit-down type prompts, pen/stage asides); prophecy/personal-declaration segments (prophesy over fathers' battles, the music/dancing prophecy to an individual — general buffer-solution teaching kept, unstoppable-destiny and peace-entered decrees, configuration/prophetic-angels declaration segment, addiction prophecy to a young man, root-of-affliction decree, amplify-your-feet prophecy, open-financial-door declaration); incomplete fragment lines. Teaching about prophecy kept.
+- Words (whole file, wc -w): 9653 → 8848.
