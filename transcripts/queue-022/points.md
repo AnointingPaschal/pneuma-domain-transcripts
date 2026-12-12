@@ -34,7 +34,6 @@ Speaker: Apostle Borngreat Clement · Uploaded 18 November 2020 · Preaching 00:
 
 - "Sonship is not what you think. Sonship eliminates hardship."
 - "Heaven simply means Christ, and the Bible says Christ in you."
-- "Reading it is not the issue. Studying it is not the issue. Entering is not the issue. Replicating it."
 - "Our kingdom is all about receiving."
 - "Jesus did not die for me… He died as me."
 - "There's nothing like prodigal in our kingdom."
