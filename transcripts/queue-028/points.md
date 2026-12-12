@@ -37,6 +37,4 @@ Speaker: Apostle Borngreat Clement · Uploaded 20 November 2020 · Preaching 01:
 - "The gospel is Christocentric; it is centred on Jesus."
 - "Habitation is superior to visitation."
 - "You don't pray power down; you preach it down through the instrumentality of the gospel."
-- "The same power in the event of Scripture is in the story."
 - "A sinner has no life to give God... It is God giving you life, not you giving life to Christ."
-- "Where I'm working, if it's salary, it's not enough for me. I'm there to preserve that place."
