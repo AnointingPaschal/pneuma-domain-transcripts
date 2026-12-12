@@ -41,4 +41,3 @@ Speaker: Apostle Borngreat Clement · Uploaded 15 November 2020 · Preaching 00:
 
 - "In love we move, in love we have our being"
 - "God hath not given us the spirit of fear; but of power, and of love, and of a sound mind"
-- "Love is the grandmother of all this happening"
