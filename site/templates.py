@@ -504,7 +504,23 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
         lead, body = split_lead(p)
         pts += f"<li><div>{'<strong>' + esc(lead) + '</strong>' if lead else ''}{esc(body)}</div></li>"
     refs = ""
-    if e["_scripture"]:
+    scr_section = ""
+    if e.get("_scriptures"):
+        apostle = "Borngreat" in e["speaker"]
+        who = "the Apostle" if apostle else "the preacher"
+        label = "What the Apostle taught from it" if apostle else "What was taught from it"
+        cards = ""
+        for s in e["_scriptures"]:
+            note = (f'<p class="scr-note"><strong>{label}:</strong> {esc(s["note"])}</p>'
+                    if s["note"] else "")
+            cards += (f'<article class="scr"><h3>{ico("book")}{esc(s["ref"])}</h3>'
+                      f'<blockquote>{esc(s["verse"])}</blockquote>{note}</article>')
+        scr_section = (f'<section class="block reveal" id="scriptures"><div class="block-head"><div>'
+                       f'<span class="tag">Section 02</span><h2>Scriptures Used</h2></div></div>'
+                       f'<p class="scr-intro">Every scripture {who} used in this teaching, with the complete '
+                       f'verse (King James Version) and what it is talking about, from {who}&rsquo;s own explanation.</p>'
+                       f'<div class="scr-list">{cards}</div></section>')
+    elif e["_scripture"]:
         refs = ('<h3 class="sub-h">Scripture referenced</h3><ul class="refs">'
                 + "".join(f'<li>{ico("book")}{esc(s)}</li>' for s in e["_scripture"]) + "</ul>")
     quotes = ""
@@ -519,7 +535,9 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
     yt = e["youtube_url"]
     toc = (f'<li><a href="#video" data-toc="video">{ico("video")}Watch</a></li>'
            f'<li><a href="#points" data-toc="points">{ico("list")}Notable Points</a></li>'
-           f'<li><a href="#msg-body" data-toc="msg-body">{ico("book")}Full Message</a></li>')
+           + (f'<li><a href="#scriptures" data-toc="scriptures">{ico("book")}Scriptures Used</a></li>'
+              if scr_section else "")
+           + f'<li><a href="#msg-body" data-toc="msg-body">{ico("book")}Full Message</a></li>')
     return f"""
 <div class="progress" id="progress" aria-hidden="true"></div>
 <section class="dh"><div class="hero-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i></div><div class="wrap">
@@ -538,8 +556,8 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
 
 <section class="block reveal" id="points"><div class="block-head"><div><span class="tag">Section 01</span><h2>Notable Points</h2></div></div>
 <ol class="points">{pts}</ol>{refs}{quotes}</section>
-
-<section class="block" id="msg-body"><div class="block-head"><div><span class="tag">Section 02</span><h2>Full Message</h2></div></div>
+{scr_section}
+<section class="block" id="msg-body"><div class="block-head"><div><span class="tag">Section {"03" if scr_section else "02"}</span><h2>Full Message</h2></div></div>
 <div class="reader-tools" id="rtools" role="toolbar" aria-label="Reading tools">
 <div class="find">{ico("search")}<input id="find" type="search" placeholder="Find in this message" autocomplete="off" aria-label="Find in this message"><span class="find-n tnum" id="find-n" aria-live="polite"></span><button type="button" id="find-prev" aria-label="Previous match">{ico("up")}</button><button type="button" id="find-next" aria-label="Next match">{ico("down")}</button></div>
 <div class="rt-right"><button type="button" data-size="down" aria-label="Smaller text" class="sm">A</button><button type="button" data-size="up" aria-label="Larger text" class="lg">A</button></div>
