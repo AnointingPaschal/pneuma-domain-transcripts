@@ -48,11 +48,9 @@ Speaker: Apostle Borngreat Clement · Uploaded 23 November 2020 · Preaching 00:
 ## Key quotes
 
 - "The grace of God is a platform. The grace of God is a pillar. The grace of God is not a topic; it is not a theme."
-- "I want to show you about seven platforms that support and strengthen grace."
 - "Our repentance is towards God, not toward Jesus; but what we have to do with Jesus is faith in him, rested in the finished work."
 - "Until you receive your ministry, it can't work."
 - "The gospel is not about bad news."
 - "Rules and regulation doesn't make anything out of anybody."
 - "I have the Word, I have the name, and I have his presence."
 - "We pray from heaven to earth; we don't pray from earth to heaven."
-- "I'm dangerous, I'm dangerous."
