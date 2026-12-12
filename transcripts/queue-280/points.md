@@ -1,0 +1,88 @@
+# Notable Points — Why You Are Unstoppable
+Speaker: Apostle Borngreat Clement · Uploaded 11 November 2024 · Preaching 27:41 – 02:00:53
+
+## Points
+- **Why you are unstoppable** — After worship, healing ministration and testimonies, he announces the message: people suspect one another under resistance instead of facing the real factor, because even the devil himself is innocent based on tonight's teaching; Satan enjoys being made responsible, claims ownership even where he is not involved, and works through fear, his major weapon, so removing fear handicaps him. He announces five reasons why you cannot be stopped; the recording carries the first three before it cuts off.
+- **Trained to deal with the devil** — His calling is not to counsel people's stories all their lives but to train them to deal with the devil; he is a military police in the realm of the spirit, and ten minutes of inspired teaching can dissolve lies heard for thirty years.
+- **The devil made powerless** — Hebrews 2:14, read in the King James, Amplified and Living Bible: Jesus partook of flesh and blood to destroy, make powerless, ineffective and impotent, him that had the power of death; "had" is past tense, the manger could not stop the Manager of the universe, and the believer is now God in human form.
+- **The "like" software** — Adam was created in God's image, knowing by instinct in the God realm; the serpent's "you shall be like God" (Genesis 3:5) and Satan's "I will be like the most High" (Isaiah 14:14) installed the software of competition, anxiety and depression, making people try to become who they already are and want their children to be like others. Eve was deceived because she was absent when Adam received the mandate (1 Timothy 2:14).
+- **Authority and the wife** — There is no marriage in heaven (Matthew 22:30), so a husband's authority is earthly; a wife is answerable to Christ and an unbelieving husband cannot compel what contradicts God's ordinances, whatever culture says.
+- **Death reigned, you reign now** — Romans 5:17 in three versions: death reigned, past tense, through Adam's offence, but those receiving abundance of grace and the gift of righteousness reign in life now through Jesus; righteousness is singular, a person, not rules — Isaiah 64:6 is the only "righteousnesses" in the Bible — and the message to preach is grace.
+- **Legal and vital redemption** — Adam's treason trapped the sin nature in man; atonement covered sin temporarily and outwardly, but Jesus obtained eternal redemption once and for all (Hebrews 9:12), washing inside and out in remission, so the sin nature is destroyed and sin is no more.
+- **Prior programming** — What remains is prior programming, cured by renewing the mind (Romans 12:2): driving repeatedly to a former house, returning to an old class, or smoking again under pressure does not make a saint a sinner again; he needs a new programming from the word, not a new birth all over again.
+- **All trespasses forgiven, law nailed** — Colossians 2:13-15: dead in sins, quickened with Christ, forgiven all trespasses, the handwriting of ordinances blotted out and nailed to the cross, principalities spoiled; the hundreds of Mosaic laws, with curses far beyond the blessings (Deuteronomy 28) and guilt for offending in one point (James 2:10), were nailed, not amended, so heaven is not by effort.
+- **Fear breaks the hedge** — A spiritual man is mad (Hosea 9:7) and that gives immunity, but Job was righteous and fearful and fear broke his hedge (Job 3:25); fear and selfishness are two causes of sin, and refusing to cooperate with the devil, not observing lying vanities (Jonah 2:8), keeps mercy in place.
+- **Sons, seated, accepted** — All power was given to Jesus and to the believer (Matthew 28:18); accepted in the Beloved (Ephesians 1:6), seated with Christ far above (Ephesians 2:6), partakers of the divine nature (2 Peter 1:4), given the right to become sons (John 1:12) and being brought to glory (Hebrews 2:10); the Son of God destroyed the works of the devil, sin included (1 John 3:8), faith comes by hearing (Romans 10:17), and what the law could not do God did (Romans 8:3), so the believer was crucified with Christ (Galatians 2:20), made righteous (2 Corinthians 5:21), and sin and infirmity were taken away (John 1:29; Matthew 8:17).
+- **The gospel is for living** — God supplies need according to His riches and does exceedingly abundantly (Philippians 4:19; Ephesians 3:20); mindset and poverty thinking, not lack, keep people parking their cars and thanking a man more than once at a filling station.
+- **Point two: people cannot stop you** — God began the good work (Philippians 1:6), not you; Tobiah mocked Nehemiah's wall (Nehemiah 4:3), petitions were written against him (Nehemiah 4:4), and he refused to come down (Nehemiah 6:3); all forsook Paul (2 Timothy 4:16) yet he finished his course (2 Timothy 4:7); John and Jesus were both named by men (Matthew 11:18-19), so criticism, envy and the cynical, critical spirit cannot stop you, and freely received things must be freely given (Matthew 10:8).
+- **Do not judge yourself** — Whether in pretence or truth the gospel must be preached (Philippians 1:18), and it is a very small thing to be judged by man's judgment (1 Corinthians 4:3); do not carry people's opinions into self-condemnation, and do not join the devil to fight a man of God.
+- **Point three: God will not stop you** — God wishes above all things that you prosper (3 John 1:2) and His thoughts are for good with an expected end (Jeremiah 29:11); whom He predestinated He called, justified and glorified, and if God be for us who can be against us (Romans 8:30-31); your warfare is accomplished and your iniquity pardoned (Isaiah 40:1-2), Isaiah 1-39 and 40-66 matching the thirty-nine and twenty-seven books, so condemnation is from your own mind and Satan exploits it.
+- **Do not trouble your house** — He that troubleth his own house shall inherit the wind (Proverbs 11:29), which scatters destinies and children; do not cover parents' wrong steps or family weaknesses, as with his mother's drinking, but expose blood patterns and tell your spouse what to monitor in the children.
+- **Follow peace** — He said follow peace with all men (Hebrews 12:14), not make peace, because close peacemaking with some people can get you poisoned or killed; you can follow peace from a distance and gather your strength. The recording cuts off mid-teaching here, before the remaining announced reasons.
+
+## Scripture references
+- Hebrews 2:14 — Jesus partook of flesh and blood to destroy him that had the power of death (named, read in three versions)
+- Genesis 1:26-27 — man made in God's image and likeness (quoted in substance)
+- Genesis 3:5 — ye shall be as gods (quoted in substance)
+- Isaiah 14:13-14 — I will be like the most High (quoted in substance)
+- 1 Timothy 2:14 — the woman being deceived was in the transgression (book named, quoted in substance)
+- Matthew 22:30 — in the resurrection they neither marry (quoted in substance)
+- Romans 5:17 — death reigned by one; they which receive abundance of grace shall reign in life (named, read in three versions)
+- Isaiah 64:6 — all our righteousnesses are as filthy rags (quoted in substance)
+- Matthew 8:29 — art thou come hither to torment us before the time (quoted in substance)
+- Hebrews 9:12 — having obtained eternal redemption (quoted in substance)
+- Colossians 2:13-15 — forgiven all trespasses; handwriting nailed to the cross; principalities spoiled (named, read)
+- Romans 12:2 — transformed by the renewing of your mind (named, quoted in substance)
+- Hosea 9:7 — the spiritual man is mad (quoted in substance)
+- Job 3:25 — the thing which I greatly feared is come upon me (quoted in substance)
+- Deuteronomy 28:1-6 — blessings for obedience (chapter named, quoted in substance)
+- Deuteronomy 28:14-17 — curses for disobedience (quoted in substance)
+- James 2:10 — offend in one point, guilty of all (named, read)
+- Matthew 28:18 — all power is given unto me (quoted in substance)
+- Jonah 2:8 — they that observe lying vanities forsake their own mercy (quoted in substance)
+- Ephesians 1:6 — accepted in the Beloved (cited by him as 1:7; words are verse 6)
+- Ephesians 2:6 — seated together in heavenly places (quoted in substance)
+- 1 Timothy 6:12 — fight the good fight of faith (quoted in substance)
+- 2 Peter 1:4 — partakers of the divine nature (quoted in substance)
+- John 1:12 — power to become the sons of God (quoted in substance)
+- Hebrews 2:10 — bringing many sons unto glory (named, corrected by him from 2:14)
+- 1 John 3:8 — the Son of God was manifested to destroy the works of the devil (named, Amplified)
+- Romans 10:17 — faith cometh by hearing (quoted in substance)
+- Romans 8:3 — what the law could not do (named, read)
+- Galatians 2:20 — crucified with Christ (quoted in substance)
+- 2 Corinthians 5:21 — made sin for us; made the righteousness of God (named, quoted in substance)
+- John 1:29 — behold the Lamb of God (named, quoted)
+- Matthew 8:17 — himself took our infirmities (quoted in substance)
+- Philippians 4:19 — God shall supply all your need (quoted in substance)
+- Ephesians 3:20 — exceeding abundantly (quoted in substance)
+- Philippians 1:6 — he which hath begun a good work (quoted in substance)
+- Nehemiah 4:3 — if a fox go up, he shall break down their stone wall (named, read)
+- Nehemiah 4:4 — hear, O our God; for we are despised (read)
+- Nehemiah 6:3 — I cannot come down (chapter named, quoted in substance)
+- 2 Timothy 4:16 — no man stood with me; all men forsook me (named, read)
+- 2 Timothy 4:7 — I have fought a good fight, I have finished my course (verse called for, quoted in substance)
+- Matthew 11:18-19 — John came neither eating; the Son of man came eating (quoted in substance)
+- Matthew 10:8 — freely ye have received, freely give (quoted)
+- Philippians 1:18 — whether in pretence or in truth, Christ is preached (quoted in substance)
+- 1 Corinthians 4:3 — with me it is a very small thing that I should be judged of you (read)
+- 3 John 1:2 — I wish above all things that thou mayest prosper (quoted in substance)
+- Jeremiah 29:11 — thoughts of peace and an expected end (quoted in substance)
+- Romans 8:30-31 — whom he justified, them he also glorified; if God be for us (named, read)
+- Isaiah 40:1-2 — comfort ye my people; her warfare is accomplished (read)
+- Proverbs 11:29 — he that troubleth his own house shall inherit the wind (named, read)
+- Hebrews 12:14 — follow peace with all men (quoted in substance)
+
+## Key quotes
+- "Even the devil himself is innocent, based on my teaching tonight."
+- "Satan's major weapon is fear; if you can remove fear, you have handicapped him."
+- "My own calling is to train you to deal with the devil."
+- "Death reigned in the past; you reign in life now."
+- "Righteousness is a person, not rules and regulations."
+- "What people still do is prior programming, and the cure is the renewing of the mind."
+- "The law was nailed to the cross, not amended."
+- "If God has accepted you, rejection is a lying vanity."
+- "Deal with the devil from your position, not from your condition."
+- "People cannot stop you, because God began the work, not you."
+- "God Himself will not stop you; His thoughts for you are for good."
+- "Do not trouble your own house, or you will inherit the wind."
+- "He said follow peace, not make peace."

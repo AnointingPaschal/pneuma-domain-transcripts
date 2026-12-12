@@ -1,0 +1,111 @@
+# Notable Points — Two Realms of Release
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 10 November 2024 · Preaching 28:43 – 01:57:10
+
+## Points
+- **Understand the season** — Believers must understand the season they are in, beginning with the ministration the new creation is in: the ministration of the letter, the old covenant, versus the New Testament, the only Testament, the old being nothing but a covenant; without this understanding the struggles continue, for we are in the ministration of the Spirit.
+- **Legalism is dangerous** — The ministration of death engraven in stones was glorious but was to be done away, and the ministration of the Spirit is rather glorious; trying to accomplish what the death and resurrection of Jesus already accomplished is terrible.
+- **The Galatian warning** — The Galatians began in the Spirit, then Judaizers introduced circumcision as part of salvation and they were removed unto another gospel, which is really not another; remain in the lane of the grace of God or be frustrated by do's and don'ts.
+- **Carried by the Spirit** — Jesus came out of Jordan with the Holy Ghost descending and the Father speaking, and became a man carried in the energy of the Spirit who could of His own self do nothing; God does not act in our lives based on our performance.
+- **Receivers, not performers** — Legalism feels sufficient in itself and trusts external things, but Jesus said, "It is finished," and every believer is among them that receive; without that mindset a believer never receives what God has already released.
+- **A month of release** — In November, the latter part of the year, God crowns the year with His goodness, and God spoke through our father that this month is a month of release, when every hanging and overdue blessing is delivered and no good thing is withheld.
+- **Light controls destiny** — What controls the destiny of a believer is the light of the revelation of God's word; the elder son lacked in the midst of plenty because he did not know what was available, and lacking in plenty is abnormal.
+- **Ignorance gives Satan advantage** — Light is forever the master over darkness, and the only way Satan can take advantage of a believer is by ignorance, so ignorance must be fought and light eaten and installed daily in health, finances and every area of life.
+- **Eating light daily** — We are the light of the world and must arise and shine as gross darkness covers the earth; man lives by every word from God's mouth, and Jesus answered temptation with "It is written" until Satan left Him.
+- **Downloaded words run your life** — Whatever revelation word is downloaded through meditation into the subconscious runs the life automatically, which is why negative speech must be replaced with speaking well: "I am rich; money is my friend."
+- **First realm: release from all bondage** — Colossians 1:13, "who hath delivered us": God has delivered everyone from the one power of darkness and translated us into the kingdom of His dear Son, but a person must come to that awareness through the gospel to tap into it, for God hates bondage and has called us into liberty.
+- **Delivered from Satan's authority** — Being delivered out of the hand of our enemies, we serve God without fear; the woman bound eighteen years was loosed under the old covenant, and how much more born-again sons and daughters under a better covenant, so what remains is enforcing it.
+- **Satan has no jurisdiction** — The prince of this world cometh and hath nothing in Jesus, and it is the same with the believer; unbelievers are perpetual slaves, but the new creation has dominion, and we fall victim only when we give the devil consent.
+- **God is rich unto all** — God has no favourites and is no respecter of persons, and in Him is light and no darkness at all, so anything you see God doing you can access; knowledge of this makes a believer bold to command demons and maintain healing.
+- **Released from the bondage of sin** — Sin shall not have dominion because the sin nature has been uninstalled; remaining fruit is prior programming, dealt with by daily mind renewal, and everything is by allowance, for Satan cannot force a believer to eat what he refuses and the Holy Ghost has empowered our will.
+- **Released from sickness** — Himself took our infirmities, past tense, so sickness must not remain in the body that is the temple of the Holy Ghost and His purchased property; a bishop enforced that against tuberculosis and came back healed, and sickness is to be dealt with like a green mamba in the house.
+- **Paying the price of the word** — A man would sit up all night quoting "He took my infirmity" and "by His stripes I am healed" until awareness welled up; release is not delivered on a platter of gold, and God expects believers to function as He created them.
+- **Released from poverty** — Though He was rich, yet for our sakes He became poor, that we through His poverty might be rich; never accommodate poverty in the mindset, for poverty is a disease and a killer, and the only way out is sacrificial giving, sowing in tears and reaping in joy.
+- **A giving set man** — In a season of release God may prompt a believer to release something dear to another person, setting him up for a higher release, and the congregation is blessed that its set man is a giver, because what the set man practises rubs off on the whole house.
+- **Released from demonic decrees** — God has released us from demonic sanctions, decrees and limitations made at altars; who is he that saith and it cometh to pass when the Lord commandeth it not, for a higher authority is speaking, the blood of Jesus, and believers must be connected to a speaking altar and sentence wickedness rather than pet it.
+- **Second realm: overdue blessings released** — Ephesians 1:3, we are already blessed with all spiritual blessings in heavenly places, but they are in spiritual form and needed in physical form, so there must be a downloading process; driving cars only in dreams is of no benefit, and seated before him are millionaires and billionaires in pounds and dollars.
+- **Be intentional** — Esther 2:18 pictures a king who made a release to the provinces and gave gifts according to the state of the king; things have been released this month, but activation requires intentionality, like the woman with the issue of blood whose touch was a touch of faith with expectation.
+- **Do not come as the people cometh** — Ezekiel 33:31 warns against hearing the words while the heart is elsewhere; take away familiarity, come with a specific issue to be sorted out, commit God through desire and expectation, and remember that everybody collects from God according to his eating capacity.
+- **Avenue one: a sent word** — Psalm 107:20, He sent His word and healed them; word ministry is a buffet and a big cake where each person cuts his portion, and Isaiah 55:10-11 guarantees the sent word shall not return void but accomplish what God pleases, coming as hammer or fire where needed.
+- **Install the word** — The fastest way to put God's word into the spirit man is listening to a message one hour a day for seven days until it is installed in the subconscious and begins to control you; a poverty mindset is uninstalled only by bringing in the mindset of kingdom wealth.
+- **Avenue two: corporate and individual prayers** — Elijah by prayer locked up heaven and by prayer brought down rain, though the Holy Ghost only came upon Old Testament men; how much more believers in whom He lives, who must ask, seek and knock, pray always and not faint, and do their own prayer.
+- **Corporate prayer releases** — The church played while James was taken, but united prayer for Peter moved God to release angels to effect his release; do not avoid corporate prayers, for combined fire builds a solid altar, and prayer is like breathing in the kingdom.
+- **Avenues still to come** — Stopping because of time, he listed the remaining avenues of release: supernatural angelic interventions, being dissatisfied with failure, maintenance of the atmosphere of joy, and refusing to remain in your comfort zone.
+
+## Scripture references
+- 2 Corinthians 3:7-8 — ministration of death to be done away; ministration of the Spirit rather glorious (named and quoted)
+- Galatians 3:1 — O foolish Galatians, who hath bewitched you (quoted)
+- Galatians 3:3 — having begun in the Spirit (quoted in substance)
+- Galatians 1:6 — so soon removed unto another gospel (named and quoted)
+- Matthew 3:16-17 — Jesus baptised, Spirit descending, Father speaking (in substance)
+- John 5:30 — I can of mine own self do nothing (in substance)
+- Galatians 3:5 — ministered the Spirit, not by the law (in substance)
+- John 19:30 — It is finished (in substance)
+- Romans 5:17 — them that receive abundance of grace (in substance)
+- Psalm 65:11 — God crowns the year with His goodness (in substance)
+- Luke 15:29 — elder son never given a kid (in substance)
+- Deuteronomy 15:1 — at the end of every seven years a release (in substance)
+- Psalm 84:11 — no good thing will He withhold (in substance)
+- 2 Corinthians 2:11 — lest Satan should get an advantage of us (in substance)
+- Matthew 5:14 — ye are the light of the world (in substance)
+- Isaiah 60:1-2 — arise, shine, for thy light is come; gross darkness (quoted)
+- Matthew 4:4 — man shall not live by bread alone (quoted)
+- Matthew 4:10-11 — It is written; Satan left Him (in substance)
+- Colossians 1:13 — who hath delivered us from the power of darkness (named and quoted)
+- Luke 1:74-75 — delivered out of the hand of our enemies, serve without fear (in substance)
+- Luke 13:16 — daughter of Abraham bound eighteen years, loosed (in substance)
+- Hebrews 8:6 — a better covenant (in substance)
+- John 14:30 — the prince of this world hath nothing in me (in substance)
+- Romans 6:16 — to whom ye yield yourselves servants to obey (in substance)
+- Romans 10:12 — rich unto all that call upon Him (in substance)
+- Acts 10:34 — God is no respecter of persons (in substance)
+- 1 John 1:5 — in Him is light, and no darkness at all (quoted)
+- Romans 6:14 — sin shall not have dominion over you (named and quoted)
+- Romans 14:22 — blessed is he that condemneth not himself in that which he alloweth (in substance)
+- Matthew 8:17 — Himself took our infirmities (named and quoted)
+- 1 Corinthians 6:19-20 — body the temple of the Holy Ghost, bought with a price (in substance)
+- Galatians 1:15-16 — to reveal His Son in me (in substance)
+- 1 Peter 2:24 — by whose stripes ye were healed, with Isaiah 53:5 echoed (in substance)
+- 2 Corinthians 8:9 — though He was rich, yet for your sakes He became poor (named and quoted)
+- Esther 4:16 — if I perish, I perish (in substance)
+- Psalm 126:5-6 — they that sow in tears shall reap in joy (in substance)
+- Lamentations 3:37 — who is he that saith, and it cometh to pass (named and quoted)
+- Ephesians 1:3 — blessed with all spiritual blessings in heavenly places (named and quoted)
+- Esther 2:18 — the king made a release to the provinces (named and quoted)
+- Luke 8:43-48 — woman with the issue of blood touched His garment (in substance)
+- Ezekiel 33:31 — they come unto thee as the people cometh (named and quoted)
+- Matthew 6:32 — your heavenly Father knoweth that ye have need (named and quoted)
+- Proverbs 10:24 — the desire of the righteous shall be granted, spoken with Proverbs 23:18 (in substance)
+- Jeremiah 1:11-12 — what seest thou; I will hasten my word to perform it (in substance)
+- Exodus 16:16-18 — manna gathered according to eating (in substance)
+- Psalm 107:20 — He sent His word, and healed them (named and quoted)
+- Isaiah 55:10-11 — my word shall not return unto me void (named and quoted)
+- Jeremiah 23:29 — my word like fire and like a hammer (in substance)
+- 1 Kings 17:1 — Elijah locked up the heavens by prayer (in substance)
+- Matthew 7:7 — ask, seek, knock (in substance)
+- Luke 18:1 — men ought always to pray, and not to faint (in substance)
+- 1 Kings 18:41-45 — sound of abundance of rain; Elijah prayed (in substance)
+- Acts 12:5 — prayer was made by the church for Peter (in substance)
+- Acts 5:15 — Peter's shadow healing the sick (in substance)
+- Acts 5:19-21 — apostles released and found teaching in the temple (in substance)
+
+## Key quotes
+- "Legalism is very, very dangerous; trying to accomplish things that have been accomplished already by the death and resurrection of Jesus is terrible."
+- "God is not doing anything in our lives based on our performance."
+- "What controls the destiny of a believer in Christ is light."
+- "Darkness can only operate in the life of a believer when the believer loves it and when the believer is ignorant."
+- "Whatever you download through meditation into your subconscious runs your life; it is automated."
+- "God hates bondage; God is a God of liberty, and God has called us into liberty."
+- "Satan has no authority over me; I have dominion over Satan and his cohorts."
+- "The only time we fall victim to the devil is when we give him consent."
+- "God has uninstalled the sin nature in the life of every believer."
+- "Satan cannot make us eat what we do not want to eat; it is not possible."
+- "Until you get tired of a situation, you cannot come out of it."
+- "Do not ever, as a believer, accommodate poverty in your mindset."
+- "Sacrificial giving is a rod that smashes the head of poverty."
+- "You must be connected to a speaking altar, otherwise the person will become prey for the devil."
+- "If you come to church expecting nothing, you return with nothing."
+- "Everybody collects from God according to your eating capacity."
+- "The greatest thing God can do for a believer is to enlarge your mental capacity."
+- "Nothing changes until you initiate the change."
+- "No man can do your own prayer; you have to do your own prayer."
+- "Prayer is not optional; it is like breathing in the kingdom."

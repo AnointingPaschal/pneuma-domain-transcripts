@@ -1,0 +1,104 @@
+# Notable Points — The Prayer Realm: The Effect of Doubt and Praying in the Spirit
+Speaker: Apostle Borngreat Clement · Uploaded 10 November 2024 · Preaching 01:31:43 – 03:53:42
+
+## Points
+- **Receive intentionally** — He opens by asking for attention so the people can receive the things of the Spirit and grow by it, warning that the devil's attack is turning church into an entertainment centre where people look around instead of worshipping.
+- **Prayer reveals you** — The altar of prayer reveals selfishness and pride; God Himself could not satisfy man, so stop clamouring for one hundred per cent human approval and to be in everybody's good list.
+- **IGC in November** — The forty-days prayer is held in November, not January, to prepare for the new year; they are not praying like the Pharisees to be seen fasting.
+- **Different prayers, different rules** — As Olympic events differ, kinds of prayer differ: the prayer of faith, agreement prayer, prophetic prayer, importunity and prevailing prayer each have their own rules, and mixing them wastes prayer.
+- **Do not brag** — Pride in giving, claiming to have designed the Foundation School manual or to prepare his sermons, and claiming to sponsor the church are rebuked; no man can sponsor God, and young pastors must not compete with members.
+- **He is the very one for me** — Through the song he teaches that Jesus is the reason for living, not a PhD, children or a husband; never say "I have nobody", for if God be for us, who can be against us, and He is a very present help.
+- **The effect of doubt** — James 1: ask in faith, nothing wavering; the waverer is like a wave of the sea and should not think he shall receive anything, and a double-minded man is unstable in all his ways.
+- **Prayer of faith** — Mark 11:23-24: desire, pray, believe you have received, and thank God many times after telling Him once; thanksgiving after prayer waters the miracle and sustains its growth.
+- **Importunity and prevailing prayer** — Luke 11's knocking friend is for intercession and territory; prevailing prayer prays until breakthrough, then stands its ground, for when the word grows mightily it prevails.
+- **Culture forms strongholds** — Culture, tradition and education form thought patterns opposing God's word; 2 Corinthians 10 strongholds are a pile-up of mindset and images of failure, not demons in the air, and every thought must be answered with Scripture.
+- **Answer thoughts with Scripture** — By His stripes you were healed, I shall live and not die, no enchantment, no weapon formed, as He is so am I: talk Scripture back to your mind until the contrary thought disappears.
+- **Praying in the Spirit is beyond tongues** — John 6:63 and Ephesians 6:18: quoting Scripture, thinking scriptural thoughts and meditating while speaking in tongues are all praying in the Spirit, because God is a Spirit and we are born of the Spirit.
+- **Offer through the Spirit** — Hebrews 9:14: Christ offered Himself through the eternal Spirit, so God only accepts what is offered through the Spirit; serve with your spirit, as Paul did, without complaint.
+- **Pray and sing with spirit and understanding** — 1 Corinthians 14:15: the gift of tongues is imparted and switched on, and chanting the word, as with Psalm 23, is also singing in the spirit.
+- **David prayed into the future** — Psalm 22 shows David, praying in a known language under inspiration, speaking Jesus' cross words, pierced hands and feet and parted garments thousands of years ahead.
+- **Tongues edify and stir the gift** — 1 Corinthians 14:4 and Jude 20: speaking in tongues charges and builds up the believer, stirring the gift like tea; not praying unbuilds yourself.
+- **Signs identify believers** — Mark 16:17: casting out devils and speaking with new tongues identify believers; they do not trail behind waiting to overtake you.
+- **Tongues magnify God and give rest** — Acts 10:46 and Isaiah 28:11-12: tongues magnify God, help you pray aright instead of asking amiss, and give rest and refreshing to soul and body, rejuvenating the believer.
+- **Grow the language** — Tongues are a whole language that grows with fellowship, the word and interaction with spirits; Paul restricted them before unbelievers yet thanked God he spoke with tongues more than them all.
+- **Sensitivity and impartation** — Praying in the spirit increases spiritual sensitivity, as many as are led by the Spirit are sons of God; some impartations come only face to face, so do not stay home streaming.
+- **Two platforms** — He closes with two platforms of praying in the spirit, in a known language under inspiration and in an unknown language, and Paul's word that interpretation of tongues may also be desired; John 16:13 is deferred to be continued.
+
+## Scripture references
+- 2 Corinthians 6:10 — as poor, yet making many rich (quoted in substance)
+- Romans 8:31 — if God be for us, who can be against us (named in substance)
+- Psalm 46:1 — a very present help in trouble (quoted in substance)
+- Isaiah 43:3 — Egypt and Ethiopia given as ransom (quoted in substance)
+- James 1:6-7 — ask in faith, nothing wavering (named, read)
+- James 1:8 — a double-minded man is unstable (read)
+- Psalm 57:7 — my heart is fixed (quoted in substance)
+- Romans 8:38 — I am persuaded (quoted in substance)
+- Mark 11:23-24 — believe ye receive them, and ye shall have them (named)
+- Luke 11:5-8 — the friend knocking at night (quoted in substance)
+- Acts 20:7-11 — Eutychus restored, teaching till daybreak (quoted in substance)
+- Galatians 3:1 — foolish Galatians (quoted in substance)
+- John 18:10 — Peter cut off the ear (quoted in substance)
+- Luke 22:51 — Jesus healed the ear (quoted in substance)
+- Acts 19:20 — so mightily grew the word of God (quoted in substance)
+- James 4:7 — resist the devil (quoted in substance)
+- Proverbs 4:18 — the path shineth brighter and brighter (quoted in substance)
+- Matthew 6:7 — not heard for much speaking (quoted in substance)
+- Psalm 119:89 — thy word is settled in heaven (quoted in substance)
+- 2 Timothy 2:15 — study to show thyself approved (quoted in substance)
+- 2 Corinthians 10:3-5 — pulling down strongholds, casting down imaginations (read)
+- Philippians 4:8 — think on these things (named)
+- Isaiah 53:5 — by His stripes we are healed (quoted in substance)
+- Psalm 118:17 — I shall live and not die (quoted in substance)
+- Numbers 23:23 — no enchantment against Jacob (quoted in substance)
+- Isaiah 54:17 — no weapon formed against thee (quoted in substance)
+- 1 John 4:17 — as He is, so are we (quoted in substance)
+- 1 John 4:18 — fear hath torment (quoted in substance)
+- John 6:63 — the words are spirit and life (named)
+- Ephesians 6:18 — praying always in the Spirit (named)
+- John 4:24 — God is a Spirit (quoted; cited as from verse 20)
+- John 3:6 — that which is born of the Spirit is spirit (named as John 3:5)
+- James 5:16 — effectual fervent prayer (quoted in substance)
+- Galatians 5:16-25 — walk in the Spirit (quoted in substance)
+- Genesis 1:26-27 — image and likeness of God (quoted in substance)
+- Hebrews 9:14 — offered through the eternal Spirit (quoted)
+- Romans 1:9 — serve with my spirit (quoted)
+- 1 Corinthians 14:15 — pray and sing with spirit and understanding (quoted)
+- Romans 10:17 — faith cometh by hearing (quoted in substance)
+- Psalm 23:1 — the Lord is my shepherd (quoted)
+- Psalm 22:1 — My God, why hast thou forsaken me (read)
+- Psalm 22:12-19 — pierced hands and feet, garments parted (read)
+- John 19:34 — water from His side (named)
+- John 19:23-24 — lots cast for garments (quoted in substance)
+- 2 Corinthians 5:18 — ministry of reconciliation (quoted in substance)
+- 1 Corinthians 14:4 — speaketh in a tongue edifieth himself (quoted)
+- Mark 16:17 — signs shall follow them that believe (read)
+- Jude 1:20 — building up yourselves, praying in the Holy Ghost (named)
+- 1 Corinthians 14:3 — edification, exhortation, comfort (quoted in substance)
+- 1 Corinthians 15:40 — celestial and terrestrial bodies (quoted in substance)
+- Acts 10:46 — speak with tongues and magnify God (quoted)
+- 1 Corinthians 13:1 — tongues of men and of angels (quoted in substance)
+- James 4:3 — ye ask amiss (quoted)
+- Romans 8:26 — the Spirit maketh intercession (quoted in substance)
+- Isaiah 28:11-12 — rest and refreshing (quoted)
+- Acts 2:3-4 — tongues of fire (quoted in substance)
+- Genesis 11:8-9 — Babel scattered (quoted in substance)
+- Genesis 1:28 — multiply and fill the earth (quoted in substance)
+- 1 Corinthians 14:23 — tongues before an unbeliever (quoted in substance)
+- 1 Corinthians 14:18 — I speak with tongues more than ye all (named, quoted)
+- 1 Timothy 4:7 — exercise thyself unto godliness (quoted in substance)
+- 1 Corinthians 15:10 — I am what I am by grace (quoted in part)
+- 1 Corinthians 15:9 — least of the apostles (quoted in substance)
+- Romans 1:11 — impart unto you face to face (quoted in substance)
+- Romans 8:14 — led by the Spirit, sons of God (quoted)
+- John 16:13 — named only, deferred to be continued (named)
+- 1 Corinthians 14:13 — desire interpretation of tongues (quoted in substance)
+
+## Key quotes
+- "The major attack on the body of Christ is when the devil succeeds in turning church into an entertainment centre."
+- "No man can sponsor you; if any man is bragging that he sponsored the church, it means you are saying you are sponsoring God."
+- "The word worked before you were born; it has no tendency to change, because the word is God Himself."
+- "Strongholds are not demons in the air; they are established thought patterns piled up in the mind."
+- "Praying in the Spirit is not just tongues alone; when you pray under inspiration, speaking the word, that is still praying in the spirit."
+- "God only accepts what we offer through the Spirit."
+- "You do not do prayer; you pray prayer in order to do the supernatural."
+- "There are two platforms of praying in the spirit: praying in a known language and praying in an unknown language."

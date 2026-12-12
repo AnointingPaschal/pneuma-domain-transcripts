@@ -1,0 +1,117 @@
+# Notable Points — Staying in Victory 4
+Speaker: Apostle Borngreat Clement · Uploaded 7 November 2024 · Preaching 28:30 – 02:31:35
+
+## Points
+- **Come with expectation** — Your life gets beautiful when you know why you are in a meeting; no average witch goes to the coven without an agenda, yet believers come to church for guesswork. God is a God of certainty, and they that seek Him must diligently seek Him.
+- **Orderliness and wisdom** — Be conscious of simple instruction and orderliness in a system; anointing is not foolishness. As a pastor he queues in the bank like everyone else, and one-time instruction is a key to victory.
+- **Point one: sin removed** — Sin, the major middle wall of partition, has been removed. Teaching meetings are the most fought meetings because every prophecy takes knowledge to sustain it, and the pivot is the Word.
+- **Eternal redemption** — He obtained for us eternal redemption, and eternal means eternal. Not even sin can separate you from God now; Jesus took sin on the cross and reconciliation has come.
+- **Point two: no longer living in fear of God** — The fear of God in Proverbs means holy reverence, recognising God as the source of wisdom. It is not hiding in a wardrobe from His voice, nor fear of hell, of not making heaven, or of Satan.
+- **Cut off fear slogans** — "I am afraid, I am scared" are satanically inclined backup words; the more you say them, the more you activate them. Learn to talk light from one realm only, for God does not have two mouths.
+- **Victory is a jurisdiction** — If any man be in Christ, that is the environment of victory, already packaged, not nineteen steps to climb. The middle wall is removed and Christ Himself, the Prince of Peace, is our peace living in us.
+- **Peace already made** — Colossians 1:20: having made peace through the blood of His cross, by Him to reconcile all things. Peace is past tense, not conditional on performance, prayer, seed or sacrifice, and reconciliation covers money, life, health and family.
+- **Blood speaks** — Abel's blood spoke, and the blood of Jesus speaks better things. God did not create Satan; Lucifer corrupted his anointing, and whatever God did not create is not meant to torment you.
+- **Submission and authority** — The sons of Sceva used unauthorised authority until demons checked their submission. Legal entry explains stubborn afflictions; consistency and alignment are kingdom fitness.
+- **Jesus yielded Himself** — Through the eternal Spirit He laid down His life deliberately; no man took it. The arrest party fell at "I am He", and like a sheep before shearers He was silent for us.
+- **Blessing makes rich** — The blessing of the Lord makes rich; in Abraham all families of the earth are blessed, blessed be the God and Father, blessed is the man. Blessing precedes error and mistakes cannot cancel it, for God does not impute sin to the blessed man.
+- **Hear the right voice** — My sheep hear My voice and will not hear a stranger. The negative inner voice is usually the unrenewed mind; head and not the tail is the voice of light.
+- **Script written before** — The Lamb was slain from the foundation of the world and God knew you before the womb. Your life is hid with Christ in God, and faith, not sight, must edit dreams and visions.
+- **No case** — Jesus is our Advocate, and the Judge who would punish us died for us and pleads His own blood. By His stripes you were healed already; the gospel brings you to the consciousness of what is done, as the bitten looked at the bronze serpent and lived.
+- **Revelation pictures** — The woman, dragon and man child picture Mary, Jesus and the flight into Egypt; the river and tree of life in Revelation 22 describe the believer now, fruitful year-round, a tree of righteousness.
+- **Presented holy** — Once alienated and enemies in your mind, now reconciled and presented holy, unblameable and unreproveable. You have put on Christ, as Jacob's blessing stood though his hands felt like Esau's.
+- **Justified by faith** — Romans 5:1: justified, acquitted, declared righteous, we have peace with God. There is no condemnation, righteousness comes by declaration, and preaching law multiplies sin while preaching grace gives lasting peace.
+- **Mind stayed on Him** — Kept in perfect peace whose mind is stayed on God; they looked unto Him and were lightened. A mind flooded with light keeps fear out, unlike a mind fixed on news and salary.
+- **Perfect love casts out fear** — Fear of not making heaven is ignorance; those the Father gave Jesus He loses none. Jude 24: God is able to keep you from falling and present you faultless with exceeding joy, by dunamis power, not by your carefulness.
+- **Sin-consciousness is the problem** — The devil accuses the brethren daily, but the church's problem is sin-consciousness. Minister Jesus to people instead of condemning them; John showed a being God, Word, life, light and grace.
+- **Point three: no longer misguided** — No longer misguided through confusion and wrong decisions. Psalm 32, Psalm 48:14, Psalm 73 and Proverbs 3:5-6: God instructs, guides with His eye and counsel, orders steps, and directs paths when acknowledged first.
+- **Point four introduced** — No longer dominated by sickness and disease, under the Genesis dominion mandate; Satan uses pain to dominate joy. Enemy prayer points are babyhood; growth is a must, and dominion is for now, not only after the rapture.
+
+## Scripture references
+- Hebrews 11:6 — used in the teaching (see scriptures list for wording and explanation)
+- Ephesians 2:14 — used in the teaching (see scriptures list for wording and explanation)
+- Psalm 91:11 — used in the teaching (see scriptures list for wording and explanation)
+- Hebrews 9:12 — used in the teaching (see scriptures list for wording and explanation)
+- Proverbs 9:10 — used in the teaching (see scriptures list for wording and explanation)
+- Psalm 139:7-10 — used in the teaching (see scriptures list for wording and explanation)
+- Romans 10:8-9 — used in the teaching (see scriptures list for wording and explanation)
+- 2 Corinthians 5:17 — used in the teaching (see scriptures list for wording and explanation)
+- Isaiah 9:6 — used in the teaching (see scriptures list for wording and explanation)
+- Mark 4:39 — used in the teaching (see scriptures list for wording and explanation)
+- Colossians 1:20-23 — used in the teaching (see scriptures list for wording and explanation)
+- Isaiah 14:12 — used in the teaching (see scriptures list for wording and explanation)
+- Revelation 22:16 — used in the teaching (see scriptures list for wording and explanation)
+- Acts 19:13-16 — used in the teaching (see scriptures list for wording and explanation)
+- Genesis 4:10 — used in the teaching (see scriptures list for wording and explanation)
+- Hebrews 12:24 — used in the teaching (see scriptures list for wording and explanation)
+- Luke 9:62 — used in the teaching (see scriptures list for wording and explanation)
+- Hebrews 9:14 — used in the teaching (see scriptures list for wording and explanation)
+- John 10:17-18 — used in the teaching (see scriptures list for wording and explanation)
+- John 18:5-6 — used in the teaching (see scriptures list for wording and explanation)
+- Isaiah 53:7 — used in the teaching (see scriptures list for wording and explanation)
+- Proverbs 10:22 — used in the teaching (see scriptures list for wording and explanation)
+- Genesis 12:3 — used in the teaching (see scriptures list for wording and explanation)
+- Genesis 22:18 — used in the teaching (see scriptures list for wording and explanation)
+- Ephesians 1:3 — used in the teaching (see scriptures list for wording and explanation)
+- Psalm 1:1 — used in the teaching (see scriptures list for wording and explanation)
+- Psalm 32:1-2 — used in the teaching (see scriptures list for wording and explanation)
+- Romans 4:7-8 — used in the teaching (see scriptures list for wording and explanation)
+- John 10:27 — used in the teaching (see scriptures list for wording and explanation)
+- John 10:5 — used in the teaching (see scriptures list for wording and explanation)
+- Deuteronomy 28:13 — used in the teaching (see scriptures list for wording and explanation)
+- Revelation 13:8 — used in the teaching (see scriptures list for wording and explanation)
+- Jeremiah 1:5 — used in the teaching (see scriptures list for wording and explanation)
+- Colossians 3:3 — used in the teaching (see scriptures list for wording and explanation)
+- 2 Corinthians 5:7 — used in the teaching (see scriptures list for wording and explanation)
+- 1 John 2:1 — used in the teaching (see scriptures list for wording and explanation)
+- Isaiah 53:5 — used in the teaching (see scriptures list for wording and explanation)
+- Numbers 21:8-9 — used in the teaching (see scriptures list for wording and explanation)
+- Revelation 12:1-7 — used in the teaching (see scriptures list for wording and explanation)
+- Revelation 22:1-2 — used in the teaching (see scriptures list for wording and explanation)
+- John 15:5 — used in the teaching (see scriptures list for wording and explanation)
+- Psalm 1:3 — used in the teaching (see scriptures list for wording and explanation)
+- Isaiah 61:3 — used in the teaching (see scriptures list for wording and explanation)
+- Galatians 3:27 — used in the teaching (see scriptures list for wording and explanation)
+- Genesis 27:22 — used in the teaching (see scriptures list for wording and explanation)
+- Romans 5:8 — used in the teaching (see scriptures list for wording and explanation)
+- John 3:17 — used in the teaching (see scriptures list for wording and explanation)
+- Romans 5:1 — used in the teaching (see scriptures list for wording and explanation)
+- Romans 8:1 — used in the teaching (see scriptures list for wording and explanation)
+- Romans 1:3-4 — used in the teaching (see scriptures list for wording and explanation)
+- Isaiah 26:3 — used in the teaching (see scriptures list for wording and explanation)
+- Psalm 34:5 — used in the teaching (see scriptures list for wording and explanation)
+- 1 John 4:18 — used in the teaching (see scriptures list for wording and explanation)
+- John 6:39 — used in the teaching (see scriptures list for wording and explanation)
+- Jude 1:24 — used in the teaching (see scriptures list for wording and explanation)
+- Revelation 12:10 — used in the teaching (see scriptures list for wording and explanation)
+- 2 Corinthians 6:17 — used in the teaching (see scriptures list for wording and explanation)
+- John 3:16 — used in the teaching (see scriptures list for wording and explanation)
+- 1 Timothy 2:8 — used in the teaching (see scriptures list for wording and explanation)
+- Genesis 1:1 — used in the teaching (see scriptures list for wording and explanation)
+- John 1:1 — used in the teaching (see scriptures list for wording and explanation)
+- John 1:4-5 — used in the teaching (see scriptures list for wording and explanation)
+- John 1:9 — used in the teaching (see scriptures list for wording and explanation)
+- John 1:14 — used in the teaching (see scriptures list for wording and explanation)
+- John 1:17 — used in the teaching (see scriptures list for wording and explanation)
+- Colossians 1:27 — used in the teaching (see scriptures list for wording and explanation)
+- Psalm 32:6-8 — used in the teaching (see scriptures list for wording and explanation)
+- Psalm 48:14 — used in the teaching (see scriptures list for wording and explanation)
+- Psalm 73:23-24 — used in the teaching (see scriptures list for wording and explanation)
+- Psalm 37:23 — used in the teaching (see scriptures list for wording and explanation)
+- Psalm 23:1 — used in the teaching (see scriptures list for wording and explanation)
+- Proverbs 3:5-6 — used in the teaching (see scriptures list for wording and explanation)
+- Genesis 1:26-28 — used in the teaching (see scriptures list for wording and explanation)
+- Genesis 12, 26 and 46, Matthew 2 and Exodus — patriarchs and the child Jesus passing through Egypt, retold as typology with no single verse quoted; no separate entry is made for these chapter allusions.
+- Ephesians 6:18-19 — quoted only in the skipped opening prayer by another speaker; not a teaching scripture for this message.
+
+## Key quotes
+- "Your life gets beautiful when you know why you are in a meeting."
+- "Anointing is not foolishness."
+- "Every prophecy that will be given to you, it takes knowledge to sustain it."
+- "Not even sin can separate you."
+- "We are born into the kingdom of light, and when we talk, we are to talk light."
+- "God is not merely there to give you peace; He is now your peace."
+- "Peace has been made, so that we no longer live in fear of God."
+- "Jesus is not healing anybody in this meeting tonight."
+- "There is therefore now no condemnation to them which are in Christ Jesus."
+- "Perfect love casts out fear."
+- "Growth is a must in this kingdom if you are going to exercise dominion on the earth here."

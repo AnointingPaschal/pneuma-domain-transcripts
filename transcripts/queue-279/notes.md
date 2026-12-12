@@ -1,0 +1,17 @@
+# Notes — The Prayer Realm: The Effect of Doubt and Praying in the Spirit (Queue 279)
+- Video KKvBah3iTnE, uploaded 2024-11-10, duration 04:10:36, title "Sunday 2nd Service With Pastor Borngreat Clement", category Sunday Service.
+- Speaker: Apostle Borngreat Clement. Evidence: title; from 01:31:02 he speaks as set man over Pneuma Domain, refers to his apostolic calling, the Foundation School and School of the Supernatural manuals, IGC and Gym-Tonguing as his work, chapter pastors reporting to him, his wife and licence dropped for the gospel; at 04:09:38 he introduces himself to first-timers, "Pneuma Domain, Clement is my name". References in the 03:00-03:40 span to his spiritual father and "Pastor Bong" illustrations were weighed and do not outweigh the continuous self-identification across the service; no second teacher is introduced.
+- Teaching start 01:31:43, opening line: "Did you hear what I just said in that confession? I need your attention this morning so that you can receive the things of the Spirit and grow by it." Topic announced 01:35:56: the prayer realm, the effect of doubt in prayer, then praying in the Spirit.
+- Teaching end 03:53:42, closing line: "Paul said you can also desire to have the gift of interpretation of tongues." At 03:53:50 he moves to close the church and ministration; no teaching resumes.
+- Source: YouTube captions corrected sentence by sentence; caption quality typical Nigerian-English auto-caption with homophone errors, Pidgin flattened and song run into speech. 13 [unclear] markers remain, mostly unintelligible place and personal names.
+
+## Skipped segments (not transcribed)
+- 00:17-01:31:42 — Choir praise and worship, led opening prayer (including 2 Corinthians 2:14 and Proverbs 24:14 in prayer), praise singing, announcements and welcome, testimonies and glory reports, first-timer welcome, extended worship, a second led prayer using Ecclesiastes 11:3 and 2 Kings 7, worship exhortation, and the preacher's led confession and greeting.
+- Inside teaching: professor appreciation, blessings and declarations (millionaire grace, breaking laziness pattern, fight your battle, burial decree, expansion, life never the same), healing and prosperity declarations, all sung refrains of "You are the very one for me" and other singing, led prayer requests, French and tongues demonstrations themselves (explanations kept), individual impartation, stand-up ministration call, and audience amen, applause and responses throughout.
+- 03:53:50-04:10:36 — Ministration and declarations, individual prophecy, announcements (women's conference 16 November 2024, cloth-gift undertaking, road grading seed, Encounter Corner), worship and first-timer welcome and prophecy to the end. Scriptures in these skipped parts (John 7:38, Isaiah 54:2, Nahum 1:9) are not teaching uses.
+
+## Gaps and uncertainties
+- Join at 03:39:51-03:40:10 is garbled; the age-mates illustration is completed by sense and the next clear sentence, "It is a whole language", is kept.
+- "Prayer of opportunity" (01:41:11) and "prayer of agreement doesn't need faith" (02:07:53) are kept as spoken and flagged in corrections.md.
+- John 16:13 was named and deferred, never read or explained; it is listed plainly as such.
+- A direct exchange with a chapter pastor about church land, cars and wedding (02:43:42-02:44:50) and a Kenya encounter exchange (03:33:15) are kept as teaching illustrations; both are borderline general talk.
