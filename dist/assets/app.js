@@ -179,6 +179,18 @@
     else if (e.key === "Tab") { e.preventDefault(); input.focus(); }
   });
 
+  /* YouTube serves a grey placeholder image (120px wide) for missing
+     thumbnail sizes; swap any such image for a real photo. */
+  const fixThumb = (img) => {
+    if (img.src.includes("i.ytimg.com") && img.naturalWidth > 0 && img.naturalWidth <= 120) {
+      img.src = "/assets/apostle-borngreat.jpg";
+    }
+  };
+  document.querySelectorAll('img[src*="i.ytimg.com"]').forEach((img) => {
+    if (img.complete) fixThumb(img);
+    else img.addEventListener("load", () => fixThumb(img), { once: true });
+  });
+
   /* Mac shows the Command symbol instead of Ctrl */
   if (/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent)) document.querySelectorAll("kbd").forEach((k) => { if (k.textContent === "Ctrl K") k.textContent = "⌘ K"; });
 })();
