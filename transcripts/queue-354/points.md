@@ -1,0 +1,105 @@
+# Notable Points — Financial Prosperity: A Fruit of Redemption
+Speaker: Pastor Borngreat Clement · Uploaded 1 February 2025 · Preaching 00:07 – 01:24:52
+
+## Points
+- **Encounters cannot be copied** — during a forty-day fast in Kaduna, with no garri to break it, Papa Hagin appeared in a trance with five cheque booklets in dollars, pounds and naira, saying God was giving him enviable prosperity for his generation; a hand from the wall then gave him water and honey that would not pour away, with the promise that Scripture would be sweet in his mouth. He never went to Bible school, yet can hold John 3:16 and hold a meeting; you may copy a man's style, never his encounters, and altars and spiritual deposits must be transferred when you move house, copy and paste, not cut and paste.
+- **New Domain, not steps** — God said he would talk of the supernatural until men saw it as natural; nineteen-step teaching takes people far from Jesus, because a practical problem does not tell you which step to apply first.
+- **Sowing leaves a memorial** — his eight-year-old suit was bought by a son who called from Turkey for his size; anywhere the suit is worn, the giver is remembered, as the woman with the alabaster oil is remembered wherever the gospel is preached. Giving to the poor lends to the Lord (Proverbs 19:17).
+- **The Church must arise on finance** — bloggers attack tithes, offering and Kingdom because that is where the strength is; a man of God's airstrip licence became a National Assembly agitation while church-owned universities educate the critics' children. Believers must stop agreeing online with the destruction of the Kingdom that birthed them.
+- **God supplies, He does not merely meet need** — in the wilderness He opened a rock for water and gave manna for days; the widow's cruse of oil did not cease. Grace supplies and the law demands; the Levitical demand system taught the church to demand, but the supply realm is the realm of grace.
+- **Practical Kingdom maturity** — he gave bundles of zinc, and later money for wood, to the neighbouring church whose members do not want to hear his name, sends allowances to pastors and missionaries, and promotes the hospital where his baby was born though they would never come to his church. Church hooliganism and churchism must stop; every Kingdom work is our own.
+- **Budget God one hundred percent** — a vision that is all about you, you will sponsor; a vision all about God, God will sponsor. He pursued a clergy-collared man on a bike to give him a car and lost him to speed and bumps; his dream is five hundred pastors receiving car gifts at his birthday.
+- **Why prosperity, one: take over nations** — through prosperity God's cities are spread abroad (Zechariah 1:17), and going into the whole world in modern times requires money; every kingdom is sponsored, including masquerades and idols, so God's people must sponsor the Kingdom, geographical and sectorial nations alike. Wisdom is profitable to direct: do not force entry into a community that denies you.
+- **The Holy Spirit, Reminder and Comforter** — He reminds the diligent student in the hall, and comforts through brethren the one who refused to read, refused counsel, or left the home. Inexperienced people have become this generation's best mentors; be wise and hearken first.
+- **Why prosperity, two: it is a fruit of redemption** — the first Adam fell into poverty, sickness, shame and nakedness; in Christ believers fell into prosperity, righteousness and holiness together. Money is good; prosperity is not a sin, though money taking the heart needs healing.
+- **Societal impact with proof** — one anonymous "raven" dug the church borehole in tens of millions, another built the bridge; the church gives free water, grades the road yearly, pays fifteen thousand naira per thirty-minute Lion FM slot and runs a big generator. A prosperity system keeps the place running and serves people who never worship there.
+- **A giving culture starts small** — sow to fathers regularly, from one naira or five hundred, and build the culture now rather than waiting to have much; the thought of giving already blesses. Professors and oil-company staff complain about money more than junior staff, because the more you earn, the more you spend.
+- **Money likes travelling and transformation** — money is a traveller who will not stay in one place, and likes changing form into land, house, gold, coin or Bitcoin and back; sometimes solid, sometimes liquid — that is liquidity. Seven characteristics of money were promised for the March edition.
+- **All grace abound** — God makes all grace abound for all sufficiency and every good work (2 Corinthians 9:8), and the same redemption that made believers the righteousness of God (2 Corinthians 5:21) made them prosperous; you cannot pick one and leave the other.
+- **The hymn that surrendered the spheres** — "take the whole world, but give me Jesus" gave politics, media and every sphere away, yet the church still asks Jesus for rent. First Corinthians 3:21, not a hymn, must govern dominion.
+- **Doctrines born of experience** — Bishop Benson Idahosa was suspended for a motorbike and excommunicated for a Mercedes; television was an evil box, drums were banned from a white-garment childhood, screens are called over-packaging by poverty-induced messages. Be a Berean Christian and study for yourself, or somebody's ideology will mar a manifold God.
+- **Saved by sozo** — salvation means prosperity, deliverance, healing and salvation from sin; believers were not saved from sin to be enslaved in poverty, and the same blood that paid for righteousness and healing paid for prosperity.
+- **Why prosperity, three: responsibility** — a man who cannot provide for his household is worse than an infidel (1 Timothy 5:8); pay bills, train your children, pay the landlord ahead, and stop lying with church excuses.
+- **Why prosperity, four: partnering** — God gives three million where one million is to be given, exceedingly abundantly; the feeding of the five thousand left over. Move from merely meeting need to the realm of supply.
+- **The Benjamin generation** — Joseph is Jesus, Benjamin the new creation, Jacob God the Father: Jacob blessed Pharaoh twice while seeking food, Benjamin received five portions and five changes of raiment, and the animal was slain when Benjamin came. These are prophetic pictures of redemption's grace and excess.
+- **Why prosperity, five: the poor** — financial prosperity is for taking care of the poor and doing charity (Proverbs 19:17).
+- **Prosperity defined** — a state of absolute well-being, soulish, material and spiritual, prospering and in health as the soul prospers (3 John 1:2); and having more than enough for everything, enough to solve problems for nations and others. Solomon's vessels were all gold and silver nothing accounted of (1 Kings 10:21); riches are not a sin.
+- **A regimented life** — he missed the Nigerian Army and now knows why; ministry is not for lazy, sluggish men but for agile, military-minded study, prayer and eating. Nigeria will be fine and sweet again, and our generation shall witness it.
+- **The good land** — God brought Israel into a land of brooks, wheat, barley, vines, figs, pomegranates, olive oil and honey, to eat bread without scarceness and lack nothing (Deuteronomy 8:7-10). Declare Nigeria, your marriage and your business a good land for three months; calibrate your mindset.
+- **Preserved by a prophet** — by a prophet Israel came out and was preserved (Hosea 12:13); believe the Lord and be established, believe His prophets and prosper (2 Chronicles 20:20). Inconsistent tithing makes inconsistent money.
+- **Christ in you** — heaven is God's throne and earth His footstool (Isaiah 66:1), yet this big God compressed Himself into the believer, as a memory card holds a library. The mystery revealed is Christ in you (Colossians 1:27); God's report is greater than men's (1 John 5:9), and the body is His temple (1 Corinthians 6:19), a consciousness that produces holiness.
+- **Riches did not make Solomon sleep around** — his own agenda and lust did; poor and lazy people also sleep around, and tea companies exploit selfishness with six-hour promises. Genuine men with assignments are like the lion, who mates in seconds and returns to prey; beware of dogs (Philippians 3:2), especially the dog inside the house, for Paul wrote to church people (Philippians 3:1).
+- **Goat, lamb, lion, eagle** — Judah and Samson took goats, never a lamb; Scripture says Lamb of God (John 1:29), slain before the foundation of the world (Revelation 13:8), whose blood resists serpent venom. Believers are born of the Lion of the tribe of Judah (Revelation 5:5) and mount up as eagles (Isaiah 40:31), never as dogs.
+- **Discipline and poverty** — the most disciplined men are rich men; a bag of rice lasts eight months in a rich man's house. Poverty is not holiness and carries no glory; the Bible calls a young man rich and a ruler, so say, "The young rich me."
+- **Connect by Abrahamic consciousness** — Abram was very rich in cattle, silver and gold before multiplication (Genesis 13:2-3); drop the family-poverty lineage and its elephant-and-ant proverb. Jacob knew Bethel, house of God, before he knew El Bethel, God of the house (Genesis 28; 35:15), and his rod became a staff over years of fires (Genesis 32:10) — ministry is not packaging.
+- **Encounters on the trek** — persecuted and trekking daily through Kakuri and Command Junction, he met Apostle Paul teaching him Romans until his heart burned; since then the epistles burn when he reads, and people hardly sleep in his meetings.
+- **Abraham's seed** — if you are Christ's, you are Abraham's seed and heirs according to the promise (Galatians 3:29), to seed singular, Christ in you (Galatians 3:16). God is God of silver and gold (Haggai 2:8), money answers all things (Ecclesiastes 10:19), and Melchizedek blessed Abraham by God Most High, Possessor of heaven and earth (Genesis 14:19-20); all things are yours (1 Corinthians 3:21).
+- **The mantle and the cloak** — the size of men of God is in their clothing; Apostle Johnson Suleman washed Archbishop Benson Idahosa's clothes as his houseboy, and mantles soak into those who wash and iron. Who you marry matters; some marriages enter poverty.
+- **Receive His grace; God restores** — second, receive the grace of prosperity carried by men; third, God restores all you were supposed to have and does more, as Job's latter end was greater than his former (Job 42:12). Yet Solomon rejected the silver Job rejoiced over (1 Kings 10:21): prosperity is relative.
+
+## Scripture references
+- John 3:16 — mentioned (named)
+- Matthew 26:13 — alabaster oil memorial (in substance)
+- Proverbs 19:17 — giving to the poor lends to the Lord (named, quoted in substance)
+- Exodus 17:6 — water from the rock (in substance)
+- Exodus 16:14 — manna in the wilderness (in substance)
+- 1 Kings 17:16 — widow's cruse of oil did not waste (in substance)
+- Zechariah 1:17 — through prosperity cities spread abroad (named, quoted)
+- Matthew 28:19 — go into the whole world, wording of Mark 16:15 (named, quoted in substance)
+- Ecclesiastes 10:10 — wisdom is profitable to direct (in substance)
+- John 14:26 — He will remind you of all things (in substance)
+- Proverbs 24:16 — the just man rises again (in substance)
+- 2 Corinthians 5:21 — made the righteousness of God (in substance, then quoted)
+- 2 Corinthians 9:8 — all grace abound, all sufficiency (named, quoted)
+- 1 Corinthians 3:21 — all things are yours (named; quoted in substance at the close)
+- Acts 17:11 — Berean Christians (in substance)
+- 1 Timothy 5:8 — worse than an infidel (quoted in substance)
+- Ephesians 3:20 — exceedingly abundantly (in substance)
+- Matthew 14:20 — feeding of the five thousand, leftovers (in substance)
+- Genesis 47:7 — Jacob blessed Pharaoh (in substance)
+- Genesis 43:34 — Benjamin's fivefold portion (in substance)
+- Genesis 45:22 — Benjamin's five changes of raiment (in substance)
+- Genesis 43:16 — animal slain when Benjamin came (in substance)
+- 3 John 1:2 — prosper and be in health (named, quoted)
+- 1 Kings 10:21 — Solomon's gold vessels, silver nothing accounted (named, quoted)
+- Deuteronomy 8:7-10 — the good land, bread without scarceness (named, quoted)
+- Hosea 12:13 — by a prophet brought out and preserved (named, quoted)
+- 2 Chronicles 20:20 — believe His prophets, so shall ye prosper (quoted)
+- Isaiah 66:1 — heaven My throne, earth My footstool (quoted in substance)
+- Colossians 1:27 — Christ in you, mystery revealed (quoted in substance)
+- 1 John 5:9 — witness of God greater (named by chapter, in substance)
+- 1 Corinthians 6:19 — body His temple (in substance)
+- 1 Kings 11:3 — Solomon's wives and lust (in substance)
+- Philippians 3:1-2 — finally, my brethren; beware of dogs (named, quoted)
+- Genesis 38:17 — Judah's goat (in substance)
+- Judges 15:1 — Samson's goat at Timnah (in substance)
+- John 1:29 — Lamb of God (in substance)
+- Revelation 13:8 — Lamb slain from the foundation of the world (in substance)
+- Revelation 5:5 — Lion of the tribe of Judah (in substance)
+- Isaiah 40:31 — mount up with wings as eagles (in substance)
+- Matthew 19:22 — the young rich ruler (in substance)
+- Genesis 13:2-3 — Abram very rich; journey to Bethel (named, quoted)
+- Genesis 28:19 — Bethel, house of God, formerly Luz (named by chapter, in substance)
+- Genesis 35:15 — Elbethel, God of the house (in substance; wrestling merged from Genesis 32)
+- Genesis 32:10 — with my staff I crossed Jordan (in substance)
+- Galatians 3:29 — Abraham's seed, heirs according to the promise (named, quoted)
+- Galatians 3:16 — to seed, not seeds (in substance)
+- Haggai 2:8 — silver and gold are Mine (in substance)
+- Ecclesiastes 10:19 — money answereth all things (quoted in substance)
+- Genesis 14:19-20 — Possessor of heaven and earth (named by chapter, quoted in substance)
+- Job 42:12 — latter end greater than his former (named by chapter, in substance)
+
+## Key quotes
+- "You can copy a man's style, but you cannot copy his encounters."
+- "Grace supplies; the law demands."
+- "God does not merely meet your need; He supplies your need."
+- "If it is all about you, you will sponsor it; if it is all about God, God will sponsor it."
+- "Prosperity is a fruit of redemption; it came out of redemption."
+- "Money is good, and prosperity is not a sin."
+- "You were not saved from sin and then enslaved in poverty."
+- "Prosperity is having more than enough for everything."
+- "Poverty is not equal to holiness; there is no glory there."
+- "It is not riches that made Solomon sleep around; it is his own agenda and lust."
+- "We know the house of God, but we do not know the God of the house."
+- "Ministry is not packaging, and it is not noise."
+- "That means prosperity is relative."

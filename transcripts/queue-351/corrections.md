@@ -1,0 +1,47 @@
+# Corrections / uncertain decodes — Queue 351
+Caption quality: very poor in singing, worship leading and ministration, where long stretches are fragmentary; fair to poor in the teaching, with Nigerian English and Pidgin misheard throughout, especially proper names, places and figures. Every kept sentence was decoded by sense; the [unclear] count is 1. Significant decodes and uncertainties are flagged below and never silently guessed. The speaker is Apostle Borngreat Clement throughout the teaching.
+
+- 00:41 — Opening prayer (skipped): caption "Philippi 11:19" is Philippians 1:19, named and quoted in prayer for the Apostle; Proverbs 23:18 is quoted in substance in the same prayer. Neither is teaching, so neither is aggregated as a teaching scripture.
+- 00:50:28 — "realm of the Raha" rendered "realm of the [unclear]"; possibly "ruach." The only [unclear] in the teaching.
+- 00:51:16 — Caption "my care dominated" decoded as "Michael dominated" from the Jude 1:9 account of the body of Moses.
+- 00:51:37 — "too waiting in the spirit" rendered "too weighty in the spirit" (uncertain).
+- 00:52:24 — "Pastor Rema" is Pastor Rhema.
+- 00:59:20–00:59:38 — Mystery/generation/ears passage badly garbled in captions; reconstructed to his evident meaning (hidden mystery, a generation birthed, ears unblocked, eyes seeing). Weak spot.
+- 00:59:54 — "thought eye or thir part" rendered "the third eye, or the third part" (uncertain; possibly a realm term).
+- 01:06:39 — "harist traditionalist pagans" rendered "traditionalists and pagans."
+- 01:07:08 — "Colonus" is Cornelius (Acts 10).
+- 01:12:26 — "a certain eye was B[orn]… it come follow come" rendered "that eye was born the day you were born again; it came with it" (Nigerian "follow-come").
+- 01:13:01 — Suspicion illustration begins mid-sentence; subject supplied: "A brother gives a female a lift."
+- 01:14:16 — "fan you see them with their cow" rendered "the Fulani" (herdsmen with cows and a rod; confident in sense, name uncertain).
+- 01:14:35 — He names Genesis 49 for Jacob entering Egypt and the shepherd bargain; the account is Genesis 46:34 and 47:6. True reference kept, discrepancy noted.
+- 01:17:57 — "far and sah of T" is Phares and Zara of Thamar (Matthew 1:3, King James spelling kept).
+- 01:18:25 — "I'm an AIT by calling, an Apostolic inspirational teacher" — acronym letters uncertain and dropped; kept "an apostolic inspirational teacher by calling."
+- 01:22:42 — "aimc is an Egyptian" decoded as Hagar was an Egyptian from the Abraham/Egypt context; could be another name. Flagged.
+- 01:26:08 — Samson goat line compressed in captions; Judges 15:1 identification inferred.
+- 01:29:32–01:29:56 — Bank-manager illustration: job in an oil company, "took twelve thousand," "took a [rope]" — details uncertain, rendered generically.
+- 01:31:36–01:31:44 — Garbled sentence about a son, marriage and PhD rendered by sense (his life is more than marriage).
+- 01:33:19–01:34:00 — University of Nigeria vice-chancellor passage: names and tenure details unclear, rendered without names. A sensitive current-affairs claim, as spoken and unverified.
+- 01:34:02 — He says "in number 23" for Balaam, "a man whose eyes are open"; that oracle is Numbers 24:3-4. True reference kept, discrepancy noted.
+- 01:34:32–01:34:56 — Bayelsa, drinking, smoking, draught and cassava specifics partly unintelligible; rendered generically, specifics omitted.
+- 01:35:21 — "compared here to do excy" decoded "compelled here to do exegesis" (plausible, flagged).
+- 01:36:06 — "diersing" is divorcee; 01:38:44 "fiso the effusions" is "effulgence"; 01:40:35 "get it fatter" kept as spoken.
+- 01:43:02 — Captions have "Salmon was a son of a harlot called Rahab," but Salmon married Rahab and Boaz was her son (Matthew 1:5), as he himself teaches later. The early line is rendered neutrally ("Salmon is joined in the record to Rahab") rather than repeating the contradiction; flagged here, not silently corrected.
+- 01:44:29–01:45:07 — Jonah roommate story: "still sleeping" may be literal or figurative; rendered as spoken, name withheld as he withheld it.
+- 01:46:56 — "condition of hormone" garbled; rendered generically as the condition that kept her a known harlot.
+- 01:48:56 — "God password all their mou[th]" decoded "God padlocked all their mouths."
+- 01:50:04 — "tell this manach C down" rendered "tell this man to calm down" (from context).
+- 01:50:29–01:50:40 — Naomi's method wording partly reconstructed from Ruth 3; "guy of understanding was lighting" rendered "the guy of understanding will arise."
+- 01:52:47 — A fragment in the Trump segue omitted as unintelligible.
+- 01:52:59–01:53:08 — His claim that Cyrus was a son born to Esther after she became queen is kept in his voice but is historically unsupported (Esther is later than Cyrus); not presented as fact outside his teaching.
+- 01:54:41–01:54:57 — "system God knowledge" and "elating this face" rendered "a system of God-knowledge" and "elongating this phase."
+- 01:55:20 — "come into their mother their case" rendered "come into their matter."
+- 01:56:35 — Moab passage geography unclear in captions; rendered as Moab generically. His framing of Israel pleading to pass through Moab is closer in detail to Numbers 20/Deuteronomy 2 and Balak in Numbers 22; the tenth-generation bar is Deuteronomy 23:3-4.
+- 01:57:10–01:57:30 — God's speech to Moses about the tenth generation reconstructed; exact wording weak.
+- 02:00:52 — "God and His K kill Abel" rendered "God and His children… Cain killed Abel."
+- 02:04:25–02:04:34 — Soul-burden sentence fragmentary; rendered minimally.
+- 02:10:58–02:11:08 — "your hand is full of blood with his wisdom, temple and dedication" is weak; a Solomon temple allusion is possible. Rendered as spoken, sense uncertain.
+- 02:11:37–02:11:46 — Pocket/member sentence fragmentary; rendered minimally.
+- 02:12:21 — "kings and queens" kept as spoken; the standard text of Revelation 1:6 reads "kings and priests."
+- 02:14:32–02:14:50 — Moses/consecrate passage very garbled; unintelligible fragments omitted, clear fatherhood teaching kept.
+- 02:15:19 — A name in "let's welcome…" is unintelligible and omitted.
+- Figures and claims rendered as spoken and unverified: three and a half million in Moses' camp, forty days of fasting, seven years in the bank-manager illustration, and the School of the Prophetic fee/participant claims in the skipped announcements.

@@ -1,0 +1,56 @@
+# Corrections / uncertain decodes — Queue 356
+Caption quality: moderate overall, poor in stretches. Nigerian English and Pidgin are misheard badly, and proper names, place names and technical terms are frequently garbled. Decoded sentence by sentence by sense; 26 [unclear] markers remain where no safe decode exists. Significant items below; routine mishearings corrected silently only where the sense is certain.
+
+- 01:51–01:57 (skipped prayer) — "pray for Human" / "new Dom" decoded as Pneuma Domain.
+- 23:53 (skipped prayer) — "giving us an addition to you via your word" uncertain; possibly "audition".
+- 25:10–25:21 — summit offline/online anecdote reconstructed by sense; exact wording uncertain.
+- 25:54 — caption "first king 10:2"; gold vessels and rejected silver rendered 1 Kings 10:21, flagged.
+- 26:48 — "the satellite on" rendered "there is the satellite to give you this service in your home".
+- 27:01 — "porosity" kept as captioned; 27:04 "system that bet you" rendered "system that birthed you" by sense.
+- 27:26 — "you are the sustainer of witches on your streets" kept literally as captioned but semantically odd; possibly "restrainer". Flagged for audio check.
+- 27:56–28:08 — "still a little restraint" and "fear was colliding and killing people" completed by sense.
+- 29:20 — unintelligible aside ("told D Lisa") omitted.
+- 29:36 — "covering truth as life" rendered "covering truth as a lie" by parallel sense.
+- 29:56 — GCE/law-school clause garbled; one [unclear] retained.
+- 30:00–30:24 — opening mid-illustration; law article [unclear], "John chapter 3" line garbled with no verse quoted, rendered by sense without asserting the reference.
+- ~31:29 — Pidgin word for trouble/affliction [unclear].
+- ~31:48–32:20 — virus classes garbled; rendered herpes/papilloma-type classes by sense, ancestor word [unclear].
+- ~32:46 — place name "AIG" [unclear].
+- ~33:49 — caption "Matthew chapter 24 23" for the bribed-soldiers story; true reference Matthew 28:11–15, discrepancy noted.
+- ~34:48 — YouTube names garbled, kept [unclear]; identities not guessed.
+- ~37:26 — NYSC local government and rainforest place names [unclear]; "corper" decoded from "coer".
+- ~39:14 — Paul/Peter imagination line, one word [unclear].
+- ~40:13 — Las Vegas fire story details garbled, [unclear] kept; ~40:55 Patience Jonathan line ending [unclear].
+- ~41:26 — years-as-a-church number garbled, [unclear] on the count; church elsewhere stated as nine years.
+- ~42:50 — "street [unclear] guys" escort line; ~43:05 man-of-God guards/oil line partly [unclear], sense kept.
+- ~45:47 — "Deon" = Dagon, "obededom" = Obed-edom.
+- ~48:07 — "habal" rendered "herbalists" by list sense.
+- ~50:05 — works-department men's tools [unclear].
+- ~53:25 — media/Nigeria line partly [unclear], president not named by preacher and none supplied; ~53:42 "ELO" decoded as Elon by sense, flagged.
+- ~54:56 — consecration-story place and apostle names [unclear]; not guessed.
+- ~57:34 — "two twins" rendered "two things"; ~57:51 "hear" rendered "heal" by sense.
+- 01:00:52 — "Pastor Samuel, my son" name uncertain; 01:01:03 "I'm AOS" rendered "I am the apostle" by sense.
+- 01:05:12 — "Apostle D." initial only, year 2014/2015 as spoken and uncertain.
+- 01:07:11 — "Esau nation" / "Jacob nations" decoded by sense; 01:08:09 "proof of the pudding", 01:08:35 Shoprite.
+- 01:10:48 — caption "inm 15:16" decoded Psalm 115:16.
+- 01:15:00 — "3.5 million" kept as spoken; cations/ions and spark rendered by sense.
+- 01:18–01:19 — angels-as-passengers and biochemistry-son stories partly garbled, rendered by sense.
+- 01:24:51 — "daily manna or Rhapsody" and church "jottings" decoded by sense; Herod chronology kept as spoken without correction.
+- 01:28:59 — mock-donor name and title unintelligible: two [unclear]; "legal luminaries" and one hundred million as captioned.
+- 01:30:51 — airline story: minister and airline names unintelligible, rendered "the airline" without asserting an identity; Port Harcourt and mobile police decoded by sense.
+- 01:32:24 — "god of [unclear]" one [unclear] retained.
+- 01:35:15 — brief declaration framing retained only as a sentence into the alignment teaching.
+- 01:37:00 — he said "around chapter 18" for the name changes; true reference Genesis 17, noted.
+- 01:37:58 — testimony name "Bio" uncertain, "Baba" retained; Assemblies of God inferred from context; Oando clear.
+- 01:39:26 — "Molina Building, NNPC" uncertain; molue bus and Third Mainland Bridge decoded by sense; Lagos street names omitted where garbled.
+- 01:42:38 — Living Faith Bishop implied, name not spoken and not asserted; Kaduna inferred at 01:43:16.
+- 01:45:15 — food and tea words rendered generically.
+- 01:47:38 — Shimei's donkeys rendered by his telling; 1 Kings 2 says his servants ran away, discrepancy flagged.
+- 01:53:31 — "God does not shut wombs / Hebrew" claim kept as his teaching.
+- 01:56:13 — mother illustration partly Pidgin/garbled, rendered by sense.
+- 02:00:41 — "five rubbers of sand" kept as spoken (Nigerian measure).
+- 02:01:04–02:01:10 — two place names in the mother illustration unintelligible and omitted by sense, not guessed.
+- 02:01:47 — "study your Bible in inal" rendered "study your Bible well", final word uncertain.
+- 02:02:29 — "story of a hot" rendered "story of a harlot" by list sense, moderately confident.
+- 02:02:49 — unintelligible fragment before Rahab omitted; sentence kept complete.
+- 02:03:07 — "in 50s" rendered "in their fifties" (captains of fifty, 2 Kings 1).

@@ -1,0 +1,98 @@
+# Notable Points — Financial Prosperity
+Speaker: Apostle Borngreat Clement · Uploaded 30 January 2025 · Preaching 27:12 – 02:45:22
+
+## Points
+- **Heart posture first** — God is not a joker and not a respecter of man; He walks with a heart posture and purity of heart. People who have done everything externally — Harvard, Oxford, seminars and training — can still be far from prosperity because their mind and heart posture are poor; they are against themselves, not God against them.
+- **Reception determines supply** — The entrance of God's word gives light, and the reception and attention given to a revelation determine the attention of the angel of witness around that revelation. Believers who hear the word quietly, like spectators who will not cheer, cannot scam God into a miracle where they did not receive His word.
+- **Honour within Divinity** — "The Lord said unto my Lord" shows a system of respect within the Divinity itself. Jesus, God on earth, also played the role of humanity, saying only what He heard the Father say and thanking the Father who always heard Him; He understood His jurisdiction as a man, and that is the model of self-control and relationship with the Holy Spirit.
+- **A custodian of kingdompreneurship** — He is not Sam, Murdock, Matthew Ashimolowo, Bishop David Oyedepo or Pastor Kaya from Warri, who can teach business and entrepreneurship; the financial custodianship God gave him is that as he talks about money, money begins to appear to people. He is anointed for kingdompreneurship, and the two-day seminar is on financial prosperity.
+- **Jesus' parables centre on money** — The parables of the talents and the lost coin show that most of Jesus' parables centred around money. Under tax pressure Jesus did not speak in tongues or embarrass Himself; He sent Peter to the river for the coin in the fish's mouth, because the river dimension is a dimension of business and God is not against business.
+- **Money itself is not evil** — The Bible says the love of money, not money, is the root of evil. Money is a universally accepted means of transaction for rich and poor, evil and good, church people, atheists and traditionalists; the error is a wrong means of seeking it or love channelled to it instead of God. Money is Pastor Bong's friend, and hearers should talk to money rather than quarrel with it.
+- **Prosperity is God's priority** — Third John 1:2: "Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth." "Above all things" is priority; believers are ordained to prosper and be in health, and if Jesus' death, burial and resurrection is received for healing, prosperity must not be taken off the same redemption.
+- **Mindset, not availability** — Prosperity is not a function of the availability of money. If the mindset about finances is not clear by revelation, even a pastor will end up poor, while pastors who publicly teach finances sponsor those who hate prosperity on missions. His target is that hearing of hundreds of millions makes something in the hearer rejoice instead of shrinking.
+- **Systems sustain wealth** — Illustrations of the glass cathedral project, saving discipline with Pamela and Sophia, Andrew handling tithing envelopes and staff savings teach that wealth is sustained by systems and principles, not willpower or suspicion. A salary declared useless cannot afford anything, because negative words give the accuser of the brethren material to use when angels would release money.
+- **Soul prosperity and learning** — Third John 2 joins prosperity to a prospering soul: peace of mind, unlike rich but unhappy men whose money came by evil means. The soul prospers by the renewing of the mind (Romans 12:2) and by learning of Jesus, whose yoke is easy and who gives rest to the soul (Matthew 11:28-29); hence learning about finances.
+- **Power to get wealth** — Deuteronomy 8:18: God gives power to get wealth, and a translation renders it that He gives wealth to get wealth. The rich keep getting richer and the poor poorer, but hearers shift from the poor class to the rich class first by revelation, because His covenant runs on prosperity.
+- **Idle words and angelic hearing** — Every idle word will be accounted for (Matthew 12:36), not only at the rapture: demons use believers' own words against them. Angels hearken to the voice of God's word (Psalm 103:20), so let the poor say "I am rich" and the weak say "I am strong"; believers talk their position seated with Christ in heavenly places, not their condition.
+- **A contrary priesthood hijacks gold** — In Exodus 32 the gold God gave through the Egyptians for restoration was hijacked into a golden calf through a contrary system, until the God-system in Moses destroyed it. Today bloggers and wrong doctrine push God's people toward poverty; young ministers should hibernate in the word rather than chase noise and social media.
+- **God wills prosperity** — Job 36:11: "If they obey and serve Him, they shall spend their days in prosperity, and their years in pleasures." Prosperity is not a sin, and a young minister under a mango tree fighting prosperity online does not know what he is talking about.
+- **Gold as dust** — Job 22:24 is commonly misquoted as piling up gold; it means laying gold as dust and the gold of Ophir as stones of the brook, considering it of little value so that pile-up does not steal the heart from God. The ability to release to God and humanity measures how a man values God, though heaping up is not itself bad.
+- **Plenty of silver, delight in God** — Job 22:25-28: the Almighty is the defence and there is plenty of silver, yet delight stays in the Almighty, the face is lifted to God, prayer is heard, vows are paid, and then a man decrees a thing and it is established. Kingdom prosperity is a heart posture first; decree without that foundation is not knowing the Bible.
+- **Solomon's gold** — None of Solomon's vessels were silver; silver was nothing accounted of in his days (1 Kings 10:21). Solomon was not born again and God appeared to him once after a thousand offerings, yet his house was like heaven's street; the new creation, with God living inside, should not fight prosperity.
+- **Dominion at home** — Lazy and merely romantic men, home economy and school-run illustrations teach that dominion in the home was not given to the woman to carry alone: "In the beginning it was not so." A man must take economic responsibility, hate poverty, and let his spirit and soul reject it, because poverty makes people annoyed even at a project in millions.
+- **Cities spread through prosperity** — Zechariah 1:17: "My cities through prosperity shall yet be spread abroad." Cities, kingdom work and missions cannot be built through poverty, holiness, consecration or revival alone; missionaries shipped equipment sponsored by people, and missions cost money.
+- **Revival and offence** — In Acts 9 Paul took letters to arrest preachers, and church people persecuted the early believers. The same pattern continues: people pray for revival and then fight the men God sends, because revival may come through another move or church; discernment and partaking, not offence, are required.
+- **All grace, all sufficiency** — Second Corinthians 9:8 in the King James, New Living, Passion, Amplified and Message renderings: God makes all grace — every favour and earthly blessing — abound, so believers always, under all circumstances, have complete sufficiency and abundance for every good work and act of charity. Stinginess is poverty of mind, not lack of material things.
+- **Reckless giving** — Psalm 112:9, as the Message puts it, throws caution to the wind, giving to the needy in reckless abandon. He illustrates replacing a pastor's car again and again and criticises ministers who never give to pastors under them; the condition for financial prosperity is thinking for others.
+- **Not vanity, not confusion** — "Vanity upon vanity" (Ecclesiastes 1:2) is misused to encourage a poverty mindset and is not his verse. God is not the author of confusion (1 Corinthians 14:33), so charity goods — like the December rice for widows — are handled with integrity and discipline, not taken home.
+- **Seed, bread and extravagance** — Second Corinthians 9:9-11: the God who gives seed to the farmer and bread for food is more than extravagant, making believers wealthy in every way so they can be generous in every way. Financial prosperity is the will of God for all His children; God has no favourites, and all who received Him must vitally enforce what Jesus paid for.
+- **Lending to God** — Proverbs 19:17, read in several translations: he that has pity on the poor lends to the Lord, and what he has given will be paid again. A man can lend God money by giving to the poor, as with six bags of rice for widows, and God repays in full; tireless givers give because of the God behind the person.
+- **Doers of the word** — Be a doer of the word (James 1:22), not a hearer only. Jesus became poor that through His poverty believers might be rich (2 Corinthians 8:9), so money is a friend to be communicated with, not preached against; money is an enhancer of service in the kingdom.
+- **Vision that thinks of others** — Coaster buses for Salem City, paying school fees for three other children before his own, and a son putting solar lights along a dark road teach training the heart to think beyond itself and think universal. God checks the heart's readiness before lifting a man, so that disgrace does not come to the kingdom.
+- **Talk your future** — At Eco Bank he confessed that bankers would come to his office begging him to open an account, and today Zenith and UBA staff book appointments and say "Sir, please bank with us." Kings do not talk anyhow; do not call a bank useless and expect money to put in it. Learn to talk your future, and think of society, like a filling station giving free fuel to an estate.
+- **Dump religion, face reality** — God raises Cyrus figures people do not expect and uses them in government; strangers building roads are not the problem, mindset is. Paying good for evil and learning from the ant (Proverbs 6:6) show that the end-time Church must sit up, wake up and be on the forefront with the light: it is high time to dump religion and face reality.
+
+## Scripture references
+- Psalm 119:130 — "The entrance of thy words giveth light" (quoted in substance)
+- Psalm 110:1 — "The Lord said unto my Lord" (quoted in substance)
+- John 5:19 — the Son does what He sees the Father do (quoted in substance)
+- John 8:28 — Jesus speaks as the Father taught Him (quoted in substance)
+- John 11:41-42 — "Father, I thank thee that thou hast heard me" (quoted in substance)
+- Matthew 25:14-30 — parable of the talents (alluded to)
+- Luke 15:8-10 — parable of the lost coin (alluded to)
+- Matthew 17:24-27 — temple tax and the coin in the fish's mouth (alluded to)
+- 1 Timothy 6:10 — the love of money is the root of evil (quoted in substance)
+- 3 John 1:2 — "I wish above all things that thou mayest prosper and be in health" (named and read aloud; first said as 1 John 3, then corrected)
+- Revelation 12:10 — the accuser of the brethren (alluded to)
+- Romans 12:2 — transformed by the renewing of the mind (quoted in substance)
+- Matthew 11:28-29 — "Come unto me… learn of me… ye shall find rest unto your souls" (quoted in substance)
+- Deuteronomy 8:18 — "He that giveth thee power to get wealth" (named and quoted)
+- Matthew 12:36 — every idle word accounted for (quoted in substance)
+- Psalm 103:20 — angels hearken to the voice of His word (quoted in substance)
+- Joel 3:10 — "Let the weak say, I am strong" (quoted in substance, with "let the poor say, I am rich" as his application)
+- Ephesians 2:6 — seated together in heavenly places in Christ (alluded to)
+- Exodus 32:4 — the golden calf (alluded to)
+- Job 36:11 — "They shall spend their days in prosperity" (named and read aloud)
+- Job 22:24 — "Lay up gold as dust" (named and read in several translations)
+- Job 22:25 — "Thou shalt have plenty of silver" (named and quoted)
+- 1 Kings 10:21 — none were of silver in Solomon's days (named and quoted)
+- 1 Kings 4:22-23 — Solomon's daily provision (alluded to)
+- 1 Kings 3:4-5 — a thousand burnt offerings and God appearing to Solomon (alluded to)
+- Philippians 4:19 — God shall supply all your need (alluded to)
+- Matthew 19:8 — "In the beginning it was not so" (quoted in substance)
+- Job 22:21 — acquaint thyself with Him and be at peace (referenced)
+- Job 22:26 — "Thou shalt have thy delight in the Almighty" (named and quoted)
+- Job 22:27 — prayer heard and vows paid (named and quoted)
+- Job 22:28 — "Thou shalt also decree a thing" (named and quoted)
+- Zechariah 1:17 — "My cities through prosperity shall yet be spread abroad" (named and read aloud)
+- Acts 9:1-2 — Saul's letters to arrest believers (referenced)
+- 2 Corinthians 9:8 — all grace, all sufficiency, abundance for every good work (named and read in five translations)
+- Psalm 112:9 — giving to the needy in reckless abandon (quoted inside the Message rendering)
+- Ecclesiastes 1:2 — "Vanity of vanities" (alluded to and rejected as a poverty-mindset verse)
+- 1 Corinthians 14:33 — God is not the author of confusion (alluded to)
+- 2 Corinthians 9:9-11 — seed to the sower, bread for food, enriched for generosity (read aloud in a modern translation)
+- John 1:12 — as many as received Him (alluded to)
+- Romans 8:28 — all things work together for good (alluded to)
+- Proverbs 19:17 — pity on the poor lends to the Lord (named and read in several translations)
+- James 1:22 — be doers of the word (alluded to)
+- 2 Corinthians 8:9 — He became poor that we might be rich (quoted in substance)
+- Romans 12:21 — overcome evil with good (alluded to)
+- Proverbs 6:6 — go to the ant and learn (alluded to)
+
+## Key quotes
+- "God is not a joker, and He is not a respecter of man; He walks with a heart posture."
+- "Prosperity is not a function of the availability of money."
+- "Money itself is not evil; it is the love of money, channelled to it instead of God, that is the error."
+- "If Jesus' death, burial and resurrection is for you, and on that basis you receive healing, why do we take prosperity off?"
+- "His covenant runs on prosperity."
+- "Talk your position, not your condition, because angels hearken to the voice of His word."
+- "Prosperity is not a sin; forget that thing."
+- "Gold must be laid as dust, of little value, so that pile-up does not steal the heart from God."
+- "Kingdom prosperity is a heart posture first."
+- "My cities through prosperity shall yet be spread abroad; cities cannot be built through poverty."
+- "Stinginess is a product of poverty of the mind; it is not a lack of material things."
+- "Financial prosperity is the will of God for all His children; God has no favourites."
+- "He that has pity on the poor lends to the Lord, and God will pay him again."
+- "Money is an enhancer; it enhances service in the kingdom."
+- "Kings do not talk anyhow; learn to talk your future."
+- "It is high time we dump religion and face reality."

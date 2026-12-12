@@ -1,0 +1,43 @@
+# Corrections / uncertain decodes — Queue 354
+Caption quality is fair to poor: Nigerian English and Pidgin are frequently misheard, especially proper names, places and figures, while the teaching argument itself decodes cleanly sentence by sentence. Significant decodes rendered by sense, kept as spoken, or left uncertain are listed below; nothing uncertain was silently guessed. [unclear] count in the body: 31.
+
+- 00:15 "Cuna" rendered Kaduna (one room with his brother) — plausible by sense, flagged.
+- 00:24–00:40 "Gary" rendered garri throughout; "papa Hagen" rendered Papa Hagin (Kenneth Hagin); cheque booklets in dollars, pounds and naira from "pants/Na".
+- 01:25–01:33 Closing of the encounter and a name ("people like s Oro") unrecoverable — [unclear].
+- 03:42 House address "73 ADM Road" unrecoverable — rendered [unclear] Road; no address guessed.
+- 04:11 "$1,500" altar-transfer registration kept as heard; likely a jocular price.
+- 05:45–05:58 Who told him to wear the suit and the son's name "King Ken" uncertain — [unclear].
+- 11:52–12:15 "agan church" rendered Anglican [unclear]; could be AG (Assemblies of God). "personage" rendered parsonage, "camon" rendered zinc by sense (bundles of zinc, loading vehicle; zinc confirmed at 13:07).
+- 12:30–13:01 Faith Foundation hospital; baby's name "Jesy" rendered Jesse [unclear]; wood quotation "1 million 6 something" rendered one million six hundred and something thousand.
+- 14:24–15:37 Car/clergy-on-bike details, a road name and "two pole three pole" (bumps) partly garbled — [unclear] where unrecoverable.
+- 15:59 "dang" rendered Dangote by sense.
+- 17:30–17:35 Law-turning-grace-supply sentence garbled — [unclear].
+- 18:55 Pastor Dennis named as heard. 19:33 "doesn't carry L" rendered liability [unclear].
+- 23:10–24:26 Borehole "raven", engineer dialogue, reservoir, Andrew and tankers, 8:00 p.m. waiting — several [unclear].
+- 24:36–25:45 Unrecoverable verb, remote-ministry sentence, handkerchief/market freebies garbled; Lion FM rate fifteen thousand per thirty minutes as heard; "big meano" rendered big Mikano generator.
+- 27:25–29:14 Label "Sab" rendered "seed"; seed-thought sentence, a father's name "Pastor de…", "class of my wife" and the alert/tail-burns-from-small idiom garbled — [unclear] where unrecoverable.
+- 32:45–32:56 "Dr Bishop Bosa… Assemblies… Canan… communicated" decoded as Bishop Benson Idahosa, carnal, excommunicated — the well-known motorbike/Mercedes story, but the name is not clear in the captions; verify against audio.
+- 33:39–34:51 "Daddy" who banned drums after a white-garment childhood and called television an evil box is not named in the recording and is left as Daddy.
+- 37:43 "banana business" kept as heard; may be a congregant's business example.
+- 40:15 Unclear quantity of leftovers rendered "more than enough left over". 41:00 "modness" rendered motherhood of God.
+- 44:26 "idoko General OKO… Secretary of Defense" rendered General Idoko [unclear]; verify.
+- 45:23–46:34 Baba/colonel/driver story: ranks and exact wording uncertain; sense preserved.
+- 47:12–47:25 Snail/sloth illustration mixed in the captions; rendered coherently.
+- 48:53 "Timber and calber and hoko and mahogan" rendered timber and calibre; extra words dropped as unclear.
+- 50:38 "Nuka" rendered Nsukka [unclear] — a seminar-location guess from sound; may be another town. 56:34 "library of unn" rendered library of UNN.
+- 55:14 "agous/agness of God" rendered God of largeness. 58:03 rendered "does not argue with the mind; direct entry" by sense.
+- 01:00:00 "lost" rendered "lust" (agenda and lust). 01:00:58 Dispatch rider at Peace Park rendered by sense.
+- 01:02:13–01:02:44 Soldiers/military aside and one further aside unintelligible — omitted, sentences completed at the Bible-reading lead-in and the Judah/goat point.
+- 01:03:06 "Samson took goat to Thea" rendered "to Timnah" (Judges 15:1).
+- 01:04:47–01:05:01 "Dog inside" phrase garbled; rendered "the dog inside is more dangerous than the one on the street" by sense.
+- 01:05:19 "Pastor R" rendered Pastor Rhema in context. 01:06:01 "three to serve it" rendered "a tray to serve it".
+- 01:08:35 "walking like elephant eating like rant" rendered "working like an elephant, eating like an ant".
+- 01:09:54–01:09:59 Luz/Bethel/El Bethel wordplay reconstructed from Genesis 28 and his own gloss "house of God" / "God of the house".
+- 01:11:51–01:12:01 Cheques of various nations and garri to break the fast rendered by sense; whether "a man" is himself or another is ambiguous and kept as "a man".
+- 01:12:19–01:13:06 Kaduna trekking place names are the weakest stretch: Angwan quarter name and two route points unrecoverable and rendered generically; Kakuri, Command Junction, artillery barrack and Television Garage kept as heard.
+- 01:13:36–01:14:22 Paul description and pastor/theologian confirmation rendered by sense; advertising wording approximate.
+- 01:16:53–01:17:31 Bank/ATM exchange and the Patrick joke rendered by sense; the amount/currency punchline ("five hundred — dollars or naira?") is uncertain.
+- 01:21:02–01:21:44 Dry cleaner's name unrecoverable and omitted; "Apostle Johnson Su man… Bishop Benson Osa" rendered Apostle Johnson Suleman and Archbishop Benson Idahosa; mantle soaking wording approximate.
+- 01:22:02–01:22:10 Suit worn since 2020 with different shoes rendered by sense.
+- 01:24:35–01:24:38 "God restoration of saver" rendered "God restored silver to him"; "first king 10:211" rendered 1 Kings 10:21.
+- Scripture discrepancies kept with true references: Matthew 28 named for Mark 16:15 wording; widow's cruse conflating 1 Kings 17 and 2 Kings 4; Peniel wrestling (Genesis 32) merged with Elbethel (Genesis 35:15).

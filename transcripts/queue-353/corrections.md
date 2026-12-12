@@ -1,0 +1,46 @@
+# Corrections / uncertain decodes — Queue 353
+Caption quality: poor in worship, with long stretches of repeated fragments and music markers; fair to poor in the teaching, with Nigerian English misheard throughout, especially proper names, places and figures. Every kept sentence was decoded by sense; unrecoverable names, places and short phrases were omitted or rendered generically and are flagged below rather than guessed. The [unclear] count in the body is 0. The speaker is Apostle Borngreat Clement; the unnamed opener and worship leader are not the teacher.
+
+- 00:26 — "your sitation" decoded as "your expectation" (Proverbs 23:18 wording), in the skipped opening prayer.
+- 00:36–00:41 — "grand final of this Wonder Financial Summit": "grand finale" clear in sense; "Wonder" before "Financial Summit" uncertain and not asserted. Skipped.
+- 01:06–01:12 — "you are diving us" decoded by sense as "delivering us" from poverty, lack and want. Skipped.
+- 01:38–01:44 — Reference captioned "Psalm 107:2" but the wording is Psalm 107:20 ("He sent his word, and healed them"); likely spoken as verse 20 with the caption dropping the zero. In the skipped opening prayer, so not listed among the teaching scriptures; the same applies to Acts 17:28 (00:04) and Proverbs 23:18 (00:23) in that prayer.
+- 02:13 — "our father poang Clement" decoded as "our father, Borngreat Clement".
+- 29:18–29:56 — Worship exhortation garbled ("burst into tongues, creating an atmosphere"); sense clear, exact wording uncertain. Skipped.
+- 31:20 — "steare your spirit" decoded as "stir your spirit". Skipped.
+- 35:42 — "the valid frequency" unrecoverable. Skipped.
+- 39:41–39:52 — Resident pastor's name and "num domain" (Pneuma Domain) garbled; name not asserted. Skipped.
+- 45:32 — "last badge of the glory" rendered in notes as last batch/badge of glory, uncertain. Skipped.
+- 46:00–47:02 — Bank anecdote details and the woman who called garbled; amounts and objects not asserted. Skipped.
+- 48:43–48:49 — Song for the impartation unintelligible; omitted.
+- 50:41, 50:54 — "small Church in J" probably Jos and "in HEB land" probably Igbo land; both probable only, in a skipped segment, and not asserted.
+- 52:45–52:51 — "father of 93" rendered "a father at ninety-three and still a baby in the spirit"; the unnamed man of God who said "you don't need God to succeed" is not identified in the captions and is not named.
+- 53:41 — "Jacob took the blessing from isau" decoded as from Esau, via Isaac.
+- 54:03–54:06 — "if you don't assess the wisdom" decoded as "access the wisdom of God".
+- 54:54–55:01 — "Muslim that are M multimillionaire… harist Wich doctors" decoded as Muslims who are multimillionaires, herbalists and witch doctors.
+- 55:19 — Caption attributes Proverbs 10:22 to "David"; misattribution or caption mishearing cannot be settled, and the true reference is kept.
+- 55:47 — "money is a shame" garbled in the hospital illustration; rendered by sense as "money alone is not enough". Exact phrase unrecoverable.
+- 56:02, 56:15 — "into my anoos" decoded as "into my anointing"; "apost bong" as Apostle Borngreat.
+- 56:42 — "ginger you" kept as spoken, paired with his own "gear you".
+- 57:08–57:16 — Place name on the trek-to-Ghana route unrecoverable and omitted; an aside name at 57:11 omitted as uncertain.
+- 58:08 — "Governor B want you so close for them" decoded as governors want you to sew clothes for them.
+- 58:21–58:27 — Garbled name/phrase in the cooks illustration omitted; the illustration is kept in sense.
+- 58:58, 59:30 — "when God endure you" decoded as "endows you"; "break into that face" as "break into that phase".
+- 59:55 — Zechariah reference captioned "11:7"; the words read at 01:00:10 are Zechariah 1:17, which is the reference kept.
+- 01:01:37 — State travelled to unintelligible (possibly Kogi); rendered "another state" and not guessed.
+- 01:03:41 — "the judge must arise" rendered "the church must arise" by context.
+- 01:04:09 — "money to parent" rendered "pay rent", with school fees.
+- 01:04:54–01:05:13 — Wedding-card details partly garbled; dollar design, "Bank of Zion" and "Too much money" clear, the rest rendered in sense. "CJ" at 01:04:56 is as heard and unverified.
+- 01:05:48–01:05:55 — "we vitally possess what was legally purchased" clear and kept; a following fragment omitted.
+- 01:06:43 — "esoteric language" kept as heard.
+- 01:07:03 — "6 seven days ago but 4 days ago" rendered "about four days ago, or thereabouts".
+- 01:09:09–01:09:21 — Mother's-house address and flat details uncertain; rendered generically to avoid publishing a guessed address.
+- 01:09:49–01:10:40 — Realm and dreaming passages rendered by sense; "in the midst of people chatting" for a garbled phrase.
+- 01:10:53–01:12:03 — Several names and fragments in the encounter and parsonage account unintelligible and omitted; "portal" at 01:11:41 and the labour/deposit sentence at 01:11:58 are rendered by sense and uncertain.
+- 01:12:12–01:12:15 — "80th birthday of AD God" rendered Daddy Adeboye from the Redemption Camp and mother-eagle context; the name is not cleanly captioned. "Bought etiquette" decoded as bought a ticket.
+- 01:12:29–01:12:32 — Fragment unintelligible and omitted.
+- 01:13:28–01:13:58 — "Operation or pile" rendered operation for piles, uncertain; the brother's phone dialogue is garbled and rendered in minimal sense only; his self-correction about cancelling the operation is preserved.
+- 01:14:30 — "break their Bakers" decoded as break their beakers, in the laboratory illustration.
+- 01:15:59–01:16:01 — Word about the baby Moses unintelligible and omitted.
+- 01:16:23–01:16:41 — "small shop is going to stop shopping more" rendered "stock much more", uncertain; "marvelous store Barack Johnson" rendered Marvelous Store with the uncertain name omitted; "withu Pampers that John us together" rendered "it was Pampers that joined us together", where the recording ends mid-anecdote.
+- Figures as spoken and unverified: one thousand naira, three bankers, ninety-three, eightieth birthday, four days, one hundred naira, one billion, three and a half million.

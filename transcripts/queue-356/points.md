@@ -1,0 +1,109 @@
+# Notable Points — Ordinances of Sacrifices
+Speaker: Apostle Borngreat Clement · Uploaded 2 February 2025 · Preaching 24:30 – 02:03:32
+
+## Points
+- **Your financial story can never be the same** — Recapping the weekend financial summit, he explains why he summoned courage to teach kingdom finance despite online criticism: watch what Satan is fighting online, for a breakthrough in that area has been foreseen. Most preachers fear talking about finances, but no modernisation can change God's system, and the truth must be taught even against the excesses of ministers taken over by mammon.
+- **God is not against prosperity** — Solomon's vessels were all gold and silver was rejected, a higher level than Job's silver. Without money there is no air-conditioning, satellite or data for the service; it is only in Christianity that men attack the system that birthed and dedicated them instead of checking their own character, which is where genuine repentance starts.
+- **The church keeps the earth** — The eternal life and presence a believer carries, even without prayer, is why his street sleeps in peace; ten tongues-speaking believers keep a street in peace. The church is the security system still restraining Antichrist, and COVID was an orchestrated ordinance of negative sacrifices, fear colliding and killing people while churches stayed locked and markets opened.
+- **Knowledge is light** — Medically trained in biology, bacteriology and parasitology, he plans to write GCE and study law, not to practise but to know what he is doing. An eighty-year-old should go back to school to keep his mind busy, and there must be application of anything God gives you.
+- **Reality, not another sermon** — Focusing a message on household enemies and "kill and fall" is not the gospel, though the gospel can solve such problems. Money was paid to bribe soldiers to lie about the resurrection, and heavy money is still paid to bloggers to fight the church, funded by believers who click.
+- **Ordinances are principles** — Exodus 18:20 is the root text: "thou shalt teach them ordinances and laws." Ordinances are principles governing this world; unbelievers and diabolic men practise them and succeed, while Christians customise them as prayer in ignorance.
+- **Power is already on earth** — Monkeys and birds rejoice while a man with a dominion mandate frowns over house rent. "Behold, I give unto you power" and "all power in heaven and earth has been given to me" mean there is no power in heaven to call down; God wants the church to speak, and the saints in heaven look up to the believer as an agent of power.
+- **The earth given to men** — Psalm 115:16: heaven is the Lord's, but the earth He has given to the children of men — herbalists, atheists, Muslims and the born again alike. Whoever engages ordinances of sacrifice gets a response from the elements, and every month is blank until the new creation creates what he wants to see in it.
+- **Christ in you, the original shrine** — If he steps into a kitchen, God is there because he carries God; the body is the temple, the shrine, of the Holy Ghost. Dagon broke before the ark and Obed-edom's house was blessed by an empty box God had named Himself with; how much more the believer in whom Christ lives.
+- **Form the size of your God** — Every god is formless until formed in the imagination by the word dwelling richly; the mouth is only a speaker, and out of the abundance of the heart it speaks. It is not by power nor by might but by His Spirit, so partnership with the Holy Spirit is engaged by sacrificing time in word, worship and prayer.
+- **"In the beginning" is Moses' beginning** — God owned the earth (Psalm 24) and willed it to man in the dominion mandate of Genesis 1. Genesis 1:1 is the beginning of Moses' encounter with God, not God's beginning, just as millionaires existed before your breakthrough.
+- **Sacrifices attract the earth's response** — Every spirit you sacrifice to, to take a throne, meets you on the throne to control it; media used against presidents in Nigeria and America shows the pattern. The finished work of Christ did not exempt anyone from sacrificing time on altars of prayer, worship and evangelism; seek first the kingdom, not things.
+- **No condemnation** — Guilt for no reason is Satan's work; if you commit an offence, obtain mercy and go, and stay at the sacrifice and the ordinances of believing.
+- **Do not beg for respect** — Nine years on Valentine's Day with no signboard, bankers followed him unannounced: honour comes by covenant and ordinance, not by announcing yourself. If a signboard draws you rather than God's presence, that is not this church; God draws His own at His set time.
+- **Process your prophecy** — Anointed by Apostle D. in Lafia for favour and millions, he processed the prophecy rather than collecting it like Esau, who let his game rot, while Jacob preserved his. Nigeria and Africa are an Esau nation with unrefined crude oil; Jacob nations manage others' resources. What you hear is what will produce you.
+- **Speaking kings** — Dominion is absolute control and proper rulership; multiplication is its product. Where the word of a king is, there is power, so say to the mountain and do not be quiet: God gave you a mouth and wisdom the enemy cannot gainsay, and the enemy gains from his saying.
+- **Water, angels and the throne** — Water flows out of God's throne in a circle (Revelation 22:1), the Holy Ghost incubated over the waters, and angels in water, air and land guide and preserve, sometimes entertained unawares in human form. Created things wrongly handed to demons must be reclaimed by study.
+- **Bind the sacrifice** — Psalm 118:27: the goat's legs were tied and roped to the horns of the altar so the priest knew it was for the altar. Bind your mind, attention and time, switch off your phone in the 6 a.m. prayer, and sow with expectation, not for show or launching; have your own consecration, for copy-copy has destroyed ministries.
+- **Kings and priests** — A banker or governor given a microphone is not thereby a priest to instruct the church; by ordinance you cannot talk to the priesthood system anyhow. God punishes people on his behalf while he does no noise, and the priests' duty is to teach.
+- **Doors opened by sacrifice** — Doors meant to be opened by sacrifice cannot be opened by other means; some seasons need a seed, not prayer manipulation, and first class needs the sacrifice of reading, not prayer over lecturers. Alignment matters: the old serpent first moves you out of alignment to attack what defends you.
+- **What you give God forges your future** — Abram gave Melchizedek ten percent, and God returned it in the added letters of Abraham and Sarah, setting up Isaac's birth. God depends on what He gets from us to forge our future.
+- **The Baba and Oando testimony** — A fourteen-day fast, an angelic encounter in a molue bus and a job at Oando illustrate sacrifice, process and angelic help; ministry phases and process, as with Apostle Jerry and the Living Faith Bishop's years of fasting before Kaduna and Lagos, cannot be jumped.
+- **Shimei and boundaries** — David forgave Shimei, Solomon set him a boundary, and Shimei crossed it for his donkeys and died: what kills enemies is already in them. Seasons require knowledge, staying in your band, and not fighting a man whose destination must be reached.
+- **The prayer altar supplies heaven** — Revelation 8: the angel offers incense with the prayers of all saints on the golden altar, and the smoke ascends before God. If the saints do not supply it there is no activity on the throne; corporate worship forms an atmosphere attracting angels and solving problems, then forms a personal altar.
+- **Odours of the saints** — Revelation 5:8: the golden vials full of odours are the prayers of the saints, and Genesis 8's sweet savour is now believers' utterance, for all are priests and kings. Prayer is beyond asking for things; you are generating aroma.
+- **Hannah's trade by barter** — Hannah delayed herself by unspecific prayer; God needed a prophet and Hannah needed a child, so her vow traded Samuel to the altar, where Hophni and Phinehas could not pollute him. Anointing is irreversible, so do not despise a trekking man of God.
+- **Faith, not fear, over children** — God can take children through the valley of the shadow and corrupt systems uncorrupted, as with Moses in Egypt. Job's fear supplied the enemy energy; parents' negative speech and legalism open doors, while the believer is already the righteousness of God in Christ, one hundred percent.
+- **No candles needed** — Recap: what you give God He brings back to you, men ought always to pray, and prayer engages an innumerable company of angels. Diabolic people burn red candles to attract demons, but believers are the light of the world and need no physical candle.
+- **Religion cages educated men** — A professor kneels before cement and sand, and men pray through the mother instead of coming boldly to the throne of grace and asking the Father in Jesus' name: what an error. The Bible is not the word of God; the word of God, the Person of Jesus, is in the Bible among stories of harlots, robbers, Rahab and arrest attempts, and seeing Him shifts your encounter with the book to another level of life.
+
+## Scripture references
+- 1 Kings 10:21 — Solomon's vessels all gold, silver rejected (quoted in substance; caption reference uncertain)
+- Job's silver — in the days of Job there was plenty of silver (in substance, no reference given)
+- Matthew 28:11-15 — soldiers bribed to lie that disciples stole the body (quoted in substance; named reference unclear in captions)
+- Matthew 8:29 — demons: have You come to destroy us before our time (quoted in substance)
+- Exodus 18:20 — thou shalt teach them ordinances and laws (named and quoted, root text)
+- Luke 10:19 — behold, I give unto you power (quoted in substance)
+- Matthew 28:18 — all power in heaven and earth given to me (quoted)
+- Psalm 115:16 — heaven is the Lord's, earth given to the children of men (named and read, repeated)
+- Colossians 1:27 — Christ in you (quoted in substance)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (quoted in substance)
+- 1 Samuel 5:3-4 — Dagon broken before the ark (quoted in substance)
+- 2 Samuel 6:11 — ark blesses Obed-edom's house (quoted in substance)
+- 1 Peter 5:7 — cast your care upon Him (quoted in substance)
+- Colossians 3:16 — let the word of Christ dwell in you richly (quoted, repeated)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (quoted)
+- Zechariah 4:6 — not by power nor by might, but by His Spirit (quoted)
+- Psalm 24:1 — the earth is the Lord's (named, quoted in substance)
+- Genesis 1:26-28 — image, likeness, dominion, fruitful and multiply (named, quoted in substance)
+- Genesis 1:1 — in the beginning (quoted phrase)
+- Matthew 6:33 — seek ye first the kingdom (quoted in substance)
+- Romans 8:1 — now no condemnation (quoted)
+- Genesis 25 and 27 — Esau and Jacob, preserving the game (alluded to)
+- Ecclesiastes 8:4 — where the word of a king is, there is power (named and quoted)
+- Mark 11:23 — say to this mountain (quoted in substance)
+- Luke 21:15 — a mouth and wisdom adversaries cannot gainsay (named and quoted)
+- Exodus 19 — Moses, sanctify the people, thunder and lightning (alluded to)
+- Revelation 22:1 — pure river of water of life from the throne (named and quoted)
+- Genesis 1:2 — the Spirit over the waters (quoted in substance)
+- Hebrews 13:2 — entertained angels unawares (quoted in substance)
+- Hebrews 9:14 — through the eternal Spirit offered Himself (named chapter, quoted in substance)
+- Psalm 118:27 — bind the sacrifice with cords to the horns of the altar (named and quoted)
+- Esther — Haman, and Herod (alluded to)
+- Romans 4:17 — call those things that be not as though they were (quoted in substance)
+- Revelation 12:9 — that old serpent (quoted in substance)
+- Genesis 14:18-20 — Abram gives Melchizedek a tenth (named, quoted in substance)
+- Genesis 17:5 — Abram renamed Abraham, and Sarai renamed Sarah in verses 15-16 (he said around chapter 18)
+- Revelation 8:3-4 — incense with the prayers of all saints on the golden altar (named and read)
+- 1 Kings 2:36-46 — Shimei's boundary and death (quoted in substance)
+- Revelation 5:8 — golden vials full of odours, the prayers of saints (named and read)
+- Genesis 8:21-22 — the Lord smelled a sweet savour (quoted in substance)
+- Revelation 1:6 — priests and kings unto God (quoted in substance)
+- 1 Samuel 1:11 — Hannah's vow of a male child (quoted in substance)
+- Psalm 23:4 — valley of the shadow of death (quoted in substance)
+- Job 3:25 — the thing I greatly feared is come upon me (named and quoted)
+- 2 Corinthians 5:21 — made the righteousness of God in Christ (quoted in substance)
+- Luke 18:1 — men ought always to pray (quoted in substance)
+- Hebrews 12:22 — innumerable company of angels (quoted in substance)
+- Matthew 5:14 — ye are the light of the world (quoted in substance)
+- Hebrews 4:16 — come boldly to the throne of grace (quoted in substance)
+- John 14:13 — whatever you ask the Father in my name (quoted in substance)
+- Exodus 3:5 — remove your shoes, the place is holy (quoted in substance)
+- John 1:1 — in the beginning was the Word (quoted)
+- Luke 10:30-37 — the man robbed on the way to Jericho (quoted in substance)
+- Joshua 2:1 — Rahab in Jericho (quoted in substance)
+- 2 Kings 1:9-12 — captains of fifty consumed by fire (quoted in substance)
+
+## Key quotes
+- "God is a God of prosperity. He is not a poor God."
+- "Ordinances simply mean principles governing this world."
+- "There is no power in heaven to call down; the power is with the believer already on earth."
+- "The heaven, even the heavens, are the Lord's, but the earth hath He given to the children of men."
+- "Every god is formless until you form the size of your God in your imagination."
+- "The mouth is only a speaker, not the source; greatness is in the heart."
+- "The finished work of Christ did not exempt you from sacrificing time."
+- "Do not beg for respect; honour comes by covenant and ordinance."
+- "What you hear is what will produce you."
+- "Every king without a mouth is a disaster."
+- "Doors that are meant to be opened by sacrifice cannot be opened through other means."
+- "What you give to God, He will use to forge your future."
+- "If the saints do not supply it, there is no activity on the throne."
+- "Prayer is beyond using it to ask God for things; you are generating odour."
+- "We do not need to burn candles, because we are now the light of the world."
+- "The Bible is not the word of God; the word of God is in the Bible."
+- "When you begin to see the Person of Jesus, your encounter with the book will begin to shift to another level of life."

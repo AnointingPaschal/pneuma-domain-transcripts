@@ -1,0 +1,99 @@
+# Notable Points — Maintaining a Seeing Eye in the Spirit
+Speaker: Apostle Borngreat Clement · Uploaded 27 January 2025 · Preaching 47:58 – 02:15:53
+
+## Points
+- **Pray in the Holy Ghost when God is moving** — Do not merely watch and wait for teaching; when God is moving, pick it in tongues and tap in. For fast growth, take hunger: do not ask God for anointing, ask Him for hunger, because once you are hungry you go for food.
+- **Realms and bodies** — In a Minnesota excursion the Spirit taught him to zoom in a realm by thinking it into being, not with the natural hand. There are three bodies — the soul's body, a spiritual celestial body, and a body angels have that some spiritual men share — and Satan contested for Moses' body because it had entered the new-creation realm, but Michael prevailed.
+- **Nobody will leave blind** — Formally opening the message, he asks, "Do you have one?" — an eye. It is shameful for a generation where only a few hear God and people run about for men to hear their Father for them, when Christ lives in you, unlike Moses' day when three and a half million could not hear.
+- **Born again, a new creation, not merely a Christian** — Elijah and Deborah could not say "Thank God, I am born again." Religion introduced you as a Christian, but Jesus gave birth to you as a new creation; you are not meant to be Christlike, you are Christ. Jesus never called you a Christian; believers were first called Christians at Antioch by traditionalists and pagans, long after Acts 2, Paul's conversion in Acts 9 and Peter at Cornelius' house in Acts 10. "As he is, so are we in this world."
+- **Maintaining a seeing eye in the spirit** — A man who does not read has no advantage over a blind man. Isaiah 11:3 gives quick understanding in the fear of the Lord, so he does not judge after the sight of his physical eyes: judgment means deciding or concluding, and concluding by the physical eye separates homes and stops brethren greeting one another.
+- **Discernment, not suspicion** — The seeing eye was born the day you were born again, and the devil's daily target is to blind it. Instead of discernment believers engage suspicion, piling thoughts up until they become a stronghold; a right judgmental realm from the spirit can put even sinners into alignment.
+- **Rod, stem, Laban and Pharaoh systems** — The rod out of the stem of Jesse is not wood but Jesus the Word. The Laban system only raises wages when you threaten to leave or strike; the Pharaoh system increases your tax and keeps you in bondage when you try to leave.
+- **The book of the generation — the gene of Jesus** — "Generation" comes from "gene," hereditary traits transferred from one generation to another. Matthew 1 carries the gene of Jesus Christ through Judah and Tamar, Pharez and Zara, Rahab and Salmon, Boaz and Ruth, Jesse and David — a family with a bad record, so no one can blame his family background for failure.
+- **Jacob's inner eye** — Blind in the physical eye and not born again, Jacob crossed his hands over Ephraim and Manasseh and said, "I know," seeing what Joseph, who could only see grain, Pharaoh and position, could not see. Experience had contributed to his seeing.
+- **The Egyptian process** — Jacob's house took their cattle, goods, degrees and reputation into Egypt to trust God even to eat, though comfortable in Canaan. Every patriarch had something to do with Egypt — Abraham, Hagar the Egyptian, Isaac digging wells — and baby Jesus was taken to Egypt in Africa, so Africans are not disadvantaged.
+- **Judah, Tamar and quick repentance** — Judah left his staff with Tamar and promised a goat; when she produced the staff he broke down. Judah's lineage is quick to apologise, which is where David, a man after God's heart because he tore his cloth and fasted when the prophet came, comes from. Jesus asked which is easier, to say your sins are forgiven or to arise and walk; religious people want punishment after God has forgiven.
+- **More than Balaam** — Balaam boasted, "I am a man whose eyes are open"; the born-again believer is more than Balaam and should say, "I am not born again for nothing, I am born again for something; my eyes are open."
+- **Power must be used with wisdom** — Believers speak in tongues and power yet do not know how to use power. The anointing can help you get there, but you need a gospel according to wisdom to rule; what anointing births, wisdom sustains, and in the atmosphere of wisdom understanding quickens the eyes.
+- **Drop shameful histories and see the future** — Your mother was raped, you came out of wedlock, nobody cared for you: drop those histories, flush your mind, forgive and focus on where God is taking you. Seeing the end from the beginning, your future calls you; few can see it because circumstances close the eye.
+- **Renew the soul** — He that is joined unto the Lord is one spirit, so the spirit is settled; the unrenewed soul feeding on social media, fear and unbelief is the problem. Stuff your soul with knowledge of who the spirit is and the flesh will follow; renewing the mind is the summary of the walk.
+- **Rahab's discernment** — Rahab recognised the spies were not her people and believed from what she had heard of Israel's God. Joshua the prophet called her "the woman," not the harlot, and she became marriageable, came out alive alone, and Salmon married her with God padlocking every gossiping mouth. God identifies with faith irrespective of condition.
+- **Eleventh-hour people** — The first shall be last and the last first; street people with pierced noses and ears will soon come in at the eleventh hour and win souls. The calendar has changed.
+- **Ruth, Moab and the key of choice** — Ruth the Moabitess came from Lot's daughters and a people God barred to the tenth generation for blocking Israel, yet her confession — "Your people shall be my people, and your God my God" — was a key of choice God could not deny. Choice, centred in the will God regretted giving man, is strengthened by eating the Word, fellowship with the Holy Spirit and prayer, until saying no to evil is easy.
+- **Do not come between God and His children** — As with a quarrelling husband and wife, do not put your mouth into God's quarrel with His children; tomorrow He reconciles and forgives, and the same God will face you.
+- **Blood, bone and dust** — Abel's blood cried from the ground; blood speaks. Dust returns to dust, but bone, from earth and rock, does not decay.
+- **The house not made with hands** — If our earthly house of this tabernacle is dissolved, we have a building of God eternal in the heavens, a celestial body beyond the angelic. Now the church is Christ's body housing His spirit: Jesus the Head and the believers the body are Jesus Christ here, so His body cannot be diabetic or hypertensive. Your body is the temple of the Holy Ghost, bought with the blood; steward it, bathe it, clothe it, and do not share it with darkness.
+- **Root, not stem** — "There shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots": you come out of the root, so be grounded and rooted in Christ. The Spirit of wisdom, understanding, counsel, might, knowledge and the fear of the Lord gives another pair of ears and another eye on the inner man.
+- **True ministry makes seers** — He refuses the Moses system where only one man hears God and the people stay blind and subject to his light. A genuine father is not afraid of your anointing; he promotes his wife and everybody, tells married men not to cage their wives' potential, and freely gives what he freely received: "I know my calling."
+
+## Scripture references
+- 1 Corinthians 15:40 — terrestrial and celestial bodies (quoted in substance)
+- Jude 1:9 — Michael contending for the body of Moses (quoted in substance)
+- Colossians 1:26-27 — the mystery hidden from ages; Christ in you (quoted in substance)
+- John 3:3 — except a man be born again (quoted in substance)
+- 2 Corinthians 5:17 — a new creature in Christ (quoted in substance)
+- Mark 9:23 — all things are possible to him that believeth (quoted)
+- Acts 11:26 — first called Christians at Antioch (chapter named, quoted in substance)
+- Acts 2:4 — the Holy Ghost came upon them (chapter named, quoted in substance)
+- Acts 9:18 — Paul converted (chapter named)
+- Acts 10:44 — Peter at Cornelius' house (chapter named)
+- 1 John 4:17 — as he is, so are we in this world (named and quoted; quoted again near the close)
+- Isaiah 11:1-3 — rod out of the stem of Jesse; quick understanding; not judge by sight of eyes (named and quoted repeatedly)
+- Genesis 46:34 — shepherds an abomination to Egyptians (quoted in substance; he named Genesis 49, true reference kept)
+- Genesis 31:7 — Laban changed Jacob's wages (quoted in substance)
+- Matthew 1:1-6 — the book of the generation of Jesus Christ through Tamar, Rahab and Ruth (named and read in stages)
+- Genesis 49:1-3 — Jacob gathers his sons (named and quoted)
+- Genesis 48:13-20 — Jacob crosses his hands over Ephraim and Manasseh (retold in substance; Genesis 48:1 read)
+- Genesis 46:6-12 — Jacob and all his seed come into Egypt (named and read)
+- Genesis 12:10 — Abraham in Egypt (quoted in substance)
+- Genesis 16:1 — Hagar the Egyptian (quoted in substance)
+- Genesis 26:18 — Isaac digs wells (quoted in substance)
+- Matthew 2:13-15 — the child taken to Egypt (quoted in substance)
+- Genesis 38:25-26 — Tamar produces Judah's staff (retold in substance)
+- Judges 15:1 — Samson and the kid goat (quoted in substance)
+- John 1:29 — the Lamb of God (quoted in substance)
+- 1 Samuel 13:14 — David, a man after God's heart (quoted in substance)
+- Matthew 9:5 — thy sins be forgiven, or arise and walk (quoted in substance)
+- Numbers 24:3-4 — Balaam, the man whose eyes are open (quoted in substance; he said Numbers 23, true reference kept)
+- 1 Corinthians 6:15-20 — one spirit with the Lord; body the temple of the Holy Ghost, bought with a price (quoted in substance)
+- Romans 12:2 — renewing of the mind (quoted in substance)
+- Joshua 2:9-11 — Rahab's faith in Israel's God (retold in substance)
+- Joshua 6:22-23 — bring out the woman from the harlot's house (chapter named, quoted in substance)
+- Matthew 20:6-7 — eleventh-hour labourers (retold in substance)
+- Matthew 20:16 — the first last, and the last first (quoted in substance)
+- Ruth 3:7-9 — Ruth at Boaz's feet (retold in substance)
+- Genesis 19:30-38 — Lot's daughters; Moab and Ammon born (retold in substance)
+- Genesis 19:4-5 — the men of Sodom and the angels (chapter named, retold in substance)
+- Ezra 1:1-3 — Cyrus permits the rebuilding (retold in substance)
+- Nehemiah 4:1-3 — Sanballat and Tobiah oppose the wall (retold in substance)
+- Deuteronomy 23:3-4 — Moabite barred to the tenth generation (retold in substance)
+- Ruth 1:16-17 — thy people my people, thy God my God (quoted in substance)
+- Romans 10:9-10 — confess with thy mouth the Lord Jesus (chapter named, quoted in substance)
+- Genesis 6:6 — God repented that He had made man (chapter named, quoted in substance)
+- Genesis 4:10 — Abel's blood cries from the ground (quoted in substance)
+- Ecclesiastes 12:7 — dust returns to dust (quoted in substance)
+- Genesis 1:1 — God created the heaven and the earth (quoted in substance)
+- Luke 16:23 — Lazarus and the rich man see one another (retold in substance)
+- 2 Corinthians 5:1-4 — house not made with hands, eternal in the heavens (quoted verse by verse, book not named)
+- Hebrews 11:10 — city whose builder and maker is God (quoted in substance)
+- Isaiah 66:1 — heaven is my throne, earth my footstool (chapter named, quoted)
+- Revelation 1:5-6 — washed us in His blood, made us kings (quoted in substance, "kings and queens" as spoken)
+- Ephesians 1:17-18 — eyes of understanding (named, not read, deferred to next week)
+- Matthew 10:8 — freely ye have received, freely give (quoted in substance)
+- 1 John 4:4 — greater is He that is in you (quoted in substance)
+- Matthew 5:14 — ye are the light of the world (quoted in substance)
+
+## Key quotes
+- "Do not ask God for anointing; ask Him for hunger, because once you are hungry, you go for food."
+- "It is your blindness that makes you go about looking for somebody to talk to you about your Father."
+- "Religion introduced you as a Christian, but Jesus gave birth to you as a new creation."
+- "A man who does not read has no advantage over a blind man."
+- "Instead of discernment, we engage suspicion."
+- "Jesus came through a bad family so that no prophet would tell you, because of your family background, you are not succeeding."
+- "What anointing births, wisdom sustains."
+- "You do not use flesh to stop the flesh; you stuff your soul with the knowledge of who the spirit is, and there is a permanent control."
+- "God identifies with faith irrespective of our condition."
+- "Choice is something God can use to pull God to yourself."
+- "Do not come between God and His children."
+- "Satan fears those that carry light."
+- "A genuine father is not afraid of you."

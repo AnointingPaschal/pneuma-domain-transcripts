@@ -1,0 +1,146 @@
+# Notable Points — Functioning in the Believer's Authority
+Speaker: Apostle Borngreat Clement · Uploaded 6 February 2025 · Preaching 47:11 – 02:41:14
+
+## Points
+- **A teaching meeting** — Higher Realm Apostolic Network is where the Word is taught and loved, the only avenue to mingle in the realm of God without error. From Ephesians 4:11, apostles, prophets, evangelists and pastors are all "which are" teachers; result-only ministry with zero theory is condemned.
+- **Functioning in the believer's authority** — The topic is named from Luke 10:18-19. Zeal without knowledge, as in Romans 10, establishes man's own righteousness and man-made rules and excuses; the believer is divinely programmed, wired and destined for success, with no excuse to fail.
+- **Man can incubate anything** — Adam from the dust, dust in earth, air and water, means the spirit of man can incubate anything on earth. An aspect of Adam went on excursion with God for Eve's formation, so he recognised her without introduction.
+- **Which heaven?** — Satan fell as lightning from a heaven, but there are different heavens: planetary heavens, Satan's own heaven, and the heaven and atmosphere of God. Study deeply enough to present Jesus simply to an atheist or scientist.
+- **Day lectures, night knows** — Psalm 19: a day uttering speech is a lecturer, and night showing knowledge is meditation and quietness where the soul mingles with God's realm. We know in part, and one phrase can launch nineteen years of study.
+- **No light, used for experiments** — Aquatic powers use believers without divine energy for experiments, as a campus visitor's occult master could not follow him into the fellowship and he concluded, "You must be different." Quoting Scripture without knowing the way of the Spirit will not do.
+- **Meditation against noise** — House rent, circumstances, anger, bitterness and the past drown the still small voice. David meditated in the night watches; the church shouts and prays too much and does not meditate.
+- **Witchcraft begins as flesh** — Galatians 5: the works of the flesh are the preparatory ground and airport where the spirit of witchcraft lands. Original witches do not fly; they wish people failure. Demons were bereaved of their bodies.
+- **Lucifer, not Satan** — God created Lucifer, son of the morning, a cherub that covereth, never in God's heaven and never heaven's choir leader. Iniquity found in him through imagination, competition and comparison converted him to Satan, who fell from the second heaven.
+- **Fame is vibes** — Jesus returned in the power of the Spirit and His fame, vibes, went abroad. Conjured songs spread by a covering power while unpromoted gospel CDs heap up unsold; generate vibes with the Holy Ghost over your business.
+- **Man in God's image** — "Man" is beyond gender; man-creatures existed, then God created a particular man in His image and likeness, a super being. Moses wrote Genesis realms beyond himself, so believers can achieve beyond any man and exercise authority on earth.
+- **A proposal, not a throne** — Isaiah 14: Lucifer only wrote "I will" proposals with no power to execute them. Money, law or military sought for revenge carries a wrong motive, and the blessing of the Lord adds no sorrow.
+- **Glory is for dead men** — Moses asked to see God and was told no living man can; the new creation sees Him. Crucified with Christ, death births new life like the old yam rotting for the new, and new wine cannot go in an old wineskin.
+- **Wise men at the city gate** — The Bible never says three wise men. Guided by the star, they socialised at Herod's city gate, logged off from God and lost contact; city gates and junction sacrifices are demonic trafficking, but believers can engage angelic trafficking.
+- **Believe the written word** — "Prayer is the key" is not in Scripture; Christ owns the key of the house of David. Strongholds are accumulated culture, tradition, ideology and superstition exalting themselves against the written word, which is superior to visions and dreams.
+- **Salute no man by the way** — Luke 10:1-4: the seventy sent two and two, lambs among wolves, carrying neither purse nor scrip nor shoes. In seasons of good news, tell no one; people may carry an unaware atmosphere like a tyre carrying a nail.
+- **A stayed mind** — Ritualists in silence incubate the clay pot ahead of time while believers' minds scatter over news, internet and anxiety. Samson faced the lion alone and tasted honey from the carcass, but his riddle was his foolishness.
+- **While you were ministering** — In the Passion rendering, Jesus watched Satan topple while the seventy ministered; their testimony was not news to Him. Rejoice that names are written in heaven; cooking up testimonies leads to pride.
+- **Authority applied out there** — Devils subject through Jesus' name is authority, and authority works when applied in darkness, not by knowledge in the church hall. The problem is a knowledge problem; light leaves darkness no airport to land.
+- **Behold** — "Behold, I give unto you power" means see with the inner eye daily: authority given, victory, light and greatness, not problems and failure. He beheld a city and the world listening when the site was forest, while eighty-five percent who could not behold left.
+- **Serpents, scorpions and antivenom** — These are prophetic words, not literal creatures; eternal life in the believer is antivenom, as Paul survived the viper in Acts 28. Eyes must open for revelation, not only prophecy for cash.
+- **Jurisdictional authority** — Authority has a boundary and is territory-determined. Know your boundary as wife, donor or minister; the use of authority is more important than the knowledge of having it.
+- **John's baptism identified Jesus** — John's thousands of baptisms were not a doctrine for heaven but a means of identifying one man, after which he resigned. No man born of a woman is greater than John, yet the least in the kingdom is greater.
+- **Eli and Balaam generations** — An Eli priesthood prophesies hand to mouth for food and seed; a Balaam issue prophesies for the reward of divination. Neither lives by faith.
+- **An idol is nothing** — First Corinthians 8:4: "we know" is consciousness that an idol is nothing and there is no other God but one. Seen as poison it is poison; seen as nothing there is nothing, for we give it a name.
+- **Only one God** — First Timothy 2:5: meditate three months on one God, with no other god to fight or fear. The man Christ Jesus order shows Paul met Christ, the product, before Jesus who sacrificed; Christ is not Jesus's surname, and believers are in Christ, not in Jesus.
+- **Purpose stronger than tradition** — John, a high priest's son with Hophni and Phinehas's privilege, left temple comfort for Jordan because purpose is stronger than culture. Zacharias's mouth was shut lest he abort God's pregnancy, which is purpose and calling.
+- **Do not leave without meeting someone** — "Behold the Lamb of God" cost John two members instantly. Leave only to a prepared someone and a higher system, or you will meet Satan.
+- **Jesus had a house** — "No place to lay my head" spoke of an itinerant ministry, not homelessness; Jesus dwelt in Capernaum by the sea in fulfilment of Isaiah 9, and no marine demon troubled His house.
+- **The devil returns through men** — Leaving Jesus for a while, Satan entered Peter, who trusted the sword and cut off Malchus's ear; Jesus put it back without praying. Moses likewise needed an empowered rod, not one-by-one killing.
+- **Greater than John** — John alone witnessed Father, Son and Holy Ghost meeting on Jesus at Jordan and did not die, greater than Abraham, Moses or Noah. Yet the least new creation, changed and equipped by God, is greater than John.
+- **Complete in Him** — The fullness of the Godhead dwells in the believer bodily; complete in Christ, head of principalities and powers, nothing missing. He who knew no sin was made sin as we were made righteous, and of His fullness we received grace for grace.
+- **Boundaries bring preservation** — Learning the boundaries of authority brings preservation and isolation. Follow mentors according to your wiring; a power calling under anti-power teaching will die, and children already show their callings at home.
+- **John left his boundary** — John was not preserved once he left Jordan for the palace and gave pastoral counsel on Herod's marriage. Herodias demanded his head, equivalent to a kingdom, and the generational voice was lost, as Jezebel chased Elijah.
+- **Offence** — In prison John expected release and sent to ask if Jesus was the Messiah; the same people who cried Hosanna cried crucify Him. Beware men's praises and do things as unto God, not eye service.
+- **Know your jurisdiction** — A married woman must not control her brother's home, a pastor must mind his business, and words spoken outside your authority will be tried by forces. Availability is not connectivity, as a pole and wire may carry no current.
+- **Incubated for purpose** — Samson was a Nazarite from the womb, no razor on his head; men are taken by the spirit that incubates them for purpose. Ask what your audience, boundary and jurisdiction are instead of copying others.
+- **Entry points** — His mandate is to unveil the power of Christ and release the supernatural through teaching and worship, while his spiritual father's entry is prophetic prayer. Know your entry point and your place of incubation.
+- **Authorised and unauthorised authority** — Numbers 23: Balaam was commanded to bless and could not reverse it, and there is no enchantment against Jacob. Wrong belief authorises demons into a new creation's life; an authorised belief system clears them off.
+
+## Scripture references
+- Luke 10:18-19 — "And he said unto them, I beheld Satan as lightning fall from heaven." (quoted)
+- Ephesians 4:11 — "And he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers;" (quoted)
+- Romans 10:1-3 — "Brethren, my heart’s desire and prayer to God for Israel is, that they might be saved." (quoted in substance)
+- Genesis 2:7 — "And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; a..." (quoted in substance)
+- Genesis 2:21-23 — "And the LORD God caused a deep sleep to fall upon Adam, and he slept: and he took one of his ribs, and clos..." (quoted in substance)
+- Hebrews 12:2 — "Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured th..." (quoted in substance)
+- Psalm 19:1-2 — "The heavens declare the glory of God; and the firmament sheweth his handywork." (quoted)
+- 1 Corinthians 13:9 — "For we know in part, and we prophesy in part." (quoted in substance)
+- Psalm 63:6 — "When I remember thee upon my bed, and meditate on thee in the night watches." (quoted in substance)
+- Galatians 5:19-21 — "Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness," (quoted)
+- Isaiah 14:12 — "How art thou fallen from heaven, O Lucifer, son of the morning! how art thou cut down to the ground, which ..." (quoted in substance)
+- Revelation 22:16 — "I Jesus have sent mine angel to testify unto you these things in the churches. I am the root and the offspr..." (quoted in substance)
+- Ezekiel 28:15 — "Thou wast perfect in thy ways from the day that thou wast created, till iniquity was found in thee." (quoted in substance)
+- Ezekiel 28:14 — "Thou art the anointed cherub that covereth; and I have set thee so: thou wast upon the holy mountain of God..." (quoted)
+- Luke 4:14 — "And Jesus returned in the power of the Spirit into Galilee: and there went out a fame of him through all th..." (quoted in substance)
+- Genesis 1:26-27 — "And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of..." (quoted in substance)
+- Job 38:4 — "Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding." (quoted in substance)
+- Genesis 1:1 — "In the beginning God created the heaven and the earth." (quoted)
+- Isaiah 14:13-14 — "For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God..." (quoted in substance)
+- Proverbs 10:22 — "The blessing of the LORD, it maketh rich, and he addeth no sorrow with it." (quoted)
+- Exodus 33:18-20 — "And he said, I beseech thee, shew me thy glory." (quoted in substance)
+- Galatians 2:20 — "I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me: and the life which I n..." (quoted in substance)
+- Matthew 9:17 — "Neither do men put new wine into old bottles: else the bottles break, and the wine runneth out, and the bot..." (quoted in substance)
+- Job 1:6 — "Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also am..." (quoted in substance)
+- Daniel 4:13 — "I saw in the visions of my head upon my bed, and, behold, a watcher and an holy one came down from heaven;" (quoted in substance)
+- Matthew 2:1-2 — "Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king, behold, there came wise men f..." (quoted in substance)
+- Galatians 3:3 — "Are ye so foolish? having begun in the Spirit, are ye now made perfect by the flesh?" (quoted in substance)
+- Revelation 3:7 — "And to the angel of the church in Philadelphia write; These things saith he that is holy, he that is true, ..." (quoted in substance)
+- 2 Corinthians 10:4-5 — "(For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)" (quoted in substance)
+- Luke 10:10 — "But into whatsoever city ye enter, and they receive you not, go your ways out into the streets of the same,..." (quoted)
+- John 5:39 — "Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me." (quoted in substance)
+- Luke 10:1 — "After these things the Lord appointed other seventy also, and sent them two and two before his face into ev..." (quoted)
+- Luke 10:2 — "Therefore said he unto them, The harvest truly is great, but the labourers are few: pray ye therefore the L..." (quoted in substance)
+- Luke 10:3 — "Go your ways: behold, I send you forth as lambs among wolves." (quoted)
+- Luke 10:4 — "Carry neither purse, nor scrip, nor shoes: and salute no man by the way." (quoted)
+- Isaiah 26:3 — "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee." (quoted)
+- Judges 14:5-6 — "Then went Samson down, and his father and his mother, to Timnath, and came to the vineyards of Timnath: and..." (quoted in substance)
+- Judges 14:8-9 — "And after a time he returned to take her, and he turned aside to see the carcase of the lion: and, behold, ..." (quoted in substance)
+- Esther 6:1 — "On that night could not the king sleep, and he commanded to bring the book of records of the chronicles; an..." (quoted in substance)
+- Luke 10:5 — "And into whatsoever house ye enter, first say, Peace be to this house." (quoted)
+- Luke 10:20 — "Notwithstanding in this rejoice not, that the spirits are subject unto you; but rather rejoice, because you..." (quoted in substance)
+- Luke 10:16 — "He that heareth you heareth me; and he that despiseth you despiseth me; and he that despiseth me despiseth ..." (quoted)
+- Luke 10:17 — "And the seventy returned again with joy, saying, Lord, even the devils are subject unto us through thy name." (quoted)
+- Acts 28:3-5 — "And when Paul had gathered a bundle of sticks, and laid them on the fire, there came a viper out of the hea..." (quoted in substance)
+- Matthew 11:11 — "Verily I say unto you, Among them that are born of women there hath not risen a greater than John the Bapti..." (quoted in substance)
+- 1 Samuel 2:36 — "And it shall come to pass, that every one that is left in thine house shall come and crouch to him for a pi..." (quoted in substance)
+- 2 Peter 2:15 — "Which have forsaken the right way, and are gone astray, following the way of Balaam the son of Bosor, who l..." (quoted in substance)
+- John 1:29 — "The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin..." (quoted)
+- 1 Corinthians 8:4 — "As concerning therefore the eating of those things that are offered in sacrifice unto idols, we know that a..." (quoted)
+- 1 Timothy 2:5 — "For there is one God, and one mediator between God and men, the man Christ Jesus;" (quoted)
+- 2 Corinthians 5:17 — "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are..." (quoted in substance)
+- Luke 1:20 — "And, behold, thou shalt be dumb, and not able to speak, until the day that these things shall be performed,..." (quoted in substance)
+- Luke 1:64 — "And his mouth was opened immediately, and his tongue loosed, and he spake, and praised God." (quoted in substance)
+- Genesis 7:11 — "In the six hundredth year of Noah’s life, in the second month, the seventeenth day of the month, the same d..." (quoted in substance)
+- Matthew 8:20 — "And Jesus saith unto him, The foxes have holes, and the birds of the air have nests; but the Son of man hat..." (quoted in substance)
+- Isaiah 9:1-2 — "Nevertheless the dimness shall not be such as was in her vexation, when at the first he lightly afflicted t..." (quoted)
+- Matthew 4:14-16 — "That it might be fulfilled which was spoken by Esaias the prophet, saying," (quoted)
+- Matthew 4:10 — "Then saith Jesus unto him, Get thee hence, Satan: for it is written, Thou shalt worship the Lord thy God, a..." (quoted in substance)
+- Matthew 4:11 — "Then the devil leaveth him, and, behold, angels came and ministered unto him." (quoted)
+- Luke 4:13 — "And when the devil had ended all the temptation, he departed from him for a season." (quoted in substance)
+- Matthew 16:22-23 — "Then Peter took him, and began to rebuke him, saying, Be it far from thee, Lord: this shall not be unto thee." (quoted in substance)
+- Luke 22:50-51 — "And one of them smote the servant of the high priest, and cut off his right ear." (quoted in substance)
+- Exodus 4:17 — "And thou shalt take this rod in thine hand, wherewith thou shalt do signs." (quoted in substance)
+- Matthew 4:12-13 — "Now when Jesus had heard that John was cast into prison, he departed into Galilee;" (quoted)
+- Mark 2:1-4 — "And again he entered into Capernaum after some days; and it was noised that he was in the house." (quoted in substance)
+- John 1:32-34 — "And John bare record, saying, I saw the Spirit descending from heaven like a dove, and it abode upon him." (quoted in substance)
+- Colossians 2:9-10 — "For in him dwelleth all the fulness of the Godhead bodily." (quoted in substance)
+- 2 Corinthians 5:21 — "For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him." (quoted in substance)
+- John 1:16 — "And of his fulness have all we received, and grace for grace." (quoted in substance)
+- Revelation 4:7 — "And the first beast was like a lion, and the second beast like a calf, and the third beast had a face as a ..." (quoted in substance)
+- Matthew 17:5 — "While he yet spake, behold, a bright cloud overshadowed them: and behold a voice out of the cloud, which sa..." (quoted in substance)
+- Job 1:18-19 — "While he was yet speaking, there came also another, and said, Thy sons and thy daughters were eating and dr..." (quoted in substance)
+- Matthew 14:3-4 — "For Herod had laid hold on John, and bound him, and put him in prison for Herodias’ sake, his brother Phili..." (quoted in substance)
+- Luke 1:17 — "And he shall go before him in the spirit and power of Elias, to turn the hearts of the fathers to the child..." (quoted in substance)
+- 1 Kings 19:1-3 — "And Ahab told Jezebel all that Elijah had done, and withal how he had slain all the prophets with the sword." (quoted in substance)
+- Matthew 11:2-3 — "Now when John had heard in the prison the works of Christ, he sent two of his disciples," (quoted in substance)
+- Matthew 21:9 — "And the multitudes that went before, and that followed, cried, saying, Hosanna to the Son of David: Blessed..." (quoted in substance)
+- Matthew 27:22-23 — "Pilate saith unto them, What shall I do then with Jesus which is called Christ? They all say unto him, Let ..." (quoted in substance)
+- Colossians 3:23 — "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;" (quoted in substance)
+- Matthew 19:6 — "Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put a..." (quoted in substance)
+- Judges 13:5 — "For, lo, thou shalt conceive, and bear a son; and no razor shall come on his head: for the child shall be a..." (quoted in substance)
+- Numbers 23:20 — "Behold, I have received commandment to bless: and he hath blessed; and I cannot reverse it." (quoted in substance)
+- Numbers 23:23 — "Surely there is no enchantment against Jacob, neither is there any divination against Israel: according to ..." (quoted in substance)
+
+## Key quotes
+- "Teaching is the only avenue by which you can genuinely, without any error, mingle in the realm of God."
+- "You have no excuse to fail, because you have been divinely programmed for success."
+- "Witchcraft does not begin as witchcraft; it starts as a work of the flesh."
+- "God did not create him as Satan; God created him as Lucifer, and he turned himself into Satan."
+- "Glory is meant for dead men."
+- "Strongholds are not demons; they are culture, tradition, ideology and perception that you have allowed to accumulate over time."
+- "If you follow what is written, you do not need to hear the voice of God; you know, because it is written, it is done."
+- "Authority cannot work in you because you have knowledge; it is the application of authority that makes you see it work."
+- "The problem of man is a knowledge problem, not a demon problem."
+- "Do not behold problems; see victory everywhere, see light into your day, see greatness into your future."
+- "Every authority is territory-determined."
+- "Purpose is stronger than culture and tradition."
+- "Learning to know the boundaries of authority brings preservation and isolation."
+- "Availability is not connectivity."
+- "God is not a God of chance; He is a God of purpose."
+- "You can be born again and believe in the wrong thing, and you will still be struggling."
