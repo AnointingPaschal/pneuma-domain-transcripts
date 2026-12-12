@@ -274,6 +274,82 @@ def main():
             entry["uses"].append({"title": e["display_title"], "file": e["_file"],
                                    "date": fmt_date(e["upload_date"]), "note": s["note"]})
 
+    # ---- merge overlapping references so no verse repeats on the page ----
+    # (user instruction 2026-12-12: Genesis 1:1, 1:1-2, 1:1-3, 1:2 ... were
+    # separate cards repeating the same verse text. Overlapping ranges now
+    # become ONE card covering the union, with every message's explanation.)
+    import verse_lookup as VL
+    _kjv = VL.load()
+
+    def parse_ref(ref):
+        m = re.match(r"^(.+?)\s+(\d+):(.+)$", ref.strip())
+        if not m:
+            return None
+        book = m.group(1).strip()
+        if book == "Psalm":
+            book = "Psalms"
+        ch, ivs = int(m.group(2)), []
+        for part in m.group(3).split(","):
+            mm = re.match(r"^(\d+)(?:\s*[-\u2013\u2014]\s*(?:(\d+):)?(\d+))?$", part.strip())
+            if not mm:
+                return None
+            v1 = int(mm.group(1))
+            ec = int(mm.group(2)) if mm.group(2) else ch
+            ev = int(mm.group(3)) if mm.group(3) else v1
+            ivs.append((ch, v1, ec, ev))
+        return book, ivs
+
+    _entries = []
+    for _e in by_ref.values():
+        _parsed = parse_ref(_e["ref"])
+        if not _parsed:
+            _entries.append(_e)
+            continue
+        _book, _ivs = _parsed
+        for _iv in _ivs:
+            _x = dict(_e, _book=_book, _iv=_iv, uses=list(_e["uses"]))
+            _entries.append(_x)
+    _entries.sort(key=lambda e: (BOOK_ORDER.index(e["_book"]) if e.get("_book") in BOOK_ORDER else 99,
+                                 e.get("_iv", (0, 0, 0, 0))))
+    _merged = []
+    for _e in _entries:
+        if "_iv" not in _e:
+            _merged.append(_e)
+            continue
+        if (_merged and _merged[-1].get("_book") == _e["_book"]
+                and _merged[-1]["_iv"][2:] >= _e["_iv"][:2]):  # shares a verse
+            _cur = _merged[-1]
+            _end = max(_cur["_iv"][2:], _e["_iv"][2:])
+            _cur["_iv"] = (_cur["_iv"][0], _cur["_iv"][1], _end[0], _end[1])
+            _cur["uses"].extend(_e["uses"])
+        else:
+            _merged.append(_e)
+    for _e in _merged:
+        if "_iv" not in _e:
+            continue
+        _sc, _sv, _ec, _ev = _e["_iv"]
+        if (_sc, _sv) == (_ec, _ev):
+            _e["ref"] = f"{_e['_book']} {_sc}:{_sv}"
+        elif _sc == _ec:
+            _e["ref"] = f"{_e['_book']} {_sc}:{_sv}-{_ev}"
+        else:
+            _e["ref"] = f"{_e['_book']} {_sc}:{_sv}-{_ec}:{_ev}"
+        try:
+            _name, _ch, _verses = VL.lookup(_kjv, _e["ref"])
+            _e["verse"] = " ".join(txt if len(_verses) == 1 else f"{num} {txt}"
+                                   for num, txt in _verses)
+        except ValueError:
+            pass  # keep the verse text from scriptures.md
+        _by_file = {}
+        for _u in _e["uses"]:
+            if _u["file"] in _by_file:
+                _prev = _by_file[_u["file"]]
+                if _u["note"] and _u["note"] not in _prev["note"]:
+                    _prev["note"] = (_prev["note"] + " " + _u["note"]).strip()
+            else:
+                _by_file[_u["file"]] = dict(_u)
+        _e["uses"] = list(_by_file.values())
+
     def ref_sort(entry):
         m = re.match(r"^(.+?)\s+(\d+)(?:\s*:\s*(\d+))?", entry["ref"])
         if not m:
@@ -285,7 +361,7 @@ def main():
         return (order, int(m.group(2)), int(m.group(3) or 0), entry["ref"])
 
     groups = []
-    for entry in sorted(by_ref.values(), key=ref_sort):
+    for entry in sorted(_merged, key=ref_sort):
         m = re.match(r"^(.+?)\s+\d+", entry["ref"])
         book = m.group(1).strip() if m else "Other"
         if book == "Psalm":
