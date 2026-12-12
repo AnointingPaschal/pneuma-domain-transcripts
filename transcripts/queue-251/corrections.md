@@ -1,0 +1,52 @@
+# Corrections / uncertain decodes — Queue 251
+
+Caption quality: poor in stretches. Nigerian English and Pidgin are badly misheard, names and places are often garbled, and several personal illustrations survive only in outline. Every sentence was decoded by sense against the surrounding teaching; scripture quotations were completed to standard wording, with the Amplified, Amplified Classic and The Message readings kept as read. 8 [unclear] markers remain where the words could not be recovered. Significant decodes, by timestamp:
+
+- 27:53 "irm Apostolic Network" rendered "HIRAN Apostolic Network" from the video title and context.
+- 29:39–29:59 "the great isra" rendered "great Israel"; the party-shooting and recent-attack references kept general, as spoken.
+- 30:32–30:52 "state service person" rendered "Secret Service person/personnel" — the people who protect the United States president, after the former president was shot while campaigning (30:12–30:26). Confident decode.
+- 30:52 "it was Alami" rendered "it was alarming" (probable). 31:02–31:12, Marines staying under water two minutes, kept as spoken; not verified.
+- 32:06 "Jerusalem news line" rendered "Jerusalem News Line", his named good-news channel; exact name uncertain.
+- 32:41–32:50 "people you tagged so spiritual… he Wass you down" rendered "people you have tagged as so spiritual… it wears you down".
+- 34:28–34:54 and 35:32–35:36 "be un unded AB undoubted", "my quest is accomplished" and "denied the word of power" rendered from the Amplified and Amplified Classic wording of John 16:33, including "I have deprived it of power to harm you"; "word" is "world" throughout 35:04–37:13.
+- 35:04–35:11 "we are being of two words" rendered "we are beings of two worlds".
+- 36:50–36:56 "talking of security and a he said then the Earth shall come" rendered "when they are talking of peace and safety, then sudden destruction will come" (1 Thessalonians 5:3 sense; moderately uncertain, and he attributes it to Jesus).
+- 37:04 "every Bor wants to protect you" rendered "everybody wants to protect you".
+- 37:13–37:28 Proverbs 18:10 caption "runneth into you and they are saved" corrected to standard King James wording.
+- 38:58–39:12 "enter Ken / smoke Cano" and "otion" rendered "entered a canoe / small canoe" and "ocean".
+- 41:02–41:16 fragmentary opening rendered "Why was He sleeping?" from context.
+- 42:05–42:14 "in theold" rendered "in the old" (Old Testament); his phrase "substitute for judgment" kept.
+- 49:49–50:15 chicken illustration: "by law you own them" (caption "you H them") and "the devil is your [owner]", the final word supplied from the ownership context; sense clear, exact wording uncertain.
+- 51:01 "a apology of a place in the hold" rendered "a typology of a place in the old" (compare "typology of Jesus", 54:33). 51:19 "we as SN we carry our own house" rendered "we as snails carry our own house".
+- 52:57–53:05 daughter illustration partly garbled; rendered to its sense — fear that his daughter will be messed up as she grows because of his past.
+- 58:13–59:36 snake story heavily garbled: who "she" is (wife or household member) is not stated; the sequence is reconstructed minimally — phone light, checking the compound, a snake waiting, her call to him, the snake unable to move, he killed it — with one [unclear]. "I was sharing with our father" kept as heard.
+- 59:46 "phist" rendered "physicist"; the textbook illustration's sense is clear.
+- 01:00:30 "beer… cash" rendered "bear… catch", the standard 1 Samuel 17 sense.
+- 01:05:32–01:05:55 "no fo in our car" rendered "no fuel in our car", the security man's excuse; uncertain.
+- 01:14:46 animal name in the lion illustration unintelligible ("taking down EOS"); rendered generally, keeping the clear giraffes and elephants.
+- 01:16:14 "snake that carry his house" clarified by the preacher himself as the snail (01:17:14 onwards); rendered "snail" throughout.
+- 01:21:10 and 01:23:03–01:23:07 twelve legions stated as 36,000 angels both times, although 6,000 × 12 = 72,000; preserved as spoken, not silently corrected.
+- 01:21:40 "living in Justin" — place name unintelligible, rendered [unclear]; possibly a Jos-area name, not guessed.
+- 01:22:05 "two empty be dark… they flare" rendered "two entities; they were dark, darker than the darkness… they fled", from context.
+- 01:22:53 and 01:24:05 the adjective before "witch" is unintelligible both times; rendered simply "an ordinary witch" without inventing the qualifier.
+- 01:25:19 "eye tension" rendered high-tension power line; clear from context.
+- 01:26:34–01:26:39 source of the "devils cover their face" saying unintelligible; rendered "Somebody said something" rather than naming a person.
+- 01:27:55 "devil can beckish" rendered "the devil can be tricky", from the deception context. 01:28:47 "you've been ning a consciousness of attack" rendered "living in a consciousness of attack". 01:29:13 "people in the hold" rendered people in the city of refuge, from the avenger-of-blood clause.
+- 01:30:58–01:31:17 public-bus prayer journey destination unintelligible ("Lagos toja / Lagos to on", possibly Onitsha, not guessed); rendered [unclear] three times.
+- 01:31:41 "Prophet uh gas" — Elisha's servant is not clearly named in the captions, so rendered "Elisha and his servant" without naming Gehazi.
+- 01:33:28 "because you heard Ros shidy saying it" — name unintelligible, rendered [unclear].
+- 01:37:05 "I was seeing half" — fragment unintelligible, retained with [unclear] and completed from the surrounding story.
+- 01:39:57 "I will march 170" kept as spoken; understood as driving at 170 in confidence because angels stand guard, unit not stated.
+- 01:40:34 "Pastor C" — name truncated in the captions, kept as "Pastor C".
+- 01:41:42 "arroy everywhere surrounded by Earth" rendered asteroids surrounding the earth. 01:42:46–01:42:55 oxygen and height figures garbled; rendered generally, no figure invented. 01:43:07–01:43:21 higher, colder and sun passage rendered to its evident sense.
+- 01:44:17–01:44:24 Maggi and seasoning passage: "refus to come" rendered sickness refuses to come.
+- 01:46:19–01:46:24 "nmpc girl she call my wife that she should come and kill that they have four" rendered as an NYSC girl calling his wife to come, that they had food; low confidence.
+- 01:46:40–01:46:49 trailer testimony sequence garbled; rendered minimally without inventing detail. 01:47:06 "connect injection" rendered collect the injection.
+- 01:49:04 "see can I take him pray the prayer" rendered "Can I tell you? Pray the prayer".
+- 01:53:39–01:53:53 "something they have sold/sown in us… because we are common/coming here when they see us they will respect us" rendered tentatively; sense uncertain.
+- 01:55:09 "he has a sister" rendered "he has a system", from the AK-47 advantage illustration. 01:55:46–01:55:49 "if he ENT his phone" rendered "if he replies", of his text to the Apostle.
+- 01:58:48–01:58:54 "Moy whatever" unintelligible; omitted as a fragment, the sentence completed from the following clause.
+- 01:59:25–01:59:34 covenant of life and immortality sentence: the negation ("that will not be prevailing") is inferred from his alignment argument; the captions lack a clear "not".
+- 01:59:56 "Angel of the m k" — one [unclear] retained.
+- Galatians 3:27 is misheard as "Galatians 3:37" (about 01:16:41); the verse quoted is 3:27, and the true reference is used.
+- Speaker identity: the captions never name the teacher; he is not Apostle Borngreat Clement, whom he calls "our father" and "my man of God" and under whom he was ordained. Credited as a minister of Pneuma Domain Ministry, name not stated in the captions; see notes.md for the evidence.

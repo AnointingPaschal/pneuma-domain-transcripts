@@ -1,0 +1,50 @@
+# Corrections / uncertain decodes — Queue 258
+
+Caption quality is poor throughout: Nigerian English and Pidgin are heavily misheard, and names, place names and idioms are especially unreliable. Every sentence was decoded by sense; fragments were completed only where the sense was clear and dropped where cryptic. 37 [unclear] markers remain where sense could not be recovered without guessing. Significant decodes, by timestamp:
+
+- 03:55–06:01 — Heavily garbled passage (body/Mary/Jesus, Genesis 3). Only the intelligible Genesis 3 teaching is rendered, with two [unclear] markers; "the word concerning Jesus was not released the day the angel came" is rendered by sense.
+- 07:48 — "EAC installation" dropped as unintelligible; SU rendered as Scripture Union.
+- 10:25–10:44 — "VIO" kept as Vehicle Inspection Officers; "banished from standing on the road" by sense.
+- 10:47–11:04 — "Reverend Victor Mark" name and ministry uncertain, rendered as heard; "Sol Airline" decoded as Sosoliso Airlines by sense (crash/closure).
+- 11:44 — "dimension of miatures" rendered "dimension of mixtures" by sense.
+- 12:34–13:09 — Song lyrics garbled; rendered by sense as criticism of a song confining believers to where good things are.
+- 13:45–13:55 — CMML church place name unintelligible; rendered as CMML church only.
+- 14:12–14:45 — Interpreter and car-dream story details rendered by sense.
+- 20:21–20:48 — Mango wording garbled; the "man, go" split-spelling decode is clear from context.
+- 22:40–22:56 — T.D. Jakes and Apostle Johnson Suleman decoded by sense from garbled captions.
+- 24:09–25:24 — Taraba meeting story heavily garbled: father in Taraba, PA to an evangelist, military man, Pastor Dr Paul kept as spoken; identities uncertain. Village crusade in Abuja by sense.
+- 26:58–27:03 — Elder proverb completed by sense: "what an elder sits down to see, if a child climbs to the top of the roof, he will not see it."
+- 29:01 — "physitis" rendered as his coined "Pharisee-itis" (mind inflamed by the Pharisee system), kept as his coinage.
+- 29:37 — Captions read "Exodus chapter 7" for the law-demand quotation; the words belong to Exodus 19:8 and the tablets of Exodus 20. The true reference is kept and the discrepancy flagged, not silently corrected in the body.
+- 30:05–30:18 — "Opera and root" decoded as Orpah and Ruth; "two arm robber" as the two robbers; "give up or giving" as give up or give in.
+- 37:25 — "three realms in the realm of beholding" kept as spoken; the outline is completed from about 01:13:44 (person, perception, provision).
+- 38:18 — "no iot" rendered "no iota." 39:24 — "B Haram" rendered Boko Haram. 39:38 — "argument" rendered "augment" with [unclear] retained.
+- 40:41–41:47 — Joy restaurant owner unnamed; St Teresa schooling and uncle's father's house as heard; food-scientist and microbes banter partly garbled, rendered by sense.
+- 42:09–42:29 — Altar and angels line garbled with one [unclear]; "real auor" rendered "real altar."
+- 42:49–42:55 — "Pastor chaki" rendered Pastor Chris (faith definition); uncertain, flagged.
+- 43:02–43:51 — "Esa" name, federal job and an item kept with [unclear]; a loyalty/tolerance phrase kept with [unclear]. Andrew (secretary) as heard.
+- 45:06–46:41 — Vapour/cloud settling a quarrel and age/hurry lines partly garbled, rendered by sense.
+- 47:19–48:27 — The pastor's name ("kilom/Kilome" in captions) is left [unclear] rather than guessed; trousers, miracle era, Pastor Chris friendship, curled hair and bleach, and the choir he raised are rendered by sense. "John" surname, a city name and a choir phrase are garbled or [unclear]. Zoe kept as heard.
+- 48:51–49:58 — One word left [unclear]; the gods/dogs line rendered by sense.
+- 50:05–50:55 — "Associate of a God kind" kept; a garbled phrase omitted; an animal-that-will-call word and part of a "talking Christian father" phrase left [unclear].
+- 51:12–51:49 — "B Secretary" rendered "physical secretary"; a name ("Jerry") omitted with [unclear] retained in the rendering.
+- 52:35–54:17 — Student anecdotes: roommate and cousin names garbled; Pidgin lines rendered in standard English keeping the sense; "eye of the [unclear]" retained.
+- 55:07–56:20 — "Fourth dimension by Yo" decoded confidently as The Fourth Dimension by Yonggi Cho; fellowship name and a cloth phrase left [unclear].
+- 57:10–59:28 — Chinese-language and medicine/housemanship lines rendered by sense; "88 of results" rendered "acres of results"; an "11 Step" phrase left [unclear].
+- 01:00:31–01:01:33 — Lagos hotel story badly misheard: friend's name, employer, place flown from, hotel area and Enugu bus-stop names (Pleasure, Super) uncertain; sense kept with [unclear] markers. Schooling/work geography rendered North and East with [unclear].
+- 01:03:22–01:05:20 — Second Muslim convert's name omitted and place left [unclear]; daughter's award/exam rendered with [unclear] and "at fourteen or fifteen" for an uncertain figure.
+- 01:06:34–01:09:23 — School, projector and homeschool illustration garbled, rendered by sense. "Sophia" kept as spoken; her identity is not established in this span and is not assumed. Number of cars given away uncertain and omitted.
+- 01:10:19–01:11:20 — A school-owners phrase unintelligible and omitted; Michael story place/hostel rendered with [unclear]; UNN and mechanical engineering kept as heard.
+- 01:14:18–01:16:11 — "Money in this land" possibly a place name; the bishop in America and the Bishop/Papa of the UK/Russia sayings kept unattributed because identities are uncertain. "Fill my cup, Lord" rendered as the hymn quotation inside the teaching illustration.
+- 01:16:38–01:17:27 — Land and River Niger story: place and bishop's name left [unclear]; boat, killings, graves and charm details rendered by sense.
+- 01:20:12–01:22:33 — Bishop-in-rain and bank-manager story, food list (shawarma, chilled Coke, hot dog, Cold Stone ice cream) and phone-call/language story rendered by sense; identities uncertain.
+- 01:22:42 and 01:23:22 — "On auction" rendered "in correction / openly"; possibly a local idiom or "on the altar." Flagged.
+- 01:24:36 — "Knowing you is loving you like the SL of Christ" rendered "slogan of Christ" in a Christ Embassy context; uncertain.
+- 01:25:43–01:28:33 — Calling-account places unintelligible with one [unclear] kept; army officer's wife and 2009 kept as heard; "prophetic office is too raw" by sense. Genesis 24: the preacher said "donkey"; the body renders "camel" to match the standard text. Boyfriend/lecturer chronology (SS1, 200 level) kept as heard.
+- 01:30:01–01:32:18 — Mechanic illustration car make (probably Peugeot) not stated because captions are broken; "you will soon become [unclear]" for the extinction of a church that refuses to shift online; retirement place names rendered cautiously with [unclear].
+- 01:35:37 — "Dr Paul" surname not captioned (inside skipped prophecy); not guessed.
+- 01:38:49–01:40:56 — Garbled Yahoo-wealth illustration omitted entirely rather than invented; the kept warning about three who died dashing out their houses, "the devil that deceived them" and "time gate in the eternal [unclear]" are rendered by sense and remain uncertain.
+- 01:41:49–01:43:40 — "Good wife that is not [unclear]" retained; pregnancy/attachment illustration fragmentary and rendered by sense; Highlander colour and leather details partly garbled.
+- 01:45:55–01:46:46 — Date and "second king" reference unintelligible and skipped; "some of you pray for things your mind cannot [unclear]" kept with [unclear] because the sentence is incomplete in captions.
+- 01:49:42–01:50:24 — "God wants us to grow progressively, not [unclear]" — the contrast word is lost; "it took me seven years to [unclear] this ministry" probably "build/incubate," kept with [unclear].
+- Figures kept as spoken include: ten thousand naira, 9:00 a.m., two years in Abuja, about three children, age gaps of five to ten years, 9:00 p.m. and 6:00 p.m., ten years of marriage, three years to the church's height, five kilometres of visual acuity, two thousand for wedding support, a thousand wives for Solomon (his figure; the standard text elsewhere gives 700 wives and 300 concubines), three or four schools started, seven years, three or four weeks of workers, six months of fasting, every five years the world system changes, four days in the shop, five and nine years to retirement, one year and eight months, Highlander 2023 against 2006/2007 models, eleven o'clock customers, six months and six girls, and seven years before inviting guest ministers.

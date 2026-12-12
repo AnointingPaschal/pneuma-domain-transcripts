@@ -1,0 +1,139 @@
+# Notable Points — Sustaining Growth by Glorification
+
+Speaker: Apostle Borngreat Clement · Uploaded 22 October 2024 · Preaching 18:48 – 01:42:09
+
+## Points
+
+- **Consciousness settles matters** — A certain man in the Bible said, "The Lord is here, and I did not know it" (Genesis 28:16). God's presence is a function of consciousness, and consciousness is what settles matters in the life of an individual.
+- **Sustaining growth by glorification** — He announced the topic at 20:20. As a proclaimer, he does not only expose people to the realm of glorification; as he teaches, it is happening to them, and God confirms what he says on the spot.
+- **Growth is different from bursting** — Seven, eight years ago the ministry burst, and that is not growth. In the calendar of Heaven the answer to escape many hurdles is not growth; there is a pressure you can mount on the good things within you that will help them burst, placing a demand on your wiring.
+- **Stop waiting for visitation** — Believers have not placed demand on what God deposited in them and religiously wait for God to visit, hence topics like divine visitation. The anointing can cause things to happen, but you can deliberately master certain atmospheres.
+- **Anointed Jesus, glorified Jesus** — Jesus of Nazareth was anointed (Acts 10:38) and also glorified; choose where you belong, and where we belong is the glorified realm. We were raised together with Him (Ephesians 2:6), born after the resurrection into an atmosphere called glory, while the Church has stayed in anointing too long.
+- **Glory is a realm, not a prayer point** — Brethren still pray, "Lord, I want to see Your glory," but you are not Moses; you access it through dispensation. Visiting his secondary school and its dilapidated clinic, he felt the consciousness that he was there in another format: God is not just a being, God is a realm.
+- **Two takeoff verses** — Genesis 1:1 and John 1:1. Moses showed a doing God, so the Church adopted performance and thinks glory is accidental, produced by good worship or a long fast. John showed a being God, who He was before creating; the glory has always been there.
+- **Simplicity against complexity** — Struggle, a distant God to pray to, and Satan the god of this world (2 Corinthians 4:4) having elements to fight with come from misunderstanding glory. Step-by-step knowledge is still vital for renewal, the transformation of the mind (Romans 12:2).
+- **God is structure Himself** — Hagar in Genesis 21 sat a bowshot from Ishmael when the water finished. God does not have a structure; He is an organized structure Himself, and His aim is to mass-produce gods (Psalm 82:6) — you are more than His follower.
+- **Animal being, human being, God being** — A lion or goat cannot learn "A is for apple"; that learning is reserved for human beings, created in God's image and likeness (Genesis 1:26-27). Genesis 1:1 is not the beginning of God but of God as revealed to Moses; John saw what Moses did not see.
+- **A higher information in Nsukka** — Fathers warned him ministers hardly survive in Nsukka, offered to speak to the Vice-Chancellor about medical work, and planned to dash him a Mercedes; then God gave him a car. At Kakuri, Kaduna, on 4 June 2004, God told him to go forth and make permanent fruit — not that He would give fruit, but that he should make it.
+- **The spies' faded picture** — The spies truly saw giants, but their minds were empty of God's size, picture, capacity and integrity despite the Red Sea and Egypt's miracles, so the picture faded. He imprints an unfading picture: a being God and a doing God who first made you a god-being in His class.
+- **He used to be in heaven; He lives in you now** — Religion programmes a God in heaven to pray to and wait for; the gospel is that He lives in you now. Build this consciousness and in two weeks, without nineteen steps, you will thank the Lord. Satan fights believers sitting down to read and know who God is.
+- **Thanksgiving and the priest who eats** — Down here thanksgiving is admission, graduation or a major event, then yam and fowl are bought. "A mobile shrine with two legs, a tummy and a mouth — you do not eat? We eat on behalf of God."
+- **David rehearsed the picture** — When David met Goliath he was rehearsing killing the bear and the lion. There is nobody in the sky to pray to; heaven cannot contain God (1 Kings 8:27), He finished redemption, ascended, and at Pentecost came back to live in the believer. It takes Christ to walk with Christ.
+- **The second and last Adam** — A man in the garden fell, and another Man came in his similitude, Jesus, who went to the Cross; the victory was for the believer, not for God. Accept it in consciousness and meditate on it, and things happen on their own.
+- **No enchantment against Jacob** — A shrine fowl and a three-day dry fast only work on a mind bought into believing the arrow can touch you. Numbers 23:23: no enchantment, no divination against Jacob; it shall not prosper.
+- **Revelation, realisation, revolution** — Jacob left home blessed yet spent fourteen years struggling in Laban's house. Revelation gives birth to realisation, realisation to revolution, and revolution takes possession; do not stop at rhema.
+- **Where he is coming from** — His grandfather had thirteen wives and sixty-two children; his grandmother was the thirteenth wife and Clement, his father, the seventh child who survived and the only one who went to school. His father died when he was eleven; the grandfather was diabolically inclined, with bush babies as security guards. Then he got born again — who would he bring for family deliverance? It is a function of knowing whether you are recruited by a doing God or a being God.
+- **"But" cancels the finished work** — "If any man be in Christ, he is a new creation" (2 Corinthians 5:17). Preachers who add "but" switch from His realm to their realm, a performance God who needs your twenty-one days' dry fasting before He can act. You came out of His loins; as He said "Let there be light," you can say "Light, be."
+- **Decree, and speak to the mountain** — Job 22:28: "Thou shalt also decree a thing, and it shall be established unto thee." Jesus restated it as speaking to the mountain, not about it (Mark 11:23); talking about the problem amplifies it.
+- **The mystery now made known** — Colossians 1:26-27: the mystery hidden from Abraham, Noah and Deborah's generations is now revealed among the Gentiles, who are a wild olive tree (Romans 11:17), not biological Jews. Abraham himself was a Gentile; Terah set out first, and God's plan cannot change.
+- **Anointing intact amid contrary circumstances** — Elisha's bones raised the dead yet he died of sickness; Samson carried the city gate yet came down to Delilah's lap. Do not judge a man of God's anointing by an election contest or a struggle; he has been fortified.
+- **Hagar was on top of the water** — Her eyes opened to a well that was already there (Genesis 21:19); what she lacked was the ability to see it. Fruit is seen with the seed at planting, as farmers till at 5 a.m. trusting the God of seasons.
+- **The devil is a middleman** — His maternal grandmother bought goods cheaply on a major road at 5:30 a.m. and sold them in the market at double or three times the price; Satan farms nothing and manufactures nothing. He is a beggar, a nonsense, useless, homeless nonentity; rain brought to stop the meeting could not stop people who have a car, for there is dominion over rain.
+- **Dominion and the masquerade** — A masquerade has dominion only over those who trek or ride a bike; inside a car, they shift for you. With the light of revelation you are superior to the devil, his system, sickness and disease: "I have been glorified" (Romans 8:30).
+- **The glory life against smallness** — The glory life is a fortification against smallness and a life of abundance, the life the first Adam had before the fall. Knowledge was not the realm God intended; Genesis 1 was a proposal, chapter 2 a reality, chapter 3 the fall, and John 3 the solution — except a man be born again. Read the Bible with the eye of Christ and the glass of glory, not from the anointing realm of calling fire like Elijah.
+- **Healing from the glory realm** — With the lady with the bone issue he shifted consciousness, entered glory, and saw June, the month she nearly died; he did her healing in March for an April accident, because in glory you do not see people sick. Jesus' mission (Hebrews 2:10) was to remove sin as a barrier and reacquaint man with glory. Pastor Chris heals from that conscious shifting, joking with you while it happens.
+- **Moses refused the palace name** — Moses by faith refused to be called Pharaoh's daughter's son (Hebrews 11:24). Holy anger rises when they call you a mere human being or by your family name, because you know you are a spirit being, until it becomes a system of God running your life.
+- **Cooked from Jos** — His brother's wife has partnered and sent her tithe for over eighteen, nineteen years; branches are booming in Lagos and elsewhere. In his Jos student hostel he would not see the sun for fourteen days, lying speaking in tongues and telling returning classmates what was done in class.
+- **The ATM and bargaining in glory** — At a Keystone Bank ATM in Jos with one hundred and something naira, he switched into glory, meditated on Jesus feeding the five thousand, tapped 10,000 and money came out; repeating it failed because the consciousness had shifted. Enter glory with knowledge and love: knowledge is your bargaining strength, not only "Lord, I love You."
+- **Utterance, not falling** — When you fall under the power, go back and hear the utterance that came with the falling; that is where the victory is. The anointed Jesus opened Bartimaeus's eyes; the glorified Christ ate fish, passed through the wall and disappeared. Your life is hid in Christ (Colossians 3:3), so no witch can lock you and you are not kidnappable, until fear shifts your consciousness.
+- **Dream folders** — Burial stories and fellowship-death accounts create folders of the devil's knowledge beside folders of the Spirit's, so dreams start in church and end with a cat pursuing you. When you enter the realm of glory, you can put your dream on queue.
+- **Multiplication, not addition** — His theme verse, Jeremiah 30:19-20: thanksgiving and merriment shall proceed out of them, and God will multiply them. Addition is slow, multiplication is at speed — divine speed. Philippians 4:19 "supply" is God building a continual automated system, a loop like a factory, so alerts come without asking.
+- **Proclaimer of life and immortality** — He does not preach death here; he talks life and immortality, and members at seventy- and eighty-something still come to church. By one man sin entered and by another Man righteousness came (Romans 5); nobody died on the cross for you in part, with a litre of blood made up from your general overseer.
+- **Rhema, fire in the bones** — Catching a rhema shakes you; he would wake his wife at night, his first member, until she wondered if she married a madman or a gentleman. Jeremiah's fire in the bones (Jeremiah 20:9) against the militant and defeated churches: there is a triumphant church, and that is where he belongs.
+- **Abundance without fund-raising** — After a ten-minute meeting people came with an envelope of more than seven digits; his source cannot be on the congregation. Talk glory and you see glory; talk death and you see death.
+- **The red chair and consecration** — His brother's wife, pressured for a male child, sat on his red hostel chair where he talked to heaven, vibrated under the anointing without prayer, and two months later was pregnant. Functioning from glory makes you meticulous — consecration according to your own wiring, conduit, surface or cut-and-join, not another man's pattern.
+- **Pastor Martin and prophesying from glory** — Martin walked into his brother's house while he was praying and received what God said. Prophesy outside glory and you keep remembering what you told people; enter your head and you talk out of yourself.
+- **The resurrection shortened the distance** — No man rises without the consciousness of glory; self-consciousness about inadequacy and effort is the old covenant. Jeremiah prophesied, "I will multiply them, and they shall not be few; I will also glorify them," a glory the law of Moses could only produce in little measure, veiling Moses' face (2 Corinthians 3:7-11).
+- **The empty box at Obed-Edom's house** — The Philistines emptied the ark, yet because God identified with the box as His own, Obed-Edom's house prospered until the rumour reached David. David was a man after God's heart because his heart was quick to repent, and Abraham was God's friend because he believed, not by works (Genesis 15:6).
+- **Abraham's "Yahoo" works** — Abraham called Sarah his sister before Pharaoh and Abimelech and began his wealth journey from what they gave him; Jacob inherited that lifestyle. Stop believing so much in works and legalism, and appreciate the finished work of Christ.
+- **Jesus did not fast; Moses did not fast** — In Matthew 4 Jesus was led by the Spirit into the wilderness and suspended in glory; there was no restaurant to avoid, and fasting means abstinence — you can fast television, phone or environment. Self-prescribed fasting produces ulcers and H. pylori bills; let every spiritual journey be inspired by the Holy Ghost.
+- **Simplicity against protocols** — Elijah would give thirty-nine steps to calling fire; Jesus says, "Come to Me; My yoke is easy" (Matthew 11:28-30). Looking unto Jesus, the author and finisher (Hebrews 12:2), the resurrection shortened the distance between smallness and greatness.
+- **Suspended, flying, disappearing** — Kathryn Kuhlman was suspended in the air in a meeting; a young man flew the previous day, which is not falling under the anointing. Philip disappeared and appeared on his way to Azotus (Acts 8:39-40), and a prophet walked with an angel through his doors into a London street.
+- **Become the scripture** — Keep looking into the perfect law of liberty, the mirror of 2 Corinthians 3:18, and you become the scripture itself. You do not need to talk; when you walk into a territory, that scripture will start manifesting. The recording ends mid-teaching there.
+
+## Scripture references
+
+- Genesis 28:16 — the LORD is in this place, and I knew it not (in substance).
+- Colossians 1:26-27 — this God lives in you; the mystery among the Gentiles (in substance, returned to).
+- Acts 10:38 — Jesus of Nazareth anointed (in substance).
+- Ephesians 2:6 — raised together with Him (in substance).
+- Genesis 1:1 — in the beginning God created (named, quoted).
+- John 1:1 — in the beginning was the Word (named, quoted).
+- 2 Corinthians 4:4 — Satan, the god of this world (in substance).
+- Romans 12:2 — renewal, transformation of the mind (in substance).
+- Genesis 21:15-19 — Hagar, the bowshot, eyes opened to the well (chapter named, retold).
+- Psalm 82:6 — ye are gods; mass-produce gods (in substance).
+- Genesis 1:26-27 — image and likeness of God (in substance).
+- Numbers 13:32-33 — the spies saw giants (in substance).
+- Exodus 14:21-22 — the Red Sea parted (in substance).
+- 1 Samuel 17:34-37 — David, the bear and the lion (in substance).
+- 1 Kings 8:27 — heaven cannot contain Him (in substance).
+- 1 Corinthians 15:45 — the second and last Adam (in substance).
+- Numbers 23:23 — no enchantment against Jacob (chapter named, quoted in substance; attributed to Balak, spoken by Balaam).
+- Genesis 29:20 — Jacob's fourteen years with Laban (in substance).
+- 2 Corinthians 5:17 — if any man be in Christ, a new creation (quoted in substance).
+- Genesis 1:3 — let there be light (in substance).
+- Job 22:28 — thou shalt decree a thing (chapter named, quoted).
+- Mark 11:23 — say to the mountain, not about it (in substance).
+- John 1:11 — He came to His own (in substance).
+- Genesis 11:31 — Terah set out; Abraham brought out (in substance).
+- Romans 11:17 — wild olive tree (in substance).
+- 2 Kings 13:20-21 — Elisha's bones raise the dead (in substance).
+- Judges 16:3 — Samson carries the city gate; Delilah's lap (in substance).
+- Hebrews 11:24 — Moses refused to be called Pharaoh's son (in substance).
+- Romans 8:30 — those He called, He glorified (chapter named, quoted in substance).
+- Genesis 2:16-17 — the tree of the knowledge of good and evil (in substance).
+- John 3:3 — except a man be born again (chapter named, quoted in substance).
+- John 12:32 — lifted up, drawing all men (in substance; placed by him in John 3).
+- Genesis 4:3-4 — worship began (chapter named, in substance).
+- John 4:23-24 — worship in spirit and in truth (chapter named, in substance).
+- Genesis 6:6 — God regretted creating man (chapters named, in substance).
+- John 6:53-56 — His flesh to eat, His blood to drink (chapter named, in substance).
+- 1 Kings 18:38 — Elijah calling fire (in substance).
+- Hebrews 2:10 — Jesus reacquainting man with glory (named, in substance; reference caption uncertain).
+- Matthew 14:19 — feeding of the five thousand (in substance).
+- Mark 10:51-52 — blind Bartimaeus (in substance).
+- Luke 24:39-43 — the glorified Christ eats fish (in substance).
+- Colossians 3:3 — your life is hid in Christ (chapter named, quoted in substance).
+- Jeremiah 30:19-20 — thanksgiving, multiplication, glorification (theme verse, read; captioned Jeremiah 1:19).
+- Philippians 4:19 — God shall supply all your need (named, quoted in substance).
+- Romans 5:12 — by one man sin entered (chapter named, in substance).
+- Jeremiah 20:9 — fire in my bones (in substance).
+- John 3:16 — named only, not quoted.
+- 2 Corinthians 3:7-11 — Moses' veiled glory under the law (in substance).
+- 1 Samuel 5:1-2 — the ark taken to Dagon's house (in substance).
+- 2 Samuel 6:10-12 — Obed-Edom prospers with the ark (in substance).
+- Acts 13:22 — David, a man after His heart (in substance).
+- James 2:23 — Abraham, friend of God (in substance).
+- Genesis 15:6 — believed, accounted righteousness (in substance).
+- Genesis 12:10-20 — Sarah called his sister before Pharaoh (in substance).
+- Genesis 20:2 — Sarah called his sister before Abimelech (in substance).
+- Matthew 4:1-2 — led by the Spirit into the wilderness (chapter named, quoted in substance).
+- Exodus 34:28 — Moses' forty days on the mountain (in substance).
+- Matthew 11:28-30 — My yoke is easy (in substance).
+- Hebrews 12:2 — author and finisher (in substance).
+- Acts 8:39-40 — Philip disappears to Azotus (in substance).
+- 2 Corinthians 3:18 — beholding as in a mirror (named, quoted in substance).
+- James 1:25 — the perfect law of liberty (in substance, conflated with 2 Corinthians 3:18).
+
+## Key quotes
+
+- "It is a function of consciousness, and that is what settles matters in the life of an individual."
+- "Growth is different from bursting."
+- "Glory is not just something that you are praying to achieve, as religion has taught us."
+- "God is not just a being; God is a realm."
+- "The glory has always been there."
+- "God does not have a structure; He is structure Himself."
+- "He used to be in heaven. This is the gospel: He lives in you now."
+- "It takes Christ to walk with Christ."
+- "Revelation gives birth to realisation, and then when you realise, there is revolution."
+- "What destroys Christianity is 'but.'"
+- "The devil is just a middleman."
+- "The glory life is a fortification against smallness."
+- "Read your Bible with the eye of Christ, and then your life will turn forever."
+- "It is the utterance that comes with the falling; that is where the victory is, not the falling."
+- "Addition is slow; multiplication is at speed."
+- "No man rises without the consciousness of glory."
+- "The resurrection of Jesus shortened the distance between smallness and greatness."
+- "With Jesus, it is easy."
+- "You do not need to talk; when you walk into a territory, that scripture will start manifesting."

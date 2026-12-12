@@ -1,0 +1,60 @@
+# Corrections / uncertain decodes — Queue 259
+
+Caption quality: poor to fair. Nigerian English and Pidgin are misheard throughout, names and place names are frequently garbled, and worship sections are fragmented. Every sentence was decoded by sense; unrecoverable fragments were omitted, rendered generically, or marked [unclear] (1 in the body) rather than guessed. Significant decodes below, by timestamp; full chunk-level lists are in work-b26/draft259-a-notes.md through draft259-d-notes.md.
+
+- 18:50 "certain folk" → a certain man (Jacob, Genesis 28:16). Sense clear.
+- 19:02–19:10 "that is what set and fight" → "that is what settles matters". Uncertain; possibly "sets and fixes".
+- 19:57 guest name "Pastor Martins" and place uncertain (skipped greeting); Pastor Francis from Calabar is clear.
+- 20:57–21:01 "root cloth Consciousness haveed" rendered by sense (consciousness built over the years). Weak spot; exact words unrecoverable.
+- 21:51–22:22 "bust/busted" decoded as "burst/bursting" throughout (growth versus bursting is the sermon's distinction). High.
+- 23:40 "on the ATM right now" → "on the earth right now". Uncertain.
+- 28:54 "capap" → "bowshot" per Genesis 21:16. High on sense.
+- 29:26–29:56 "mass produce gos/God" — both "gods" and "God" kept as captioned.
+- 30:01 chunk join: animal-being/human-being/God-being opening reconstructed from the cut sentence; sense clear, exact wording uncertain.
+- 32:27 place decoded "Onitsha" by sense in a Lagos contrast. Guess; could be another city.
+- 32:40–32:46 medical qualification/centre proposal rendered generically as "medical work"; VC read as Vice-Chancellor (Nsukka context).
+- 33:04 "kakuri Kad" → Kakuri, Kaduna. 34:07 "go three" → a Golf 3 car. Medium; model uncertain.
+- 36:26, 36:31–36:45 thanksgiving fowl joke: unrecoverable words and the place to pick fowls omitted/rendered generically.
+- 38:47–38:54 "Bible is history and is no longer [unclear]" — final word dropped rather than guessed.
+- 41:25 "candles" → "canvass". Medium.
+- 42:16–42:41 Numbers 23:23 attributed by him to Balak; the speaker in the text is Balaam. True reference kept, discrepancy noted.
+- 43:07 "moo will say" — name not asserted; rendered "A man of God will say" (revelation/realisation/revolution is associated with Myles Munroe, but captions do not establish it).
+- 43:53–44:06 children count contradicts itself (seven/six/seventh was Clement); his self-correction preserved as spoken.
+- 44:58 unrecoverable name in the "suspecting" clause — sentence dropped. 45:09 "come out in five" completed "five minutes". Medium.
+- 46:32 "they useless him" unintelligible — clause dropped. Grandfather's occult stories (talking cover cloth, walking into a tree, bush babies as security) kept as spoken.
+- 47:37–48:06 reverend's name and place garbled — rendered generically ("a reverend went in Kaduna"); whose father was stubborn and who died three months later is tangled in the captions and not resolved.
+- 48:13–48:20 family-deliverance names wholly garbled — omitted, not invented.
+- 51:21–51:42 song lines garbled; "I am Yours" rendered by sense. Exact song unidentified.
+- 51:47–51:53 Terah/Abraham sequence loose; rendered minimally.
+- 52:51 "white Olive Tree" → wild olive tree. High.
+- 53:12–53:28 "Pastor T. B." kept without surname (Joshua not established by captions); the election-contesting man of God is unnamed in captions and not named here; garbled words rendered generically.
+- 53:54 "the L's Life" → Delilah's lap, from the Samson gate-carrying context. Medium-high.
+- 56:04 "abata" → "middleman", from the market illustration that follows. Medium.
+- 56:09–57:04 akara, maternal grandmother versus mum's stepmom, mats: family relations tangled in captions; followed closely without resolving beyond his realisation point.
+- 58:25–58:38 market middleman illustration: 9 or 10 o'clock and Igbo buyers decoded by sense; unrecoverable details omitted.
+- 01:00:03 masquerade illustration joined from the previous chunk; "trek" and "shift for you" by sense. High.
+- 01:02:50–01:02:55 garbled John/Genesis chapter pairing omitted; clear John 3/Genesis 3 point kept.
+- 01:03:11–01:03:16 "lifted up and drawing men" placed by him in John 3; drawing all men is John 12:32. True reference kept.
+- 01:05:10–01:05:22 "Hebrew 2 10" → Hebrews 2:10. Reference uncertain; teaching point clear.
+- 01:05:49–01:06:04 second man of God beside Pastor Chris garbled — rendered generically, name not guessed.
+- 01:08:10 branch cities "P/EN/AA" rendered Port Harcourt, Enugu, Abuja. Plausible but uncertain.
+- 01:09:56 Jos street name uncertain (possibly Rwang Pam Street) — not guessed; Keystone Bank clear.
+- 01:11:29–01:11:42 "land in Abuja… Coaster buses" decoded by sense. Uncertain.
+- 01:13:49 "Blind bimo" → blind Bartimaeus; 01:14:05 "peer soup" → pepper soup. High.
+- 01:18:17–01:18:43 theme verse captioned "Jeremiah 1:19"; words read are Jeremiah 30:19-20. True reference kept.
+- 01:20:21 "eighty years I don't bury members" kept as captioned; figure rhetorical/unverified.
+- 01:22:29 "Papa" and The Triumphant Church: "Papa" not identified further, not guessed.
+- 01:23:27–01:24:24 envelope story partly garbled; only clear elements kept, pastor's name rendered generically.
+- 01:26:02 chair type unintelligible — rendered simply "a chair".
+- 01:27:58 mission-field place name uncertain — omitted; NYSC read from context.
+- 01:30:01 opening anecdote words and place garbled at the chunk join — first clause dropped, sentence rendered from the recoverable remainder.
+- 01:32:13–01:32:30 Philistines emptying the ark and returning the empty box to Obed-Edom, and descendants prospering to the fourth and fifth generation: rendered as spoken; this sequence is his telling, not the biblical narrative order (1 Samuel 6–7; 2 Samuel 6; cf. 1 Chronicles 26:4-8).
+- 01:34:09 "Yahoo" (Nigerian slang for fraud) retained as spoken; word before "preachers in Abuja" unintelligible and omitted.
+- 01:34:46–01:34:52 Pharaoh and Abimelech episodes run together as spoken (Genesis 12 and 20).
+- 01:37:12–01:37:39 ulcer/H. pylori drug passage rendered by sense; drug names unintelligible and omitted.
+- 01:38:29 "succeed based on [unclear]" — basis word unintelligible; the one [unclear] kept in the body.
+- 01:39:49 Kathryn Kuhlman button-presser unidentified — rendered "somebody pressed a button".
+- 01:40:19 "we warn/warm this generation" rendered "We warn this generation". Uncertain.
+- 01:40:48 prophet in the London angel story unnamed in captions; no name supplied.
+- 01:41:41–01:41:46 "perfect law of liberty" (James 1:25) conflated by him into the 2 Corinthians 3:18 citation; both references recorded.
+- 01:42:09 recording ends mid-sentence ("the atmosphere is changing there's a glory"); fragment excluded, body ends at the last complete sentence.

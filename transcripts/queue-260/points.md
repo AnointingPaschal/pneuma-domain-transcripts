@@ -1,0 +1,131 @@
+# Notable Points — The Three Atmospheres of Jesus
+Speaker: Apostle Borngreat Clement · Uploaded 22 October 2024 · Preaching 00:00 – 01:19:34
+
+## Points
+- **Progressive shift** — From eleven people to five thousand (Acts 4:4) and then a great company of priests obedient to the faith (Acts 6:7), there is a progressive shift in ministry and business when glory is given attention; the Holy Ghost is the agent of the glory.
+- **Three atmospheres** — He sets out the three atmospheres of Jesus' operation: Jesus of Nazareth, consecrated and set apart; anointed Jesus, healing and going about; and glorified Jesus after resurrection, limitless, bringing many sons to glory.
+- **Prepared vessel** — A prepared vessel is more dangerous than a prepared sermon; motivational thirty-second videos confuse the generation, so messages must be heard over and over until they enter every fibre.
+- **Samson as type** — Samson the Nazarite is a typology of Jesus; until you see Jesus in the old covenant you cannot preach without putting the generation in bondage. God is a God of "again"; the enemy can cut the hair but cannot stop it growing.
+- **Peter on the water** — Peter walked at the word "Come" and sank when his fisherman knowledge interpreted the storm; fear comes from looking at the future through circumstances.
+- **Grace in the genealogy** — The four women in Jesus' genealogy — Tamar, Rahab, Ruth and Bathsheba — all had immorality issues, yet grace put them in the line; background is negative mental programming that revelation resets.
+- **Rahab and faith** — Rahab hid the spies because she believed; faith is a verb, an action, not a noun. Worship, first mentioned at Genesis 22:5, is the heart posture of sacrifice, outside music.
+- **The Samaritan woman** — Five husbands and living with the sixth; Jesus as the seventh made her a city evangelist without ordination, and leaving her water pot was sacrificial ordination.
+- **Name and tower** — Onoma means personality; the name of the Lord is a strong tower, believers are baptised into that name and are ambassadors whose presence makes a place a consulate of heaven.
+- **Rivers of living water** — Out of the believer flow rivers, so there is no strandedness or poverty thinking in glory; we call those things that be not as though they were.
+- **Bring out the woman** — Joshua brought the woman, not the harlot, out of Rahab's house; do not condemn anybody on the field, for grace is a person and history is His story.
+- **Atmosphere** — Healing followed a hug without prayer because it is an atmosphere; tonguing in deep worship carried him through a checkpoint, and the glory of a territory submits to territorial intercessors.
+- **Principalities** — Every city has a principality and neighbouring cities share triplet principalities; relocating without overcoming repeats the struggle.
+- **Ruth the Moabitess** — Ruth came from Lot's daughters and Moab, a people excluded for generations, yet her confession — your people my people, your God my God — reversed her case and made her a grandmother of Jesus.
+- **Blood and life** — Abel's blood called God because life is in the blood; life is stored in soul, spirit and flesh, and the new creation's life in the spirit is superior to the soul realm where witchcraft is practised.
+- **Seven and rest** — Boaz added six measures to make seven, the number of rest; the Samaritan woman's five and one met Jesus the seventh and she entered rest.
+- **Love, the conveyor of glory** — Bathsheba the fourth grandmother shows that love is the conveyor belt of glory; without love a minister cannot enter or sustain glory, and God rates a man horizontally by forgiveness and tolerance.
+- **One testament** — Until a testator dies it is not a testament; the goat is not the testator, and in reality there is one covenant and one testament because God the Testator died.
+- **Goats and sheep** — Goats do not follow instruction or leadership; sheep hear His voice and follow foolishly, and followership is confirmed when men call you by the name of the one you follow.
+- **Consecration and sanctification** — Sanctification is God's work by redemption; consecration is your response of separating yourself, and trying to do both enters legalism.
+- **Seasons and honour** — Shimei mocked David in his season and David returned reigning; do not insult fathers, and do not let your house, shop or car become a gathering place for complaining against men of God.
+- **Glorified Jesus** — He dropped the mortal body, took the celestial body and became limitless; there are terrestrial and celestial bodies, and He brings many sons to glory, called to glory and virtue — excellence.
+- **Glory realm, point one** — Glory is the realm and atmosphere of God Himself, where the first Adam was placed; grace and peace are multiplied through the knowledge of God.
+- **Fullness of manifestation** — Of His fullness have we all received; believers are gods and children of the Most High, partakers of the divine nature and divine health, and God is not afraid to call us gods.
+- **Love powers glory** — Perfect love casts out fear and covers a multitude of sins; God so loved that He gave, and failure to walk in love is failure in glory.
+- **Redemption, not effort** — The Word was made flesh, changing location and shape; the work of God is to believe, Abraham believed and it was accounted righteousness, and the works were finished from the foundation of the world.
+- **Hindrances to glory** — Sin consciousness rather than sin, bitterness, gossip and condemnation, and criticism hinder glory; there is no condemnation to them in Christ, and your eye needs to see miracles, so stop criticising them.
+
+## Scripture references
+- Acts 4:4 — five thousand men believed (quoted).
+- Acts 6:7 — disciples multiplied, great company of priests (quoted).
+- Proverbs 4:18 — path of the just shining brighter (in substance).
+- Judges 13:5 — Samson a Nazarite from the womb (in substance).
+- Matthew 14:28-31 — Peter walking and sinking (in substance).
+- Matthew 1:3 — Judah begat Perez and Zerah of Tamar (in substance; he cited 1:18).
+- Matthew 1:5 — Salmon, Rahab, Boaz, Ruth, Obed (in substance).
+- Hebrews 11:31 — Rahab received the spies by faith (in substance).
+- Hebrews 12:16 — Esau profane (in substance).
+- Genesis 22:5 — I and the lad will go and worship (in substance).
+- Joshua 2:12-13 — Rahab's deal for her family (in substance).
+- John 4:17-18 — five husbands (in substance).
+- Genesis 37:26-27 — Judah sold Joseph (in substance).
+- Proverbs 18:10 — name of the Lord a strong tower (quoted).
+- 2 Corinthians 5:20 — ambassadors for Christ (in substance).
+- John 7:38 — rivers of living water (in substance).
+- Romans 4:17 — call things that be not (in substance).
+- Joshua 6:22-23 — bring out the woman (in substance).
+- Isaiah 53:4 — took our infirmities (in substance).
+- Ephesians 6:12 — principalities (in substance).
+- 1 Samuel 17:40 — smooth stones (in substance).
+- Genesis 19:8, 30-38 — Lot's daughters, Moab and Ammon (in substance).
+- 2 Corinthians 4:18 — look not at things seen (quoted in part).
+- Deuteronomy 23:3 — Moabite excluded (in substance).
+- Genesis 4:10 — Abel's blood cries (in substance).
+- Leviticus 17:11 — life in the blood (in substance).
+- Genesis 4:15 — Cain's mark (in substance).
+- Genesis 2:16-17 — two trees and choice (in substance).
+- Ruth 1:16-17 — your people my people (quoted).
+- Romans 10:9-10 — confess with the mouth (named, in substance).
+- Ruth 3:15 — six measures (in substance).
+- Matthew 1:6-7 — David, Solomon, Rehoboam (quoted).
+- Exodus 20:5 — iniquity to the fourth generation (in substance).
+- 2 Corinthians 5:17 — new creation (quoted).
+- Hebrews 9:16-17 — death of the testator (named, quoted).
+- 2 Samuel 23:9-10 — Eleazar, sword clave to hand (in substance).
+- Matthew 25:32-33 — goats and sheep (in substance).
+- John 10:27 — my sheep hear my voice (quoted).
+- Judges 15:1 — Samson's goat (in substance).
+- Genesis 38:17 — Judah's goat (in substance).
+- 1 Corinthians 1:27 — foolish things (in substance).
+- Matthew 2:23 — Jesus of Nazareth (in substance).
+- Acts 10:38 — anointed Jesus of Nazareth (quoted).
+- 2 Samuel 16:5-13 — Shimei and David (in substance).
+- 1 Corinthians 15:40 — terrestrial and celestial bodies (in substance; reference unclear as spoken).
+- Hebrews 2:10 — many sons to glory (named, quoted).
+- 2 Peter 1:3-4 — glory and virtue, divine nature (named, quoted in substance).
+- 2 Peter 1:2 — grace and peace multiplied (quoted).
+- Genesis 1:26-27 — image and likeness (in substance).
+- 1 John 4:17 — as He is, so are we (in substance).
+- Isaiah 6:3 — holy, holy, holy (in substance).
+- John 1:16 — of His fullness (quoted).
+- Psalm 82:6 — ye are gods (named, quoted).
+- John 10:34-35 — gods unto whom the word came (named as 10:35, quoted).
+- Exodus 7:1 — Moses a god to Pharaoh (named, in substance).
+- John 18:5-6 — I am He, they fell (in substance).
+- John 12:24 — corn of wheat (in substance).
+- 1 John 4:18 — perfect love casts out fear (in substance).
+- 1 Peter 4:8 — love covers sins (in substance).
+- John 3:16 — God so loved, He gave (quoted).
+- John 1:14 — Word made flesh (named, quoted).
+- 1 Timothy 6:16 — light unapproachable (in substance).
+- John 10:10 — I am come that they might have life (named, in substance).
+- John 1:4-5 — life was the light of men (quoted).
+- John 6:28-29 — work of God is believe (in substance).
+- Mark 9:23 — if thou canst believe (in substance).
+- Romans 4:3 — Abraham believed God (named, in substance).
+- 2 Timothy 1:8-9 — holy calling, grace before the world began (named, quoted).
+- Hebrews 4:3 — works finished (in substance).
+- Hebrews 9:14 — blood of Christ (in substance).
+- Colossians 3:4 — Christ who is our life (in substance).
+- Psalm 8:4-5 — a little lower than Elohim (in substance).
+- Romans 8:3 — sent His Son for sin (named, in substance).
+- 2 Corinthians 5:21 — righteousness of God (in substance).
+- Job 1:5 — Job's continual sacrifices (in substance).
+- John 1:12 — power to become sons (in substance).
+- Romans 8:15 — Abba, Father (in substance).
+- Romans 8:1 — no condemnation (quoted in substance).
+- Genesis 3:7 — fig leaves (in substance).
+- Matthew 21:19 — fig tree (in substance).
+- 1 Corinthians 6:19 — temple of the Holy Ghost (in substance).
+- 1 Timothy 6:12 — fight of faith (in substance).
+
+## Key quotes
+- "There is a progressive shift when glory begins to be given attention."
+- "A prepared vessel is more dangerous than a prepared sermon."
+- "Until you can see Jesus in the old covenant, you cannot preach."
+- "The enemy can orchestrate the cutting of the hair, but it cannot stop the hair from growing."
+- "Faith is a verb, an action, not a noun."
+- "Grace is not a topic; it is a person."
+- "Your background is not holding you; it is your mind."
+- "Love is the conveyor belt of glory."
+- "Sanctification is God's work by redemption; consecration is your response of separating yourself."
+- "Glory is the realm of God Himself."
+- "God is not afraid to call us gods."
+- "Failure to walk in love is failure in glory."
+- "Condemnation is the root source of satanic operation in a believer's life."
+- "Your eye needs to see miracles; stop criticising them."

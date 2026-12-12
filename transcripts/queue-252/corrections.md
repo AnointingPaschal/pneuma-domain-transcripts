@@ -1,0 +1,53 @@
+# Corrections / uncertain decodes — Queue 252
+
+Caption quality: poor to fair. Nigerian English and Pidgin are misheard throughout, names and place names are frequently garbled, and fast joke-heavy stretches are the densest with errors. Every sentence was decoded by sense across six chunk drafts; unrecoverable names, places and details were rendered generically or omitted rather than guessed, so no [unclear] markers remain in the body. Significant decodes below, by timestamp; full chunk-level lists are in work-b26/draft252-a-notes.md through draft252-f-notes.md.
+
+- 01:57:24 "Last week we saw on a very emergency topic" → "Last week we dealt with a very urgent topic, vision." Medium.
+- 01:58:35 "all the sermon of their deeze" → "all the sermons you have heard will become real in your brain." Generic rendering; exact noun unrecoverable. Low.
+- 02:00:56 place/experiment name unintelligible → "what I did in the first service." Generic. Low.
+- 02:01:45–02:01:53 road and landmark names decoded Ogui Road, St Paul, St Theresa, Chicken Republic (Enugu geography). Medium; verify spellings.
+- 02:02:30 staff name "root" → Ruth. Medium.
+- 02:03:53 stomach/salivation phrase garbled → "your stomach will start reacting." Generic. Medium.
+- 02:04:39–02:04:54 flat/chair/house imagination exercise partly garbled; decoded conservatively. Medium.
+- 02:06:27 "the bigger sheep cannot come" → "the bigger ship cannot come" (fits the later dredging analogy); "drench our mind" rendered dredge throughout. Medium-high.
+- 02:08:44 qualifier before "pastors" unintelligible → "great pastors." Generic. Low-medium.
+- 02:09:55 "James was not in fles" → "James was not in their reckoning." Generic. Low.
+- 02:11:35–02:14:40 mission money and guest-pastor seed-raising patter partly garbled; unrecoverable clauses rendered generically or omitted. Medium to low.
+- 02:15:04 "usuka territory" → Nsukka territory. Medium.
+- 02:16:38–02:17:25 pap/pure-water illustration heavily garbled (aluminium container, Eva water rubber); decoded conservatively, one name omitted. Medium to low.
+- 02:20:03 dry-cleaning road name garbled → "beyond this road." Generic. Low.
+- 02:21:44–02:22:36 PFN, meeting and Muslim-ticket passage partly garbled; rendered by sense. Medium to low.
+- 02:24:16 "Eastern Coastal" project name unclear → "a coastal project, whatever it is called." Generic. Low.
+- 02:25:27 last aso-ebi/bride-related event → "the last wedding you attended." Medium.
+- 02:27:09 school and Faith Foundation/junction names partly garbled. Medium to low.
+- 02:31:17 names Pastor Casey, Pastor Dennis, Pastor Dave kept as heard; their fathers' names unrecoverable and rendered generically. Medium to low.
+- 02:32:36–02:33:10 woman of God / bishop name and place garbled → rendered generically. Low on names.
+- 02:33:33 envelope marking "red mint" → "a red mark." Medium.
+- 02:35:07 professor's surname unrecoverable → "Professor Mrs Borngreat" from his next sentence. Medium.
+- 02:36:06 "sowing it under auction" → "sowing it under anointing." Medium.
+- 02:36:51–02:37:27 shop encounter opening garbled, including a non-English caption fragment; decoded conservatively. Medium to low.
+- 02:38:15 "that Lazarus MO" → Lazarus Mouka. Tentative; verify.
+- 02:39:54 closing cat lines garbled; decoded conservatively. Medium.
+- 02:43:40 checkpoint place name unrecoverable → rendered generically; policeman's wording partly reconstructed. Medium to low.
+- 02:47:52 packaging/prophet filler and seed illustration noun unclear; filler omitted, seed rendered generically. Low.
+- 02:49:24 reason Elisha was needed in the company garbled → "something was about to happen." Generic. Low.
+- 02:50:31 Gehazi "collecting rapper" → collecting a bribe (2 Kings 5). Medium-high.
+- 02:52:31 place phrase unintelligible → "your face in town." Generic. Low.
+- 02:54:18 cup, road phrase and drunkard verb unclear; rendered by sense. Medium to low.
+- 02:57:38 money-borrowing practicality phrase unclear; rendered generically. Low.
+- 03:05:28 office/enemies sentence garbled. Medium to low.
+- 03:11:35–03:12:23 lonely-road, car model/plate and fifty-million figure uncertain; names and plate rendered generically. Low.
+- 03:15:30 song title/lyric → "My sacrifice is calling you," as he repeats it. Medium.
+- 03:18:08 "OB" → Obadiah from context. Medium-high. 03:19:06 land phrase unclear; rendered generically. Low.
+- 03:19:17–03:19:42 local government, fellowship name and Pastor Dr Paul's surname unrecoverable; rendered generically or omitted. Low on names.
+- 03:20:07–03:20:26 biscuit-bone and teeth/bone phrases partly unclear; sense kept. Medium.
+- 03:22:42–03:23:48 petition wording, principality/Mrs name and Jos references partly unclear; "bar" decoded as Jos from his Jos years. Medium to low.
+- 03:24:12 Bishop's name/address unclear; omitted. 03:25:48 mother's church decoded Living Faith. Medium.
+- 03:26:38 "lot of REM" → rhema. Medium. Great-man qualifier omitted as unrecoverable.
+- 03:29:31–03:33:44 mother's exchange, drug-agency origin and substance, canopy reply, grenade/AK metaphor and hostel location partly reconstructed or generic. Medium to low.
+- 03:35:10 singer name "Elijah" uncertain; the sung illustration is skipped either way.
+- 03:36:07 "command the cat" kept as heard (cat linked to armed robbers). Medium.
+- 03:39:25 "father's Big Boot" unclear; rendered generically. 03:39:58 "when anas came" → Ananias came. Medium-high.
+- 03:45:26–03:46:13 Peace illustration is the weakest passage: "Peace" (a person or transport business), eighteen coaster buses, university chancellor/founder, registering and selling "the Peace" — several words unclear, identity not asserted, sense kept (wisdom to stay where God keeps you, not chase expansion). Low.
+- 03:48:38 Rahab as "grandmother" of Jesus kept with the sense of ancestress. Medium.
+- Skipped-segment decodes (announcements, testimonies, prayer points, pre-teaching talk) are listed in the chunk notes and do not affect the teaching text.

@@ -1,0 +1,27 @@
+# Notes — Behold Now 2 (Queue 254)
+
+- Video: LDvBWm3gUfU, uploaded 14 October 2024, duration 02:27:12, channel title "Behold Now 2 | monday prophetic and healing service with- Pastor Borngreat Clement" (category Healing & Prophetic).
+- Speaker: Apostle Borngreat Clement, verified from caption evidence, not assumed — he personalises Exodus 7:1 with his own name, "remove Moses' name and then see: Borngreat, I have made you a god" (01:30:58); addresses Pastor Rhema (01:42:08); Igala/Middle Belt origin and deliberate marriage outside his tribe, with his wife challenging him to pray (01:58:37–01:59:27); first-person founding of Pneuma Domain eight years earlier in the forest/bush, kidnap-fear exodus, no land or venue; school illustration "today Bonnie is my husband for this week"; ten years of marriage (02:22:02), consistent with a 2014 marriage. No other teacher speaks.
+- Teaching start: 32:57, opening line "Second Kings chapter 6 verse 1, where we read yesterday," followed by the reading and the topic "I am dealing with 'Behold now'" (~33:40), begun the previous Sunday. Before that is worship, led prayer in the Holy Ghost with a preparatory exhortation (27:46–29:31, documented in work-b26/draft254-a-notes.md in case it is ever wanted restored), and the opening prayer for the word.
+- Teaching end: the recording ends during the teaching. Captions end 02:27:06 in the application of Job 8:7 ("Make sure you are increasing daily. Study, keep increasing. Start with one verse and increase from there. Read books."). He had said he would finish the series on Thursday and later discuss the third factor, the provision, after the person and the perception; no closing prayer or ministration follows in the recording, so the preaching range is 32:57 – 02:27:06.
+- Display title from the channel title and his own topic statement: "Behold Now 2".
+- Source: YouTube auto-captions, corrected sentence by sentence across five chunk drafts reconciled at the joins. Caption quality is very poor for singing and poor to fair for speech (Nigerian English/Pidgin misheard, names and place names garbled); [unclear] count in the body is 24, mostly unrecoverable names and details, flagged in corrections.md.
+
+## Skipped segments (not transcribed)
+
+- 00:00–26:39 — Praise and worship songs ("Jehovah, healer, provider"; "You are the most high God"; "You are good and Your mercy is forever"; "Yes, You are the Lord, most high"; "There is no one like You, Jesus") with worship-leading exhortations and a led thanksgiving at 15:14–15:44.
+- 26:40–27:46 — Led prayer in the Holy Ghost with brief rationale (frequency of hearing; tune the spirit to catch the things of the Spirit).
+- 27:46–29:31 — Preparatory exhortation/rebuke interrupting the prayer (sent to the east; praying in tongues tunes you to absorb what God brings; prophecy without prayer capacity never comes to pass). Treated as pre-teaching exhortation; full decoded text kept in work-b26/draft254-a-notes.md.
+- 29:31–32:56 — Led prayer resumes, opening prayer for the word, congregation seated. (An Acts 17:28 phrase at 31:51 falls inside this prayer, not the teaching.)
+- Inside teaching, declaration/prophecy bursts removed throughout, including 34:45–35:17, 39:31–39:40, 41:22–41:43, 43:28–43:44, 45:00–45:28, 45:57–46:32, 47:29–47:44, 48:11–48:23, 54:48–54:55, 57:19–57:26, 01:01:00–01:01:03, 01:18:18–01:18:23, 01:25:21–01:25:26, 01:25:54–01:25:59, 01:27:15–01:27:45, 01:36:31–01:37:05 (healing declaration burst; Psalm 107:20 quoted inside it is not a teaching scripture), 01:44:05–01:44:11, 01:47:41–01:48:24, 01:52:34–01:52:53, 01:53:26–01:54:13, 01:55:14–01:55:22, 01:57:38–01:57:46, 01:59:47–01:59:53, 02:00:49–02:01:03, 02:10:56, 02:14:24–02:14:47, 02:23:50–02:23:55 and 02:24:31; audience amens/applause/shouts and music markers throughout.
+- 01:38:33–01:39:06 (part) — Prophetic word to Frank of House of Glory about land and their building before June; only the teaching frame (downloading as God, speaking as prophet) kept.
+- Meta interruptions removed: media-team aside (38:35–38:41), phone/gadget aside (41:07–41:22), neighbour/applause prompts (50:13–50:39), screen/note-taking instruction (01:23:42–01:24:15), brief prayer inside an anecdote (01:51:21–01:51:25), direct audience interaction compressed to his teaching use of the answer (02:22:04–02:22:21).
+- 57:38–58:24 — Largely unintelligible poster/obituary anecdote; omitted rather than guessed.
+
+## Gaps and uncertainties
+
+- The recording ends mid-application at 02:27:06; whether the service continued beyond the upload is unknown from the captions. Closing references called out at 02:24:05 besides 2 Corinthians 6:11-13 and Job 8:7 are unintelligible in captions and were not read before the recording ended, so they are not listed as used.
+- 24 [unclear] markers remain in the body, chiefly lineage and other names, the Ecobank/Bitcoin illustration details, and place details; see corrections.md.
+- Reference discrepancies noted where captions or speech misstate: Matthew 1:18 (captions first read 11:18), Job 42:12 (captions read Job 32), Genesis 15:5 (announced as verse 6), Numbers 17:8 (he said Exodus or Numbers), Acts 19:12 handkerchiefs attributed to Peter though they are Paul's in Acts.
+- Weakest decode: 02:17:27–02:18:08, warning against insulting pastors, rendered by recoverable sense only.
+- Figures kept as spoken (eight/nine years, ninety percent, ₦32,000, five kilometres visual acuity, fifty-nine cars) and not independently verified.

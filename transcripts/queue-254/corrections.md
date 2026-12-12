@@ -1,0 +1,45 @@
+# Corrections / uncertain decodes — Queue 254
+
+Caption quality: very poor for singing, poor to fair for speech. Nigerian English and Pidgin are misheard throughout, names and place names are frequently garbled, and several anecdotes are partly unintelligible. Every sentence was decoded by sense; unrecoverable fragments were omitted or marked [unclear] (24 in the body) rather than guessed. Significant decodes below, by timestamp; full chunk-level lists are in work-b26/draft254-a-notes.md through draft254-e-notes.md.
+
+- 27:55 "hebos" → Igbos; 28:24 "quer the entrance of God's real" → hinders God's realm; 28:37 "bad time" → bedtime; 28:55 "heavy o" → heavy oil/anointing (all in skipped pre-teaching exhortation). Medium.
+- 33:23 "straight" → KJV "strait" (he himself glosses it as small). High.
+- 34:26 unintelligible clause rendered by sense, "Jesus by His course takes over." Low-medium.
+- 36:56–37:04 RCCG pastor unnamed in captions; no name supplied. 37:38–38:19 lineage names garbled ("Apostle [unclear]", "Bishop [unclear]", "Dr Paul" with no surname audible) — names left [unclear], never guessed.
+- 37:33 "new domain" and 42:03 "human domain" → Pneuma Domain. High.
+- 39:45 "EO bank" → Ecobank [unclear]; 39:48 coin illustration → Bitcoin [unclear]. Medium; both flagged in body.
+- 41:43 "80 years ago" → eight years ago (consistent at 42:28, 43:05, 47:14). High. 41:50 Bishop's name not audible — [unclear].
+- 44:17 "take andr some" → take it from The Message Bible. Medium. 45:30 "Elijah road" → Elisha. High.
+- 49:19 word likely "babalawo" — left [unclear]. 49:29 "catch this red man" → catch this realm. Medium.
+- 50:53 "ass of God kind" → associates of the God-kind. High.
+- 52:55 captions "Matthew 11:18"; content and his 58:31 citation are Matthew 1:18 — true reference kept.
+- 55:00 handkerchiefs attributed to Peter as spoken; in Acts 19:12 they are Paul's — discrepancy flagged in points/scriptures.
+- 55:17–56:24 coursemate illustration: "44 barrack in kardona" → 44 Barracks, Kaduna [unclear]; Central Market, Kaduna; perfume "Malaysia" [unclear] kept as heard. Medium.
+- 57:38–58:24 poster/obituary anecdote largely unintelligible — omitted, no bridge sentence invented.
+- 01:00:51 "own renewed mind" → unrenewed mind (the "but" comes from it). High.
+- 01:02:12 AC objection quotation partly unintelligible — two [unclear] kept. 01:02:41 "Bacha" → batcher; "Venom" → venue. High.
+- 01:04:21–01:05:49 "Donor" (name uncertain), Andrew, Shoprite, "Black and White" salon, ₦32,000, "paints of garri" kept as heard; "relax my [unclear]" unrecoverable.
+- 01:10:10 bishop in the China shoes story unnamed in captions — [unclear]. 01:11:25 "Pastor Matoko" and Grace View Christian Assembly, Abuja, uncertain. Low-medium on names.
+- 01:12:34 "NYC" → NYSC, "IV" → eye service, NCCF. High. Rebel passage partly [unclear].
+- 01:14:56 "visual acurity" → visual acuity; five-kilometre limit and spherical-earth explanation kept as spoken, figures not verified.
+- 01:18:39–01:20:15 relationship passage: "flet" → flirted; "fly you from [unclear] to Ghana" origin unrecoverable; strong language kept as spoken.
+- 01:23:21 captions "job 32"; words quoted are Job 42:12 — true reference kept. 01:23:29 "[unclear] sight" unrecoverable.
+- 01:25:01 word for people leaving unrecoverable — [unclear]; 01:25:05 "HEB land" → Igbo land by sense. Medium. 01:25:45 "that is [unclear]" unrecoverable.
+- 01:27:05 "Pastor Chris Yom" → Pastor Chris Oyakhilome. High.
+- 01:30:58 self-naming "Borngreat" clear. 01:31:16 "hibo" → igbo/Indian hemp; "Shen me" unresolved, rendered by sense. 01:33:10 "incorruptable sin" → incorruptible seed. High.
+- 01:35:10 "major by vote … in sin" → major pivot … in seeing. Medium-high. 01:36:19 "Faith fu" unresolved; rendered sees/catches/conveys/transports.
+- 01:42:53 "fet/fetting" → fidget/fidgeting throughout. High. 01:43:03 "schumo" → SCUML (EFCC context). High.
+- 01:45:49–01:47:29 dinner/Awka/snake anecdotes partly garbled; rendered by sense, exact details uncertain.
+- 01:49:31 "59 cars … only three" kept as spoken. 01:51:14 crude search detail rendered discreetly; 01:51:27 "vuka police station" → local police station. Low on the word.
+- 01:54:27 he says "Joseph" where context requires Jacob — rendered Jacob and flagged here.
+- 01:55:08 "his art" → His acts (Psalm 103:7). High. 01:55:22 announced Genesis 15:6, text read is 15:5 — true reference kept.
+- 01:57:22 "fetch hand" → fetched sand. High. 01:58:06 "drench thought" → enlarged thought. Medium.
+- 02:01:17 "cou flag" → camouflage. High. 02:02:07 "HEB" → Igbo man. Medium. 02:02:20 "I Ser num domain" → I served in Pneuma Domain. Medium-high.
+- 02:05:06 "Mayu and Arena" → Manchester United and Arsenal; betting names rendered as spoken. Medium.
+- 02:06:56 "beard" → bear; "golad" → Goliath. High. 02:08:05 "y" → yoke. High.
+- 02:09:46 "Pap" → Papa, unnamed; 02:10:29 "dick" → deacon; 02:10:43 "living fi" → Living Faith. High.
+- 02:13:52 names unrecoverable — rendered generically. 02:15:43 Kaduna/Sabo as captioned, other place words dropped.
+- 02:16:12 "some part of Genesis is tall" → torn. Medium. 02:17:27–02:18:08 warning against insulting pastors: several clauses unintelligible, only recoverable sense kept — weakest decode in the message.
+- 02:18:09–02:18:41 security-man/angel-light story details as captioned; identity reconstructed from his reply. Medium-low.
+- 02:24:05 closing scripture list partly unintelligible ("job 1319 Deuteronomy 1 16:7"); only 2 Corinthians 6:11-13 and Job 8:7 were actually read, so only those are listed as used.
+- Figures kept as spoken throughout (eight/nine years, ninety percent, thirty years, ₦32,000, five kilometres, fifty-nine cars, thirty-four years of marriage) and not independently verified.
