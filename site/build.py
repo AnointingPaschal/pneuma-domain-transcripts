@@ -11,6 +11,13 @@ PERMANENT SYSTEM (user instruction):
         first block is a metadata header, body follows the first blank line)
     transcripts/queue-NNN/points.md       (numbered Notable Points, a
         "Scripture references" list, and a "Key quotes" section)
+    transcripts/queue-NNN/scriptures.md   (optional, added 2026-12-12:
+        every scripture used in the teaching, as "## Book C:V" entries with
+        the complete verse text in "> " lines, then what the verse is
+        talking about from the preacher's own explanation. Verse text is
+        King James Version via site/verse_lookup.py. When present, the
+        detail page shows a full "Scriptures Used" section instead of the
+        plain reference list.)
 - To publish a new batch: add its entries to transcribed.json, drop the
   transcript.txt + points.md files in place, run this script, push to
   GitHub FIRST, then deploy dist/ to Cloudflare Pages.
@@ -92,6 +99,35 @@ def read_points(rel):
     return points, quotes, scripture
 
 
+def read_scriptures(points_rel):
+    """scriptures.md beside points.md: '## Book C:V' entries, '> ' verse
+    lines (complete KJV text), then explanation paragraphs. Returns a list
+    of {ref, verse, note} dicts, or [] when the file does not exist yet."""
+    path = os.path.join(BASE, os.path.dirname(points_rel), "scriptures.md")
+    if not os.path.exists(path):
+        return []
+    entries, cur = [], None
+    for line in open(path, encoding="utf-8").read().splitlines():
+        s = line.strip()
+        if s.startswith("## "):
+            cur = {"ref": s[3:].strip(), "verse_lines": [], "note_lines": []}
+            entries.append(cur)
+        elif cur is None or s.startswith("# "):
+            continue
+        elif s.startswith(">"):
+            cur["verse_lines"].append(s.lstrip(">").strip())
+        elif s:
+            cur["note_lines"].append(s)
+    out = []
+    for e in entries:
+        verse = " ".join(e["verse_lines"]).strip()
+        note = " ".join(e["note_lines"]).strip()
+        note = re.sub(r"^\*\*[^*]+:\*\*\s*", "", note)  # drop a bold label; template adds its own
+        if e["ref"] and verse:
+            out.append({"ref": e["ref"], "verse": verse, "note": note})
+    return out
+
+
 def write(path, content):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
@@ -106,6 +142,7 @@ def main():
         e["_file"] = f"messages/{e['_slug']}.html"
         e["_paras"] = read_transcript(e["transcript_file"])
         e["_points"], e["_quotes"], e["_scripture"] = read_points(e["points_file"])
+        e["_scriptures"] = read_scriptures(e["points_file"])
         e["_words"] = sum(len(p.split()) for p in e["_paras"])
         e["_read"] = max(1, round(e["_words"] / 220))
         assert e["_points"], f"no points for queue {e['queue_no']}"
@@ -181,7 +218,8 @@ def main():
     search = {"v": 1, "docs": [
         {"t": e["display_title"], "u": "/" + e["_file"], "d": fmt_date(e["upload_date"]),
          "x": e["excerpt"], "p": [plain(x) for x in e["_points"]],
-         "s": [plain(x) for x in e["_scripture"]], "q": [plain(x) for x in e["_quotes"]]}
+         "s": [plain(x) for x in e["_scripture"]] + [x["ref"] for x in e["_scriptures"]],
+         "q": [plain(x) for x in e["_quotes"]]}
         for e in reversed(messages)]}
     write(os.path.join(DIST, "search.json"), json.dumps(search, ensure_ascii=False, separators=(",", ":")))
 
