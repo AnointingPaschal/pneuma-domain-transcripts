@@ -75,7 +75,5 @@ Speaker: Apostle Borngreat Clement · Uploaded 28 November 2020 · Preaching 01:
 - "Learn to be in control of your atmosphere."
 - "Christianity is not a religion; Christianity is a life, sir."
 - "There's no giant-size Holy Ghost. Holy Ghost is Holy Ghost, and it's in you now, yet you are still facing defeat."
-- "this is not a church; this is a kingdom kitchen where we cook crazy men."
 - "Pentecost is not a Sunday; it's every second experience."
-- "you can't fake teaching. You don't know, you don't know — it's as simple as that."
-- "Tell your neighbour, life is spiritual."
+- "You can't fake teaching. You don't know, you don't know — it's as simple as that."
