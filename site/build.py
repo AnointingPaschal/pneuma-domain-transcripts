@@ -15,9 +15,10 @@ PERMANENT SYSTEM (user instruction):
         every scripture used in the teaching, as "## Book C:V" entries with
         the complete verse text in "> " lines, then what the verse is
         talking about from the preacher's own explanation. Verse text is
-        King James Version via site/verse_lookup.py. When present, the
-        detail page shows a full "Scriptures Used" section instead of the
-        plain reference list.)
+        King James Version via site/verse_lookup.py. These are gathered
+        onto the SEPARATE /scriptures.html page (Apostle Borngreat's
+        messages only, grouped by book) — never rendered inside the
+        message pages, per the user's correction the same day.)
 - To publish a new batch: add its entries to transcribed.json, drop the
   transcript.txt + points.md files in place, run this script, push to
   GitHub FIRST, then deploy dist/ to Cloudflare Pages.
@@ -242,6 +243,51 @@ def main():
         assets_v=v, current="about", path="/about.html"))
     write(os.path.join(DIST, "series.html"), T.series_page(messages, data_inline, assets_v=v))
     write(os.path.join(DIST, "preacher.html"), T.preacher_page(messages, data_inline, assets_v=v))
+
+    # ---- scriptures page: every scripture the Apostle used, by book ----
+    BOOK_ORDER = ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Joshua",
+                  "Judges", "Ruth", "1 Samuel", "2 Samuel", "1 Kings", "2 Kings",
+                  "1 Chronicles", "2 Chronicles", "Ezra", "Nehemiah", "Esther", "Job",
+                  "Psalms", "Proverbs", "Ecclesiastes", "Song of Solomon", "Isaiah",
+                  "Jeremiah", "Lamentations", "Ezekiel", "Daniel", "Hosea", "Joel",
+                  "Amos", "Obadiah", "Jonah", "Micah", "Nahum", "Habakkuk", "Zephaniah",
+                  "Haggai", "Zechariah", "Malachi", "Matthew", "Mark", "Luke", "John",
+                  "Acts", "Romans", "1 Corinthians", "2 Corinthians", "Galatians",
+                  "Ephesians", "Philippians", "Colossians", "1 Thessalonians",
+                  "2 Thessalonians", "1 Timothy", "2 Timothy", "Titus", "Philemon",
+                  "Hebrews", "James", "1 Peter", "2 Peter", "1 John", "2 John",
+                  "3 John", "Jude", "Revelation"]
+    by_ref = {}
+    for e in messages:
+        if "Borngreat" not in e["speaker"]:
+            continue
+        for s in e["_scriptures"]:
+            key = re.sub(r"\s+", " ", s["ref"].strip().lower())
+            entry = by_ref.setdefault(key, {"ref": s["ref"].strip(), "verse": s["verse"], "uses": []})
+            entry["uses"].append({"title": e["display_title"], "file": e["_file"],
+                                   "date": fmt_date(e["upload_date"]), "note": s["note"]})
+
+    def ref_sort(entry):
+        m = re.match(r"^(.+?)\s+(\d+)(?:\s*:\s*(\d+))?", entry["ref"])
+        if not m:
+            return (len(BOOK_ORDER), 0, 0, entry["ref"])
+        book = m.group(1).strip()
+        if book == "Psalm":
+            book = "Psalms"
+        order = BOOK_ORDER.index(book) if book in BOOK_ORDER else len(BOOK_ORDER)
+        return (order, int(m.group(2)), int(m.group(3) or 0), entry["ref"])
+
+    groups = []
+    for entry in sorted(by_ref.values(), key=ref_sort):
+        m = re.match(r"^(.+?)\s+\d+", entry["ref"])
+        book = m.group(1).strip() if m else "Other"
+        if book == "Psalm":
+            book = "Psalms"
+        if groups and groups[-1][0] == book:
+            groups[-1][1].append(entry)
+        else:
+            groups.append((book, [entry]))
+    write(os.path.join(DIST, "scriptures.html"), T.scriptures_page(groups, assets_v=v))
     write(os.path.join(DIST, "404.html"), T.shell(
         "Page not found", T.not_found_page(), assets_v=v))
 
@@ -258,7 +304,7 @@ def main():
     write(os.path.join(DIST, "_headers"),
           "/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/search.json\n  Cache-Control: public, max-age=300\n")
     write(os.path.join(DIST, "robots.txt"), f"User-agent: *\nAllow: /\nSitemap: {T.SITE_URL}/sitemap.xml\n")
-    urls = ["/", "/series.html", "/preacher.html", "/about.html"] + ["/" + e["_file"] for e in messages]
+    urls = ["/", "/series.html", "/scriptures.html", "/preacher.html", "/about.html"] + ["/" + e["_file"] for e in messages]
     write(os.path.join(DIST, "sitemap.xml"),
           '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{html.escape(T.SITE_URL + u)}</loc></url>\n" for u in urls) + "</urlset>\n")
