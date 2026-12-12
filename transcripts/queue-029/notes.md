@@ -27,3 +27,7 @@ YouTube auto-captions (en-orig). No punctuation; frequent mishearings ("ugon" fo
 - Bracketed uncertain decodes (flagged in corrections.md): "Ezeugo" as the child's name (~03:00), "[aristos]" (~14:19), "[Taraba]" (~32:40), PDP/APC political illustration names kept generic, "[CTC?]" in his wife's testimony (~01:05:11).
 - References kept as spoken where he misstates them (e.g. Genesis chapter 5 for God regretting creating man; the 630/620 laws figure).
 - Explicit illustrations (Lot's daughters, his pre-conversion testimony, dressing/okada passage) are transcribed as preached, corrected only for caption errors.
+
+## Cleanup 2026-12-12 (retroactive, user 2026-12-12 rules)
+- Removed: audience interjections (29x "Yes, sir", standalone amen/hallelujah/yes, laughter reaction) and audience prompts (somebody say amen/shout hallelujah, slap-your-neighbour, everybody say/shout, am-I-talking-to-somebody, how-many-are-blessed); praise exclamations and singing marker; prophecy/personal-declaration segments (baby-coming-in-October prophecy to an individual, "every foundation speaking against you" word, evil-agenda-reversed prophecy, "you'll be established/stabilized" decree segment, rich declaration prompt); stage/technician directions; incomplete fragment lines. Teaching wording otherwise unchanged; [unclear] markers kept; "Praise the Lord, hallelujah" kept as the preacher quoting the priests' song in teaching.
+- Words (wc -w): 10,833 before → 10,246 after.

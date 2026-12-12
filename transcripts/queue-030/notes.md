@@ -28,3 +28,7 @@ There are no captions at all, and the audio itself is difficult: echoing hall, d
 - No Scripture reference could be recovered with confidence; none is claimed in points.md.
 - Names heard by Whisper in garbled passages (e.g. "James Sallard", "Saraspa") were not guessed; those passages are [unclear].
 - One Whisper run was OOM-killed mid-batch (two Whisper processes at once); it resumed from saved chunks with no loss.
+
+## Cleanup 2026-12-12 (retroactive, user 2026-12-12 rules)
+- Removed: audience interjections (5x "yes sir", 10x standalone amen, praise-God/hallelujah exclamations, applause marker, yeah/yes/let's-go/come-on shouts); prayer-in-tongues markers (39 standalone, 7 embedded); standalone [unclear] sentences and clear incomplete fragment lines (repeated "I'm being", "Ox", trailing shout fragments). No identifiable prophecy-to-individual segment could be distinguished in this weak Whisper transcript, so none was removed on guesswork. Teaching wording otherwise unchanged; [unclear] markers inside sentences kept.
+- Words (wc -w): 6,205 before → 5,900 after.

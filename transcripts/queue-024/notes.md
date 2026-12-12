@@ -26,3 +26,6 @@ YouTube auto-captions (en-orig). No punctuation; frequent mishearings ("sonship"
 - 117 [unclear] tokens — high because of sung fragments, tongues, and garbled anecdotes; no names or prophetic lines were invented.
 - "Apostle Selman" (~35:43) is a phonetic/contextual decode, flagged.
 - Jeep accident testimony (~01:12:55–01:13:08) heavily garbled; only clear fragments kept.
+
+## Cleanup 2026-12-12
+Retroactive cleanup per user's 2026-12-12 rules. Removed: audience-response prompts/standalone interjections ("say amen" prompts, standalone Hallelujah); prophecy/ministration segments (walk-around peace declaration, decree against peace-breakers, six-person activator impartation with "take it" ministration and following declarations, heartbreak/marriage prophecy to individuals, "shut them off" prophecy, and the closing curse-diseases/stand-and-praise segment); singing/chant fragments (peace chant, "You deserve the glory" worship interlude); non-teaching talk (water-carton punishment, drink requests, Graduate Student Fellowship announcement, 48-hours-not-eaten aside) and meaningless fragments. Teaching about prophecy kept. Words (wc -w transcript.txt): 13269 before, 12299 after.

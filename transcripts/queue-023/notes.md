@@ -27,3 +27,6 @@ YouTube auto-captions (en-orig), no punctuation, frequent mishearings of names, 
 - The singer of the "excess love" song is not named in recoverable captions and is left unnamed.
 - DNA base-pairing is rendered as spoken (guanine/thymine, adenine/uracil), not corrected to textbook pairing.
 - A couple's hospital/childbirth testimony is reproduced as spoken in the message.
+
+## Cleanup 2026-12-12
+Retroactive cleanup per user's 2026-12-12 rules. Removed: audience interjections ("yes sir" x34, "yes, ma", standalone Hallelujah/Amen/Glory responses, applause/celebrate prompts); prophecy/ministration segments (shield/"no penetration" declaration, "picking your family" word, baby/job declaration after the song, "My glory will carry you" + "new base at Pneuma Domain" prophecies, mind/mysteries impartation word, food/liver prophecy and carcinoma curse, the specific couple call-out with childbirth testimony dialogue, "none of my daughters will marry a stingy man", and the stand-up guided declaration prayer); meaningless fragments (joined split paragraphs). Teaching about prophecy/Amen responses kept. Words (wc -w transcript.txt): 8947 before, 7672 after.

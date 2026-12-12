@@ -26,3 +26,6 @@ YouTube auto-captions (en-orig), no punctuation; systematic mishearings correcte
 - "Papa Copeland" (captions "Papa Copan") and "Bishop David O." are best-supported decodes, flagged uncertain.
 - A reference after "it takes a spiritual man to be mad" (captions "Jia 97") could not be recovered.
 - Dispensations list is reproduced as spoken; he says he cannot name them in order.
+
+## Cleanup 2026-12-12
+Retroactive cleanup to the 2026-12-12 rules: removed congregation interjections ("yes sir" throughout, standalone "Yes."/"Amen" responses), standalone praise exclamations ("Hallelujah", "Glory to God", "Thank You, Jesus/Lord/Holy Spirit" repetitions, the repeated hallelujah call), a short sung segment ("Jesus is the sweetest name..."), a prophetic-framing fragment, and incomplete fragment lines; joined three mid-sentence paragraph breaks. Teaching wording otherwise unchanged. Word count (wc -w transcript.txt): 7665 before, 7382 after.

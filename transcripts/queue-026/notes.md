@@ -29,3 +29,6 @@ YouTube auto-captions (en-orig), 1,346 cues, 9,269 words including intro/outro. 
 - "Apollos" (~16:49, captioned "Paul") is decoded from Acts 18 (Aquila and Priscilla teaching him); flagged.
 - Prophetic utterance ~51:30 is transcribed as captioned, lightly corrected; its closing phrase is [unclear].
 - See corrections.md for the full list of uncertain decodes and the 12 [unclear] tokens.
+
+## Cleanup 2026-12-12
+Retroactive cleanup to the 2026-12-12 rules: removed congregation interjections ("yes sir" throughout, standalone "Yes."/"Yes!"/"Amen"), [Music]/[Applause] tokens, standalone praise exclamations and call-and-response clusters ("Hallelujah", "Glory to God", "Praise God", "Thank You, Lord/Jesus", "Great days are here", celebrate-Jesus calls), two short sung segments ("I am so glad that Jesus loves me", "Sweet Jesus, You are the Lily of the valley"), prophecy/declaration segments over listeners (shift in your community, dead things coming alive, apostolic-mandate declaration, cloud-of-glory declaration, "I prophesy whatever is eating you up", "I decree, no death", the "For my glory..." utterance, prophetic framing/application around Jeremiah 1:12), the opening seating line, and incomplete fragments; joined mid-sentence paragraph breaks. Teaching wording otherwise unchanged. Word count (wc -w transcript.txt): 8428 before, 7027 after.
