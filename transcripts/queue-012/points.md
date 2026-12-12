@@ -42,6 +42,4 @@ Speaker: Apostle Borngreat Clement · Uploaded 15 November 2020 · Preaching 02:
 
 ## Key quotes (as corrected)
 
-- "I'm a man under authority... speak the word"
 - "I choose to be in obedience"
-- "I'm a professor to angels"
