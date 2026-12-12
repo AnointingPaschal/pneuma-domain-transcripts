@@ -1,0 +1,195 @@
+# Notable Points — Doxa Overflow 7.0: The Zoe Life
+
+Speaker: Apostle Borngreat Clement · Uploaded 26 July 2024 · Preaching 31:51 – 04:15:57
+
+## Points
+
+- **Satan blinds the mind against light** — 2 Corinthians 4:4 is the opening text: Satan's attack on the mind is not mainly about a car, promotion or status, but to stop the light of the glorious gospel from shining in; a blinded mind sees wrongly and confesses wrongly.
+- **Born in Zion, born to excellency** — glory is God's excellency, located in Zion, and the born again are born into that excellency; excellence is a consciousness, not a prayer point.
+- **The gospel is good news** — Jesus came to earth and God became a man; that is the content of the glorious gospel, preached as grace and not as morality or human effort.
+- **God is multifaceted** — the multi-operation of God shows Him as glorious, then gracious, then omnipotent; El Shaddai, the breasted One, has supply enough for all, killing denominational spirit and superstar glory.
+- **See treasure, not weakness** — 2 Corinthians 4:7: fathers and ministers must activate the treasure in people above their weakness, as God saw Paul the persecutor and converted him; seeing weakness lets Satan form the message in the flesh.
+- **Character above anointing** — Jesus related to fishermen, Zacchaeus, the woman at the well and Mary Magdalene by character and grace, coming for the least, the last and the lost.
+- **Preach Christ Jesus the Lord** — 2 Corinthians 4:5: do not preach yourself, your fasting, encounters or effort; preach Jesus twenty-four hours, not the devil and not problems, and problems will pack up.
+- **Heaven is not an exam** — the thief on the cross did nothing to make heaven; one word from Jesus took him in, which is the gospel of grace.
+- **Revival already came** — revival came at Pentecost; the believer is the revivalist and the move of God, not a seeker after encounters.
+- **Starve the devil of attention** — attention-seeking opened the garden to deception and the fall; deny the devil attention and he cannot hold the believer.
+- **Leave and cleave** — Genesis 2:24: a man must leave father and mother before cleaving to his wife; cleaving without cutting first troubles marriage, and mothers must help sons cut off.
+- **God gives ideas, not money** — Jesus paid the temple tax by giving Peter an idea and sending the fisherman to the river; praying for money brings ideas, and taking the step is the miracle.
+- **Light commanded out of darkness** — 2 Corinthians 4:6: God commanded light out of darkness, so command sickness and darkness to leave instead of begging; poverty births wealth, failure births success, disappointment becomes appointment.
+- **Light in the heart gives utterance substance** — until light shines in the heart, quoting scripture carries no substance; when it does, utterance has weight and results follow even if hearers sleep.
+- **Consistency and habit** — Satan ordains steps and habits to keep people from the light; consecration and cutting habits are needed, and the devil gives equivalent weakness today for tomorrow's strength.
+- **Prosperity oil needs a corresponding heart** — Gehazi's rod did nothing because the heart must correspond to the rod; a poverty mindset wastes a prosperity anointing.
+- **Life is in the blood** — Leviticus 17:11: bone marrow and red cells are science explained from the Bible, and God Himself is the source of Zoe.
+- **Behold yourself new** — 2 Corinthians 5:17 is an assignment to behold all things new, not to remain in a family-deliverance cycle.
+- **First Adam had no Zoe** — Genesis 2:7: Adam of dust and breath became a living soul, but even before the fall he lacked the Zoe life of God; the last Adam is the life-giver.
+- **The tree of life was blocked to preserve redemption** — Genesis 3:22-24: lest sinful Adam eat and live forever, cherubim and a flaming sword guarded the way; access Adam was denied is now the believer's in Christ.
+- **In Christ before the foundation** — believers were in Christ before creation and God was our dwelling place before the mountains; we are senior to Satan in the eternal realm.
+- **Resident joy, peace and rivers** — greater is He in you; rivers of living water, joy and peace are resident in the recreated spirit, not drawn from spouse or circumstance.
+- **Turn eve to light** — Adam named Eve from a corrupted realm; the man must turn evening to light, choose his wife responsibly, and give her money every day, new every morning, for peace.
+- **The tree of life is Jesus** — Revelation's tree, Psalm 1's planted tree, the bread of life and the tree of righteousness all describe Jesus, whose leaves heal the nations.
+- **The word turns every way** — the flaming sword and Ephesians 6:17: the word dissects spirit, soul and marrow and must turn to marriage, ministry and gospel, not be aimed one way to raise money.
+- **Zoe is a present possession** — John 10:10: abundant life is now, not only at the rapture; his testimony was fourteen years without hospital or drip.
+- **Each grace has its gospel** — Paul received the mystery by revelation, not from man; every minister has a gospel according to the grace received, so do not expect the same light from everyone.
+- **Born again of incorruptible seed** — 1 Peter 1:23: eternal life authenticates salvation; what is born of the Spirit is spirit, joined to the Lord as one spirit, as He is so are we in this world.
+- **Identity, not condemnation** — royal priesthood and Christ in you are to be preached; the letter kills, the Spirit gives life, and the worst sinner is transformed by identity teaching.
+- **John's Gospel: progressive revelation** — Lamb of God, Cana, Nicodemus, worship in spirit and truth, bread of life, rivers from the belly, truth that makes free, and Jesus the door into Christ the room.
+- **The thief versus the life-giver** — John 10:10: the thief steals, kills and destroys; Jesus has one purpose, to give life; God does not kill, and old covenant killings were the devil's work attributed to God.
+- **Progressive revelation corrects flat readings** — Moses wrote God appeared in the bush, Stephen said an angel appeared; Enoch and Elijah went to Paradise, not heaven, for no man ascended before the Son of man.
+- **Thought is a hand in the spirit** — Ephesians 3:20 and Jeremiah 29:11: God works above what we ask or think, and thought is louder than voice.
+- **Signs follow believers** — Mark 16:17-18 and Mark 11:23: lay hands on the sick, speak to the mountain, and go as a believer, not with a title; no special healing anointing is needed.
+- **Exchanged life, unseparated love** — Galatians 2:20 and Romans 8: the life lived is Christ's, and nothing can separate the believer from God's love.
+- **The Word was life and light** — John 1: thought became spoken Word, the Word became flesh, and darkness could not seize the light; receiving Him gives power to become sons of God.
+- **Carrier of eternal life** — the believer carries Zoe as others carry sickness or bad luck; a witch or village power cannot kill a carrier, and Zoe enters neighbours by touch.
+- **Stay in your office** — John the Baptist, prepared in the womb to recognise Jesus, lost his head acting as marriage counsellor outside his office; Elijah faced the same palace attack, but the devil failed with the second Adam and must keep failing with you.
+- **Passed from death to life** — John 5:24 and Psalm 107:20: the sent word heals, and passing from death to life means curses to blessing and confusion to direction.
+- **Eternal life already given** — 1 John 5:10-13: God has given eternal life in His Son, past tense, written so we may know we have it; having the Son is having life now.
+- **Good works cannot take you to heaven** — Cornelius prayed, gave alms and saw angels, yet needed Christ; works are rewarded in heaven but Jesus alone is the access.
+- **Share and multiply** — breaking and sharing the word multiplies it like the loaves; clone people into the gospel instead of gossip, and give what you have.
+- **Custodian, habitat and laboratory** — the new creation is custodian and giver of life, a Zoe habitat in unapproachable light, and God's laboratory where life is applied daily by declaring healing and laying on hands.
+- **Morality is not the gospel** — telling converts merely to stop smoking wastes time; eternal life dematerialises the urge and ability of addiction.
+- **Christianity is not theory** — practise it in the Zoe laboratory: lay hands on the sick repeatedly until faith is activated, challenged by the hospital ward where a carrier of eternal life lies on oxygen.
+- **Impart means share** — Romans 1:11: metadidomi is to share; if you have, you share, which is the meaning of the closing handshake.
+
+## Scripture references
+
+- 2 Corinthians 4:4 — the god of this world blinded minds lest the light of the glorious gospel shine (named and quoted).
+- Psalm 119:130 — the entrance of His word gives light (quoted in substance).
+- Psalm 87:5 — born in Zion, born to excellency (quoted in substance).
+- John 1:14 — God became a man, the good news (quoted in substance).
+- Genesis 1:26 — dominion mandate of the total man (quoted in substance).
+- Genesis 2:7 — dust and breath, a living soul without Zoe (named and quoted).
+- Genesis 17:1 — El Shaddai, the breasted One (quoted in substance).
+- 2 Corinthians 4:7 — treasure in earthen vessels (named and quoted).
+- Matthew 4:19 — fishers of men (quoted in substance).
+- Luke 19:5 — Zacchaeus called down (quoted in substance).
+- John 4:18 — the woman at the well (quoted in substance).
+- Luke 8:2 — Mary Magdalene and the rest (quoted in substance).
+- 2 Corinthians 4:5 — preach not ourselves but Christ Jesus the Lord (named and quoted).
+- Luke 23:43 — the thief taken into paradise (quoted in substance).
+- Acts 2:1 — Pentecost, revival already come (quoted in substance).
+- Genesis 3:6 — deception and the fall (quoted in substance).
+- 1 Corinthians 15:45 — last Adam, life-giving spirit (named and quoted).
+- Genesis 2:24 — leave father and mother and cleave (quoted in substance).
+- 2 Corinthians 4:6 — light commanded out of darkness, shined in hearts (named and quoted).
+- Genesis 1:3 — let there be light (quoted in substance).
+- Matthew 17:27 — temple-tax coin in the fish (quoted in substance).
+- Matthew 19:8 — from the beginning it was not so (quoted in substance).
+- Numbers 21:9 — bronze serpent looked upon and healed (quoted in substance).
+- Hosea 4:17 — Ephraim joined to idols, leave him alone (quoted in substance).
+- 2 Kings 4:31 — Gehazi's rod with no response (quoted in substance).
+- Leviticus 17:11 — life of the flesh is in the blood (named and quoted).
+- 2 Corinthians 5:17 — new creature, behold all things new (quoted in substance).
+- Genesis 3:22 — lest he take of the tree of life (named and quoted).
+- 2 Timothy 1:9 — grace given in Christ before the world began (quoted in substance).
+- Ephesians 1:4 — chosen in Christ before the foundation (quoted in substance).
+- Psalm 90:1 — God our dwelling place in all generations (quoted in substance).
+- 1 John 4:4 — greater is He in you (quoted in substance).
+- John 7:38 — rivers of living water from the belly (quoted in substance).
+- Isaiah 12:3 — drawing water with joy (quoted in substance).
+- Galatians 5:22 — fruit of the Spirit resident within (quoted in substance).
+- Genesis 3:20 — Adam called his wife Eve (named and quoted).
+- Lamentations 3:23 — new every morning (quoted in substance).
+- Revelation 22:2 — tree of life, leaves for healing; cited as Revelation 21 (quoted in substance).
+- Psalm 1:3 — tree planted by the rivers; cited as Psalm 1:1 (quoted in substance).
+- John 6:35 — bread of life (quoted in substance).
+- Isaiah 61:3 — trees of righteousness; cited as Isaiah 61:4 (quoted in substance).
+- Hebrews 4:12 — word dissecting spirit, soul and marrow; cited as Hebrews 12 (quoted in substance).
+- Genesis 3:24 — cherubim and flaming sword (named and quoted).
+- Colossians 1:27 — Christ in you, hope of glory (quoted in substance).
+- Psalm 91:11 — angels given charge over you (quoted in substance).
+- Ephesians 6:17 — sword of the Spirit, the word of God (quoted in substance).
+- John 10:10 — thief steals, kills, destroys; Jesus gives abundant life (named and quoted).
+- Isaiah 53:5 — by His stripes we are healed (quoted in substance).
+- Galatians 1:12 — gospel received by revelation, not from man (quoted in substance).
+- Romans 16:25 — according to my gospel (quoted in substance).
+- 1 Peter 1:23 — born again of incorruptible seed (quoted in substance).
+- John 3:6 — born of flesh and born of Spirit (named and quoted).
+- 1 Samuel 10:26 — God touched their hearts (quoted in substance).
+- Psalm 139:14 — fearfully and wonderfully made (quoted in substance).
+- 1 Peter 2:9 — chosen generation, royal priesthood (quoted in substance).
+- Genesis 2:2 — God rested on the seventh day (quoted in substance).
+- Proverbs 24:16 — just man falls seven times and rises (quoted in substance).
+- Joshua 1:9 — be strong and very courageous (quoted in substance).
+- 1 Corinthians 6:17 — joined to the Lord, one spirit (named and quoted).
+- 1 John 4:17 — as He is, so are we in this world (quoted in substance).
+- John 1:29 — Lamb of God taking away sin (named and quoted).
+- Leviticus 16:21 — sins confessed on the scapegoat (quoted in substance).
+- 2 Corinthians 3:6 — letter kills, Spirit gives life (named and quoted).
+- John 2:9 — water made wine at Cana (quoted in substance).
+- John 3:16 — God so loved the world (quoted in substance).
+- John 3:17 — sent not to condemn but to save (quoted in substance).
+- John 4:24 — worship in spirit and in truth (quoted in substance).
+- John 6:11 — feeding of the multitude (quoted in substance).
+- John 6:54 — eat My flesh, drink My blood, eternal life (quoted in substance).
+- John 8:32 — truth shall make you free (named and quoted).
+- John 10:9 — I am the door (named and quoted).
+- John 14:6 — way, truth and life (quoted in substance).
+- Genesis 1:2 — darkness upon the deep (quoted in substance).
+- Psalm 30:5 — weeping for a night, joy in the morning (named and quoted).
+- 1 Samuel 2:6 — the Lord killeth and maketh alive (quoted in substance).
+- Acts 7:35 — angel appeared in the burning bush (named and quoted).
+- Genesis 5:24 — Enoch taken by God (quoted in substance).
+- 2 Kings 2:11 — Elijah taken up by a whirlwind (quoted in substance).
+- John 3:13 — no man ascended except the Son of man (quoted in substance).
+- Ephesians 3:20 — exceeding abundantly above ask or think (named and quoted).
+- Jeremiah 29:11 — thoughts of peace, expected end (quoted in substance).
+- Mark 16:18 — lay hands on the sick, they recover (quoted in substance).
+- Mark 11:23 — say to this mountain (quoted in substance).
+- Mark 16:17 — signs follow them that believe (quoted in substance).
+- Galatians 2:20 — not I, but Christ lives in me (named and quoted).
+- Romans 8:33 — who shall lay anything to the charge of God's elect (quoted in substance).
+- Romans 8:39 — nothing separates us from God's love (quoted in substance).
+- John 1:1 — in the beginning was the Word (quoted in substance).
+- John 1:4 — in Him was life, the light of men (quoted in substance).
+- John 1:5 — light shines in darkness, not seized (quoted in substance).
+- John 1:9 — true Light lights every man (quoted in substance).
+- John 1:12 — power to become sons of God (quoted in substance).
+- Hebrews 10:5 — a body hast Thou prepared Me (quoted in substance).
+- Luke 1:44 — baby leaped in the womb (quoted in substance).
+- Matthew 3:16 — Spirit descending like a dove (quoted in substance).
+- Mark 6:23 — ask up to half my kingdom (quoted in substance).
+- 1 Kings 19:3 — Elijah fled from the palace queen (quoted in substance).
+- Matthew 4:10 — devil defeated in temptation (quoted in substance).
+- John 5:24 — passed from death unto life (quoted in substance).
+- Psalm 107:20 — He sent His word and healed them (named and quoted).
+- John 5:26 — Father and Son have life in themselves (quoted in substance).
+- 1 John 5:10 — witness in himself (quoted in substance).
+- 1 John 5:11 — God has given us eternal life in His Son (quoted in substance).
+- Acts 10:4 — Cornelius's prayers and alms remembered (quoted in substance).
+- Hebrews 8:7 — first covenant not faultless (quoted in substance).
+- 1 John 5:12 — he that has the Son has life (quoted in substance).
+- 1 John 5:13 — written that ye may know ye have eternal life (quoted in substance).
+- 1 Timothy 6:16 — dwelling in unapproachable light (quoted in substance).
+- 1 Corinthians 15:44 — natural body sown, spiritual body raised (quoted in substance).
+- 1 Corinthians 6:19 — body is the temple of the Holy Ghost (quoted in substance).
+- Matthew 10:8 — heal the sick (quoted in substance).
+- Romans 1:11 — impart some spiritual gift, to share (quoted in substance).
+
+## Key quotes
+
+- "The purpose of Satan attacking people's minds is not just because of your car, or because you got promoted."
+- "Excellence is a consciousness, not a prayer point."
+- "We have this treasure in earthen vessels."
+- "For we preach not ourselves, but Christ Jesus the Lord."
+- "Heaven is not an exam you make; you are either there or not."
+- "Revival is not coming; it already came at Pentecost, and the believer is the revivalist."
+- "God does not give money; God gives ideas."
+- "God commanded the light to shine out of darkness."
+- "Until light shines in your heart, quoting scripture at situations carries no substance."
+- "Whatever is your strength tomorrow, the devil gives you equivalent weakness today."
+- "If any man be in Christ, he is a new creature; behold, all things are become new."
+- "The first Adam became a living soul; the last Adam is a life-giver."
+- "Greater is He that is in me than the devil and all his cohorts."
+- "Out of your belly shall flow rivers of living water."
+- "Jesus is the door, and Christ is the room."
+- "The thief comes to steal, kill and destroy; Jesus came to give life."
+- "The truth shall make you free, not merely set you free."
+- "These signs shall follow them that believe."
+- "I am a carrier of eternal life."
+- "He that has the Son has life."
+- "Eternal life is already given, not received after death."
+- "Morality is not the gospel."
+- "Christianity is not theory; practise Christianity."
+- "You do not need a healing anointing to heal the sick."
+- "Impart simply means to share: if you have, you share."

@@ -1,0 +1,33 @@
+# Notes — Doxa Overflow 5.0: Luke 15 — Fulfilment, Sweeping the House and the Two Sons (Queue 177)
+
+- Video: I-tLQ-0dUzo, uploaded 2024-07-23, duration 04:38:00 (16680s). Title on YouTube: "DOXA OVERFLOW 5.0 with Pastor Borngreat Clement". A long meeting: praise, healing testimonies and ministration, intercession for Nigeria, then the Luke 15 teaching, then closing ministration, testimonies and altar call. The main teaching runs 01:14:08–03:01:20; short self-contained teaching explanations embedded in the closing ministration (03:20:32–04:32:49) are also included.
+- Speaker identification: Apostle Borngreat Clement throughout. Evidence: the title credits Pastor Borngreat Clement; he is the host/convener on the 59th day of waiting towards a 60-day fast (47:21, 01:13:48), speaks of "my wife" and "my church" (55:56–56:07, 01:05:58), names his wife Pastor Rhema and the NYSC vision of her (01:56:06–01:56:43), hosts Doxa Overflow's fifth edition, refers to himself in the third person as Borngreat (03:16:29, 03:57:01), speaks of his ministerial sons "outside domain" (02:58:51) and tells his grandfather's story as his own (03:00:03). One chunk worker queried whether the 02:00–02:40 span was a guest minister because he prophesies to an individual and invokes "my father Apostle D[unclear]"; the Luke 15 teaching, illustrations and "tomorrow" thread run seamlessly across 01:14–03:01 with no handover, so this is the same speaker prophesying to a man present, not a second teacher. Assistants (including Pastor Dennis) only report testimonies; a second voice reads the dictionary definition of "recompense" at 02:36:50 and 02:38:24 at his request, and that definition is retained as teaching content.
+- Teaching start: 01:14:08 — after intercession he says "now we can preach" (01:11:41), prays for the word (01:13:36), then opens: "Have your seat. Hallelujah. Luke chapter 15, from verse 1 to the end." He had earlier marked the boundary himself at 54:26, asking for prayer for Nigeria "before I start preaching and teaching tonight".
+- Teaching end: main teaching ends about 03:01:20 with the "I will arise" three-principles preview for tomorrow; from 03:01:24 the meeting is prayer, ministration, prophecy, testimonies and altar call to the end. Short teaching explanations inside that ministration are included up to the last at 04:31:58–04:32:49 ("Do not limit the Holy Ghost"); what follows is impartation, individual prophecy and closing blessing, none of it included.
+- Source: YouTube timed auto-captions (work-b18/chunks-177/), corrected sentence by sentence. Caption quality: poor in singing and ministration, fair-to-poor in the teaching, with Nigerian English misheard throughout. Twenty-five [unclear] remain in the teaching text, most of them in the 02:40–03:01 span; uncertain decodes rendered by sense are flagged in corrections.md.
+
+## Skipped segments (not transcribed)
+
+- 00:00–18:58 — praise and worship singing.
+- 18:59–29:59 — healing testimonies, deliverance and prophetic ministration to individuals (serpent-covenant, arthritis, shoulder, stomach, leg, chest, headache, fever, eye and mammary-gland cases, negative-prophecy cancellation, declarations).
+- 30:00–45:28 — worship singing.
+- 45:28–01:13:31 — led prayer in the Holy Ghost, pre-teaching exhortation, extended intercession and prophetic/political commentary for Nigeria (60-day fast, "24 hours intervention", Mugabe anecdote, passport/money questions), closing led prayer and general talk. The speaker states at 54:26 that he has not yet started preaching and teaching.
+- 01:13:31–01:14:08 — opening prayer for the word.
+- 01:15:54–01:16:36 and 01:16:57–01:18:04 — declarations interrupting the Luke 15 reading (August as month of rejoicing/multiple answers; celebration declarations over families).
+- 01:53:54–01:55:04 — prophecy to an individual young lady about a baby dream; teaching resumes with the general angel illustration.
+- 01:57:41–02:00:05 — transition to healing/prophetic ministration, including a declaration to a group of sisters and prophetic ministration (snakes dream, compound prophecy).
+- 02:00:41–02:02:27, 02:04:56–02:07:13, 02:08:28–02:09:13, 02:12:27–02:12:54, 02:14:38–02:17:28, 02:32:31–02:34:50 — prophecies, declarations and ministration to individuals and family, with singing; general teaching principles arising from them are retained, the personal parts are not.
+- 02:24:25–02:27:16 — led prayer and singing; 02:27:24–02:27:34 announcement for tomorrow.
+- 02:36:01–02:36:16, 02:37:09–02:38:20 — screen/phone logistics, led prayer and declarations over recompense.
+- 02:50:00–02:54:41 — led prayer and worship song; teaching resumes about 02:54:41.
+- 03:01:24–03:20:00 — led prayer, ministration, prophecy and healing (chain-breaking, 22 families counted, individual marital word, South Africa/Zimbabwe return word, waist-pain healing word, healing impartation), with brief exhortatory asides not treated as teaching.
+- 03:20:00–04:00:00 — closing ministration throughout: impartation and healing demonstrations, personal and corporate prophecies and declarations, singing, healing testimonies reported by Pastor Dennis and assistants, announcements, and a long salvation/addiction altar call. Only the short teaching explanations listed in the draft notes are retained.
+- 04:00:00–04:38:00 — individual prophecy, healing and deliverance, impartation, altar call with led prayer, singing, announcements and closing blessing/release (captions end mid-release at 04:37:11). Only the separable general teaching passages are retained.
+- Audience responses, applause, laughter and music markers throughout.
+
+## Gaps and uncertainties
+
+- Twenty-five [unclear] remain, concentrated in 02:40–03:01 (personal giving illustration, rich-man place/trade names, branch-pastor details, the ending of "a generation cannot [unclear]"); names and places there were not guessed.
+- The 03:20–04:32 teaching fragments are exhortations embedded in ministration, not a resumed sermon; they are included because they are self-contained teaching explanations, and are flagged here so they can be dropped under a stricter formal-sermon-only ruling without losing the sermon body.
+- Scripture conflations and paraphrases by the preacher (Matthew 13/Proverbs 23, 1 Kings 17/2 Kings 1, "the living should have nothing to do with the dead", the probable Ezekiel 28:18 paraphrase, the Ezekiel cherubim description) are flagged in corrections.md and on the scriptures page; the true references are kept.
+- The Billy Graham illustration details, the friend-abroad illustration, "Zara and Pharez", and several names and places are uncertain decodes, flagged in corrections.md.

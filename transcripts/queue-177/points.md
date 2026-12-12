@@ -1,0 +1,136 @@
+# Notable Points — Doxa Overflow 5.0: Luke 15 — Fulfilment, Sweeping the House and the Two Sons
+
+Speaker: Apostle Borngreat Clement · Uploaded 23 July 2024 · Preaching 01:14:08 – 04:32:49
+
+## Points
+
+- **Luke 15 and the seeking Kingdom** — Jesus compressed many parables into Luke 15; what brought Him into focus was the Kingdom seeking a soul, and how precious each person is to Him.
+- **"Prodigal" is not a Bible word** — Bible scholars named the young man from his character; he offered a one-million cash award to anyone who found "prodigal" during the full-chapter reading.
+- **Celebration over one** — the lost sheep, the lost coin and the returning son all end in rejoicing with friends and neighbours; there is always celebration in God's realm.
+- **Called to fulfil, not to succeed** — God did not call any man to succeed in ministry or life, but to fulfil purpose, destiny and mission; chasing success makes ministers fight for what redemption already made available.
+- **Contentment versus competition** — wanting a new phone while some people have no hands shows the competition that fulfilment cures; no two destinies, like no two fingerprints, are the same.
+- **One soul is heaven's standard** — one repenting sinner brings joy in heaven; multitude-chasing without follow-up is not the measure, as the Billy Graham illustration shows.
+- **Buy the Kingdom, sell it not** — souls and Kingdom advancement cost money; keep buying, do not sell out.
+- **Light the candle, sweep the house** — the lost coin is lost chances of knowledge: get light and sweep books, scriptures, business, fatherhood and every area until you find what was lost.
+- **Impartation is not enough without revelation** — laying on of hands must be followed by sitting on revelation and soaking in messages, as Bishop swept Copeland materials for prosperity light.
+- **Every approved man has a realm** — Elijah spoke from his realm; God lived inside the Word before He created heaven and earth, so go for the Word to create what fathers could not.
+- **Utterance and timing** — Elijah's premature rain announcement took seven attempts while unannounced fire came at once; Joseph's told dreams and Zacharias' shut mouth warn against passwording out information to impress people.
+- **Pruning is not attack** — do not mistake a pruning season in ministry, job, marriage or career for the enemy; it is character development.
+- **A man had two sons** — the parable is the summary of the Bible: two realms of life, law and grace, Old Covenant and New Testament, and equal opportunity has been given to every man to choose.
+- **Knowledge must checkmate encounters** — he bound an angel in his hostel and bound the vision of his wife as a spirit wife through wrong teaching; gift without knowledge scatters, so fatherhood and mentorship send you for knowledge.
+- **Follow on to know** — Hosea 6:3: many stop at a little light and start using the gift, which messes things up; sweep the house again and enter layer after layer.
+- **The prophetic is real** — John was in the Spirit in the format of the revelation of the Word; what you see in an encounter is governed by what you already know.
+- **Study, do not only fast** — Paul told Timothy to study to show himself approved; sweeping 1–2 Timothy thoroughly makes ministry and business easy.
+- **Love with a gap** — give the right hand of fellowship at a distance so other people's atmosphere does not pull you down, and do not share encounters with those who cannot carry them.
+- **Fake anointing and tokunbo mentality** — he prayed that faked anointing would become real; excellence, not location, is the issue.
+- **Father, give me my portion** — under the old system nobody could call God Father; the parable is law versus grace, and everyone has a portion in the Kingdom to touch like Benjamin.
+- **Vision must not be talked away** — the joy set before Jesus made Him endure the cross; a man of vision talked out of vision becomes useless, and a flesh-alive man cannot carry God.
+- **Preparation and foundation** — to whom much is given, much is expected; do not complain about the deep foundation a ten-storey building requires.
+- **Son asking versus father asking** — in Luke 15 the son asks the father; in Matthew 21 the father pushes sons out; Samson pictures men who take responsibility.
+- **Two nations in one womb** — in every Peter there is a Simon, in every Paul a Saul, in every Israel a Jacob; the mother knew from the womb where to invest.
+- **Wait, do not fake** — the blessing of the Lord makes rich and adds no sorrow; do not fake lives, wait on God, and He will recompense.
+- **Recompense is higher than reward** — recompense is payment and compensation for loss, harm, suffering and effort, giving back in return, including to those who cannot repay.
+- **Search the Scriptures** — the Bible says search, not punch a phone; knowledge makes life easy and faster.
+- **Grace supplies more than you ask** — the younger son asked to be a servant and received garment, signet and shoes: kingship, authority and the gospel of preparation; the father is the prodigal one, in prodigal love.
+- **Learn from the pig** — circumstances must teach you or you remain a fool; the son came to himself watching pigs return to the mire.
+- **Elder-son religion** — elder sons know scripture but do not walk in love, condemn street converts, and show a lack mentality over the calf killed for their brother.
+- **Celebrate the living, satisfy me early** — glory has to do with resurrection and life, not obituary posters; honour parents alive and ask God to satisfy you early, not in old age.
+- **Posterity above prosperity** — prosperity dies with a man who trains no children; posterity transfers what you carry to the next generation, and there must be no generational gap.
+- **Transfer the anointing while strong** — big men of God who wait for white hair before coaching sons cannot go far; his own grandfather's riches died with him.
+- **"I will arise"** — three principles for tomorrow: he arose, he went, and he spoke; a spiritual pattern.
+- **Distribute gifts practically** — impartation is implantation: implant, impart, activate, commission and endorse a gift for immediate use; freely received, freely given.
+- **Respond when the unction comes** — the same kettle and water only make garri when hot; do not come out for a call that was not made for you, and do not do smartness around the anointing.
+- **Big people love Jesus** — "all eyes closed" altar calls are dramatic and not biblically aligned; Nicodemus and the Samaritan woman show that correct, big people identify with Jesus publicly.
+- **Born prophetic** — except a man be born again he cannot see the Kingdom; ministry began at the new birth, so do not try to start in the flesh what has begun in the spirit.
+- **Greater is He that is in me** — Moses' rod swallowed the magicians' rods and converted their power; God destroys from within and raises people from a village to deal with that village.
+- **Jesus touched lepers** — nothing flowed back to Him and the leper was healed; unlearn the fear that what you minister to will transfer onto you.
+- **Do not limit the Holy Ghost** — He has reserved wisdom for every field; do not neglect what God said under the unction because it does not fit your immediate plan, and never look down on your destiny.
+
+## Scripture references
+
+- Luke 15:1-2 — publicans and sinners draw near; Pharisees murmur (read aloud).
+- Luke 15:3-6 — the lost sheep found and carried home rejoicing (read aloud).
+- Luke 15:7 — joy in heaven over one sinner that repenteth (read aloud).
+- Matthew 13:44-46 — sell all to buy the Kingdom (quoted in substance).
+- Proverbs 23:23 — "buy the truth, and sell it not" (quoted in substance, conflated with the above).
+- Luke 15:8 — light a candle, sweep the house, seek diligently (quoted).
+- 1 Kings 17:1 — Elijah and no rain (in substance, conflated with the next).
+- 2 Kings 1:10 — "if I be a man of God, let fire come down" (in substance).
+- Genesis 1:1 — "God created the heaven and the earth" (quoted).
+- John 1:1 — "In the beginning was the Word" (quoted).
+- Acts 3:6 — "such as I have" (quoted in substance via Bishop).
+- Colossians 1:13 — translated into a new kingdom (quoted in substance).
+- Jeremiah 20:9 — burning in his bones (quoted in substance).
+- Luke 15:9 — "Rejoice with me; for I have found the piece which I had lost" (quoted).
+- 1 Kings 18:38 — the fire of the Lord fell (in substance).
+- 1 Kings 18:41 — "I hear the sound of abundance of rain" (quoted in substance).
+- 1 Kings 18:43-44 — seven times looking for rain (in substance).
+- Genesis 37:5-11 — Joseph's dreams told to his family (in substance).
+- Luke 1:20 — Zacharias dumb until the promise performed (in substance).
+- John 15:2 — pruning branches to bear more fruit (quoted in substance).
+- Luke 15:10 — joy in the presence of the angels over one sinner (quoted).
+- Luke 15:11 — "A certain man had two sons" (quoted).
+- Genesis 25:22-23 — two nations in Rebekah's womb (in substance).
+- Ezekiel 1:10 — the cherubim description (in substance; exact verse uncertain).
+- Hosea 6:3 — "follow on to know the Lord" (named as Hosea chapter 6, quoted in substance).
+- Revelation 1:10 — "I was in the Spirit on the Lord's day" (quoted).
+- Revelation 5:5-6 — the Lion of Judah seen as a Lamb (in substance).
+- Revelation 10:8-10 — take and eat the little scroll (in substance).
+- 2 Timothy 2:15 — study to show thyself approved (quoted in substance).
+- 1 Timothy 1:18 — prophecies which went before on Timothy (alluded to).
+- Galatians 2:9 — right hands of fellowship (phrase used).
+- Genesis 2:9 — the two trees in the garden (alluded to).
+- Ruth 1:14-16 — Orpah turns back, Ruth cleaves to Naomi (in substance).
+- Luke 23:39-43 — the two thieves on the cross (in substance).
+- Philippians 4:13 — "I can do all things through Christ" (quoted).
+- Luke 18:1 — men ought always to pray (quoted in substance).
+- 1 John 4:4 — greater is He that is in you (quoted).
+- Luke 15:12 — "Father, give me the portion of goods that falleth to me" (quoted).
+- Genesis 45:4-5 — Joseph reveals himself to his brothers (in substance; Benjamin account).
+- Hebrews 12:2 — the joy set before Him, endured the cross (quoted in substance).
+- Matthew 16:22-23 — Peter rebuked, "Get behind me, Satan" (in substance).
+- John 10:10 — life, and life abundantly (quoted in substance).
+- Luke 12:48 — to whom much is given, much is expected (quoted in substance).
+- Matthew 21:28-30 — a certain man had two sons; "I will not" / "I go, sir" (named and quoted).
+- Judges 14:5-6 — Samson kills the lion alone (in substance).
+- Proverbs 10:22 — the blessing of the Lord maketh rich (quoted in substance).
+- John 5:39 — "Search the scriptures" (quoted in substance).
+- Luke 14:12-14 — give to those who cannot repay (in substance).
+- Genesis 1:16 — two great lights (named and quoted).
+- Philippians 3:10 — "That I may know him" (quoted in substance).
+- Luke 15:15-20 — feeding swine, coming to himself, "I will arise" (in substance).
+- 2 Peter 2:22 — the pig returns to the mire (quoted in substance).
+- Luke 15:22 — best robe, ring and shoes (in substance).
+- Ephesians 6:15 — feet shod with the preparation of the gospel (quoted in substance).
+- Luke 15:29-30 — the elder son's complaint over the calf (in substance).
+- Matthew 8:22 — let the dead bury their dead (paraphrased as "the living should have nothing to do with the dead").
+- Psalm 90:14 — "satisfy us early with thy mercy" (quoted in substance).
+- Matthew 10:8 — freely ye have received, freely give (quoted in part).
+- Matthew 20:1-16 — labourers in the vineyard, same salary (retold in substance).
+- Acts 2:37 — pricked in their heart, "what shall we do?" (alluded to, Pentecost).
+- John 3:1-3 — Nicodemus by night; except a man be born again (chapter named, quoted in substance).
+- John 4:28-30 — the Samaritan woman brings the city to Jesus (alluded to).
+- Exodus 7:10-12 — Moses' rod swallows the magicians' rods (retold).
+- Ezekiel 28:18 — fire from the midst of thee (paraphrased, probable).
+- Matthew 8:2-3 — Jesus touches the leper (alluded to).
+
+## Key quotes
+
+- "The word 'prodigal' is not in the Bible."
+- "God did not call any man to succeed; He called you to fulfil your ministry."
+- "Fulfilment of destiny is superior to trying to succeed."
+- "Light your candle and sweep."
+- "The kingdom is not automatic."
+- "You need knowledge to checkmate what you see there."
+- "A man had two sons — law and grace."
+- "Equal opportunity to succeed has been given to every man on the earth."
+- "Love, but with a gap."
+- "Grace always supplies more than you ask."
+- "It was the father that is prodigal; that is a prodigal love."
+- "Posterity is more superior to prosperity."
+- "Recompense is not wages; it is not salary and wages."
+- "Compassion brings healing."
+- "The day you got born again was the day ministry started."
+- "Do not limit the Holy Ghost."
+- "Big people love Jesus."
+- "Everybody has his destiny. Never look down on it."

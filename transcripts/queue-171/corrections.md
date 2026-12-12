@@ -1,0 +1,42 @@
+# Corrections / uncertain decodes — Queue 171
+
+Caption quality poor to moderate throughout (00:57–01:15:24); Nigerian English/Pidgin misheard frequently ("curse" as "cause", "realm" as "real", "Pneuma Domain" as "S num domain", "Galatians" as "Galan", "pulpit" as "puppet", "tenet" as "tenant", "exegesis" as "existences", "portals" as "poters"), names and places worst affected. Sixteen [unclear] remain in the teaching text. The decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- 02:30–02:33 "byot some other people" rendered "bypasses some other people" (sense certain, exact verb uncertain).
+- 04:12–04:15 "a be board" rendered "billboard" (confident).
+- 07:52–08:06 love terms rendered agape, phileo, eros; his soul/emotion-body distinctions kept as spoken.
+- 08:20–08:33 curse etymology (perforate, ear-piercing/earring illustration, "a curse creates an opening for the devil") kept as his claim (flagged).
+- 11:37–11:51 mind illustration rendered "like Uber, a Bolt taxi" with "reroute"; the place name is uncertain and rendered generically.
+- 13:33 "poters" rendered "portals" (moderately confident, from the dimensions/angels contrast).
+- 17:08–17:12 rendered "what a curse is, is what blessing is in our realm" from the perforation parallel (flagged).
+- 19:14/19:23 "tenant" rendered "tenet" (faith, giving, honour).
+- 21:12–21:17 rendered "they keep playing it, and yet they have not massaged you" (moderately confident).
+- 22:03–22:34, 22:47–22:50 daughter-document trip, a man's former workplace and a local-government errand: place/object words unintelligible, left [unclear].
+- 24:29–24:33 "straight to bait" rendered "straight to bathe" (guess from arriving home before preaching, flagged).
+- 26:41–26:43 "some little existences" rendered "some little exegesis" (confident).
+- 26:47–27:08 and 54:19–54:40 he names the book of Matthew for the bread/stone and Holy Ghost saying; the wording is Luke 11:11-13 (Matthew 7:11 says "good things"). Listed under Luke with the discrepancy noted.
+- 29:26–29:59 corn anecdote: companion name and place unintelligible, left [unclear]; the trailing fast-breaking fragment at the chunk boundary is resolved by the continuation at 30:02.
+- 30:06 "I was twin" rendered "I was chewing it" (corn context); 30:39–30:44 corn/stick handover rendered to clear sense.
+- 36:53–36:57 rendered "knowledge work" (flagged).
+- 38:44–38:48 professor/supervisor illustration garbled; rendered to clear sense, names omitted.
+- 39:00–39:19 "raming/ramama" rendered "ramming" (foundation-casting machine illustration; intended word not certain, sense clear).
+- 42:32 rendered "created as a single" (sense: nothing created in singleness).
+- 43:24–43:27 he asks for First/Second Chronicles for Solomon's daily provision; the record is 1 Kings 4:22-23, noted as such.
+- 44:47–44:57 term for copying in destiny/academics uncertain; he himself asks "is it plagiarism?" and that question is kept.
+- 55:38–55:41 motivational-speaker illustration partly garbled; rendered to clear sense.
+- 57:44 place name ("kway") unguessable, left [unclear].
+- 58:21 rendered "I put this thing in every one of my messages" (confident).
+- 01:00:10 "perforation the opening of the law" rendered from sense as the law opening the door for the curse; exact words unclear.
+- 01:00:39 "won't sa forever safe" rendered "once saved, forever saved" (high confidence).
+- 01:01:19 rendered "she was just like the Ethiopian eunuch"; a preceding word is lost.
+- 01:01:39–01:01:45 Joseph Prince testimony rendered "opened my eyes; I cannot sleep under condemnation" (exact phrasing uncertain).
+- 01:02:05–01:02:10 traffic-illustration place names unintelligible, left [unclear] twice.
+- 01:05:01–01:05:11 school-uniform illustration names unintelligible, kept generic with [unclear].
+- 01:06:31 rendered "peg God to your own understanding" (flagged).
+- 01:07:55 "untold real" rendered "The Untold Realm of the Living God" (high confidence, repeated at 01:08:05).
+- 01:11:22–01:11:30 world-power order Babylon, Egypt, Rome, America kept as spoken; Daniel's four kingdoms are listed under Daniel 7:17 though he said "four horns" (cf. Zechariah 1:18).
+- 01:12:14 extra thirty years (400 vs 430) kept as spoken.
+- 01:13:53 and 01:14:33 his apostolic father's name not reliably decodable, left [unclear] twice; no name guessed.
+- 01:14:49 rendered "it was a match" (visions matching; medium confidence).
+- 01:15:18–01:15:24 closing illustration place names and sentence end lost, left [unclear] twice.
+- Scripture quotations completed to standard wording where he clearly quoted them; references identified by wording only are flagged in points.md and scriptures.md. Ezekiel 36:26 was cited but not read; John 14, Isaiah 61 and Galatians 3:14 were announced but not read in this recording.

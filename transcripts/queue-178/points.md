@@ -1,0 +1,125 @@
+# Notable Points — Doxa Overflow 6.0: He Has Kept the Best Until Now
+
+Speaker: Apostle Borngreat Clement · Uploaded 24 July 2024 · Preaching 41:30 – 03:13:49
+
+## Points
+
+- **Ministry is not head-shaking prayer** — a level comes in ministry where shaking your head in prayer is not the measure, even though an apostolic movement now says that until you pray thirteen hours you are not a brother, and a popular apostle said whoever cannot pray seven hours a day is useless in the kingdom.
+- **God's word and the angelic frequency** — there is a relationship between God's word and the angelic frequency, and when the church picks up this frequency everybody will start walking in dominion, against religion that says you are not worthy to call upon His name.
+- **The best until now** — the best of God is reserved for the last, so this last Doxa Overflow of the year carries what could not be flowed with in the earlier editions; believers already live in heaven, though there are departments of heaven they have not visited, and angels of revelation minister in the meeting.
+- **Paul, the third heaven and angelic backup** — Paul weighed staying or going and stayed, the Apostle said, because there was one B. Clement for whom Ephesians and Colossians had to be put together; angels do the healing and the visitation, and ministry is not gift and anointing alone but backup.
+- **You can determine an end** — you can determine an end to every negative situation around you and decide that today is the day of your visitation; the last people who simply waited were the one hundred and twenty.
+- **The children's church illustration** — seeing children congested and suffering in a small place, he announced from the pulpit that their church would be built when the church had only nine thousand naira, and the work is on; laziness and lying are often atmosphere programming, not the person's true nature.
+- **Better is the end of a thing** — Ecclesiastes 7:8 means everything on earth, including family reproach, has an end; even the devil knows his operation has a time limit and asked whether Jesus had come to destroy them before their time.
+- **Ending is your choice, not passive waiting** — there is no God coming to end it while you wait; study a Bible statement to the end, for revelation is progressive, as his mentor learned from Pastor Rhema's singing of "my help has come."
+- **The helper is from God** — in Genesis, the help Adam needed was not a woman as helper; the original word is the kind of help ascribed to the Holy Ghost in the New Testament, and that help is from God, not man.
+- **The mental picture of poverty** — God wants to end poverty, but some pray against poverty while the picture inside them is poverty, like his Lagos friend who calculated an eight-thousand-naira plate of food and asked for the money instead; demon-focused preaching likewise keeps the picture of demons before people.
+- **Covenant exchange** — some families have wealth without long life, money without children, or long healthy life without money; it is a covenant exchange, and better is the end of this Doxa Overflow than its beginning.
+- **Return rejoicing; God every day** — after prayer, go back rejoicing with greater speed than you rushed out; God does not only come in this meeting, for God exists every day and it is a consciousness you must carry.
+- **Response, not waiting** — the man at Lystra heard Paul preach, faith was stirred in him, and he leaped up and walked without hands being laid on him; that is the practical side of Romans chapter 10 and a rest from a fake prophetic system that makes laziness continue.
+- **An end opens a new beginning** — December ends and January comes; as poverty ends, wealth enters, and as sickness terminates, divine health enters; where one street terminates, another road accepts you, so you cannot be blocked.
+- **The talk after an end** — a job or career can end and a person lament for twenty years; the issue is the talk that follows, for Satan is interested in your staying with reproach, and the mental picture you retain is where his ability to stay lies.
+- **The best is served last** — 1 Samuel 16:11 shows the youngest, keeping the sheep, fetched last; God's best is for the youngest or the last moment, the oracles' statements pass through angels of the anointing, ministry and mandate, and the miracle will not just come but overflow.
+- **Send and fetch him** — the oil and anointing will fetch the hidden talent and grace that can no longer hide, however long the enemy has taken it.
+- **An unusual stone for an unusual problem** — an unusual meeting and day call for unusual belief, because a common stone thrown at an unusual problem will not even scratch it.
+- **The father system and genuine prophets** — the church cannot remain at one level; a father system must jack people up to grow, and genuine prophets teach people to grow rather than making ministry out of deception and money.
+- **Train up a child; do not push** — parents must train children in the way they should go, then be quiet and allow them to choose career, spouse and where to go; children dedicated on God's altar are committed unto God.
+- **The elasticity of grace** — grace bounces back to the original: his father's only sister, pleading her weak leg like Moses, asked God to use her brother's son, and sixteen or seventeen years later God took him; one day the covenant over your life will speak.
+- **The gospel gives a new picture** — praying for a harlot, he sees a smiling usher; if the picture stays long enough it superimposes itself and jacks her into the kingdom, while mothers who recreate the old picture of a born-again daughter help Satan advertise what he is doing.
+- **Where God took you from is your assignment** — as a child he bought weed for an uncle and hated smoking, yet grace brought him here; where God took you from is the place He sends you back to for the assignment.
+- **God loved you while you were yet a sinner** — people hating you does not mean God hates you; He had already loved you and came for you, and Samuel, raised in the same house where Hophni and Phinehas messed up, could not be stained, so the environment need not swallow you.
+- **The professor's son and the mental picture** — the mother, not a witch, was the problem: God had answered from the first day, but her picture of her smoking son held the answer; Satan, the god of this world, blinds minds with negative pictures, so guard your heart diligently.
+- **Call those things that be not** — she was told to call him Pastor, man of God, Apostle and the millionaire of the family instead of advertising his symptoms; within days he was arrested with other smokers, cried to God in the cell, came home, apologised and asked his father to lead him to Christ, well before the twenty-one days.
+- **Jehovah Sharp-Sharp** — God named from encounter, as Israel named Him El Shaddai, answers before you ask; there is a place of patience, but there is a place of religious nonsense and endless tarrying.
+- **Headquarters and remittance** — the apostles comfortable at the Jerusalem headquarters were bypassed for ordinary Stephen and Philip in Samaria; money must not be the priority in ministry, and his chapter pastors keep their churches' money.
+- **Lot means covering** — while Lot remained around Abraham the covering never allowed the enemy to touch him; after separation, fire burned the city where he was.
+- **The ministry of Satan is to create pictures** — imagine angels with locked fiery wings on both sides of the road and all around you, picture abundance and your future, and do not talk failure, sickness and impossibility that do not correspond with what you preach.
+- **Pastors' wives and counselling** — his wife has never once asked what someone told him in counselling; it is not physical monitoring that can do the job, so face your spiritual duty and get busy with purpose.
+- **The transformed son serving** — the professor's son stayed back to clean with the sanctuary unit, within three months had a megaphone as an evangelist, and became a man of God in Abuja; the gospel is to picture a picture so that prayer corresponds with it.
+- **The best for the last in Scripture** — David the last-born, Ephraim instead of Manasseh by crossed hands, Jacob instead of Esau, Solomon instead of Adonijah, Jesus the last Adam succeeding where the first failed, Perez breaking forth before Zerah, and Rachel after Leah: God uses a lens called grace, so the issue is not background but mindset and picture.
+- **Behold, all things are new** — the new creation must gaze on the newness of life, the new you receiving a new womb, baby, job and lifting, looking not at temporal seen things, for the problem is a light thing before the Lord and our sufficiency is of God.
+- **Called, not invited, at Cana** — Jesus and His disciples were called to the marriage, given no high table, and called upon when wine was wanted; people who only call when they want you should still be given to, for you do not pay evil with evil.
+- **God is not late** — on the third day He shows up; Nebuchadnezzar at his peak ate grass, Babel at its peak was confounded, and Lazarus came forth on the fourth day, so even if He seems late He turns the situation to the latest and the best.
+- **He has kept the good wine until now** — John 2:10 is the topic of the message: past mistakes, wrong choices of marriage, career or ministry, and children born out of wedlock do not finish a person, because God can turn it.
+- **Six pots filled to the brim** — common water in six waterpots, as in Doxa Overflow 6.0, became wine; common things treated lightly can turn into supernatural sources of blessing, and God does not show up until there is an emergency.
+- **Sin nailed to the cross** — sin separated man from God and Jesus removed it, so it has no place in the resurrection arena where believers are seated with Christ; teaching must not keep the church's consciousness on what Christ has already dealt with.
+- **Confess the Lord Jesus** — Romans chapter 10 says confess with your mouth the Lord Jesus, not confess sin and ask for your name to be written afresh; names are written from birth and blotted out only if Jesus is not received, as Moses already knew.
+- **Celebrate grace so it multiplies** — when healing is testified, healing increases; the grace you do not celebrate cannot multiply, so confirm it here rather than going home to unbelief.
+
+## Scripture references
+
+- Philippians 1:21-24 — Paul in a strait between departing and abiding in the flesh (quoted in substance; reference not named).
+- 2 Corinthians 12:2-4 — a man in Christ caught up to the third heaven, in or out of the body (quoted in substance; reference not named).
+- Ecclesiastes 7:8 — "Better is the end of a thing than the beginning thereof: and the patient in spirit is better than the proud in spirit" (named and quoted).
+- Proverbs 23:18 — "For surely there is an end; and thine expectation shall not be cut off" (quoted in substance; reference not named, and attached in delivery to the Ecclesiastes citation).
+- Acts 1:15 — the number of names together was about an hundred and twenty (quoted in substance; reference not named).
+- Matthew 8:29 — "Art thou come hither to torment us before the time?" (quoted in substance; reference not named).
+- Genesis 2:18 — "It is not good that the man should be alone; I will make him an help meet for him" (quoted in substance; reference not named).
+- Acts 14:8-10 — the man at Lystra, impotent in his feet from his mother's womb, heard Paul, had faith to be healed, leaped and walked (named and retold).
+- Romans 10:17 — faith cometh by hearing, and hearing by the word of God (chapter named; verse narrowed to the principle he used).
+- 1 Samuel 16:11 — "There remaineth yet the youngest, and, behold, he keepeth the sheep... Send and fetch him" (named and quoted).
+- Proverbs 22:6 — "Train up a child in the way he should go" (quoted; reference not named).
+- Romans 5:8 — while we were yet sinners, Christ died for us (quoted in substance; reference not named).
+- 1 Samuel 2:12 — the sons of Eli were sons of Belial; they knew not the LORD (narrative allusion to Samuel's house).
+- 2 Corinthians 4:4 — the god of this world hath blinded the minds of them which believe not (quoted in substance; reference not named).
+- Proverbs 4:23 — "Keep thy heart with all diligence; for out of it are the issues of life" (quoted; reference not named).
+- Romans 4:17 — God "calleth those things which be not as though they were" (quoted in substance; reference not named).
+- Genesis 17:1 — "I am the Almighty God" (El Shaddai naming allusion).
+- Isaiah 65:24 — "Before they call, I will answer" (quoted in substance; reference not named).
+- Acts 8:5 — Philip went down to Samaria and preached Christ unto them (narrative allusion).
+- Genesis 13:11 — Lot separated himself from Abraham (narrative allusion).
+- Psalm 91:11 — "He shall give his angels charge over thee" (quoted in substance; reference not named).
+- Genesis 48:17-19 — Jacob's right hand on Ephraim, Joseph's protest, and "I know it, my son, I know it" (narrative retold).
+- Genesis 27:29 — "Be lord over thy brethren, and let thy mother's sons bow down to thee" (Jacob and Esau narrative allusion).
+- 1 Kings 2:12 — Solomon sat upon the throne of David his father (Solomon and Adonijah narrative allusion).
+- 2 Corinthians 5:17 — "If any man be in Christ, he is a new creature... behold, all things are become new" (quoted in substance; reference not named).
+- 2 Corinthians 4:18 — "While we look not at the things which are seen... the things which are seen are temporal" (quoted in substance; reference not named).
+- 2 Kings 3:18 — "This is but a light thing in the sight of the LORD" (chapter named and quoted).
+- 1 Corinthians 15:45 — the first man Adam a living soul, the last Adam a quickening spirit (quoted in substance; reference not named).
+- Genesis 38:28-29 — the scarlet thread on Zerah's hand and "How hast thou broken forth?" (narrative retold).
+- 2 Corinthians 3:5 — "Our sufficiency is of God" (quoted in substance; reference not named).
+- Genesis 29:25 — "In the morning, behold, it was Leah" (Rachel and Leah narrative allusion).
+- John 2:1 — "The third day there was a marriage in Cana of Galilee; and the mother of Jesus was there" (named and quoted).
+- John 11:39 — "Lord, by this time he stinketh: for he hath been dead four days" (Lazarus narrative allusion).
+- Daniel 4:33 — Nebuchadnezzar driven from men and eating grass as oxen (narrative allusion).
+- Genesis 11:7 — "Let us go down, and there confound their language" (Babel narrative allusion).
+- John 2:2 — "Both Jesus was called, and his disciples, to the marriage" (named and quoted).
+- John 2:3 — "When they wanted wine, the mother of Jesus saith unto him, They have no wine" (named and quoted).
+- John 2:10 — "Thou hast kept the good wine until now" (named, quoted, and stated as the topic).
+- John 2:6 — "There were set there six waterpots of stone" (named and quoted).
+- John 2:7 — "Fill the waterpots with water. And they filled them up to the brim" (named and quoted).
+- Colossians 2:14 — the handwriting blotted out and nailed to his cross (quoted in substance; reference not named).
+- Ephesians 2:6 — raised up and made to sit together in heavenly places in Christ Jesus (quoted in substance; reference not named).
+- Romans 10:9 — "If thou shalt confess with thy mouth the Lord Jesus... thou shalt be saved" (chapter named and quoted).
+- Exodus 32:32 — "Blot me, I pray thee, out of thy book which thou hast written" (Moses narrative allusion).
+
+## Key quotes
+
+- "There is a relationship between God's word and the angelic frequency."
+- "The best of God is reserved for the last."
+- "Ministry is not gift and anointing; it is backup."
+- "You can determine an end to every negative situation around you."
+- "Better is the end of a thing than the beginning thereof."
+- "God wants to end poverty, but have you developed a mental picture of wealth?"
+- "It is not the poverty again that is the issue; it is the mental picture."
+- "God exists every day. It is a consciousness you must carry."
+- "In life, an end opens the door for a new beginning."
+- "The best of God is always served last. It is reserved for the last."
+- "That miracle will not just come; it will overflow."
+- "You cannot throw a common stone at an unusual problem; it will not even scratch it."
+- "Your duty is to train the child in the way he will go, not to push the child to go in your own way."
+- "Where God took you from is the place He sends you back to for the assignment."
+- "He had loved you while you were yet a sinner. He already loved you and came for you."
+- "Make up your mind that the environment will not swallow you."
+- "What you are praying should correspond with the picture of what you have."
+- "The ministry of Satan is to create pictures."
+- "Guard your heart diligently, for out of it are the issues of life."
+- "There is a place of patience, but there is a place of religious nonsense."
+- "Do not put money as a priority in ministry, not because it is wrong to give money to God."
+- "It is not your background; it is your mindset, it is the picture that you are still picturing."
+- "This is a light thing before the Lord."
+- "They thought they delayed you; no, they reserved your life and things. The best until now."
+- "Even if He is late, He will turn that situation to the latest and the best."
+- "You do not pay evil with evil; you are going to give to them."
+- "I have a God who does not show up until there is an emergency."
+- "The grace you do not celebrate cannot multiply."

@@ -1,0 +1,53 @@
+# Corrections / uncertain decodes — Queue 178
+
+Caption quality very poor in the praise, prayer, testimony and ministration portions and poor-to-moderate in the teaching (41:30–03:13:49); Nigerian English and Pidgin misheard throughout (Doxa as "dogsa/dogs are", batches as "badges", pulpit as "puppet", squatting as "sporting", Pneuma Domain as "human domain", Lystra as "listra", anointing as "anoos", Jos as "jge"). Three [unclear] remain in the teaching text (59:19; two at 02:41:14–02:41:24). The decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- 41:52 prayer-hours figures decoded as thirteen hours demanded by the movement and seven hours in the popular apostle's claim; the apostle is unnamed in captions (flagged).
+- 56:42–56:47 title "the best until now" could be "the best till now"; retained as heard and confirmed by John 2:10 at 02:47:27 (flagged).
+- 59:02 unintelligible fragment omitted; 59:19 "parel" left [unclear] for what B. Clement receives from Ephesians and Colossians (flagged).
+- 01:00:15–01:00:20 "Ecclesiastes 7:8: the Bible said, surely there is an end" kept as spoken; the quoted words are Proverbs 23:18, recorded under their true reference in the scripture list (flagged discrepancy).
+- 01:00:28 "bishopa will say" rendered "Bishop will say" without inventing a name, though a named bishop is likely (flagged).
+- 01:05:14 and 01:17:21 "badges of angels" decoded as batches of angels, his repeated phrase, in skipped declaration and recap (flagged).
+- 01:06:13 mentor's name and 01:06:51 song lines garbled; fragments omitted, "my help has come" kept (flagged).
+- 01:07:13–01:07:23 "help needle... scure on wedding days" decoded as helpmeet and scripture on wedding days; a serpent fragment omitted (flagged).
+- 01:22:34–01:22:37 object of "teach my generation how to..." unintelligible; sentence ended at "teach my generation" (flagged).
+- 01:24:25 "response from your spirit", 01:24:39 "faith was stirred in him", 01:25:10 "the water is already boiling... table it in prayer" decoded by context (flagged, medium confidence).
+- 01:26:36–01:26:48 road itinerary place names garbled; generalised to place-to-place and country-to-country to avoid inventing an itinerary (flagged).
+- 01:27:05 "I am a wind entity" kept as heard; unusual phrase but clear in captions (flagged).
+- 01:32:38–01:33:10 talk-after-death and seeing-in-consciousness sentences decoded by sense (flagged, medium confidence).
+- 01:35:03–01:35:19 "oracles of God" and angels of anointing, ministry, mandate and assignment kept close to captions (flagged).
+- 01:41:59 unintelligible holiday name omitted from the unusual-day sentence (flagged).
+- 01:44:48–01:45:07 thief-story opening heavily garbled; only the coherent core kept, with seven-days and three-days figures as captioned (flagged).
+- 01:51:49–01:52:05 garbled aside about his wife and children reduced to the coherent "Honey, pray for this child" (flagged).
+- 01:53:27–01:53:35 aunt kneeling on her left leg for lack of strength decoded by context (flagged, medium confidence).
+- 01:55:51–01:56:06 harlot, usher and "jack her into the kingdom" decoded by context (flagged).
+- 01:57:10–01:58:05 Jos, Living Faith and pharmacist son decoded; the son's level number is lost and none is given (flagged).
+- 01:58:43–01:59:02 weed-buying routine decoded as herb man, money dropped, wrapped weed left on the ground to pick up (flagged, medium confidence).
+- 02:01:24–02:02:31 Uncle Abraham cigarette brand and kitchen-light sequence uncertain; kept close to captions (flagged).
+- 02:03:12 unidentified Pauline allusion ("Paul said you are weakening other people") kept as his statement without adding a reference (flagged).
+- 02:05:03–02:06:28 how he met the professor's wife and the witch exchange compressed by captions (flagged).
+- 02:09:01–02:09:07 "The Fourth Dimension by boo" decoded as The Fourth Dimension by Paul Yonggi Cho; author name not clear in captions (flagged).
+- 02:10:53–02:11:25 bishop in Abuja and "Jehovah Sharp-Sharp" decoded by sense; tarrying joke uncertain (flagged).
+- 02:12:18–02:12:29 sixteen smoking, seven arrested and taken to Abuja; National Drug Law Enforcement Agency name inferred from "Drug law agent agency" (flagged).
+- 02:13:45–02:15:00 headquarters critique heavily garbled; mortuary and filling station decoded, unrecoverable phrases completed only from clear context (flagged, weakest passage with 02:38).
+- 02:16:59–02:17:20 Lot meaning "covering" is the preacher's stated revelation, reported as his teaching (flagged).
+- 02:17:47–02:19:21 "Mommy G.O.", kidnap and forest illustration and robber-not-yet-born line decoded by sense; place names missing (flagged).
+- 02:20:09–02:21:21 bank-manager imagination figures (Fidelity Bank 16.9 billion, Union Bank 50 billion) as captioned; what the small model shown at meetings depicts is not fully clear (flagged).
+- 02:21:25–02:22:51 pastors' wives and counselling illustration, including the name "PJ", partly garbled (flagged).
+- 02:22:57–02:24:56 transformed son's church service and hostel story (cabin biscuit, rats, milk, porters, carryover, house rent) partly garbled; Jos guessed for the teaching schools (flagged).
+- 02:25:51 and 02:29:27 coined title undecodable in captions; rendered "the overturning of the mighty/Almighty" from the crossed-hands context rather than guessed as a name (flagged).
+- 02:28:00–02:28:17 Hebrew "know" and ginosko comparison reconstructed (flagged).
+- 02:29:27–02:29:38 "ojoro God" kept as his Pidgin for a God who shows favour, with "glass called grace" decoded as lens of His grace (flagged).
+- 02:30:45–02:31:56 crossed-hand list and new womb, baby, job and lifting list reconstructed from garbled captions (flagged).
+- 02:32:26–02:32:43 captions insert "Moses" before the Second Kings chapter 3 citation; the quoted words are Elisha's in 2 Kings 3:18 (flagged discrepancy).
+- 02:34:16–02:35:16 Doxa Overflow 6.0, number six as number of man, and house-of-Judah warning partly garbled (flagged).
+- 02:35:22–02:36:20 Tamar, Zerah, Perez and scarlet-thread sequence reconstructed from Genesis 38 (flagged).
+- 02:38:33–02:39:13 Rachel and Leah closing example heavily garbled; only coherent sentences kept (flagged, weakest passage).
+- 02:40:27–02:40:33 relevance and glory sentence decoded conservatively (flagged).
+- 02:41:14–02:41:24 two historical examples of God turning things for Nigeria unintelligible; left as two [unclear] rather than guessed (flagged).
+- 02:45:51–02:46:09 unintelligible aside omitted (flagged).
+- 02:53:37–02:54:44 seminar story details approximate; "gathered journals" decoded, names not guessed (flagged).
+- 03:03:55–03:04:24 "Saddam Hussein" decoded from garbled captions; plausible but not certain, retained as heard (flagged).
+- 03:13:44 thoughts occupying the ceiling of the mind rendered by sense (flagged).
+- Scripture quotations completed to standard wording: Ecclesiastes 7:8, Acts 14:8-10, 1 Samuel 16:11, John 2:1, 2:2, 2:3, 2:6, 2:7, 2:10 and Romans 10:9 named in delivery; Proverbs 23:18, Philippians 1:21-24, 2 Corinthians 12:2-4, Acts 1:15, Matthew 8:29, Genesis 2:18, Proverbs 22:6, Romans 5:8, 2 Corinthians 4:4, Proverbs 4:23, Romans 4:17, Isaiah 65:24, Psalm 91:11, 2 Corinthians 5:17, 2 Corinthians 4:18, 1 Corinthians 15:45, 2 Corinthians 3:5, Colossians 2:14 and Ephesians 2:6 identified by wording, references not named; Romans 10:17 narrowed from a chapter-only citation; narrative allusions anchored to 1 Samuel 2:12, Genesis 17:1, Acts 8:5, Genesis 13:11, Genesis 48:17-19, Genesis 27:29, 1 Kings 2:12, Genesis 38:28-29, Genesis 29:25, John 11:39, Daniel 4:33, Genesis 11:7 and Exodus 32:32 (all flagged).
+- Skipped-portion allusions (Mark 5:30/Luke 8:46 virtue, Isaiah 60:3, Ezekiel 21:27 prayer anchor, John 3:16 sung, Psalm 110:2, Isaiah 9:6, John 7:38, Psalm 23:6, Psalm 20:2, Proverbs 4:23 in closing exhortation, Numbers 6:24-26 blessings) occur only in ministration, singing or closing and do not affect the teaching text.
