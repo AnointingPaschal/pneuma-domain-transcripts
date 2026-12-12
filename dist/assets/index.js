@@ -208,7 +208,7 @@
         if (item.badge && !badge && ovt) {
           badge = document.createElement("span");
           badge.className = "badge on-dark";
-          badge.innerHTML = '<span class="dot"></span>Latest transcribed';
+          badge.innerHTML = '<span class="dot"></span>Latest message';
           ovt.prepend(badge);
         } else if (!item.badge && badge) badge.remove();
       };

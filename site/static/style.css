@@ -1,4 +1,4 @@
-/* Pneuma DomainTV Transcripts — "Aurora Paper" compact light-mode design system, Roboto throughout.
+/* Pneuma DomainTV Messages — "Aurora Paper" compact light-mode design system, Roboto throughout.
    Warm white paper, Roboto throughout.
    Layout language follows pastorchris.online (floating nav, big hero poster, horizontal rails,
    rounded media cards) re-imagined for light mode. Palette: navy #0B1E3A, Pneuma blue #2D72B7,
@@ -403,14 +403,14 @@ a.mcard:hover{transform:translateY(-3.6px);box-shadow:var(--sh-3);border-color:r
 .rt-right .ff{font-family:var(--serif);font-style:italic;font-size:12.2px}
 .rt-right .ff[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink);font-family:var(--sans);font-style:normal;font-size:10.8px}
 .reader{background:var(--card);border:1px solid var(--line);border-radius:20.2px;padding:clamp(18.7px,6vw,54.7px);box-shadow:var(--sh-2)}
-.transcript{max-width:66ch;margin:0 auto;font-family:var(--read);font-size:var(--read-size);line-height:1.78;color:#1a2538;transition:font-size .2s}
-.transcript.sans{font-family:var(--sans);line-height:1.8;font-size:calc(var(--read-size) - 3px)}
-.transcript p{position:relative;margin:0 0 1.35em;text-wrap:pretty;scroll-margin-top:108px}
-.transcript>p:first-child::first-letter{float:left;font-family:var(--serif);font-weight:600;font-size:4.4em;line-height:.78;padding:.06em .1em 0 0;background:linear-gradient(160deg,#3b8cff,#1f5a96 60%,#173e72);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.prose{max-width:66ch;margin:0 auto;font-family:var(--read);font-size:var(--read-size);line-height:1.78;color:#1a2538;transition:font-size .2s}
+.prose.sans{font-family:var(--sans);line-height:1.8;font-size:calc(var(--read-size) - 3px)}
+.prose p{position:relative;margin:0 0 1.35em;text-wrap:pretty;scroll-margin-top:108px}
+.prose>p:first-child::first-letter{float:left;font-family:var(--serif);font-weight:600;font-size:4.4em;line-height:.78;padding:.06em .1em 0 0;background:linear-gradient(160deg,#3b8cff,#1f5a96 60%,#173e72);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .panchor{position:absolute;left:-33.1px;top:.35em;width:23px;height:23px;border-radius:50%;border:1px solid var(--line-2);background:#fff;display:grid;place-items:center;font-size:10.5px;color:var(--mute);cursor:pointer;opacity:0;transition:opacity .2s,color .2s,border-color .2s}
-.transcript p:hover .panchor,.panchor:focus-visible{opacity:1}
+.prose p:hover .panchor,.panchor:focus-visible{opacity:1}
 .panchor:hover{color:var(--blue-ink);border-color:var(--blue)}
-.transcript p.flash{animation:flash 2s ease-out}
+.prose p.flash{animation:flash 2s ease-out}
 @keyframes flash{0%{background:rgba(59,140,255,.22);box-shadow:0 0 0 7.2px rgba(59,140,255,.22)}100%{background:transparent;box-shadow:0 0 0 7.2px transparent}}
 mark{background:rgba(59,140,255,.22);color:inherit;border-radius:2.9px;padding:0 2px;box-shadow:0 0 0 1px rgba(59,140,255,.18) inset}
 mark.cur{background:rgba(59,140,255,.5);box-shadow:0 0 0 2px rgba(226,29,36,.55)}
@@ -629,3 +629,32 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;back
   body{background:#fff}body::before,body::after{display:none}
   .reader{border:0;box-shadow:none;padding:0}.dh{padding-top:14.4px;margin-top:0}.hero-bg{display:none}
 }
+
+/* ---------- dark hero with the preacher's photograph ---------- */
+.hero{background:#061326;color:#fff;overflow:hidden;border-radius:0 0 36px 36px;padding-bottom:64px}
+.hero-photo{position:absolute;inset:0;z-index:-2;overflow:hidden;background:#061326}
+.hero-photo img{position:absolute;right:max(0px,calc((100vw - 1100px)/2 - 40px));top:0;height:100%;width:auto;min-width:62%;object-fit:cover;object-position:50% 0%;filter:saturate(.92) contrast(1.04);opacity:.9}
+.hero-photo::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(6,19,38,.98) 0%,rgba(6,19,38,.9) 34%,rgba(6,19,38,.58) 62%,rgba(6,19,38,.5) 100%),
+  linear-gradient(180deg,rgba(6,19,38,.55) 0%,rgba(6,19,38,.05) 34%,rgba(6,19,38,.7) 100%),
+  radial-gradient(60% 70% at 78% 30%,rgba(45,114,183,.28),transparent 70%)}
+.hero .hero-bg{z-index:-1}
+.hero .hero-bg::after{background:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.3px) 0 0/28px 28px;opacity:.5}
+.hero .hero-bg .o1{background:radial-gradient(closest-side,rgba(59,140,255,.34),transparent)}
+.hero .hero-bg .o2{background:radial-gradient(closest-side,rgba(226,29,36,.24),transparent)}
+.hero .hero-bg .o3{display:none}
+.hero .display{color:#fff}
+.hero .display em{background:linear-gradient(100deg,#9fd0ff 0%,#d9ecff 55%,#fff 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero .lead{color:rgba(255,255,255,.84)}
+.hero .eyebrow{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.24);color:#ffd5d7;box-shadow:none}
+.hero .hero-search{border-color:rgba(255,255,255,.4)}
+.hero .topics>span{color:rgba(255,255,255,.55)}
+.hero .topic{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.24);color:#e8f0fc}
+.hero .topic:hover{background:#fff;color:var(--ink);border-color:#fff}
+.hero .p-ink{background:#fff;color:var(--ink);box-shadow:0 14px 28px -12px rgba(0,0,0,.6)}
+.hero .p-ink:hover{background:var(--red);color:#fff}
+.hero .p-glass{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.34);box-shadow:none}
+.hero .p-glass:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero .sk{border-color:rgba(255,255,255,.92)}
+@media(max-width:979px){.hero-photo img{right:0;min-width:100%;object-position:50% 8%;opacity:.55}}
+@media(max-width:700px){.hero{border-radius:0 0 26px 26px}.hero-photo::after{background:linear-gradient(180deg,rgba(6,19,38,.82),rgba(6,19,38,.78) 55%,rgba(6,19,38,.92))}}

@@ -8,7 +8,7 @@ BIO_TITLE = "Founder and President, Pneuma Domain Ministry International"
 
 BIO_INTRO = [
     "Apostle Borngreat Boniface Clement is a Nigerian Christian minister, apostolic leader, teacher of the Word and the Founder and President of Pneuma Domain Ministry International, an Apostolic and Prophetic ministry headquartered in Enugu State, Nigeria.",
-    "His ministry is characterised by biblical teaching, apostolic leadership, prophetic ministry, spiritual impartation and practical Christian development — revealing Christ, restoring lives and raising believers into maturity, spiritual understanding and the realities of life in the Spirit. His preaching is transcribed in this archive in full, from the very first message on the channel.",
+    "His ministry is characterised by biblical teaching, apostolic leadership, prophetic ministry, spiritual impartation and practical Christian development — revealing Christ, restoring lives and raising believers into maturity, spiritual understanding and the realities of life in the Spirit. His preaching is available in this archive in full, from the very first message on the channel.",
 ]
 
 BIO_FACTS = [

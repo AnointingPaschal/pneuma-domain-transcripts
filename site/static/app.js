@@ -1,7 +1,7 @@
 /* Global behaviour, loaded on every page:
    header state, mobile menu, reveal-on-scroll, toast, copy/share helpers,
    and the Ctrl/Cmd+K full-text search palette (titles, summaries, notable
-   points, scripture and key quotes — transcribed messages only). */
+   points, scripture and key quotes — published messages only). */
 (() => {
   const doc = document.documentElement;
   const V = doc.dataset.v || "";

@@ -118,3 +118,9 @@ The site design lives in `site/build.py`, `site/templates.py` and
 `site/static/`. Any other workspace or tool that syncs files to this repo must
 `git pull` first and must NOT overwrite those files, nor hand-edit `dist/`.
 Always regenerate `dist/` with `python3 site/build.py` before pushing.
+
+## Public wording rule
+
+The public site never says it is a transcription: no "transcript", "transcribed", "transcription", auto-caption or
+Whisper wording on any page. Use "message" / "Full Message". `site/build.py` strips bracketed prep notes from message text
+and **fails the build** if any of those words reach `dist/` (the site's own domain name is excluded from the check).

@@ -1,15 +1,15 @@
 /* Message page: reading progress, section spy, text size + typeface,
-   find-in-transcript with highlighting, paragraph links, select-to-quote. */
+   find-in-text with highlighting, paragraph links, select-to-quote. */
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const doc = document.documentElement;
   const P = window.Pneuma || { toast() {}, copy() {}, share() {} };
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const transcript = $("#transcript");
+  const prose = $("#prose");
 
   /* ---------- progress ---------- */
-  const bar = $("#progress"), meter = $("#meter"), block = $("#transcript-block");
+  const bar = $("#progress"), meter = $("#meter"), block = $("#msg-body");
   function onScroll() {
     const max = doc.scrollHeight - innerHeight;
     if (bar) bar.style.transform = `scaleX(${max > 0 ? Math.min(1, scrollY / max) : 0})`;
@@ -44,16 +44,16 @@
     store.set(KEY, size); apply();
   }));
   const ff = $("[data-font]");
-  const setFont = (sans) => { if (transcript) transcript.classList.toggle("sans", sans); if (ff) ff.setAttribute("aria-pressed", sans); };
+  const setFont = (sans) => { if (prose) prose.classList.toggle("sans", sans); if (ff) ff.setAttribute("aria-pressed", sans); };
   setFont(store.get(FONT) === "sans");
-  if (ff) ff.addEventListener("click", () => { const s = !transcript.classList.contains("sans"); setFont(s); store.set(FONT, s ? "sans" : "serif"); });
+  if (ff) ff.addEventListener("click", () => { const s = !prose.classList.contains("sans"); setFont(s); store.set(FONT, s ? "sans" : "serif"); });
 
-  if (!transcript) return;
-  const paras = [...transcript.querySelectorAll("p")];
+  if (!prose) return;
+  const paras = [...prose.querySelectorAll("p")];
 
   /* ---------- paragraph links ---------- */
   const flash = (el) => { el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); };
-  transcript.addEventListener("click", (e) => {
+  prose.addEventListener("click", (e) => {
     const b = e.target.closest(".panchor"); if (!b) return;
     const id = b.dataset.anchor;
     history.replaceState(null, "", "#" + id);
@@ -65,7 +65,7 @@
     if (el) setTimeout(() => { el.scrollIntoView({ block: "center" }); flash(el); }, 350);
   }
 
-  /* ---------- find in transcript ---------- */
+  /* ---------- find in text ---------- */
   const findIn = $("#find"), findN = $("#find-n"), prevB = $("#find-prev"), nextB = $("#find-next");
   const orig = paras.map((p) => p.firstChild.textContent);
   const anchors = paras.map((p) => p.querySelector(".panchor"));
@@ -90,7 +90,7 @@
       });
       p.replaceChildren(...nodes, anchors[i]);
     });
-    hits = [...transcript.querySelectorAll("mark")];
+    hits = [...prose.querySelectorAll("mark")];
     findN.textContent = hits.length ? "" : "0 found";
     if (hits.length) go(0);
   }
@@ -122,7 +122,7 @@
     if (!sel || sel.isCollapsed || !sel.rangeCount) return hideBar();
     const text = sel.toString().replace(/\s+/g, " ").trim();
     const node = sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement);
-    if (text.length < 8 || text.length > 700 || !node || !transcript.contains(node)) return hideBar();
+    if (text.length < 8 || text.length > 700 || !node || !prose.contains(node)) return hideBar();
     const r = sel.getRangeAt(0).getBoundingClientRect();
     hideBar();
     bar2 = document.createElement("div");

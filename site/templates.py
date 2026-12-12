@@ -1,15 +1,15 @@
-"""HTML templates for the Pneuma DomainTV Transcripts site.
+"""HTML templates for the Pneuma DomainTV Messages site.
 
 Pure functions that return strings. build.py supplies the data; the look lives
 in site/static/style.css, and behaviour in site/static/app.js + index.js + reader.js.
 
 Rules this file must keep (see README "Site rules"):
-- No stats boxes. The only count shown is the number of transcribed messages.
-- Only transcribed messages appear. Nothing queued, nothing "coming soon".
+- No stats boxes. The only count shown is the number of messages.
+- Only finished messages appear. Nothing queued, nothing "coming soon".
 - Blog layout: thumbnail beside the title, date directly below the title,
   then speaker, duration, category, excerpt.
 - Detail page order: title, date, speaker/duration/category, video first,
-  then Notable Points, then Full Transcription.
+  then Notable Points, then Full Message.
 - Palette: navy #0B1E3A, Pneuma blue #2D72B7, flame red #E21D24, white / soft
   warm background. No gold.
 """
@@ -85,9 +85,9 @@ def yt_hires(video_id, fallback):
 
 
 def shell(title, body, *, assets_v, scripts="", description=None, current="", path="/", og_image=None):
-    desc = description or ("Full transcriptions of Apostle Borngreat Clement's messages on Pneuma DomainTV. "
-                           "The preaching, transcribed, with notable points.")
-    full_title = "Pneuma DomainTV Transcripts" if not title else f"{title} · Pneuma DomainTV Transcripts"
+    desc = description or ("The messages of Apostle Borngreat Clement on Pneuma DomainTV, in full. "
+                           "Read, search and watch every message, with notable points.")
+    full_title = "Pneuma DomainTV Messages" if not title else f"{title} · Pneuma DomainTV"
     nav = lambda href, label, key: (f'<a class="nv{" on" if current == key else ""}" href="{href}"'
                                     f'{" aria-current=page" if current == key else ""}>{label}</a>')
     og = f'<meta property="og:image" content="{esc(og_image)}">' if og_image else ""
@@ -101,7 +101,7 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <meta name="theme-color" content="#fbf9f5">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Pneuma DomainTV Transcripts">
+<meta property="og:site_name" content="Pneuma DomainTV Messages">
 <meta property="og:title" content="{esc(full_title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{SITE_URL}{path}">
@@ -119,7 +119,7 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <a class="skip" href="#main">Skip to content</a>
 {SPRITE}
 <header class="hd" id="top"><div class="hd-bar">
-<a class="brand" href="/" aria-label="Pneuma DomainTV Transcripts, home"><img class="brand-logo" src="/assets/pdm-logo.png" alt="" width="40" height="40"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
+<a class="brand" href="/" aria-label="Pneuma DomainTV Messages, home"><img class="brand-logo" src="/assets/pdm-logo.png" alt="" width="40" height="40"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Messages</small></span></a>
 <nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/series.html", "Series", "series")}{nav("/preacher.html", "The preacher", "preacher")}{nav("/about.html", "How it works", "about")}</nav>
 <button class="srch-btn" type="button" data-open-search aria-label="Search all messages">{ico("search")}<span class="lbl">Search</span><kbd>Ctrl K</kbd></button>
 <a class="pill p-ink hd-yt" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">YouTube {ico("arrow-up-right")}</a>
@@ -135,14 +135,14 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 
 <footer><div class="wrap">
 <div class="foot">
-<div class="foot-brand"><a class="brand" href="/"><img class="brand-logo" src="/assets/pdm-logo.png" alt="" width="40" height="40" loading="lazy"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Transcripts</small></span></a>
-<p>The official home of the transcriptions of Apostle Borngreat Clement's messages on Pneuma DomainTV. The preaching, transcribed in full &mdash; newest first.</p></div>
+<div class="foot-brand"><a class="brand" href="/"><img class="brand-logo" src="/assets/pdm-logo.png" alt="" width="40" height="40" loading="lazy"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Messages</small></span></a>
+<p>The official home of the messages of Apostle Borngreat Clement on Pneuma DomainTV. Every message in full &mdash; newest first.</p></div>
 <div><h5>Read</h5><ul><li><a href="/">All messages</a></li><li><a href="/series.html">Teaching series</a></li><li><a href="/preacher.html">The preacher</a></li><li><a href="/about.html">How it works</a></li></ul></div>
 <div><h5>Ministry</h5><ul><li><a href="/preacher.html">About the preacher</a></li><li><a href="{MINISTRY}" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a></li></ul></div>
 <div><h5>Watch</h5><ul><li><a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a></li></ul></div>
 </div>
 <div class="foot-mark" aria-hidden="true">Pneuma</div>
-<div class="foot-bar"><span>Only transcribed messages are published here.</span><span>Pneuma DomainTV Transcripts</span></div>
+<div class="foot-bar"><span>Pneuma DomainTV Messages</span><span>Pneuma Domain Ministry International</span></div>
 </div></footer>
 
 <div class="cmd" id="cmd" hidden>
@@ -164,21 +164,20 @@ RULES = [
     ("Only videos over 1 hour.", "Any video of 1 hour or less is skipped, including 40 Days Gymtonguing prayer videos under 1 hour."),
     ("What is included.", "Healing &amp; Prophetic meetings, Higher Realm Apostolic Network (HIRAN), Sunday services, IGC / Gym-Tonguing Conference messages over 1 hour, Monday services, and any other teaching video over 1 hour."),
     ("Preaching only.", "Opening prayers, praises and worship are skipped. We go straight to where Apostle Borngreat starts preaching and stop when the teaching ends."),
-    ("Full transcription, then notable points.", "Each message is transcribed in full, then the notable points are drawn out of the transcription."),
-    ("On each message page.", "The embedded YouTube video first, then the Notable Points, then the Full Transcription."),
-    ("Batches of 10.", "Ten in the morning, ten in the afternoon, ten in the evening."),
-    ("Only transcribed messages are published.", "A message appears on this site only once its transcription is ready, never before."),
+    ("Notable points.", "The key points are drawn out of every message and placed above the full text."),
+    ("On each message page.", "The embedded YouTube video first, then the Notable Points, then the Full Message."),
+    ("Only finished messages are published.", "A message appears on this site only once it has been fully prepared and proofread, never before."),
 ]
 
 STEPS = [
     ("What is included?", "Healing & Prophetic meetings, Higher Realm Apostolic Network (HIRAN), Sunday services, IGC messages over one hour, Monday services, and any other teaching over one hour."),
-    ("When does a message appear?", "Only once its transcription is ready, never before. The archive is transcribed oldest first, and shown newest first."),
-    ("How are transcripts made?", "Transcribed from the preaching, then proofread and corrected sentence by sentence. Words that could not be recovered are marked [unclear]."),
-    ("What is skipped?", "Opening prayers, praises and worship are skipped. The transcript starts where the teaching starts, and stops when the teaching ends."),
+    ("When does a message appear?", "Only once it is fully prepared, never before. The archive is built from the oldest message forward, and shown newest first."),
+    ("How accurate is it?", "Every message is proofread sentence by sentence. Words that could not be recovered with confidence are marked [unclear]."),
+    ("What is skipped?", "Opening prayers, praises and worship are skipped. Each message starts where the teaching starts, and stops when the teaching ends."),
 ]
 
-NOTE = ("Messages are transcribed from the video's auto-captions, then proofread and corrected sentence by sentence, "
-        "because auto-captions often mis-hear the preacher. A few words may still be unclear; those are marked [unclear]. Nothing is invented.")
+NOTE = ("Every message is proofread and corrected sentence by sentence against the recording. "
+        "A few words may still be unclear; those are marked [unclear]. Nothing is invented.")
 
 
 def rules_list():
@@ -259,7 +258,7 @@ def preacher_page(messages, data_json, assets_v=""):
 <div class="series-list"><section class="series-panel reveal"><div class="series-head"><div><h2>His messages</h2><span class="count-pill">{len(mine)} messages</span></div></div>{rows}</section>
 {guest_note}</div></section>'''
     return shell("About Apostle Borngreat Clement", body, assets_v=assets_v,
-                 description="Apostle Borngreat Boniface Clement, Founder and President of Pneuma Domain Ministry International — biography, ministerial profile and his messages transcribed in full.",
+                 description="Apostle Borngreat Boniface Clement, Founder and President of Pneuma Domain Ministry International — biography, ministerial profile and his messages in full.",
                  current="preacher", path="/preacher.html")
 
 
@@ -285,7 +284,7 @@ def index_page(messages, data_json, quotes, cats):
         stack_msgs = newest[:6]
         cards = []
         for i, m in enumerate(stack_msgs[:3]):
-            badge = '<span class="badge on-dark"><span class="dot"></span>Latest transcribed</span>' if i == 0 else ""
+            badge = '<span class="badge on-dark"><span class="dot"></span>Latest message</span>' if i == 0 else ""
             overlay = (f'<span class="shade"></span><span class="ovt">{badge}'
                        f'<span class="ovtitle">{esc(m["display_title"])}</span>'
                        f'<span class="ovmeta">{fmt_date_short(m["upload_date"])} &middot; {fmt_dur_short(m["duration_sec"])}</span></span>'
@@ -300,19 +299,19 @@ def index_page(messages, data_json, quotes, cats):
             ensure_ascii=False).replace("</", "<\\/")
         stack = (f'<div class="stack" data-stack>{"".join(reversed(cards))}'
                  f'<span class="fchip c1">{ico("list")}Notable points</span>'
-                 f'<span class="fchip c2">{ico("book")}Full transcription</span>'
+                 f'<span class="fchip c2">{ico("book")}Full message</span>'
                  f'<span class="fchip c3">{ico("search")}Search everything</span></div>'
                  f'<script type="application/json" id="stack-data">{stack_data}</script>')
     topic_bases = list(series.keys())[::-1][:5]
     topics = "".join(f'<button type="button" class="topic" data-open-search data-q="{esc(b)}">{esc(b)}</button>' for b in topic_bases)
 
     hero = f"""
-<section class="hero"><div class="hero-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
+<section class="hero"><div class="hero-photo" aria-hidden="true"><img src="/assets/apostle-borngreat.jpg" alt="" width="480" height="520" fetchpriority="high"></div><div class="hero-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
 <div class="wrap hero-grid">
 <div class="hero-copy">
 <span class="eyebrow"><span class="dot"></span>{n} message{"s" if n != 1 else ""}</span>
-<h1 class="display">The Word, <em>transcribed</em> in full.</h1>
-<p class="lead">Every message of Apostle Borngreat Clement on Pneuma DomainTV &mdash; the preaching written out word for word, with the notable points drawn from each one. Read it, search it, keep it close.</p>
+<h1 class="display">The Word, <em>delivered</em> in full.</h1>
+<p class="lead">Every message of Apostle Borngreat Clement on Pneuma DomainTV &mdash; watch it, read it in full, and search it, with the notable points drawn from each one.</p>
 <button class="hero-search" type="button" data-open-search>{ico("search")}<span>Search messages, notable points, scripture&hellip;</span><kbd>Ctrl K</kbd></button>
 <div class="topics"><span>Try</span>{topics}</div>
 <div class="btns"><a class="pill big p-ink" href="/{latest["_file"] if latest else ""}">Read the latest message {ico("arrow-right")}</a><a class="pill big p-glass" href="#messages">Browse all messages {ico("down")}</a></div>
@@ -336,10 +335,10 @@ def index_page(messages, data_json, quotes, cats):
                        f'<span class="excerpt">{esc(m["excerpt"])}</span></span></a>')
     rail = f"""
 <section class="sec" id="latest"><div class="wrap">
-<div class="rh"><div><span class="tag">Fresh from the archive</span><h2 class="h2">Recently <em>transcribed</em></h2></div>
+<div class="rh"><div><span class="tag">Fresh from the archive</span><h2 class="h2">Recently <em>added</em></h2></div>
 <div class="rail-ctl"><button class="rbtn" type="button" data-rail="-1" aria-label="Scroll left">{ico("arrow-left")}</button><button class="rbtn" type="button" data-rail="1" aria-label="Scroll right">{ico("arrow-right")}</button></div></div>
 </div>
-<div class="rail" id="rail" tabindex="0" aria-label="Recently transcribed messages">{rail_cards}</div>
+<div class="rail" id="rail" tabindex="0" aria-label="Recently added messages">{rail_cards}</div>
 </section>"""
 
     # ---- series bento ----
@@ -363,7 +362,7 @@ def index_page(messages, data_json, quotes, cats):
     # ---- archive ----
     archive = f"""
 <section class="sec" id="messages"><div class="wrap">
-<div class="rh"><div><span class="tag">The archive</span><h2 class="h2">All <em>messages</em></h2><p class="sec-lead">The preaching, transcribed in full &mdash; newest first. Filter it, sort it, or open the full-text search with <kbd>Ctrl K</kbd>.</p></div><span id="count" class="count tnum" aria-live="polite"></span></div>
+<div class="rh"><div><span class="tag">The archive</span><h2 class="h2">All <em>messages</em></h2><p class="sec-lead">Every message in full &mdash; newest first. Filter it, sort it, or open the full-text search with <kbd>Ctrl K</kbd>.</p></div><span id="count" class="count tnum" aria-live="polite"></span></div>
 <div class="toolbar" role="search">
 <div class="search">{ico("search")}<label class="sr-only" for="q">Search messages</label><input type="search" id="q" placeholder="Filter by title, topic or category" autocomplete="off"></div>
 <div class="tool-row">
@@ -407,7 +406,7 @@ def index_page(messages, data_json, quotes, cats):
 <section class="sec reveal"><div class="wrap"><div class="split2">
 <div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement preaching" width="480" height="520" loading="lazy"><span class="arch-chip">{ico("flame")}Pneuma Domain Ministry International</span></div>
 <div class="txt"><span class="tag">The preacher</span><h2 class="h2">Apostle Borngreat <em>Clement</em></h2>
-<p>Apostle Borngreat Boniface Clement is the Founder and President of Pneuma Domain Ministry International, headquartered in Enugu State. His messages on Pneuma DomainTV &mdash; Sunday services, Healing &amp; Prophetic meetings, the Higher Realm Apostolic Network and the Gym-Tonguing conferences &mdash; are being transcribed here, newest first, preaching only.</p>
+<p>Apostle Borngreat Boniface Clement is the Founder and President of Pneuma Domain Ministry International, headquartered in Enugu State. His messages on Pneuma DomainTV &mdash; Sunday services, Healing &amp; Prophetic meetings, the Higher Realm Apostolic Network and the Gym-Tonguing conferences &mdash; are available here in full, newest first, preaching only.</p>
 <div class="btns"><a class="pill big p-ink" href="/preacher.html">About the preacher {ico("arrow-right")}</a><a class="pill big p-line" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("arrow-up-right")}</a></div></div>
 </div></div></section>"""
 
@@ -429,7 +428,7 @@ def index_page(messages, data_json, quotes, cats):
 
     cta = f"""
 <section class="sec"><div class="wrap"><div class="cta reveal"><i class="co1" aria-hidden="true"></i><i class="co2" aria-hidden="true"></i>
-<div><span class="tag">Pneuma DomainTV</span><h2 class="h2">Watch every message on <em>YouTube</em></h2><p>Each transcript sits beside its video. The full channel is always there when you want to watch.</p></div>
+<div><span class="tag">Pneuma DomainTV</span><h2 class="h2">Watch every message on <em>YouTube</em></h2><p>Every message sits beside its video. The full channel is always there when you want to watch.</p></div>
 <a class="pill big p-white" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Open the channel {ico("arrow-up-right")}</a>
 </div></div></section>"""
 
@@ -484,7 +483,7 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
     yt = e["youtube_url"]
     toc = (f'<li><a href="#video" data-toc="video">{ico("video")}Watch</a></li>'
            f'<li><a href="#points" data-toc="points">{ico("list")}Notable Points</a></li>'
-           f'<li><a href="#transcript-block" data-toc="transcript-block">{ico("book")}Full Transcription</a></li>')
+           f'<li><a href="#msg-body" data-toc="msg-body">{ico("book")}Full Message</a></li>')
     return f"""
 <div class="progress" id="progress" aria-hidden="true"></div>
 <section class="dh"><div class="hero-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i></div><div class="wrap">
@@ -504,13 +503,13 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
 <section class="block reveal" id="points"><div class="block-head"><div><span class="tag">Section 01</span><h2>Notable Points</h2></div></div>
 <ol class="points">{pts}</ol>{refs}{quotes}</section>
 
-<section class="block" id="transcript-block"><div class="block-head"><div><span class="tag">Section 02</span><h2>Full Transcription</h2></div></div>
+<section class="block" id="msg-body"><div class="block-head"><div><span class="tag">Section 02</span><h2>Full Message</h2></div></div>
 <div class="reader-tools" id="rtools" role="toolbar" aria-label="Reading tools">
-<div class="find">{ico("search")}<input id="find" type="search" placeholder="Find in transcript" autocomplete="off" aria-label="Find in transcript"><span class="find-n tnum" id="find-n" aria-live="polite"></span><button type="button" id="find-prev" aria-label="Previous match">{ico("up")}</button><button type="button" id="find-next" aria-label="Next match">{ico("down")}</button></div>
+<div class="find">{ico("search")}<input id="find" type="search" placeholder="Find in this message" autocomplete="off" aria-label="Find in this message"><span class="find-n tnum" id="find-n" aria-live="polite"></span><button type="button" id="find-prev" aria-label="Previous match">{ico("up")}</button><button type="button" id="find-next" aria-label="Next match">{ico("down")}</button></div>
 <div class="rt-right"><button type="button" data-size="down" aria-label="Smaller text" class="sm">A</button><button type="button" data-size="up" aria-label="Larger text" class="lg">A</button></div>
 </div>
-<div class="reader"><div class="transcript" id="transcript">{paras}</div>
-<div class="reader-end">{ico("info")}<span>Transcribed from the video's auto-captions, then proofread and corrected sentence by sentence. Preaching only: opening prayers, praises and worship were skipped. Words that could not be recovered are marked [unclear].</span></div></div></section>
+<div class="reader"><div class="prose" id="prose">{paras}</div>
+<div class="reader-end">{ico("info")}<span>Proofread and corrected sentence by sentence against the recording. Preaching only: opening prayers, praises and worship were skipped. Words that could not be recovered are marked [unclear].</span></div></div></section>
 {pn}
 <a class="back" href="/">{ico("arrow-left")} Back to all messages</a>
 </article>

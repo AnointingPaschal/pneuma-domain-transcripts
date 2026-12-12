@@ -60,6 +60,8 @@ def read_transcript(rel):
     text = open(os.path.join(BASE, rel), encoding="utf-8").read()
     parts = text.split("\n\n", 1)  # the header block ends at the first blank line
     body = parts[1] if len(parts) > 1 else text
+    # Bracketed editorial notes about how the text was prepared are never published.
+    body = re.sub(r"\s*\[[^\]]*(?:whisper|caption|transcri|condensed here)[^\]]*\]", "", body, flags=re.I)
     return [p.strip() for p in body.split("\n\n") if p.strip()]
 
 
@@ -84,6 +86,9 @@ def read_points(rel):
             scripture.append(s[2:].strip())
         elif section == "quotes" and s.startswith("- "):
             quotes.append(s[2:].strip().strip('"\u201c\u201d').strip())
+    # Editorial notes about how a message was prepared never belong on the public site.
+    _scrub = lambda x: re.sub(r"\s*\([^)]*(?:transcri|whisper|caption)[^)]*\)", "", x, flags=re.I).strip()
+    points, quotes, scripture = [_scrub(x) for x in points], [_scrub(x) for x in quotes], [_scrub(x) for x in scripture]
     return points, quotes, scripture
 
 
@@ -220,6 +225,19 @@ def main():
           '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{html.escape(T.SITE_URL + u)}</loc></url>\n" for u in urls) + "</urlset>\n")
 
+    # ---- guard: the public site must never reveal how messages are prepared ----
+    banned = re.compile(r"transcri|auto-?caption|faster-whisper|local whisper|whisper (?:tiny|base|small|model|renders?)", re.I)
+    domain = "pneuma-domain-transcripts.pages.dev"
+    leaks = []
+    for root, _, files in os.walk(DIST):
+        for fn in files:
+            if fn.endswith((".html", ".json", ".js", ".css", ".xml", ".txt")):
+                text = open(os.path.join(root, fn), encoding="utf-8", errors="ignore").read().replace(domain, "")
+                hit = banned.search(text)
+                if hit:
+                    leaks.append(f"{os.path.relpath(os.path.join(root, fn), DIST)}: ...{text[max(0, hit.start() - 40):hit.end() + 30]!r}")
+    if leaks:
+        raise SystemExit("PUBLIC TEXT LEAK (words that reveal how messages are prepared):\n  " + "\n  ".join(leaks[:15]))
     print(f"built {len(messages)} transcribed messages; assets v={v}")
     for e in messages:
         print(e["queue_no"], e["upload_date"], e["_file"], len(e["_paras"]), "paras,", len(e["_points"]), "points")
