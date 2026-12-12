@@ -70,7 +70,6 @@ Speaker: Apostle Borngreat Clement · Uploaded 23 December 2020 · Preaching 02:
 - "A territory is a given boundary that God allocates to a certain geographical region of people."
 - "To take over a territory — territory cannot be given; territory is taken."
 - "So the problem of the world is the failure of the church."
-- "So it's a battle of space."
 - "Don't host any weakness in the family."
 - "Start learning how to be firm on God's Word."
 - "The presence makes demons to cry out."
