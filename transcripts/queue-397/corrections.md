@@ -1,0 +1,19 @@
+# Corrections / uncertain decodes — Queue 397
+
+Caption quality: poor over the long singing and congregational-prayer stretches (lyrics and tongues garbled or fragmentary, all skipped) and fair over speech, with Nigerian English and Pidgin misheard throughout. Every kept sentence was decoded by sense and completed; scripture quotations were completed to standard wording. 7 [unclear] markers remain in the body. Nothing below was silently guessed.
+
+## Significant decodes by sense
+- 06:38 and 06:54, inside skipped intercession — "newa domain members" and "Num domain members" decoded "Pneuma Domain members", consistent with "PDM members" at 04:27. The place name at 23:21 and 24:11 is tentatively "Nsukka", low–medium confidence, and is not relied on.
+- 21:26, inside skipped intercession — the reference is captioned "james5"; the quotation that follows identifies James 1:5. 36:12 captions Proverbs 24:4 where the wording is Proverbs 24:14.
+- 39:40–39:45 — "you don't pray in tongues to a length when yourself sink" rendered "pray in tongues to a length where self sinks"; "where self dies" is possible given the dead-man theme at 46:31–46:40.
+- 39:53–39:57 — the rumourer's imagined words trail off in the captions and are completed as "he was talking about me" from the offence context; flagged as an inference.
+- 40:08–40:14 — "that's why we're training you so we are very much alive a living man can't pray" rendered with "self" supplied from the brokenness context. 40:18–40:20 "there is an order that come up of you" rendered "there is an odour that comes out of you"; "odour" versus "order" is genuinely uncertain.
+- 46:13–46:27 — sentence boundaries around the mentees and shifting to a new level are unclear; the rendering is a best-effort decode. 46:29–46:31 the conditional "if you" before "become a place of rumour" is inferred.
+- 46:42–46:46 — the verb before "a prayer meeting at 4:00 a.m." is unintelligible and marked [unclear]. 46:50–47:05, the Pidgin church-pattern passage, is garbled; the recoverable sense is kept with one [unclear] for the lost clause, and "houses" is an inference. 47:36–47:46 the word after "I am not talking" is unintelligible and marked [unclear].
+- 50:13–50:34 — an anecdote about evil men, money and burial preparation is badly garbled and omitted except for its clear surrounding lines; it should not be quoted. 50:46–50:49 rendered with [unclear]; 50:56 "to have a lle" rendered "to have a level".
+- 52:58–53:02 — the phone and church-members instruction is garbled and carries an [unclear]. 54:47–54:49 "walk to five people" was unrecoverable and the clause was dropped, keeping "Your choice is what God works with."
+- 55:35–55:37 — "God taught me double from the one" rendered as spoken in sense; uncertain. 56:31–56:36 "inner cus" decoded "inner consciousness" and "heart gishes" decoded "heart gushes", moderate confidence.
+- 57:52–57:55 — "Satan has children, but Jehovah…" trails off and the sentence was dropped rather than completed by guess. 58:14–58:21 the lion, baby and glass illustration is partially garbled; the core image is clear and one clause is marked [unclear].
+- 01:01:02–01:01:10 — "brightness and a lighting mind" rendered "bright and enlightened mind", with the closing comparison marked [unclear]. 01:01:34–01:01:39, the shirt bought since 1984, is kept literal with uncertain sense. 01:01:51–01:01:55 "spirit sponsoring inside event" decoded "spirit sponsoring evil events".
+- Unnamed scripture identifications (2 Corinthians 5:17, Colossians 1:27, Proverbs 23:7, 1 Peter 1:8) are by phrase only and flagged in the points list. Figures are kept as heard; no currency was added where none was stated.
+- Praise interjections and congregation responses were omitted throughout as non-teaching; no congregation words remain in the body.

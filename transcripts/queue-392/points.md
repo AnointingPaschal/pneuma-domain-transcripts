@@ -1,0 +1,117 @@
+# Notable Points — Mending the Net
+Speaker: Apostle Borngreat Clement · Uploaded 30 March 2025 · Preaching 38:53 – 02:04:47
+
+## Points
+- **Words of power, not slogans** — "Glory to God" is not a church slogan but words of power releasing the beauty and essence of God where the believer stands, because all God's power is embedded in the new creation; Jesus came in the flesh full of grace, the embodiment of the Godhead, and demons cried out of men when He taught.
+- **Already in Christ** — The same measure Jesus carried on earth now indwells the believer, so preaching updates men to the status they already are: you are not going to become who you already are, and "Father, we come to you" asks from where, for we live, preach and listen from inside Christ.
+- **Mending the net** — The message title is announced from Mark 1 for the last harvest: fishermen battle torn nets after each catch as fish struggle to escape, and ministers get wounded converting people who turn back on them, an orchestration of the devil to discourage evangelism.
+- **I am the reason He came** — Rohi's song, "I am the reason he came, just one drop," is a revelation: even if you were the only human being on earth He would have come for you, and that reality makes a man accept responsibility in family and kingdom instead of waiting for others.
+- **A generation escaping** — Youth returning to idolatry and rings, Yahoo, hookup prostitution and shape-changing show the coming of the Lord is here and the devil is tearing nets; in the beginning it was not so.
+- **The gospel of the kingdom** — Mark 1:14: Jesus specifically preached the gospel of the kingdom of God, as John and Elijah did; Elijah faced Ahab and Jezebel because Baal had become a national religion more popular than God, as the phone now displaces Jesus and consecration.
+- **Power has not changed** — Jesus is the same yesterday, today and forever, and "power as of old" insults redemption; the anointing that was upon Moses, Elijah and Samson now resides inside the believer, Christ in you, the fullness and pleroma of God trapped in human bodies, activated by consciousness, not shouting.
+- **Simplicity of the gospel** — Knowledge, circumstances and the economy paint a different god and pull believers from the simplicity of Christ where the power is; his little girl's "dressing like Borngreat" shows the assignment is in the name before knowledge competes.
+- **The gospel is the power** — Romans 1:16: the gospel itself, not vigil or prayer, is the power of God unto soteria, healing, deliverance and prosperity; believers speak to the mountain as commissioned, live by faith and kingdom principles, and do not seek miracles forever, for the born-again man is the miracle.
+- **Strange doctrine** — Mark 1:22, they were astonished at His doctrine because the gospel of the kingdom was strange to Jewish culture; prosperity is in the gospel, so he faces the gospel and money follows, without manipulation or launching.
+- **It is finished** — John 19:30 finished the Abrahamic covenant portion Abraham slept through in Genesis 15; sickness, curses, foundational issues and the law of Moses nailed to the cross in Colossians 2 were addressed there, while born-again life came from the resurrection.
+- **One drop** — Just one drop of the blood made holy and set free; the buried seedling rots underground before the bigger harvest, for you cannot carry Him alive: you die so that He will be alive, and the two cannot live at the same time.
+- **Prophetic name and destiny** — Born Great is a prophetic name given with the hearers in mind; every man must choose natural or divine destiny, matching a profession such as doctor, engineer or nurse as a platform for the divine purpose, and stop rehearsing history that talks down redemption.
+- **The last Adam** — Jesus gave up the ghost voluntarily as second and last Adam; the first Adam died spiritually in the garden and physically 930 years later, and Jesus was made sin, took infirmities, pain and reproach, while the spirit realm saw the sacrifice the soldiers mocked.
+- **Holy hands, no vigil** — They pray daily lifting holy hands, following what God calls them, without night vigils or fighting the devil; His life was not taken but given, so believers must not give up theirs with their mouths, for no enchantment against Jacob can touch the blood of Jesus.
+- **Sabbath rest and unbroken bones** — The Jews kept Sabbath as a day while the God of the Sabbath, Jesus the Rest-Giver, hung on the cross; legs were broken only if a man still lived, because life and blood are produced in the bone, Leviticus 17:11, but Jesus was dead already and Psalm 34:20 was fulfilled: not one bone broken.
+- **Grow in grace** — Righteousness does not increase after the new birth, but grace is multiplied and grown only through knowledge of Jesus Christ; fasting, apostolic ordination and bishop titles cannot replace returning to the simplicity of the gospel and mending nets.
+- **Blood and water** — The spear pierced His side and blood and water came out, the three earthly witnesses of 1 John 5:7–8, fulfilling the old-covenant blood and water flowing behind the temple; believers are inside Christ, not the bleeding side, and are to live in divine health, eating light daily to grow into "Ye are gods."
+- **Galilee, the kingdom gate** — Mark 1:14–15 again: Galilee was Jesus' landing and take-off point, the kingdom is a gate called "in Christ" entered before church placement, and Adam, Noah, Enoch and John preached it by dominion lifestyle, separation, walking with God and bold proclamation; the time is fulfilled and the kingdom is at hand, very close.
+- **Casting and mending** — Mark 1:16–20: Simon and Andrew casting, James and John mending, are two ministry dimensions; casters open factories, shops and branches they need not staff, menders disciple, build, develop and deploy those brought in, and the kingdom moves.
+- **Making before becoming** — "I will make you to become": nobody becomes in the kingdom without a making process, pattern and principle; Jesus laboured three and a half years, the net broke in Luke 5, Peter fell back to fishing in John 21, yet the made net did not break, for maturity retains souls won.
+- **Forsaking nets** — Elisha killed his twelve oxen and left nothing to fall back to, refusing to turn back from Gilgal to Jordan, while Peter could fall back to boats; the righteous falls seven times and rises again, so preach where you are, in school, job and shop, as John called them vipers and they still came.
+- **No signboard** — Pneuma Domain has no signboard, not even on the building, yet people keep coming, because if it is His message He will sponsor it; preaching yourself forces labour, preaching His message draws men, and he could return to his diagnostic-centre career if God could not do His work.
+- **Sustaining the net** — The third face of the end-time harvest, for the second service, is sustaining and sponsoring, as the wife of Herod's business manager sponsored the work; wounded pastors whose gift and calling are without repentance are restored by menders, as America honours its veterans.
+- **Honour your roots** — Do not insult primary-school teachers or those who breastfed and helped you: Mr Gabriel Abu who taught him mathematics in Ofante, Mrs Esther who taught him to pronounce Ireland, uncles and old mamas; dishonour keeps a man in one spot, and God raises others to repay help.
+- **Live for others** — Go and touch more lives, for life is not about you but living for others as Jesus lived for us; stop binding, for his generation binds and talks too much instead of seeing what Jesus did, and the two groups, casting and mending, continue in the next service.
+
+## Scripture references
+- John 1:14 — named chapter, quoted in substance ("full of grace", came in the flesh)
+- Mark 1:21–27 — named chapter, quoted in substance (synagogue, demons cry out; he said "temple")
+- Mark 1:22 — verse named, quoted in substance ("astonished at his doctrine")
+- 2 Corinthians 5:17 — quoted in substance ("if any man be in Christ"), used twice
+- Mark 1:14 — named and read, returned to repeatedly (gospel of the kingdom in Galilee)
+- Matthew 19:8 — quoted in substance ("in the beginning it was not so"), used twice
+- Luke 5:6 — quoted in substance (net broke, fish escaped), used twice
+- 1 Kings 18:17–19 — in substance (Elijah, Ahab, Jezebel, Baal as national religion)
+- Hebrews 13:8 — quoted in substance ("same yesterday, today and forever")
+- Colossians 1:27 — quoted in substance ("Christ in you")
+- Colossians 2:9 — quoted in substance ("fullness of God dwelleth in him bodily")
+- Colossians 2:10 — quoted in substance ("complete in Christ", pleroma)
+- 2 Corinthians 11:3 — quoted in substance ("simplicity of the gospel / of Christ")
+- Romans 1:16 — named and quoted, then Passion Translation paraphrase read
+- Mark 11:23 — chapter named, quoted in substance ("say unto this mountain")
+- John 19:30 — named and quoted ("It is finished"), returned to repeatedly
+- Genesis 15:9–12 — chapter named, quoted in substance (animals divided, Abraham's deep sleep)
+- Colossians 2:14 — chapter named, quoted in substance (nailed to his cross)
+- Psalm 150:6 — quoted in substance ("every living soul, praise the Lord")
+- 1 Corinthians 15:45 — quoted in substance (second and last Adam)
+- Genesis 2:17 — quoted in substance ("the day you eat of this fruit you will die")
+- Genesis 5:5 — quoted in substance (Adam lived 930 years)
+- 2 Corinthians 5:21 — quoted in substance (made sin, became sin)
+- Isaiah 53:4 — named and quoted ("Himself took our infirmities", wording of Matthew 8:17)
+- 1 Timothy 2:8 — quoted in substance (lifting up holy hands)
+- John 10:18 — quoted in substance (life not taken, given up)
+- Numbers 23:23 — quoted in substance (no enchantment against Jacob)
+- John 8:3–11 — quoted in substance (woman caught in adultery, man left alone)
+- John 19:31 — read and quoted (preparation, Sabbath, legs to be broken)
+- Matthew 11:28 — quoted in substance ("Come unto me... I will give you rest")
+- Leviticus 17:11 — named and quoted in substance (life is in the blood)
+- John 19:32 — read and quoted (soldiers brake the legs of the first and the other)
+- John 19:33 — read and quoted (dead already, legs not broken)
+- Psalm 34:20 — named and quoted, twice (not one bone broken)
+- 2 Peter 1:2 — named, quoted in substance ("grace and peace be multiplied")
+- 2 Peter 3:18 — quoted in substance (grow in grace through knowledge of Christ)
+- Mark 1:16–20 — quoted in substance, then read verse by verse (casting and mending)
+- John 19:34 — read and quoted (spear pierced his side, blood and water)
+- 1 John 5:7–8 — read aloud (three bear record in heaven, three bear witness in earth); chapter number asked for unclear
+- 1 Timothy 6:16 — quoted in substance (immortality dwelleth in the light)
+- Psalm 82:6 — quoted in substance ("Ye are gods")
+- 1 John 1:5 — quoted in substance ("God is light")
+- John 19:35 — read and quoted (he that saw it bare record)
+- Matthew 28:16–17 — in substance (Galilee appearances; ascension from Galilee as he stated it)
+- Genesis 1:26–28 — in substance (Adam maintaining the dominion mandate)
+- Genesis 6:9 — in substance (Noah separating himself)
+- Genesis 5:24 — in substance (Enoch walked with God, and God took him)
+- Mark 1:5 — quoted in substance, wording of Matthew 3:5 (whole of Jerusalem came to John)
+- Mark 1:15 — named and quoted in two renderings (time fulfilled, kingdom at hand)
+- Matthew 14:25–27 — in substance (Jesus walked on the water)
+- Acts 1:9–11 — in substance (ascended until the cloud received Him)
+- John 14:6 — chapter named, quoted in substance ("I am the way")
+- John 21:3–11 — chapter named, in substance (Peter fishing, net did not break)
+- Matthew 6:33 — quoted in substance ("why we seek the kingdom")
+- 1 Kings 19:19–21 — in substance (mantle on Elisha, twelve oxen killed)
+- 2 Kings 2:1–11 — in substance (Gilgal, Bethel, Jericho, Jordan; refused to go back)
+- Proverbs 24:16 — quoted in substance (righteous falls seven times, rises again)
+- Matthew 3:7 — in substance (John called them vipers, they still came)
+- Luke 8:3 — in substance (wife of Herod's business manager sponsored the work)
+- Romans 11:29 — quoted in substance (gift and calling without repentance)
+
+## Key quotes
+- "You are not going to become who you already are, brother. You are already in him, and he is in you."
+- "When you come into Christ, you are already there."
+- "Even if you were the only human being on earth, he still would have come for you."
+- "Most times the ministers get wounded in trying to convert people."
+- "You can have vocabulary of the kingdom, but the real character is lacking in this end time."
+- "When I hear people say 'power as of old,' it is an insult to redemption."
+- "The activation is not shouting; it is a consciousness."
+- "The gospel does not contain power; the gospel is the power itself."
+- "When you are born again, you are the miracle. You do not need one, brother."
+- "I do not have to face money; I face the gospel. The gospel prospers you, and then you bring the money."
+- "You cannot carry him alive; you are to die so that he will be alive. The two of you cannot be living at the same time."
+- "The day you pronounce that, you are talking down redemption."
+- "They were observing Sabbath as a day, but the Sabbath, the Rest-Giver, was there."
+- "You do not increase in righteousness. You do not grow in righteousness, but you grow in grace."
+- "A prepared vessel is more dangerous than a prepared sermon."
+- "You are now inside Christ, not inside the bleeding side."
+- "It is not night vigil; it is light."
+- "The day you came into Christ, you entered the kingdom, not the church."
+- "Nobody ever becomes in the kingdom without a making."
+- "If it is His message, He will sponsor it. If it is His work, He will be there. If you preach yourself, you will labour to force men."
+- "Learn honour as a lifestyle, and I bet you, no devil can bring you down."
+- "Life is not about you. It is not about you; it is about living for others."
+- "Stop binding. My generation binds and talks too much because they do not want to see what Jesus did."

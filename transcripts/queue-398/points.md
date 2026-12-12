@@ -1,0 +1,120 @@
+# Notable Points — Living from Christ
+Speaker: Apostle Borngreat Clement · Uploaded 3 April 2025 · Preaching 00:36:43 – 02:56:39
+
+## Points
+- **Thursday is for teaching** — Those who take the Thursday meeting seriously are respected, because in the perilous time it is what you eat that helps you; mature Christians who talk fear and uncertainty about salvation show that knowledge of Christ has not piled up in the soul.
+- **Faith piles up as knowledge** — Faith comes by hearing, and the word reaches the hearer in segments and piles up as knowledge of Christ; Christ in you is the hope of glory, but tongues without word backing are empty and victory is in accumulated knowledge.
+- **A new series: Living from Christ** — The series defines who Jesus is from Colossians 1: He is not a God merely followed and prayed to, but the Creator of the universe and the Word of God, and Christ is a location to live from.
+- **Salvation is soteria** — He is not ashamed of the gospel, for power is attached to it; salvation is far more than a sinner giving his life to Christ, since a sinner has no life to give God.
+- **Spoken words birth realities** — The angel's spoken word formed the baby in Mary's womb, and Simeon and Anna interceded until the messianic promise was fulfilled; God's agenda is birthed by supernatural words and prayer beyond personal requests.
+- **Follow me, and I will make you** — The making is teaching, doctrine and the principle of His lifestyle; a generation wants manifestation without being made, but disciples who follow end up becoming Him.
+- **Christ is a location** — If any man is in Christ he is a new creature; threats, death, sickness and the economy heard from the natural cannot reach a man in that location, and man was created in God's image and likeness to rule with Eden's government.
+- **Genesis 1:1 is not God's beginning** — God existed before Moses; Genesis 1:1 was the beginning of Moses' encounter with Him, so crude oil and fossil ages do not date God, and John caught the same phrase: in the beginning was the Word.
+- **Moses' doer-God, John's being-God** — Moses presented a performer God, so the church comes wanting performance and goes back on its own; John reveals the God who is, the Word who was with God and became flesh.
+- **Moses saw His back** — Moses asked to see God's glory, was covered in the cleft of the rock and saw His back, and from that encounter wrote Genesis; a lot was hidden even from Moses, but the new creation sees God and lives.
+- **Genesis and John in parallel** — Man formed, man fallen and God so loved the world, worship in spirit and truth, wickedness and giants, and Jesus' public ministry: John answers Genesis chapter by chapter, and he that has seen Jesus has seen the Father.
+- **Express image** — Jesus is the express image of the Father and the new creation is the express image of Christ; act on the written word on the street, for these signs follow them that believe, and ye are gods, children of the Most High.
+- **No bypassing the agent** — Jesus is the way, the truth and the life, and the place He went to prepare is not houses still being built in a scattered heaven, for the works were finished from the foundation of the world.
+- **Catastrophe and renovation** — Between Genesis 1:1 and the void of verse 2 stands the war in heaven and Satan cast out, Lucifer's rebellion in Eden's government and iniquity found in the anointed cherub; in verse 3 God renovated by speaking light, the template for personal crisis.
+- **Apostolic frontiers** — Eli misbehaved and God reported to Samuel, because God seeks a man to talk to; the apostolic calling is a bulldozer, a frontier calling that enters a forest and turns it into a city, not a pastoral tractor.
+- **Image given, likeness formed** — Verse 26 proposed and verse 27 executed man in God's image in the spirit; Genesis 2:7 formed him of dust with an earthly licence to rule, and likeness is formed by fellowship, as God came to Adam in the cool of the day.
+- **Where art thou?** — God asked where Adam was, not what he did, because fellowship was disconnected; the middle wall is broken, so preach Jesus not sin, and beholding Him as in a mirror changes a man from glory to glory.
+- **The mystery manifest to saints** — Colossians 1:26–27: the mystery hidden from ages is now manifest to His saints, living born-again people as in Ephesians 1:1, and it is Christ in you, the hope of glory, a consciousness carried on the road and in health.
+- **The law of identification** — God commanded light out of darkness and did not beg; Paul was crucified with Christ by revelation, not physical presence, and entered the reality that he cannot be punished for what Jesus suffered for.
+- **Beauty for ashes, saints not dead** — Isaiah 61 gives beauty for ashes, so ash rituals contradict Scripture; the living should have nothing to do with the dead, and the word spoken in faith calls forth rent and provision rather than crying.
+- **Know where you were sent** — Paul was flogged carrying the message to the Jews and Peter was sent to the Jews while Paul was apostle to the Gentiles; boldness comes from knowing where and by whom you were sent, as an apostle down here.
+- **Christ our life, hid in God** — Life is not certificate, job, earnings or nation; Christ is our life and our life is hid with Christ in God, and the donkey that carried Jesus was untouchable, while now Christ is inside you, not on your back.
+- **Let God defend you** — Gideon burned the shrine and Joash said let the god plead for himself; do not fight for your God, let your God defend you, blessed in going out and coming in, a thousand falling at your side.
+- **Anxious for nothing** — Asking is done from the location called Christ, out of assurance; the storm obeyed Jesus, He taught as one having authority, and He gave power over all the power of the enemy, for the gospel is a personality, not nineteen steps.
+- **Ministering from inside** — In Capernaum Jesus took Peter's mother-in-law by the hand and the fever left, entered the city unafraid of the sea, opened the roof for the man sick of the palsy and fed five thousand; the master over circumstances now lives in you.
+- **Something in your hand** — Samson's hand was glued to the fresh jawbone and Eleazar's hand clave to his sword until the iron entered it without burning; David's nobodies became mighty men by formation, while Saul's hired experts left and his house waxed weaker.
+- **Behold the new** — Old things are passed away and all things are become new; giving learnt from a grandmother, as Timothy learnt faith from Lois, becomes an inheritance, and God who fed Elijah by a raven supplies all need by Christ Jesus without begging.
+- **The rock holds me** — Grace is not holding God but God holding us, as Moses was held in the cleft of the rock; in Him we live and move and have our being, and the series will continue next week: living from Christ.
+- **Colossians 1 read through** — All things were created by Him and for Him and handed over, so all things are yours; He is before all things, head of the body, firstborn from the dead, all fullness dwelling in Him, and the believer is complete in Him.
+- **Numbered hairs, reconciled all things** — The hairs of your head are all numbered by a God of detail; through the blood of His cross He reconciled all things, money, health, children and future, and presents the once-alienated holy, unblameable and unreproveable, with no condemnation.
+- **Accepted in the Beloved** — The believer can call God Abba and is accepted in the Beloved regardless of rejection; continue in the faith grounded and settled, for Paul was made a minister to fulfil the word of God, and Jesus still says, I will make you.
+
+## Scripture references
+- Romans 10:17 — quoted in substance (faith cometh by hearing)
+- Colossians 1:16-27 — named, read and exposited through the message (created by Him and for Him; head of the body; reconciled all things; mystery manifest; Christ in you)
+- Romans 1:16 — quoted in substance (not ashamed of the gospel)
+- Luke 1:35 — quoted in substance (the Holy Ghost shall overshadow thee; Gabriel and Mary)
+- Luke 2:25-38 — quoted in substance (Simeon and Anna, consolation of Israel)
+- Mark 1:17 — quoted in substance (follow me, and I will make you)
+- 2 Corinthians 5:17 — quoted in substance (if any man be in Christ)
+- Genesis 1:26-27 — quoted in substance (let us make man in our image)
+- Genesis 1:1-3 — named and read (in the beginning; void; let there be light)
+- John 1:1 — named and read (in the beginning was the Word)
+- John 1:14 — quoted in substance (the Word was made flesh)
+- Exodus 33:18-23 — quoted in substance (show me thy glory; cleft of the rock; his back)
+- John 3:16 — quoted in substance (God so loved the world)
+- John 4:24 — quoted in substance (worship in spirit and in truth)
+- John 14:8-9 — quoted in substance (show us the Father; he named Nathaniel, Scripture names Philip)
+- Hebrews 1:3 — quoted in substance (express image)
+- Mark 16:17-18 — quoted in substance (these signs shall follow; deadly thing shall not hurt)
+- Psalm 82:6 — quoted in substance (ye are gods)
+- 1 Corinthians 14:18 — quoted in substance (I speak with tongues more than ye all)
+- John 14:6 — quoted in substance (I am the way, the truth, and the life)
+- John 14:2 — quoted in substance (I go to prepare a place for you)
+- Hebrews 4:3 — quoted in substance (works finished from the foundation of the world)
+- Jeremiah 4:23 — quoted in substance (earth without form, and void)
+- Revelation 12:7-9 — quoted in substance (war in heaven; dragon cast out)
+- 1 Samuel 3:11-14 — quoted in substance (Eli and Samuel)
+- Isaiah 14:12-15 — quoted in substance (Lucifer's rebellion)
+- Ezekiel 28:14-17 — quoted in substance (anointed cherub; iniquity found in thee)
+- Exodus 3:5 — quoted in substance (put off thy shoes)
+- Genesis 2:7 — quoted in substance (formed man of the dust)
+- 1 Corinthians 6:17 — quoted in substance (joined to the Lord, one spirit)
+- Genesis 14:18 — quoted in substance (Melchizedek, king of Salem)
+- Genesis 3:8-9 — quoted in substance (cool of the day; where art thou?)
+- Ephesians 2:14 — quoted in substance (middle wall of partition broken down)
+- 2 Corinthians 3:18 — quoted in substance (beholding as in a mirror, glory to glory)
+- James 1:25 — quoted in substance (perfect law of liberty)
+- Ephesians 1:1 — quoted in substance (saints at Ephesus)
+- 2 Corinthians 4:6 — quoted in substance (commanded light to shine out of darkness)
+- Galatians 2:20 — quoted in substance (I am crucified with Christ)
+- Isaiah 61:3 — named and quoted in substance (beauty for ashes)
+- Colossians 3:3-4 — quoted in substance (life hid with Christ; Christ our life)
+- Matthew 21:1-9 — quoted in substance (donkey into Jerusalem)
+- Judges 6:31 — quoted in substance (Gideon; let the god plead for himself)
+- Deuteronomy 28:6 — quoted in substance (blessed in going out and coming in)
+- Psalm 91:7 — quoted in substance (a thousand shall fall at thy side)
+- Philippians 4:6 — quoted in substance (be anxious for nothing)
+- Mark 4:39 — quoted in substance (storm obeyed Jesus)
+- Mark 1:22 — quoted in substance (taught as one having authority)
+- Luke 10:19 — quoted in substance (I give unto you power)
+- Mark 1:29-31 — quoted in substance (Peter's mother-in-law healed)
+- Matthew 8:5 — quoted in substance (entered into Capernaum)
+- Exodus 22:18 — quoted in substance (suffer not a witch to live)
+- Mark 2:3-4 — quoted in substance (roof opened, man sick of the palsy)
+- Matthew 14:19-21 — quoted in substance (feeding of the five thousand)
+- Judges 15:15 — quoted in substance (Samson's jawbone; he said three thousand, text says a thousand)
+- 2 Samuel 23:9-10 — quoted in substance (Eleazar son of Dodo, hand clave to sword)
+- 2 Samuel 3:1 — quoted in substance (long war, house of David and house of Saul)
+- 2 Timothy 1:5 — quoted in substance (grandmother Lois)
+- 1 Kings 17:4-6 — quoted in substance (raven fed Elijah)
+- Philippians 4:19 — quoted in substance (God shall supply all your need)
+- Acts 17:28 — quoted in substance (in Him we live, and move, and have our being)
+- 1 Corinthians 3:21 — quoted in substance (all things are yours)
+- Colossians 2:10 — quoted in substance (complete in Him)
+- Matthew 10:30 — quoted in substance (hairs of your head all numbered)
+- Romans 8:1 — quoted in substance (no condemnation)
+- Romans 8:15 — quoted in substance (Abba, Father)
+- Ephesians 1:6 — quoted in substance (accepted in the Beloved)
+- 2 Timothy 2:15 — quoted in substance (study to show thyself approved)
+
+## Key quotes
+- "It is what you eat that can help you in the perilous time where we are."
+- "You are listening to that phone call from a location called Christ; he will not reach there."
+- "Genesis 1:1 is not the beginning of God; it was the beginning of Moses' encounter with God."
+- "Moses presented a God who is a performer, but John reveals the God who is."
+- "A generation wants manifestation without being made, but Jesus said, Follow me, and I will make you to become."
+- "God asked Adam where he was, not what he did, because the issue was disconnection of fellowship."
+- "The mystery hidden from ages is now made manifest to His saints, and it is Christ in you, the hope of glory."
+- "Paul entered the reality that he cannot be punished for what Jesus suffered for."
+- "You do not fight for your God; let your God defend you."
+- "If I am here telling you nineteen steps to succeed, I am killing you."
+- "Christ is inside you, and you partake of His glory wherever you go."
+- "I hold not the rock, but the rock holds me."
+- "If God can be mindful of my hair, what about my life, my purpose and my assignment?"
+- "Living from Christ is living from His account, from His suffering, from what He has paid."

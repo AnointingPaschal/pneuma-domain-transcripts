@@ -1,0 +1,45 @@
+# Corrections / uncertain decodes — Queue 395
+
+Caption quality poor over singing and congregational prayer, fair over speech; Nigerian English and Pidgin misheard throughout, place names heavily garbled. Significant decodes below are rendered by sense, kept as spoken, or left [unclear] where unresolved. Nothing was silently guessed.
+
+- 09:49–13:31 (skipped prayer) — The forthcoming meeting name is captioned variously ("DOA overflow", "those overflow", "dos of flow"); rendered "Overflow 10.0" in notes only, exact first word unsettled.
+- 43:40–43:48 — "not because of telling you the mind of God, but because of hearing God and standing as a symbol" kept as captioned; sense approximate.
+- 45:41 — "if you feel I don't have any pain like those who you meet online and stadium" decoded as "if you feel I do not have it [anointing] like those you meet online and in stadiums"; uncertain.
+- 46:05 — "working on your heart to know a v or have a light" decoded as "to know God or have a light to sustain you"; one word unresolved.
+- 46:09 — "that's jambor ring" decoded as "that is jamboree" (Nigerian usage for show/noise).
+- 46:30 — Place names in the travel illustration: one left [unclear]; "Elele" kept as captioned, uncertain.
+- 46:52, 48:27, 57:48 — "so winning" decoded as "soul winning" throughout, including the display title.
+- 48:18 — "feel the energy of your Breen" decoded as "your brethren"; uncertain.
+- 48:40 — "last time L time Harvest" decoded as "last-time harvest".
+- 49:04 — "days of the early whatever" rendered "days of the early [church]"; uncertain.
+- 49:22 — "youth resurrecting into many things" kept as captioned; sense approximate.
+- 49:39 — "one of the monar system" decoded as "one of the monarch systems" (UK), as spoken.
+- 49:53–49:58, 51:23 — Street/area names in the evening illustration unresolved, left [unclear].
+- 51:29 — "highest bses" decoded as "Hiace buses".
+- 51:59 — "lock them up in Baya Delta en" rendered "[unclear], Delta, Enugu"; the first name (possibly Bayelsa) left [unclear] rather than guessed.
+- 52:39 — "forget those other of service Monumental is idol worship" decoded as "forget those other orders of service; monumental [unclear] is idol worship"; uncertain.
+- 53:09 — "serious Colonia" decoded as "serious koinonia".
+- 54:52 — "hold on to your" with the object cut off in captions; rendered "hold on to your [unclear]".
+- 56:17 — "go into your hoop" rendered "go into your [unclear]" (possibly compound/home); unresolved.
+- 57:13–57:19 — Partly garbled; rendered with [unclear] markers rather than reconstructed.
+- 58:08 — Captions read "then Elijah say"; corrected to Elisha, the prophet of 2 Kings 7.
+- 58:48 — "it doesn't make a room out of it" rendered "does not make a [unclear] out of it" (possibly "show"); unresolved.
+- 59:30 — "when oans are feeling that they are tired" decoded as "when ushers are feeling that they are tired" from context.
+- 59:38, 59:56 — "even without ra" and "like the theory Angel" left [unclear] (the latter possibly "territorial"); unresolved.
+- 01:00:18, 01:00:53 — "revelat angels" and "the EXE Angels" decoded as "revelation angels" and "the execution angels" from the surrounding teaching.
+- 01:01:29–01:01:32 — "Kagen books" and "book of Andrew Wok" decoded as Kenneth Hagin books and books of Andrew Wommack; names not spelled in captions.
+- 01:01:40 — "not man Zion fil" decoded as "not a Mount Zion film"; plausible, not certain.
+- 01:02:11–01:02:21 — "old bab" rendered "old man"; a doctor's name ("Dr chuk") is not recoverable, so the body says only "the doctor"; no surname guessed.
+- 01:03:57 — "won't say forever save" decoded as the "once saved, forever saved" doctrine.
+- 01:04:24–01:04:37 — "the christop" decoded as "the Christophany"; Gideon's reply wording partly [unclear].
+- 01:05:15 — Recipient of the coaster bus ("give to EAC") unrecoverable, left [unclear].
+- 01:05:23 — "a gr all seller" decoded as "a groundnut seller"; uncertain.
+- 01:05:38 — Sense reconstructed as "there are brethren that do not respect God… not the same God"; flagged.
+- 01:06:00 — List of fundraisers/politicians partly unrecoverable, left [unclear].
+- 01:09:35 (skipped ministration) — "I'm a son of Apostle d m" garbled, father's name unrecoverable; documented in notes.md, not used for speaker identification.
+- 01:12:07–01:12:10 — "practice that inand too" and "unu" decoded as "practise that in Igboland too" and "Osu", supported by his own clue that the name starts with O and ends with U (01:12:53–01:12:58).
+- 01:12:14–01:13:53 — Place names heavily garbled: "EDM" decoded as Edem and "Suka/usuka" as Nsukka (geographically coherent, Edem near Nsukka in Enugu State, but flagged); all other town, landmark and neighbouring-people names left [unclear].
+- 01:14:19–01:14:49 — "every creat thre" and "the three" decoded as "every creature" and "the trees"; "code of sign" unrecoverable, left [unclear].
+- 01:15:00 — "this sound you are seeing" decoded as "this sand you are seeing" from the silicon context; the recording cuts off mid-sentence at 01:15:20.
+- Unnamed scripture identifications are by phrase only: Colossians 1:27 ("Christ in you"), 2 Corinthians 13:14 ("fellowship with the Holy Ghost"), Judges 6:12 ("mighty man of valour"), Leviticus 13:45–46 (leper outside the congregation), Genesis 1:3 ("and God said"), Genesis 1:11–12 ("after his kind"), Genesis 1:26–27 ("image and likeness"). Mark 1 is named by chapter and narrowed to verses 23–27; 2 Kings 7 is named by chapter with verse 1 quoted.
+- Praise interjections and congregation responses were omitted throughout as non-teaching; no congregation words remain in the body.

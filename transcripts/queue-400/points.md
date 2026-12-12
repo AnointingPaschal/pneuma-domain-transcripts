@@ -1,0 +1,121 @@
+# Notable Points — Living from Christ
+Speaker: Apostle Borngreat Clement · Uploaded 6 April 2025 · Preaching 01:41:13 – 03:59:54
+
+## Points
+- **Mandated to teach** — He has been mandated to teach his generation and cannot escape the atmosphere of teaching; nothing makes the ecclesia live in victory like knowledge, and ignorance is no respecter of any man, however big, famous or anointed.
+- **Jesus by the seaside** — Jesus stationed His ministry around Capernaum, a seashore merchant settlement, preached from a borrowed boat and was not afraid of marine demons; believers should not fear territories their Boss entered without fear.
+- **A house, a touch, rest** — Peter was married and had a house, Jesus had a house in Capernaum, and He healed Peter's mother-in-law by a touch without shouting: power with knowledge of who He is works from rest.
+- **Hearing shapes faith** — Faith comes by hearing, and what a person repeatedly hears shapes desire and conduct; seeing Jesus is seeing the Father, He is the express image of the Father, and greater is He that is in the believer, as He is so are we in this world.
+- **Search like Bereans** — The Bereans searched the Scriptures after Paul preached; believers should investigate doctrine rather than fight it in their minds, and the hundred and twenty including Mary speaking in tongues shows the real presence bypasses protocol, for his calling is to unite the body.
+- **Christ is a place** — God did not put the believer in Jesus but in Christ, and Christ is a place, location, realm and atmosphere into which the believer was brought out of darkness; living from Christ is more than being in Christ with slogans.
+- **Rebuke the wind first** — Jesus rebuked the wind before speaking to the sea, because the wind sponsored the wave; go to the root, command the demon causing sickness first, then speak to the symptom, damage and deposit.
+- **Sound, energy, elements** — God met a problem in Genesis 1 and produced a sound whose energy the elements heard and responded to; Jesus spoke to the fig tree because God's creative voice was coded into created things.
+- **Rest is a person and place** — Sabbath means rest, and rest is now a personality and a place, not Saturday or Sunday; worship is every day, for God is Spirit, and Jesus sits on what a person values so that person must deal with Him, as He sat on the Samaritan woman's well.
+- **World powers and mercy** — Daniel saw four world powers beginning with Babylon, in which the Jews are victims because of God's Messiah agenda; Hezekiah pleaded and received fifteen more years by the economy of mercy, then pride showed Babylon the temple treasure.
+- **Joy has already come** — Weeping may endure for a night, but joy has already come as a product of salvation and fruit of the Spirit; use what is already available instead of waiting years saying it is coming.
+- **New name, new location** — Babylon renamed Daniel and his friends, for circumstances name people and families; the believer's new name and new location is Christ, and Christ in the believer is the hope of glory.
+- **Passing through Egypt** — Joseph, Moses and the baby Jesus all passed through Egypt; eat what is there while passing through, do not carry its appetite into freedom, and keep moving through water and fire until God's fire consumes strange fire.
+- **Prayer makes power available** — When believers pray, tremendous power is made available first, like energy generated in the spirit, then channelled and allocated as a budget is allocated.
+- **Learn Christ, word dwelling richly** — Christ can be learned and the word of Christ must dwell in believers richly; the church must shift to what Christ is as a place, and mission travel in commercial transport illustrates living from that atmosphere with humility.
+- **Prophecy cannot be altered** — Jeremiah's seventy years, Abraham's four hundred years, and the shout of a king among God's people were documented and followed through Balak and Balaam, the wise men, Herod and the escape into Egypt.
+- **Know no man after the flesh** — The real message of 2 Corinthians 5 is verse 16, not only popular verse 17; flesh-consciousness after stepping into Christ is the problem Romans 4 to 10 addresses, and even Jesus' mother and brothers knew Him after the flesh.
+- **Consecration and focus** — Samson and John the Baptist were consecrated from the womb; do not lose originality by copying others, and like Samson find the honey rather than the rottenness, for errors are recorded for admonition.
+- **In Christ, an office** — Christos is the Anointed One and His anointing, so being in Christ is stepping into an office and starter anointing every believer has; believers are seated with Christ in heavenly places.
+- **Creator of all things** — By Christ were all things created, visible and invisible, thrones and dominions, by Him and for Him, and He is before all things; all things are the believer's, an idol is nothing, and knowledge replaces fearful binding.
+- **Power is authority** — Confessing the Lord Jesus is how one is born again; the power Jesus gives is authority, received when the Holy Ghost comes, available for all uses like electric light powering many products.
+- **Fast to feed** — This kind comes forth by prayer and fasting, yet believers fast to feed and fellowship with the Father more than to fight, lest fighting leave no time to enjoy the rest Christ brought in redemption.
+- **Worship the Father** — Instead of binding the devil, worship the Father until He gives attention, and darkness runs because the Father is around; words become objects in the spirit, and blessing hovers and pulls need into manifestation.
+- **Jesus the door, Christ the place** — Jesus is the door and no one comes to the Father except by Him, while Christ is the room and place entered; born of the Spirit, believers fellowship with God in the spirit atmosphere and signs follow them that believe in His name.
+- **Shalom and finished rest** — He took infirmities and the chastisement of our peace, and peace is shalom, prosperity, deliverance and wholeness; a rest remains, finished before the foundation of the earth, and heaven is settled, not under construction.
+- **Jordan flees** — Moses laboured at the Red Sea while priests stood in front at Jordan and the river fled; problems flee, sometimes unseen, before those operating from Christ, and confidence in crisis is sown under normal circumstances, as with Lazarus.
+- **Angels and covenant visits** — Satan transforms into an angel of light and angels need not have wings; some entertained angels unawares, covenant brought God to Abraham's tent before Sodom, and the progression runs from tent to believers as God's temple.
+- **Many mansions is Christ** — I go to prepare a place is not heaven under construction but Christ Himself as the place, fulfilled at Pentecost; the kingdom is within you, an experience and atmosphere called Christ, and life is hid with Christ in God like money in the Central Bank.
+- **Rod, serpent, looking and living** — Aaron's rod swallowed the magicians' serpents, the brazen serpent healed by looking, and the rod out of Jesse, Jesus, became sin on the cross and swallowed sin with believers crucified, buried and resurrected with Him.
+- **Imagination honoured, do not give up** — Jacob's coloured poles show God honouring imagination, so do not do fraud, for God gives ideas; in every Jacob there is an Israel, in every Peter a Simon and in every Saul a Paul, so do not give up on a weakness.
+- **Respond at the utterance** — He stops to continue tomorrow, then teaches briefly that a prophetic case should be answered at the moment of utterance, while the unction that brought it is present, rather than struggled over afterwards.
+
+## Scripture references
+- Mark 1:21 — chapter named, narrated in substance (Jesus in Capernaum synagogue; seaside ministry)
+- Matthew 8:14–15 — called up and quoted in substance (Peter's mother-in-law; Peter married, with a house)
+- Mark 2:4–5 — alluded in substance (four friends, man sick of the palsy)
+- Romans 10:17 — quoted in substance (faith cometh by hearing)
+- John 14:6 — quoted (the way, the truth and the life; no man cometh to the Father but by me)
+- John 14:9 — quoted in substance (he that hath seen me hath seen the Father)
+- Hebrews 1:3 — quoted in substance (express image of the Father)
+- 1 John 4:4 — quoted in substance (greater is he that is in me)
+- 1 John 4:17 — quoted in substance (as he is, so am I in this world)
+- Acts 17:11 — narrated in substance (Berean brethren searched the Scriptures)
+- Acts 2:4 — narrated in substance (the hundred and twenty, including Mary, spoke in tongues)
+- 2 Corinthians 5:16–17 — named and quoted (know no man after the flesh; if any man be in Christ)
+- Mark 4:37–39 — narrated in substance (rebuked the wind first, then the sea)
+- Genesis 1:1–3 — quoted in substance (in the beginning; Spirit on the deep; God said)
+- Mark 11:13–14 — alluded in substance (fig tree)
+- Hebrews 4:9–10 — theme quoted in substance (a rest remaineth; entered into his rest)
+- John 4:23–24 — narrated and quoted in substance (Samaritan woman; God is Spirit)
+- Daniel 7:3 — narrated in substance (four world powers; he said four horns throughout)
+- 2 Kings 20:5–6 — narrated in substance (Hezekiah, fifteen years added)
+- Psalm 30:5 — quoted in substance (weeping for a night, joy in the morning)
+- Galatians 5:22 — quoted in substance (fruit of the Spirit: love, joy, peace)
+- Daniel 1:7 — narrated in substance (Babylonian names)
+- Colossians 1:27 — quoted in substance (Christ in me, the hope of glory)
+- Matthew 2:14 — narrated in substance (flight into Egypt)
+- Numbers 11:5 — alluded in substance (cucumbers and garlic)
+- Isaiah 43:2 — quoted in substance (through water, then through fire)
+- James 5:16 — alluded in substance (prayer makes tremendous power available)
+- Ephesians 4:20 — quoted in substance (ye have not so learned Christ)
+- Colossians 3:16 — quoted in substance (let the word of Christ dwell in you richly)
+- Jeremiah 29:10 — narrated in substance (seventy years in Babylon)
+- Genesis 15:13 — narrated in substance (four hundred years)
+- Numbers 23:21 — quoted in substance, cited by him as Numbers 24 (shout of a king among you)
+- Matthew 12:48–50 — narrated in substance (mother and brothers)
+- Judges 13:5 — narrated in substance (Samson a Nazarene from the womb)
+- Luke 1:15 — narrated in substance (John the Baptist consecrated)
+- John 3:6 — quoted in substance (born of flesh, born of Spirit)
+- Judges 14:8–9 — narrated in substance (honey from the lion's carcass)
+- Ephesians 2:6 — quoted in substance (seated with Christ in heavenly places)
+- Colossians 1:16–17 — named and quoted (by him were all things created; he is before all things)
+- 1 Corinthians 3:21 — quoted in substance (all things are yours)
+- 1 Corinthians 8:4 — quoted in substance (an idol is nothing in the world)
+- Genesis 2:7 — narrated in substance (the LORD God formed man)
+- Romans 10:9 — quoted in substance (confess with thy mouth the Lord Jesus)
+- Luke 10:19 — quoted in substance (I give unto you power, which is authority)
+- Acts 1:8 — quoted in substance (ye shall receive power)
+- Zechariah 4:6 — quoted in substance (not by power, nor by might)
+- Psalm 107:20 — quoted in substance (he sent his word, and healed them)
+- Mark 9:29 — quoted (this kind can come forth by nothing, but by prayer and fasting)
+- Mark 16:17 — quoted in substance (these signs shall follow them that believe)
+- Isaiah 53:4–5 — quoted in substance (took our infirmities; chastisement of our peace)
+- Exodus 14:21 — narrated in substance (Moses, rod, Red Sea)
+- Joshua 3:17 — narrated in substance (priests at Jordan)
+- Psalm 114:3 — quoted in substance (Jordan was driven back)
+- John 11:43–44 — narrated in substance (Mary, Martha and Lazarus)
+- 2 Corinthians 11:14 — quoted in substance (Satan as an angel of light)
+- Hebrews 13:2 — alluded in substance (entertained angels unawares)
+- Genesis 18:2 — narrated in substance (three visitors to Abraham)
+- Genesis 19:1 — narrated in substance (two angels to Sodom)
+- John 14:1–3 — quoted and explained (many mansions; I go to prepare a place)
+- Psalm 87:2 — named, quoted in substance (Zion)
+- Psalm 50:2 — named, quoted in substance (light out of Zion)
+- Luke 17:21 — quoted in substance (the kingdom of God is within you)
+- Acts 7:55 — narrated in substance (Stephen saw by higher light)
+- Colossians 3:3–4 — quoted in substance (life hid with Christ in God)
+- Exodus 7:10–12 — narrated in substance (rod became a serpent, swallowed theirs)
+- Numbers 21:8–9 — narrated in substance (brazen serpent; look and live)
+- Isaiah 11:1 — quoted in substance (rod out of the stem of Jesse)
+- 2 Corinthians 5:21 — quoted in substance (made sin for us)
+- Genesis 30:37–39 — narrated in substance (Jacob's coloured poles)
+- Genesis 32:28 — narrated in substance (Jacob became Israel)
+
+## Key quotes
+- "Nothing makes the church, the ecclesia, live in victory like knowledge."
+- "Ignorance is no respecter of any man."
+- "Christ is a place. Christ is an atmosphere."
+- "God did not put the believer in Jesus but in Christ."
+- "Joy has already come as a product of salvation; it is not merely coming."
+- "The believer's new name and new location is Christ."
+- "You are passing through, not standing there, so keep moving."
+- "Henceforth know we no man after the flesh."
+- "He is before all things, so the believer in Him is before all things."
+- "Fast to feed more than to fight, because you may fight all your life."
+- "Jesus is the door, and Christ is the place entered."
+- "In every Jacob there is an Israel; in every Peter there is a Simon; in every Saul there is a Paul."

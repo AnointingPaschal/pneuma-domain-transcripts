@@ -1,0 +1,18 @@
+# Corrections / uncertain decodes — Queue 393
+
+Caption quality: poor over the long singing, drama-clip and overlapping ministration stretches (lyrics and names garbled and fragmentary, all skipped) and fair over the preacher's solo teaching in the last fourteen and a half minutes, with Nigerian English and Pidgin misheard throughout. Every kept sentence was decoded by sense and completed; scripture quotations were completed to standard wording. Two [unclear] markers remain in the body; weak decodes are listed below instead of being silently guessed. Nothing below was silently guessed.
+
+## Significant decodes by sense
+- Title and service identity: the title says "1ST SERVICE" but the opening prayer says "this second service" (01:06–01:14) and the preacher refers to what he taught in the first service (01:20:47). Recorded as found; the title is kept verbatim in the entry.
+- 01:48:39–01:48:44 — "I love the home sales our passion for L Soul" decoded "I love the home cells, our passion for lost souls." 01:49:28 "you want mik to be given to you" decoded "mic"; 01:49:39 "little fish porn" decoded "little fish pond."
+- 01:50:00–01:50:12 — Evangelist names: "Bonet/bonr" and "reman" decoded Reinhard Bonnke, confidently; a middle name captioned "U" is unintelligible and left as [unclear] in the body rather than guessed, and the second "Reinhard" may duplicate Bonnke or name another evangelist.
+- 01:51:27 — "they can ofn the control" is unintelligible; the body keeps "[unclear] the control" rather than inventing a verb.
+- 01:52:04 — "God in human domain" decoded "God in Pneuma Domain," supported by the announcer's welcome to Pneuma Domain Ministry International. 01:52:07 "A1 in discrediting" kept as spoken, a Nigerian idiom for being expert at something.
+- 01:54:08 — "you the area you swallow this pill" is garbled; rendered by sense as "Wherever you swallow this pill, I want you to shift." Wording approximate.
+- 01:55:14 — "obadia 1: 121" decoded Obadiah 1:21 from the quoted words "And saviours." 01:55:27 caption "verse 17 is popular" rendered "verse 21 is popular" from the Obadiah context; the caption reads 17 and the change is flagged here.
+- Luke 5 retelling: he says the net broke and some fishes escaped; Luke 5:6 says a great multitude of fishes was inclosed and the net brake. His version is kept in the body, the true reference entered, and the difference flagged rather than harmonised.
+- Figures kept as spoken: ten to fifteen years in church, 12,000 receiving Jesus, a one-million-souls target, less than an hour to preach. In skipped segments: 4.95 CGPA and a nineteen-year record, the eighteen-year-old "youngest professor," and the professor's field (parasitology, mycology and public health) are as captioned and uncertain.
+- Skipped-segment names and places are not guessed: the youth ministry name (captioned "episo"), the April event name (captioned "dogs are overflow 10.0"), several testifier names, the campus fellowship venue, the outreach place, Delta shrine and place names in the ministration anecdotes, and "Bishop BOS" in the Accra anecdote are all unintelligible in captions and are genericised or omitted in notes.md.
+- The drama-clip line "we don't marry for love, we marry for purpose" (39:36–39:49) is comparatively clear in captions but is dialogue inside a media clip, not teaching; it is excluded and must not be quoted as the preacher's.
+- Unnamed scripture identification (1 Corinthians 6:20) is by phrase only; Luke 5:4–6 is from the book named and the wording used. Both are flagged in notes.md and the points list.
+- Praise interjections and congregation responses were omitted throughout as non-teaching; no congregation words remain in the body.
