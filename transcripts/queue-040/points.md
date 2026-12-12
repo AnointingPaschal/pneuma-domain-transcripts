@@ -43,8 +43,6 @@ Speaker: Apostle Borngreat Clement · Uploaded 26 November 2020 · Preaching 00:
 - "That power you have that is already in you can cause a dead body to rise."
 - "He didn't give you dunamis. You received dunamis."
 - "Exousia means delegated authority."
-- "He actually has a power called deception."
 - "You can't fake intimacy. You can't fake miracle, but you can't fake encounters."
 - "Other men laboured, and ye are entered into their labours."
 - "Just agree that there's somebody ahead of you in life."
-- "my exam is your testimony."
