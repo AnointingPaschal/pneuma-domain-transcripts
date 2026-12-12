@@ -14,6 +14,7 @@ Rules this file must keep (see README "Site rules"):
   warm background. No gold.
 """
 import html
+import json
 import re
 from datetime import date
 
@@ -59,6 +60,22 @@ FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox
            "%3Cpath d='M16.5 4c.9 4.6-1.4 7.2-3.6 9.8C10.600 16.300 8.500 18.700 8.500 22.500a7.500 7.500 0 0 0 15 0c0-3.100-1.400-5.500-3.200-7.400-.3 2-1.200 3.300-2.700 4 .8-5.200-.1-10.700-1.600-15.100Z' fill='%23E21D24'/%3E%3C/svg%3E")
 
 
+def _ld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+ORG_LD = {"@type": "Organization", "name": "Pneuma Domain Ministry International",
+          "url": MINISTRY, "logo": SITE_URL + "/assets/pdm-logo.png",
+          "sameAs": [YT_CHANNEL, MINISTRY]}
+PERSON_LD = {"@type": "Person", "name": "Apostle Borngreat Clement",
+             "alternateName": "Apostle Borngreat Boniface Clement",
+             "jobTitle": "Founder and President, Pneuma Domain Ministry International",
+             "image": SITE_URL + "/assets/apostle-borngreat.jpg",
+             "url": SITE_URL + "/preacher.html",
+             "worksFor": {"@type": "Organization", "name": "Pneuma Domain Ministry International"},
+             "sameAs": [YT_CHANNEL]}
+
+
 def ico(name, cls="icon"):
     return f'<svg class="{cls}" aria-hidden="true"><use href="#i-{name}"/></svg>'
 
@@ -84,29 +101,43 @@ def yt_hires(video_id, fallback):
             f'onerror="this.onerror=null;this.src=\'{esc(fallback)}\'"')
 
 
-def shell(title, body, *, assets_v, scripts="", description=None, current="", path="/", og_image=None):
+def shell(title, body, *, assets_v, scripts="", description=None, current="", path="/", og_image=None, json_ld=None, noindex=False):
     desc = description or ("The messages of Apostle Borngreat Clement on Pneuma DomainTV, in full. "
                            "Read, search and watch every message, with notable points.")
     full_title = "Pneuma DomainTV Messages" if not title else f"{title} · Pneuma DomainTV"
     nav = lambda href, label, key: (f'<a class="nv{" on" if current == key else ""}" href="{href}"'
                                     f'{" aria-current=page" if current == key else ""}>{label}</a>')
-    og = f'<meta property="og:image" content="{esc(og_image)}">' if og_image else ""
+    desc = desc.strip()
+    if len(desc) > 160:
+        desc = desc[:157].rsplit(" ", 1)[0] + "…"
+    img = og_image or (SITE_URL + "/assets/apostle-borngreat.jpg")
+    canonical = SITE_URL + path
+    robots = "noindex, follow" if noindex else "index, follow, max-image-preview:large, max-snippet:-1"
+    ld = _ld(json_ld) if json_ld else ""
     return f"""<!DOCTYPE html>
-<html lang="en" data-v="{assets_v}">
+<html lang="en-NG" data-v="{assets_v}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
+<meta name="robots" content="{robots}">
+<meta name="author" content="Apostle Borngreat Clement">
+<link rel="canonical" href="{canonical}">
 <meta name="theme-color" content="#fbf9f5">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pneuma DomainTV Messages">
 <meta property="og:title" content="{esc(full_title)}">
 <meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{SITE_URL}{path}">
-{og}
+<meta property="og:url" content="{canonical}">
+<meta property="og:locale" content="en_NG">
+<meta property="og:image" content="{esc(img)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(full_title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{esc(img)}">
+{ld}
 <link rel="icon" href="{FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -120,13 +151,13 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 {SPRITE}
 <header class="hd" id="top"><div class="hd-bar">
 <a class="brand" href="/" aria-label="Pneuma DomainTV Messages, home"><img class="brand-logo" src="/assets/pdm-logo.png" alt="" width="40" height="40"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Messages</small></span></a>
-<nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/series.html", "Series", "series")}{nav("/scriptures.html", "Scriptures", "scriptures")}{nav("/preacher.html", "The preacher", "preacher")}{nav("/about.html", "How it works", "about")}</nav>
+<nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/series.html", "Series", "series")}{nav("/scriptures.html", "Scriptures", "scriptures")}{nav("/preacher.html", "About Apostle Borngreat Clement", "preacher")}</nav>
 <button class="srch-btn" type="button" data-open-search aria-label="Search all messages">{ico("search")}<span class="lbl">Search</span><kbd>Ctrl K</kbd></button>
 <a class="pill p-ink hd-yt" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">YouTube {ico("arrow-up-right")}</a>
 <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 </div>
 <div class="mnav" id="mnav" hidden>
-<a href="/">Messages</a><a href="/series.html">Teaching series</a><a href="/scriptures.html">Scriptures used</a><a href="/preacher.html">The preacher</a><a href="/about.html">How it works</a><a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a><a href="{MINISTRY}" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a>
+<a href="/">Messages</a><a href="/series.html">Teaching series</a><a href="/scriptures.html">Scriptures used</a><a href="/preacher.html">About Apostle Borngreat Clement</a><a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a>
 </div></header>
 
 <main id="main">
@@ -137,8 +168,8 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <div class="foot">
 <div class="foot-brand"><a class="brand" href="/"><img class="brand-logo" src="/assets/pdm-logo.png" alt="" width="40" height="40" loading="lazy"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Messages</small></span></a>
 <p>The official home of the messages of Apostle Borngreat Clement on Pneuma DomainTV. Every message in full &mdash; newest first.</p></div>
-<div><h5>Read</h5><ul><li><a href="/">All messages</a></li><li><a href="/series.html">Teaching series</a></li><li><a href="/scriptures.html">Scriptures used</a></li><li><a href="/preacher.html">The preacher</a></li><li><a href="/about.html">How it works</a></li></ul></div>
-<div><h5>Ministry</h5><ul><li><a href="/preacher.html">About the preacher</a></li><li><a href="{MINISTRY}" target="_blank" rel="noopener noreferrer">Pneuma Domain Ministry</a></li></ul></div>
+<div><h5>Read</h5><ul><li><a href="/">All messages</a></li><li><a href="/series.html">Teaching series</a></li><li><a href="/scriptures.html">Scriptures used</a></li><li><a href="/preacher.html">About Apostle Borngreat Clement</a></li></ul></div>
+<div><h5>Ministry</h5><ul><li><a href="/preacher.html">About Apostle Borngreat Clement</a></li></ul></div>
 <div><h5>Watch</h5><ul><li><a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a></li></ul></div>
 </div>
 <div class="foot-mark" aria-hidden="true">Pneuma</div>
@@ -255,8 +286,11 @@ def series_page(messages, data_json, assets_v=""):
             '<script>(function(){function o(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var d=document.getElementById(h);'
             'if(d&&d.tagName==="DETAILS"){d.open=true;setTimeout(function(){d.scrollIntoView({block:"center"})},60)}}o();addEventListener("hashchange",o)})();</script>')
     return shell("Teaching series", body, assets_v=assets_v,
-                 description="The preaching of Apostle Borngreat Clement, grouped by teaching series.",
-                 current="series", path="/series.html")
+                 description="The preaching of Apostle Borngreat Clement on Pneuma DomainTV, grouped by teaching series — every multi-part teaching with its messages in order.",
+                 current="series", path="/series.html",
+                 json_ld={"@context": "https://schema.org", "@type": "CollectionPage",
+                          "name": "Teaching series · Pneuma DomainTV",
+                          "url": SITE_URL + "/series.html", "about": PERSON_LD})
 
 
 NT_BOOKS = {"Matthew", "Mark", "Luke", "John", "Acts", "Romans", "1 Corinthians", "2 Corinthians",
@@ -338,6 +372,9 @@ tog.addEventListener('click',function(){{expanded=!expanded;document.querySelect
 var h=location.hash.match(/^#book-(.+)$/);if(h){{var c=chips.filter(function(x){{return x.dataset.book===h[1]}})[0];if(c){{tab=c.dataset.t;book=h[1];tabs.forEach(function(x){{x.setAttribute('aria-selected',x.dataset.tab===tab?'true':'false')}});}}}}
 apply();}})();</script>"""
     return shell("Scriptures used by Apostle Borngreat Clement", body, assets_v=assets_v,
+                 json_ld={"@context": "https://schema.org", "@type": "CollectionPage",
+                          "name": "Scriptures used by Apostle Borngreat Clement",
+                          "url": SITE_URL + "/scriptures.html", "about": PERSON_LD},
                  description="Every scripture used by Apostle Borngreat Clement in his teaching, "
                              "with the complete verse and his own explanation of what it is talking about.",
                  current="scriptures", path="/scriptures.html")
@@ -367,16 +404,17 @@ def preacher_page(messages, data_json, assets_v=""):
         bio_html += (f'<section class="bio-sec reveal"><h2><span class="bio-no tnum">{i:02d}</span>{esc(heading)}</h2>{inner}</section>')
     body = f'''<section class="wrap">{pagehead("About", "Apostle Borngreat <em>Clement</em>", esc(BIO_TITLE))}
 <div class="preacher">
-<div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement" width="480" height="520"><span class="arch-chip">{ico("flame")}Pneuma Domain Ministry International</span></div>
+<div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement" width="480" height="520"><span class="arch-chip">{ico("flame")}Apostle Borngreat Clement</span></div>
 <div class="preacher-txt">{intro}
 <div class="facts">{facts}</div>
 <p class="lead">Watch the full channel on <a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV</a>.</p></div></div>
 <div class="bio">{bio_html}</div>
-<div class="series-list"><section class="series-panel reveal"><div class="series-head"><div><h2>His messages</h2><span class="count-pill">{len(mine)} messages</span></div></div>{rows}</section>
-{guest_note}</div></section>'''
+</section>'''
     return shell("About Apostle Borngreat Clement", body, assets_v=assets_v,
-                 description="Apostle Borngreat Boniface Clement, Founder and President of Pneuma Domain Ministry International — biography, ministerial profile and his messages in full.",
-                 current="preacher", path="/preacher.html")
+                 description="Apostle Borngreat Boniface Clement, Founder and President of Pneuma Domain Ministry International — biography and ministerial profile.",
+                 current="preacher", path="/preacher.html",
+                 json_ld={"@context": "https://schema.org", "@type": "ProfilePage",
+                          "url": SITE_URL + "/preacher.html", "mainEntity": PERSON_LD})
 
 
 def index_page(messages, data_json, quotes, cats):
@@ -525,8 +563,8 @@ def index_page(messages, data_json, quotes, cats):
 
     preacher_html = f"""
 <section class="sec reveal"><div class="wrap"><div class="split2">
-<div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement preaching" width="480" height="520" loading="lazy"><span class="arch-chip">{ico("flame")}Pneuma Domain Ministry International</span></div>
-<div class="txt"><span class="tag">The preacher</span><h2 class="h2">Apostle Borngreat <em>Clement</em></h2>
+<div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement preaching" width="480" height="520" loading="lazy"><span class="arch-chip">{ico("flame")}Apostle Borngreat Clement</span></div>
+<div class="txt"><span class="tag">About Apostle Borngreat Clement</span><h2 class="h2">Apostle Borngreat <em>Clement</em></h2>
 <p>Apostle Borngreat Boniface Clement is the Founder and President of Pneuma Domain Ministry International, headquartered in Enugu State. His messages on Pneuma DomainTV &mdash; Sunday services, Healing &amp; Prophetic meetings, the Higher Realm Apostolic Network and the Gym-Tonguing conferences &mdash; are available here in full, newest first, preaching only.</p>
 <div class="btns"><a class="pill big p-ink" href="/preacher.html">About the preacher {ico("arrow-right")}</a><a class="pill big p-line" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("arrow-up-right")}</a></div></div>
 </div></div></section>"""
