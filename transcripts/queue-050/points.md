@@ -44,18 +44,13 @@ Speaker: Apostle Borngreat Clement · Uploaded 5 January 2022 · Preaching 00:00
 
 ## Key quotes
 
-- "The earth is you."
-- "I am the glory of God entity."
 - "Can glory be bewitched? Can glory be caged?"
 - "Jesus is not a Christian, and He cannot be a Christian."
 - "With love you can host the supernatural and retain it."
-- "Be digging your ditches. It's about to rain."
 - "I'm not killable. It's not possible. I am not available for killing."
 - "There's no healing that is faster than teaching."
-- "That shalach is calling direct entry. He didn't pass through your brain."
 - "The Holy Ghost, the agent of glory, will overshadow you."
 - "Satan and his agenda, they are under your feet."
 - "You are in heaven and heaven is in you, so how will you miss rapture?"
-- "That's palliative Christianity."
 - "You are a yeast in that family, you are a yeast in our organization."
 - "The fire is the place of prayer."
