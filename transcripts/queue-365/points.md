@@ -1,0 +1,92 @@
+# Notable Points — The Soul, Wilful Sin and Dying to Self
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 13 February 2025 · Preaching 00:00 – 01:29:22
+
+## Points
+- **The soul is the operating system** — The recording opens mid-teaching: the soul is more attached to the spirit man than to the body, and our personality is our soul. In the spirit all believers are the same, as He is, so are we in this world; the difference is what has entered the soul.
+- **Maturity is light, not years** — Twins who do not stock up on the same light diverge in achievement and manifestation. The entrance of God's word gives light and understanding to the simple (Psalm 119:130), so a believer one year in the Lord can see results in six months; there are no new-creation babies.
+- **Destination is settled on earth** — No one stumbles into heaven by mistake, for Jesus is the way; a man already belongs to his eternal home here. Hell is a holding place to be cast into the lake of fire, so people can still be pulled out of it by the gospel.
+- **Sin darkens the soul** — Salvation is secure and nothing a man does changes God, who is the same yesterday, today and forever; sin's damage is to the man's own soul. A small foothold is enough for the devil, like tetanus through a needle puncture; give no place to the devil, as no place was found for the dragon in heaven's atmosphere.
+- **A syllabus for consciousness** — Philippians 4:8, whatsoever things are true, honest, just, pure, lovely and of good report, is the believer's syllabus for consciousness. A defiled conscience cannot think on these things or stay conscious of God and the word.
+- **Seducing spirits are deception** — In the latter times some shall depart from the faith, giving heed to seducing spirits and doctrines of devils (1 Timothy 4:1), read also in the Passion rendering as spirits of deception and demon-inspired revelations. It begins small, with reasons and hints, and ends with pastors becoming atheists and herbalists; be interceding for such people, not discouraged.
+- **Stand by continual washing** — Let him that thinks he stands take heed lest he fall; the washing of the water by the word keeps the believer. Anathema rests on adding to or removing from the scripture and on demon-inspired revelations against the Pauline revelation, yet John is no less direct than Paul: he that has the Son has life.
+- **The Spirit's threefold work** — The Holy Spirit convicts the world of sin because they do not believe on Jesus, reminds believers they are righteous because Jesus goes to the Father, and reminds the devil that the prince of this world is already judged (John 16:8-11).
+- **A seared conscience** — Speaking lies in hypocrisy, having the conscience seared with a hot iron (1 Timothy 4:2), is the end of a gradual seduction, not a one-day event; forbidding to marry and commanding to abstain from meats (verse 3) is pointed to in a present-day religion without naming it.
+- **The blood purges the conscience** — How much more shall the blood of Christ purge your conscience from dead works (Hebrews 9:14). At the new birth the blood purged the consciousness of former things; defile it again and God's nudges can no longer be picked up until evil is enjoyed.
+- **Draw near with a true heart** — Hearts sprinkled from an evil conscience and bodies washed with pure water, the word of God (Hebrews 10:22); hold fast the profession without wavering, provoke one another unto love and good works, and do not forsake assembling together, so much the more as the day approaches.
+- **Wilful sin after knowledge** — If we sin wilfully after receiving the knowledge of the truth, there remains no more sacrifice for sins (Hebrews 10:26), addressed to believers who have received knowledge, through a will God will not override. Jesus died once for all and need not save a man twice.
+- **Judgment devours the adversaries** — A certain fearful looking for of judgment and fiery indignation, which shall devour the adversaries (Hebrews 10:27): the wilful sinner makes his bed with the adversaries, like a runaway child flogged with the neighbour's children, and is exposed now to witchcraft attacks a son of God should not be subject to.
+- **Trampling the Son of God** — He that despised Moses' law died without mercy; of how much sorer punishment shall he be thought worthy who has trodden under foot the Son of God, counted the blood of the covenant an unholy thing and done despite unto the Spirit of grace (Hebrews 10:28-29)? It addresses the sanctified, and sins done knowing the Holy Spirit is inside watching mock Him.
+- **No little errands for sin** — Sin is a dethroned monarch; do not give it an opportunity, the time of day, or a vote (Romans 6:12). Do not even run little errands connected with the old way of life (Romans 6:13): the new convert returning to the beer parlour to preach to old friends will be pulled back by that atmosphere, an unguarded desire, a disease of the soul.
+- **A pure conscience after murder** — Paul served God from his forefathers with a pure conscience (2 Timothy 1:3), though he orchestrated murders and held the clothes of Stephen's killers, because the blood purged him. There is therefore now no condemnation; do not go back to those things.
+- **The cure: keep the flesh under** — With the mind I serve the law of God, but with the flesh the law of sin (Romans 7:25). When Adam put on the animal skin the flesh came with its desires; Adam was plan B brought first, the new creation plan A, chosen before the foundation of the world. Cain killing Abel and untaught children lying and stealing show the flesh's own desire, so keep the flesh under and make it obey.
+- **Light over idols: ye are gods** — Money or items sacrificed to idols may be collected and blessed, for we are gods and the sacrifice belongs to God's children; poor idols now receive cheap drinks, and a ram sacrificed to an idol coming to a believer's house need not be feared. Teach your wife, so she has even more revelation and is not a landing point for demons in the home.
+- **Joy decided, not felt** — Smith Wigglesworth did not ask Smith how he was; he told Smith how he was. The believer decides each morning to walk in joy unspeakable and full of glory, against mental-health labels and Western parenting that will not correct a child; temperate in all things means self-control in eating, talking and character, master of oneself.
+- **Dying to self** — Self points the eyes to oneself, where there is no cure; looking unto Jesus, the author and finisher of faith, is how sinful habits die. Paul reckoned himself a dead man who died with Christ; Christ, who did not need to die, died for us, because of us and as us.
+- **Attention on someone else** — Andrew Wommack's definition is quoted: dying to self is putting your attention on someone else, and that someone is Jesus. It shows in overlooking insults as a fool for Jesus, in modesty because your life was bought and is not your own, and in forgiving as Christ forgave, however painful. These things do not take a long time: you can choose to die now.
+
+## Scripture references
+- 1 John 4:17 — as He is, so are we in this world (quoted in substance)
+- Psalm 119:130 — the entrance of Thy word giveth light (quoted)
+- 2 Corinthians 5:17 — if any man be in Christ, a new creation (quoted in substance)
+- John 14:6 — I am the way (quoted in substance)
+- Revelation 20:14 — hell cast into the lake of fire (quoted in substance)
+- Ephesians 4:27 — give no place to the devil (quoted in substance)
+- Revelation 12:8 — no place found for the dragon (quoted)
+- Hebrews 13:8 — the same yesterday, today and forever (quoted in substance)
+- Philippians 4:8 — whatsoever things are true, honest, just, pure, lovely (quoted)
+- 1 Timothy 4:1 — some shall depart from the faith, seducing spirits (quoted, also Passion rendering)
+- 1 Corinthians 10:12 — let him that thinks he stands take heed lest he fall (quoted in substance)
+- Ephesians 5:26 — the washing of the water by the word (quoted in substance)
+- Galatians 1:8-9 — let him be anathema (quoted in substance, phrased as adding/removing)
+- 1 John 5:12 — he that has the Son has life (quoted)
+- John 3:16-17 — named as John's writing (named only)
+- John 1:12 — right to be called the sons of God (quoted in substance)
+- John 16:8-11 — the Spirit convicts of sin, righteousness and judgment (quoted)
+- 1 Timothy 4:2 — conscience seared with a hot iron (quoted, also Passion rendering)
+- 1 Timothy 4:3 — forbidding to marry, abstaining from meats (quoted in part)
+- Hebrews 9:13-14 — the blood of Christ purges the conscience (quoted; verse 13 alluded later)
+- Hebrews 10:22 — draw near with a true heart, evil conscience sprinkled (quoted)
+- Hebrews 10:23 — hold fast the profession of our faith (quoted)
+- Hebrews 10:24 — provoke unto love and to good works (quoted)
+- Hebrews 10:25 — not forsaking the assembling of ourselves together (quoted)
+- Hebrews 10:26 — if we sin wilfully after knowledge of the truth (quoted)
+- Hebrews 10:27 — fiery indignation shall devour the adversaries (quoted)
+- Hebrews 10:28 — despised Moses' law, died without mercy (quoted)
+- Hebrews 10:29 — trodden under foot the Son of God, despite unto the Spirit of grace (quoted)
+- Romans 6:12 — sin a dethroned monarch, give it no vote (quoted in substance, modern renderings)
+- Romans 6:13 — no little errands for the old way of life (quoted in substance, modern renderings)
+- 2 Timothy 1:3 — serve God with pure conscience (quoted)
+- Romans 8:1 — no condemnation (quoted in substance)
+- 2 Timothy 1:13-15 — hold fast sound words; Phygellus and Hermogenes (read, not expounded)
+- Romans 7:25 — mind serves God's law, flesh the law of sin (quoted)
+- Genesis 3:21 — Adam clothed with animal skin (quoted in substance)
+- Genesis 4:1 — Adam knew his wife (quoted in substance)
+- Ephesians 1:4-5 — chosen before the foundation of the world (quoted in substance)
+- Genesis 4:8 — Cain killed Abel (quoted in substance)
+- 1 Corinthians 9:27 — keep the flesh under (quoted in substance)
+- Psalm 82:6 — ye are gods (quoted)
+- 1 Peter 1:8 — joy unspeakable and full of glory (quoted in substance)
+- 1 Corinthians 9:25 — temperate in all things (quoted)
+- Ephesians 2:5 — the spirit man quickened (quoted in substance)
+- Hebrews 12:2 — looking unto Jesus, author and finisher of faith (quoted)
+- Galatians 2:20 — crucified with Christ, died with Christ (quoted in substance)
+- Romans 6:11 — reckon yourselves dead (quoted in substance)
+- 1 Corinthians 4:10 — fools for Christ's sake (quoted in substance)
+- 1 Corinthians 6:19-20 — your life is not your own, bought (quoted in substance)
+- Colossians 3:13 — as Christ forgave you, forgive one another (quoted)
+
+## Key quotes
+- "The soul is the operating system of man, and we must take care of our soul."
+- "Maturity in the realm of the spirit is not in the physical; you manifest as much as you know."
+- "Nothing a man does affects God; sin's damage is to the man's own soul."
+- "A defiled conscience cannot think on these things or stay conscious of God and the word."
+- "Seducing spirits come small, small, giving you reasons why this thing is not as bad as you think."
+- "A conscience seared with a hot iron is the end of a gradual seduction, not a one-day event."
+- "God will not force your heart; the will is yours, and wilful sin is a choice."
+- "The judgment devours the adversaries; the wilful sinner makes his bed with the adversaries."
+- "Do not even run little errands that are connected with that old way of life."
+- "However high a believer rises, giving attention to the dictates of the flesh means serving the law of sin."
+- "I am born of God; ye are gods, and a sacrifice coming to you need not be feared."
+- "Self points the eyes to oneself, where there is no cure; looking unto Jesus is how sinful habits die."
+- "Dying to self is putting your attention on someone else, and that someone is Jesus."
+- "These things do not take a long time; you can choose to die now."

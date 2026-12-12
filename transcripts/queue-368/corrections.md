@@ -1,0 +1,40 @@
+# Corrections / uncertain decodes — Queue 368
+Caption quality: very poor in singing, worship and led prayer, where long stretches are fragmentary; fair to poor in the teaching, with Nigerian English and Pidgin misheard throughout, especially proper names and figures. Every kept sentence was decoded by sense; unrecoverable names are marked [unclear] (2 in total) rather than guessed. Significant decodes are flagged below and never silently guessed.
+
+- 54:12–54:27 — A family surname used as an example of an ordinary family with limitations is unintelligible ("oioo/oo"); rendered "[unclear]" once, then "that family".
+- 55:29–55:32 — Kidnap illustration amounts (500,000 / 200,000 / 10 million / 10,000 / 200 million) kept as heard; currency not stated.
+- 56:36–56:51 — Office anecdote about "all men are the same" partly garbled; decoded to the sense she then applies.
+- 59:17 — "Pastor en say" decoded as "Pastor Enenche said" (millions-for-one-soul saying); surname not fully clear.
+- 52:34 — "Mirror of God's Word" assigned to James 1:23-25; 2 Corinthians 3:18 is also possible.
+- 01:02:36 — "Keep zoning things to God and to the devil" decoded as "keep shifting things…"; exact verb uncertain.
+- 01:03:19 — "Slapped the bik man, you fought in O maret" decoded as "slapped the bike man… fought in the market".
+- 01:04:35 — "Some of us are Hell Bound" decoded as "held bound".
+- 01:12:56 — "Considered as mother" decoded as "considered as murder".
+- 01:14:29 — "They are just my M" decoded as "she is just my mentee".
+- 01:15:20 — Pidgin proverb decoded as a thief knows/catches a fellow thief, applied as "a woman knows a woman"; exact wording uncertain.
+- 01:18:16 — A name in "I was listening to [unclear] and I was crying" is unintelligible; kept as [unclear].
+- 01:18:13–01:18:25 — "Perfet us" decoded as "defeat us" ("pervert us" also possible); "we have become dels" decoded as "we have become dull", uncertain.
+- 01:22:52–01:23:04 — Advice wording garbled; rendered in complete sentences preserving the sense.
+- 01:23:21 — "Started Oka business" decoded as "started an okpa business"; uncertain.
+- 01:27:30 — Whether "thought" names the next disease of the soul is not settled in the span.
+- 01:29:29 — The stone-law/bread-of-life phrasing is compressed; sense preserved.
+- 01:33:29 / 01:37:14 — "Crea/Creer" rendered "krima" (Greek for judgment/condemnation); her gloss kept as given, exact word uncertain.
+- 01:36:24 — "War/warm/woman of the earth" rendered "worm of the earth" throughout.
+- 01:42:42 / 01:54:17 — "Romans 58" and "Romans 55" read as Romans 5:8 and Romans 5:5, confirmed by the quotation.
+- 01:45:08 — "Let me speak like apost…" possibly "like Apostle"; omitted as an aside.
+- 01:46:03 — "Stoken" rendered "tokens" (shirt-tokens); 01:46:17 Pidgin "so people for they die" rendered "so people would just be dying".
+- 01:47:38 — "Quarter of your life is 90 years" rendered "quota of your life".
+- 01:56:46 — "Fighting over OA in a barrial" rendered "fighting over okra at a burial"; the food item is uncertain, "okra" is the best fit.
+- 01:57:42 — "Telling that bik man worker" rendered "telling that bike man to waka" (Pidgin); uncertain.
+- 01:58:51 — "Conscience cannot be preached again" rendered "cannot be pricked again".
+- 01:58:58 — "We are not boasting in that wrongdoing" rendered "we begin boasting in that wrongdoing"; sense uncertain.
+- 01:59:08 — "God no go ver" rendered Pidgin "God no go vex", kept in her voice.
+- 02:01:50 — "The day has gotten into You" decoded as "that thing has gotten into you"; exact word uncertain.
+- 02:02:09 and similar — "Leave prayer" decoded as "lead prayer".
+- 02:04:03 — "MD" kept as spoken (music director), not expanded.
+- 02:06:58 — "Ping/puding" decoded as "purging" throughout.
+- 02:08:06 — "Global flame" kept as "Global Flame"; spelling unverified.
+- 02:08:12 — Pidgin exchange decoded as "You mean you have not passed this level?" / "Nobody passes it."; wording reconstructed.
+- 02:10:44–02:13:35 — Hebrews 12:5-7 Message Bible reading partly garbled; completed to that version's standard wording.
+- 02:10:58 — The "lions and lionesses" tomorrow-night framing is partially reconstructed; exact framing uncertain.
+- 02:17:01 — "Jadiz" decoded as "jeopardise" (confident).

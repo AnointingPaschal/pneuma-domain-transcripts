@@ -1,0 +1,22 @@
+# Notes — The Salvation of the Soul (Queue 363)
+- Video: QIvbsDxNDlY, uploaded 9 February 2025, duration 01:47:24, title "SUNDAY SECOND SERVICE WITH APOSTLE BORNGREAT CLEMENT".
+- Speaker: Pastor Rhema Clement. Evidence: despite the title, the teacher is a woman — the congregation answers "yes ma'am" throughout (14:49, 48:27, 51:33, 01:20:49 and many more); at 48:34 she says of Apostle Borngreat Clement, whom she had just asked the church to celebrate as "our father", "I'm not saying all these things because he's my husband; I honor him more than almost all of you"; she discusses wearing trousers and calls herself a handmaiden (01:25:14, 01:27:16), and distinguishes herself from "the man of God" (01:28:08). Her own name is not spoken in the recording; she is credited as Pastor Rhema Clement, the Apostle's wife, on the husband evidence. The same voice leads the opening prayer for "our father in the Lord / the set man" (00:29-00:45).
+- Teaching start: 51:26, opening "I am begging you people this morning: one thing you will not do is sit on your mouth. Make sure you are responding," with the continuing subject named at 51:45, "we have been on the journey of the soul."
+- Teaching end: 01:44:45, closing "Make up your mind; sit on yourself. The word of God is able to save your soul," after which she moves into led prayer, ministration and singing to the end, with no teaching resuming.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality is very poor and sparse in worship and ministration, fair to poor in the teaching, with Nigerian English and Pidgin frequently misheard; the [unclear] count is 9, mostly in the final span. There is a caption gap with no captions at 01:39:34-01:40:20.
+
+## Skipped segments (not transcribed)
+- 00:00–01:35 — Opening prayer for the set man/father in the Lord, based on Ephesians 6:19 (in prayer, so not listed among the teaching scriptures).
+- 01:35–26:16 — Praise and worship singing, worship exhortation, a brief brokenness/humility exhortation inside worship (14:24–15:00) turning into led thanksgiving, soaking in the glory presence and thanksgiving.
+- 26:16–44:57 — Ministration and prophetic/healing declarations to individuals (woman shaking under power, weeping person called out, sharp back pain removed, fire on persons and feet, young lady given a key, fire on a young man's head), led prayer "help me, Lord", healing/deliverance ministration, led prayer over Apostle Borngreat Clement and for one another, depression declaration, thanksgiving and worship.
+- 44:57–51:25 — Settling the church, honouring Apostle Borngreat Clement, her personal testimony (religion, condemnation, confessing sins every one to two hours, the Luke 11:13 verse in testimony that kept her), an honouring exhortation (47:27–48:27, judged pre-teaching), and singing "Jesus loves me".
+- 01:22:54–01:23:22 — Led prayer and tongues while 1 Peter 1:9 is brought up.
+- 01:37:08–01:37:26 — Led declaration deciding for the word of God.
+- 01:44:46–01:47:24 — Closing led prayer, ministration over deformity, pain, inferiority and betrayal, and singing "there is a balm in Gilead" (Jeremiah 8:22 in song only, not a teaching scripture).
+- Audience interjections, applause, shouts and congregation responses removed throughout. A general encouragement at 01:27:23 is kept as teaching exhortation since it is not directed at an individual.
+
+## Gaps and uncertainties
+- The teaching is continuous from 51:26 to 01:44:45, interleaved only with the skipped segments above; the join at 01:20:00 is continuous in sense (reactions and envy defiling the soul).
+- Speaker name: not spoken in the recording; credited on the "he's my husband" evidence (48:34) as Pastor Rhema Clement.
+- Reference discrepancies kept with the true reference: Hebrews 12:4 attributed to Peter; Psalm 119:130 captioned as "Psalm 19 verse 130", fixed by the quotation. Hebrews 10:2, 1 Samuel 16:7, John 4:24 and 1 Corinthians 6:19 are in-substance allusions, not named by her.
+- Weak passages, rendered by sense and flagged in corrections.md: the heaven/Hollywood illustration (59:38–01:00:09), the malaria/AA-genotype pharmacist anecdote (01:34:07–01:35:44), the kidnapping/read-the-word lines (01:36:29–01:36:54), the two-or-three-people rule (01:38:23–01:39:08), and the empathy/prosperity illustration after the caption gap (01:40:20–01:40:41). Figures and names there are unverified.

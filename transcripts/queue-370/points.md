@@ -1,0 +1,111 @@
+# Notable Points — Equipped with the Knowledge of Righteousness
+Speaker: Apostle Borngreat Clement · Uploaded 23 February 2025 · Preaching 01:45:14 – 03:37:22
+
+## Points
+- **Believing God, not only gift** — A generation operates in gift and anointing yet cannot believe God; the miraculous is not a function of age or of when a person was born again, but of what he can believe.
+- **God does things once and for all** — His blessing and healing add no sorrow, so a cancelled surgery stays cancelled; knowing Daddy's voice among many voices is the difference from religious people.
+- **Miracles are simple** — He lives in the believer and nothing is missing, because believers are complete in Christ; the church must not remain at the level of one man performing while others watch.
+- **The word goes to the target organ** — As an injection in the buttocks travels to the organ it must cure, and as Peter held the lame man's hand while his ankles received strength, the spoken word travels to where the problem is.
+- **Your God is moulded by your belief system** — A man who sees God as needing hammering and seven days of dry fasting will meet that God; counselling therefore needs no long process when God has said it is over.
+- **Jehovah Sharp-Sharp and humility** — From his early days in Kaduna God met needs immediately, without vows first; the hotel room given to an army captain became, through humility and forgiveness, the doorway to a better place, for all things work together.
+- **Equipped with the knowledge of righteousness** — The formal sermon opens on the need to be equipped with this knowledge, because people are leaving the original concept of righteousness God programmed, and the lack of it cheats them of confidence in prayer and standing against the devil.
+- **Old-covenant righteousness** — In the old covenant righteousness meant right living in order to stand in God's presence, requiring one hundred per cent, which Adam's treason and the satanic nature made impossible; iniquity separated man from his Maker.
+- **Practical grace** — The labourers hired at different hours all received one penny because the owner determines who he gives to; a latecomer may receive prophecy while long-serving protesters object.
+- **Christ is our access** — Access was not available under right living, so Jesus became the access; knowledge in this kingdom is gradual, and a little knowledge that blows a man up exposes his ignorance.
+- **Names are personalities** — Onoma means personality: Nabal acted the fool his name meant, and the Apostle acts according to the greatness of his own name; children and believers must be named with this understanding.
+- **No charges, no courtroom** — Who shall lay any charge against God's elect? The old courtroom, Satan's charges and Adam's nature as warrant of arrest are finished, because the blood of Jesus paid the price.
+- **Not Christians by God's naming** — Disciples were called Christians first in Antioch by unbelievers; the believer is not trying to be like Christ, for Christ is his life and he is a life-bearer and partaker of the divine nature, of God and a son of God.
+- **Sonship is fought** — Stones were carried when Jesus called God His Father; Moses realised he had nothing to do with Pharaoh's daughter, and sons likewise realise they are not meant to suffer or to fast for what a father gives.
+- **People of the Way** — Jesus is the way, the truth and the life, yet hearers nicknamed His people instead of digesting the message; tribulation remains in the world, but Christ has overcome it, and Joshua's filthy garment shows the law as Satan's charge removed by God.
+- **Authorised authority** — Nothing separates believers from God's love, while the seven sons of Sceva show unauthorised authority empty inside; the centurion's command, not shouting, is the level of authority that sends sickness away.
+- **Custody of the anointing** — A man grows to a level where he becomes the anointing and what he carries, as Benny Hinn's atmospheric healing differed from Pastor Chris's instant healing of Benny's sister without worship or protocol.
+- **Right standing, not right living first** — In the New Testament righteousness means right standing: charges, warrant, Adam's nature, sin and the judging law are nailed to the cross, and there is no condemnation to those in Christ, who must hear the news of the country where they are.
+- **Bold access once and for all** — The high priest's blood gave temporal standing, but Jesus' blood gave right standing once and for all, so believers come boldly to the throne; Moses' handover note and the Father's voice both point to Jesus only, and only sheep hear the Shepherd.
+- **Made sin, made righteous** — Jesus was made sin though He committed none, and the believer who did no good thing is declared one hundred per cent righteous; joined to the Lord as one spirit, with the mind stayed on Him in perfect peace, looking up to God and not to men.
+- **Believe, do not perform** — The work of God is to believe on Him whom He has sent; grace is a person and a system of kingdom advantage, and nine years of growth is not by might or power but by the Spirit.
+- **Forgiveness before healing** — In Mark 2 Jesus forgave the palsied man's sins before healing him, perceiving the scribes' reasoning in His spirit; the highest revelation of the kingdom is that sins are forgiven, past, present and future, and that is why believers can prophesy, heal and win souls.
+- **Atonement and remission** — Atonement covered sin, with propitiation and expiation, but remission washes in and out; the Lamb of God took away the sin of the world and converted believers to the lion realm, born of the Lion of the tribe of Judah, carrying the life of God in the blood.
+- **Three realms of faith** — The word of faith, for faith comes by hearing; the gift of faith, the measure dealt to every man; and the spirit of faith, believing and therefore speaking, which provides without borrowing and must be channelled away from village-people fears.
+- **Postdated cheques in the old covenant** — Elijah before Ahab, David before Goliath and Solomon with the name of the Lord tapped in advance into the new-creation realm of right standing, commanding rather than requesting prayer.
+- **The law man demanded** — Offending in one point makes a man guilty of all, and the law was nailed to the cross; God did not impose it, man demanded it, and God let it wound men so they would need Christ and be satisfied with Jesus alone.
+- **Holiness is a nature** — I am the righteousness of God in Christ Jesus, righteous and holy, not by doing or dressing; the apostolic calling is to make men see what they already know, even opening John 3:16.
+- **Speak to the problem** — Believers are commissioned to say to the mountain and address the problem directly, not to talk to God about the problem or waste time in counselling over junk dreams.
+- **Honour fathers** — In Ghana he honoured Archbishop Duncan Williams without an appointment, kneeling at his altar; those who talk down fathers and fight pastors online will go nowhere.
+- **Kingdom function, not manipulation** — People lobbying through him for jobs and contracts, as through Mary to Jesus, misunderstand the kingdom; integrity before chairmen and governors, and God packaging a man early, keep him from selling himself.
+- **Give sons the spirit to acquire** — A spiritual father does not dash cars but gives sons the spirit to have things for themselves; discipline children and change mentality early, as the disciplined sons and the Trump illustration show.
+- **The mantle falls to the ground** — The golden chariot in Ghana and the coming Tulsa visit teach that a mantle is never handed over; it falls to the ground and is picked up in humility by those who serve and connect by faith, not by impartation.
+
+## Scripture references
+- Proverbs 10:22 — quoted or retold in substance
+- Colossians 2:10 — quoted or retold in substance
+- Acts 3:2-8 — quoted or retold in substance
+- Romans 8:28 — quoted or retold in substance
+- Isaiah 64:6 — quoted or retold in substance
+- Isaiah 59:2 — quoted or retold in substance
+- Matthew 20:1-16 — quoted or retold in substance
+- Ephesians 2:18 — quoted or retold in substance
+- 1 Samuel 25:25 — quoted or retold in substance
+- Romans 8:33 — quoted or retold in substance
+- Colossians 3:4 — quoted or retold in substance
+- Acts 11:25-26 — quoted or retold in substance
+- 1 Kings 22:14 — quoted or retold in substance
+- Matthew 12:25 — quoted or retold in substance
+- 2 Peter 1:4 — quoted or retold in substance
+- 1 John 4:4 — quoted or retold in substance
+- John 1:12 — quoted or retold in substance
+- John 10:31 — quoted or retold in substance
+- Hebrews 11:24-25 — quoted or retold in substance
+- John 14:6 — quoted or retold in substance
+- Acts 9:2 — quoted or retold in substance
+- John 16:33 — quoted or retold in substance
+- Zechariah 3:1-4 — quoted or retold in substance
+- Romans 8:35-39 — quoted or retold in substance
+- Acts 19:13-16 — quoted or retold in substance
+- 1 Kings 18:36-40 — quoted or retold in substance
+- Matthew 8:8-9 — quoted or retold in substance
+- Colossians 2:13-15 — quoted or retold in substance
+- Romans 8:1 — quoted or retold in substance
+- Hebrews 4:16 — named and quoted
+- Deuteronomy 18:15 — named and quoted
+- Matthew 17:5 — quoted or retold in substance
+- John 10:27 — quoted or retold in substance
+- 2 Corinthians 5:21 — quoted or retold in substance
+- 1 Corinthians 6:17 — named and quoted
+- Isaiah 26:3 — named and quoted
+- Psalm 34:5 — quoted or retold in substance
+- John 6:28-29 — quoted or retold in substance
+- Zechariah 4:6 — quoted or retold in substance
+- Mark 2:5-9 — quoted or retold in substance
+- Hebrews 13:8 — quoted or retold in substance
+- Hebrews 10:4 — quoted or retold in substance
+- John 1:29 — named and quoted
+- Revelation 5:5-6 — quoted or retold in substance
+- 1 Peter 5:8 — quoted or retold in substance
+- Matthew 10:8 — quoted or retold in substance
+- Romans 10:17 — named and quoted
+- Romans 12:3 — quoted or retold in substance
+- 2 Corinthians 4:13 — quoted or retold in substance
+- 1 Kings 17:1 — named and quoted
+- 1 Samuel 17:45 — quoted or retold in substance
+- Proverbs 18:10 — quoted or retold in substance
+- James 2:10 — named and quoted
+- Exodus 19:8 — quoted or retold in substance
+- James 5:16-17 — named and quoted
+- Ephesians 3:9-10 — quoted or retold in substance
+- John 3:16 — named and quoted
+- Mark 11:23 — quoted or retold in substance
+- 2 Kings 2:13-14 — quoted or retold in substance
+
+## Key quotes
+- "We are in a generation where those who think they are standing are only operating in gift and anointing, but they cannot believe God."
+- "Miracles are simple, so simple."
+- "Nothing is missing, because we are complete in Christ."
+- "Every man can mould the shape of his God, because your God is in the atmosphere of a belief system."
+- "In the New Testament, righteousness does not first mean right living; it means right standing."
+- "You are not in your village; you are in Christ."
+- "The highest revelation of the kingdom is that your sins have been forgiven."
+- "Atonement means covering; remission means washing in and out."
+- "Holiness is not a doing; it is not a dressing. Holiness is a nature."
+- "We have been commissioned to speak to the problem, not to God about the problem."
+- "The mantle of every ministry is not in the hand of the man; it is on the ground."
+- "It takes humility to pick what is on the ground."

@@ -1,0 +1,88 @@
+# Notable Points — The Jurisdiction of Authority
+Speaker: Apostle Borngreat Clement · Uploaded 20 February 2025 · Preaching 00:00 – 01:42:05
+
+## Points
+- **Keep your mind busy** — The recording opens mid-teaching: let go of the drunk husband who does not know he has hurt you, rather than booking a talk while he operates in another realm. A sound mind is not enough; there are busy, idle, foolish, empty and educated minds, and an idle mind becomes the devil's workshop, with hammers of unforgiveness and gossip ready to pick up.
+- **Availability is jurisdiction** — Anybody can be used by God or by Satan, but what gives them strength is the availability of that jurisdiction. Authority comes from author: God, Author of the universe, gave us power, which is authority, from Luke 10:19.
+- **Manage the anointing** — He tells of sleeping past the hour, angels disturbing him, and learning influence so the anointing no longer manages you without character. Do not wake deciding whom to greet and whom not to greet; something else must not manage your mind.
+- **Process and honour** — God changes men and things, but it takes process; skipping process makes the fight vain. Honour, airport and shuttle illustrations, and not despising small beginnings all teach staying in the place God is forming you.
+- **Renewing the mind** — Change in Africa will not come by binding Satan alone but by renewing mindsets, from Romans 12:2. Managing things from the realm of faith makes a man bold to act in his jurisdiction.
+- **John's jurisdiction** — John, a trained priest and son of Zacharias, might have sat at Eli's altar like Hophni and Phinehas, but purpose took him to the wilderness. His baptism was for identification and practical witness, not a doctrine or certificate, and his ministry finished when he baptised Jesus.
+- **Dimensions of the prophetic** — Isaiah prophesied by utterance, Immanuel; John was a practical witness. One man teaches healing and another demonstrates it, and no dimension should despise or imitate another outside its boundary.
+- **Use over knowledge** — The use of authority is more important than the knowledge of having it. Eyes must open to the boundary of your operation, and God cannot bring prosperity to a family without a witness.
+- **Father, Son and Holy Ghost together** — John alone watched the Father speak, the Son stand before him and the Holy Ghost descend as a dove, and lived, though Moses was told no man shall see God and live.
+- **Least in the new creation** — From Matthew 11:11, none born of women is greater than John, yet the least in the new creation is greater than John, because the Kingdom realm, Father, Son and Holy Ghost, is now inside the believer. We are not mere men; we are a new creation.
+- **Created and formed** — Adam was created in God's image and formed from dust, Genesis 1 and 2. When formation is challenged, shift to the created realm of the breath; formation cannot dictate for a creation, for he that is born of the Spirit is spirit and there is a spirit in man.
+- **Practical Holy Ghost** — The Holy Ghost is not only for falling under power and remaining broke after encounters, but for practical, systematic results, including in the body, diagnosis and daily work.
+- **Faith sees ahead** — The faith of a set man matters, not only his gift. If he can see a person there, nothing can keep him here; imagination, confession and staying with the word create ahead of time.
+- **Love with boundaries** — Labour on many and some will be foolish and ungrateful, as five of ten virgins were foolish; love them from far and keep your jurisdiction. Forgiveness and relating again are not the same thing, repeated sorry weakens trust, and trust is not repaired easily.
+- **Authorised and unauthorised authority** — Not every authority is authorised; the authority Satan uses to put sickness on a body is an illegal operation. Tell it to leave and watch it go by the eye of faith, allowing gradual healing rather than aborting the process.
+- **Shrine against shrine** — The body is the temple, the shrine, of the Holy Ghost, so a name taken to another shrine cannot prevail. Dagon bowed and broke before the Ark because, by the jurisdiction of creation, the Ark does not bow.
+- **Seated far above** — Believers are seated with Christ in heavenly places, far above principalities and powers, programmed to succeed. You are the light of the world and His word is light; live by revelation, not by news, fear or medical information alone.
+- **Believe Scripture** — Philip disappeared from the Ethiopian and was found at Azotus; Christ who is our life indwells the believer now; Paul shook off the viper in Acts 28 and outlasted the people's limit. Divine health is a jurisdiction, and sickness is another.
+- **Faith by hearing, both ways** — Negative faith also comes by hearing: diabetes lectures and hospital talk built symptoms and fear until the Holy Ghost corrected him. Guard your heart diligently and determine who you listen to.
+- **God consulted Himself** — Creating heaven and earth, God had no man to consult, so He consulted Himself; the church trusts God for provision without launching letters and begging. Befriend the Holy Ghost rather than forcing doors.
+- **Bring something to the table** — A demon asks what you can bring to the table; nurturing, responsibility and manhood as taking responsibility, not anatomy, answer it. His wife Pastor Rhema, a civil servant, is under his vow of care, and leadership in the home is jurisdiction, not noise.
+- **Control your sight** — Opened eyes can be controlled by another: seeing beauty, faults or demons everywhere is a sight problem. Women can pray husbands into authority, and revelation, not compensation and complaint, settles matters.
+- **Prevailing prayer and preservatives** — Prevailing prayer is not the prayer of faith declared once; altar-servicing, men to meet before the next level, and being the preservative rather than only having preservation keep a man in his season. Do not joke with destiny or season.
+- **Know your jurisdiction** — John in Herod's palace lost his head, the seven sons of Sceva were stripped using another's name, Paul was beaten among the Jews but received among Gentiles, Peter was rebuked for withdrawing from Gentiles, and Jonah was swallowed outside Nineveh. Some problems are not demons but leaving the area God opened your eyes to.
+- **Do not compete with your platform** — A singer supported with data loses her colour when she competes with those teaching her; in fatherhood you do not get tired of a father, and offence from nursery school can disgrace a PhD. Respect yourself with age and do not make your life cheap for the devil because of offence.
+- **David's catapult** — Saul's armour was a man-made system David was not used to; he took five smooth stones and his catapult and succeeded. Whatever you are not used to, men should not force on you; stay with what God trained you in.
+- **No man above help** — Courtship and marriage need purpose, not online rubbish; no man is above saying, Lord, help me. Spiritual mothers and parents, Priscilla and Aquila in Scripture, vacancies and mentors keep a man from assuming he knows everything.
+- **Counsel within boundary** — After birthday ministration the teaching resumes: do not destroy relationship, do not cross boundaries, do not talk where you have never experienced, and counsel married people only knowing your jurisdiction. Parents do not discuss school fees beyond their experience; the spirit realm does not forget ordinances, so stay within your boundary.
+
+## Scripture references
+- Luke 10:19 — "I give unto you power and authority" (named, quoted in substance)
+- Romans 12:2 — renewing of your mind (quoted in substance)
+- 1 Samuel 2:12 — Hophni and Phinehas in Eli's house (alluded to in substance)
+- Matthew 3:13-17 — John's baptism, voice from heaven, Holy Ghost as a dove (narrated in substance)
+- Isaiah 7:14 — a child born, Immanuel (quoted in substance)
+- Exodus 33:20 — no man shall see Me and live (quoted in substance)
+- Matthew 11:11 — none born of women greater than John, least in the new creation greater (read and quoted in substance)
+- Genesis 1:26-27 — let Us create man in Our image (quoted in substance)
+- Genesis 2:7 — formed from dust, breath into nostrils (named, quoted in substance)
+- John 3:6 — born of the Spirit is spirit (quoted in substance)
+- Job 32:8 — there is a spirit in man (quoted in substance)
+- Matthew 25:1-2 — five foolish and five wise virgins (alluded to in substance)
+- 1 Corinthians 6:19 — body as temple of the Holy Ghost (quoted in substance)
+- 1 Samuel 5:1-4 — Dagon broken before the Ark (narrated in substance)
+- Ephesians 2:6 — seated together in heavenly places (quoted in substance)
+- Ephesians 1:21 — far above principalities and powers (quoted in substance)
+- Matthew 5:14 — you are the light of the world (quoted)
+- Psalm 119:105 — His word is the light (quoted in substance)
+- Acts 8:39-40 — Philip found at Azotus (narrated in substance)
+- Colossians 3:4 — Christ, who is our life (quoted in substance)
+- Acts 28:3-6 — Paul and the viper on Malta (named as Acts 28, narrated)
+- Romans 10:17 — faith comes by hearing (quoted in substance)
+- Proverbs 4:23 — guard your heart diligently (quoted in substance)
+- Matthew 14:1-12 — John beheaded after the palace (narrated in substance)
+- Acts 19:13-16 — seven sons of Sceva (narrated in substance)
+- Galatians 2:7-8 — Paul to the Gentiles, Peter to the Jews (in substance)
+- Acts 17:22-23 — the unknown God at Athens (narrated in substance)
+- Acts 14:11-18 — Jupiter and Mercury at Lystra (narrated in substance)
+- Galatians 2:11-14 — Paul rebukes Peter (narrated in substance)
+- Jonah 1:17 — swallowed by the fish outside his jurisdiction (narrated in substance, with Nineveh)
+- 1 Samuel 17:38-40 — David refuses Saul's armour, five smooth stones (narrated in substance, reference not named)
+- Priscilla and Aquila — named as biblical reference for spiritual parents, no verse quoted
+- "An idle mind is the devil's workshop" and the forgiveness saying — attributed to the Bible by the preacher, no identifiable verse; kept as spoken, no reference assigned
+
+## Key quotes
+- "Anybody can be used either by God or by Satan, but what gives them strength is the availability of that jurisdiction."
+- "God changes men, but it takes process. God changes things, but it takes process."
+- "The use of authority is more important than the knowledge of having it."
+- "Formation cannot dictate for a creation."
+- "I walk in love, but love has boundaries too."
+- "Relating with you and forgiveness are not the same thing."
+- "Not every authority is authorized."
+- "The authority Satan is using to put sickness on your body is an illegal operation."
+- "A shrine does not attack a shrine."
+- "Faith comes by hearing, both negative and positive."
+- "Manhood is not in the body part; manhood is in taking responsibility."
+- "Your eyes have been opened, but somebody is controlling your sight."
+- "Prevailing prayer is not the prayer of faith, where you declare once and keep quiet."
+- "Some of your problems are not demons; you have left the area God is opening your eyes to."
+- "In fatherhood, you do not get tired of a father."
+- "Whatever you are not used to, men will not force it on you."
+- "No man is above saying, 'Lord, help me.'"
+- "Do not go and be talking where you have never experienced."
+- "Counsel them, but know your jurisdiction."
