@@ -46,3 +46,7 @@ faster-whisper 1.2.1, tiny model, English, beam 1, int8, VAD filter, run 2026-12
 
 ## Recovery note (2026-12-10 ~14:33–14:34 WAT)
 - The /tmp/caps2 working directory was wiped by a VM/tmpfs reset at ~14:33–14:34 WAT, destroying the first-downloaded SRTs, the raw-body extracts and the in-progress Q003 Whisper run. The Q011/Q012 caption files were re-downloaded the same afternoon into ~/workspace/pneuma-transcripts/work-b2/caps2/ (persistent) and verified byte-identical to the wiped copies. The Q003 audio was re-downloaded (same 62,486,445 bytes) and the Whisper run restarted from scratch. Also discovered: system yt-dlp at /usr/local/bin/yt-dlp is GONE (global installs do not survive VM replacement — see AGENTS.md lesson). Use ~/workspace/pneuma-transcripts/whisper-venv/bin/yt-dlp instead.
+
+## Cleanup 2026-12-12
+- Retroactive cleanup to the 2026-12-12 rules: removed pre-teaching greeting/series/download announcement talk, congregation chant and tongues/singing interludes, standalone praise interjections (hallelujah/amen/thank-you exclamations), response-eliciting prompts, media-direction talk, repeated closing prayer chant, and meaningless fragments. No prophecy-to-individual segment was present. Teaching wording otherwise unchanged.
+- Word count (whole file, wc -w): 6638 before → 6083 after.

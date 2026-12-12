@@ -32,3 +32,7 @@ YouTube auto-captions (en-orig). No punctuation; frequent mishearings. Teaching 
 ## Gaps / uncertainties
 
 A few phrases are garbled as captioned (e.g. around 07:00-09:00 on tongues, 26:00-27:00 illustration, 44:00-45:00). The 'language of angels' point is tied by the preacher to 1 Corinthians 13:1 as captioned.
+
+## Cleanup 2026-12-12 (retroactive, user rules)
+- Removed: pre-teaching/response prompts (seat/celebrate, shout-hallelujah, worship and enjoyment checks), audience/worship interjections (hallelujah, amen, thank-You exclamations, oh-Jesus exclamations), prophecy/personal declarations (houses prophecy segment, sister/Oklahoma-Lagos call-out, intercessor/home/strategy/battle declarations, husbands-wives-contracts seeing segment, baptism altar call), and meaningless fragments. Teaching wording otherwise unchanged; [unclear] kept.
+- Words (wc -w, whole file): 9465 before → 8581 after.

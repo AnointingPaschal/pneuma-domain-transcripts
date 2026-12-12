@@ -33,3 +33,8 @@ The opening 0:00-2:43 cannot be reliably transcribed from captions. A few illust
 - Remaining [unclear] spots: 5 tokens — the "59 20 21" number string in the giants opening; one word in the list of great people seated ("bolognas"); a short aside about the congregation's reaction ("i don't swallow and i'm not fallible"); the jeep/trailer clause in the monkey illustration; the lead-in naming who said the 40-day-fast remark.
 - Still unverified (as before): the monkey/giant illustration ~36:00 wording and the '2021' prophetic remarks ~76:00–77:00 including the Donald Trump remark — reproduced close to the captions, not verified against audio.
 - points.md: checked against the corrected transcript; no garbled wording quoted, no changes needed.
+
+## Cleanup 2026-12-12 (retroactive, queues 1-50 rules)
+- Words (whole transcript.txt, wc -w): 7,395 before → 6,921 after (474 removed).
+- Removed: pre-teaching talk at the start (topic/time remarks, including the standalone "Hallelujah"); a personal declaration over people present (ministries going international) and a stand-to-your-feet personal declaration; audience/reading/technical asides (time check, version request, thanks to helpers); meaningless fragment lines and trailing incomplete clauses throughout. Teaching wording otherwise unchanged; [unclear] markers kept except where inside a removed fragment/aside.
+- Remaining interjections: none ("yes sir"/"amen"/"hallelujah"/applause/laughter: 0). One ellipsis remains inside a quoted illustration of how people wait to hear God ("My son, my son..."), which is the preacher teaching, not an audience response.
