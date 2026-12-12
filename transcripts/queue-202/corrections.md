@@ -1,0 +1,33 @@
+# Corrections / uncertain decodes — Queue 202
+Caption quality moderate: Nigerian English and Pidgin frequently misheard, names and figures garbled, but the teaching thread is clear throughout. One [unclear] marker. Significant decodes below; flag, never silently guess.
+
+- ~03:36 Philippians 2 named as verses 6 to 8 but read through verse 9; quotation given as 2:6-9, later extended to 2:10-11.
+- ~06:11 "Ste worship" decoded "stewardship" by sense; could be another topic word.
+- ~07:38 reference said as "Isaiah 8 or 9:8 or thereabout"; content is Isaiah 9:6 with Isaiah 7:14, true references kept.
+- ~12:29 Greek word for name garbled; only his gloss "personality" kept there. Later, about 41:18, onoma is clear and rendered.
+- ~12:43 "Apostle Dan" name uncertain, kept as heard.
+- ~17:22 "no mandate… outside the simplicity" rendered by sense.
+- ~19:41 captions have Jesus telling Paul; context is Jesus telling Ananias about Paul, rendered Ananias.
+- ~25:14 "Christian D" decoded Christendom; ~27:38 "keep your mind buy" decoded keep your mind busy.
+- ~30:40 "you are God / a god" kept as spoken.
+- ~34:01 "damin" decoded dunamis; ~34:52 "19th step to the miraculous" kept as spoken, likely rhetorical.
+- ~35:00 "the s s of they" decoded sons of Sceva by sense (Acts 19).
+- 36:42–39:58 verbatim repeat of 33:27–36:42 in the recording/captions; transcribed once.
+- ~42:54 "Pastor Z" later clearly Pastor Ezekiel; rendered Ezekiel throughout. Volunteer John clear.
+- ~44:27 "one Mighty Angel… TOS" rendered one of such tools in that realm; sense uncertain.
+- ~48:51–52:18 currency portraits garbled: Murtala Mohammed and possibly Ahmadu Bello flagged; Nnamdi Azikiwe on the five hundred naira note clear by sense; exact Pidgin wording of the village illustration uncertain, and the audience's dollar figure garbled and not rendered as fact.
+- ~52:49 "weakness dimension" rendered witnessing dimension by sense; uncertain.
+- ~54:51 "Custodians of the Onoma" wording uncertain.
+- ~56:34 cassava-flour term unintelligible, kept with [unclear].
+- ~58:47 village king's name and threat phrase unintelligible; rendered generically, name omitted, possibly Nsukka area.
+- ~01:05:02 A. A. Allen decoded by sense; ~01:06:32 Naaman clear by context.
+- ~01:10:41 Romans named verse 8 but verse 9 quoted; true reference kept and discrepancy noted.
+- ~01:16:55 caption "chapter 4:2" uncertain; narrative matches Acts 4:17-18, flagged.
+- ~01:18:54 "study 4" rendered Ephesians 4; "sent" rendered saints, and "I am a saint in ministry" could be "sent one".
+- ~01:19:35 "thirteen men… in the East" kept as spoken.
+- ~01:20:38 Pastor Ezekiel name uncertain; ~01:21:26 town-planning body exact name unclear.
+- ~01:25:00 "through Beth" rendered through birth, possibly Bethlehem; three sources are birth, inheritance and achievement by context.
+- ~01:25:58 Isaiah 7:7 stray fragment, no content taught; excluded from scriptures used.
+- ~01:26:28 "Callista" name and spelling uncertain.
+- ~01:27:45 word before "naked" unintelligible; sentence rendered "come out naked" without it.
+- ~01:31:58 "the 17 return" rendered the seventy returned (Luke 10).

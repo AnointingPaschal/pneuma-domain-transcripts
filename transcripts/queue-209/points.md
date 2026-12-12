@@ -1,0 +1,131 @@
+# Notable Points — Boosting Spiritual Sensitivity
+
+Speaker: Apostle Borngreat Clement · Uploaded 21 August 2024 · Preaching 00:47 – 03:27:33
+
+## Points
+
+- **Sensitivity can be boosted** — Like boosting a weak network signal, spiritual sensitivity can be serviced and strengthened; the believer is already spirit by birth, so the work is boosting, not becoming spiritual.
+- **Born spirit, living in the spirit** — That which is born of the Spirit is spirit; birds do not pray to be in the air and fish do not hold vigils to be in water, and redemption is free while effort keeps a believer in that realm.
+- **Debtors not to the flesh** — Sons of God owe the flesh and the devil nothing; sonship is received at the new birth and brings believers into spiritual activity.
+- **Witchcraft is a work of the flesh** — Witchcraft originates in the flesh while the believer originates in the Spirit, so fearing it is an identity crisis; stepping from Spirit into flesh puts a believer on the witches' level, where provocation to anger lets their arrow land.
+- **Fruit of the recreated spirit** — The fruit is singular and grows over time like fruit on a tree of righteousness watered with the word; love is first and gives birth to joy, peace and the rest, and no law stands against it.
+- **Not inheriting the kingdom** — Practising the works of the flesh blocks participation in the realities of the Spirit, such as joy, happiness and peace, rather than being a statement about heaven.
+- **The flesh profits nothing** — The flesh is a businessman with no profit, while God's words are spirit and life; bodily exercise profits little beside spiritual exercise.
+- **Spiritual death and mortifying the flesh** — Adam died spiritually yet lived for centuries; many are spiritually dead while physically alive, and the deeds of the body are mortified through the Spirit.
+- **The blood of Christ and the eternal Spirit** — Even Jesus offered Himself through the eternal Spirit, purging conscience from dead works; the Lamb was slain from the foundation of the world, and names of God describe His assignments and encounters.
+- **View from above** — He that comes from above is above all; look not at things seen but at things not seen, and call things that be not as though they were, talking the future until manifestation.
+- **Led by the Spirit** — Leading confirms sonship rather than creating it; boosting the antenna sharpens leading for study, career and marriage by purpose, where knowing who you are brings you close to knowing who to marry.
+- **Fasting boosts capacity** — Fasting does not make God do what redemption has done; it strengthens sensitivity for the assignment, as a greater assignment needs greater capacity, and consecration must not be discarded in the name of modernisation.
+- **Simeon and birthing reality** — Simeon fasted and prayed for years to welcome the Messiah, came by the Spirit into the temple, and saw salvation rather than death; prophecy must be prayed out and not relaxed over, and fulfilment must come early because delay affects a generation.
+- **A good heart** — A good heart brings trouble yet God always causes triumph; wishing others down is witchcraft, and believers are one body who must walk in love.
+- **Attention and tuning** — In the later service he taught attention to the manifest presence, tuning frequency to the realm of the Spirit, and that every believer is born prophetic, applicable in travel and daily life, not only in preaching.
+- **Never ask, switch to faith** — He resolved never to ask anybody for money or write to organisations for support, but never to lack; believers must switch to faith and leave the flesh.
+- **Soul as battleground** — Flesh lusts against Spirit with the soul and mind in the middle; renewing the mind with revelational knowledge arrests the flesh permanently, beyond prayer and fasting alone.
+- **Purging by the word** — Purging is a word process: clean through the word spoken, washed gradually as clean water poured into coloured drink makes it uniform.
+- **Grace, not performance** — The law of performance boosts flesh and ego; referencing your own effort talks you out of grace, so garnish effort with grace, and do not abandon the realm you began with.
+- **Number one: constant fellowship** — Maintaining constant fellowship, koinonia, with the Holy Spirit who indwells the believer as His temple and never leaves; David communed with his heart and his spirit made diligent search, and the three realms are grace, love and communion.
+- **Number two: reverence and honour** — Attitude, reverence, honour and regard to God above every person, desiring and enquiring as David did, with one father among ten thousand instructors, and thanking God in all things even in loss.
+- **Number three: attitude of faith** — Faith boosts sensitivity and pushes out what is received in the Spirit; the devil attacks faith first, as faith brought the ministry into a forest with no signboard.
+- **Number four: listening and expectancy** — Samuel was coached by Eli to listen; some answer God but never listen for the next instruction, while listening boosts sensitivity.
+- **Number five: peaceful, loving atmosphere** — Live peaceably with all men, because the enemy attacks peace to puncture the atmosphere so arrows can land; do not fight over property or people.
+- **Finally: clear conscience** — Maintain a conscience void of offence toward God and men; when the brook dries God changes direction, so be sensitive rather than bitter.
+- **Reconciliation and remembrance** — Malachi's heart is reconciliation, fathers' hearts turned to children and Jesus reconnecting us to the Father, not only tithes; those who fear the Lord and speak often one to another have a book of remembrance written before Him.
+
+## Scripture references
+
+- John 3:6 — the Apostle taught that being born of the Spirit automatically makes a believer spirit, with a new identity and status in the spirit realm
+- Romans 8:12 — he used this as a foundation that believers are debtors not to the flesh and owe the flesh and the devil nothing
+- John 1:11-12 — quoted in substance
+- Numbers 23:23 — quoted in substance, with wording blended with the no-weapon-formed promise
+- Galatians 5:22-23 — he taught that no law stands against the fruit of the spirit, and stepping into the law of Moses to sustain things leaves that realm
+- Galatians 5:24 — he cited this as verse 23, but the words quoted are verse 24
+- Galatians 5:19-21 — he worked through the works of the flesh, including witchcraft, to show they originate in the flesh while the believer originates in the Spirit
+- Romans 8:19 — quoted in substance for a Greek word study on manifestation
+- Isaiah 61:3 — quoted in substance
+- John 3:16 — named only
+- John 6:63 — he taught both halves: the flesh profits nothing, and the words Jesus speaks are spirit and life
+- 1 Timothy 4:8 — quoted in substance
+- Romans 8:13 — he explained that the death spoken of is spiritual, not merely physical, since Adam died spiritually yet lived for centuries
+- Genesis 5:5 — quoted in substance
+- Hebrews 9:14 — he taught that even Jesus, through the eternal Spirit, offered Himself without spot to God, so death is a choice and not a dominating entity
+- Hebrews 2:14 — quoted in substance
+- Revelation 13:8 — quoted in substance
+- John 1:14 — quoted in substance
+- Revelation 19:12 — quoted in substance
+- Genesis 22:14 — quoted in substance
+- Exodus 15:26 — quoted in substance
+- Philippians 2:8-9 — quoted in substance
+- Isaiah 7:14 — quoted in substance, conflated in his speaking with Isaiah 9:6
+- Isaiah 9:6 — quoted in substance, conflated in his speaking with Isaiah 7:14
+- Romans 1:3-4 — quoted in substance
+- 1 Corinthians 2:8 — he taught that if the princes of this world had known, they would not have crucified the Lord of glory
+- John 3:31 — he urged believers to view things from above, from the spirit, rather than from the earth, because He that comes from above is above all
+- 2 Corinthians 4:18 — he cited chapter 3, but the quoted words are chapter 4, verse 18
+- Romans 4:17 — quoted in substance
+- Hebrews 6:1 — quoted in substance
+- Romans 8:14 — he taught that being led by the Spirit is the sign and confirmation of sonship, not something prayed for to become a son
+- Zechariah 4:6 — quoted in substance
+- Hebrews 12:15 — quoted in substance
+- Luke 2:25-30 — he taught that Simeon fasted and prayed for years to welcome the Messiah, and God revealed to him that he would not see death before seeing the Lord's Christ
+- 2 Corinthians 2:14 — quoted in substance
+- Philippians 4:13 — quoted in substance
+- Psalm 90:14 — quoted in substance, and attributed by him to David, though the psalm is Moses' prayer
+- Ephesians 6:16 — quoted in substance
+- 1 Kings 17:1 — quoted in substance
+- John 4:24 — god is a Spirit, and those who worship Him must worship in spirit and in truth
+- Galatians 5:16 — walking in the Spirit means staying within the boundary of the Spirit by consciousness, so the lust of the flesh is not fulfilled
+- Galatians 5:17 — the flesh lusts against the Spirit and the Spirit against the flesh, with the soul and mind as the battleground
+- Romans 12:2 — quoted in substance
+- John 15:1-3 — he taught that purging is a word process, not Jesus cutting people off: believers are clean through the word spoken to them
+- 1 Samuel 1:6 — quoted in substance in the Hannah and Peninnah account
+- Genesis 49:10 — quoted in substance, with his spoken phrase about the tenth generation kept in the message; the verse itself says until Shiloh come
+- Psalm 30:5 — quoted in substance
+- John 10:10 — quoted in substance
+- Genesis 1:2-3 — quoted in substance
+- Galatians 5:18 — being led of the Spirit means not being under the law, because the law of performance boosts the flesh and ego
+- 1 Samuel 17:38-40 — quoted in substance
+- Romans 8:26 — quoted in substance
+- Romans 8:28 — quoted in substance
+- Ephesians 2:6 — quoted in substance
+- Ephesians 5:26 — quoted in substance
+- 2 Timothy 2:15 — quoted in substance
+- Luke 18:1 — men ought always to pray and not to faint
+- Matthew 22:37-40 — quoted in substance
+- Esther 2:17 — quoted in substance
+- 1 Corinthians 6:19 — quoted in substance
+- Hebrews 13:5 — quoted in substance
+- Acts 2:1-4 — quoted in substance concerning the upper room
+- Psalm 77:6 — david called to remembrance his song in the night, communed with his own heart, and his spirit made diligent search
+- 2 Corinthians 13:14 — he taught three realms: the grace of the Lord Jesus Christ, the love of God which runs the other two, and the communion of the Holy Ghost
+- 2 Chronicles 18:23-24 — named only in his list of references for constant fellowship and not read or explained in the teaching
+- Exodus 3:13 — quoted in substance
+- Psalm 27:4 — david desired and sought after dwelling in God's house, beholding His beauty and enquiring in His temple
+- Psalm 73:25 — named only alongside Psalm 27:4 and not read or separately explained
+- 1 Corinthians 4:15 — quoted in substance
+- 1 Thessalonians 5:18 — quoted in substance
+- Hebrews 11:35 — quoted in substance
+- Proverbs 3:5 — named only, attached to maintaining an attitude of faith, and not opened
+- 1 Samuel 3:10 — eli coached Samuel into listening: speak, for thy servant heareth
+- Romans 12:18 — if it be possible, as much as lies in you, live peaceably with all men
+- Hebrews 12:14 — named only as an additional reference for peace and not opened
+- 2 Kings 3:13-15 — named only, with no time to open it, and not explained
+- Acts 24:16 — the final point is to maintain a clear conscience, void of offence toward God and toward men
+- 1 Kings 17:7-9 — quoted in substance
+- John 10:34 — quoted in substance
+- Matthew 5:21-22 — quoted in substance in his Moses-said-but-I-say contrast
+- Malachi 4:6 — he quoted the turning of the hearts of fathers to children, calling it the spirit of reconciliation
+- Malachi 3:10 — named and quoted in substance critically
+- Malachi 3:16 — they that feared the Lord spoke often one to another, and a book of remembrance was written before Him
+## Key quotes
+
+- "Spiritual sensitivity can be boosted. You can boost it."
+- "Your spiritual life cannot be down. You are born a spirit into an atmosphere called the spiritual."
+- "Birds do not pray to be in the air. Fish do not do vigils to be in water."
+- "Redemption is free, but your effort keeps you there."
+- "I can only boost it; I cannot make you spiritual, because you already are."
+- "Fasting is to boost your network, to strengthen your sensitivity."
+- "You are not fasting to make God do what he has already done in redemption, but you are fasting to boost your sensitivity."
+- "Every believer is born prophetic."
+- "I will never ask anybody for money. I will never write to any organisation to support this ministry."
+- "Faith boosts spiritual sensitivity."
+- "But if you hold on to the bitterness, you will be bitter."

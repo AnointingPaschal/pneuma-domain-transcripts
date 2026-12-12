@@ -1,0 +1,86 @@
+# Notable Points — Custodians of the Name
+Speaker: Pastor Borngreat Clement · Uploaded 14 August 2024 · Preaching 03:30 – 01:33:47
+
+## Points
+- **Custodians of His name** — God gave us His name, so we are the custodians of His name; authority has been conferred on it and He gave it to us to profit with it, doing things in His name rather than in our own strength.
+- **Three sources of the name** — Jesus obtained the name by birth, programmed before the foundation of the world; by inheritance, obtaining a more excellent name than the angels; and by achievement, through humility and obedience unto death in the clothing of humanity.
+- **Light determines pushing** — the amount of light in you determines how far you push in the kingdom; you cannot push beyond the light, and rejecting light is rejecting growth.
+- **Simplicity, not complexity** — Satan lives in complex things and the glory of God thrives on simplicity; we do not assume things in the kingdom but do them by faith, by what is written.
+- **Bearing the name** — Paul was a chosen vessel to bear the name before the Gentiles; if Paul appears, Jesus has appeared, like a flag-bearer carrying a nation's honour, and no level of holiness must be reached before using it.
+- **The king's signet** — Esther's decree written in the king's name and sealed with his ring carried the king's presence and could not be reversed; likewise demons respect the name-bearer as Jesus appearing.
+- **At the name, not mention** — Scripture says at the name of Jesus every knee should bow, speaking of location and placement; the name of the Lord is a strong tower and where the name is is where you are now in Christ.
+- **While I sleep, God works** — God neither sleeps nor slumbers, and the name works for the sleeping believer who has programmed it by meditation; the real you, made in God's image, does not sleep.
+- **Power and authority differ** — you may have power but not authority; it takes a man under authority to use authority, as the seventy under authority saw the name work while the sons of Sceva were questioned.
+- **Having is not using** — you can have the name and not use it, like dropping an AK-47 to fight with a stick; God's people perish for lack of knowledge of what they already have.
+- **Name equals capacity and presence** — a person's name is a summary of his capacity and can equal his presence; in Greek, onoma means personality, so saying in Jesus' name invokes all that Jesus has on that situation.
+- **Illustrations of the name** — another person's ATM card works for the authorised user, and currency carries portraits such as Azikiwe on the five hundred naira note, so a name invokes a presence wherever it is presented.
+- **Grace, not mechanical effort** — it is not by power nor by might; gentle ministers can carry power without shaking, and only the light you have functions for you.
+- **Trust and access** — knowing a man's PIN is a matter of trust and relationship; spiritual fatherhood and repeated teaching are a system of adoption that makes things work for attached sons and daughters.
+- **A. A. Allen and faith** — demons respond not because of you but because of His name, so give Him back His glory; the same name works for cancer and headache without growing or shrinking.
+- **Channel one: salvation** — Jesus saves His people from their sins, confession of Him as Lord brings salvation, whosoever calls on the name shall be saved, and remission comes through His name, not prayer, fasting, shouting, title or encounters.
+- **Daily activity in the name** — whatever you do in word or deed is to be done in the name of Jesus, a consciousness for driving, cooking, preaching and the whole week, month and year.
+- **Equipping the saints** — apostles, prophets, evangelists, pastors and teachers equip the saints to do the work of ministry, so the supernatural is not one-man champion and millions will do it.
+- **Think generations** — before you do anything, do not think of today or yourself; think of generations and of what you build that will affect the next generation.
+- **The Word is a person** — the Word of God is Jesus, not merely a book read for record; meeting that personality in reading, even once, is an encounter that can change a life forever.
+- **Seven women, one man** — Isaiah's seven women picture the church wanting only to be called by His name to take away reproach while doing things their own way; wanting the canopy of the name without obedience is the error Isaiah saw ahead.
+- **Works does not mean intimacy** — anybody has access to the name and it may work for a person, but that does not mean the person has intimacy with Jesus; rejoice rather that your names are written in heaven.
+- **The name is for every believer** — believers should use it themselves, even on their car; the mention of the name of Jesus is the button of the supernatural.
+
+## Scripture references
+- Philippians 2:6-11 — name above every name; at the name every knee should bow (named, quoted)
+- Isaiah 9:6 — child born, government upon His shoulder (quoted in substance; reference mis-stated)
+- Isaiah 7:14 — Emmanuel (quoted in substance)
+- Hebrews 1:1-6 — inherited a more excellent name than the angels (named, quoted)
+- Luke 10:17-20 — seventy returned; names written in heaven (named, quoted in substance)
+- Matthew 5:14 — you are the light of the world (quoted in substance)
+- Acts 9:15 — chosen vessel to bear my name (named, quoted)
+- Acts 3:16 — faith in the use of the name (quoted in substance)
+- Esther 8:1-8 — writing in the king's name sealed with his ring (named, quoted)
+- Proverbs 18:10 — name of the Lord a strong tower (quoted)
+- 1 John 4:17 — as He is, so are we (quoted in substance)
+- Psalm 121:3-4 — He neither sleeps nor slumbers (quoted in substance)
+- Genesis 1:26-27 — image and likeness of God (quoted in substance)
+- Luke 10:19 — power and authority given (quoted in substance)
+- Acts 19:13-16 — sons of Sceva questioned (quoted in substance)
+- Hosea 4:6 — my people perish for lack of knowledge (quoted in substance)
+- Ephesians 3:9 — to make men see (named, quoted in substance)
+- Zechariah 4:6-7 — not by power nor might; grace, grace (named, quoted in substance)
+- Acts 16:25 — Paul and Silas prayed at midnight (quoted in substance)
+- John 3:16 — named only as an example of repeated teaching (named)
+- Acts 4:12 — no salvation in any other name (quoted in substance)
+- 2 Kings 5:14 — Naaman's healing (alluded to in substance)
+- Matthew 1:21 — He shall save His people from their sins (named, quoted)
+- Romans 10:9 — confess with thy mouth the Lord Jesus (named as verse 8, quoted verse 9)
+- Acts 2:21 — whosoever shall call on the name shall be saved (named, quoted)
+- 2 Corinthians 5:17 — if any man be in Christ (quoted in substance)
+- Acts 2:2 — rushing mighty wind at Pentecost (quoted in substance)
+- Acts 10:43 — through His name remission of sins (named, quoted)
+- Acts 4:17-18 — disciples forbidden to use the name (quoted in substance)
+- Colossians 3:17 — do all in the name of Jesus (named, quoted in substance)
+- Ephesians 4:11-12 — equipping of the saints (quoted in substance)
+- John 1:1 — in the beginning was the Word (quoted in substance)
+- John 1:14 — the Word became flesh (quoted in substance)
+- Ephesians 2:6 — seated with Christ (quoted in substance)
+- Isaiah 4:1 — seven women take hold of one man (named, quoted)
+- Revelation 1:4 — seven churches in Asia (quoted in substance)
+- Revelation 1:11 — write to the seven churches (quoted in substance)
+- Matthew 7:22-23 — many will call me Lord (quoted in substance)
+- Revelation 12:7-9 — Michael fought the dragon; Satan fell (named, quoted in substance)
+
+## Key quotes
+- "The name of Jesus is not just a name that is there as a name; it was given to us officially for use."
+- "The amount of light in you is what determines how you push in this kingdom; you cannot push beyond the light."
+- "When you reject the light, you have rejected growth."
+- "Satan lives in complex things; the devil lives in difficulties, and the glory of God thrives on simplicity."
+- "Where the name is, is where you are now, in Christ."
+- "While I am sleeping, God is working."
+- "It takes a man under authority to use authority."
+- "You can have the name and not be using it."
+- "The name of a person is a summary of the capacity of a person, and the name of a person can equal the presence of a person."
+- "Demons will not respond to you because of you; they will respond to you because of His name, so give Him back His glory."
+- "The name is not going to get bigger because it is used against cancer, and it will not shrink to fit into headache; it is the same name, the same use, the same faith attached."
+- "Through His name — not their prayer, not their fasting, not their shouting, not their title, not their encounters — whosoever believeth in Him shall receive remission of sins."
+- "Before you do anything, do not think of today and do not think of yourself; think of generations."
+- "If you really meet Jesus there, even if it is once you read it, that encounter can change your life forever."
+- "That the name works for you does not mean you have intimacy with Him."
+- "The name is for every believer."

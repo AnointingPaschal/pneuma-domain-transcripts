@@ -1,0 +1,121 @@
+# Notable Points — Custodians of the Name (Part 2)
+
+Speaker: Apostle Borngreat Clement · Uploaded 16 August 2024 · Preaching 02:09 – 01:44:27
+
+## Points
+
+- **Continuing the first service** — The Apostle recaps the first service on the custodians of the name and begins with excellence: inferiority in God's presence gives demons access, so whatever is done for God must be done well and boldly, as the Spirit is the Spirit of excellence.
+- **What custody means** — A barrister invited by the Apostle defines custody in legal parlance; the Apostle interprets it: to be in custody of the name means something is given to you to use or to work with, and the name of Jesus is given to everybody on earth, not to some and exempting others.
+- **The name in the old covenant** — David came against Goliath in the name of the Lord of hosts prophetically, and God answered Moses with "I AM THAT I AM"; the system of the name was working in God's environment before it was officially given to man on earth.
+- **Even the death of the cross** — Jesus, in the form of God, made Himself of no reputation and became obedient even to the death of the cross; as a trained carpenter who knew nails, He felt that specific death, asked in Gethsemane for the cup — the method — to change, saw Deuteronomy 21:22, and submitted, for the will of God is the Word of God. The power backing the name was crowned into it and given to believers.
+- **God now speaks by His Son** — Hebrews 1: God spoke in time past by the prophets, but in these last days by His Son, heir of all things, brightness of His glory, upholding all things by the word of His power; that name is the key to everything, and until you affirm it you cannot have it — it remains closed as long as your mouth is closed.
+- **Heart, mind and mouth** — Out of the abundance of the heart the mouth speaks, so the mind must be renewed; do not preach your experience, preach the Word, and the power in the Word will become your experience.
+- **Better than the angels** — The Son obtained by inheritance a more excellent name than the angels; no angel was ever called God's Son, yet believers are sons, seated with Christ, rooted and grounded in love. Joshua worshipped the captain of the host and was not rebuked, but John's angel refused worship — worship God only.
+- **Bearers of the name** — Paul was a chosen vessel to bear the name before Gentiles, kings and Israel; God gave the name to man to carry, and its jurisdiction covers heaven, earth and beneath the earth.
+- **Esther and the king's seal** — Esther would not keep quiet while Haman's letters stood; she demanded a writing to reverse them, and the king authorised writing in the king's name sealed with the king's ring, which no man may reverse. The believer carries God's seal with unforgeable authority; the church must intercede for the land rather than keep quiet, for who knows if she came to the palace for such a time as this.
+- **Preservation in jurisdiction** — Paul was troubled whenever he forced himself into Jewish synagogues outside his Gentile assignment and hardly harmed among the Gentiles; young ministers must not draw trending battles and demons they were not wired for, and business money is lost by not seeking God's face. Your preservation is in your jurisdiction.
+- **A name summarises capacity** — The name of a person is a summary of the capacity and presence of that person; when you say "Jesus" you deal with a summary of God's power compressed into the situation. It is not how loudly you shout it or how many times you pronounce it, but the revelation — illustrated by Bishop David Oyedepo and the burst tyre.
+- **The seventy and the falling devil** — The seventy went only with the authority of the name and demons were subject to them; Jesus saw Satan fall as lightning and redirected their joy to their names in heaven. A believer should be on the offensive, not the defensive, focused on Christ and not on the devil, as Jesus defined Paul's ministry from darkness to light.
+- **Dominion, not surrender** — God addressed Adam as dominion-mandate holder, questioned Eve, and punished the serpent without questioning him. The hymn "take the whole world" contradicts Genesis 1:28: God gave the earth to subdue, all things are yours, and believers are stewards and co-owners, not strangers.
+- **Faith in His name** — In Acts 3 Peter denied his own power and holiness; faith in His name made the lame man strong. The name works packaged and programmed, even in the mouths of those Jesus will say He never knew, as the ATM-card illustration shows: the machine answers to the name on the card.
+- **Horizontal and vertical use** — John 14:13 is the horizontal use, demanding on the authority invested in the name so that Jesus does the work; John 16:23–24 is the vertical use, asking the Father in Jesus' name. Walk in the Spirit, and do not reject a gift over appearance, for if any man be in Christ he is a new creature.
+- **Great grace** — Forbidden to preach in the name, the disciples prayed, the place was shaken and great grace was upon them; great grace is the product of the name activated afresh. The Gospel is Christocentric — begin with Him, stay with Him, end with Him — and there is no such thing as an old message.
+- **First dimension: channel of salvation** — His name is called Jesus because He shall save His people from their sins; whosoever shall call on the name of the Lord shall be saved, through His name believers receive remission of sins, and there is no other name whereby we must be saved. Gentiles, the wild olive grafted in, confess the Lord Jesus, for salvation is channelled through that name.
+- **Second dimension: an instrument for miracles** — Jesus did His works in His Father's name and came in His Father's name, operating in partnership and stewardship; He obtained His name by birth, by inheritance and by achievement, and has folded His Father's name into His own authority for His custodians. Peter's long preamble in Acts 3 and at Cornelius' house contrasts with his later maturity after listening to Paul; every office must be equipped through teaching, for no fake man of God will have time to teach.
+- **Third dimension: taming demons and circumstances** — The name is used to tame demonic beings as one tames a dog; it does not get bigger for cancer or reduce for headache, and it is not for cutting cake at birthdays. Demons are not as powerful as you think; they are as powerful as the darkness you permit around you, and no impartation is needed — just know you are a custodian, and that name has been given to you.
+
+## Scripture references
+
+- Joshua 1:9 — be bold and courageous (in substance)
+- 1 Samuel 17:45 — David comes in the name of the Lord of hosts (in substance)
+- Exodus 3:13–14 — I AM THAT I AM (quoted)
+- Philippians 2:6–8 — humbled Himself, obedient even to the death of the cross (quoted)
+- Mark 6:3 — Jesus called the carpenter, with Matthew 13:55 the carpenter's son (in substance)
+- Matthew 26:39 — let this cup pass, nevertheless Thy will (in substance)
+- Genesis 40:9–13 — Joseph interprets the cupbearer's cup (in substance)
+- Deuteronomy 21:22–23 — hanged on a tree (quoted; he named it "Deuteronomy 1 21:22")
+- Hebrews 1:1 — God spoke in time past by the prophets (quoted)
+- Hebrews 1:2 — spoken by His Son, heir of all things (quoted)
+- Hebrews 1:3 — brightness of His glory, upholding all things (quoted)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaks (quoted)
+- Romans 12:2 — renewing of the mind (in substance)
+- Ephesians 2:6 — seated with Christ in heavenly places (in substance)
+- Hebrews 1:4 — more excellent name by inheritance (quoted)
+- Hebrews 1:5 — Thou art my Son, said to no angel (quoted)
+- John 1:11–12 — His own received Him not; power to become sons (quoted)
+- Hebrews 2:10 — bringing many sons to glory (in substance)
+- Hebrews 1:6 — let all the angels of God worship Him (quoted)
+- Ephesians 3:17 — rooted and grounded in love (in substance)
+- Joshua 5:13–15 — captain of the host of the Lord, remove thy shoe (in substance)
+- Revelation 19:10 — the angel refuses John's worship (in substance)
+- Acts 9:15 — chosen vessel to bear My name (quoted)
+- Esther 1:1–6 — Ahasuerus and the feast, read by mistake for chapter 8 (quoted)
+- Esther 8:1 — Haman's house given to Esther (in substance)
+- Esther 8:5 — let it be written to reverse Haman's letters (quoted)
+- Esther 4:14 — for such a time as this (in substance)
+- Galatians 3:14 — the blessing of Abraham (in substance)
+- Romans 11:29 — gifts and calling without repentance (in substance)
+- Esther 8:6 — how can I endure the destruction of my kindred (quoted)
+- Esther 8:7 — Haman hanged for laying hand on the Jews (quoted)
+- Esther 8:8 — write in the king's name, seal with the king's ring, no man may reverse (quoted)
+- Nehemiah 2:7–9 — letters carrying the king's authority (in substance)
+- Philippians 2:9–10 — name above things in heaven, earth and beneath the earth (in substance)
+- Luke 10:17–20 — demons subject in Thy name; Satan fall as lightning; names in heaven (quoted)
+- Revelation 12:7 — Michael's war in heaven (in substance)
+- John 14:1 — believe in God, believe also in Me (quoted)
+- Acts 26:16–18 — from darkness to light, from the power of Satan to God (in substance)
+- Genesis 3:9–15 — Adam, where art thou; the serpent punished (in substance)
+- Genesis 1:28 — subdue and dominate the earth (in substance)
+- 2 Corinthians 4:4 — the god of this world (in substance)
+- 1 Corinthians 3:21–23 — all things are yours (in substance)
+- Matthew 22:21 — give to Caesar (in substance)
+- Acts 3:12–13 — not by our own power or holiness (quoted)
+- Acts 3:16 — His name through faith in His name (quoted)
+- Matthew 7:22–23 — miracles in Thy name, I never knew you (in substance)
+- Matthew 28:18 — all authority given to Jesus (in substance)
+- John 14:13 — whatsoever ye shall ask in My name (quoted)
+- John 16:23–24 — ask the Father in My name (quoted)
+- 2 Corinthians 5:17 — if any man be in Christ, a new creature (quoted)
+- Galatians 5:16 — walk in the Spirit (in substance)
+- Acts 4:29–33 — place shaken, great grace upon them (in substance)
+- Hebrews 12:2 — looking unto Jesus, author and finisher (quoted)
+- Matthew 1:21 — call His name Jesus, He shall save His people (quoted)
+- Acts 2:21 — whosoever shall call on the name of the Lord (quoted)
+- Acts 10:43 — through His name remission of sins (quoted)
+- Acts 4:12 — no other name whereby we must be saved (quoted)
+- Mark 10:46–52 — blind Bartimaeus healed (in substance)
+- Romans 11:17–24 — the wild olive tree grafted in (in substance)
+- Ephesians 1:21 — far above all principality and power, with Colossians 1:16 (in substance)
+- Romans 10:9 — confess with thy mouth the Lord Jesus (in substance)
+- John 5:19 — what He sees the Father do (in substance)
+- John 5:26 — life in Himself given to the Son (in substance)
+- 1 John 5:12 — he that hath the Son hath life (in substance)
+- Colossians 2:10 — complete in Him (in substance)
+- John 10:25 — works in My Father's name bear witness (quoted)
+- John 5:43 — I am come in My Father's name (quoted)
+- Isaiah 9:6 — a child born, a son given, His name Wonderful (quoted)
+- Isaiah 7:14 — Emmanuel, God with us (in substance, joined to Isaiah 9:6)
+- Acts 10:44 — while Peter yet spake, the Holy Ghost fell (quoted)
+- 1 Peter 2:9 — chosen generation, royal priesthood (in substance)
+- 2 Peter 3:15–16 — our brother Paul, hard to be understood (in substance)
+
+## Key quotes
+
+- "Whatever you do, do it well. If you are not going to do it well, do not start."
+- "To be in custody means something is given to you to use or to work with."
+- "The will of God is the Word of God."
+- "Until you affirm it, you cannot have it. It remains closed as long as your mouth is closed."
+- "Do not preach your experience; preach the Word, and the power in the Word will become your experience."
+- "Your preservation is in your jurisdiction."
+- "The name of a person is a summary of the capacity of that person."
+- "It is not how loudly you shout it or how many times you pronounce that name; it is the revelation."
+- "A believer should be on the offensive and not on the defensive."
+- "I am not a stranger; I am a co-owner. I am a steward."
+- "It is faith in His name, not faith in your own righteousness or holiness."
+- "The Gospel is Christocentric; if we begin with Him, we stay with Him, and we should end with Him."
+- "There is no such thing as an old message."
+- "Without that name, no man can be saved."
+- "It is the name you are using that does the miracle; it is not our name, it is His name, so remove yourself from the equation."
+- "The name will not get bigger for cancer, and it does not reduce for headache; it is the same name, same use, same faith."
+- "Demons are not as powerful as you think; they are as powerful as the darkness you permit around you."
+- "You do not need impartation to use His name; just know you are a custodian."

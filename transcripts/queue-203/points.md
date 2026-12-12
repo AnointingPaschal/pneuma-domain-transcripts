@@ -1,0 +1,157 @@
+# Notable Points — The Personality of the Holy Spirit
+
+Speaker: Apostle Borngreat Clement · Uploaded 15 August 2024 · Preaching 53:45 – 02:23:20
+
+## Points
+
+- **Quickening impartation** — The apostolic and the prophetic are agents of quickening impartation, not necessarily a years-long wilderness process; as Elisha's servant's eyes opened on the spot, people can manifest first and learn later.
+- **The Holy Ghost controls the minister** — He does not control the Holy Ghost, and the church should not be foolish about the Spirit's order in a meeting; some things swallowed and digested in a season produce pride and should be thrown away rather than taken in.
+- **Two movements in a prophet's atmosphere** — Impartation brings God to where people are, while teaching uses understanding to bring people to where God is, so that they can see things from the mountain.
+- **The spirit realm is simple** — Nineteen-step religion delays God's visitation; what you receive depends on who you consult, for Elijah, Moses or Deborah will give their harder experience, but Jesus, the owner of ministry, says, "My yoke is easy."
+- **Consult the Master** — Believers ask questions everywhere but do not consult Jesus, the Master of the universe; a believer's vocabulary reveals the realm from which he is speaking.
+- **Connectivity in kingdom service** — The stranded daughter's commitment as a steward of the mandate drew heaven's attention, her angel appeared to the pastor, and help came within the hour; no one should live by chance or coincidence when the Holy Spirit lives in him.
+- **Believe in God, believe also in me** — Jesus anchored the disciples' faith in God first because His own birth and ministry were controversial; likewise, stories about leaders are a maturity test in God's word.
+- **The Holy Spirit lives in you, yet war remains** — Paul had the Holy Spirit from Acts 9 yet met storm, shipwreck, rain, cold and a viper on Melita; trouble is not proof of the Spirit's absence, and men of God should not be pitied or the church scattered.
+- **Murmuring is the doorway** — Carnal murmuring and complaining let the devil take over marriages and churches; love must be traced back to the beginning, blame-shifting refused, for humility cannot be faked.
+- **The viper comes for the healing hand** — The viper of Acts 28:3 attacked the very hand that would heal Publius's father in Acts 28:8; discouragement must be shaken off because the hand will still be useful for God.
+- **Fellowship shrinks the enemy's voice** — Daily attention to the personality of the Holy Spirit calibrates a believer's being to God's voice above the noise of viper, rain, cold and storm.
+- **Study the unction on each man** — His spiritual father's signs and the late professor's mood before prophecy taught him to study every man God brings, so that the word can be caught when the unction comes.
+- **Host the word** — The twins-and-church prophecy manifested because he hosted it; prophecies must be written down, prayed over and watched as their parts play out, for bitterness comes for the word received.
+- **Principle of first encounter** — God gives no second and third encounter until the first is valued; like Timothy, a believer must war a good warfare by talking the word and the prophecy every day, for in this kingdom saying is seeing.
+- **Test prophecy by the written word** — Micaiah stood against four hundred prophets and a lying spirit, and agreement in the negative is not confirmation; God's word is settled in heaven and is the purest test.
+- **Assurance of abiding and greater works** — John 14:12 promises greater works because Jesus goes to the Father; He ascended in His physical body and will return at the rapture with His current body.
+- **The body as insulator** — "As he is, so are we in this world" describes the spirit now, while "when he shall appear, we shall be like him" speaks of the body; the corruptible terrestrial body traps the spirit like insulation on a wire, and God has kept the original body.
+- **Knowledge activates functionality** — Like a phone manual or terms and conditions nobody reads, the Bible is the manual of the believer's life; God's people perish for lack of knowledge while zealous in physical service.
+- **Greater-works advantages** — The baptism of the Holy Ghost, Jesus' name, His blood, the Word and speaking in tongues are advantages the believer carries for the greater works.
+- **The building of God** — In 2 Corinthians 5 the "building of God" is the believer's original, resurrection body, not a mansion; it passes through walls, and the groaning of the tabernacle is the inner man desiring to be clothed upon with it.
+- **The silver cord and care for the body** — The silver cord of Ecclesiastes keeps the believer in the earth realm, so the body must be rested and cared for; this flesh is not taken to heaven, for the rapture is the salvation of the flesh.
+- **Earnest, seal and down payment** — Ephesians 1:13–14 and 2 Corinthians 5:5: the Holy Ghost is God's seal, engagement ring and first instalment, assuring the believer that God will come back for him; making heaven is not the believer's effort.
+- **He abides, He does not visit** — The Holy Ghost does not leave for two hours and return when pleaded with; the believer's body is His house and temple, and He is the Alpha and Omega of salvation, who kept nothing in human hands to lose.
+- **Known before formation** — Before believers were formed in the womb God knew them, and He has been their dwelling place in all generations; they were in Him as His thought before the angels' world.
+- **Three Edens** — Eden means heaven's governmental system, a rule and supremacy: the angels' world crashed through Lucifer's rebellion, the garden crashed through the serpent, and the third Eden, "in Christ," is inaccessible to Satan except through the believer's ignorance or invitation.
+- **Reigning in Christ** — Those who receive abundance of grace and of the gift of righteousness reign in life; "in Christ" is a reigning, governmental system, and the river out of Eden pictures growth and multiplication.
+- **Spirit, soul and body in order** — The spirit is saved and sealed, the soul is being saved by the renewing of the mind, and the flesh will be saved at the rapture; rule-based religion reverses the Bible's order.
+- **Rest for the soul and mind renewal** — Jesus gives rest to the soul, hence soul winning; an unrenewed mind lets Satan utilise a born-again person, so salvation must be worked out with fear and trembling.
+- **Pictures of Christ** — Judah and Tamar's earnest, Samson's gate carried to the mountain, and his seven locks shaved off are prophetic pictures; the seven are restored in Christ, who alone is worthy to open the book.
+- **Do not condemn souls** — A soul God has not condemned must not be condemned by men; the answer is to come out in love and win them, as kingmakers and helpers in his own story did for others.
+- **The teaching office and seated authority** — Prophecy and healing can be faked, but teaching cannot; Elijah, not born again, locked heaven by his word for three and a half years, while the born-again believer is seated with Christ and talks from above.
+- **Seated with Christ, principalities underfoot** — From that seated realm whatever is released lands on the devil and principalities, who are under the sole of the shoe, too low for holy feet to touch; songs from the womb of the Spirit have a target.
+- **New creation and reconciliation** — After the earnest of the Spirit, Paul declares the new creation in Christ and the ministry of reconciliation given to believers, who are reconcilers.
+- **Two fatherhoods** — "My Father which is in heaven" is the general God, while "My Father which is in me" and "whatever I see my Father do" speak of the Holy Spirit inside Jesus, who overshadowed Mary and is now the believer's indwelling Comforter and Friend.
+- **Greater than John** — John alone watched the Son, the dove and the Father's voice at once, and none born of women was greater than he; believers are greater because the three realms have merged and indwell them — Three in One inside, never leaving nor forsaking.
+- **Ask in my name: the Holy Ghost does it** — In John 14:13–14 the "I" who does it is the Holy Ghost representing Jesus; say Jesus and the Comforter sent in that name goes into action in healing, deliverance and miracle, for God is not coming down — He lives in you.
+- **Unity at that level** — John 17 oneness is the model: churches claiming to be the best or the only prophet, and family quarrels, are the devil's divide-and-rule against individualistic grace; unity must be brought while people are alive, not at burials, and children united from home without favouritism.
+- **See God, not faults** — Following a father physically shows a million weaknesses; the believer must make up his mind to see God's grace in wife, children, roommate and partner, looking not at the things which are seen, for nobody is his problem.
+- **Keep my commandments: his rules** — John 14:15 is not the "thou shalt not" list but His instructions and rules of engagement in the jurisdiction of light: stay in Him, believe, and have faith.
+- **Another Comforter, the same Jesus in another form** — John 14:16: Jesus prays the general Father, who gives allos parakletos, the same Jesus not in the same form, abiding for ever; the feeling that He has left is the religious mind inviting condemnation.
+- **Spirit of truth against the parallel government** — The Spirit of truth of John 14:17 is Jesus in Holy Ghost form, the way, the truth and the life; Satan counterfeits Him with himself, lie and a lying spirit, opening parallel doors in seasons when the original door is shut, so not every open door is God.
+- **The promise fulfilled, the Person indwelling** — "He shall be in you" was fulfilled through the tarrying at Jerusalem, the receiving of power, and Pentecost; the believer must know His person, not only power and gift, and tame the mind with the word, messages and meetings until His voice within is familiar.
+
+## Scripture references
+
+- 2 Kings 6:17 — Elisha prayed and his servant's eyes were opened on the spot (in substance)
+- Matthew 11:30 — "my yoke is easy" (in substance)
+- John 14:1 — let not your heart be troubled; believe in God, believe also in me (quoted)
+- Acts 28:1–2 — Melita, the fire kindled because of rain and cold (quoted)
+- Matthew 19:8 — in the beginning it was not so (in substance)
+- Acts 9:15 — Paul to bear His name before kings (in substance)
+- Acts 28:3 — the viper fastened on Paul's hand (quoted)
+- Acts 28:8 — Publius's father healed by Paul's hand (quoted)
+- 1 Timothy 1:18 — war a good warfare by the prophecies gone before (in substance)
+- 1 Kings 22:11, 22–23 — the iron horns and the lying spirit; Micaiah against the four hundred (retold in substance)
+- Psalm 119:89 — for ever, O Lord, thy word is settled in heaven (quoted)
+- John 14:2 — in my Father's house are many mansions (quoted in part)
+- John 14:12 — greater works, because I go unto my Father (quoted)
+- 1 John 4:17 — as he is, so are we in this world (quoted in part)
+- 1 John 3:2 — when he shall appear, we shall be like him (quoted in part)
+- Romans 8:11 — the same Spirit that raised up Jesus dwells in you (in substance)
+- Hosea 4:6 — my people are destroyed for lack of knowledge (in substance)
+- 2 Corinthians 5:1 — the earthly house dissolved, a building of God (quoted; first miscited as 1 Corinthians 5, self-corrected)
+- Luke 24:36–43 — the risen Jesus among the disciples, eating before them (in substance)
+- John 20:19–20 — Jesus standing in the midst, the doors being shut (in substance)
+- Matthew 22:30 — in the resurrection they neither marry nor are given in marriage (in substance)
+- 2 Corinthians 5:2 — groaning, desiring to be clothed upon (quoted)
+- Ecclesiastes 12:6 — the silver cord (in substance, book named)
+- 2 Corinthians 5:3 — being clothed, not found naked (quoted)
+- 2 Corinthians 5:4 — mortality swallowed up of life (quoted)
+- 2 Corinthians 5:5 — the earnest of the Spirit (quoted)
+- Ephesians 1:13 — sealed with that Holy Spirit of promise (quoted)
+- Hebrews 13:5 — I will never leave thee nor forsake thee (in substance, attributed by him to Jesus)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (in substance)
+- Ephesians 1:14 — the earnest of our inheritance until the redemption (quoted)
+- Revelation 1:8 — Alpha and Omega (in substance)
+- Jeremiah 1:5 — before I formed thee in the belly I knew thee (in substance)
+- Psalm 90:1–2 — thou hast been our dwelling place in all generations (in substance, chapter named)
+- Ezekiel 28:13 — thou hast been in Eden the garden of God (in substance; book attribution garbled in the captions)
+- Revelation 12:7–9 — Michael and his angels fought against the dragon (in substance)
+- Genesis 2:10 — the river out of Eden parted into four heads (in substance)
+- Acts 8:27–29 — the Ethiopian eunuch and Philip joining his chariot (in substance)
+- Romans 11:13 — I magnify mine office (in substance)
+- Genesis 3:1 — the serpent in the garden (in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted)
+- Romans 5:17 — they which receive abundance of grace shall reign in life (in substance, chapter named)
+- Matthew 11:29 — learn of me, and ye shall find rest unto your souls (in substance)
+- 1 Thessalonians 5:23 — spirit and soul and body (in substance)
+- Philippians 2:12 — work out your own salvation with fear and trembling (in substance)
+- Genesis 38:17–18 — Judah's pledge, the earnest given to Tamar (in substance)
+- Judges 16:3 — Samson carried the gates of Gaza to the hill (in substance)
+- Judges 16:17–19 — the seven locks shaved, his strength departed (in substance)
+- Revelation 5:2 — who is worthy to open the book? (in substance)
+- Revelation 5:12 — worthy is the Lamb to receive power, riches, wisdom, strength, honour, glory and blessing (in substance; captions read chapter 12)
+- 1 Kings 17:1 — by my word there shall not be dew nor rain (in substance)
+- Ephesians 2:6 — seated together in heavenly places in Christ Jesus (in substance)
+- 2 Corinthians 5:18 — the ministry of reconciliation (in substance)
+- Matthew 6:9 — our Father which art in heaven (in substance)
+- John 5:19 — what he seeth the Father do (in substance)
+- Matthew 1:18 — Mary found with child of the Holy Ghost (quoted)
+- Luke 1:35 — the Holy Ghost shall come upon thee and overshadow thee (in substance)
+- Matthew 3:16–17 — the Spirit descending like a dove; this is my beloved Son (in substance)
+- Matthew 11:11 — none greater than John the Baptist (quoted)
+- John 14:10 — I am in the Father, and the Father in me (in substance)
+- John 14:23 — we will come unto him and make our abode with him (in substance)
+- John 14:13 — whatsoever ye shall ask in my name, that will I do (quoted)
+- John 14:14 — if ye shall ask any thing in my name, I will do it (quoted)
+- John 14:26 — the Comforter, whom the Father will send in my name (in substance)
+- John 17:21–22 — that they all may be one, as thou, Father, art in me and I in thee (in substance, chapter named)
+- Genesis 37:3–4 — Jacob loved Joseph more than all his children (in substance)
+- 2 Corinthians 4:18 — while we look not at the things which are seen (in substance)
+- John 14:15 — if ye love me, keep my commandments (quoted)
+- John 14:16 — another Comforter, that he may abide with you for ever (quoted)
+- John 14:17 — even the Spirit of truth; he dwelleth with you and shall be in you (quoted)
+- John 14:6 — I am the way, the truth, and the life (quoted)
+- Luke 24:49 — tarry ye in Jerusalem until ye be endued with power (in substance)
+- Acts 1:8 — ye shall receive power, after that the Holy Ghost is come upon you (quoted; captions read 1:18)
+- Acts 2:1 — when the day of Pentecost was fully come (quoted)
+- Isaiah 30:21 — thine ears shall hear a word behind thee, saying, This is the way (in substance, book named)
+
+## Key quotes
+
+- "The apostolic and the prophetic agents are agents of quickening impartation."
+- "You will manifest and learn later."
+- "The Holy Ghost controls me; I do not control Him."
+- "When I start teaching, I am bringing you to where God is, so that we can see things from the mountain."
+- "How long are you going to be living by chance on earth when we have the Holy Spirit?"
+- "There is a person of the Holy Spirit; he does not live in heaven, he is in you."
+- "It always begins with the carnal, and then the devil takes over: a little murmuring and complaining, and the enemy will take over."
+- "The viper came for the same hand that was going to heal; shake off discouragement, because this hand will still be useful for God."
+- "God will not give you a second and third encounter until you value the first one."
+- "In our kingdom, talking and saying them is seeing them."
+- "Confirmation that three people say the same negative thing does not mean it is God."
+- "Your current body is an insulator that traps your spirit."
+- "Knowledge is what will activate your functionality; you are not going to function until there is knowledge."
+- "He lives in you; your body is His house, you are His temple."
+- "The Holy Ghost is a down payment, a seal, an assurance of Me coming to take you."
+- "Who told you that making heaven has become your effort?"
+- "Eden means the governmental system of heaven, a rule, a supremacy."
+- "There is nothing the devil can do about a new-creation man, because you are inside a place called 'in Christ.'"
+- "You can fake prophecy; you can fake healing; teaching is the area you can't fake."
+- "Do not condemn a soul that God did not condemn; rather, come out in love to win them."
+- "It is not prayer; just know that you are seated with Christ."
+- "Right now you have Three in One inside you; how can you say you are stranded?"
+- "God is not coming down from heaven to do the healing; He lives in you."
+- "The devil is still keeping us at the level of individualistic grace, which cannot face him; he is doing divide and rule."
+- "Bring that unity while you are still alive."
+- "Nobody is your problem on earth, nobody; I tell you the truth, nobody."
+- "Once you are born again, your realm is spiritual, and what powers the spiritual realm is the written word of God."
+- "It is not every open door that is God."
+- "Stay in the word, stay around the word, enjoy the word of God, stay within the perimeter of God's dealing and God's word."
