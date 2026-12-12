@@ -1,0 +1,25 @@
+# Corrections / uncertain decodes — Queue 60
+
+- 12:57 "barel pusher" → barrow pusher (wheelbarrow pusher); confident from context.
+- 15:23 "Papa heagen" → Papa Hagin (Kenneth E. Hagin); confident.
+- 26:20 "OK family" → rendered "Okoh family [unclear]"; the preacher's maiden family name is not clear in captions.
+- 31:01 "our shab" → rendered "our aso-ebi [unclear] is Christ" (uniform metaphor); wording uncertain.
+- 32:44 "no smile on them" → "no smell of smoke on them" (Daniel 3:27); confident.
+- 38:00 "Uncle OB" → "Uncle Obi [unclear]"; name uncertain.
+- 38:53 "he not God" (repeated, garbled) → rendered as the repeated point "there is no evil in God" with [unclear] flag; exact wording lost.
+- 44:49 "Pastor nandi" → "Pastor Nnamdi [unclear]"; name uncertain.
+- 46:22 "mountain by CRM" → "mountain by Choba [unclear]"; place name uncertain (Choba is near Port Harcourt; the church's area is uncertain from captions).
+- 57:54 "Hebrews 13" → Hebrews 1:3, from the quotation "upholding all things by the word of his power".
+- 01:09:59 "sweeten baru" → "sweet to Baru [unclear]"; a congregant's name, uncertain.
+- 01:24:48–01:28:15 Obed-edom/Uzzah names restored from 2 Samuel 6 ("obedon", "usza", "ar" = ark).
+- 01:27:24 "like moo will say" → "like Moo [unclear] will say"; name uncertain.
+- 01:31:41 "Kenneth E Heen in him" → Kenneth E. Hagin, "In Him"; confident.
+- 01:36:54 "Auntie neck" → "Auntie Nkechi [unclear]"; name uncertain.
+- 01:44:48 "be on a without being sick" → "be on earth without being sick"; fairly confident.
+- 01:49:04 "deido" → Davido; confident from context (giveaway complaints).
+- 01:49:50 "attacking Bishop" → "Bishop [unclear]"; which bishop not named in captions.
+- 01:52:33 / 01:53:06 "unoka / Ona" → rendered "Onitsha [unclear]"; town name uncertain — captions suggest a small town; Onitsha is a guess and flagged.
+- 01:57:54 "he not a say to get it from Google" → "Is it a sin to get it from Google?"; fairly confident.
+- 02:15:52 "Apostle B clim" → Apostle Borngreat Clement; confident.
+- Pidgin asides decoded into standard English where meaning was clear (e.g. garri/sugar, free data, Eva water bottle size); a few rhetorical Pidgin lines condensed rather than transcribed verbatim.
+- Repeated call-and-response lines ("say I am blessed", "glory to God" refrains, repeated declarations) collapsed to single statements; no teaching content removed.

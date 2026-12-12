@@ -1,0 +1,74 @@
+# Corrections / uncertain decodes — Freed from Sin (Queue 56)
+
+Flagged uncertain decodes; [unclear] in transcript.txt marks these. Nothing was invented to fill them.
+
+- 00:50 "your cuteness is Broad enough" — garble, rendered [unclear] at end of opening paragraph.
+- 02:12–02:19 Hebrews 9:10 Passion reading partly garbled ("she is not an internal God Affair"); restored to the quoted sense.
+- 04:05 "Jesus blood was shotting by one liter" — decoded as "not short by one litre".
+- 08:30–08:46 "did they read Bible or Quran" kept; preceding call-and-response dropped.
+- 10:52–11:03 "next came in our mind is in my car so this is the captain" — partly dropped, captain-of-salvation sense kept.
+- 15:09–15:44 aside dropped as fragmentary general talk (see notes.md).
+- 17:52 cult name "IES bagas Buccaneer" — [unclear] Buccaneers; exact name not recoverable.
+- 20:21 "there is a fortinzo" — dropped, light-into-spirit sense kept.
+- 23:16 "Reverend Dr omokai" — name [unclear].
+- 25:37–25:53 tithe illustration opening garbled; sense kept.
+- 26:37 "has that knowledge" — subject [unclear].
+- 28:35–28:40 "he's seeking sound" — dropped.
+- 31:09 "spray the home sugar" — [unclear].
+- 32:28–32:36 "your whole one John can be touching... against water and Broad freedom" — [unclear] flags.
+- 34:24–34:39 sugar-daddy diagram labels partly dropped; sting/strength sense kept.
+- 35:13 "local government will have earned the case" — [unclear].
+- 36:43–37:04 Kenneth Copeland / T. L. Osborn / Reinhard Bonnke decoded from "King Copeland / Dr Tian Osborne / bunker"; idol-list detail [unclear].
+- 37:17–37:27 community-liberation evangelist name [unclear].
+- 38:18–38:27 family-talk aside partly garbled; sense kept.
+- 40:04 "nature of God's word in foundations" — [unclear]; 40:18–40:25 denominational aside partly dropped.
+- 41:43–41:51 "foreign ERS to the consciousness" — dropped, sense kept.
+- 42:33–42:42 Bluetooth illustration second term [unclear] (captions "Flash it").
+- 43:02 "calagridia" — dropped.
+- 44:31 "pick your number 60 acceptance" — [unclear] acceptance.
+- 45:41–45:46 "first floor when we hit television" kept as spoken; sense uncertain.
+- 46:00–46:12 song-title garble; sense (where law was nailed and sin died) kept.
+- 47:04–47:11 "life reversible... Zoe" — [unclear] flag.
+- 47:40–49:15 naming-children aside dense with garble; multiple [unclear] flags, no names invented (Episkiazo decoded from "epicizo").
+- 49:28–49:35 "sin was here your eyes... under nobody say under" — [unclear].
+- 50:31 "addition Clinic" — Addiction Clinic; 51:18 "without binding setup" — [unclear].
+- 52:14–52:26 2 a.m. blanket illustration partly garbled; sense kept.
+- 53:44–53:53 mixture singing garble — [unclear].
+- 58:31–58:36 satanic-operation levels fragment kept as spoken.
+- 01:00:04–01:00:13 scope wordplay partly [unclear] ("remorse code").
+- 01:00:35–01:01:03 coffin/Fela illustration: "life fellow", "rap a very long ago... matter of fella" — [unclear] flags.
+- 01:02:04 "sharing virus to people" — [unclear].
+- 01:04:26–01:04:49 singer name "Christopher" and song fragment partly dropped.
+- 01:05:05–01:06:41 aside dropped (see notes.md).
+- 01:10:18–01:10:38 gap in captions (music/pause); Galatians 3:3–5 reading resumed at 01:10:39.
+- 01:11:10 "this is Iran" — HIRAN, Higher Realm Apostolic Network.
+- 01:12:21 "not by this and dumb" — not by works, sense kept.
+- 01:13:05 "Calvary together next about 999" — verse 9 cue, dropped.
+- 01:14:42–01:14:47 "religion have creeping oh kill Manaya" — dropped.
+- 01:15:23 moccasin price "three thousand dollars" rendered three thousand [naira] — currency uncertain.
+- 01:15:31–01:15:51 combat-boots aside partly garbled.
+- 01:16:44–01:16:52 street-encounter aside [unclear].
+- 01:17:32 "Muslims preaching Moses" — [unclear] preaching Moses.
+- 01:17:45–01:18:02 Reverend name and place [unclear]; Moses = the law clarification kept.
+- 01:18:28–01:18:56 Galatians 2 comparison and "afternoon generation" sense kept; "gs1" dropped.
+- 01:20:01–01:20:17 opening garble dropped; immortality-realm sense kept.
+- 01:21:36–01:24:48 brewery aside: multiple [unclear] (1941 wine, group managers, sorghum topic "more thin characteristics of Sogo", "oppression of the spirit").
+- 01:26:06–01:27:01 chronic-sinner/egg illustration: names [unclear] ("Michelle", "Sophia", "Mommy okay"); Leviticus sense kept.
+- 01:28:44–01:29:10 prayer-atmosphere aside [unclear] flags.
+- 01:30:12 "go to your song and harvest" — [unclear].
+- 01:31:06 "Pieces the engine who will tell you before we couple" — [unclear].
+- 01:32:48 "John means hero and stout" — dropped fragment.
+- 01:33:18–01:33:25 tithe/prayer fragment dropped before Galatians 3:13.
+- 01:35:21–01:35:48 cross/occult aside: "great message all those egg" — [unclear].
+- 01:36:27 "Western thy cross" — [unclear] cross; 01:36:43 "nucleation man" — new creation man.
+- 01:37:18–01:38:08 personal prophecy to individual skipped entirely (see notes.md).
+- 01:40:51–01:41:11 demon/culture names [unclear] ("ibewu", "church George").
+- 01:41:23–01:43:06 grandfather/village dream: place and names [unclear]; sense kept, nothing invented.
+- 01:43:51 "that came me into this lineage" — brings me, sense kept.
+- 01:44:17–01:44:25 reading cue garble dropped.
+- 01:46:16–01:46:37 "dead temporarily... immediate daughter" — there temporarily, mediator; angel-mediator sense kept.
+- 01:46:42–01:46:47 Damina reference kept; surrounding garble [unclear].
+- 01:47:28–01:47:33 "doesn't be bring death not like watch now Jesus on board" — sense kept.
+- 01:47:52 "how absorbed truly India will say Lord" — Passion Galatians 3:21 restored.
+- 01:48:43 "be reviewing ahead" — dropped, Passion Galatians 3:23 restored.
+- 01:49:37–01:49:43 "start preaching the law my mental life" — stop preaching the law, [preach] life.
