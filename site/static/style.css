@@ -597,6 +597,18 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;back
 .tdate{font-size:11px;color:var(--mute);white-space:nowrap}
 @media(min-width:760px){.tindex{grid-template-columns:1fr 1fr}}
 
+/* ---------- hero stack reshuffle ---------- */
+.sk{transition:translate .35s var(--ease),rotate .6s var(--ease),top .6s var(--ease),left .6s var(--ease),right .6s var(--ease),bottom .6s var(--ease),width .6s var(--ease),opacity .6s var(--ease),box-shadow .4s}
+.sk-1{z-index:3}.sk-2{z-index:2}.sk-3{z-index:1}
+.sk .play{position:absolute;right:14.4px;top:14.4px}
+.sk .shade,.sk .ovt,.sk .play{opacity:0;transition:opacity .45s var(--ease)}
+.sk-1 .shade,.sk-1 .ovt,.sk-1 .play{opacity:1}
+.sk.leaving{z-index:4;animation:skOut .65s var(--ease) both}
+@keyframes skOut{to{transform:translate(46%,26%) rotate(9deg);opacity:0}}
+.sk.entering{animation:skIn .65s var(--ease) both}
+@keyframes skIn{from{opacity:0;transform:translate(-14%,-10%) rotate(-7deg)}}
+@media (prefers-reduced-motion:reduce){.sk.leaving,.sk.entering{animation:none}}
+
 @media print{
   .hd,.hero,.ribbon,.toolbar,footer,.d-aside,.progress,.pn,.mobile-tools,.player,.cta,.reader-tools,.cmd,.toast,.panchor,.copy-q,.skip{display:none!important}
   body{background:#fff}body::before,body::after{display:none}
