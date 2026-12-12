@@ -1,0 +1,44 @@
+# Corrections / uncertain decodes — Queue 132
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard, singing/tongues rendered as nonsense. Uncertain decodes kept as [unclear] in transcript (52) or rendered by clear sense / dropped where the garble was a non-essential modifier:
+
+- Throughout: "bong / bongate" → Borngreat; "solish" → soulish; "reference" → reverence (by sense, repeatedly); "auction"-type garbles dropped; tongues renderings dropped.
+- 00:00–00:50 recording opens mid-teaching; "Gan The Works" → the works of the flesh; Galatians 5:17 supplied from context he names.
+- 01:00–01:45 "a Jew mock Grace" → a jewel mock grace; "penina jeel" → Peninnah, jewel; Hebrew claim rendered as spoken.
+- 01:47–02:14 transitional prophet declaration kept as general teaching; "kululu kalala" kept as [unclear].
+- 02:24–03:39 young men/bike passage by sense; "your home" (Yahoo) and one clause kept as [unclear].
+- 03:42–04:18 "stay under their boy" → stay under their boss; "chairman and the mightiness" kept as spoken.
+- 04:20–05:42 sorrow/joy, darkness/light, Hannah birthing by sense; "betting" → birthing.
+- 05:46–07:49 Galatians 5:17–18 read and expounded; car/first-class illustrations by sense, Pidgin rendered in standard English with meaning kept.
+- 07:52–09:14 Faith testimony skipped per rules; not transcribed.
+- 09:14–10:25 David/Saul armour ("sauce Amor" → Saul's armour), ordination, night prayer by sense.
+- 10:37–13:18 Passion Translation Galatians 5:18 completed to sense; salad/rich/poor illustration by sense; "mountain that surround" kept as spoken.
+- 13:18–15:36 Galatians 5:19, "fero / furis" → phaneroo / phanerosis (flagged, one Greek form kept as [unclear]); Romans 8:26/28 by sense.
+- 15:36–16:27 single-sisters declaration skipped per rules.
+- 16:27–19:57 works list, witchcraft/manipulation, Passion list, washing of water by the word by sense; door aside and one "where is" clause kept as [unclear]/dropped.
+- 20:00–22:56 Luke 18, Galatians 5:21, inheriting the kingdom, fruit of the recreated spirit by sense; "sister CH" kept as [unclear].
+- 22:56–26:18 Passion Galatians 5:22–23, love/varied expressions, peace/atmosphere, Esther by sense; two spirit/queen names kept as [unclear].
+- 26:21–27:22 individual August-husband prophecy skipped per rules; general friends/witchcraft teaching kept.
+- 27:50–29:33 limitless qualities, point one, sceptre song by sense; "chrisan" → Chris [unclear]; singing skipped.
+- 29:33–31:20 June visitor announcement skipped; nightclub/Constitution Road anecdote by sense, city and church names kept as [unclear].
+- 31:20–34:57 koinonia, "benim" → Benny Hinn (flagged), trailer/Golf 3, key/sandals, daughter's dollars/carton by sense; several place/clause garbles kept as [unclear].
+- 34:57–37:21 Psalm 77:6, 2 Corinthians 13:14, 2 Chronicles 18:23–24 as named; distraction/restroom/Fanta passage by sense; "3 6 feet" kept as [unclear].
+- 37:21–40:02 three cardinal points, religion/slogan, pastors/prophets, raising men, DSTV by sense.
+- 40:02–42:47 assignment, who sent you/Moses, rebellion, daughter's call by sense; daughter's location and "Seven step" kept as [unclear].
+- 42:47–45:45 worship at home, friend's key/Islamiyya physics lessons, hustlers by sense; friend's name kept as [unclear].
+- 45:45–49:16 "Dr Torne / Tibor" → Dr. T. L. Osborn, "The Purpose of Pentecost", "Healing the Sick" (flagged); Kumuyi, Morris Cerullo ("morce cerillo"), Glory Dome by sense; Hilux Prado ("Halo PR"), siren, poultry by sense; one consultancy clause and "buza" kept as [unclear]/dropped.
+- 49:16–51:31 point two, reverence, $50,000, alignment/tyre by sense; one church-language clause kept as [unclear].
+- 51:31–54:38 Psalm 27:4/73:25, enquiry, one father/ten thousand mentors, African-parent illustration by sense; family names (Amaka, Okoko) as captioned, two names kept as [unclear].
+- 54:38–01:04:50 sung worship and declarations skipped per rules.
+- 01:04:50–01:05:52 honour/thanksgiving teaching kept by sense.
+- 01:05:52–01:13:01 singing, healing ministration and individual prophecy skipped per rules.
+- 01:13:01–01:16:55 points three and four, forest eight years, "Daddy moo" kept as [unclear], counselling/listening, 1 Samuel 3:10 ("Rema" → Samuel) by sense; one "kill" clause kept as [unclear].
+- 01:16:55–01:19:59 one-line song, lion roaring, point five, Romans 12:18 by sense; June declarations skipped; two clauses kept as [unclear].
+- 01:20:00–01:22:45 graded road, twenty-five feet, Thursday 4 p.m. settlement, Asokoro, peace by sense; community/leader names and two clauses kept as [unclear].
+- 01:22:45–01:23:04 market prophecy skipped per rules.
+- 01:23:04–01:26:06 law/eye of love, Apostle [unclear], daughters/atmosphere, general father by sense; several clauses kept as [unclear].
+- 01:26:06–01:26:30 June abundance declaration skipped.
+- 01:26:30–01:29:26 Romans 12:18, Hebrews 12:14, 2 Kings 3:13–15, Acts 24:16 (he first says 16:24; 24:16 is the conscience verse, used), brook/Zarephath by sense; place and government names kept as [unclear]; political prophecy skipped.
+- 01:29:26–01:38:48 prayer/announcements/prophecy/singing skipped except restoration (01:32:33) and Malachi fragments; Malachi 4:6 said as 4:16 (flagged), Malachi 3:10/3:16 by sense; one Malachi clause kept as [unclear].
+- 01:38:48–02:00:10 prayer, testimonies, announcements, blessing skipped per rules.
+- The 52 [unclear] retained are mostly unresolved names, places and short garbled modifiers listed above.

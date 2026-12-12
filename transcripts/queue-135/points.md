@@ -1,0 +1,134 @@
+# Notable Points — Internalizing God's Word Through Prayer: Definitions Two, Three and Five
+
+Speaker: Apostle Borngreat Clement · Uploaded 30 May 2024 · Preaching 23:42 – 02:52:23
+
+## Points
+
+- **Great days are here** — "while we look not" (2 Corinthians 4:18 in substance) is a training for reigning; there is a realm of looking and a realm of seeing, and you must train yourself to see what you are meant to see, not destruction.
+- **Hook a frequency in worship** — dimensions of God entered through worship affect a generation; like Saul's companions on the Damascus road, people around an encounter feel its impact, and a hooked frequency can change a home's health and atmosphere.
+- **A wealthy commission** — in Jos as a student God told him he would raise a generation that knows no poverty, not attract ready-made millionaires; ordinary students transforming, and a choir lady who trekked to church giving a one-million cheque, are the template.
+- **Flourishing in the house of planting** — every believer has a house of planting, as a person has a village and clan; witchcraft's end-time operation is to blind people to the anointing where they are planted while opening their eyes to ministries where they are not.
+- **Your help is in God's word, not visiting millionaires** — the atmosphere he hooked in Jos followed him to Awka, so neighbours prospered and bought cars; look for the spiritual virtue, not physical things that sabotage the heart.
+- **Do not rush to be known** — six years of marriage does not qualify online marriage teaching when thirty-year marriages are still learning; know God first, and God will make you known, because battles come from what you speak.
+- **The tempter comes for the word** — Luke 8: the seed is the word, and temptation follows the dimension of word spoken; preaching sin multiplies its influence, while preaching Christ shows men what Jesus did to sin.
+- **Goodness brings repentance** — Jesus showed Peter goodness with a catch of fish rather than preaching at him, and in John 21 never referenced Peter's denial or weakness; he passes instruction quietly and does not condemn.
+- **The more you preach sin, the more people sin** — likewise corruption; change comes by preaching a value system from homes and primary school, not by shouting at stubborn children or NYSC orientation lectures.
+- **Two memory spaces** — like phone memory and external card, or RAM and ROM, Scripture can sit on the head without entering; internalization is the word brought to a point where you can no longer tell it what to do.
+- **The entrance gives light** — Romans 10:17, faith comes by hearing; Psalm 119:130, the emphasis is the entrance, and a word that penetrates the right location makes a man behave what he talks about, walking the word without effort.
+- **Build-up phase and break-forth phase** — test-running the word in between, speaking it aloud: about ninety percent returns to your spirit and five percent forms a "wordosphere" atmosphere that others walk into.
+- **Productive, dormant and supervisor children** — supervisors criticize every sermon and even supervise the Holy Ghost while adding nothing; God asks whether you are adding to the kingdom or quiet, and jeans versus suit is not the measure of souls won.
+- **Satan attacks the tithe system** — because covenant giving would make the church richest; Jesus in Matthew 23:23 did not call tithing bad, only not the most important duty, and economic systems squeeze the poor toward compromise.
+- **Great men distribute reality through utterance** — God created by saying; a cancelled eviction in his territory held for the daughter who believed, while others removed their roofs, because there are men God gave territory to and even witches know it.
+- **Liftings by prayer and by association** — a cement-bag supplier earning fifty kobo a bag became over-made in two years through one contract; what association gives, prayer alone cannot, so character and humility are ordinances, not optional.
+- **Do not undermine the place of a man** — a young man was warned off a marriage that character would have made deadly in four months without needing prophecy; no growth should make you look down on men or become independent.
+- **Definition one restated** — internalization is praying for the entrance of the word and the spirit of the word into us; Ezekiel 2:2, "the Spirit entered into me as he spake," shows the word entering and lifting a man as God speaks.
+- **Control your home atmosphere** — news and entertainment form a cloud over a house; a pastor's chair in London, a seat he always takes in one home, and a saturated altar show anointing permeating ground, objects and territory.
+- **Elisha's bones** — anointing saturated a man so his grave carried life and a corpse revived on contact, yet he died of sickness because he did not partner with what he carried; the anointing upon is for others, the anointing within is for you.
+- **May your wisdom bank exceed your anointing bank** — anointed but unwise men fall to pride; the anointing within connects you to the anointing upon another, so no anointing is independent and every great man references a book or an encounter.
+- **Never talk against those who helped you arrive** — anointing is without repentance and will destroy a man who despises his helpers; John on Patmos, the island of death, energized a desert with the life in him.
+- **Build your own faith** — members' children are healed by their faith demanding on your anointing, while your own children suffer if the anointing within is not worked by personal faith; Borngreat can pray for Apostle Borngreat, as David encouraged himself.
+- **Healing must go through** — the prodigal came to himself before returning; unhealed people wound one church, hide in another, and are wounded again within six months, and attraction without retention explains repeated marriages and squandered millions.
+- **Copy the verse out by hand** — take three Scriptures from the teaching, write them in a notebook like a school pupil, cram and understand them; "for God so loved" is past tense, so God loved sinners and is not trying to start loving his own.
+- **Use Spirit to escort Spirit** — John 6:63, the words are spirit and life; copying, then praying in tongues, then looking again is meditation, and pictures, other verses or transportations follow as the word sinks in.
+- **Create encounters; do not only wait** — babies wait to be fed, grown children cook for siblings; priests must study to feed the flock (Hosea 4:6), and a word-based ministry outlasts prophecy-and-vision babyhood.
+- **Rejecting knowledge is rejecting God** — Hosea 4:6: people are destroyed for lack of knowledge, not lack of power or anointing; the real prophecy is that you will never be ignorant again.
+- **Downloading is not installing** — an app must initialize from five to one hundred percent before it opens; three verses installed per year shift a man more than conference-hopping, programme feeding and sleeping through segments.
+- **Thick pap does not pour out** — the more word enters, the thicker a man becomes, so affliction passes by; empty men shout and pray much with no result, and pastors who only quote Scripture confess defeat in one little problem.
+- **Meditation is an ancient technology** — stargazers, astrologers and Islamic chanting show spirits responding to sustained meditation; every spirit is attracted by blood, and God's word, being spirit and life, is internalized the same sustained way.
+- **Tongues is for installation** — not for show or thirteen-hour bragging; he installed medical diagrams and equations in tongues on campus and wrote exams fast, and uses tongues to calibrate and shift seasons.
+- **Internalizing a covenant word** — after struggling to stay a millionaire, he recalled his father's voice, clothing, hotel room and oil for months from August; in November a bag he thought was fruit held three million naira, and declination is answered by going back to the word.
+- **Fermentation of God's word** — unfermented Scripture leaves a man shy to preach; fermented word oozes out naturally and revives whenever water, or another Scripture, is added.
+- **Definition two** — praying to install, personalize or internalize the revelation of God's word in our hearts; driving meditation, parking to write rhema on envelopes, money or car leather, and voice-recording harvest the spirit realm.
+- **Radicality is not carrying plastic chairs** — running round a hall with a chair is club behaviour; spiritual fermentation, not noise, is the mark.
+- **Definition three** — praying your life into conformity with the word of God: marinating until the word pressures the boundary of soul and spirit and flows back to the mind as expanding revelation, making hearing God simple and constant.
+- **Hold one phrase in worship** — repeating "I will sing your praise" while God talks back, studying how fathers soak into the cloud, and pulling a word out fully despite distraction are technologies of managing the spirit realm.
+- **Bitterness destroys the gate** — a little girl internalized a choir song while playing; jealousy, competition and offence close the gate of picking things up, so be happy for the gate's sake, not the offender's.
+- **Seated in the air, not on the road** — a man flying at forty thousand feet to Abuja cannot be killed by an accident planted at a junction; permanently seated with Christ, hatred operates below you, and "no weapon" opens through internalization.
+- **Depth versus gassing out** — internalized men can teach twelve hours without a sermon note because they study to know, not to preach; topical struggle is a modern system, while Jesus simply opened a book and flowed.
+- **Thick in dreams** — some quote Scripture in dreams until they wake, while weak spirits are flogged by masquerades nightly; no internalization is a sign of weakness, not spirituality.
+- **Definition five** — praying for the word of God to have full expression and fulfilment in your life; "by his stripes we were healed" installed eleven or twelve years ago, with no hospital bed or drip since birth, and full expression in prosperity, anointing and evangelism.
+- **Fight yourself, not only the enemy** — discipline, targets and monitoring authority keep a man reading; independence without a father is the beginning of downfall, and motivation to believe in yourself made Goliath, while David believed in God.
+- **Revisit your jotters** — set a fasting day to retreat with old and new jotters, extract fulfilled prophecies into a prophecy book, and God gives more to those careful with his word; growth is dared and fought for, not waited for.
+- **Offence is a warning light** — picking offence at little things shows the atmosphere dropping; quarrels at home, fake life and church-hopping follow, like relationships where Satan passwords each new partner's weakness.
+- **Jesus voiced his prophecy** — Luke 4: he came to Nazareth where he was brought up, attended synagogue by custom, stood to read, and was delivered the book of Isaiah; prophecy must be voiced from what is internalized, not from the brain.
+- **Christians do not meditate** — occult and manipulative books like 48 Laws of Power train pastors to control men; read the Bible and proven Christian leaders instead, and guard a malleable, compassionate heart that even a baby under two can manipulate.
+- **The battle of sonship and fatherhood** — forces that impoverished a person fight the helper training them, so beneficiaries rebel at the point of full blessing; helpers must be prayerful, and cutting a tree does not dry its leaves in week one.
+- **Let Scripture steep from brain cells into spirit** — vetting books, writing in margins and stirring the heart produce sermons; personal consecration, knowing your worth and grace, and keeping boundaries protect what you carry.
+- **Focused men create their world** — a Lagos-based man of God fought and criticized kept to the word until ministers worldwide registered in millions; thirty chapters a day is childishness beside three lines meditated through translations into revelation, realization and action.
+- **The path of the just** — Proverbs 4:18 is not a path for the just but of the just; where you face becomes the path, yet inner darkness of ignorance stops a man assessing the light already on it.
+- **Arise is the shining** — Isaiah 60:1 has no "and then"; pressing the switch is the arising and light needs no prayer point, so graduation, marriage and prayer already carry their answers, and the gap is darkness of mind.
+- **Songs reveal internalization** — Christ Embassy songs submitted and edited by their man of God sing finished-work truth in past tense ("this my hand must surely be blessed", Ephesians 1:3) and spread worldwide, while begging songs ask God to do what he has done.
+- **Gross darkness and histopathology** — Isaiah 60:2's gross darkness is inside the mind; the Holy Spirit speaks in a man's own field language, "do not stay on the epidermis" to a histopathology worker and pulverizing soil to an agriculture doctor, so schooling assists the calling and accelerates it.
+- **Pound the manna** — Israel pounded manna and squeezed oil from its coriander-like seed; pound Scripture in prayer until oil comes out, instead of abusing prayer with thirty hours and nothing received.
+- **What you internalize sustains you in storm** — temptations and rumours break men working only with gift and anointing into bitterness, diabetes and blood pressure; peace, humility and quietness change atmospheres in prayer.
+- **Ask for capacity for June** — some installations take ten, twenty or thirty years; shallow fathers fight online over eternal salvation, but God's prodigal grace, not human effort, saves, and silence in God's realm is golden.
+- **Great men are humble** — governors usher, managers and CEOs serve and cook in kitchens at conventions; titles brought into church disgrace a man, and humility learned under God is where greatness is.
+
+## Scripture references
+
+- 2 Corinthians 4:18 — "while we look not" (named in substance)
+- Luke 8:11-13 — the tempter comes for the word; the seed is the word
+- John 21 — Jesus and Peter after the denial
+- Matthew 28 — the commission Peter dumped (named)
+- Romans 10:17 — faith comes by hearing
+- Psalm 119:130 — the entrance of his word giveth light
+- Matthew 23:23 — tithing mint and herbs (TPT and NLT read)
+- Ezekiel 2:2 — the Spirit entered into me as he spake
+- 1 John 2:27 — the anointing received teaches (chapter named)
+- John 6:63 — the words are spirit and life
+- Hosea 4:6 — destroyed for lack of knowledge; rejected knowledge
+- John 3:16 — for God so loved the world
+- Luke 4:16-21 — Jesus in the Nazareth synagogue, the book of Isaiah (cited as Luke 4:6-21)
+- Proverbs 4:18 — the path of the just is as the shining light
+- Isaiah 60:1-2 — arise, shine; darkness and gross darkness
+- Matthew 5:14 — you are the light of the world (chapter named)
+- Ephesians 1:3 — blessed with all spiritual blessings
+- Isaiah 53:5 / 1 Peter 2:24 — by his stripes we were healed (named in substance)
+- Psalm 105:15 / 1 Chronicles 16:22 — touch not mine anointed (named in substance)
+- Ephesians 2:6 — seated with Christ in heavenly places (named in substance)
+- Isaiah 54:17 — no weapon formed against thee (named in substance)
+- 2 Timothy 2:15 — study to show yourself approved (named in substance)
+- Hebrews 9:14 — through the eternal Spirit he offered himself (named in substance)
+
+## Key quotes
+
+- "There is a realm of looking and there is a realm of seeing; they are two different things."
+- "I am commissioned to raise millionaires; I am not commissioned to attract ready-made millionaires."
+- "Every man has a house of planting."
+- "Your system of help is in God's word."
+- "Do not rush to be known; know God, and then God will make you to be known."
+- "Sin is not the gospel."
+- "Preaching sin does not change men from sin; it is the goodness of God that brings men to repentance."
+- "The more you preach sin, the more people sin."
+- "Internalization is where the word of God is brought to a point where you can no longer tell it what to do."
+- "You gain more in the kingdom by speaking God's word to your atmosphere than by keeping quiet."
+- "Great men distribute reality through utterance."
+- "What you have to get by association, you cannot get it through prayer; prayer has its role, association has its role."
+- "No growth should ever make you look down on men."
+- "Internalization is praying for the entrance of the word and the spirit of the word into us."
+- "May your wisdom bank be higher than your anointing bank."
+- "No anointing is independent."
+- "The anointing upon is for others; the anointing within is that anointing that God put there for you."
+- "The ability to retain is more dangerous than to connect."
+- "God does not love any man; he has loved us."
+- "You are using Spirit to escort Spirit."
+- "You can birth encounters; stop waiting for it; you can create it."
+- "Rejecting knowledge is God rejecting you."
+- "If it is only three verses per year, you have shifted in the spirit, compared to going from one conference to the other."
+- "The more of God's word in you, the more of God's dimension in manifestation."
+- "I use tongues to do installation."
+- "It is better you do two verses than to read so much; you can quote Genesis to Revelation, that is not internalized."
+- "Definition two is praying to install, or personalize, or internalize the revelation of God's word in our hearts."
+- "Definition three is praying your life into conformity with the word of God."
+- "If you learn this technology, hearing from God becomes simple."
+- "Definition five is praying for the word of God to have full expression and fulfilment in your life."
+- "Motivation is not the gospel."
+- "You do not wait for growth in the kingdom; you dare and fight for growth."
+- "Let the Scriptures steep from your brain cells into your spirit."
+- "Revival came on the day of Pentecost; there is no coming revival."
+- "The glory of men is in their word; the glory of God is in his word."
+- "The darkness on the inside is superior to the darkness on the outside."
+- "Your arising is the shining."
+- "Going to school is not the criteria for God to use you, but it assists the calling."
+- "What you internalize is what sustains you during storm."
+- "Great men are humble; that is where greatness is."

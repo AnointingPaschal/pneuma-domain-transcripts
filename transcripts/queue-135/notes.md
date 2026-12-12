@@ -1,0 +1,28 @@
+# Notes — Internalizing God's Word Through Prayer: Definitions Two, Three and Five (Queue 135)
+
+- Video: 7Q4QucoS42c, uploaded 2024-05-30, duration 02:54:22 (10462s). Title on YouTube: "Higher Realm Apostolic Network With Pastor Borngreat Clement". Thursday HIRAN Apostolic Network teaching, continuing the previous Thursday's series (Queue 130) on internalizing/installing God's word through prayer; definitions two, three and five are given (he numbers them two, three, then five; no definition four is stated in the captions).
+- Speaker identification: Apostle Borngreat Clement throughout the teaching. Evidence: the YouTube title names Pastor Borngreat Clement; the opening prayer introduces "our Father Apostle B. Clement" and declares the meeting open under his grace; he speaks as host of HIRAN, refers to his wife, children (Zoe, Sophia), his Jos student days, Awka, Pneuma Domain, medical/histopathology training, and the previous Thursday's teaching. Opening prayer and worship are by other voices and are not transcribed.
+- Teaching start: 23:42 — after opening prayer, praise/worship and a short prayer, he begins: "Hallelujah. If you want to clap, just clap very well… Great days are here." The introductory exhortation on seeing, the house of planting and preaching Christ rather than sin is kept as teaching; the series topic is restated at 38:42 ("installation, or internalization, of God's word through prayer").
+- Teaching end: 02:52:23 — the last teaching segment is the humility exhortation ("leave me the way I am. I cannot, because of you, start doing what is not necessary"), after which he moves into financial-favour declarations, prophecy to individuals, June abundance declarations and first-timer welcome. Those are not transcribed.
+- Source: YouTube timed auto-captions (work-b14/chunks-135/), corrected sentence by sentence. Caption quality: poor — Nigerian English and Pidgin heavily misheard, names, places and song fragments garbled. 73 [unclear] remain (see corrections.md); other garbled names/modifiers were rendered by clear sense or dropped rather than guessed.
+
+## Skipped segments (not transcribed)
+
+- 00:00–23:42 — opening prayer, praise and worship ("You are glorious in all your ways", "You are mighty on your throne", "Forever and ever you are God", "Lord I worship you") and a short prayer before he speaks; skipped as worship/prayer.
+- Audience responses throughout ("amen", applause, laughter, call-and-response, "tell your neighbour" exchanges) removed; only the preacher's own teaching words kept.
+- 48:38–49:03 — Sunday destiny-recovery announcement/invitation interleaved with teaching; the announcement sentences are kept only where they carry teaching illustration, the invitation itself is not the teaching.
+- 55:52–55:56 — declaration that four people present have a contract coming their way; skipped as prophecy/declaration to individuals, surrounding teaching on liftings kept.
+- 01:43:16–01:43:52, 01:47:16–01:47:58, 02:23:29–02:24:27, 02:25:11–02:26:43, 02:27:46–02:29:48, 02:30:10–02:33:20, 02:42:26–02:43:20 — sung fragments quoted in illustrations (Christ Embassy songs, "I will sing your praise", "I came by prayer"); singing skipped, the teaching sentences analysing the songs kept.
+- 02:38:31–02:40:02 — led prayer prompts ("Lord, I receive grace for internalization") interleaved with closing exhortation; the prayer-leading is not transcribed as teaching, his explanatory sentences kept.
+- 02:41:41–02:42:15 — personal prophetic word to an individual ("the wind of my favour is carrying you tonight to that destination"); skipped entirely, surrounding teaching kept.
+- 02:45:51–02:49:40 — prophecy/declarations to named individuals (a wife and another man called forward, fresh strength, next phase, battle over), impartation ministration, fresh baptism of fire declarations and blessings; skipped entirely.
+- 02:49:40–02:50:22 — Sunday second-service / destiny-recovery announcements and invitation exhortation; skipped as announcements, humility teaching from 02:50:22 kept.
+- 02:52:23–02:54:22 — financial-favour declarations, prophecy to an individual woman (clothing of anointing, help in three batches), June abundance declarations, closing blessing and first-timer welcome; skipped.
+
+## Gaps and uncertainties
+
+- No long caption gaps; captions run continuously from 00:00 to 02:54:19, but quality is poor throughout, especially names, places, song lyrics and Pidgin asides. 73 [unclear] remain.
+- He announces definitions two and three, then later says "number five definition" with no definition four in the captions; this is rendered as spoken and flagged, not renumbered. Whether a fourth definition was skipped, misnumbered, or lost in captioning cannot be determined from the captions.
+- Names/places decoded with caution or dropped where garbled: the apostle who wrote on the house of planting, his first Awka street, the London pastor whose chair became a tourist centre, his spiritual father, the Lagos pastor in the workers'-meeting illustration, several songwriters/songs, and the governor/usher and Jos-area place names. See corrections.md.
+- Figures and claims are rendered as spoken, corrected only for caption error: one-million cheque, fifty kobo per cement bag, ninety/five percent speaking feedback, forty thousand feet, three million naira in a bag, one hundred and sixty-eight million pastors registered, twelve hours teaching, eleven/twelve years without hospital or drip.
+- Scripture quotations are completed to the standard wording where captions garble them; references he misstates are noted in corrections.md (Luke 4:6-21 for the Nazareth reading, Isaiah 61 for Isaiah 60:1).

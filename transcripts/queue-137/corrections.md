@@ -1,0 +1,58 @@
+# Corrections / uncertain decodes — Queue 137
+
+Caption quality poor to fair in the sermon; Nigerian English and Pidgin heavily misheard, singing largely unintelligible. Uncertain decodes kept as [unclear] in transcript (16) or rendered by clear sense / dropped where the garble was a non-essential modifier:
+
+- Throughout: "newma/numa domain" → Pneuma Domain; "irm/Iran Apostolic Network" → HIRAN Apostolic Network; "jongin/gonging" → Gym-Tonguing; "auction" → unction; "gibon/GI/gideon/gon" → Gibeonite; "almost death" → almost-there; "crook" kept as spoken for crooked; "Borngreat/Bong/b great" → Borngreat Clement; "Remma" → Rhema Clement.
+- 01:25:27 "Salon" dropped as garble; 01:31:02 "school" slogan rendered by sense; 01:35:38 campus lift text-message detail rendered by sense.
+- 01:40:48 "Suka" → Nsukka; "cvon" → CV; "unn" → UNN (University of Nigeria, Nsukka).
+- 01:41:04 "0 years" → ten years by sense (ministry duration); flagged.
+- 01:43:36 "tomation" → automation, rendered generically as God putting the right thing in place.
+- 01:49:41–01:50:13 kidnapping anecdote: "born kidnapper", footpath and bend rendered as spoken/by sense.
+- 01:51:28–01:51:42 national anthem remark garbled; dropped rather than guessed.
+- 01:55:09–01:56:19 inheritance/salary illustration: "fishing" → pressure, "400,000" as spoken; rendered by sense.
+- 01:57:52 "J from NYC" → from NYSC, rounding up postgraduate studies, by sense.
+- 01:59:50 "4,300 and something" kept as spoken; currency inferred as naira in points only.
+- 02:02:07 "IND" → Indomie; spaghetti/Indomie illustration rendered by sense.
+- 02:03:59 "J Cari the medical host" → Jos, medical hostel, by sense; compound location not named.
+- 02:07:15–02:08:24 Indomie preparation illustration (bishop's cap = fried egg, naked Indomie, seasoning) rendered by sense; "brma" → my wife, by sense.
+- 02:10:24 exam/cancer wordplay rendered by sense; "expo" kept as spoken.
+- 02:13:34–02:14:06 university ministry/gratuity passage rendered by sense.
+- 02:16:27 first syndrome name in preview list unintelligible → [unclear]; later lists give blind beggar, Mephibosheth, Esau, Reuben.
+- 02:20:04 "Bishop H" → Bishop [unclear]; 02:20:48 charm spot name → dropped; 02:20:52 "IND" → [unclear].
+- 02:21:02 "mer Le" → Mary Slessor, "calar" → Calabar, by sense.
+- 02:24:33 "almost de" → almost-there; "near sucess" → near-success.
+- 02:29:02 protocol/knocking anecdote trimmed; names dropped.
+- 02:31:21 door/pin aside dropped; 02:32:15 reading anecdote rendered by sense.
+- 02:34:40 "EM jurisdiction" rendered as jurisdiction of the earth; "lead AG of levit" → lineage of Levi.
+- 02:36:08 "flash year and Zender" dropped as garble; vibration/transfer kept by sense.
+- 02:37:07 "molan" dropped; rendered as the only one in your family.
+- 02:38:54 "Revelation 15" corrected to Revelation 1:5–6 alongside 5:10; "bomb" → [unclear] dropped.
+- 02:41:31 communion wine/body aside partly garbled → one [unclear] kept.
+- 02:44:07 "pool of Bida" → pool of Bethesda; John 5:5–8 completed to standard wording.
+- 02:45:47 name-calling aside dropped; punched/injured soul kept by sense.
+- 02:47:59 "no man" analysis rendered by sense; leak-test illustration by sense.
+- 02:50:56–02:51:40 brother/suit/Angola illustration compressed; names dropped, one place reference unresolved in sense only.
+- 02:53:37 "NE man took moda's position" → Haman took Mordecai's position, by sense.
+- 02:55:28 medical grammar ("p p Locus", "spondi") → [unclear] plus spondylosis by sense.
+- 02:57:02 "Pichu" song wordplay dropped; "no one like Jesus" kept.
+- 02:57:51 "Santos" → [unclear] in tongues/rest passage.
+- 03:00:15 "hang at Linton" → hang at lintel level.
+- 03:01:16 "akara/bambar" foods kept as spoken; kunu kept.
+- 03:02:55 "my Baba told you his story" rendered generically; Dubai job, ₦200,000 visa as spoken.
+- 03:04:45 "go a cement water" → cement water tank, by sense; leg break kept.
+- 03:07:31 "Bening" → Benin (the city image for separating Siamese twins), by sense; flagged.
+- 03:10:42 "moo" dropped; liquid fire kept by sense.
+- 03:12:33 "Dr Ziri" → Dr. [unclear].
+- 03:14:03 fake-tongues/spirituality illustration compressed; gestures dropped.
+- 03:19:30 "cut soap for me" kept as spoken (Pidgin for share money/favour).
+- 03:20:44 proposal illustration: place/ethnic reference → [unclear], one further garble → [unclear].
+- 03:22:12 "Chira and Baro" → Chephirah and Beeroth (Joshua 9:17).
+- 03:24:23 "so water" kept as spoken; room 49 as spoken; "man IMO" → [unclear] place, "visit" → [unclear] ambition word.
+- 03:25:32 "V ship" → [unclear]; corps members' allowance passage rendered by sense, one word → [unclear].
+- 03:27:44 "D Kum" → W. F. Kumuyi, "aami" → Adeboye, by sense; flagged.
+- 03:28:14 mango/tree word → [unclear].
+- 03:30:37 "adolat" → idolatry, by sense.
+- 03:31:43 "NM PC" → NNPC; "baar" → Biafra, by sense; flagged.
+- 03:32:46 African nation pulling out of "[unclear]" kept as [unclear] (likely a bloc/currency arrangement, not guessed).
+- 03:44:50 "second Thessalonian 5:17" corrected to 1 Thessalonians 5:17.
+- The 16 [unclear] retained are mostly unresolved names, places and short garbled modifiers listed above.

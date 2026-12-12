@@ -1,0 +1,44 @@
+# Corrections / uncertain decodes — Queue 140
+
+Caption quality poor in the prayer/worship portion and fair-to-poor in the teaching; Nigerian English and Pidgin misheard throughout. No [unclear] remain in the transcript; the decodes below were rendered by clear sense and are flagged here rather than guessed silently:
+
+- Throughout: "prood / pro" → priesthood; "auction" → unction; "bail / bow / bar" → Baal; "gonging / gym talking" → Gymtonguing; "tenant" → tenet (53:56, 55:24, flagged); "born" → burnt where the altar-of-prayer sense requires it (56:30).
+- 50:40–51:27 opening exhortation rendered by sense; "don't fake silence in his presence his weakness" → "do not fake silence in His presence. It is weakness" (flagged).
+- 52:08–52:11 "you could feel that the a is carrying you" → "the atmosphere is carrying you" (flagged).
+- 52:24–52:27 "don't allow anybody glor your own home" rendered generically as "do not allow anybody to take your own place" (flagged; original garbled).
+- 53:44–53:50 "I call Z you know the scientific name for me Zim" → Zea mays, the scientific name for maize (flagged).
+- 54:12 "on going inable you have engine breakdown" → "on the journey you have engine breakdown" (flagged).
+- 55:06 "they are stri" → "they are strict" (flagged).
+- 55:58–56:21 goat-fat illustration rendered by sense; "junk we end up going it with it dining" → "we end up going with it, dining to eat it" (flagged).
+- 56:52 "can I have amplify from here" → "Can I have amplification from here?" (flagged).
+- 57:04 "there a prophetic Sans around it" → "There is a prophetic stance around it" (flagged).
+- 57:32–57:35 "say I hear something this morning to don't be surprised if I'm a twin" rendered by sense (flagged).
+- 58:22–58:27 "bistan the seventh day of the gym talking here will Jam everybody want because they have pile up" → "By the seventh day of the Gymtonguing, this place will jam. Everybody wants to come because they have piled up" (flagged).
+- 58:51 "you have only three voice" → "only a small voice" (flagged).
+- 59:17–59:20 "the word of you born into another product" → "The word is born into another product" (flagged).
+- 59:58–01:00:04 woman's-eyes illustration rendered by sense; "is an it point" → "It is an entry point" (flagged).
+- 01:00:18–01:00:26 "you went to Fidelity move all your money to First Bank" kept as captioned (Fidelity Bank, First Bank; flagged).
+- 01:00:40–01:00:44 "so you don't Born Again repent even catch up this" rendered by sense (flagged).
+- 01:01:20–01:01:24 "when you hear Bishop do you know how many years of priesthood have cultivated" → "When you hear of a bishop, do you know how many years of priesthood I have cultivated?" (flagged).
+- 01:02:17–01:02:28 he cites "1 Corinthians 5:17" for "pray without ceasing"; the verse is 1 Thessalonians 5:17 — rendered as spoken, corrected reference given in points.md.
+- 01:03:29 "Ahab was a president like tinu" → Tinubu (flagged).
+- 01:04:20–01:04:25 "as a then who wasn't born again Christ does not live in him" → "Even then, Elijah was not born again; Christ does not live in him" (flagged).
+- 01:05:27 "because you areala the firstborn" → "because you are the firstborn" (flagged).
+- 01:06:19–01:06:29 "why are you following that b… they don't even know my call you go bong" rendered by sense as following that man / my calling / Borngreat (flagged).
+- 01:07:38–01:07:43 "we think about a thing P the thing has come to pass because there is a conu atmosphere" → "You think about a thing, and the thing has come to pass, because there is a conducive atmosphere" (flagged).
+- 01:07:50 "let me do and release you" → "Let me round up and release you" (flagged).
+- 01:08:13–01:08:18 "a man who is a priest of B himself Ed B so Jezebel father's name is Ed B" → Ethbaal (1 Kings 16:31; flagged).
+- 01:08:26–01:08:28 "this Ahab began where but because of the worship of B he deviated" → "began well, but… he deviated" (flagged).
+- 01:08:36–01:08:45 "trace it back to seon to sidon a sidon the fifth wife of Solomon is a sidon" → Sidon / Sidonian (flagged).
+- 01:08:57 "do away with all OB obiously" rendered generically (flagged).
+- 01:09:28 "there was calling of bar" → "a calling of Baal" (flagged).
+- 01:10:43–01:10:52 "go to where zaret the zaret sidon is the capital of zarap the mouth of adero" → Zarephath of Sidon; his "capital" statement rendered by sense (see notes.md; flagged).
+- 01:12:22–01:12:28 "depend on that little aspect of faith to bring the whole D po" → "bring the whole downpour" (flagged).
+- 01:12:37–01:12:44 "some principle have knowing is when you don't have root… any form of teaching and cess move you" rendered by sense (flagged).
+- 01:12:47 "seeing them from the eye of gazar" → "from the eye of the word" (flagged).
+- 01:13:09–01:13:19 "intellectual press… place your grammar end" → "intellectual pressure… place your grammar aside" (flagged).
+- 01:13:21–01:13:27 "there's a place that c him and and charm" rendered by sense (flagged).
+- 01:13:47–01:13:56 "I just prophesy to a family My Eyes Are Open do you see what to place" → "do you see what took place?" (flagged).
+- 01:14:55–01:15:12 "blind bmus" → blind Bartimaeus; "your faith have made EV" → "Your faith has made you whole" (flagged).
+- 01:15:27–01:15:32 "glory took over and handar what do you want" → "glory took over, and asked, 'What do you want?'" (flagged).
+- 01:15:50–01:15:57 "say my priesthood my priesthood is time in sure standing" → "My priesthood is standing sure" (flagged).
