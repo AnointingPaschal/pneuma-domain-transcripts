@@ -34,4 +34,3 @@ Speaker: Pastor Mathias Okoh (Guest Minister) · Uploaded 17 November 2020 · Pr
 ## Key quotes (as captioned)
 
 - "God only shows His goodness, His kindness to humanity because of Jesus Christ."
-- "You will never be a victim of deception."
