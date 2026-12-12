@@ -1,0 +1,17 @@
+# Corrections / uncertain decodes — Queue 243
+
+Caption quality is poor throughout: Nigerian English and Pidgin badly misheard, worst on names, places and figures. The teaching was decoded sentence by sentence by sense and context; 20 [unclear] markers remain. Nothing was invented for skipped material. Significant decodes:
+
+- 19:48–20:10 captions mishear "Genesis 4:20"; the content read is Genesis 40:20-23, used throughout. "Isaiah 9" named for both Isaiah 9:6 and 9:2; Matthew 4:16 named explicitly.
+- 21:08 "secret riches of the Gentiles" — no reference named; matched tentatively to Isaiah 45:3 (hidden riches of secret places). 21:51–21:55 place/word unclear, rendered "Put it generally before the world"; 22:09 "so-and-so civil case" and 22:14 "your account" (possibly PayPal) rendered by sense; one [unclear] at 22:24.
+- 23:25–23:38 siren/police illustration partly unintelligible, two [unclear] retained; 24:00–24:08 woman/weave aside omitted as fragment, one [unclear] retained; 25:45 group/place name rendered "New Domain" as heard, one [unclear] retained.
+- 29:58–30:03 chunk join: "this is testing of [unclear]" is cut off in captions and the next recoverable sentence is the tithes-in-trillions line; left as recorded, not completed by guesswork.
+- 30:27 "hundreds of companies" and "fifteen of my companies" kept as spoken. 31:06–31:23 Bishop unnamed in captions; the white woman employer/interpreter story kept without names.
+- 34:29 the newly announced professor's name is garbled and omitted; 34:39 outreach place omitted. 35:26–35:38 UNN visitation details partly garbled, one [unclear]. 36:52–37:10 Chevron, NPC, Securities and Exchange Commission and EFCC kept as captioned.
+- 37:23–37:49 hometown/excursion place names garbled, one [unclear]; 38:59–39:10 Andrew's place garbled, [unclear] retained; 40:49–40:54 online-message name/place generalised; 41:22–41:41 governor-summons anecdote rendered cautiously with [unclear]; 41:46–42:07 masquerade passage read as village masquerades patronised by crowds.
+- 42:38–42:41 purpose of the 1,500 kept for children garbled, [unclear] retained; 43:49–44:12 village name and rotation/punishment passage generalised. 46:43–46:54 angelic-lineage names garbled; the whole declaration was skipped and names not reproduced.
+- 48:40 one phrase garbled, [unclear] retained; 49:01, 49:50 place/mechanic details garbled, [unclear] retained, Abuja kept as captioned; 50:02 "cooler", 50:25–50:32 zobo/kunu/pineapple and 51:22–51:29 sixteen bottles / two thousand decoded from context.
+- 52:35 "pidot 54" read tentatively as "Peugeot 504". 53:25–53:46 hotel locations garbled, [unclear] retained; figures forty thousand a night and seventy-five (thousand) kept as captioned.
+- 57:42–58:47 the Apostle in the Zambia story is unnamed in captions and omitted; "Borngreat" decoded from "bony face / bny face"; 58:53 and 59:07 place names garbled, [unclear] retained.
+- 59:43–01:00:59 closing exhortation: "NEPA will take the light" decoded confidently by sense; Super Story character names unintelligible, two [unclear] retained; "Apostle Dan" and "Pneuma DomainTV" decoded from "apost Dan" / "PR TV", the station name an inference from context; "give Him priority" pronoun not fully clear in captions; the Super Story antecedent at the join was restored from the immediate context.
+- Prophecies, declarations to individuals, testimonies and announcements were omitted rather than corrected; ranges are listed in notes.md.

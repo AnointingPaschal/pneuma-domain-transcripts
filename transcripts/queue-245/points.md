@@ -1,0 +1,152 @@
+# Notable Points — Staying In Victory: 7 Areas of Assured Victories
+
+Speaker: Apostle Borngreat Clement · Uploaded 3 October 2024 · Preaching 26:03 – 03:07:49
+
+## Points
+
+- **Seven areas from Isaiah 59** — The church sings many victory songs, but he opens a series on seven areas of assured victory drawn from Isaiah 59 from verse 1 downward. The victory was obtained for us and given to us, not achieved by effort.
+- **Older than Satan** — The first Adam was created in God's realm and then formed on earth; believers dwelt in God in all generations (Psalm 90:1-2), so being born again implies a born before, and the devil is not our mate. Jesus is the way, not a way maker, and God works in us to will and to do.
+- **Life after the mistake** — There is hope for a tree cut down that it will sprout again. The gospel is not for fault-finding; at every crossroad of life there is a road to the cross, and things are brought forth from God's realm as the mountains were brought forth.
+- **Grace given before the world began** — Genesis 1:26 was the proposal and Genesis 2:7 the formation, by Jesus the LORD. Second Timothy 1:9: saved and called not by works but by grace given in Christ before the world began, so the journey did not begin at Pentecost.
+- **Area one: no longer estranged** — Isaiah 59:1-2 is the first area: God's hand is not shortened and His ear is not heavy, but iniquities, a generational pile-up bigger than sin, separated man from God. In Christ that middle wall is removed and the believer is no longer estranged in sins and iniquities.
+- **God wanted a family** — Abba means Daddy. God always wants a family, not a membership, illustrated by his toddler who fellowships over a malt drink and by his own salvation on 21 May 1999, backsliding at school and calling in 2004.
+- **John and the Gnostics** — First John 1:8 was addressed to Gnostics claiming no sin, while 1 John 3:9 says whoever is born of God cannot sin because His seed remains. John had handled the Word of life because Jesus came to handle sin.
+- **Paradise emptied** — Lazarus rested in Abraham's bosom, Jesus preached to the spirits in prison and released the Old Testament saints, who rose and appeared in Jerusalem, and a cloud received Him as He led the parade to heaven's gate. Psalms 22, 23 and 24 were David's one-night vision of cross, resurrection and entry.
+- **The exchange on the cross** — Jesus hung naked so we can be clothed with glory, drank the bitter vinegar and said, "It is finished," and blood and water flowed from His side. The separation of Psalm 22:1 was Isaiah 59's iniquity laid on Him, now fulfilled.
+- **Justified and at peace** — Romans 5:1: justified by faith, declared not guilty though guilty, we have peace with God. At Passover the angel saw only the blood, not performance; our duty is to behold the Lamb of God who takes away the sin of the world.
+- **Born of God, complete in Christ** — Born again of incorruptible seed, begotten by the word of truth, born not of man's will but of God, we have received of His fulness, grace and truth, and are complete in Christ. Reckon yourselves dead to sin; sin shall not have dominion, for you are not under law but under grace.
+- **Accepted, unseparated, hidden** — No condemnation, accepted in the Beloved, and if God be for us who can be against us; nothing can separate us from His love and we are more than conquerors. Put on Christ as a masquerade puts on its regalia, for your life is hid with Christ in God and no devil can unwrap God to reach you.
+- **Zoe, not Satan-consciousness** — This life is the life of God, Zoe, not the life of a goat slaughtered at Christmas. Believers are defeated by Satan-consciousness; learn Christ, look unto Jesus, and let God speak thought to thought while Satan tries to choke the seed of the word with cares.
+- **Not imputing trespasses** — God was in Christ reconciling the world, not imputing their trespasses, so do not preach a sin God does not impute; morality is not the gospel and Jesus is the visa to heaven, as Cornelius, Rahab and the jailer's households show.
+- **Grace is the cure, not the cause** — Romans 6:1-2: God forbid continuing in sin. Grace did not cause sin, as medicine did not cause malaria. God was in Christ so that He can be in me now; Christ in you means heaven passes through you to earth, and eternity is set in your heart.
+- **Filled, authorised, rightly seeing** — Be filled with the Spirit as a drunkard is controlled by wine, use the authority of Luke 10:19 instead of asking God to do what He authorised, beware negative-only prophets like the four hundred, and guard the mind, for as a man thinks in his heart so is he and you become who you behold.
+- **Seated far above** — David saw the cross, the Shepherd and the triumphant entry; God raised us and seated us with Christ far above principalities and powers. Assured victory number one is that sin is no longer your problem, for the Lamb takes away the sin of the world and the law could not do it.
+- **Law or grace, one hundred percent** — James 2:10: offend in one point of the law and you are guilty of all, so the law road demands one hundred percent. Psalm 23's four "He"s show His effort, not David's; Jacob's rod became a staff, and only the staff of experience is transferable.
+- **Sin condemned in the flesh** — Romans 8:3: what the law could not do, weak through the flesh, God did by sending His Son and condemning sin in the flesh. The handwriting of ordinances was nailed to the cross, God remembers sins and iniquities no more, and He who knew no sin was made sin that we might be made God's righteousness.
+- **No condemnation, rejoice** — God did not send His Son to condemn the world but to save it, and Christ died for the ungodly while we were without strength. New wine is not put in old bottles, grace brings salvation, and the believer rejoices always, for Jesus was given a name above every name and the Lamb was slain before the foundation of the world.
+- **Finished works and rest** — The works were finished from the foundation of the world, so God is not still building mansions in heaven. The righteousness of God without the law is manifested by faith of Jesus Christ upon all who believe, with no difference, and the Father in Luke 15 never called his younger son prodigal.
+- **Give, do not pay** — Abraham gave tithes in Genesis 14, and Malachi says bring, not pay; so give your tithe. Study to show yourself approved, receive abundance of grace and the gift of righteousness, and come boldly to the throne of grace.
+- **Righteousness without religion** — Righteousness is credited like hotel Wi-Fi you did not pay for, and it must be balanced against self-righteousness and religion, including dress moderation. Point two, previewed for next week, is the fear of God as holy reverence and the assurance of salvation: run to God, not from Him.
+
+## Scripture references
+
+- Isaiah 59:1-2 — the Apostle opened the series from this chapter, announcing seven areas of assured victory drawn from it.
+- 1 Corinthians 15:57 — the Apostle used it to show that victory is given by God through Jesus Christ, not obtained by the believer's effort (quoted in substance).
+- Romans 5:8 — while we were yet sinners, Christ died for us, so the believer should focus on Jesus who already loved him rather than on who is fighting or disliking him (quoted in substance).
+- Genesis 1:26-27 — the first Adam was created in God's image in God's realm before he was formed on earth, so the believer's true existence predates earthly birth and the devil is not his mate (quoted in substance).
+- Genesis 2:7 — the LORD God formed man from the dust, which the Apostle read as Jesus forming the earthly aspect of the man who already existed spiritually.
+- Psalm 90:1-2 — believers dwelt in God in all generations before coming to earth, so coming to Christ is a return, and as the mountains were brought forth, so money, marriage, beauty and divine health can be brought forth from that realm.
+- John 3:3 — being born again implies there was a born before, a prior existence in God's realm that Jesus came to restore (quoted in substance).
+- John 14:6 — Jesus is the way, not merely a way maker, so the believer in Him does not hunt for a way out; He is also the visa and access to the Father, and good works alone cannot take a man to heaven (quoted in substance).
+- Philippians 2:13 — God works in the believer both to will and to do of His good pleasure, so even a step others call wrong will be perfected by Christ in you, including in a difficult marriage (quoted in substance).
+- Job 14:7-9 — there is hope for a tree cut down, that it will sprout again; in the same way a life can be picked up from its remnants and built again after a mistake (quoted in substance).
+- Romans 10:9 — confessing the Lord Jesus proves, in the Apostle's reading, that the LORD who formed man in Genesis was Jesus, so Jesus is not a recent arrival (quoted in substance).
+- 2 Timothy 1:9 — believers were saved and called with a holy calling, not according to their works, but according to grace given in Christ Jesus before the world began, so their journey did not begin at Pentecost.
+- John 3:16 — God so loved, in the past tense: He already loved you and fished you out of the world system, which is why this well-known verse is only the beginning of the gospel.
+- 2 Corinthians 5:19 — God was in Christ reconciling the world, not only the church, unto Himself, not imputing their trespasses, so the preacher must not preach a sin God does not impute; morality is not the gospel.
+- Romans 8:15 — the believer cries Abba, Father — Daddy — unlike the unapproachable God of the old order, because God always wanted a family, not a membership (quoted in substance).
+- Genesis 3:8 — even after the fall God came walking to Adam in the cool of the day, so the fall could not stop fellowship from God's side (quoted in substance).
+- 1 John 1:8 — john wrote this to the Gnostics who claimed no sin; the Apostle set it beside John's other statements to show the same apostle addressed different audiences (quoted in substance).
+- 1 John 3:9 — whoever is born of God cannot sin because His seed remains in him; the born-again man, not the Gnostic claimant, is the one John describes here (quoted in substance).
+- 1 John 1:1 — john had heard, seen and handled the Word of life, because Jesus came in the flesh to handle sin itself (quoted in substance).
+- Luke 16:22-23 — lazarus was carried to Abraham's bosom and the rich man saw him across the divide, which the Apostle used against teaching that denies hell and the place of the dead (quoted in substance).
+- 1 Peter 3:19 — Jesus went and preached to the spirits in prison and released the Old Testament saints who had waited in Paradise (quoted in substance).
+- Matthew 27:52-53 — quoted in substance; he said "Matthew 24" in the teaching, but the resurrected saints appearing in Jerusalem are recorded here (quoted in substance).
+- Hebrews 12:1 — the cloud of witnesses is not a physical cloud; the released saints surrounded the ascension as witnesses (quoted in substance).
+- Acts 1:9 — a cloud received Jesus at the ascension as He led the parade of released saints to heaven's gate (quoted in substance).
+- Psalm 24:7 — david saw the triumphant entry, the gates lifting up their heads for the King of glory; Psalms 22, 23 and 24 were one night's vision of cross, resurrection and entry (quoted in substance).
+- Psalm 22:1 — david foresaw the cross in the cry of forsakenness; that separation was the Isaiah 59 iniquity laid on Jesus, now fulfilled, so there is no more partition for the believer.
+- John 19:29-30 — Jesus drank the bitter vinegar and said, "It is finished," in a substitutionary exchange, so the believer need not keep taking bitter drugs of condemnation (quoted in substance).
+- John 19:34 — blood and water came from His pierced side, so laboratory results cannot define the believer's life (quoted in substance).
+- John 3:6 — that which is born of the Spirit is spirit, so the believer should affirm his spirit nature rather than his flesh (quoted in substance).
+- Romans 5:1-2 — being justified by faith, declared not guilty though guilty, the believer has peace, shalom, with God and access by faith into the grace wherein he stands.
+- Exodus 12:13 — at Passover the angel of death saw only the blood on the doorposts, not the people's quarrelling or righteousness, because grace is not performance (quoted in substance).
+- John 1:29 — the believer's duty is to behold the Lamb of God who takes away the sin of the world; whatever the Lamb did to sin is the believer's passport, and sin was properly handled.
+- 1 Peter 1:23 — the believer is born again of incorruptible seed, by the word of God which lives and abides for ever (quoted in substance).
+- James 1:18 — of His own will God begat us with the word of truth, so the new birth is His doing, not man's (quoted in substance).
+- John 1:13 — the believer was born not of blood, nor of the will of the flesh, nor of the will of man, but of God (quoted in substance).
+- John 1:14 — the Word was made flesh and dwelt among us, full of grace and truth (quoted in substance).
+- John 1:16-17 — of His fulness we have received grace in fullness, not part payment; the law was given by Moses, but grace and truth came by Jesus Christ (quoted in substance).
+- Colossians 2:10 — the believer is complete in Christ, and outside Him incomplete and in need of rules (quoted in substance).
+- Romans 6:11 — reckon yourselves dead indeed unto sin: it is a matter of consciousness and awareness of what Christ has done.
+- Romans 6:14 — sin shall not have dominion over you, for you are not under the law but under grace.
+- Romans 8:1 — there is now no condemnation to them which are in Christ Jesus (quoted in substance).
+- Ephesians 1:6 — the believer is accepted in the Beloved, not by his own performance (quoted in substance).
+- Romans 8:31-32 — if God be for us, who can be against us; He who spared not His own Son will freely give us all things, and the revelation of that love keeps a man from sin (quoted in substance).
+- Romans 8:37-39 — in all these things we are more than conquerors through Him who loved us, and nothing in his expanded list can separate us from the love of God (quoted in substance).
+- Romans 13:14 — put on the Lord Jesus Christ, as a masquerade puts on its regalia and knows who it is; the believer lives conscious of being inside Christ (quoted in substance).
+- Colossians 3:3 — your life is hid with Christ in God: God wrapped your life inside Christ and Christ inside Himself, so no devil can unwrap God to reach you (quoted in substance).
+- Ephesians 4:20 — you have not so learned Christ: learning must be Christocentric, not church-, doctrine- or general-overseer-centric (quoted in substance).
+- Hebrews 12:2 — looking unto Jesus, not unto a general overseer, for none of them died for you (quoted in substance).
+- Jeremiah 29:11 — God knows the thoughts He thinks toward you, and in the New Testament He communicates thought to thought; Satan pollutes the mind's thoughts to choke God's voice, so choose one thought on Him (quoted in substance).
+- Colossians 3:2 — set your affection on things above, not on things on the earth, and your root grows upward (quoted in substance).
+- Luke 8:11 — the seed is the word of God, and Satan comes with temptation and cares, such as finances and borrowing, to choke the word (quoted in substance).
+- Acts 10:44 — cornelius was devoted and gave alms and saw an angel, yet Peter still had to be sent to him; while Peter spoke, the Holy Ghost fell on his household and they were saved (quoted in substance).
+- Acts 16:31 — the jailer was told to believe on the Lord Jesus Christ, and he and his household were saved (quoted in substance).
+- Joshua 2:18 — rahab's scarlet line in the window was a type of the blood, and she and her household were brought out and saved; the preacher brings out the good, he does not condemn (quoted in substance).
+- Romans 6:1-2 — God forbid that we continue in sin that grace may abound; grace is the cure for sin, not its cause, as medicine is not the cause of malaria (quoted in substance).
+- Colossians 1:27 — christ in you, the hope of glory: the believer was saved not primarily to go to heaven but for heaven to pass through him to earth daily in souls, healing and deliverance (quoted in substance).
+- Ecclesiastes 3:11 — God has set eternity in the believer's heart, so the life of God and heavenly territory are in him now, in Christ (quoted in substance).
+- Ephesians 5:18 — be not drunk with wine but filled with the Spirit: as a drunkard is controlled by alcohol, the filled believer is controlled by the Spirit, and the rising temperature drives out demons and sickness (quoted in substance).
+- Luke 10:19 — Jesus gave authority over all the power of the enemy, so the believer should use it and not ask God to do what He has authorised; Satan seeks permission like a lawyer, even in dreams (quoted in substance).
+- 1 Kings 22:6 — four hundred prophets gave one king the same negative message, a warning against negative-only prophecy and its confirmation trap (quoted in substance).
+- Proverbs 23:7 — as a man thinks in his heart, so is he; a pampered dream becomes reality because the mind is the battleground (quoted in substance).
+- James 1:23 — a man beholding his face in a mirror becomes who he looks at, so train your eyes on Jesus (quoted in substance).
+- Genesis 3:6 — the serpent made Eve see the tree of the knowledge of good and evil, and seeing preceded her fall (quoted in substance).
+- Genesis 13:11 — lot separated from Abraham because of riches and the quarrel of herdsmen, choosing the plain for himself (quoted in substance).
+- Psalm 23:1-4 — david saw the resurrected Shepherd: the four "He"s show His effort, not David's — He makes me lie down, leads me, restores my soul and leads me in paths of righteousness, and His rod and staff comfort me in the valley.
+- Ephesians 2:6 — God raised us up together and made us sit together in heavenly places in Christ Jesus, far above principalities and powers, and meditation installs that reality (quoted in substance).
+- Romans 8:3 — what the law could not do, weak through the flesh, God did by sending His own Son in the likeness of sinful flesh and condemning sin in the flesh; the law has a limitation, and sin was properly handled.
+- James 2:10 — whoever keeps the whole law and offends in one point is guilty of all, so using the law requires keeping it one hundred percent.
+- Genesis 3:9 — God called to Adam, "Where art thou?", coming to the man who hid, which shows effortless grace from Genesis (quoted in substance).
+- Genesis 3:15 — the seed of the woman shall bruise the serpent's head; that word hovered for thousands of years until Gabriel pushed it into Mary's womb (quoted in substance).
+- Psalm 1:1-3 — the blessed man does not stand in the counsel of the ungodly but delights in the word, like a tree planted by the rivers, staying in the word rather than in breaking news (quoted in substance).
+- Psalm 37:23 — the steps of a good man are ordered by the LORD, so the believer's path is ordered by Him, not by himself (quoted in substance).
+- Isaiah 61:7 — for your shame you shall have double, God's answer to disgrace (quoted in substance).
+- 1 John 4:4 — greater is He that is in you than he that is in the world (quoted in substance).
+- Genesis 28:16-17 — jacob woke at Bethel, the house of God, but years later knew the God of the house; many know the house and its activities but do not know God (quoted in substance).
+- Genesis 32:28 — jacob's name was changed to Israel when his hip was put out of joint; the rod became a staff, and only the staff of experience is transferable (quoted in substance).
+- 1 Samuel 3:10 — God called Samuel in Eli's house, showing, in the Apostle's reading, how God reported to Eli through Samuel in the old order (quoted in substance).
+- Romans 10:4 — christ is the end of the law for righteousness to everyone who believes (quoted in substance).
+- 2 Corinthians 5:21 — he who knew no sin was made sin for us, that we might be made the righteousness of God in Him; the believer is sinless and declared not guilty (quoted in substance).
+- Colossians 2:14-15 — the handwriting of ordinances was blotted out and nailed to the cross, and principalities and powers were spoiled and triumphed over openly (quoted in substance).
+- Hebrews 8:12 — God will be merciful to their unrighteousness, and their sins and iniquities He will remember no more (quoted in substance).
+- Hebrews 9:4 — the ark held the manna and Aaron's rod under the mercy seat, a picture of mercy covering the law's demands (quoted in substance).
+- John 3:17 — God did not send His Son into the world to condemn the world, katakrima, but that the world through Him might be saved, so stop condemning yourself and others.
+- Romans 5:6 — when we were yet without strength, in due time Christ died for the ungodly; sin attracted Him rather than repelling Him (quoted in substance).
+- Matthew 9:17 — new wine is not put into old bottles; Jesus did not come to pour the new wine of grace into the old wineskin of law (quoted in substance).
+- Matthew 5:21 — "Ye have heard that it was said by them of old time" — Moses said, and Jesus says otherwise; the two are not in agreement (quoted in substance).
+- Luke 19:5 — Jesus went to Zacchaeus' house and ate there, and the Pharisees hated Him for it, because they represent the law (quoted in substance).
+- Luke 5:8 — peter, seeing the catch of fishes, said, "Depart from me, for I am a sinful man"; the miracle came before belief, because grace brings men to salvation (quoted in substance).
+- Titus 2:11 — the grace of God that brings salvation has appeared to all men; grace brings salvation, not wrath (quoted in substance).
+- Matthew 6:26 — the birds are fed and the lilies decorated by God; how much more will He care for you (quoted in substance).
+- Matthew 11:19 — Jesus eating with sinners was called a glutton and a winebibber by those who represented the law (quoted in substance).
+- Acts 5:5 — ananias fell down dead for lying, while liars today live, because of grace (quoted in substance).
+- Acts 9:3-4 — the light from heaven on the Damascus road sharpened Saul beyond the twelve, because God met him by grace (quoted in substance).
+- Philippians 4:4 — rejoice in the Lord always, and again I say, rejoice (quoted in substance).
+- Philippians 2:6-9 — Jesus humbled Himself and did not count equality with God robbery, and God gave Him a name above every name, a name, in the Apostle's teaching, coronated before creation (quoted in substance).
+- Revelation 13:8 — the Lamb was slain from the foundation of the world, so the cross was the acting out of a script written in the eternal realm (quoted in substance).
+- 1 Samuel 17:45 — david came against Goliath in the name of the LORD of hosts, using the Name like a cheque withdrawn from the eternal realm (quoted in substance).
+- Hebrews 4:3 — the works were finished from the foundation of the world, so there is no mansion God is still building in heaven; the believer rests in finished works (quoted in substance).
+- Judges 13:5 — samson was a Nazarite from the womb and his hair was the place of his consecration; every man has a place of consecration (quoted in substance).
+- Romans 3:21-22 — the righteousness of God without the law is manifested, witnessed by the law and the prophets, even the righteousness of God by faith of Jesus Christ unto and upon all who believe, with no difference.
+- 1 Corinthians 1:30 — christ Jesus is made unto us wisdom, and righteousness, and sanctification, and redemption.
+- Luke 15:20-24 — God never called the younger son prodigal; the Father ran to him, restored him and made merry, because God is a loving Father and there is no condemnation (quoted in substance).
+- Malachi 3:10 — the tithe is brought into the storehouse; the Bible does not say pay your tithe, so give your tithe (quoted in substance).
+- Genesis 14:20 — abraham gave tithes of all, the law of first mention: Abraham gave, so the believer gives rather than pays (quoted in substance).
+- 2 Timothy 2:15 — study to show yourself approved unto God, a workman who needs not be ashamed; leave religion and come into study (quoted in substance).
+- Romans 5:17 — those who receive abundance of grace and of the gift of righteousness shall reign in life by Jesus Christ; righteousness is a gift and a right standing, one of God's three gifts with eternal life and the Holy Ghost (quoted in substance).
+- Hebrews 4:16 — come boldly to the throne of grace to obtain, lambano, mercy and find grace to help in time of need, on the pages of Jesus' finished work (quoted in substance).
+- Proverbs 9:10 — the fear of the LORD is the beginning of wisdom: fear means holy reverence, not hiding from God, so run to Him and rest in confidence and assurance of salvation (quoted in substance).
+## Key quotes
+
+- "The victory was obtained for us; it was given to us."
+- "The gospel is not for fault-finding; it is not for fault-seeking. It is for always understanding that at every crossroad of life, there is a road to the cross."
+- "God always wants a family. God's goal is to have a family, not a membership."
+- "Your life is hid with Christ in God: God wrapped your life inside Christ and Christ inside Himself, so no devil can unwrap God to reach you."
+- "Grace is the cure for sin, not the cause of sin."
+- "God was in Christ so that He can be in me now."
+- "You become who you look at, so train your eyes on Jesus."
+- "Sin is no longer your problem. Iniquity is not the problem; that is what Jesus died for."
+- "The works were finished from the foundation of the world, so the believer rests in finished works."
+- "Fear of God is holy reverence: run to God, not from Him, and rest in confidence and assurance of salvation."

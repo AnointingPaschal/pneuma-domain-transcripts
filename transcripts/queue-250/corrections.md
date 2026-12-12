@@ -1,0 +1,59 @@
+# Corrections / uncertain decodes — Queue 250
+
+Caption quality: poor to fair. Nigerian English and Pidgin are misheard throughout, names and place names are frequently garbled, and there is a caption gap with no text at 01:42:00–01:42:46. Every sentence was decoded by sense; unrecoverable fragments were omitted or marked [unclear] (3 in the body) rather than guessed. Significant decodes below, by timestamp; full chunk-level lists are in work-b25/draft250-a-notes.md through draft250-e-notes.md.
+
+- 31:52 "Pastor de" → Pastor Adeboye (tithe/hell correction, "Daddy… my grandfather in the Lord"). High confidence; name not fully captured.
+- 31:27 "big Anglican C" → a big Anglican church. High.
+- 32:22 "listen or got take your seat back" → "Listen, I was wrong; take it back." Medium.
+- 33:05 "stretch your hand towards me that won't deviate tonight" → "I will not deviate tonight, and I will teach gradually." Medium.
+- 34:38–34:50 declaration to nineteen people and "mega, mega [unclear]" clause — removed entirely as a declaration to individuals; this also removed one [unclear].
+- 37:00 apostle's name before "every revelation is progressive" unintelligible — name omitted. Low on the name.
+- 37:12–38:13 science/asteroid passage decoded in sense; exact figures unverified. Medium.
+- 38:36 "put a prison" → put a serpent on it (Numbers 21). High.
+- 38:44 "in John 13" → John chapter 3 (John 3:14). High that John 3:14 is meant.
+- 39:57 "darkness is defined as absence of" completed "absence of light" from the next chunk's continuation. High.
+- 40:26 "clocking 13040" → clocking one hundred and thirty and one hundred and forty (ages). Medium-high.
+- 43:13 "killing gold foul" → killing goats and fowls. High. 43:18 "habes" → herbalists. Medium.
+- 44:52 "human phys… in the media" → human faeces dropped in the middle of the walkway. Medium-high.
+- 45:31 "I'm from Ki state… I'm a Zion" → "I am merely from Kogi State; I am a Zionite." Medium; "Zionite" is a guess at a cut-off word.
+- 46:15 "Global flame" phrase undecodable — omitted rather than guessed. Low.
+- 47:05 school "SK" scheme → kept generic as "a scheme to chase". Low-medium.
+- 48:25 "gift of ad ation" → gift of administration. High.
+- 51:42 brother's name and church name omitted; place rendered Kubwa. Medium/low.
+- 52:41 "Taco Inaba" → Taraba. Medium.
+- 55:55 title joke rendered "I still respect their title". Low-medium.
+- 1:05:36 auntie/Paulina Pidgin dialogue rendered in sense. Medium.
+- 1:15:42 "meano generator" → Mikano generator; 1:16:21 "shakar" → shakara. High.
+- 1:19:35 "15 bses carrying crate of egg" → fifteen buses carrying crates of eggs. Medium.
+- 1:19:56 chunk cut off mid-sentence — closed with his repeated point (vision pictured, retouched, enlarged daily) as a complete sentence.
+- 1:20:35 "Apostle bong Clem" → Apostle Borngreat Clement. High.
+- 1:25:59 "rabina" → Ribena; 1:31:59 "chaku" → charcoal; 1:50:13 "aam" → akamu; 1:50:30 Roban stores, Shoprite. High.
+- 1:29:43 reference captioned John 1:11, words quoted are John 1:12 — true reference kept.
+- 1:35:12 Dubai buying-trip line, 1:35:58 "grammar" → grandmother, 1:36:39 place name generalised, 1:37:48 "this Mage" → this car. Medium to low-medium.
+- 1:41:37–1:41:45 largely garbled; only the clear teaching rendered. Low for omitted clause.
+- 1:43:19 "do her byby" → "did her baby [unclear]". Low; [unclear] kept.
+- 1:44:52 "soot" → Sokoto; 1:45:51 "my GT" → GTBank; 1:46:17 "bouchi" → Bauchi. Medium-high to high.
+- 1:49:04 "cheesy" → Chizzy; 1:49:29 "discip" → disaster. Medium/low-medium.
+- 1:51:46 name unrecoverable — "I called [unclear]". 1:51:48 "ghosta around Kua" → Coasters around Kuje. Medium.
+- 1:53:16 "glycolitic pathway" → glycolytic pathways. High. 1:55:37 → Big Brother Naija. Medium.
+- 1:56:32 classmate's origin unrecoverable — "[unclear] in postgraduate in Jos". Jos high.
+- 02:02:49 slide heading unclear — rendered simply "we are dealing with vision". Medium.
+- 02:03:45 ticket company name dropped; 02:04:41 place/hotel names dropped. Medium.
+- 02:05:43 filling-station figures kept as captioned (40k + 60k = 100k). High on sense.
+- 02:08:58 gate sign and "fifty-nine billion dollars" as captioned. Medium-high.
+- 02:09:45 reference captioned Job 3:24, words quoted are Job 3:25 — true reference kept.
+- 02:11:33 fractionating column, crude-oil distillation, cracking, gym-tonguing, flash point decoded. High.
+- 02:12:27 "attend domain… that P fire" → Pneuma Domain, pastor of fire. Medium-high.
+- 02:14:18 London dressing-police illustration; some detail dropped as unintelligible. Medium.
+- 02:15:44 place names (likely Emene/Abakpa area) unintelligible — rendered generically. Low on names, high on sense.
+- 02:18:38 glass cathedral passage; specific ministry/pastor names dropped as uncertain. Medium-low on names.
+- 02:20:10 "Ben I" → Benny Hinn. High. 02:20:46 Lagos park story rendered generically. Medium.
+- 02:24:30 Redeemed Church story; names/years not asserted. Medium.
+- 02:28:03 "third eye is the third person of your vision" kept as captioned. Medium-high.
+- 02:40:31 Satan's imagined speech badly misheard — rendered minimally. Middle words unrecoverable.
+- 02:40:48 "late commment" → late communion. Medium.
+- 02:41:34 mentor name ("BR Matas") not reliably recoverable — omitted rather than guessed.
+- 02:42:58 "NE people" → NEPA officials, from bill-paying context. Medium.
+- 02:49:19 hotel and park names unrecoverable — omitted; Abuja read from context. Sense kept.
+- 02:49:48 "anointing on this earth… ministry shipped" → anointing on the altar, ministry shifted. Medium.
+- 02:50:28 "more healing water" → more healing flowing; final healing-call sentences removed as ministration, teaching sentence kept.

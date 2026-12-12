@@ -1,0 +1,124 @@
+# Notable Points — Seven Areas Of Victory
+
+Speaker: Apostle Borngreat Clement · Uploaded 30 September 2024 · Preaching 37:37 – 02:12:43
+
+## Points
+
+- **Active receiving faith** — Attitude decides receiving: the same hand was laid on all, but some came with inferiority, depression and complaint. Faith is absolute trust that what God said in His word is true, like sitting on a church chair without testing it, boarding a plane without knowing the pilot, or eagerly taking an injection so as not to die.
+- **Victory is powered by faith** — Every child of God overcomes the world; the problem you are passing through has already been overcome for you. That is the legal side, and it works when you act on what you have heard. There is a victory, a victor — you — and a faith; the victory is the result of faith with you.
+- **Jesus is easy** — Nineteen-step messages are mere instruction, not the gospel. John the Baptist would put you in the wilderness and Elijah would teach you to call fire, but Jesus says, "Come unto Me; My yoke is easy," and His ways come with ease. Know Jesus in the Bible, not only church activity.
+- **Cheer up** — Jesus has overcome the world, and by one-man representation His overcoming is yours. Gratitude appropriates; trying to defeat an already defeated Satan is another gospel. Offence, bitterness and anger keep a man from cheerfulness, while perfect love casts out fear.
+- **Point one: victory over sin** — Of the seven areas, the first opened is victory over sin: no longer estranged from God in sins and iniquities. The whole teaching that follows stays on this first area, built on Romans 6 and 1 Corinthians 15:56.
+- **Continue in sin is an atmosphere** — Romans 6:1 does not say "continue to sin" but "continue in sin": light and darkness are atmospheres. Christ translated us from the kingdom of darkness into the kingdom of His dear Son, with eternal life inside and energy to stay in the new atmosphere.
+- **Reckon yourself dead** — The first Adam sinned and we were in him; when Jesus died, you died, in identification. Now are we the sons of God — watch the tenses. Satan's sole ministry is condemnation, and sin-consciousness prompts sin, while preaching righteousness makes people see goodness.
+- **Trees of righteousness** — Believers are trees of righteousness, meant to produce fruit effortlessly by first knowing they are righteous trees. A righteous thought produces a righteous act; rules cannot prevent what is a nature.
+- **The law, not grace, empowers sin** — The sting of death is sin and the strength of sin is the law. Grace is not a licence to sin and not its causative agent; before you were born again, who gave you the licence? Balance the teaching, else you help the devil.
+- **Dead men do not respond** — A corpse is dead to women, smoking and his favourite things; so are you dead to masturbation, anger and malice. Do not accept condemnation: speak, and keep talking it, because talking is the vitality and appropriation that makes the legal work vital.
+- **Through the Holy Ghost** — Even Jesus offered Himself through the Holy Ghost, so ordinary things can be done through the Holy Ghost. Faith is not a charm in a car; kingdom responsibility, winning souls as Jesus won the Samaritan woman, balances grace-rights.
+- **Strip club two** — As Satan stripped Adam of dominion in Eden, Jesus stripped Satan and his demons of what they took, blotting out the handwriting of ordinances and nailing it to the cross. Sickness is your prisoner, not the reverse; he exposes what Jesus already did rather than re-praying it.
+- **Do not fight; feed** — The yoke is broken because of the fat: feeding on the word makes you grow until the yoke breaks like a child's chain. Fighting keeps you in one spot. Faith comes by hearing, the word grows and prevails, and light breaking in the spirit ends the struggle.
+- **Location under grace** — Sin shall not have dominion over you, for you are not under the law but under grace. Substitution, as in the almighty formula, puts you into Christ's death: crucified with Him, nevertheless you live.
+- **Money is a traveller** — Money itself is not sin; the love of money and mammon's demand for worship are. Send money on errands and mission and giving keeps it visiting, even in other currencies. Cast your bread upon many waters and know where your harvest is, instead of demanding it from those who will never give it.
+- **Certificates versus handwork** — Pride in certificates keeps graduates idle while handwork, like his brother Abraham's tiling, feeds a man. Learn a skill; effort sown outside your own circle is not in vain.
+- **Knowing, not fasting, frees from sin** — Baptised into Christ means baptised into His death, past tense; by this knowledge you have already escaped generational curses and family patterns. Buried with Him, raised by glory into glory, bringing many sons to glory: eternal life is a gift already inside you, working daily through knowledge.
+- **Stay fresh in the word** — Study to show yourself approved; God's mercies and revelation are new every morning, which is why the twenty-four elders still worship. Grace is innocent; it only came to alleviate what the law empowered.
+- **Competitive holiness** — Fasting God did not lead you into, because a friend finished twenty-one days and you will do forty, is competitive, comparative and egoistic holiness. Jesus was led of the Spirit into the wilderness.
+- **Idols are nothing** — The herbalist wants goat blood because life is in the blood and the goat represents you at an altar; but an idol is nothing in the world, and calling it something gives it power. Give thanks and eat what is offered to idols, asking no question, and Scripture installed, not merely downloaded, keeps a deadly thing from harming you.
+- **Separation ended at the cross** — Isaiah 59:2 was old-covenant separation through the first Adam. The handwriting of ordinances was nailed to the cross, the Father turned His back from the Son who bore the world's sin, and believers are accepted and loved.
+- **One-man representation** — Goliath proposed single combat; by one man sin entered, and by one Man a new race stands. Joseph, hated, pitted and sold for silver at Judah's suggestion, is a type of Jesus, stripped as Adam was stripped of glory. My people perish for lack of knowledge.
+- **Glory topped up** — Adam heard God's voice with a remnant of glory, came short of the glory, and Jesus came to top it up, giving His own the glory the Father gave Him. You are called to glory and virtue, not death; Enoch's walk was God-consciousness, and you become what you think.
+- **Entered without permission** — Sin entered the world without permission or announcement, as Satan comes suddenly like a thief. The new creation is not renovation or improvement but a change of state; do not mix new wine with the old wineskin, and do not pray as if still in the first Adam's kingdom.
+- **Honour and principle** — Cover a father's nakedness and honour him even if weak, because dishonour brings consequence by default. Tongues cannot cover a broken principle; honour governs the world, in giving as in the university founder illustration.
+- **Righteousness imputed** — One area of victory is concluded: the sin barrier is removed and righteousness is imputed, as Abraham believed God and it was accounted to him as righteousness. Despite the wife-sister wealth, Hagar and taking Lot, grace before the law carried him and God called him friend.
+- **Venison and emotion** — God ate in Abraham's house and Isaac ate the venison; emotion rose and prophetic utterance followed, a blessing that could not be reversed. The seed of the prophetic is placed in emotion, and consciousness decides what a handshake or a word does in you.
+- **Do not reject process** — Moses realised his identity, struck the Egyptian, and the wilderness process empowered his rod: not by power nor by might. It is called process; do not reject it.
+
+## Scripture references
+
+- 1 John 5:9-11 — The Apostle used it to define faith: if we receive the witness of men, God's witness concerning His Son is greater, and the record is that God has… (quoted in substance).
+- 1 John 5:4 — The Apostle taught that every child of God overcomes the world, and that the problem you are passing through has already been overcome for you (named/quoted).
+- Matthew 11:28-30 — The Apostle contrasted Jesus' easy yoke and rest with nineteen-step messages and with hypothetical mentoring by John the Baptist or Elijah, which… (quoted in substance).
+- John 1:14 — The Apostle taught that the Word became flesh, and the Word is Jesus, so reading the Bible must mean seeing Jesus in it (quoted in substance).
+- John 16:33 — The Apostle taught that Jesus said, "Cheer up, I have overcome the world," and by one-man representation His overcoming is yours (quoted in substance).
+- Romans 6:1-2 — The Apostle taught that the verse does not say "continue to sin" but "continue in sin," because sin is an atmosphere and a realm, as light and… (named/quoted).
+- Isaiah 9:2 — The Apostle taught that those who sat in darkness and in the region of death have seen light shine (quoted in substance).
+- Matthew 4:16 — The Apostle named this verse alongside Isaiah 9:2 for the people who sat in darkness seeing great light (named/quoted).
+- Colossians 1:13 — The Apostle taught that Christ translated us from the kingdom of darkness into the kingdom of His dear Son, and that this new realm was not worked… (quoted in substance).
+- 1 John 5:13 — The Apostle taught that you place a demand on what you know you have, like confidently withdrawing from a bank account you know holds billions (quoted in substance).
+- Romans 6:11 — The Apostle taught that the first Adam sinned and we were in him, helpless in sin, but now we reckon ourselves dead to sin (named/quoted).
+- 1 Corinthians 15:45-47 — The Apostle taught that people are quick to blame the first Adam for suffering but slow to claim what the second and last Adam did (quoted in substance).
+- 1 John 3:2 — The Apostle taught, "Now are we the sons of God" — now, not later — and that in the Epistles you must watch tenses and words like "done" and… (quoted in substance).
+- 1 Timothy 6:12 — The Apostle taught that fighting the good fight of faith means daily confessing love for humanity instead of trying to bind things while not… (quoted in substance).
+- Proverbs 23:7 — The Apostle taught that as a man thinks in his heart, so is he, and what you say is a product of what you think (quoted in substance).
+- 1 John 4:18 — The Apostle taught that perfect love casts out fear, and fear is torment; anointing is not said to cast out fear, love does (quoted in substance).
+- Job 3:25 — The Apostle taught that sin-consciousness prompts sin, as the thing greatly feared comes upon a man (quoted in substance).
+- Isaiah 61:3 — The Apostle taught that believers are called trees of righteousness, meant to produce fruit of righteousness effortlessly by first knowing that… (named/quoted).
+- 1 Corinthians 15:56 — The Apostle taught that grace is not the causative agent of sin; the law is, for sin gives death its sting and the law gives sin its power (named/quoted).
+- Galatians 3:1 — The Apostle taught that the Galatians began with the simplicity of the gospel, then another gospel of nineteen steps bewitched and confused them (quoted in substance).
+- Mark 16:17 — The Apostle taught that signs follow them that believe, and staying in the victory is the simplicity that the name works (quoted in substance).
+- 2 Kings 4:29-31 — The Apostle taught that Elisha's rod could not work in Gehazi's hand because his heart was bad (quoted in substance).
+- Philippians 4:13 — The Apostle taught that Paul functioned in the consciousness of Christ living in him, so he could do all things through Christ (quoted in substance).
+- Hebrews 9:14 — The Apostle taught that even Jesus offered Himself through the Holy Ghost, and no man could take His life (quoted in substance).
+- John 4:34 — The Apostle taught that kingdom responsibility balances grace-rights: Jesus won the Samaritan woman who brought the city while the disciples… (quoted in substance).
+- Colossians 2:14-15 — The Apostle taught that as Satan stripped Adam of dominion in Eden, Jesus stripped Satan and his demons of what they took, blotting out the… (named/quoted).
+- Genesis 3:7 — The Apostle taught that Adam discovered he was naked and stripped, and went for fig leaves (quoted in substance).
+- Matthew 10:14 — The Apostle taught that Jesus told the disciples to shake off the dust where they were rejected, showing that callings and methods differ under… (quoted in substance).
+- Acts 13:51 — The Apostle taught that Paul actually practised shaking off the dust, while another apostle may not (quoted in substance).
+- 2 Peter 1:19 — The Apostle taught that light breaking in the spirit, until the day star arises in the heart, ends the struggle (quoted in substance).
+- Romans 10:17 — The Apostle taught that faith comes by hearing, and repeated hearing and meditation bring light into darkness and change the imagination (quoted in substance).
+- Isaiah 10:27 — The Apostle taught that the yoke is broken because of the fat: feeding on the word makes the believer grow until the yoke, like a child's chain,… (named/quoted).
+- Acts 19:20 — The Apostle taught, "So mightily grew the word of God and prevailed" in Ephesus, so keep saying and confessing the word (quoted in substance).
+- Romans 6:14 — The Apostle taught that Romans 6:1-2 is about location, where the mindset is set: under grace, sin shall not have dominion over you (named/quoted).
+- Galatians 2:20 — The Apostle taught substitution: as in the almighty formula, the believer substitutes himself into Christ's death, crucified with Him and… (quoted in substance).
+- 1 Timothy 6:10 — The Apostle taught that money itself is not sin; the love of money above God is the root of evil (quoted in substance).
+- Matthew 6:24 — The Apostle taught that mammon is a spirit demanding worship, so a man cannot serve God and mammon (quoted in substance).
+- Isaiah 54:1 — The Apostle taught that many are the children of the barren than of the married wife: lives touched outside your own circle will outvalue… (quoted in substance).
+- Ecclesiastes 11:1 — The Apostle taught, "Cast thy bread upon the waters," and after many days you harvest (quoted in substance).
+- Romans 6:3 — The Apostle taught that it is a knowing thing, past tense: so many of us as were baptised into Jesus Christ were baptised into His death (named/quoted).
+- Romans 6:4 — The Apostle taught that we are buried with Him by baptism into death, and as Christ was raised by the glory of the Father, glory raised the… (named/quoted).
+- Hebrews 2:10 — The Apostle taught that God is bringing many sons into glory, because the problem began with glory when man fell short of it (quoted in substance).
+- Romans 6:23 — The Apostle taught that death was the resultant effect of the first Adam's fall, but the "but" counters it: eternal life is a gift already inside… (named/quoted).
+- Romans 3:23 — The Apostle taught that Adam came short of the glory and lost a measure of it, and Jesus came to top it up (quoted in substance).
+- 2 Timothy 2:15 — The Apostle taught, "Study to show yourself approved," because knowledge must not stop at one verse (quoted in substance).
+- Lamentations 3:22-23 — The Apostle taught that the steadfast love of the Lord never ceases and His mercies are new every morning, so God's revelation is new daily (quoted in substance).
+- Matthew 4:1-2 — The Apostle taught that Jesus was led of the Spirit into the wilderness for forty days; God led Him, and He did not assign it to Himself competitively (quoted in substance).
+- Leviticus 17:11 — The Apostle taught that the life of every animal is in the blood, which is why the herbalist still recommends the blood of a goat (quoted in substance).
+- Leviticus 16:21-22 — The Apostle taught that the high priest confessed Israel's sin on one goat and slaughtered it, and the other goat was guided into the wilderness… (quoted in substance).
+- Psalm 82:6 — The Apostle taught, "Ye are gods," and that believers were the ones the sacrifices pointed to (named/quoted).
+- 1 Corinthians 8:4 — The Apostle taught that an idol is nothing in the world, and God calls it nothing (named/quoted).
+- 1 Corinthians 10:25-27 — The Apostle taught that concerning things offered to idols, you give thanks and eat, asking no question (quoted in substance).
+- Mark 16:18 — The Apostle taught that if you eat a deadly thing it shall not harm you, but Scripture must be installed, not merely downloaded for argument (quoted in substance).
+- Isaiah 59:2 — The Apostle taught that this was old-covenant separation because of the first Adam's sin, with his hearers in his loins: iniquities separated… (named/quoted).
+- Matthew 27:46 — Quoted in substance, as "My Father, my Father, why have You forsaken Me?" The Apostle taught that the Father turned His back because He cannot… (quoted in substance).
+- 1 Samuel 17:8-9 — The Apostle taught one-man representation from Goliath, who proposed single combat with the nation under the victor (quoted in substance).
+- Romans 5:12 — The Apostle taught that by one man sin entered into the world, and death by sin, so the first Adam represents a race of sinners and Jesus, the… (named/quoted).
+- Psalm 105:19 — The Apostle taught that until his word came, the word of the Lord tried Joseph, who was sent ahead so his family escaped famine (quoted in substance).
+- Genesis 37:28 — The Apostle taught Joseph as a type of Jesus: hated by his brethren, put in the pit, sold for silver at Judah's suggestion, his cloth removed and… (quoted in substance).
+- Hosea 4:6 — The Apostle taught, "My people perish for lack of knowledge," and that holding to the old covenant and its status is ignorance (quoted in substance).
+- Genesis 3:8 — The Apostle taught that Adam heard the voice of the Lord God walking in the garden even after the fall, because a remnant of glory remained (quoted in substance).
+- Matthew 7:3 — The Apostle taught that fighting a man blinds you, like the log in the eye, to Satan's battle and the true source of stagnation (quoted in substance).
+- John 17:22 — The Apostle taught that the glory the Father gave Jesus before the world began, He has given to His own (quoted in substance).
+- 2 Peter 1:3 — The Apostle taught that believers are called to glory and virtue, not to death, in a covenant of life and immortality (quoted in substance).
+- Genesis 5:24 — The Apostle taught that Enoch walked with God, which is God-consciousness, and God took him (quoted in substance).
+- John 10:10 — The Apostle taught that Satan comes suddenly like a thief, without announcement, in sickness, accident, poverty or removal from office (quoted in substance).
+- Matthew 9:17 — The Apostle taught that new wine must not be mixed with the old wineskin: the new-creation mentality must not mix with the old (quoted in substance).
+- Genesis 9:22-25 — The Apostle taught honour from the covering of a father's nakedness: honour and cover a father even if he is weak, because dishonour brings… (quoted in substance).
+- Genesis 15:6 — The Apostle taught that Abraham believed God and it was accounted, imputed, to him as righteousness — an accounting term, not something worked or… (named/quoted).
+- Genesis 12:13 — The Apostle taught that Abraham's wealth was not on good ground, calling his wife his sister before a king who then gave him land, blessing and wealth (quoted in substance).
+- Genesis 16:3-4 — The Apostle taught that Abraham was promised a son, refused to wait, and took Hagar, yet God still called him His friend (quoted in substance).
+- James 2:23 — The Apostle taught that despite Abraham's failures God called him His friend, because righteousness was imputed to him by believing (quoted in substance).
+- Genesis 12:1-4 — The Apostle taught that Abraham was told to leave his father's house and took Lot with him, a disobedience, yet he walked by grace before the law came (quoted in substance).
+- Genesis 18:8 — The Apostle taught that God came and ate in Abraham's house, and as the venison and food were eaten, emotion rose and prophetic utterance followed (quoted in substance).
+- Genesis 27:25 — The Apostle taught that Isaac ate the venison, his emotion rose high, and he uttered the blessing, which afterwards he could not reverse, only… (quoted in substance).
+- Exodus 2:12 — The Apostle taught that Moses realised his identity and purpose and struck the Egyptian, but he was not Pharaoh's daughter's son (quoted in substance).
+- Zechariah 4:6 — The Apostle taught, "Not by power nor by might": God empowers a man in the wilderness process (quoted in substance).
+
+## Key quotes
+
+- "When you see what God has said in His word that He can do, or that He has done for you, and you take that word, personalize it, and begin to see it from the realm of the spirit, that it has the ability to work for you, that is faith."
+- "The problem you are passing through right now has been overcome for you."
+- "The victory is the result of faith with you."
+- "Grace is not a licence to sin."
+- "Do not fight; feed, because feeding makes you grow; fighting keeps you in one spot."
+- "What He did was a change of state, a change of shape, a change of everything."
+- "It is called process. Do not reject it."

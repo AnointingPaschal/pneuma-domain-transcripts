@@ -1,0 +1,147 @@
+# Notable Points — Three Kingdom Gifts of the Holy Spirit
+
+Speaker: Apostle Borngreat Clement · Uploaded 26 September 2024 · Preaching 24:48 – 02:50:41
+
+## Points
+
+- **Three kingdom gifts through the gospel** — At a Thursday HIRAN service he teaches the three kingdom gifts God gave through the Holy Ghost and the gospel: eternal life, righteousness, and the Holy Ghost Himself, distinct from the charisma gifts of 1 Corinthians 12 studied previously. Whatever is derived tonight gives a victory that does not need to be struggled for, because Jesus placed the believer in the kingdom for the victorious life.
+- **Everything boils down to knowledge** — Defeat and underperforming redemptive rights come from lack of knowledge; people cannot retain miracles or sustain marriage without knowledge. Daniel 11:32: the people that know their God shall be strong and do exploits. Read books on healing and read God's Generals to learn the troubles of a calling.
+- **Faith, hope, love and patience** — The three that abide work together: faith has a work, hope requires patience, love involves labour. Patience, one of the nine gifts of the created human spirit, keeps hope going.
+- **God loved humanity** — In John 3:16 "the world" is humanity, so power generated heavenward must be channelled to people and believers must train in human relationships. A believer can still yield his members to the devil to express anger and bitterness; yielding determines servitude.
+- **Eternal life is a present gift to lay hold on** — 1 Timothy 6:12: fight the good fight of faith and lay hold on eternal life, a tangible present-tense gift, not a sweet-by-and-by hope. It was a promissory note under the old covenant, now handleable in Christ (1 John 1:1); Jesus came to give superabundant life (John 10:10), and believers must give themselves wholly to these things (1 Timothy 4:15).
+- **Promised before the world began, manifested through preaching** — Titus 1:1–3: eternal life was promised by God who cannot lie before the world began and manifested in due time through preaching committed to Paul. Acknowledging the truth is the doorway into the promise; do not argue the Bible from one verse.
+- **The unapproachable God became approachable life** — God in unapproachable light (1 Timothy 6:16) became life in Christ, the life that is the light of men (John 1:4), born of Mary and carried by Simeon and Anna. Jesus' secret was consciousness of the Father's love (John 5:20); the Holy Spirit is His Father (Matthew 1:18), and the believer joined to the Lord is one spirit (1 Corinthians 6:17).
+- **The Father's works handed over** — The Father raises the dead and so does the Son (John 5:21); all judgment is committed to the Son (John 5:22) and put into believers' hands; all men should honour the Son as the Father (John 5:23). Believers are the express image of Christ, can do all things through Him, are God's temple and the building Abraham sought.
+- **Hearing and believing is the escape from death** — John 5:24–26: he that hears and believes has everlasting life, shall not come into condemnation, and is passed from death to life; the hour now is when the dead hear the Son's voice and live; the Father has life in Himself and has given the Son to have life in Himself. His words are spirit and life (John 6:63); recharge with the Word, not the world.
+- **Life given in full, complete in Christ** — Of His fullness we have all received (John 1:16), not a down payment; we are complete in Christ (Colossians 2:10). Even Satan knows his judgement has an expiry time (Matthew 8:29); as He is, so are we in this world (1 John 4:17); grace multiplies through knowledge (2 Peter 1:2).
+- **Christ in you, the Lamb in the midst of the throne** — Revelation 7:17 read inwardly: the throne is in you, Christ in your midst feeds, guides and wipes tears; Colossians 1:27, Christ in you, the hope of glory. Stop leaking out through consciousness of men's opinions; the voice of the Lord is upon the waters of scripture (Psalm 29:3); see light before darkness (Genesis 1, Isaiah 60); declare the end from the beginning (Isaiah 46:10, John 11).
+- **Spiritual fatherhood and apostolic work** — Paul calls Titus "my own son" (Titus 1:4); "call no man father" was to the Pharisees; Elijah raised Elisha. Apostolic work roots out and pulls down before building and planting (Jeremiah 1:10); go deeper than the surface and hear God before confirmation; revelation comes by intimacy, not title, hymn book or church activity — believers have come to Mount Zion, not back to Bethel.
+- **Grace given before the world began** — 2 Timothy 1:9, 1:1 and 1:10: saved and called not according to works but by purpose and grace given in Christ before the world began; the promise of life is in Christ Jesus; Jesus abolished death and brought life and immortality to light through the gospel. The gospel is of life, love, light and righteousness.
+- **Do not cut the verse at the "but"** — Romans 6:23, Romans 3:23–24 and John 3:16–17: religion popularises the condemning half and blocks the gospel half. The wages of sin is death, but the gift of God is eternal life; all have sinned, but justification is freely by grace; God so loved the world, and He did not send His Son to condemn the world.
+- **Balancing Romans 3** — All sinned in Adam and came short of glory, yet Adam still heard God in the garden; Jesus brings many sons to glory (Hebrews 2:10) as a new creation, not a renovation. Christ is propitiation through faith in His blood; God is just and the justifier of him who believes (Romans 3:24–26); believers are the righteousness of God in Christ (2 Corinthians 5:21).
+- **God's witness is greater** — 1 John 5:9–13: if we receive the witness of men, God's witness is greater; this is the record, that God has given us eternal life and this life is in His Son; he that has the Son has life; these things are written that we may know we have eternal life. Lay hold on it by consciousness, not self-righteous striving.
+- **The second gift: righteousness** — Romans 5:16–17: the free gift of many offences unto justification; death reigned by one offence, but much more those who receive abundance of grace and the gift of righteousness reign in life. Righteousness is singular, a person and right standing given free, not rules; Christ abolished death (2 Timothy 1:10) and destroyed him who had the power of death (Hebrews 2:14).
+- **Boldness, peace and establishment** — Come boldly to the throne of grace (Hebrews 4:16), crying Abba, Father, the middle wall of partition removed (Ephesians 2:14); justified by faith, we have peace with God (Romans 5:1). In righteousness shalt thou be established, far from oppression (Isaiah 54:14); no weapon formed shall prosper, for their righteousness is of Me (Isaiah 54:17) — against plural "righteousnesses" as filthy rags (Isaiah 64:6) and law-keeping where one offence makes guilty of all (James 2:10).
+- **Righteousness silences condemnation** — The believer is made the righteousness of God in Christ, so demons are cast out, not negotiated with (Matthew 10:8); power is already given and held in custody; not by might nor by power does not cancel authority (Zechariah 4:6); in the New Testament the believer is the sign and wonder (Isaiah 8:18). Christ is made unto us wisdom, righteousness, sanctification and redemption (1 Corinthians 1:30); Peter found Paul deep (2 Peter 3:15–16); do not mimic another man's style, for the truth is simply Christ in you.
+- **Romans 10: zeal without knowledge** — Paul's heart's desire for Israel (Romans 10:1); zeal of God not according to knowledge (10:2); ignorant of God's righteousness, they go about to establish their own (10:3); Christ is the end of the law for righteousness to everyone who believes (10:4). Law is a manual car that quenches at every offence; faith is the automatic that selects the gears. Grace is the cure for sin, never a licence to sin.
+- **The third gift: the Holy Ghost** — Acts 2:38: repent and be baptized in the name of Jesus Christ for the remission of sins, and receive the gift of the Holy Ghost. God gave Himself, since the Spirit of God is God Himself. Recap: eternal life, Romans 6:23; righteousness, Romans 5:17; the Holy Ghost, Acts 2:38.
+
+## Scripture references
+
+- 1 Corinthians 12 — charisma gifts studied previously, distinguished from the three kingdom gifts (named chapter, no verse expounded)
+- Daniel 11:32 — The Apostle taught that many believers want to walk in God's power, and power is the realm they are called to, but it takes knowledge of God to experience that power. (quoted)
+- 1 Corinthians 13:13 — The Apostle said faith, hope and love abide together, drawing on his morning devotion. (in substance)
+- Galatians 5:22-23 — The Apostle called patience one of the nine gifts of the created human spirit, in substance the fruit of the Spirit. (in substance)
+- John 3:16 — The Apostle taught that "the world" here means humanity, not mangoes or mountains, so God's love focused on people and believers must train in human relationships. (quoted)
+- Romans 6:13 — The Apostle warned that a believer can still yield his members to the devil and let his vessel express anger and bitterness to fellow humans, promoting darkness. (in substance)
+- 1 Timothy 6:12 — The Apostle taught that eternal life is a tangible, present-tense gift to be laid hold of by the good fight of faith, not a future sweet-by-and-by hope. (quoted)
+- 1 John 1:1 — The Apostle taught that eternal life was a promissory note under the old covenant but has become tangible and handleable in Christ. (in substance)
+- John 10:10 — The Apostle taught that Jesus came to give superabundant, overflowing life, not primarily joy, a car, church or gifts. (quoted)
+- 1 Timothy 4:15 — The Apostle said believers know these truths scholastically but must meditate and give themselves wholly to them so that consciousness of eternal life activates life against sickness. (in substance)
+- Titus 1:1 — The Apostle read that Paul was a servant of God and an apostle of Jesus Christ, according to the faith of God's elect and the acknowledging of the truth which is after godliness. (quoted)
+- Titus 1:2 — The Apostle taught that eternal life was promised by God, who cannot lie, before the world began, before Paul or anyone was born. (quoted)
+- Titus 1:3 — The Apostle taught that what was promised in advance was manifested in due time through preaching, and the gospel is the channel by which conviction and new birth reach hearers. (quoted)
+- 1 Timothy 6:16 — The Apostle taught that God dwelling in unapproachable light could neither come to man nor be approached, so for redemption He left that realm, became life, and became approachable. (in substance)
+- John 1:4 — The Apostle taught that eternal life came from light and became life in Christ. (in substance)
+- Luke 2:25-38 — The Apostle used Simeon and Anna carrying and prophesying over the child in the temple to show the unapproachable God allowed Himself to be born of Mary and carried as a baby. (in substance)
+- John 5:20 — The Apostle taught that Jesus' secret was consciousness of the Father's love, the Father showing the Son all things that He does and greater works. (quoted)
+- John 10:30 — The Apostle said that as Jesus said "I and my Father are one," the believer can say "I and the Holy Ghost are one" daily until it enters the subconscious and releases power. (in substance)
+- 1 Corinthians 6:17 — The Apostle taught that he who is joined to the Lord is one spirit, and walking in that consciousness generates spiritual energy. (quoted)
+- Matthew 8:29 — The Apostle taught that demons sensed Jesus' energy and knew their time of torment, though Jesus said nothing to them. (in substance)
+- Psalm 34:5 — The Apostle taught that looking up to God brightens and lightens the face and removes shame. (in substance)
+- Isaiah 26:3 — The Apostle taught that God keeps in perfect peace the one whose mind is stayed on Him. (quoted)
+- Matthew 1:18 — The Apostle taught that Mary was found with child of the Holy Ghost before she and Joseph came together, so the Holy Spirit is Jesus' Father. (quoted)
+- John 5:21 — The Apostle taught that as the Father raises the dead and quickens them, so the Son quickens whom He will. (quoted)
+- Philippians 4:13 — The Apostle taught that because Jesus was the express image of the Father and love cemented it, believers are now the express image of Christ and can do all things through Him. (in substance)
+- Hebrews 1:3 — The Apostle used the express image of the Father to teach that what was true of Jesus in relation to the Father is handed over to the believer in redemption. (in substance)
+- John 5:22 — The Apostle taught that the Father has committed all judgment to the Son, and the Son has put that authority into believers' hands. (quoted)
+- Colossians 2:9 — The Apostle applied the fullness of the Godhead dwelling in Christ to believers, saying the journey Jesus began ends in us. (in substance)
+- Hebrews 11:10 — The Apostle taught that Abraham looked for a city whose builder and maker is God, and believers have become that building and temple Abraham sought. (in substance)
+- 1 Corinthians 6:19 — The Apostle taught that the believer's body is now the temple of the Holy Spirit, to which old-covenant sanctuary symbols pointed. (in substance)
+- Acts 8:27-28 — The Apostle used the Ethiopian who went to Jerusalem and returned with no knowledge, only the record of going, to teach that travel must be matched with spiritual knowledge. (in substance)
+- John 5:23 — The Apostle taught that all men should honour the Son even as they honour the Father, and that when you eat the word God's honour is seen and felt on your life whether you speak or not. (quoted)
+- John 5:24 — The Apostle taught that hearing and believing on the one God sent gives everlasting life now, and that this life is the escape from condemnation and death. (quoted)
+- Ephesians 4:11-12 — The Apostle taught that the Son, after redemption, gave the fivefold offices to the church so the church can fish for more people. (in substance)
+- John 14:6 — The Apostle taught that Jesus, not good works, is the access to the Father, no man coming to the Father except through the Son. (in substance)
+- John 5:25 — The Apostle stressed Jesus' words "the hour is coming, and now is," spoken from His realm. (quoted)
+- John 3:34 — The Apostle taught that a sent one must speak God's word, because life cannot come out of one's own words or circumstances. (in substance)
+- John 6:63 — The Apostle contrasted recharging with the Word against recharging with the world and its news, saying incubation in the Word gives the voice thickness and utterance. (quoted)
+- John 5:26 — The Apostle explained the Father as the totality and realm of life, Jesus carrying that totality on earth as God in human form. (quoted)
+- John 1:16 — The Apostle taught that of Christ's fullness we have all received, so the life was not given in part or as a down payment to be completed by good works. (quoted)
+- Colossians 2:10 — The Apostle led the confession that we are complete in Christ and warned against a mindset of competition and of what God has not yet done. (quoted)
+- 1 John 1:2 — The Apostle insisted eternal life is not an assumption or theory but a reality embodied in Jesus walking the streets and touching people, life entering them. (in substance)
+- 1 John 4:17 — The Apostle used "as he is, so are we in this world" as the basis for claiming whatever the Word says. (in substance)
+- 2 Peter 1:2 — The Apostle taught that grace multiplies through knowledge, not hoping or long standing. (in substance)
+- Revelation 7:17 — The Apostle reinterpreted the Lamb in the midst of the throne inwardly: the throne is in you, Christ in your midst feeds, guides and wipes away tears. (quoted)
+- Colossians 1:27 — The Apostle taught that God seated in him and he seated in God is a synchronisation, and entering into oneself with Him produces a surge of power. (in substance)
+- Matthew 7:3-5 — The Apostle rebuked being conscious of mortal men's opinions more than of God who gave life. (in substance)
+- Psalm 29:3 — The Apostle taught that the waters upon which the voice of the Lord sounds are the scripture, so a generation wanting God's voice must read God's word. (quoted)
+- Genesis 1:2-3 — The Apostle taught that the waters over which the Spirit hovered are humanity and the world, not a river. (in substance)
+- Isaiah 60:1-2 — The Apostle taught that with the Holy Ghost a believer sees the glorious future with the eye of faith rather than the gross darkness covering the people. (in substance)
+- Romans 5:5 — The Apostle said hope does not disappoint, rendered from garbled captions and identified tentatively as this verse. (in substance)
+- Mark 11:23 — The Apostle taught manifestation: the picture engraved in the heart from scripture, thrown around the mountain in speech, becomes the object outside. (in substance)
+- John 11:4 — The Apostle taught that Jesus declared the end from the beginning over Lazarus, so Lazarus was as good as resurrected when the word was heard. (in substance)
+- Isaiah 46:10 — The Apostle grounded declaring outcomes in advance in carrying God's image and nature, God declaring the end from the beginning. (in substance)
+- Titus 1:4 — The Apostle used Paul calling Titus "my own son after the common faith" to prove spiritual fatherhood and sonship are biblical structure. (quoted)
+- Matthew 23:9 — The Apostle taught that "call no man father" was addressed to the Pharisees in context and does not abolish the fatherhood structure seen in Paul and Titus. (in substance)
+- 2 Kings 2:9-10 — The Apostle cited Elijah raising Elisha as another biblical example of a spiritual father raising a son in ministry. (in substance)
+- Jeremiah 1:10 — The Apostle taught that apostolic work first roots out, pulls down and destroys wrong structures, then builds and plants. (quoted)
+- 2 Timothy 1:9 — The Apostle taught that grace and life were given in Christ Jesus before the world began, not according to works but according to God's purpose. (quoted)
+- 2 Timothy 1:1 — The Apostle taught that the promise of life is located in Christ Jesus. (quoted)
+- 2 Timothy 1:10 — The Apostle taught that when Jesus appeared, death was abolished and life and immortality were brought to light through the gospel, so the gospel is specifically the gospel of life, love, light and righteousness. (quoted)
+- Romans 6:23 — The Apostle taught that religion popularises only the wages-of-sin-is-death part and blocks the "but" part, yet the real message is that eternal life is God's number-one gift through Jesus Christ, possessed now. (quoted)
+- Romans 3:23 — The Apostle taught that all humanity sinned in the first Adam when he deviated, so they came short of glory rather than being emptied of it. (quoted)
+- John 3:17 — The Apostle taught that John 3:16 is popular but the real gospel is verse 17: God did not send His Son to condemn the world, but that through Him the world might be saved. (quoted)
+- Hebrews 12:22 — The Apostle taught that believers have come to Mount Zion, so returning to mere Bethel, house-of-God activity, is regression. (in substance)
+- Genesis 35:7 — The Apostle taught that Jacob's transformation came from meeting El-Bethel, the God of the house, not just knowing Bethel the house, his name changing from Jacob to Israel. (in substance)
+- 1 Samuel 16:20 — The Apostle used Jesse giving David bread and wine to take to Saul to teach that a father sows seed ahead to buy and prepare the seat for his son. (in substance)
+- Romans 5:17 — The Apostle taught that by one man's offence death reigned, past tense, but much more those who receive abundance of grace and the gift of righteousness shall reign in life by Jesus Christ. (in substance)
+- Ephesians 1:17 — The Apostle taught by his reading of the Greek "kai" as "which is" that the Spirit of wisdom is revelation, so contacting wisdom is contacting revelation, because wisdom itself is Jesus. (in substance)
+- Genesis 3:8 — The Apostle taught that even fallen Adam retained a little glory, enough to hear the voice of the Lord God walking in the garden. (in substance)
+- Hebrews 2:10 — The Apostle taught that Jesus made up what Adam fell short of, bringing many sons unto glory for a new creation born into the glory realm. (quoted)
+- Romans 3:24 — The Apostle taught that justification is freely by grace through the redemption that is in Christ Jesus, and the story does not end at verse 23. (quoted)
+- Romans 3:25 — The Apostle taught that God set forth Christ as a propitiation through faith in His blood to declare His righteousness. (quoted)
+- Romans 3:26 — The Apostle taught that God declares His righteousness at this time by being both just and the justifier of him who believes in Jesus. (quoted)
+- 2 Corinthians 5:21 — The Apostle taught that the believer does not merely have righteousness but is made the righteousness of God in Christ, which silences demonic condemnation in deliverance. (in substance)
+- 1 John 5:9 — The Apostle taught that people live by human witness about their birth, name and environment, but believers must receive God's greater witness about His Son. (quoted)
+- Isaiah 54:17 — The Apostle taught that the popular no-weapon promise must be read with its second part: every tongue rising in judgment is condemned because "their righteousness is of me." The believer's righteousness is God's gift, not earned, so condemnation has no standing and the new creation is untouchable in that reality. (quoted)
+- 1 John 5:10 — The Apostle taught that God's witness about His Son is greater than human witness, and refusing God's record makes God a liar. (quoted)
+- 1 John 5:11 — The Apostle taught that the record is that God has already given eternal life, present tense, not in the sweet by-and-by. (quoted)
+- 1 John 5:12 — The Apostle taught that God's one gift is His Son and the life is inside the Son, so having the Son is having the life and good works cannot achieve this gift. (in substance)
+- 1 John 5:13 — The Apostle taught that John wrote so believers may know they have eternal life now, since many have not known it. (quoted)
+- Romans 5:16 — The Apostle taught that righteousness is the second gift, not earned, just as eternal life came simply when Christ was received. (quoted)
+- Hebrews 2:14 — The Apostle taught that through death Christ destroyed the devil who had the power of death. (quoted)
+- Hebrews 4:16 — The Apostle taught that because sin, the barrier, was taken on the cross and righteousness opened right standing, believers can come boldly to the throne of grace and obtain mercy. (quoted)
+- Galatians 4:6 — The Apostle taught that right standing lets believers address God intimately as Abba, Father, and empty their hearts with no barrier. (in substance)
+- James 2:10 — The Apostle taught that under the old covenant perfection in the whole law was required, offending in one point making one guilty of all and returning the score to zero. (quoted)
+- Ephesians 2:14 — The Apostle taught that Christ has removed the middle wall of partition between believers and God, so there is no barrier to coming boldly to the Father. (in substance)
+- Romans 5:1 — The Apostle taught that being justified by faith, not works, believers have peace with God through Jesus Christ. (quoted)
+- Isaiah 54:14 — The Apostle taught that righteousness is singular and is a place in which the believer is established, hidden in Christ who is righteousness. (quoted)
+- Isaiah 64:6 — The Apostle taught that Isaiah described the old dispensation, where plural "righteousnesses," many laws to keep, were filthy rags, so believers must not put themselves in that dispensation. (quoted)
+- Matthew 10:8 — The Apostle taught that Jesus' commission is to heal the sick, raise the dead and cast out devils, not to negotiate with or interview demons. (in substance)
+- Luke 10:19 — Quoted in substance and identified tentatively. (in substance)
+- Zechariah 4:6 — The Apostle taught that "not by might, nor by power" does not cancel the believer's authority, for the verse does not say "not by my power." The power is with us in Jesus' name and we are one with Him, so the devil hears our voice as Christ's. (in substance)
+- Isaiah 8:18 — The Apostle taught that in the old covenant God's children were for signs and wonders, but in the New Testament the believer is the miracle, sign and wonder. (in substance)
+- 1 Corinthians 1:30 — The Apostle taught that Christ Himself is made unto us wisdom, righteousness, sanctification and redemption, four in one, not separate attainments to argue over. (quoted)
+- James 1:5 — The Apostle contrasted James's wisdom-by-asking, direction sought from God, with Christ made wisdom to us in 1 Corinthians 1:30. (in substance)
+- James 5:14 — The Apostle cited the sick calling for the elders as James's teamwork approach, in an aside on how James operates. (in substance)
+- James 1:22 — The Apostle said this is one of the James verses he and James are friends on: the believer is called not merely to obey the word but to do the word. (in substance)
+- 2 Peter 3:15-16 — The Apostle taught that Peter himself found Paul's writings deep and hard to be understood. (in substance)
+- Romans 10:1 — The Apostle taught that Paul writes to brethren, not unbelievers, and his heart's desire and prayer to God for Israel is intervention on Israel's behalf. (quoted)
+- Romans 10:2 — The Apostle taught that they attend church, tithe, pray and serve in every unit, very zealous, but zeal without knowledge does not save. (quoted)
+- Romans 10:3 — The Apostle taught that, ignorant of God's righteousness, people go about to establish their own righteousness with manufactured rules and have not submitted to God's righteousness. (quoted)
+- Romans 10:4 — The Apostle taught two ways to walk with God: law, where one offence resets you to zero like struggling with a manual car, or faith, where God credits His perfect righteousness like an automatic that selects gears for you. (quoted)
+- Acts 2:38 — The Apostle taught that the third kingdom gift is the Holy Ghost Himself, received on repentance and baptism in the name of Jesus Christ for the remission of sins. (quoted)
+
+## Key quotes
+
+- "Everything in the victorious Christian life boils down to knowledge."
+- "Eternal life is a gift that was given to you."
+- "If you have Christ now, you have this life, not in the sweet by and by."
+- "The Jesus you received into your life in salvation is the escape from death."
+- "You can know church activity without knowing the God around whom you are doing the activity."
+- "Revelation comes by the attention of intimacy; it does not come by title."
+- "It takes a rich father to make rich children."
+- "Immortality is life, and life is immortality."
+- "Righteousness is a place; inside righteousness you shall be established."
+- "Grace is the cure for sin, never a licence to sin."
