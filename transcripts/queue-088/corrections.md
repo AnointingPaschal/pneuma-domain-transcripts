@@ -1,0 +1,202 @@
+# Corrections / uncertain decodes — Queue 88
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (61) or rendered by clear sense:
+
+## Part 1 (chunks 00–05, 00:00–59:59)
+
+- 28:54 "we sh up video of one" -> "We shoot up videos of one [unclear]."
+- 29:06–29:09 "Bina Faso or SGA" -> "Burkina Faso, or [unclear]" (second place not guessed).
+- 29:13 "50c video" -> "A fifty-second video"; 29:19/29:24 "TI" -> "Tithe".
+- 29:31–29:35 "Father Like apost D apost Kur" -> "Apostle [unclear] and Apostle [unclear]" (names not guessed).
+- 30:23 "top Simon" -> "top [unclear]"; 30:37 "tight" -> "tithe"; 30:53–31:02 fragmented prompt dropped, sense kept.
+- 31:36 "they can't even be CH" -> "they cannot even be [unclear]".
+- 32:59–33:02 "he said technology" kept as "He said technology" (referent unclear in captions, flagged weak).
+- 33:21 "MJ tell pastor Frank" -> "MJ can tell Pastor Frank"; 33:28 "gool down" -> "Calm down"; 33:34 "Mommy Faith" kept as heard.
+- 34:49–34:51 "operation Ahab operation erod" -> "'Operation Ahab,' 'Operation Herod'".
+- 35:56–36:09 "gen Genesis chapter 21 and verse 12… ishma Hagar" -> Genesis 21:12, Ishmael, Hagar, Abraham.
+- 36:41 "parer" -> "partner" (weak); 37:12 "codian" -> "custodian".
+- 38:46 "pigot" -> "Peugeot"; 38:54 "supervisor" kept (daughter's form of address).
+- 40:31 "basic Ru" -> "basic rule"; 40:43 "wrong Cel" -> "wrong counsel"; 40:53 "put us under" -> "put asunder".
+- 41:19 "Abraham when" -> "Abraham went in"; 42:22 "born woman" -> "bondwoman"; 42:28 "shall not be here" -> "shall not be heir".
+- 44:19 "you can't to lose" -> "You stand to lose"; 45:33 "HEB or house" -> "Hebrew, or Hausa"; 45:41 "the Britain" -> "the British".
+- 46:08 "hacking unto her voice" -> "hearken unto her voice" (Gen 21:12 quotation).
+- 47:46 "in Isaac shall th seed be called" -> "In Isaac shall thy seed be called" (Gen 21:12).
+- 48:11 "hega" -> "Hagar"; 48:30 "ishma" -> "Ishmael"; 48:53 "rem world" -> "rhema word"; 49:42 "busot" -> "pursuit" (weak).
+- 50:24 "stay in bway" -> "stay in [unclear]" (place not guessed).
+- 51:07–51:18 "personal Remer" -> "personal rhema"; "logos" kept.
+- 51:38–52:15 self-correction 1 Tim 2:5 -> 2 Tim 2:5 -> verse 15: rendered only final reference, 2 Timothy 2:15, with quotation.
+- 52:25 "performance on the atan" -> "performance on the earth"; 52:38 "Pastor de" -> "Pastor [unclear]".
+- 53:37 "heaven to see L" -> "heaven to see [unclear]"; 54:15 "postgraduate praise God" dropped as garbled interjection; 54:43 "deeper of God's law" -> "a deeper [unclear] of God's love"; 54:51 "aths" -> "atheists".
+- 55:20 "bombs" -> "bumps" (road sign); 55:24 "white animal" -> "Wild animal".
+- 56:01 "pistan you say you are the head" -> "[unclear] says you are the head and not the tail"; 56:09 "succeed in medre" -> "succeed in [unclear]"; 56:25 "flourish on the at" -> "flourish on the earth".
+- 57:23 "average evil man" -> "an average Igbo man"; 57:27–57:32 "vvo Mercedes P 5504" -> "Volvo, Mercedes, Peugeot 504"; 57:37 "SEO" -> "semo"; 57:39 "ab… AK" -> "abacha… akpu"; 57:51 "moo" -> "moi-moi"; 57:54–57:57 "for this a… little myone" -> "for [unclear]… their little mayonnaise [unclear]"; 58:01 "Harding" -> "hard".
+- 58:08–58:21 "we clone… I clone the whole globe… clone the my atmosphere" -> verb rendered [unclear] each time (4 spots; possibly a tonguing/atmosphere term, not guessed); 58:27 "anoos" -> "anointing".
+- 58:52 "B gospel" -> "a performance-based gospel"; 59:19 "theonomy" -> "Deuteronomy".
+- 59:35–59:45 "he hit Grace small and Dodge… bong is coming… Jesus always Dodge away from he's" -> "He hit grace small and dodged… 'Borngreat is coming'… Jesus always dodged away from [unclear]".
+- 59:47 "no Frank cannot be rich and promote himself" -> "[unclear] cannot be rich and promote himself" (name not guessed).
+
+## Part 2 (chunks 06–11, 01:00:03–01:59:56)
+
+- [01:00:16] "I don't lie this money why they spend ah ah Moses give me" -> unintelligible Pidgin aside dropped; sentence kept as "they will spread it for you" (weak spot).
+- [01:01:24] "13 month quar" -> "quarrelling for thirteen months".
+- [01:01:33] "clamp on him match him leg" -> "climb on him and match his leg".
+- [01:02:04] "launching in human domain" -> "launching in Pneuma Domain".
+- [01:02:56] "one of my what of Daddy I look up to a me" -> "one of my daddies I look up to".
+- [01:03:03] "standing the same high prop more he resemble even the everything I see I got more in him" -> "anytime I see him standing, I get more in him" (weak).
+- [01:04:53] "fulfilled in a personing" -> "fulfilled in a person".
+- [01:05:12] "Leviticus number job Psalm" -> "Leviticus, Numbers, Job, Psalms".
+- [01:06:17] "T here in the city of Jerusalem until ye be endu" -> "tarry here in the city of Jerusalem until you be endued".
+- [01:07:31] "it came to endell the the in The Believer" -> "He came to indwell the believer".
+- [01:08:07] "who is the himym Christ" -> "Who is the Him? Christ."
+- [01:09:18] "compedium of wisdom" -> "compendium of wisdom".
+- [01:09:51] "a makeer wife... maker is having an affair" -> "a man's wife... the man is having an affair".
+- [01:10:37] "cook a don't add any other food" -> "cook a particular food and not add any other food" (food name lost).
+- [01:11:32] "one momy or t will be one Marine agent" -> "one marine agent will be sent".
+- [01:11:45] "pictures are with NTA" -> kept "NTA" (Nigerian Television Authority, as heard).
+- [01:11:57] "you need deila deila sniper just go your way I throw you be on to anointed" -> "you need [unclear]. Just go your way. [unclear] anointed." [unclear x2]
+- [01:13:07] "Reverend Dr mukai who doesn't preach what I preach" -> name not safely decodable; rendered "fathers who do not preach what I preach" (name dropped, see weak spots).
+- [01:13:11] "Pastor de" -> "Pastor [unclear]". [unclear]
+- [01:13:39] "oh I no of you here have that go message than this man" -> "[unclear] none of you here have that good a message like this man". [unclear]
+- [01:15:09] "brother candy" -> "Brother [unclear]". [unclear]
+- [01:15:36] "Pastor today bar in kaduna" -> "Pastor [unclear] in Kaduna". [unclear]
+- [01:15:41] "doing Bible study in us" -> "doing Bible study in the US".
+- [01:16:00] "66 hours each day" -> "six hours each day".
+- [01:16:09] "I do Jam lesson" -> "I did JAMB lessons".
+- [01:16:17] "73 them Road say Amen" -> "[unclear]". [unclear]
+- [01:16:23] "Mom tak's house" -> "Mum [unclear]'s house". [unclear]
+- [01:16:50] "me and brti were 18 19 years" -> "me and [unclear] were eighteen, nineteen years". [unclear]
+- [01:19:06] "I have an abound" -> "I have abundance".
+- [01:19:26] "land belong to a shine" -> "land belonged to a shrine".
+- [01:19:34] "if idor will finish us" -> "if [unclear] would finish us". [unclear]
+- [01:20:00] "none of my later headed paper" -> "any of my letterheaded paper".
+- [01:20:09] "I don't form commit here" -> "I do not form committees here".
+- [01:20:48] "along with BR" -> "along with [unclear]". [unclear]
+- [01:21:09] "going down of the song" -> "going down of the sun".
+- [01:22:07] "once you say human domain he survived" -> "once you say Pneuma Domain, it survived".
+- [01:22:41] "Colossians 113 you have translated you" -> "Colossians 1:13: He has translated you".
+- [01:23:01] "8 n years I don't bury members" -> "eight, nine years: I do not bury members".
+- [01:23:23] "this word roow in the spirit" -> "this Word rules in the spirit".
+- [01:24:22] "you are still living aw in James me" -> "You are still living... [unclear] in James." [unclear]
+- [01:25:04] "Matthew 18:18" kept as cited for the "yes" (the bind/loose text; see scripture list).
+- [01:25:57] "translated from English to hebo" -> "translated from English to Igbo".
+- [01:26:42] "if will be enter n will still enter a mess" -> "If [unclear] will enter, Nigeria will still enter a mess." [unclear]
+- [01:28:40] "bind your best we B Satan" -> "bind Satan".
+- [01:29:27] "I have English Quran" -> "I have an English Quran".
+- [01:29:30] "I'm going to Med next week" -> "I am going to [unclear] next week". [unclear]
+- [01:29:44] "we meet with c and the rest of them" -> "We meet with [unclear] and the rest of them." [unclear]
+- [01:29:47] "I came to taba" -> "I came to [unclear]". [unclear]
+- [01:29:55] "paposa church" -> "[unclear] church". [unclear]
+- [01:30:09] "pfn chairman didn't come because he an HEB man" -> "The PFN chairman did not come, because he is a [unclear] man." [unclear]
+- [01:30:51] "the ser was rushing to the hotel" -> "the [unclear] was rushing to the hotel". [unclear]
+- [01:31:01] "under pfn and C" -> "under PFN and CAN" (CAN inferred from initial; weak).
+- [01:31:57] "20 26 in one version is 261" -> "twenty-six in one version".
+- [01:32:50] "guy with d on the head that plat head" -> "guy with dreadlocks on the head, that plaited head".
+- [01:33:21] "I'm addicted to to H I take him I take drug" -> "I am addicted to Indian hemp. I take it; I take drugs" (Indian hemp inferred; weak).
+- [01:33:54] "the feud now is not for evangelist... home speaker" -> "The field now is not for evangelists, men who carry a horn speaker."
+- [01:35:03] "Luke 10:19 he said and I give unto you power and authority" kept as cited.
+- [01:37:28] "Abes ring ttles of way" -> dropped as unintelligible fragment.
+- [01:37:57] "one of my boy defe man God bless him" -> "One of my boys, God bless him" (name dropped).
+- [01:38:06] "bike Uber" kept as heard.
+- [01:38:17] "he came from ad" -> "He came from [unclear]." [unclear]
+- [01:38:25] "gs1 wrot W pass W Road Jam he couldn't enter unn" -> "He started SS1, wrote WAEC, passed, wrote JAMB; he could not enter UNN."
+- [01:38:57] "even if you is ebo go and stud EO in school... hebo Bible" -> "Even if you are Igbo, go and study Igbo in school... Igbo Bible."
+- [01:39:29] "I collected title they brought 4,000" -> "I collected the tithe; they brought four thousand."
+- [01:40:51] "jonis Street... barable Street" -> "[unclear] Street... [unclear] Street". [unclear x2]
+- [01:42:39] "linear call linear Bible" -> "interlinear Bible".
+- [01:44:07] "God told Paul in act n" -> "God told Paul in Acts 9".
+- [01:44:20] "wind came called ocon" -> "a wind came called Euroclydon".
+- [01:44:22] "that snake beat him" -> "That snake bit him."
+- [01:45:02] "in kakuri kaduna by 5 a.m." -> "in Kakuri, Kaduna, by 5 a.m."
+- [01:45:46] "this kind of J is countless... buy new J... roband anywhere" -> "this kind of journal is countless... buy a new journal... go to [unclear] anywhere". [unclear]
+- [01:47:23] "I was in the road" -> "I was in the [unclear]". [unclear]
+- [01:48:01] "carry a golden whatever" -> kept "a golden whatever" (object not named intelligibly).
+- [01:48:16] "I hear G behind me" -> "I heard [unclear] behind me". [unclear]
+- [01:49:02] "he can't be in AA and being OB at the same time" -> "He cannot be in [unclear] and in [unclear] at the same time". [unclear x2]
+- [01:49:58] "our sheep may not get to the shore" -> "Our ship may not get to the shore."
+- [01:51:01] "started BHO business Philistine will seiz" -> "started borehole business. The Philistines would seize it."
+- [01:52:53] "as D moo will say" -> "As [unclear] would say". [unclear]
+- [01:53:26] "proverb 10:27 the memory of the JW is blessed" -> "Proverbs 10:7, 'The memory of the just is blessed'" (verse corrected: memory-of-the-just is Prov 10:7, not 10:27).
+- [01:54:11] "he gave me a tear robber mind" -> "He gave me a [unclear] mind." [unclear]
+- [01:55:24] "I went to a and lock up in a hotel" -> "I went to [unclear] and locked up in a hotel". [unclear]
+- [01:55:51] "books arrive from as sent to Zary" -> "books arrived, sent to Zaria" (weak).
+- [01:57:44] "woman in the Deno as you are buying a Cara" -> "woman in the [unclear], as you are buying [unclear]". [unclear x2]
+- [01:58:29] "Pastor David in January" kept as heard (no surname guessed).
+- [01:59:08] "aard was built by a pastor" -> "Harvard was built by a pastor."
+- [01:59:22] "Cambridge Oxford agly can" -> "Cambridge, Oxford, Anglican."
+- [01:59:32] "see mukai here he's a child of God" -> "see [unclear] here; he is a child of God". [unclear]
+- [01:59:50] "go to shahan F Foundation your papa get" -> "go to [unclear] Foundation. Your papa get..." [unclear] (chunk ends mid-sentence)
+
+## Part 3 (chunks 12–17, 02:00:00–02:53:07)
+
+- 02:00:44 "member of redeem… best redeemed Parish… city of bong of David of Frank" → member of the Redeemed Church; City of David, Victoria Island (pastor's name not guessed).
+- 02:01:18 "sanusi will stand in his tribo" → Sanusi stood at his house and said he had been dethroned as an Emir.
+- 02:01:36 "dang was weeping" → "[unclear] was weeping" (name not guessed).
+- 02:02:03 "52 cars that are Dash brethren… in 78 years" → fifty-two cars dashed to brethren in seven to eight years.
+- 02:02:22 "KI State" → Kogi State.
+- 02:03:45 "as up your future ceases to be Barren… no bar in your life" → your future ceases to be barren; no barrenness in your life.
+- 02:04:45 "you Aver it" → you aver it.
+- 02:05:27 "a maker who came 3 years ago" → kept as "a maker" (caption sense uncertain; weak spot).
+- 02:06:47 "the DSs they don't wear uniform" → the DSS do not wear uniform.
+- 02:07:25 "don't be this man pray for our beard" → kept in the DSS illustration as spoken sense (weak spot).
+- 02:08:46 "lion lion is rary he said I lion" → "Lion! Lion is roaring! I saw a lion!"
+- 02:10:04 "Nar falling" → the naira falling.
+- 02:11:13 "granot seed a dry Gran" → groundnut seed, a dry groundnut.
+- 02:11:29 "the copter or whatever of the seed… radical and the plumo" → the cotyledon; the radicle and the plumule.
+- 02:12:04 "from usuka Land… from Muka here" → from [unclear] land / from here (place not guessed).
+- 02:12:45 "number chapter 23 and 24 look at balac and Bam" → Numbers chapters 23 and 24; Balak and Balaam.
+- 02:12:51 "he which testify by Jacob" → the witch testified about Jacob.
+- 02:13:29 "Esther 6:3 this is modah this is hmon" → Esther 6:13; Mordecai and Haman (the Zeresh saying is 6:13).
+- 02:13:52 "I love messy chin" → I love Mercy Chinwo.
+- 02:15:00 "Hammon told zerus his wife" → Haman told Zeresh his wife.
+- 02:15:21 "this one go hook you" → this one will hook you (Pidgin decoded).
+- 02:16:43 "Greek word spammer where we have the world spam" → Greek word "sperma," where we have the word "sperm."
+- 02:17:38 "you came through OK family… itala" → you came through your family (family names omitted, not guessed).
+- 02:18:27 "you are over conquer because by DNA test" → you are [unclear] because by DNA test you are linked to him.
+- 02:19:59 "Domino Mandate of Genesis 126" → dominion mandate of Genesis 1:26.
+- 02:20:02 "himal 115:16" → Psalm 115:16.
+- 02:20:47 "never taken DP" → never taken a drip.
+- 02:21:06 "give Egypt an ethopia as Ransom" → give Egypt and Ethiopia as ransom.
+- 02:21:23 "a shiran want to take blood" → a [unclear] wants to take blood.
+- 02:21:39 "anoint topherefordshirecareers" → an anointing atmosphere.
+- 02:21:49 "Paul said but ye have received auction from the Holy One" → Scripture says ye have received an anointing from the Holy One (1 John 2:20, 27; attribution not kept as "Paul").
+- 02:22:30 "I had a card in her present I back" → I tore the card in her presence.
+- 02:23:00 "Say by his stbe… we were" → "By His stripes I was healed."
+- 02:23:48 "having thre to preserve them" → has [unclear] to preserve them.
+- 02:24:13 "bring many songs to glory" → bring many sons to glory.
+- 02:24:39 "c a w l e d… c a l" → rendered as past-tense "called" vs obituary "call" without spelling fragments.
+- 02:25:51 "at the match 140 150" → going at 140, 150 (driving speed).
+- 02:27:25 "copters that have radical and plumo" → cotyledon that has the radicle and the plumule.
+- 02:29:11 "solish dimension" → soulish dimension.
+- 02:30:03 "1 Corinthians 6:17 has marched… is one Soul" → have merged; "is one spirit."
+- 02:31:01 "if there's caes in the lineage" → if there is a curse in the lineage.
+- 02:31:23 "Moda" → Mordecai.
+- 02:32:54 "the set Lord they call land lord" → the set lord they call landlord.
+- 02:33:44 "man can be harist" → man can be a herbalist.
+- 02:34:04 "V you can't so see to to church" → you are only doing vigil (weak spot).
+- 02:36:45 "I love Bishop when he got this Revelation" → kept as "Bishop" (no name in captions; not guessed).
+- 02:37:44 "I took you to taba you went to takum the hometown of General T" → Taraba; Takum; General [unclear].
+- 02:38:04 "when I was fairing were crossing Big River our veicle a fairy carry our River" → when we were ferrying across a big river, a ferry carried our vehicle.
+- 02:38:26 "the next thing I hear Pro the engine started" → the next thing I heard, the engine started.
+- 02:39:45 "Moses Ministry only one man hearing from God 3.5 million people" → Moses' ministry: only one man hearing from God, three point five million people.
+- 02:40:02 "fight one B great" → fight one Borngreat.
+- 02:40:14 "Fellowship call Pastor eel B Fellowship" → fellowship called Pastor [unclear] Fellowship.
+- 02:40:38 "when she have that H&D… pick your pgd form" → when you have that HND… pick your PGD form.
+- 02:42:01 "and the Lord God so you see Lord before God" → "And the Lord God" — you see "Lord" before "God" (Genesis 2:7).
+- 02:42:18 "act two 6" → Acts 2:36.
+- 02:43:10 "dwelleth in Christ Bly" → dwelleth in Christ bodily.
+- 02:44:11 "check the exuses the htics" → check the exegesis, the hermeneutics.
+- 02:44:54 "both guine Lord and guine and Christ" → both Lord and Christ.
+- 02:46:27 "our gear the fiber of the SUV ped up" → our gear, the fibre of the SUV packed up.
+- 02:46:42 "dissolve Lage issue" → dissolve the lineage issue.
+- 02:47:35 "no Foundation that can be laid than that which was laid… which is Christ" → kept as spoken (1 Corinthians 3:11).
+- 02:48:43 "seed of God is a spammer" → seed of God is a sperma.
+- 02:48:53 "of his own will begat he us with the word of God which liveth and abideth forever" → kept, James 1:18 (the "liveth and abideth" phrase is 1 Peter 1:23 in Scripture).
+- 02:49:03 "the spam of my physical father gave back to me… spirit betting" → the sperm of my physical father gave birth to me… the Spirit's begetting.
+- 02:49:41 "this treasure this e in an e vessel" → this treasure in an earthen vessel.
+- 02:50:47 "immortality Realm and what the divine nature" → the immortality realm and the divine nature.
+- 02:50:53 "the T and the Bulma" → omitted (terms unintelligible; weak spot).
+- 02:52:09 "he wanted to Bain you he ate the tree he fell off… cherubin" → Adam ate the tree, he fell… the cherubim blocked the door.
+- 02:52:20 "picture of the Aon the Jesus himself" → picture of Jesus Himself.
+- 02:53:00 "that had the son had the life" → "He that hath the Son hath the life."
+
+[unclear] count: 8 total (chunk12: 1, chunk13: 2, chunk14: 2, chunk15: 2, chunk16: 1, chunk17: 0).
