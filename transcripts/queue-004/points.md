@@ -31,4 +31,3 @@ Speaker: Apostle Borngreat Clement · Uploaded 11 November 2020 · Preaching 04:
 ## Key quotes (as captioned)
 
 - "life is spiritual"
-- "except a man be born again"
