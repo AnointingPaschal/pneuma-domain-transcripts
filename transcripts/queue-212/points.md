@@ -1,0 +1,132 @@
+# Notable Points — Unveiling the Antichrist Spirit and the Christos Mindset
+
+Speaker: Guest minister (name not stated) and Apostle Borngreat Clement · Uploaded 25 August 2024 · Preaching 04:35 – 04:55:20
+
+This recording holds two Sunday services. The first service (04:35–01:16:17) was taught by a guest minister, a son of the house whose name is not stated; the second service (teaching inserts 02:33:57–03:02:32, sermon 03:11:08–04:55:20) was taught by Apostle Borngreat Clement.
+
+## Points
+- **Two services, two teachers** — the first service unveils the Antichrist spirit; the second teaches the Christos mindset. Both teachings are kept in order.
+- **Generational iniquity no longer transfers** — visiting fathers' iniquity belonged to the olden days; in the new creation the sour-grapes saying shall no longer be used, though self-caused consequences and repeated generational mistakes remain real.
+- **Many antichrists already** — the person of Antichrist is yet to come, but his spirit already possesses people, and they went out from us because they were not of us.
+- **Joined to the Lord, one spirit** — Christ is the Head and believers are His body; opposing the body is opposing Christ, for anti means against.
+- **Jesus sees the church as Himself** — Paul persecuted the church, yet Jesus asked why he persecuted Him; causing a little one to stumble carries a millstone judgment.
+- **Falling away is gradual** — weariness with the things of God, dying fire, loss of hunger for the word and love waxing cold mark the falling away that precedes the man of sin.
+- **Joy is a kingdom ingredient** — righteousness, peace and joy in the Holy Ghost; losing the joy of salvation means the kingdom is fading in a person.
+- **Criticising the move of the Spirit** — the Spirit is gentle in not overriding the will but overpowering in manifestation, as at Pentecost; criticism grows small-small from unit head to man of God to the body of Jesus.
+- **A divided kingdom cannot stand** — the Antichrist spirit is a spirit of division and divide-and-rule; seeking favourites and separation in church is that spirit at work.
+- **The Antichrist spirit strives in offence** — John, who had identified Jesus as the Lamb of God, was offended in prison that Jesus did not visit him; blessed is he who is not offended in Christ.
+- **Offence is a choice** — offence is inevitable, but picking it up is a decision; Peter's mindset was an offence to God because he savoured the things of men.
+- **Do not criticise God's move in others** — greater works shall believers do; large prayer gatherings, results and scale should not offend, and fake men of God only prove originals exist.
+- **Try the spirits** — discernment keeps a believer from fighting God while thinking he fights for Him, as Paul did with all his training under Gamaliel.
+- **The spirit of Nebuchadnezzar** — today honouring Daniel's God, tomorrow building an image; seeking alternative solutions at shrines means a child of God has entered the Antichrist move.
+- **Sensitivity, not routine** — do not set a system and force God into it, even in the prayer closet; He may speak through a scripture while you eat, or want sleep when you want to shout, and a fixed routine makes you predictable to the enemy.
+- **Healing is part of the kingdom** — Jesus was full of healing; the daughter of Abraham whom Satan kept bound ought to be loosed, not left to the hospital while the church sings hymns.
+- **Ministry is not limited by tongue** — refusing unfamiliar songs resists the Spirit; be free and sensitive, for utterance can be poured out through any tongue.
+- **The anointing works with emotion** — Isaac asked for venison and poured out the blessing when excited; emotion in worship is holy, and the church is a servicing where participation brings corporate healing.
+- **Spiritual intelligence above artificial intelligence** — prophetic intelligence is God's own; grace must not be taken for granted, and the service must be allowed to go God's way.
+- **Pray for men of God** — intercession reaches distant places; the Christos mindset begins with honouring and praying for those God has sent.
+- **Let this mind be in you** — Philippi was told to let Christ's mind be in them, while Corinth was told we have the mind of Christ; the spirit has it, the soulish mind must still be renewed.
+- **God is past finding out** — no one finishes knowing God until the Rapture, so revelation must produce humility, not pride, or Satan crashes a man with his own knowledge.
+- **Mindset is a knowledge set** — the soulish mind carries what God invested in the spirit into earthly usefulness; unrenewed, a person succeeds in a wrong career and misses purpose and fulfilment.
+- **Every attack is on the mind** — if the devil gets the mind, the spirit is useless, because believing wrong produces acting wrong; believing right produces acting right.
+- **Guard a soft heart** — playing with children softens the heart; guard it diligently and do not become like the wicked.
+- **Knowledge first, then wisdom** — the word of Christ dwelling richly produces wisdom; God's people perish for rejecting knowledge, so search the scriptures and study to show yourself approved.
+- **Transformation, not sin-consciousness** — focus on Christ, not on sin; faith engaged daily delivers from the opinions of men and from pleasing men.
+- **Nothing wasted in the kingdom** — twelve baskets of fragments were gathered; the Apostle prepared his message on a reused envelope as a picture of kingdom focus.
+- **Satan attacks soul and body** — he operates in the second heaven and earth, so the mind is his target; the Holy Spirit is hosted by knowledge in the mind.
+- **The old man is crucified, memory remains** — the old mind belongs to the old regime, but its archive must be renewed daily through balanced Bible study.
+- **Royal priesthood together** — kingly governance and priesthood belong to believers; do not leave the kingly atmosphere to unbelievers.
+- **Receive the prophet first** — receive the man sent by God before what he carries; if it is difficult, move on peacefully rather than murmur and wound yourself.
+- **Do not be bewitched from simplicity** — observing lying vanities forsakes mercy; offence and social media deviate believers from the simple gospel.
+- **Consecration is for your good on earth** — cleansing by the washing of water by the word is the believer's assignment; God does not change men automatically.
+- **Balance holiness with reaching sinners** — Jesus ate with sinners and John separated in the wilderness, and both were called names; over-holy brethren would lecture Jesus Himself.
+- **Enlarge the tent of the mind** — the mind must be enlarged to host what the spirit picks up in worship, or it escapes at home.
+- **Think on good things** — rehearse the good in marriage and home, not the quarrel; the singlehood mindset must be renewed into the wife-of-your-youth mindset.
+- **Royalty kills stinginess** — kings give; consciousness of royalty also kills weakness, and the inner man renewed daily produces self-control.
+- **Addiction is Satan's goal** — the devil seeks whom he may devour but has no permanent stay; once addiction forms, he leaves a person to continue by himself.
+- **Exposure against a sheltered mindset** — children must be taken out and exposed, or ordinary pleasures will compromise them; pride and fake life compete instead of buying the future.
+- **Buy the future, do not compete** — land and building in a developing area beat bone-straight hair and display; a caretaker mindset must become a landlord mindset.
+- **Mind stayed on Him, perfect peace** — the Christos mindset focuses the mind on Christ one hundred percent, and career comes under that jurisdiction.
+- **Universal set and subset** — the mind of God is the wide universal set; the mind of Christ is the subset given to us, and His judgment means to design and separate, not merely to make men fall and die.
+
+## Scripture references
+- Exodus 20:5 — visiting the iniquity of the fathers (quoted in substance)
+- Ezekiel 18:2-3 — the sour-grapes saying shall no longer be used (quoted in substance)
+- 1 John 2:18-19 — many antichrists; they went out from us (named and read)
+- 1 Corinthians 6:16-17 — joined to the Lord, one spirit (named and read)
+- 1 John 4:2-3 — every spirit that confesses not Jesus come in the flesh (quoted in substance)
+- Revelation 11:15 — the kingdoms of this world become our Lord's (quoted in substance)
+- Acts 9:4 — Saul, why persecutest thou me? (quoted in substance)
+- Matthew 18:6 — a millstone for causing a little one to stumble (quoted in substance)
+- 2 Thessalonians 2:3 — falling away first, man of sin revealed (named and read)
+- Matthew 24:12 — the love of many shall wax cold (quoted in substance)
+- Romans 14:17 — righteousness, peace and joy in the Holy Ghost (quoted in substance)
+- Acts 2:1-2 — Pentecost, rushing mighty wind (named and read)
+- Acts 2:13 — these men are full of new wine (quoted in substance)
+- Matthew 12:25 — a kingdom divided against itself (named and read)
+- Mark 3:24 — that kingdom cannot stand (named and read)
+- Luke 7:19-23 — art thou he that should come? blessed is he not offended in me (named and read)
+- John 1:29 — behold the Lamb of God (quoted in substance)
+- John 1:27 — shoe latchet saying (quoted in substance)
+- Matthew 3:17 — this is my beloved Son (quoted in substance)
+- Matthew 16:23 — get thee behind me, Satan, thou art an offence unto me (quoted in substance)
+- Matthew 11:11 — greatest born of women, least in the kingdom greater (quoted in substance)
+- John 14:12 — greater works than these shall he do (quoted in substance)
+- John 21:25 — the world could not contain the books (quoted in substance)
+- Luke 10:18 — I beheld Satan as lightning fall (quoted in substance)
+- Matthew 7:20 — by their fruits ye shall know them (quoted in substance)
+- 1 John 4:1 — try the spirits (quoted in substance)
+- Acts 22:3 — taught according to the law at the feet of Gamaliel (quoted in substance)
+- Mark 3:22 — he hath Beelzebub (named and read)
+- Daniel 2:47 — your God is a God of gods (named and read)
+- Daniel 3:1 — Nebuchadnezzar made an image of gold (named and read)
+- Jeremiah 8:22 — is there no balm in Gilead? (quoted in substance)
+- Luke 13:16 — a daughter of Abraham whom Satan hath bound (quoted in substance)
+- Genesis 27:4 — savoury meat, that my soul may bless thee (quoted in substance)
+- Philippians 2:5 — let this mind be in you (named and read)
+- 1 Corinthians 2:16 — we have the mind of Christ (named and read)
+- Isaiah 40:13 — who hath directed the Spirit of the Lord? (quoted in substance; preacher hedged the source)
+- Romans 11:33-36 — depth of the riches of wisdom and knowledge of God (named and read)
+- Romans 12:1-2 — transformed by the renewing of your mind (named and read)
+- Proverbs 4:23 — keep thy heart with all diligence (quoted in substance)
+- 1 Corinthians 2:5-6 — faith in the power of God; wisdom among the perfect (quoted in substance)
+- Colossians 3:16 — let the word of Christ dwell in you richly (quoted in substance)
+- 1 Corinthians 1:30 — Christ made unto us wisdom (quoted in substance)
+- Hosea 4:6 — destroyed for lack of knowledge (quoted in substance)
+- John 5:39 — search the scriptures (quoted in substance)
+- 2 Timothy 2:15 — study to shew thyself approved (quoted in substance)
+- Hebrews 11:6 — without faith it is impossible to please him (quoted in substance)
+- John 6:12 — gather up the fragments, that nothing be lost (quoted in substance)
+- Isaiah 14:13-14 — I will exalt my throne above the stars of God (quoted in substance)
+- Ezekiel 28:15 — iniquity was found in thee (quoted in substance; preacher said Isaiah)
+- Romans 6:6 — our old man is crucified with him (quoted in substance from Romans 6–9)
+- 1 Peter 2:9 — a chosen generation, a royal priesthood (quoted in substance)
+- 1 Corinthians 2:14 — the natural man receiveth not the things of the Spirit (quoted in substance)
+- 1 Corinthians 6:19-20 — ye are bought with a price (quoted in substance)
+- Matthew 10:41 — he that receiveth a prophet (quoted in substance)
+- Galatians 3:1 — O foolish Galatians, who hath bewitched you? (quoted in substance)
+- Jonah 2:8 — they that observe lying vanities forsake their own mercy (quoted in substance)
+- Psalm 119:9 — cleanse his way by taking heed according to thy word (quoted in substance)
+- Ephesians 5:26 — washing of water by the word (quoted in substance)
+- Luke 19:7 — guest with a man that is a sinner (quoted in substance)
+- Matthew 11:19 — a gluttonous man and a winebibber (quoted in substance)
+- Isaiah 54:2 — enlarge the place of thy tent (quoted in substance)
+- Matthew 12:45 — the last state worse than the first (quoted in substance)
+- Philippians 4:8 — think on these things (quoted in substance)
+- Proverbs 5:18 — rejoice with the wife of thy youth (quoted in substance)
+- Colossians 3:10 — the new man renewed in knowledge (quoted in substance)
+- 2 Corinthians 4:16 — the inward man is renewed day by day (quoted in substance)
+- Psalm 110:1 — the Lord said unto my Lord (quoted in substance)
+- 1 Samuel 30:6 — David encouraged himself in the Lord (quoted in substance)
+- 1 Peter 5:8 — your adversary the devil, as a roaring lion (quoted in substance)
+- Isaiah 26:3 — perfect peace, whose mind is stayed on thee (named and read)
+
+## Key quotes
+- "Whatever will make you, a child of God, to go and seek alternative solution, you have entered the move of the spirit of Antichrist."
+- "Healing is part of the kingdom."
+- "God doesn't want you to have a routine, so that Satan will not know where to come in."
+- "Every attack is on the mind."
+- "If you believe right, nothing will stop you from acting right."
+- "It simply means a knowledge set."
+- "Make sure you love the man more than the anointing."
+- "When you become born again, you cannot be self-centric any longer."

@@ -1,0 +1,50 @@
+# Corrections / uncertain decodes — Queue 217
+
+Caption quality: fair in the teaching, poor in singing, declarations and ministration. Nigerian English and Pidgin are misheard throughout; every teaching sentence was decoded by sense, scripture quotations completed to standard wording, and audience responses, prophecies and led prayer removed. Three [unclear] markers remain, all Igbo land-names. Significant decodes and uncertainties, by timestamp:
+
+- 24:26, 38:34, 01:08:04, 01:13:37 — "the B generation" (also captioned "bir generation", "both generation"): series title unclear, possibly "the birth generation". Kept as captioned; not guessed into a fuller name.
+- 25:53 "his emotions were sted" → "his emotions were stirred", by sense.
+- 27:57–28:16 — Isaiah 59:1-2 wording attributed by the preacher to Jeremiah ("I think it's Jeremiah that said that"); kept as her words in the body, true reference Isaiah 59:1-2 supplied in points/scriptures.
+- 29:31 "they will be Ming" → "they will be murmuring", by sense.
+- 32:34 "we are bone hairs and Joint heads with Christ" → "we are heirs and joint-heirs with Christ" (Romans 8:17); possibly "born heirs".
+- 33:57–34:02 — Papa-story wording partly garbled; rendered by sense as begging to appear good, as though God were the wicked one.
+- 34:24 "pay Oran school fees" — "Oran" unclear, possibly "orphans'"; rendered simply "pay school fees" to avoid guessing.
+- 35:38 "in his terrestial body, the body he was carrying as a manal" → "in His terrestrial body, the body He was carrying as a man".
+- 36:02, 36:29 "sperato / Pato" → "spermatozoon", her science illustration of life from the father and flesh from the woman.
+- 36:52–37:07 — Isaiah disfigurement/sickness passage: exact verse uncertain between Isaiah 52:14 and 53:4-5; both listed, flagged.
+- 37:14 "bamed" → "embalmed".
+- 37:46–37:55 — "this is one of the things that give Catholics, you know, morale, as Jesus is now he is not traceable to Mary": kept close to captions; logic unclear, a negation may have been misheard. Do not quote without checking.
+- 41:28 "senior advocate of religion" — captions garbled; rendered by sense.
+- 45:51 "those things are Jons" → "those things are jokes", by sense; could be "junk".
+- 46:29, 46:33 — "David bed" → "David begged"; "David thought his clothes" → "David tore his clothes", by sense.
+- 49:34–49:58 — other-translation readings of Psalm 32:1-2 are paraphrase-style and partly garbled; rendered as read, wording approximate. She then criticises those renderings and goes to the Hebrew.
+- 50:35–51:21 — Hebrew word-study of "impute" rendered as listed in captions; exact list order uncertain.
+- 52:02 "blood of goats and cows" → "goats and calves" (Hebrews 9:12 standard wording).
+- 54:02 "without any doess" → "without any duress".
+- 55:20–55:26 — verb in "it drives you up of the power of God" uncertain; rendered by sense as stopping the flow of power.
+- 56:30 "ashes of an higher" → "ashes of an heifer" (Hebrews 9:13).
+- 57:04, 01:00:09 — "karma" kept as her word for consequences attached to sin.
+- 58:08–58:16 — devil's taunt wording partly garbled; rendered by sense.
+- 01:01:14–01:01:21 — Nathanael: she said "Galilee" where John 1:46 says Nazareth; captions also garble "Bethlehem" once, dropped. Kept as spoken, discrepancy noted.
+- 01:02:28 — Matthew 27:46 quoted as "My Father, my Father, why have you forsaken me?" for standard "My God, my God"; kept as spoken.
+- 01:04:44–01:05:00 and 01:05:54–01:06:29 — garbled lines in the forefathers/wealthy-family illustration rendered by sense from surrounding sentences; meaning clear, wording reconstructed.
+- 01:08:39 — family name captioned "okona" uncertain; rendered generically rather than guessed.
+- 01:09:51 — "185,000 soldiers" for Gideon's defeated nations kept as spoken; the figure belongs in scripture to the Assyrian army (2 Kings 19:35 / Isaiah 37:36), not the Midianites.
+- 01:13:42–01:13:48 — "there is a Bo in our dwelling place" unintelligible; omitted, surrounding teaching complete without it.
+- 01:16:19 — hell as "just a folder that will be cast into lake of fire": "folder" kept as spoken, her illustration.
+- 01:17:16–01:18:03 — Pidgin gate-of-heaven illustration rendered in standard English keeping "papa" as her word.
+- 01:22:52 "building has been B over" → "building has been demolished", by sense.
+- 01:37:41 "serment" → "discernment", by sense.
+- 01:38:12, 01:38:29 — "putting CH" → "putting a charm"; "Mar charm" → "marched on a charm" (Nigerian English).
+- 01:39:16–01:39:29 — wiles/deception line conflates Ephesians 6:11 and 1 Peter 5:8; not listed as a firm quotation.
+- 01:40:24 — skit detail "hit the devil B" dropped as fragment; core quote kept.
+- 01:42:38 "Angels understand other" → "angels understand order".
+- 01:47:33 "ran bony" → "Reinhard Bonnke", million-man crusades context; name flagged.
+- 01:49:37 "in eand" → "in Igboland", land-dragging context; flagged.
+- 01:49:55–01:50:24 — children's Igbo land-names unintelligible: rendered "Ala [unclear]" and "Aja [unclear]" (ala = land). Three [unclear] markers; names not guessed.
+- 01:51:29 "an wine" → "a native doctor", by sense (possessed by a small demon); uncertain.
+- 02:03:52 "if I cross somewhere I should be smelling God" → "if I pass somewhere, I should be smelling of God"; verb uncertain, sense clear.
+- 02:04:13–02:04:27 — body/soul/habit lines garbled; reconstructed by sense: do not see the habit, this body does not define us, your soul is tied to that habit but you can come out.
+- 02:04:54 "we travel at the frequency of thoughts" kept as spoken, her own phrase.
+- 02:07:42 "divor us" → "devourers"; 02:07:48 "first food" → "first fruit"; 02:08:34 "he walked out the Visa" → "He worked out the visa". Confident by context.
+- Speaker: name never spoken in captions. Pastor Rhema Clement identification rests on "I sent it to Pastor" (01:40:10), the closing authority statement naming Apostle Borngreat Clement (02:19:08), and the established 2024 Sunday-service pattern; flagged for confirmation in notes.md.
