@@ -1,0 +1,99 @@
+# Notable Points — Authority, Jurisdiction and Boundary
+Speaker: Apostle Borngreat Clement · Uploaded 20 March 2025 · Preaching 00:27:46 – 02:37:27
+
+## Points
+- **A constant altar cannot be quiet in public** — Silence in worship is not righteousness but a sign of no private altar; a man in constant touch with heaven generates an atmosphere from within and is excited in His presence.
+- **They looked unto Him** — Psalm 34:5 is the opening text: looking is the believer's assignment and God cannot look for you; shame is an absence of glory, and staying in glory is a function of beholding, like the eagle charged by plugging its eyes into the sun.
+- **Focus on Jesus alone** — Moses veiled a shining face God never told him to veil, and at the Transfiguration heaven said "Hear ye him," yet men still desired Elijah; you cannot be with your man of God while your heart chases an online prophet, for hunger is absorbing the word per service.
+- **The mind is a battleground** — God transports His voice through thought and Satan transports his through mind-thoughts, so meditate a verse until it hits a gusher, learn thought priority, and fill the thought tank with scriptural thoughts, for out of the heart are the issues of life.
+- **Choose what to see in darkness** — In Genesis God refused to talk darkness and formed light in the midst of it; talking and thinking about a situation shrinks energy into depression, while beholding Jesus healing makes a man absorb what rubs off on the sick.
+- **Authority is already given** — From Luke 10, Jesus already gave power and authority under our jurisdiction; the greater One lives inside, we are seated with Christ by consciousness, and Adam's surrender of authority was restored by Jesus the last Adam, so power is not expected from above.
+- **Songs must agree with redemption** — Lyrics that beg for power from above, or make Jesus merely show the way, contradict the finished work: Jesus is the way, truth and life, in His light we see light, and no other argument or plea is needed than that Jesus died.
+- **Unauthorised authority** — Fear authorises witches and Satan as faith authorises heaven; do not carry your own power and give it to witches to use against you, for a man who does not know he has authority is like an armed policeman unaware of what he carries.
+- **Nigeria and the worshipper** — Long illustrations on Nigeria's energy, Ghana, dogs and genuine worshippers pressed one point: authority unused or misdirected leaves a nation and a man begging where they should command, and commercial music is not worship.
+- **Seven sons of Sceva** — A chief priest's sons faked deliverance from family proximity to power with no relationship with Jesus, and the spirit answered "Jesus I know"; exorcism of demons is what herbalists do and is not ministry, and a result does not prove God.
+- **Submit, resist, flee** — James 4:7 has three levels: submission to the written word gives the pedestal and energy to resist, and then the devil flees; herbalists appease spirits and add sorrow to every cure, while the blessing of the Lord makes rich and adds no sorrow.
+- **Boundary of authority** — A wife who feeds the home must stay within her boundary in humility or talk her marriage into scattering; Ahab lost economic authority to Jezebel, whose reaction chased Elijah, who had anointing upon but not within; Samson carried Gaza's gate yet fell in a valley, for power without boundary destroys.
+- **Boundary towns and the rejected** — His hometown on the Kogi–Enugu boundary, its wars and shrines, and the osu kept at town boundaries who become the richest, like the lepers at Samaria's gate who brought good news: every rejection is an opportunity for God, for His blood was shed for the rejected.
+- **The name is a personality** — Onoma means name and personality, so invoking a name awakens the realm that answers to it, as dreaded names did in Nsukka and Benin; whatever is asked of the Father in Jesus' name is done, and angels surround awaiting instruction.
+- **Consecration governs authority** — Anointing can work without consecration, but in the day of trouble broken constitution exposes a man, as a spoiled charm exposes its bearer; grace brings a man to where God expects him to pick up the written word and obey without negotiation.
+- **Balaam could not curse the covered** — Balaam was a genuine prophet misusing authority for reward, building altars and offering bullocks, yet God beheld no iniquity in Jacob under Abraham's blood covenant, and no enchantment against Israel could prosper; how much more the blood of Jesus, for our life is hid with Christ in God.
+- **Bold as a lion** — Born of the Lion of Judah, the righteous are bold as a lion and no witch can demand their blood; the love and glory atmosphere converts people, and growth is why he spends time teaching rather than staging manifestations.
+- **In nothing terrified** — Philippians 1:26–28 is the core closing text: let your conversation become the gospel, stand fast in one spirit, and be in nothing terrified by adversaries, for the first reaction to bad news signals defeat or victory, and boldness comes from eating the word.
+- **Confess scripture, guard the house** — More than conquerors, afflictions delivered, drunk on the word not wine, always triumphing, all things working for good, established far from oppression: hold verses and drink them, give no place to the devil, flee immorality, and add light to fasting.
+- **Men like us do not die like that** — After a singing and declaration break he resumed on the two realms of authority, to continue next week, closing with a reverend who demonstrated Philippians 1:28 to his doctor, was flown to London, and was told nothing was wrong but rest: the new creation is born a spirit and does not die like that.
+
+## Scripture references
+- Psalm 34:5 — named and quoted, main opening text, revisited
+- Isaiah 40:31 — quoted in substance (mount up with wings as eagles)
+- Exodus 34:29–35 — quoted in substance (Moses' shining face and veil)
+- Hebrews 2:10 — quoted in substance (bringing many sons unto glory)
+- Romans 3:23 — reference named (come short of the glory of God)
+- Psalm 25:15 — quoted in substance, identification tentative (mine eyes are ever toward the Lord)
+- 1 Timothy 3:16 — quoted in substance (God was manifest in the flesh)
+- Hebrews 2:9 — quoted in substance (but we see Jesus)
+- Matthew 17:5 — quoted in substance (this is my beloved Son, hear ye him)
+- Deuteronomy 18:15 — quoted in substance (a prophet from among you, hearken unto him)
+- Luke 9:54–55 — quoted in substance (call fire down; ye know not what manner of spirit ye are of)
+- 2 Corinthians 3:18 — quoted in substance (beholding as in a glass, changed into the same image)
+- John 3:16 — quoted in substance as a meditation example
+- Jeremiah 29:11 — quoted in substance (I know the thoughts that I think toward you)
+- Proverbs 4:23 — quoted in substance (keep thy heart, out of it are the issues of life)
+- Genesis 1:1–3 — quoted (darkness on the face of the deep; let there be light)
+- Hebrews 12:2 — quoted in substance (looking unto Jesus)
+- Luke 10:19 — Luke 10 named as main text, verse quoted in substance (I give unto you power and authority)
+- 1 John 4:4 — quoted in substance (greater is He that is in you)
+- Ephesians 2:6 — quoted in substance (seated with Christ)
+- Genesis 3 — in substance (Adam surrendered authority; Jesus the last Adam restored it)
+- John 14:6 — quoted in substance (I am the way, the truth and the life)
+- Matthew 13:23 — quoted in substance (thirtyfold, sixtyfold, hundredfold)
+- Ezekiel 47:3–5 — quoted in substance (water to ankles, knees and loins)
+- Psalm 36:9 — quoted in substance (in Thy light shall we see light)
+- Matthew 26:52 — quoted in substance (live by the sword, die by the sword)
+- Revelation 1:8 — quoted in substance (Alpha and Omega)
+- Revelation 5:5 — quoted in substance (Lion of the tribe of Judah), alluded again later
+- Matthew 28:18 — quoted in substance through song (authority in heaven and earth given to me)
+- Acts 19:14–15 — named and read (seven sons of Sceva; Jesus I know)
+- James 4:7 — quoted (submit yourselves to God, resist the devil, he will flee)
+- 1 Kings 19:2 — quoted in substance (Jezebel's threat to Elijah), with 1 Kings 18 in substance
+- Judges 16:3 — quoted in substance (Samson carried Gaza's gate)
+- Proverbs 10:22 — quoted (the blessing of the Lord maketh rich, addeth no sorrow)
+- 2 Kings 7:3 — quoted in substance (lepers at the gate; he said seven, text has four)
+- John 14:13 — quoted in substance (whatever you ask the Father in my name)
+- Numbers 23:21 — quoted in substance (He hath not beheld iniquity in Jacob; spoken as around verse 14)
+- Numbers 23:23 — quoted in substance (no enchantment against Jacob shall prosper), personalised later
+- Genesis 15 — in substance (Abraham's animal-blood covenant covering descendants)
+- Colossians 3:3 — quoted in substance (your life is hid with Christ in God)
+- Proverbs 28:1 — quoted in substance (the righteous are bold as a lion)
+- Philippians 1:26–28 — named and read in King James, a modern version and the New Living Translation (in nothing terrified by your adversaries)
+- Romans 8:37 — quoted in substance (more than conquerors)
+- Psalm 34:19 — quoted in substance (many are the afflictions of the righteous)
+- Ephesians 5:18 — quoted in substance (be not drunk with wine, be filled with the Spirit)
+- 2 Corinthians 2:14 — quoted in substance (always causeth us to triumph)
+- Romans 8:28 — quoted in substance (all things work together for good)
+- Isaiah 54:14 — quoted in substance (established in righteousness, far from oppression)
+- Matthew 12:43–45 — quoted in substance (empty house, seven worse spirits return)
+- Ephesians 4:27 — quoted in substance (give no place to the devil)
+- 1 John 5:4 — quoted in substance, with 1 John 4:4 (born of God, overcome the world)
+- Psalm 91:11 — quoted in substance (He shall give His angels charge over thee)
+- 2 Timothy 2:15 — quoted in substance (study to shew thyself approved)
+- 1 Corinthians 6:18 — quoted in substance (flee immorality)
+- Matthew 17:21 — quoted in substance (that kind goeth not out but by prayer and fasting)
+- Hebrews 13:5 — quoted in substance (I will never leave thee nor forsake thee)
+
+## Key quotes
+- "A believer who has a constant life on the altar cannot be quiet in public."
+- "Your silence most times when we are worshipping God is not a sign of righteousness; it is a sign that you have no private altar."
+- "God cannot help you look."
+- "Most of the shame you face is an absence of glory, and if you are going to stay in the arena of the glory, it is a function of beholding."
+- "Your mind is a battleground."
+- "You cannot be with your man of God, and while you are with your man of God your heart is on how you will go online for one prophet that you follow online."
+- "That there is a result does not mean it is God."
+- "There is no permanent cure around the devil."
+- "Every rejection is an opportunity for God to pick you up, because that is the reason His blood was shed."
+- "Anointing can work without consecration."
+- "If you know you are born of the Lion of Judah, you will walk on the street as a lion that no man can demand blood from."
+- "Your first reaction when you hear bad news or when the enemy strikes can give the devil a signal whether you are defeated or you are going to operate in victory."
+- "That boldness is not a physical thing; it is when you eat God's word over and over."
+- "The witches in your family are not your problem; use your authority well. Do not give them what to use against you. Do not fear."
+- "Men like us, the new creation: we are born a spirit. A spirit does not die. We do not fail, and we do not die like that."

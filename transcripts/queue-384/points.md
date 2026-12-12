@@ -1,0 +1,86 @@
+# Notable Points — Healing for All
+Speaker: Apostle Borngreat Clement · Uploaded 16 March 2025 · Preaching 42:53 – 01:40:30
+
+## Points
+- **The devil comes as a thought** — He is not playing with anyone; he vibrates his suggestions in the form of thoughts such as "You will not make it in life," and that voice is a liar.
+- **Born victorious** — Out of millions of sperm only one fertilised the womb, so the believer won his battle before he was born and should leave the mentality of trying to "make it."
+- **Thought formation and sonship** — The demonic realm cannot function on earth until it becomes a thought formation; dominion, prosperity and sonship are all in the thought realm first, and the believer is a son of God, not a servant.
+- **Healing for all has two faces** — "All" means all humanity is entitled to healing because Jesus paid the price, and healing covers all manner of sicknesses and troubles.
+- **Healing is by mercy and grace** — It is not for those who fast and pray most; the Apostle says he has never come to God with his own strength but as one looking for Him daily.
+- **Our report** — Isaiah's "Who hath believed our report?" is the kingdom report, an account of what took place, and all are entitled to it; the suffering personality of Isaiah 53 suffered on behalf of others.
+- **Adam's nakedness was loss of glory, not cloth** — Fig leaves were a religious, self-effort covering for the nature of sin that had entered; the external realm cannot control internal sickness, and God covered Adam temporarily with skin.
+- **"Where art thou?"** — God did not ask Adam what he had done but where he was, because Adam had left an atmosphere; heaven is not a place to go but a spiritual experience that begins when a person confesses Jesus and becomes a new creation in Christ.
+- **Christ is an atmosphere, not a surname** — Jesus is not His first name and Christ is not His last name; in 1 Timothy 2:5 Christ stands as mediator, and Jesus in the flesh was fed by that atmosphere until His coronation at the Jordan, where John's water identified Christ.
+- **Discern the atmosphere** — A wife should know the atmosphere in which to ask her husband for things, just as worship with unforgiveness in the heart misses the realm God is moving in.
+- **The first attack was in the soul** — The devil's attack is not first against the flesh; when the lie entered the mind of the soul, the body began to manifest malaria, diabetes and such things.
+- **Adam is a particular class of man** — Other higher beings existed, but God said "Let us make man in our image" of a particular man; Adam is partitioned into the first Adam and the second Adam, and there cannot be a third.
+- **Joined to the Lord, one spirit** — God merged the believer with the Holy Ghost so His impact is in the human body; therefore a person can hear the preacher's voice and be healed without the laying on of hands.
+- **The soul is like a last-born** — The flesh responds to the spirit before the sluggish soul does, so the mind must be renewed continuously by reading and confessing the word until it becomes a living reality.
+- **Bones are from the rock** — Man is not from the earth straight but from dust, and his bone is from rock, which does not decay; hence Elisha's bones revived a dead man, Samson's jawbone slew his enemies, Joseph guarded his bones, and Ezekiel's dry bones became a mighty army.
+- **God is mass-producing gods** — As the believer grows in the knowledge of God, problems shy away at a look, for strangers submit as soon as they hear of him; senior demons leave quietly without confrontation.
+- **Jesus and the fig tree communicated in thought** — "Jesus answered and said unto it" shows the tree had spoken in thought, which the disciples could not hear; thought is louder to God than voice, and prosperity is first a thought condition of the mind.
+- **The mind's healing is ongoing until the Rapture** — The thought is the device the enemy attacks and the place God puts His ideas; God will not mark heaven by the percentage of mind renewal, or everyone would fail.
+- **Heaven is an atmosphere** — Jesus said no man has ascended to heaven except the Son of Man who came down; Elijah and Enoch were taken to Paradise, Abraham's bosom, and Jesus went beyond there into hell, preached to the spirits, and rose with them.
+- **The cloud that received Him was people** — The resurrected saints seen in Jerusalem hung in the air and received Him at the Ascension; Hebrews calls them a cloud of witnesses, and Psalm 24 records the gates questioning the King of glory, whom the angels knew only as Lord of hosts — not a warfare text about locked gates.
+- **In Christ means in glory** — The believer is inside the cloud of glory and is not glory-deficient; Adam came short of glory as a student scores 230 against a 250 cut-off, not empty of it, and God is bringing many sons to glory and excellence.
+- **Called to glory and virtue** — Virtue in 2 Peter 1 means excellence, so the believer does excellence and glory for a living, in marriage, children, ministry and work.
+- **Temple of the Holy Ghost** — The believer is God's shrine with Christ as High Priest, under a covenant of life and immortality, and will function in his body for a long time rather than be kicked out by sickness.
+- **Men of the kingdom are not cheap** — The devil goes about seeking whom he may devour, doing guesswork; Satan means resistance, so the answer is to resist resistance with power, not merely to pray about it.
+- **Know your wiring** — Some ministers have surface wiring and some conduit wiring, hidden until looked at closely; the oil on the Apostle's life is tied to sound, and each minister must know how he is wired.
+- **Fatherhood and alignment** — A person must know his calling before praying for a father, for it takes an apostle to raise an apostle; the Apostle opens doors for his sons early, sending his son to a francophone nation so the son can return, submit and be trained well.
+
+## Scripture references
+- Isaiah 53:1 — "Who hath believed our report?" (named and quoted; verses 2–4 referred to)
+- 1 Peter 2:24 — "by whose stripes ye were healed" (quoted in substance, attributed to Peter)
+- Genesis 3:7 — fig leaves sewn to cover nakedness (in substance)
+- Genesis 3:21 — God clothed Adam with skins (in substance)
+- Genesis 3:9 — "Adam, where art thou?" (quoted)
+- 2 Corinthians 5:17 — new creation in Christ (quoted in substance, twice)
+- 1 Timothy 2:5 — one mediator, the man Christ Jesus (named and quoted)
+- Genesis 1:26 — "Let us make man in our image" (quoted in substance)
+- 1 Corinthians 6:17 — joined unto the Lord, one spirit (named and quoted)
+- Genesis 2:7 — man formed of dust, God breathed into him (named, paraphrased)
+- Isaiah 26:4 — the Rock of Ages (in substance, not named)
+- 2 Kings 13:21 — Elisha's bones revived a dead man (in substance)
+- Judges 15:15 — Samson and the jawbone of an ass (in substance; number kept as spoken)
+- Genesis 50:24–25 — Joseph: do not leave my bones in Egypt (in substance)
+- Ezekiel 37:7–10 — dry bones came together into a mighty army (in substance)
+- Psalm 82:6 — "Ye are gods" (implied, not named)
+- Psalm 18:44 — "As soon as they hear of me" (named, quoted in substance)
+- Mark 11:14 — "Jesus answered and said unto it," the fig tree (quoted; he said Matthew)
+- Proverbs 23:7 — "As a man thinketh in his heart, so is he" (quoted)
+- John 3:13 — no man ascended to heaven but the Son of Man (quoted in substance)
+- 2 Kings 2:11 — Elijah taken up (allusion)
+- Genesis 5:24 — Enoch taken by God (allusion)
+- Luke 23:43 — Paradise (allusion)
+- Luke 16:22 — Abraham's bosom (allusion)
+- 1 Peter 3:19 — preaching to the spirits in prison (in substance)
+- Matthew 27:52–53 — saints came out of the graves in Jerusalem (named book, in substance)
+- Acts 1:9 — a cloud received Him (quoted in substance)
+- Hebrews 12:1 — cloud of witnesses (named chapter, quoted in substance)
+- Psalm 24:7–10 — lift up your heads, O ye gates; the King of glory (named, quoted in substance)
+- Genesis 2:25 — Adam naked and not ashamed, clothed with glory (allusion)
+- Romans 3:23 — all have come short of the glory of God (named, quoted in substance)
+- 2 Corinthians 3:7–8 — Moses' face shining with the glory of the law (in substance)
+- Hebrews 2:10 — bringing many sons unto glory (named, quoted in substance)
+- 2 Peter 1:3–4 — called to glory and virtue (named range, quoted in substance)
+- 1 Corinthians 6:19 — temple of the Holy Ghost (quoted in substance)
+- 1 Peter 5:8 — seeking whom he may devour (quoted in substance)
+- James 4:7 — resist the devil (quoted in substance; attributed by him to Paul)
+- Matthew 10:14 — shake off the dust of your feet (in substance)
+
+## Key quotes
+- "You are not going to make it, because you already made it."
+- "I was born victorious; I won my battle before I was born."
+- "Dominion is in the thought realm first; prosperity is in the thought realm first; sonship is in the thought realm first."
+- "Healing for all means all humanity are entitled to healing, and healing covers every form of affliction."
+- "Heaven is not a place to go; heaven is an experience, a spiritual experience."
+- "Christ is a system of God; it is not a surname."
+- "The attack of the devil is not against your flesh; the first attack was in the soul, the mind."
+- "You can be hearing my voice and healing takes place; you do not need my hand to be laid on you."
+- "Your thought is louder to God than your voice."
+- "The healing process for the mind of the soul is ongoing until the Rapture."
+- "You are inside the glory now; you are not glory-deficient."
+- "We have been called to glory and excellence; I do glory for a living."
+- "Satan means resistance, so you do not give prayer to resistance; you resist resistance."
+- "It takes an apostle to raise an apostle."

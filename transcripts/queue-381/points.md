@@ -1,0 +1,92 @@
+# Notable Points — Securing the Gate of Harvest and Reward Moments
+Speaker: Apostle Borngreat Clement · Uploaded 10 March 2025 · Preaching 00:43:49 – 02:58:11
+
+## Points
+- **Personalise worship** — Put your own name into the song in present-tense reality, as he sang "the joy of Borngreat Clement"; everything God owns is for everybody, but you can corner it to yourself until it becomes your rhema, workable and possessive, for the devil attacks you personally, not as a corporate body.
+- **A receptionist to the word** — Employ yourself as a wonderful receptionist around God's word and what it talks about will come into your life without the permission of men; check your tithing, seed and sacrificial help, and you will see an invisible system running.
+- **Three marks of a calling** — A backing, a unique message, and men sent to listen and support; if these are missing there is no calling, and a missing aspect means a system is fighting what God wants you to do.
+- **God gave Himself as reward** — Genesis 15:1: God came in a vision and gave Himself, not a physical thing, as Abram's shield and exceeding great reward, because Abram had done something that required a reward.
+- **The H factor** — Abram's ten percent to Melchizedek in Genesis 14 generated the H, five, the multiplication factor later put into Abraham and Sarah; God takes what is presented, refines it and returns it in another dimension, and He gives without bragging.
+- **Ordinances, not magic** — God does not force Himself on people; ordained principles and ordinances activated in His realm keep a man going, illustrated by the woman who wired one million at 2 a.m. and by years of seed, tithing and partnership.
+- **New creature, not new year** — The only newness God confirms is the new creature in Christ; days are counted by created realms and the earth's rotation, and ignorance of systems, rivers, names and idolatry keeps men bound where light would free them.
+- **Melchizedek is plan A** — The Melchizedek priesthood is Christ's, king of Salem before Salem existed; the Aaronic priesthood and the first Adam are plan B, a ceremonial typology, while the Lamb was slain before the foundation of the world.
+- **Honour and light** — Give honour to whom honour is due, as in his Accra visit to Bishop Duncan Williams, and remember it takes light to see light: one dimension of light accesses higher light, and grace in prayer needs burden.
+- **Securing the gate** — There is a gate of rising and a gate of transition to sit and fight for; many pray and pray, then character disconnects them at the gate of physical breakthrough, so ordinances must be added to anointing and spirituality in balance.
+- **God's reward system** — God has a harvest system: plant and reap, labour and have favour; reward cannot be denied because reward is first in God's nature, and He presented Himself as Abraham's shield, life hid with Christ in God, light in light.
+- **Sheep frequency** — The Spirit bears witness with our spirit; Christ's sheep hear His voice and will not decode a stranger's, so tune to the sheep atmosphere and do not reason from culture or natural perception.
+- **Dwelling place and birthdays** — Psalm 90:1: the Lord has been our dwelling place in all generations, known before the belly, created in His image, gods in past, present and future; the new creature stops struggling to enter and appropriates simplicity until Satan vanishes.
+- **Discouragement and distraction** — At harvest and reward moments the devil fights through quarrels, offence and character, blocking helpers; do not wrestle flesh and blood, endure as Jesus endured for the joy set before Him, and travail as Zion travailed and brought forth.
+- **Massive strange attack** — Joseph in prison and forgotten, Israel farmed then warred on at harvest, the resident pastor's ordination-day accident and chicken pox at his own first ordination all show the enemy fighting the harvest, not the labour.
+- **Discernment in harvest season** — Satan left Jesus and came through Peter; tag opposition for what it is, pray never to be used to fight the body of Christ, and let prayer rest on humility without ceasing, guarding mouth and heart.
+- **Unnecessary rejection** — Symptom three: Job 19 rejection and desertion by brethren, kinsfolk, household and servant before Job 42 restoration; identify with people in trouble and do not join the desertion.
+- **Betrayal and giving up** — Symptom four: betrayal from loved and trusted ones, then a tendency to suicide or giving up while harvest is already on the ground; God does not need the enemy's permission to bless you.
+- **Boost the harvest** — Remember God's promises as David did before Goliath; walk in consciousness of the integrity of His settled word; give sacrificially and intentionally; and continue in thanksgiving and confession, a carrier of Zoe life through the valley.
+- **Serve, do not be worshipped** — In the prayer session he added: wishing Daddy would give you his money without thinking what to give is witchcraft; demons fight people even in God's presence; offence and entitlement arise at reward time, but God's house is a place of responsibility and servanthood.
+- **God does not do magic** — Admired homes were laboured on; pick your own raw material and start working on time, greet brethren and smile when church closes, and do not waste prayer by closing doors God opens.
+
+## Scripture references
+- Genesis 15:1 — named and quoted; returned to later
+- Genesis 14:18-20 — in substance, chapter named
+- Genesis 17:5 — in substance
+- Genesis 17:15 — in substance
+- 2 Corinthians 5:17 — quoted in substance; returned to later
+- Genesis 1:6-8 — in substance
+- 1 Timothy 3:16 — quoted, reference not named
+- Hebrews 7:1-3 — in substance
+- 1 Peter 2:9 — quoted in substance, Peter named
+- Genesis 12:2 — in substance
+- Romans 13:7 — quoted phrase in substance
+- Psalm 36:9 — quoted in substance
+- Genesis 25:1-2 — in substance
+- Genesis 16:15 — in substance
+- Genesis 21:2-3 — in substance
+- Revelation 13:8 — quoted phrase in substance
+- Genesis 2:21-23 — in substance
+- Hebrews 11:6 — quoted in substance
+- Colossians 3:3 — book named and quoted
+- 1 Timothy 6:16 — quoted in substance
+- Matthew 5:14 — chapter named, quoted in substance
+- Romans 8:16 — in substance
+- John 10:27 — quoted in substance
+- John 10:5 — in substance
+- Psalm 90:1 — named and read together
+- Jeremiah 1:5 — in substance
+- Daniel 7:9 — in substance, reference not named
+- Psalm 82:6 — quoted in substance
+- Genesis 1:26-27 — in substance
+- 1 Peter 5:8 — quoted in substance
+- Luke 18:1 — in substance
+- Ephesians 6:12 — quoted in substance
+- Hebrews 12:2 — in substance
+- Isaiah 66:8 — quoted in substance
+- Genesis 40:23 — in substance in the teaching; read later as a prayer point
+- Judges 6:3-4 — book named, in substance
+- Matthew 16:23 — quoted in substance; spoken as Matthew chapter 4
+- Psalm 41:9 — book named, quoted in substance
+- Luke 22:31-32 — quoted in substance
+- 2 Chronicles 7:14 — quoted in substance
+- 1 Thessalonians 5:17 — in substance
+- Proverbs 6:2 — in substance
+- Proverbs 4:23 — in substance
+- Job 19:12-16 — named as Job 19:12-19, quoted in substance
+- Job 42:10 — chapter named, in substance
+- 2 Corinthians 1:20 — in substance
+- Numbers 23:19 — in substance
+- John 15:16 — in substance
+- 1 Samuel 17:37 — quoted in substance
+- 1 Samuel 17:45-47 — quoted in substance
+- Psalm 119:89 — quoted
+- Psalm 23:1-4 — quoted in substance
+
+## Key quotes
+- "Everything God owns is for everybody, but you can corner it to yourself."
+- "God does not force Himself on people."
+- "There is no magic about this."
+- "So it takes light to follow light."
+- "God has a reward system. God has a harvest system, that when you plant, you will reap; that when you labour, definitely you will have favour."
+- "That is why the Bible says we do not wrestle against flesh and blood (Ephesians 6:12)."
+- "God doesn't need the permission of your enemy to bless you."
+- "We are here to serve; we are not here to be worshipped."
+- "Any home you admire today, somebody laboured on it."
+- "God doesn't do magic."
+- "Don't waste prayer."

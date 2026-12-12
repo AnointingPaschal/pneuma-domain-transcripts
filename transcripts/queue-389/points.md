@@ -1,0 +1,97 @@
+# Notable Points — Taking Root in the Kingdom
+Speaker: Apostle Borngreat Clement · Uploaded 23 March 2025 · Preaching 01:32:31 – 03:34:27
+
+## Points
+- **Flesh cannot glory for long** — Forgive each other and clear your mind: anytime there is unforgiveness in your heart you have entered the flesh, and what we call flesh is not this muscle. The works of the flesh in Galatians 5 are mostly intangible, like software powered from the soulish atmosphere, with the body only the hardware that carries out its dictates.
+- **In the flesh, not after the flesh** — Though we walk in the flesh we do not war after the flesh: the body is God's licence to function on earth, but our belief system must not be based on what the flesh can offer.
+- **Idolatry is a state of mind** — Real idolatry is whatever exalts itself against the knowledge of God: anything magnified above Him — career, riches, wealth, popularity, even perfume or cloth used to draw worship — becomes an idol, and the physical image is only a satellite transmitting an atmosphere that attracts spirits. The heart is louder to God than action, for out of it are the issues of life.
+- **A viable seed** — Born again of incorruptible seed, the believer becomes a viable seed of Abraham and of Christ, viable for supernatural productivity as a seed germinates when water comes on it. John needed no signboard in the wilderness, and a church with God's unique grace needs no senator or connection.
+- **Taking root in the Kingdom** — The topic announced from Matthew 13: children are a heritage and a father's quiver full of sons and daughters meets the enemy at the gate. A kingdom distributor receives freely and gives freely, unlike ministers stingy with grace, yet people who do not remember their root remain superficial and never take root.
+- **Silence and unexplained grace** — When trouble comes, the rooted man does not reply on social media but says, "God, thank you for counting me worthy," and is silent, because the grace that made him popular he did not work out. If you can explain it, it is not grace. Asking capacity limits receiving: the child who asked one thousand received one thousand.
+- **Jesus by the seaside** — Jesus had a house in Capernaum and sat by the sea, undriven by marine demons; He crossed the storm to Gadara, went straight to the source of the demons' signals and freed the man no one could bind. Fear of marine water shows wrong teaching.
+- **The root ministry** — Anna and Simeon praying unseen for the consolation of Israel are the root ministry, unnoticed on earth and loud in heaven; David shared the spoil with those who stayed home. Growth follows a template — one, three, twelve, seventy, five hundred, multitudes — and sudden crowds without root are dangerous. It takes a man under authority to command authority, as the centurion showed.
+- **No root, withered** — The seed scorched by the sun withered because it had no root: zealous ministry without root in revelation collapses at little attacks. Many read the Bible only to preach, not to take root; God gives precept upon precept, a little here and a little there.
+- **Rooted in Christ, not doctrine** — Drums and dancing are in the Bible, so no-drum rules came from founders' experience, not God. Believers have put on Christ as clothing in a joint account with God, who needs our will to win souls, while Satan, the anointed cherub that covereth, became god of this world by a covering that programmes atmospheres.
+- **His workmanship** — David chose to fall into God's hand among his three options; it is God who works in us to will and to do, and we are His workmanship created in Christ Jesus, saved by grace through faith and not of works. The easily offended had head knowledge only and never took root downward in the word.
+- **Number one: take root in love** — Everything begins from the root of love: for God so loved, and love covers the multitude of sins. You do not take root in God's love by trying to love God — you cannot love God; under the old covenant the effort was man's, but in the New Testament Love Himself indwells us.
+- **Love installed, not struggled for** — The love of God is shed abroad in our hearts from the new birth, an installation of love, so believers do not struggle to love. Love, not the nails, kept Jesus on the cross while we were yet sinners, and the same love sustains a mother through hard seasons.
+- **Rooted and grounded in love** — Paul bows to the Father of whom the whole family in heaven and earth is named, one family with one standard of care; strengthened in the inner man, Christ dwelling in hearts by faith, believers are rooted and grounded in love and comprehend its width, length, depth and height. Jesus rebuked the fire-calling disciples because He came with the love dimension.
+- **Afflictions, falls and restoration** — Many are the afflictions of the righteous, including self-caused ones, but the Lord delivers from them all; the righteous falls seven times and rises again, and rooted believers count trials as all joy instead of feeling uniquely condemned.
+- **Condemnation defined** — Condemning thoughts welcomed in the heart shape a person's atmosphere, but the Bible's condemnation is rejecting the light that has come, John 3:19, not the guilt preached in church. Having accepted the light, there is now no condemnation, even while the mind is still being renewed.
+- **Rooted and built up** — Believers are already rooted and built up in Christ, and study spreads the root like fibrous roots from a tap root. The unrooted seed falls away under persecution, while parents must leave a rebellious Ephraim alone and stay alive for the others; rootedness also means a unit in the house — are you rooted in kingdom service?
+- **God is love** — He who does not love does not know God, for God is love, and His love was manifested toward us in sending His Son: the rock holds us, not we the rock. Moses in the cleft of the rock received Genesis 1, John shows the Word who was with God, and if any man is in Christ he is a new creature whose life is hid with Christ in God.
+- **Consumed, not merely bound** — The deadly thing shall not hurt the believer, and Moses' serpent swallowed the magicians' serpents: the enemy is consumed and digested, not merely bound to resurface. Elijah brought the prophets down to Kishon and, after the victory, climbed the mountain in prayer instead of relaxing, for Satan attacks in relaxed moments.
+- **Pray always, rest in love** — Men ought always to pray is a present command, not a song's promise to pray, and fear-promoting songs must give way to the finished work: my life is hid in Christ. Love calms a man like the strawberry illustration, nothing can separate us from the love of God, and believers are bond servants of Christ's love, which itself compels right conduct.
+- **Herein is love** — Inside love, the place called in Christ, is love; outside it is not. Since God is love, Scripture can be read with Love substituted — in the beginning Love created, in the beginning was Love, and Love became flesh — and anyone in love is a new creation. Fearlessness under pressure, as in the Tony and Energy Centre stories, flows from being rooted in Christ: you cannot love God; it is God that loved us.
+
+## Scripture references
+- Galatians 5:19–20 — named and read, list named as far as idolatry and witchcraft
+- 2 Corinthians 10:3 — quoted in substance, reference not named
+- 2 Corinthians 10:5 — quoted in substance, reference not named
+- Proverbs 4:23 — quoted in substance, reference not named
+- 1 Peter 1:23 — attributed to Peter and quoted
+- Matthew 3:5 — in substance, John in the wilderness, reference not named
+- Psalm 127:3–5 — quoted, gate line adapted by him to the gate of poverty
+- Matthew 10:8 — quoted in substance, reference not named
+- Matthew 7:7 — in substance, ask and it shall be given
+- Matthew 13:1 — named chapter and quoted
+- Mark 5:9–13 — in substance, the Gadarene demoniac, with the storm crossing
+- Luke 2:37–38 — in substance, Anna and Simeon
+- 1 Samuel 30:24–25 — in substance, David sharing the spoil
+- Matthew 4:18–22 — in substance, Capernaum and the fishermen
+- Matthew 13:2 — quoted
+- Matthew 8:8–10 — in substance, the centurion under authority
+- Matthew 13:3 — quoted, the sower
+- Matthew 13:6 — quoted, no root and withered
+- 2 Timothy 2:15 — in substance, study to show yourself approved
+- Isaiah 28:10 — in substance, a little here and a little there
+- Psalm 150:4 — in substance, praise with timbrel and dance
+- Galatians 3:27 — in substance, put on Christ
+- 2 Corinthians 4:4 — named and quoted in substance, the god of this world
+- Ezekiel 28:14 — in substance, the anointed cherub that covereth
+- 2 Samuel 24:13–14 — in substance, David's three options
+- Philippians 2:13 — in substance, God works in you
+- Ephesians 2:8–10 — named and quoted in substance, His workmanship
+- Matthew 13:20–21 — named verse and quoted, no root in himself
+- John 3:16 — named and quoted in substance, for God so loved
+- 1 Peter 4:8 — quoted in substance, love covers the multitude of sins
+- Deuteronomy 6:5 — quoted in substance, thou shalt love the Lord thy God
+- Romans 5:5 — named and quoted, love shed abroad in our hearts
+- Romans 5:8 — named and quoted in substance, while we were yet sinners
+- Luke 9:54–55 — quoted in substance, calling down fire rebuked
+- Ephesians 3:14–19 — named and read in parts, rooted and grounded in love
+- Psalm 36:9 — quoted in substance, in thy light shall we see light
+- Psalm 34:19 — quoted in substance, many are the afflictions of the righteous
+- Proverbs 24:16 — quoted in substance, falls seven times and rises
+- James 1:2 — quoted in substance, count it all joy
+- Proverbs 23:7 — quoted in substance, as he thinketh in his heart
+- John 3:19 — read, spoken of as John chapter 3 then chapter 5, true reference kept
+- Romans 8:1 — quoted in substance, no condemnation
+- Colossians 2:7 — quoted in substance, rooted and built up in him
+- Hosea 4:17 — quoted in substance, Ephraim joined to idols
+- 1 John 4:8 — read, God is love
+- 1 John 4:9 — read in part, love manifested toward us
+- Exodus 33:18–23 — in substance, Moses in the cleft of the rock
+- 2 Corinthians 5:17 — quoted in substance, if any man be in Christ
+- Genesis 1:1 — quoted, and read with Love substituted for God
+- John 1:1–3 — named and quoted in substance, and read with Love substituted
+- John 1:14 — in substance, the Word made flesh, read with Love substituted
+- Colossians 3:3 — quoted, my life is hid with Christ in God
+- Mark 16:18 — quoted in substance, spoken as eat a deadly thing for drink
+- Exodus 7:10–12 — in substance, Moses' serpent swallowing the magicians'
+- 1 Kings 18:40–42 — in substance, spoken of as First Kings 17, 15 or 18, true reference kept
+- Luke 18:1 — quoted in substance, men ought always to pray
+- Romans 8:35–39 — quoted in substance, nothing shall separate us
+- 2 Corinthians 5:14 — in substance, the love of Christ constraineth us
+- 1 John 4:10 — named by verse and quoted, herein is love
+
+## Key quotes
+- "Flesh cannot glory for long."
+- "Anytime there is unforgiveness in your heart, you have entered the flesh."
+- "If you can explain it, it is not grace."
+- "We receive freely and we give freely."
+- "You do not take root in God's love by trying to love God. You cannot love God."
+- "It was not the nails that sustained Jesus; it was the love."
+- "There is an installation of love in the heart of every believer."
+- "God does not need love; He is love."
+- "You cannot love God; it is God that loved us."

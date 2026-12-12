@@ -1,0 +1,88 @@
+# Notable Points — Taking Root in the Kingdom
+Speaker: Apostle Borngreat Clement · Uploaded 24 March 2025 · Preaching 00:42:23 – 02:39:34
+
+## Points
+- **Worship the Father, not the enemy** — This is when to get serious about prayer, not when the enemy or the devil is mentioned: violent worship of the Father in tongues and in the spirit is maturity, for we are the circumcision that worship God in the spirit, not a circumcision forged by religion.
+- **Power is not the problem** — Power and victory are not the problem of the church, for Jesus already accomplished it; the problem is orientation, a foundation that only gets violent when the enemy is mentioned, whereas Jesus touched the coffin and gave simple instructions as a Master conscious of being sent.
+- **Do not expose naked men** — A newly born-again occultic man whose ring disappeared at the church gate still had an unrenewed mind, so he had to be equipped in foundation school: naked men exposed to the realm of the spirit receive a wrong clothing, and witches love prayer and fasting more than the word because teaching light would clothe the mind rightly.
+- **Satan was clothed, not fasting** — Satan did not fast or pray to become the god of this world; he was wired and clothed that way, so fasting does not by itself make a believer spiritual, and discernment of spirits detects the ruling spirit of a territory without performance.
+- **Wear Christ, hidden in God** — The anointing is eaten from men who have eaten God; before a man can cover he must be covered; believers have put on Christ as clothing and their life is hid in Christ in God, so no witch can trace them and they should meditate on the word instead of praying fearfully.
+- **Supply by grace and sonship** — Jesus fed the multitude, God is exceedingly abundantly beyond fasting and effort, and He supplies all need by sonship, as a son receives school fees not by crying; Isaac could not resist Esau's clothing and smell on Jacob, and God smells Christ on the believer.
+- **Stony ground, no root** — Matthew 13:6 and 13:20–21 are the main text: seed on stony places receives the word with joy but has no root, and quick hearers in every conference who fail the practical exam of bitterness, quarrel and refusing to apologise lose ranking; the stony places are a typology of the law of Moses, and God is revealed, not studied.
+- **Know your wiring, ruminate the word** — You must know your wiring and dilute unction as he does; the word must be stepped down through the ruminating system of meditation, as a goat chews again, so the believer takes root downward, for everybody is praying and a believer who does not pray becomes a victim of another man's prayer.
+- **Meditation ferments scripture** — Echoing "You never leave me nor forsake me" and "greater is He that is in me" ferments the verse until its reality is transacted on the spot; a few verses known by root, as with Billy Graham and John 3:16, outweigh Genesis-to-Revelation bragging without root.
+- **Persecution arises because of the word** — Teach holiness and immorality temptation comes, teach prosperity and finances are persecuted, sow a seed and creditors resurrect; Satan waits for a careless word, and preachers are fought in the very area they open people's eyes to, so generate your own light and in His light see light.
+- **Except the Lord builds** — Gift and anointing without root scatter a ministry; except the Lord builds Borngreat, Borngreat builds in vain, and the building continues until the rapture; worship by first mention is Abraham offering his son, a posture of the heart, and men differ in wattage as stars differ in glory.
+- **No soil of character** — Shouting pushes the word back; let the verse sink at home, for there is no soil of character in the emotional hearer, and when difficulty arrives he takes offence at preacher and church and leaves: head knowledge is not a spiritual dimension, your root must go down.
+- **Take root in love** — Number one, take root in the love of God, which covers a multitude of sins and safeguards every Kingdom virtue from anger, strife and unforgiveness; be rooted and grounded in love's dimensions, love God more than marriage or ministry, and do not fight over members, for John's disciples left him to follow Jesus.
+- **Take root in His righteousness** — Number two, take root in His righteousness: old-covenant right living before right standing has given way to right standing before right living, Jesus took our iniquity in the substitutional exchange, and believers are raised and seated with Him in heavenly places as a new creation.
+- **The soul must be taught** — The soul came last like a last-born and must be taught over and over through the renewing of the mind; the first rest is salvation for the spirit and the second rest is rest for the soul through learning, so study to show yourself approved rather than pursuing anointing without root.
+- **Embrace the wounded, war over prophecy** — The father hugged the prodigal before his prepared speech, and the church must not wound its wounded soldiers; persecution also comes because of a prophetic word, so war a good warfare and fight from victory, not for victory, refusing prayer-house prescriptions without root.
+- **Established in righteousness** — Isaiah 54:12–14 is a promissory prophecy for this generation: established inside righteousness by grace and far from oppression by location, not by fasting or seed, with children taught of the Lord and great peace wherever they school.
+- **Redemption and eternal life now** — Christ is made unto us wisdom through redemption, the repurchasing of stolen goods with the equivalent sacrifice programmed before the foundation of the world; God has set eternity in our hearts, time began at the fall, and he that has the Son has eternal life now.
+
+## Scripture references
+- Philippians 3:3 — quoted in substance ("we are the circumcision that worship God in the spirit"), reference not named
+- Luke 7:14 — quoted in substance (Jesus touched the coffin)
+- John 5:8 — quoted in substance ("Arise, take that bed and go home")
+- Zechariah 4:6 — quoted in substance ("not by power nor by might")
+- 2 Corinthians 4:4 — reference named and explained (Satan, the god of this world)
+- 1 Corinthians 12:10 — named as the gift of discerning of spirits
+- Matthew 10:40–41 — reference named (receiving a prophet)
+- Ezekiel 28:14 — quoted in substance (the anointed cherub that covereth)
+- Galatians 3:27 — quoted in substance (having put on Christ)
+- Colossians 3:3 — quoted in substance (your life is hid in Christ)
+- Matthew 14:19–21 — in substance (Jesus fed the multitude)
+- Ephesians 3:20 — quoted in substance (exceedingly abundantly)
+- Philippians 4:19 — quoted in substance (God will supply all your need)
+- Genesis 27:22–27 — narrated in substance (Jacob's voice, Esau's clothing and smell)
+- 2 Corinthians 5:17 — quoted in substance (if any man be in Christ, a new creation)
+- Matthew 13:6 — named and read (no root, withered)
+- Matthew 13:20–21 — named and read, including Passion Translation and Message paraphrases (stony places, no root in himself)
+- Deuteronomy 29:29 — named (the secret things belong to God)
+- Ephesians 4:26 — quoted in substance (do not keep malice)
+- Isaiah 37:31 — quoted in substance (take root downward)
+- Luke 18:1 — quoted in substance (men ought always to pray)
+- Hebrews 13:5 — quoted in substance through song (never leave me nor forsake me)
+- 1 John 4:4 — quoted in substance (greater is He that is in me)
+- John 3:16 — named only
+- John 14:2 — named only
+- Proverbs 19:17 — quoted (he that lendeth to the poor lendeth to the Lord)
+- Jeremiah 8:22 — quoted in substance ("Is there no balm in Gilead?")
+- Psalm 36:9 — quoted in substance (in Your light we see light)
+- Psalm 127:1 — quoted in substance three times (except the Lord builds)
+- Ephesians 2:6 — quoted in substance (seated with Christ in heavenly places)
+- Genesis 22:5 — in substance (Abraham and the lad went up to worship)
+- 1 Corinthians 15:41 — quoted in substance (one star differeth from another in glory)
+- 2 Corinthians 13:5 — quoted in substance (examine yourself)
+- Isaiah 65:24 — quoted in substance (before they call, I will answer)
+- John 4:22 — quoted in substance (you worship what you do not know)
+- 1 Peter 4:8 — quoted in substance (love covers a multitude of sins)
+- John 1:35–37 — in substance (John's two disciples followed Jesus)
+- Ephesians 3:17–19 — recalled and explained (rooted and grounded in love)
+- 1 John 4:18 — quoted in substance (there is no fear in love)
+- Habakkuk 2:20 — quoted in substance, mockingly (let all the earth keep silence)
+- Deuteronomy 28:13 — quoted in substance (the head and not the tail)
+- Hebrews 4:16 — named and quoted in part (come boldly to the throne of grace)
+- Isaiah 53:6 — chapter named, quoted in substance (He took our iniquity)
+- Genesis 2:7 — in substance (God breathed into man, a living soul)
+- Romans 12:2 — quoted in substance (the renewing of the mind)
+- Matthew 11:28–30 — announced as verses 28–29, wording into verse 30 (rest for your soul; my yoke is easy)
+- 2 Timothy 2:15 — quoted in substance (study to show yourself approved)
+- Luke 15:20 — in substance (the father hugged the prodigal)
+- 1 Timothy 1:18 — quoted in substance (war a good warfare over the prophecy)
+- Psalm 22 — named only, as a mocked prayer-house prescription; no verse used
+- Psalm 19 — named only, as a mocked prayer-house prescription; no verse used
+- Isaiah 54:12–14 — chapter and verses named and quoted (established in righteousness; children taught of the Lord)
+- 1 Corinthians 1:30 — named and quoted in part (made unto us wisdom)
+- Revelation 13:8 — quoted in substance (the Lamb slain before the foundation of the world)
+- 1 Corinthians 2:8 — quoted in substance (they would not have crucified the King of glory)
+- Ecclesiastes 3:11 — quoted in substance (eternity set in our hearts)
+- 1 John 5:11–13 — quoted in substance (he that has the Son has the life)
+
+## Key quotes
+- "Power is not the problem of the church."
+- "So you don't expose naked men to the realm of the spirit, else they will have a wrong clothing."
+- "Head knowledge is not a spiritual dimension. Your root must go down."
+- "You take root in love."
+- "I have the life of God in me now."

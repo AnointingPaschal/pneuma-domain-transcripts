@@ -1,0 +1,94 @@
+# Notable Points — Free From Condemnation
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 23 March 2025 · Preaching 00:48:23 – 02:04:41
+
+## Points
+- **A shrine without a priest is useless** — Spirits need a man to pass through; every man has a dominant spirit and a spiritual atmosphere, so sharing news steps into the atmosphere controlling the hearer, which fights it if that atmosphere is not God.
+- **Know who you are** — Believers are dominantly controlled by the Holy Spirit, sons of God in charge of their territory and domain; when they speak, things happen and demons flee.
+- **The Holy Spirit is in charge of manifestation** — As in Genesis 1, God speaks and the Holy Ghost causes it to come to pass; Jesus, anointed with the Holy Ghost and power, went about doing good, and our part is to speak and lay hands while power flows through us.
+- **Guard the word** — Like the soils in the parable of the sower, guard the received word so the devil does not steal it.
+- **The anointing abides** — The unction from the Holy One is already received; the Holy Ghost has come with power, and the anointing lives in the believer and does not go and come, unlike oil that dries and washes off.
+- **Agreement prayer is an open cheque** — Whatsoever two agree upon, especially married couples, shall be done, provided the agreement is genuine in the heart and not lip service.
+- **Conviction, condemnation and correction** — Resuming her series on the soul, she distinguishes conviction, which pushes the fallen believer to God with hope, from condemnation, which makes him draw back and feel unworthy; God sent His Son not to condemn the world.
+- **Source one: the sin nature** — The unbeliever is already condemned for rejecting Jesus the Light, while there is no condemnation for those who believe; therefore witness with love and life, not by condemning sinners who already carry the burden of sin, as Rahab the prostitute became a mother of Jesus by mercy and grace.
+- **Life-givers** — Believers have the ministry of reconciliation; a man with the sin nature has no life, so minister life to him.
+- **Source two: ignorance** — My people are destroyed for lack of knowledge, and those who do not obey die without knowledge; a believer feeling condemned should go for knowledge and light, for true humility confesses what the Word says and is bold as a lion.
+- **Source three: pride** — Pride looks to oneself and to one's own prayer hours instead of looking unto Jesus; everything we have we received, prayer does not move God but aligns us to what He decided before the foundation of the world, and correction should be taken without offence, as Jesus did when called Beelzebub.
+- **Stock up on scripture** — The solution to condemnation is to stock up on and read the scriptures; the Word is our principle and standard, and basic doctrines like John 3:16 are never exhausted.
+- **Romans 8:31–35** — If God be for us, who can be against us; He who spared not His own Son will freely give us all things; who shall lay anything to the charge of God's elect, when God's verdict is not guilty; certainly not Jesus, who conquered death and continually prays for our triumph; and nothing in the universe can diminish His love or separate us from it.
+- **Total cancellation** — Ephesians 1:7 and Colossians 1:14: redemption through His blood, the total cancellation of sins and of the sin nature; drop the burden and record of the past, for heaven has declared you not guilty and He perfects all that concerns you.
+- **Assurance of salvation** — Hebrews 9:12: Jesus entered once and forever with His own blood and made our salvation secure forever.
+- **Help in weakness** — Hebrews 4:15–16: our magnificent King-Priest was tempted in every way and conquered sin, understands our humanity, and helps the weak out of perpetual habit and condemnation instead of condemning them.
+- **Only believe** — John 6:28–29: the work of God is to believe on Him whom He has sent; faith comes by hearing and is advanced believing that acts.
+- **Win souls this week** — Believers are the light of the world; do something, give, gather children, use food and biscuit-party strategies, and start with assurance of salvation for religious people, who will never forget you.
+
+## Scripture references
+- 1 Corinthians 12:7 — quoted in substance
+- Acts 10:38 — named and/or quoted in the teaching
+- John 10:30 — quoted in substance
+- Genesis 1:2-3 — named and/or quoted in the teaching
+- Matthew 10:8 — quoted in substance
+- Mark 16:18 — quoted in substance
+- Luke 8:11-15 — quoted in substance
+- Zechariah 4:6 — quoted in substance
+- 1 John 2:20 — named and/or quoted in the teaching
+- Acts 1:8 — named and/or quoted in the teaching
+- Revelation 2:17 — quoted in substance
+- John 14:6 — quoted in substance
+- Philippians 4:13 — quoted in substance
+- 1 John 2:27 — named and/or quoted in the teaching
+- Matthew 18:19 — named and/or quoted in the teaching
+- John 3:17 — named and/or quoted in the teaching
+- Proverbs 24:16 — quoted in substance
+- John 3:19 — named and/or quoted in the teaching
+- John 3:18 — named and/or quoted in the teaching
+- Matthew 1:5 — quoted in substance
+- 2 Corinthians 5:18 — quoted in substance
+- Hosea 4:6 — named and/or quoted in the teaching
+- Job 36:12 — named and/or quoted in the teaching
+- Proverbs 28:1 — quoted in substance
+- Hebrews 12:2 — quoted in substance
+- 1 Corinthians 4:7 — quoted in substance
+- Hebrews 2:9 — quoted in substance
+- Galatians 6:17 — quoted in substance
+- Jeremiah 29:11 — quoted in substance
+- Ephesians 1:6 — named and/or quoted in the teaching
+- Jeremiah 1:5 — quoted in substance
+- 2 Corinthians 3:18 — quoted in substance
+- Matthew 12:24 — quoted in substance
+- Acts 10:44 — quoted in substance
+- John 3:16 — named and/or quoted in the teaching
+- 1 Corinthians 13:9 — quoted in substance
+- 1 Corinthians 13:12 — quoted in substance
+- Romans 8:3 — named and/or quoted in the teaching
+- 1 Peter 1:8 — quoted in substance
+- Matthew 26:53 — quoted in substance
+- Romans 8:31 — named and/or quoted in the teaching
+- Romans 8:32 — named and/or quoted in the teaching
+- Romans 8:33 — named and/or quoted in the teaching
+- Romans 8:34 — named and/or quoted in the teaching
+- Genesis 3:11 — quoted in substance
+- Romans 8:35 — named and/or quoted in the teaching
+- Ephesians 1:7 — named and/or quoted in the teaching
+- Colossians 1:14 — named and/or quoted in the teaching
+- Hebrews 9:12 — named and/or quoted in the teaching
+- Hebrews 4:15 — named and/or quoted in the teaching
+- Hebrews 4:16 — quoted in substance
+- Psalm 138:8 — quoted in substance
+- John 6:28 — named and/or quoted in the teaching
+- John 6:29 — named and/or quoted in the teaching
+- Romans 10:17 — quoted in substance
+- Matthew 5:14 — quoted in substance
+
+## Key quotes
+- "Every shrine must have a priest. A shrine without a priest is useless."
+- "I am God on this earth. I am in charge of my territory. I am in charge of my domain."
+- "The anointing which ye have received of him abideth in you; it does not go and come."
+- "God has nothing in common with condemnation."
+- "Conviction tells you there is still hope; condemnation makes you draw back."
+- "There is no condemnation for believers. God is not condemning you."
+- "Do not meet a prostitute and tell her she is a prostitute. Tell her who she can become in Christ Jesus."
+- "Prayer does not move God; prayer aligns us to what God has done."
+- "Nothing in the universe has the power to diminish His love towards us."
+- "Heaven has given a final verdict: not guilty."
+- "Our salvation is secure forever by the blood of Jesus."
+- "The work of God is only to believe."

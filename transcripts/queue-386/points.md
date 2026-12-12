@@ -1,0 +1,92 @@
+# Notable Points — Healing for All Part 2
+Speaker: Apostle Borngreat Clement · Uploaded 18 March 2025 · Preaching 00:00:02 – 01:19:13
+
+## Points
+- **Righteousness freely given away** — Reading Romans 3:24–26 in The Passion Translation, God's powerful declaration of acquittal freely gives away His righteousness, so His gift of love and favour cascades over us, not sickness; Jesus has liberated us from guilt, punishment and the power of sin, and condemnation assists the devil to kill people in sickness and take them to an early grave.
+- **Jesus is the mercy seat** — The mercy seat of Leviticus has become a person: in Christ the believer is seated inside the mercy seat and mercy works automatically; forgiven by faith in the sacred blood, declared righteous in God's eyes though not qualified, like a governor's declaration that stands against every court appeal of the devil.
+- **Paradise emptied, heaven entered** — Before the cross the saints waited in Abraham's bosom; Jesus released them, was seen for forty days, and ascended in the cloud of the saints of old through the gates of Psalm 24, bringing many sons to glory; there is no more Paradise, only heaven and hell, and the born-again believer has already entered in Christ, for heaven is an experience, Christ in you, the hope of glory.
+- **Worship beyond music** — We are the circumcision who worship God in the Spirit; Abraham went up the mountain to worship with no music there, so a move of God must not be arrested by taking the microphone from the one through whom it came.
+- **Tithe, maturity and the basis of healing** — God is not put under pressure to heal, for He already did it and somebody already paid the price for the sickness, so the believer is free indeed; tithe does not move God to punish but propagates the kingdom as a Father's-house responsibility, and purity of heart and maturity replace revenge of the heart.
+- **Boasting excluded by the law of faith** — Romans 3:27–28 read in four versions: proud insider claims are cancelled, for God does not respond to what we do, we respond to what God does; faith is absolute trust anchored on Christ's finished work, faith is a person and a grandchild of love, grace love's direct child, and the bronze serpent healed all who simply looked, against nineteen religious steps.
+- **After faith is come** — Galatians 3:22–25: before faith came we were kept under the law, a headmaster with a cane, but after faith, Jesus Himself, is come we are no longer under a schoolmaster; of His fullness we have received grace for grace, for grace and truth came by Jesus Christ.
+- **Grace, grace to the mountain** — Zechariah 4:6–7: verse 7 makes verse 6 work, for the mountain becomes a plain with shoutings of grace, grace; Noah found grace, what the old covenant called mercy is grace in the new, and the unapproachable throne has become the approachable throne of grace, so beauty for ashes replaces ash on the forehead.
+- **The empty tomb, not the cross** — Crosses were used before Jesus and two thieves also hung on crosses, so the cross is not the symbol of Christianity; the original symbol is a tomb with a stone rolled away, because He is no longer there; Moses prophesied a man hanged on a tree, the cross dealt with sin but could not give life, and Christ hath redeemed us from the curse of the law.
+- **Already inside** — Against hymns pleading to be drawn nearer, for higher ground, or for a present help from afar: if any man be in Christ he is inside Him, seated with Him in heavenly places, and the present help is inside seeing the need; the Lamb was slain from the foundation of the world, and the corn of wheat that died has produced eternal life in us that excludes cancer, HIV, tumour and hepatitis.
+- **Two rests** — Matthew 11:28–29: the first rest is a gift for the spirit, the second rest for the soul is found by learning of Christ daily; study to show yourself approved and search the scriptures, for God will not force knowledge in, and churches must not save by grace and then feed law.
+- **God of all** — Romans 3:29–31: God is God of all humanity, not of the Jews only; the law was given only to biological Jews, yet as many as received Christ were given power to become sons, whatever their denomination, and faith establishes the law's rightful role rather than invalidating it.
+- **Staying healthy: word-energy deposit** — Point one: constantly create a daily word-energy deposit by listening, reading, meditating, preaching or discussing the Bible, even thirty minutes a day, until holy stubbornness, Esther's "if I perish, I perish", makes sickness vanish.
+- **Staying healthy: knowledge of forgiveness** — Point two: knowing your sins are forgiven, as Jesus told the paralytic before telling him to take up his bed, removes the devil's legal right to impose curses and lineage afflictions; the woman caught in adultery was liberated, Jesus is the same yesterday, today and forever, and His blood covers past, present and future sins without being a licence to sin.
+- **Already in His presence** — Brought from darkness into the kingdom of light and called into marvellous light, the believer is already in heaven and in His presence, as crossing the American consulate fence is already being in America; the devil's job is to make you work hard to go to the heaven you are already in.
+- **Stay out of condemnation** — Point three: stay out of condemnation and a sinful lifestyle; a mistake meets mercy, but the consequences of a lifestyle are suffered on earth, and condemnation leads to sickness, suicidal thoughts and rejection; flee fornication as Joseph ran, speak honestly what is in your mind, and walk in love.
+- **No condemnation, not guilty** — Romans 8:1 and John 3:19: condemnation is rejecting Jesus the Light, not a believer's failure, for the criterion for hell is rejecting Jesus as Lord and Saviour; Romans 5:16 declares the believer acquitted, not guilty, and thoughts of having offended God are the devil's voice, not God's.
+- **Remind yourself you are righteous** — Point four: constantly remind yourself of your righteous status as the righteousness of God in Christ Jesus, saying on waking, "I am righteous, I can never be condemned, I have the life of God in me"; walk in the love shed abroad in your heart, for the ministry of condemnation is not the gospel, and Christ died for us while we were still ungodly.
+- **Giving, discipline and prayer** — Giving without murmuring, honest tithing that is sometimes returned, and the labour of counselling show why ministers need the church's prayer: Paul requested the prayer of the brethren, no man is a superstar, and believers should pray for their pastor daily as he prays for them.
+
+## Scripture references
+- Romans 3:24 — named and read in The Passion Translation
+- Romans 3:25–26 — named and read repeatedly in The Passion Translation; mercy seat
+- Luke 16:19–31 — quoted in substance (rich man, Lazarus, Abraham's bosom)
+- Matthew 27:52–53 — quoted in substance (dead saints seen in Jerusalem)
+- Acts 1:3 — quoted in substance (appearing for forty days)
+- Acts 1:9 — quoted in substance (the cloud received Him)
+- Psalm 24:7–10 — quoted in substance (gates, King of glory)
+- Hebrews 2:10 — quoted in substance (bringing many sons to glory)
+- John 14:6 — quoted (the way, the truth and the life)
+- Colossians 1:27 — quoted in substance (Christ in you, the hope of glory)
+- Philippians 3:3 — quoted in substance (we are the circumcision)
+- Genesis 22:5 — quoted in substance (I and the lad will go to worship)
+- John 8:36 — quoted in substance (free indeed)
+- Romans 3:27–28 — named and read in The Passion Translation, The Message, Amplified and King James versions; verse 28 revisited later
+- Numbers 21:8–9 — quoted in substance (bronze serpent)
+- Galatians 3:22–25 — named and read (before faith came; no longer under a schoolmaster)
+- John 1:16–17 — named and read (grace for grace)
+- Zechariah 4:6–7 — named and read (not by might; grace, grace)
+- Genesis 6:8 — quoted in substance (Noah found grace)
+- Hebrews 4:16 — quoted in substance (throne of grace)
+- Isaiah 61:3 — quoted in substance (beauty for ashes)
+- Matthew 27:38 — quoted in substance (two thieves on crosses)
+- Deuteronomy 21:22–23 — named, verse 22 read in the King James Version (hanged on a tree)
+- Galatians 3:13 — named and read (Christ hath redeemed us from the curse of the law)
+- 2 Corinthians 5:17 — quoted in substance (if any man be in Christ)
+- Ephesians 2:6 — quoted in substance (seated in heavenly places)
+- Psalm 46:1 — quoted in substance (present help in time of need)
+- Revelation 13:8 — quoted in substance (Lamb slain from the foundation of the world)
+- John 12:24 — quoted in substance (corn of wheat)
+- Exodus 33:19 — quoted in substance (mercy on whom I will have mercy)
+- Matthew 11:28–29 — quoted (come unto me; two rests)
+- 2 Timothy 2:15 — quoted in substance (study to show yourself approved)
+- John 5:39 — quoted in substance (search the scriptures)
+- Romans 3:29–30 — named and read in The Passion Translation (God of all)
+- John 1:11–12 — quoted in substance (power to become sons)
+- Romans 3:31 — named and read in The Passion Translation (faith establishes the law)
+- Esther 4:16 — quoted in substance (if I perish, I perish)
+- Mark 2:9–11 — quoted in substance (paralytic; spoken as "Mark 5 or 3", true reference kept)
+- John 8:3–11 — quoted in substance (woman caught in adultery)
+- Hebrews 13:8 — quoted in substance (same yesterday, today and forever)
+- Colossians 1:13 — quoted in substance (kingdom of darkness into light)
+- 1 Peter 2:9 — quoted and sung (marvellous light)
+- Matthew 11:2–3 — quoted in substance (John in prison asking about the Messiah)
+- 1 Kings 18:40 — quoted in substance (Elijah and Baal's prophets; spoken as four hundred)
+- 1 Kings 19:1–3 — quoted in substance (Elijah fleeing Jezebel)
+- 2 Kings 9:30–37 — quoted in substance (Jehu and Jezebel thrown down)
+- Genesis 39:12 — quoted in substance (Joseph ran)
+- 1 Corinthians 6:18 — quoted in substance (flee fornication)
+- Romans 8:1 — named and quoted in part (no condemnation)
+- John 3:19 — named and read (this is the condemnation)
+- Romans 5:16 — named and read in the King James and Passion versions (not guilty); John 5:24 mentioned only as already read, not quoted or explained
+- 2 Corinthians 5:21 — quoted in substance, attributed to Second Corinthians (righteousness of God)
+- Romans 5:5 — named and quoted in substance (love shed abroad)
+- 2 Corinthians 3:9 — named only (ministry of condemnation)
+- Romans 5:8 — named and read in The Passion Translation (died while we were ungodly)
+- Romans 15:30 — quoted in substance (Paul requesting the brethren's prayers)
+
+## Key quotes
+- "Condemnation assists the devil to kill people in sickness and to take people to an early grave."
+- "God does not respond to what we do; we respond to what God does."
+- "The original symbol of Christianity is a tomb with a stone rolled away, because he is no longer there."
+- "The activity that took place on the cross took care of sin, but it could not give life."
+- "Heaven is not a place to go; heaven is an experience."
+- "You are in Christ, so you are already in heaven."
+- "The criterion for going to hell is rejecting Jesus as your Lord and Saviour, but today we have made it behavioural modification."
+- "This gracious gift leaves us free from our many failures and brings us into the perfect righteousness of God — acquitted, with the verdict: not guilty."
+- "Do not grow to a point where you do not need anybody's prayer."
