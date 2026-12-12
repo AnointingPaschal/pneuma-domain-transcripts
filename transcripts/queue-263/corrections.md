@@ -1,0 +1,51 @@
+# Corrections / uncertain decodes — Queue 263
+
+Caption quality: poor to fair over a long recording. Nigerian English and Pidgin are misheard throughout, names and place names are frequently garbled, and the 00:50–02:00 span is the weakest, including a caption gap at 01:10:06–01:11:49. Every sentence was decoded by sense; unrecoverable names and clauses were generalised, omitted or marked [unclear] (3 in the body) rather than guessed. Significant decodes below, by timestamp; full chunk-level lists are in work-b27/draft263-a-notes.md through draft263-g-notes.md.
+
+- 00:50:32–00:50:49 Greek terms heard as "proino / proi / pruch" — decoded proskuneo and proseuche. Medium.
+- 00:51:50 and 01:13:10 "aak/ak" — decoded Awka from the hotel/students context. Medium-high.
+- 00:52:08 arrival place, 00:52:44 bishop's name, 00:58:31 Calabar venue, 01:00:09 junction name — unintelligible, generalised or omitted in cleanup.
+- 01:02:44 "life and immortality" — 2 Timothy 1:10 in substance, not named. 01:02:59 episkiazo — Luke 1:35 / Matthew 17:5 in substance.
+- 01:03:35 item sold before the car freshener, 01:04:35 who brought the lawyer, 01:04:52 "some of you EOS" (possibly Igbos, not assumed), 01:08:48 Dr Paul's church name — generalised.
+- 01:07:33 "I am not paid to tell you the truth" — negation inferred from context; flag for audio check. Medium.
+- 01:08:10 Samuel's Ramah/Naioth and Elijah's Carmel — chapters/places named only; verses narrowed to 1 Samuel 19:18 and 1 Kings 18:20 in points/scriptures.
+- 01:08:20 "Salem City" kept as heard. 01:08:48 "Prophet Mike" and "Dr Paul" kept as heard.
+- 01:10:06–01:11:49 caption gap/garble — only intelligible sentences either side kept; missing stretch not reconstructed.
+- 01:12:17–01:12:33 and 01:13:40 largely unintelligible exchanges — clear correction kept, rest omitted.
+- 01:15:37 "Cora man" kept as heard, likely a children's song/teasing phrase.
+- 01:19:52 captions "Genesis 1:15-16" — the text read at 01:20:17 is Genesis 13:15-16; true reference kept. High.
+- 01:20:47 Kogi locality, 01:22:44 vehicle-trouble place, 01:24:20 "John Martins" (St Teresa's principal) as captioned.
+- 01:25:15 Esther 6 named only as prayer point; Esther 6:13 read only in closing ministration (04:03:52) — excluded from teaching scriptures, documented in notes.
+- 01:29:24 "cedars of Lebanon" from "seeders of Lebanon"; 01:29:44 pawpaw tree; 01:30:53 sowing for "sewing" throughout.
+- 01:34:11 Saul eating with Samuel — he cited 1 Samuel 10; the meal is 1 Samuel 9:22-24, true reference kept and noted. 01:34:07 witch of Endor, 1 Samuel 28.
+- 01:36:27 Port Harcourt from "pacot"; 01:36:52 number of years lost — generalised to "many years".
+- 01:39:12–01:39:24 SAD/SAZ/SAN wordplay decoded "senior advocate of darkness/Zion/Nigeria". Medium.
+- 01:39:48 "Indian hemp" inferred from "smoke EO" (igbo). Medium.
+- 01:42:49 "snake bit Paul on the island of Patmos" kept as spoken (biblically Malta, Acts 28); not corrected in text.
+- 01:43:37 "seditions" from captions "seduction" in the Galatians 5 list. High.
+- 01:45:11 and 01:51:42 wife's name captioned "fine" — rendered "my wife", name not asserted.
+- 01:46:15 "I will disvirgin myself" inferred from garbled captions. Medium.
+- 01:51:32–01:52:31 car race and Peugeot 504 from "P 5504" — sense kept, details generalised.
+- 01:53:40 Ajah/Lekki/Banana Island decoded from "AJ... Ley and beer". Medium-high.
+- 01:54:10–01:54:51 Lagos one-room details partly Pidgin/garbled — sense kept, unrecoverable clauses omitted.
+- 01:57:26 son's name unintelligible — not guessed, generalised.
+- 01:59:02–01:59:22 DNA pairing adenine-thymine, uracil, guanine-cytosine decoded from garbled captions. Medium-high.
+- 02:00:29 "another season" (could be "another phase"); 02:03:01 fuel price; 02:04:18 loins of first Adam; 02:05:00 language name unrecoverable, generalised.
+- 02:07:04–02:07:20 girl/fifth-floor anecdote garbled and largely ministration — omitted except territorial-oil teaching. Flagged, not silently dropped teaching.
+- 02:07:41 Genesis 49:22 allusion inside skipped declaration — documented in notes, not in teaching scriptures.
+- 02:09:23–02:10:16 baby/surgery testimony skipped; Psalm 107:20 line before it kept as teaching.
+- 02:11:20 uranium-cell phone claim kept as preacher stated it, not verified.
+- 02:14:44–02:15:44 draft/whot game terms and village snuff/death-remembrance details approximate.
+- 02:20:45 "bum shorts" from "bomb shots". Medium-high.
+- 02:23:40 Philistines seizing the well from "seasoning/seizing the world/well". High by context.
+- 02:27:18 Linux and DOS decoded from "lenu"/"do"; QBasic kept.
+- 02:29:01 Greek word for idle unintelligible — not guessed (argos is standard but not asserted as spoken).
+- 02:30:29–02:34:30 pyramids/Wall of China, fridge/Pastor Casey passage, disciple-and-fish story (Kano, Lokoja) and Kaduna trekking — heavily garbled in places, kept in sequence, generalised; one [unclear] remains for the Wall of China shape.
+- 02:40:55 city name unintelligible — one [unclear] kept (faith/forest-city example, not asserted).
+- 02:42:27 Taraba from "taba"; 02:47:20 Anambra and Vice President Shettima; 02:53:39 Kaduna from "karduna" — context decodes, medium-high.
+- 02:51:38 apostle/father's name unintelligible — one [unclear] kept.
+- 02:56:34 UNN/JAMB figures and 02:58:59 car-giving numbers (fifty-five cars, three hundred before fifty) kept as spoken, uncertain.
+- 03:01:33–03:02:47 expired-passport/Botswana testimony skipped as testimony/ministration.
+- 03:11:43 Pastor Chris and Reverend Tom kept as heard; surname not spoken, not asserted.
+- 03:16:41 Psalm 112:2, 03:25 Psalm 127:3-5 and Numbers 6:24-26, 03:54:51 1 Timothy 6:12, 03:55:17 Psalm 46:10 — all inside skipped dedications/testimony responses, documented in notes.
+- 04:03:52 Esther 6:13 from captions "6 verse3", confirmed by text read; ministration only. 04:08:48 "Evangelist Emmanuel ibraim" spelling uncertain in skipped announcement.

@@ -1,0 +1,107 @@
+# Notable Points — Restoration and the Finished Work of the Lamb
+Speaker: Guest minister (name not stated in the captions) and Evangelist Emmanuel Ibrahim · Uploaded 28 October 2024 · Preaching 35:40 – 02:27:17
+
+This recording holds two guest teachings. The first (35:40–01:10:38) was taught by a visiting guest minister whose name is not stated; the second (01:17:12–02:27:17) was taught by Evangelist Emmanuel Ibrahim from Kogi State. Both teachings are kept in order.
+
+## Points
+- **Three dimensions of restoration** — the first guest minister teaches in the interim before handing over, because he loves teaching and gives out everything he knows, as Pastor Chris Oyakhilome taught him.
+- **Restoration comes from rest** — bodily rest can leave the mind troubled, but God brings rest to the soul, and the regenerated spirit already has a system of rest from salvation.
+- **Exercise the rest** — praying, worshipping, meditating, preaching and walking in love exercise the spirit's rest, while rest for the soul is gained through knowledge.
+- **Given rest and found rest** — Matthew 11:28 rest is given in salvation and cannot be lost; Matthew 11:29 rest for the soul must be found through teaching, so do not joke with knowledge or assume growth.
+- **Work out your salvation** — Philippians 2 concerns building up the soul with knowledge, not earning heaven, which is Christ's effort alone.
+- **Glory removes shame** — Adam was naked and unashamed under glory; shame-consciousness came with the fall, and glory restores the pre-fall consciousness.
+- **In Christ is in glory** — a new creation is restored to the glorious realm now, and bringing many sons to glory is a present place, not a future step.
+- **No condemnation message** — God sent His Son into the world not to condemn but to save, so the church must go to sinners without condemning them.
+- **Revival already came** — the Holy Ghost lives in the believer, so everywhere can become a crusade.
+- **Mordecai could not be prevailed against** — if Abraham's covenant preserved an unregenerate Jew, the blood of Jesus preserves the born-again much more; there is no need to fear witchcraft.
+- **Eternal life is the goal** — Jesus came to install eternal life, not merely to heal, prosper or deliver, though He took sickness on the cross.
+- **Glory is already in you** — Christ in you, the hope of glory, and believers are called to glory and virtue now, born of incorruptible seed.
+- **Restoration of time** — Joel 2:25 restores the years themselves, not merely lost things, because time is Satan's bargaining zone and the believer's true realm is eternity.
+- **Restoration of dominion** — Jesus brought back man's dominion from Genesis 1.
+- **The shining path** — the path of the just shines brighter daily, lit by the spirit of man as the candle of the Lord, exposing wrong people and relationships early.
+- **The true Light** — John 1:9 lighteth every man, and opening the Bible lets that light radiate into the mind.
+- **Jesus the undefeated fighter** — Evangelist Ibrahim introduces Jesus as God's joker and warrior, sent as Light in Genesis 1 against darkness the intruder.
+- **It is finished today** — Jesus did not come to reduce but to finish, with no balance left to settle; the penitent criminal received paradise today, not later.
+- **I thirst** — Jesus was thirsty to swallow the trouble and every work of the devil in the lives of those He died for, and when He gave up the ghost Satan lost it.
+- **Three days in hell** — He took the believer's matter to Satan's headquarters to cancel the past, establish the present and guarantee the future; bury yesterday's failure and rise again.
+- **Send Ishmael away** — Isaac cannot survive if Ishmael is alive; dethrone the flesh and the Spirit will reign.
+- **The Lamb in Isaac's place** — the verdict of death had to fall on someone, so the Lamb died for Isaac, who then lived in allegiance to the Lamb all his life.
+- **The testament is in force** — Jesus truly died, so God's will is legally in effect; Satan has no flesh and blood to die with and cannot enforce his will.
+- **The Lamb settles what plagues could not** — Passover blood on the lintel brought Israel out, and Satan cannot cross the bloodline at the Red Sea.
+- **Fire only burns the ropes** — the fourth man in the furnace made the fire remove bondage while the three danced, and Daniel carried the real Lion into the lions' den.
+- **The king's son on the wall** — Moab's strength and strategy failed, but the death of the king's son settled the matter, depicting the cross in the Old Testament.
+- **Settle with headquarters first** — preachers pray but God answers, and God does not hear the prayer of a sinner, so the religious but unsaved must settle before praying for miracles.
+- **No donation without demand** — Bartimaeus used his mouth to get his eyes; friendship with God is no guarantee of deliverance if you keep quiet.
+
+## Scripture references
+- Joel 2:25 — I will restore to you the years (named and quoted)
+- 1 Timothy 4:7 — exercise thyself unto godliness (quoted in substance)
+- Matthew 11:28-29 — given rest and found rest for the soul (named and quoted)
+- Philippians 2:12-13 — work out your own salvation (quoted in substance)
+- Genesis 2:25 — naked and not ashamed (quoted in substance)
+- Genesis 3:7 — they knew that they were naked (quoted in substance)
+- Genesis 3:10-11 — who told thee that thou wast naked (quoted in substance)
+- 2 Corinthians 5:17 — a new creature; old things passed away (quoted)
+- Hebrews 2:10 — bringing many sons to glory (named and quoted in substance)
+- John 3:16-17 — sent not to condemn but to save (named and quoted)
+- Acts 2:1-4 — Pentecost and the Holy Ghost (quoted in substance)
+- Esther 6:13 — Mordecai cannot be prevailed against (named and quoted; he said verse 3)
+- Galatians 3:29 — Abraham's seed and heirs (quoted in substance)
+- Isaiah 53:4-5 — He took sickness on the cross (quoted in substance)
+- John 10:10 — I came that they might have life (quoted in substance)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted)
+- 2 Peter 1:3 — called us to glory and virtue (named and quoted in substance)
+- 1 Peter 1:23 — born again of incorruptible seed (quoted in substance)
+- Jeremiah 1:5 — before I formed thee I knew thee (quoted in substance)
+- Genesis 1:26-28 — dominion restored (named, quoted in substance)
+- Psalm 16:11 — the path of life (quoted in substance)
+- Proverbs 4:18 — the path of the just as the shining light (quoted)
+- Proverbs 20:27 — the spirit of man is the candle of the LORD (quoted)
+- John 1:4 — in him was life, the light of men (quoted)
+- John 1:9 — the true Light lighteth every man (named and quoted)
+- John 12:32 — lifted up, all against you under judgment (quoted in substance)
+- Genesis 1:3-4 — let there be light (named and quoted)
+- Genesis 1:2 — without form and void, darkness on the deep (quoted)
+- Genesis 1:1 — in the beginning God created (quoted)
+- 1 John 1:5 — God is light, no darkness at all (quoted in substance)
+- John 19:30 — it is finished; he gave up the ghost (quoted)
+- Hebrews 12:2 — author and finisher (quoted in substance)
+- Luke 23:39-43 — the two criminals; today in paradise (quoted in substance)
+- John 1:29 — the Lamb of God that taketh away sin (quoted in substance)
+- John 19:28 — I thirst (quoted)
+- Genesis 21:10-12 — send Ishmael away (quoted in substance)
+- Galatians 4:29-31 — cast out the bondwoman and her son (quoted in substance)
+- Galatians 5:17 — flesh against Spirit (quoted in substance)
+- Genesis 22:10-13 — the ram offered in Isaac's stead (named and quoted)
+- Revelation 5:5 — the Lion opens the book and seals (quoted in substance)
+- Hebrews 9:16-17 — a testament needs the testator's death (quoted in substance)
+- Genesis 24:67 — Isaac took Rebecca as wife (quoted in substance)
+- Genesis 27:3-4 — Esau sent for venison (quoted in substance)
+- Genesis 26:1-2 — Isaac in famine toward Egypt (quoted in substance)
+- Luke 17:10 — unprofitable servants (quoted in substance)
+- Genesis 14:18-20 — Melchizedek blessed Abraham (quoted in substance)
+- Exodus 12:7 — blood on lintel and doorposts (quoted in substance)
+- Exodus 12:12-13 — the blood a token; pass over you (quoted in substance)
+- Exodus 14:21-22 — the sea divided, Israel on dry ground (quoted in substance)
+- Daniel 3:25 — a fourth man in the fire (quoted in substance)
+- Daniel 6:22 — God shut the lions' mouths (quoted in substance)
+- 2 Kings 3:26-27 — the king's eldest son offered on the wall (named and quoted)
+- John 9:31 — God heareth not sinners (quoted in substance)
+- Mark 10:46-48 — Bartimaeus cried out for mercy (quoted in substance)
+
+## Key quotes
+- "The word restoration is from the word rest."
+- "Rest for the soul can only be gained through knowledge."
+- "Do not joke with knowledge."
+- "Glory restores the consciousness Adam had before the fall, so believers should not know shame."
+- "God sent His Son into the world not to condemn the world, but that the world through Him might be saved."
+- "Eternal life installed within prevents sickness from coming."
+- "God does not restore babies or jobs; He restores time itself."
+- "Darkness is an intruder, and light is the warrior God sent against it."
+- "Jesus did not come to reduce; He came to finish."
+- "Christianity is not about what you can do; it is about what He has done."
+- "If your yesterday is alive, it will kill your tomorrow; bury the failure and rise again."
+- "Isaac cannot survive if Ishmael is alive; dethrone the flesh and the Spirit will reign."
+- "Calvary is enough."
+- "Bartimaeus did not have eyes, but he had a mouth; he used his mouth to get his eyes."
+- "In our kingdom, there is no donation without demand."

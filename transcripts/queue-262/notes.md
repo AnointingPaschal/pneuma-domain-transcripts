@@ -1,0 +1,29 @@
+# Notes — Come: The Ability Is in the Word (Queue 262)
+
+- Video: FmXT78mBNGE, uploaded 27 October 2024, duration 02:23:28, channel title "Come  -   Pastor Borngreat Clement  -  Sunday 1st Service" (category Sunday Service).
+- Speaker: a female minister of Pneuma Domain Ministry whose name is not stated in the captions, NOT Apostle Borngreat Clement despite the video title. Evidence: she leads celebration of "the grace upon our Father Apostle Borngreat Clement" in the third person (34:25–34:31); her childhood illustration is a girl's story — fellow girls checking the mirror, her mother sending her on an errand, barbing her hair (38:15–38:44); the audience addresses her as "yes ma/ma'am" (36:06, 38:58, 51:26, 01:03:42, 01:18:34); she refers to "our father" in the third person throughout ("our father will always talk about Bishop", 01:16:34; "our father has told you… the anointing breaks the yoke", 01:20:36). No name for her is spoken anywhere in the recording and no handover to another teacher occurs, so she is credited as a minister of the house with name not stated rather than assumed to be any particular person.
+- Teaching start: 36:42, opening line "Let us see Matthew 14, from verse 27." The topic is announced at 40:56–41:02, "our topic is Come," from Jesus' word to Peter in Matthew 14:29. An earlier exhortation at 35:06 (forget your burdens; joy full of glory) was treated as pre-teaching settling before the opening prayer at 36:31–36:41 and is not included.
+- Teaching end: 01:55:53, closing lines "Go back to those visions. Go back to those visions." Led prayer, tongues, declarations, consecration singing, prophecies, healing ministration, decrees, announcements and praise follow to the end of the recording and are not included; no teaching resumes after 01:55:53.
+- Display title derived from her announced topic "Come" and her repeated thesis that the ability is in the word God releases.
+- Source: YouTube auto-captions, corrected sentence by sentence across three teaching chunk drafts reconciled at the joins, with the worship-only opening and ministration-only closing spans documented from their chunk drafts. Caption quality is poor in places (Nigerian English/Pidgin, names and place names garbled); [unclear] count in the body is 3. See corrections.md.
+
+## Skipped segments (not transcribed)
+
+- 00:00–29:53 — Praise and worship singing ("Jehovah is your name, mighty warrior," "Mighty God"), worship exhortation and thanksgiving prayer. No teaching, greetings, announcements or testimonies identified.
+- 30:16–35:02 — Thanksgiving and praise leading, joyful-noise exhortation, celebrating Jesus, celebrating the grace upon "our Father Apostle Borngreat Clement," celebrating themselves, choir thanked, congregation seated.
+- 35:03–36:41 — Pre-message exhortation (forget burdens, joy unspeakable full of glory, drunk-man joy contrast) and opening prayer that the word would have free course.
+- Inside teaching throughout: audience responses ("yes ma/ma'am," amens, applause, laughter, music markers) and call-and-response repetition reduced to the preacher's single statement; her own "say…" instructions kept sparingly as her words.
+- 01:27:07–01:27:28 — Congregational decree that the words, books, messages and encounters needed for quick alignment are coming in this season.
+- 01:31:50–01:32:07 — Led declaration, "from today I take my transformation seriously."
+- 01:34:56–01:36:18 — Offering collection, singing and talk about smiling while giving; the cheerful-giver teaching sentence at 01:36:05 is kept, and the giving, tithing, know-God-for-yourself, focus and Enoch instruction that follows to 01:46:10 is included as teaching, since she resumes the main line at 01:46:13.
+- 01:36:18–01:36:54 — Led thanksgiving and declarations over the offering.
+- 01:52:44–01:52:58 and 01:54:28–01:54:41 — Led self-declarations; the teaching sentences around them are kept.
+- 01:55:53–02:23:28 — Led prayer, speaking in tongues and declarations (refusing smallness, speaking life to visions, Moses rearing cattle), consecration singing ("Holy Ghost, I am your own") and prayer, brief exhortative recap inside the ministration, prophecy and healing of the heart, commissioning exhortation, healing ministration and prophecies to individuals (hand pain, hypertension fear, ear pain, waist, a November business), closing decrees and benediction (redeeming of time, favour, business increase, best week), announcements (register healings with Pastor Denis, first/second service, first-timers) and praise singing to the end. Scripture allusions occurring only inside this ministration (Deuteronomy 1:6, Exodus 3, Matthew 14:28-29, Matthew 19:29/Mark 10:30, Matthew 10:8, Ephesians 5:16/Colossians 4:5) are not teaching scriptures.
+
+## Gaps and uncertainties
+
+- The speaker's name is never spoken in the recording; she is credited as a minister of the house with name not stated, and the identification is flagged rather than assumed.
+- Three [unclear] markers remain in the body: a place name at 01:14:01, a verb in the pastors-and-giving sentence at 01:37:40, and a name in the slap illustration at 01:41:33–01:41:41.
+- Reference corrections noted where captions or the speaker misstate: Hebrews 2:4 (she said Hebrews 5/4), Deuteronomy 1:2-3 (she said thirteen days became forty years), Matthew 14 read from verse 23 after first naming verses 27, 26 and 24.
+- Her figures and claims are kept as spoken, including Israel's 430 years explained by God waiting thirty years for Moses, Enoch's progressive separation, and the disciples' three and a half years of training.
+- The giving and focus digression at 01:36:05–01:46:10 is included as teaching because it is substantive instruction and she explicitly resumes the main line afterwards; only the collection, singing and led declarations inside it are skipped.

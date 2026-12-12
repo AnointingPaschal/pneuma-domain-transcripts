@@ -1,0 +1,111 @@
+# Notable Points — Cultivating the Spirit of Prayer
+Speaker: Apostle Borngreat Clement · Uploaded 3 November 2024 · Preaching 01:02:26 – 03:40:52
+
+## Points
+- **Two roots of sin** — Selfishness and fear are the two things that make people commit sin; people lie and sin because they fear what others will do to them.
+- **Be intentional about prayer** — As you are intentional about miracles, blessings and changes, be intentional about the atmosphere of prayer; prayer is the most widely practised thing in the body of Christ and the topic carrying the most misconception.
+- **Paul coveted prayer** — Paul commanded the Philippian church to pray for him (Philippians 1:19); there is a supply of the Spirit, and prayer can be supplied to a person like a water tanker.
+- **Unity anointing** — The devil fights unity in family, church and organisations because brethren dwelling in unity carry the ointment flow of Psalm 133 with no loophole for attack.
+- **Cultivate like a farm** — The spirit of prayer is an atmosphere that can be cultivated like crops, for a family, a career or a company; put systems in place, such as a weekly family fast, so Satan has no stay.
+- **Praying in the spirit versus the spirit of prayer** — Praying in tongues is an installed system of the Holy Ghost in the human spirit; the spirit of prayer is a cultivated atmosphere, and confession on the altar of prayer is one avenue of it.
+- **Affirmation is prayer** — Prayer, proseuche, brings what is inside you out; do not wait until you are sick to say you live in divine health, and giving voice to what God's word says is prayer.
+- **Faith is not foolishness** — Charles Capps fertilised his farm while preaching faith; there is cultivation, and the books you read must be revisited as understanding grows.
+- **Corporate gathering** — In corporate gathering you harvest what you did not cultivate, so take advantage of a mandate with a consistent prayer culture; a man of prayer does not need to talk.
+- **Romans 8:26, the person of the Spirit** — Beyond the gift of tongues there is the person of the Holy Spirit who takes over prayer, shuts down the understanding and intercedes Himself with groanings that cannot be uttered; the Spirit is himself, not itself.
+- **Verse 26 before verse 28** — God does not use failure; people quote all things working together over trouble that laziness about verse 26 allowed, when practising verse 26 would have settled tomorrow's problem beforehand.
+- **Groaning under the Spirit** — That groaning is like labour pain and deep sighs that cannot be uttered with words, distinct from ordinary sound.
+- **Easy yoke, burden and fatherhood** — The yoke of Jesus is easy; there must be a burden that brings you to the altar of prayer, ministry should start with burden and the need of a generation, and the realm of fatherhood works faster than mentoring.
+- **God ends before He begins** — God declares the end from the beginning like an architect with the finished drawing; He does not work by the human calendar or an eleventh-hour mentality.
+- **Registration in Zion** — Demons know Jesus and Paul and check who is registered; God speaks Spirit, sometimes as sound, and the new creation man is like the wind.
+- **Wisdom to direct** — Pray in tongues quietly rather than disturbing neighbours; put your head in the water of God's word and do not lose consciousness of your stored atmosphere.
+- **Light separates men** — In the kingdom light separates men; the same Holy Ghost is in every believer, and fellowship and experience of Him determine growth.
+- **Jurisdiction and the directed hand** — Every spirit can produce results, so the blessing that adds no sorrow marks God's jurisdiction; the hand is a vector with magnitude and direction, and demons fall at the directed hand.
+- **Young ministers and zeal** — God embeds hunger and drives His vision into your life through prayer; you cannot impart without being a prayer man, and do not rebel, for rebellion is satanic character.
+- **Teach everything** — Paul kept back nothing and taught daily; apostolic teaching opens all the knowledge God gives so members are nurtured to take territory.
+- **Genuine prayer kills pride** — In prayer God draws your attention to pride and selfishness; God lifts the humble, and learn to pray about things rather than talking about things.
+- **Prayer is a checker** — Prayer is a self-automated checker that keeps you alert and alive in the kingdom; men ought always to pray, and prayer is not a gift but a spirit you can cultivate.
+- **Unite my heart** — In prayer the heart unites with God's word and holy reverence comes, like bringing yourself for spiritual servicing.
+- **Keep desire fresh** — Convert wants into desire aligned with the written word; whosoever and whatsoever mean nobody is disqualified, and you receive at the place of prayer with evidence, then thank God.
+- **Effectual fervent prayer** — The prayer of a righteous man makes tremendous power available, shaping what you want into righteous heart-desire; do not come to the altar of prayer without desire.
+- **Rejoice in faith** — Rejoicing and speaking the future aloud, as he spoke his marriage and children into being years ahead, is faith; you are a creator and your mouth is not meant for complaining.
+- **Fellowship and uniqueness** — Maintaining fellowship with the brethren boosts the spirit of prayer, but your uniqueness and mandate must be at your fingertips before you start relating, and the consecration of the altar must be guarded.
+- **Walk in love** — Walking in love helps cultivate the spirit of prayer, because faith without love is rubbish; anything done outside love and faith is sin.
+- **Fervent serving** — Be fervent in spirit, serving the Lord, not slothful; life must start from the spirit and move into the natural.
+- **Focused mind and Paul's prayers** — Point six is generating and maintaining a focused mind; Paul prayed the Colossians and Ephesians into knowledge, fruitfulness, strength and enlightened understanding, and pastors must pray people into maturity.
+- **Lifting is not magic** — The lifting power of God is not magic; he gave and used wisdom out of poverty, and he talks about the front, which is up and shining brighter, not the background.
+- **Templates of the prophetic** — Calling a name is only a starting point; the prophetic is the utterance that comes to solve a problem.
+- **No familiarity** — Practise what was taught, be in church before your pastor, respect the anointed and the anointing, and do not be familiar with the anointed; keep the mind calm to tap into the spirit of prayer.
+
+## Scripture references
+- Philippians 1:19 — through your prayer, and the supply of the Spirit (quoted).
+- Psalm 133:1-2 — brethren dwelling in unity, ointment on Aaron's beard (quoted).
+- Isaiah 28:10 — precept upon precept, here a little, there a little (in substance).
+- 1 Peter 1:23 — born of incorruptible seed (in substance).
+- Psalm 127:3 — children are an heritage of the Lord (in substance).
+- Psalm 112:2 — his seed shall be mighty upon earth (in substance).
+- Mark 11:14 — the fig tree cursed (in substance).
+- Romans 8:26 — the Spirit himself maketh intercession with groanings (quoted).
+- Romans 8:28 — all things work together for good (in substance).
+- John 14:26 — when he, the Comforter, is come (in substance).
+- Matthew 11:29-30 — my yoke is easy, and my burden is light (in substance).
+- Matthew 9:15 — while the bridegroom is with them, they cannot fast (in substance).
+- Luke 22:31-32 — Satan desired to sift Peter; Jesus prayed for him (in substance).
+- Psalm 41:9 — mine own familiar friend, which did eat of my bread (in substance).
+- Isaiah 46:10 — declaring the end from the beginning (in substance).
+- 1 Corinthians 4:15 — not many fathers, ten thousand instructors (in substance).
+- Acts 19:15 — Jesus I know, and Paul I know; but who are ye? (in substance).
+- Acts 2:2 — a rushing mighty wind (in substance).
+- John 3:8 — the wind bloweth where it listeth (in substance).
+- Ecclesiastes 10:10 — wisdom is profitable to direct (in substance).
+- Romans 8:11 — if the Spirit of him that raised up Jesus dwell in you (in substance).
+- Psalm 2:1 — why do the heathen rage (in substance).
+- Zechariah 4:6 — not by might, nor by power, but by my spirit (in substance).
+- Proverbs 10:22 — the blessing of the LORD maketh rich (quoted in substance).
+- Genesis 26:18 — Isaac digged again the wells (in substance).
+- Acts 20:20 — I kept back nothing that was profitable (in substance).
+- Acts 20:27 — I have not shunned to declare all the counsel of God (in substance).
+- Acts 19:9 — disputing daily in the school of Tyrannus (in substance).
+- James 4:6 — God resisteth the proud, giveth grace to the humble (in substance).
+- 1 Peter 5:5 — God resisteth the proud, giveth grace to the humble (in substance).
+- Luke 18:1 — men ought always to pray, and not to faint (quoted).
+- Psalm 86:11 — unite my heart to fear thy name (quoted; cited as 86:1).
+- Mark 11:23-24 — whosoever shall say to this mountain; believe ye receive (quoted).
+- Proverbs 10:24 — the desire of the righteous shall be granted (in substance).
+- Philippians 4:19 — God shall supply all your need (in substance).
+- James 5:16 — the effectual fervent prayer of a righteous man (quoted).
+- Galatians 5:6 — faith which worketh by love (in substance).
+- Romans 14:23 — whatsoever is not of faith is sin (in substance).
+- Matthew 18:6 — a millstone hanged about his neck (in substance).
+- Romans 12:11 — not slothful, fervent in spirit, serving the Lord (in substance).
+- Colossians 1:9-11 — filled with knowledge, fruitful, strengthened with all might (quoted).
+- Ephesians 1:15-18 — spirit of wisdom and revelation, eyes enlightened (quoted; book not named aloud).
+- Proverbs 4:18 — the path of the just as the shining light (in substance).
+
+## Key quotes
+- "There are two things that make people commit sin: selfishness and fear."
+- "The change you want per place and per time is in the atmosphere of prayer."
+- "The spirit of prayer can be cultivated like you cultivate crops in your home."
+- "Do not wait until you are sick before you say you are healed; say, I live in divine health."
+- "Affirmation, giving voice to what God's word says, is prayer."
+- "Faith is not foolishness."
+- "In corporate gathering you are harvesting what you did not even cultivate."
+- "Prayer can be supplied like a water tanker."
+- "God does not use failure."
+- "The Spirit is not an 'it'; he is a personality."
+- "The realm of fatherhood works faster than mentoring."
+- "God doesn't speak any language; God speaks Spirit."
+- "In the kingdom, light separates men."
+- "Ministry shouldn't start with gift; ministry should start with burden and the need of a generation."
+- "Genuine prayer kills pride."
+- "Learn to pray about things rather than talking about things."
+- "Prayer is a self-automated checker that keeps you on the check."
+- "Prayer is not a gift; it is a spirit you can cultivate."
+- "Do not come to the altar of prayer without desire."
+- "Walking in love helps you cultivate the spirit of prayer, because faith without love is rubbish."
+- "Your life needs to start from the spirit and move into the natural."
+- "You have to pray people into maturity."
+- "The lifting power of God is not magic."
+- "I do not talk about background; I talk about the front."
+- "Calling a name is just a starting point; the prophetic is the utterance that comes to solve a problem."
+- "Do not be familiar with the anointed."
+- "We are working on our own minds to remain calm, so that we can tap into prayer, because of the spirit of prayer."

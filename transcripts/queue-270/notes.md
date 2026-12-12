@@ -1,0 +1,25 @@
+# Notes — Victorious Prayer Realm (Queue 270)
+
+- Video: 5Vvn5zC-a5Q, uploaded 4 November 2024, duration 03:22:26, channel title "VICTORIOUS PRAYER REALM BY APOSTLE BORNGREAT CLEMENT" (category Teaching / Other).
+- Speaker: Apostle Borngreat Clement, verified from caption evidence, not assumed — "you don't want Borngreat and PDM here in Nsukka" (44:11), medical laboratory scientist and blood-group serology background (59:48), seven years in Pneuma Domain (01:13:18), "my name is Borngreat Clement" (02:04:36), "Pastor Borngreat said" (02:16:43), and a senior pastor saying "call Borngreat" (03:07:15). No second teacher speaks.
+- Teaching start: 02:01:11, opening line "All right, let us just bring the word briefly. I want to share with you tonight on the victorious prayer realm. Yesterday we saw how to cultivate the spirit of prayer." Everything before this is praise and worship, communion exhortation and ministration, testimonies and general exhortation; he himself signals the sermon has not yet come ("I'll be back with the word", 01:21:21; "testimony before the sermon", 01:42:51).
+- Teaching end: 03:12:52, closing line "Say, I know who I am, custodian of power." Anointing-oil ministration, singing, a prophecy to an individual, benediction, announcements and deliverance ministration follow to the end, with no teaching resuming.
+- Display title from his own words and the channel title: "Victorious Prayer Realm".
+- Source: YouTube auto-captions, corrected sentence by sentence across five chunk drafts reconciled at the joins; the body is the formal teaching only (drafts for 02:00-03:22, trimmed at the formal start). Caption quality is poor in places (Nigerian English/Pidgin, names and place names garbled); [unclear] count in the body is 15, all in the 02:01-02:40 span.
+
+## Skipped segments (not transcribed)
+
+- 00:00-30:29 — Praise and worship throughout, with worship-leader exhortations.
+- 30:31-39:58 — Seating and communion-table arrangements, pre-teaching exhortation and compliments, a worship interlude, a prophetic declaration over families, general exhortation and anecdotes, and a declaration of emergency millionaires. A 2 Timothy 4:14 allusion (39:00) occurs only in this pre-teaching exhortation.
+- 40:00-01:19:32 — Communion exhortation woven through repeated singing of "In Christ Alone", declarations, a testimony, and communion preparation. Doctrinal exposition on the blood and communion occurs here, but it is pre-sermon communion ministration (he says at 41:28 he is not there to preach much that night, and communion comes first), so it is not included; scriptures used only here (for example Hebrews 9:12, Numbers 23:23, Colossians 3:3, 1 Corinthians 6:17, Leviticus 17:11, John 3:6, Isaiah 40:1-2, Isaiah 40:31) are not teaching scriptures for this message.
+- 01:19:32-02:01:11 — Led communion prayer, singing, prophecies to individuals, healing ministration, testimonies, impartation, general talk and exhortation, including doctrinal bursts inside the ministration flow and the honouring-fathers exhortation immediately before the word. Scriptures used only here (for example Genesis 21, Isaiah 43:19-20, Exodus 12, 2 Corinthians 5:21, Isaiah 53:5, Romans 5:1, Ephesians 2:14, Hebrews 13:1) are not teaching scriptures for this message.
+- Inside teaching: declaration at 02:01:04-02:01:11, slide and stage directions, handkerchief and phone demonstrations with volunteers (teaching point kept), a prophecy to an individual (02:15:35-02:16:13), a sung fragment (02:17:27-02:17:56), seating and hairstyle fragments to individuals (02:19:21-02:20:01), a prophecy and declaration over the congregation (02:20:57-02:21:22), a caption gap with music and led thanksgiving (02:56:53-03:02:25, no recoverable teaching), and authority singing interleaved with teaching bursts (03:08:40-03:12:06, teaching bursts kept).
+- 03:13:05-03:22:26 — Anointing-oil instructions and ministration, singing, a prophecy to an individual about a missing document (03:16:41-03:17:27), benediction and sealing declarations, announcements, first-timers' welcome, praise and deliverance ministration to the end.
+- Audience amens, applause, music markers and call-and-response removed throughout.
+
+## Gaps and uncertainties
+
+- Fifteen [unclear] markers remain in the body, all unrecoverable names, places or clauses in the 02:01-02:40 span; the 02:40-03:12 span has none, with uncertain places rendered by sense or generalised and flagged in corrections.md.
+- The caption gap at 02:56:53-03:02:25 appears to be music and led thanksgiving during a pause; no complete teaching sentences are recoverable there.
+- Reference corrections noted where captions or the speaker misstate: John 14:2-3 cited as John 14:1; Isaiah 65 named as a chapter only with no verse quoted, so no scripture entry is made for it; an unidentifiable "Job said it" allusion (02:15:26) is not asserted as a reference.
+- The pre-sermon communion exposition (40:00-02:01:11) contains real doctrinal teaching, but on his own signals it precedes the sermon; it is documented here rather than included, so the body is the titled message only.

@@ -1,0 +1,94 @@
+# Notable Points — My Scripture, My Victory
+Speaker: Apostle Borngreat Clement · Uploaded 24 October 2024 · Preaching 36:41 – 02:35:29
+
+## Points
+- **Victory and opposition** — Victory cannot be defined without opposition; whatsoever is born of God overcomes the world, and the victory is faith itself (1 John 5:4), already given, not begged for.
+- **Last rain** — The latter rain is the last move of God: teaching grace discipling men into kingdom revelation who dictate what happens in territories; activity, prophetic and deliverance phases are phasing out.
+- **Hyper love, hyper grace** — Men scarcely die for a good man, yet God died for the guilty while they were sinners (Romans 5:6-8); therefore no offence is unforgivable, and he forgives offenders in advance every January.
+- **Salt and light** — Jesus coronated believers salt and light (Matthew 5:13-16); who He is, is who they are. Darkness is simply absence of light and leaves without contest when light arrives; meditate "I am the light of the world" until destiny manifests.
+- **Assured victories** — Righteousness is imputed (2 Corinthians 5:21), sins are remembered no more (Hebrews 8:12), infirmities were taken (Matthew 8:17), and the ransom is already paid, so no steps or fasting obtain what is finished.
+- **Faith is a person** — Absolute trust in Christ's finished work; a mediator is not of one, but God is one (Galatians 3:20-21). Promises came before law, under grace; grace was before law.
+- **Terah and Abraham** — In his reconstruction Terah was called first, settled for small prosperity and died in Haran; Abraham was then called, took Lot, let Lot choose the green plain toward Sodom, and received the land by promise as far as his eye could see.
+- **Covenant** — Covenant partners share identity and protection, which is why Abraham rescued Lot and why communion partners must not gossip and fight (1 Corinthians 11:27-30); sex is a covenant seal (1 Corinthians 6:16). The new creation cannot covenant with God as an equal; Jesus completed Abraham's side of Genesis 15 on the cross — "It is finished."
+- **Genesis 14 is about souls** — The church knows tithe from Genesis 14, but the real issue is souls versus goods: the king of Sodom, a picture of Satan, still bargains "give me the persons, take the goods," while the church holds money, fame and monuments and neglects souls.
+- **Mamre and favour** — At Mamre Abraham discerned the three men, ran and bowed, and fed them; favour is grace (Genesis 18:1-8), and his intercession for Sodom shows a Christophany, for ordinary angels refuse worship (Revelation 19:10).
+- **He first loved us** — Religion says "love the Lord" by effort; the gospel says "He loves me," for God so loved the world before we received Him (John 3:16; 1 John 4:19). Grace for grace (John 1:16) answers the mountain with "Grace, grace unto it" (Zechariah 4:7).
+- **Christ in you** — God manifest in the flesh (1 Timothy 3:16) now lives in the believer; Christ in you is the hope of glory (Colossians 1:27), and the word is near, in mouth and heart (Romans 10:8-9).
+- **Bread and wine before Sodom** — Melchizedek, a typology of Jesus, interrupted Abraham's return with bread and wine — the Word and prayer, the Holy Ghost — strengthening him before temptation, as Jesus answered the devil with the word eaten in forty days. Blessed first by the greater (Hebrews 7:7), Abraham gave, did not pay, tithes of all in love.
+- **Seven women, one man** — Isaiah 4:1 pictures a church that feeds itself and preaches what people want while only bearing Christ's name; many come in His name without submission.
+- **Staying in victory** — Abraham quoted Melchizedek verbatim to Sodom — "I have lifted up my hand unto the Lord, the most high God, possessor of heaven and earth" — for garbage in, garbage out: what you study comes out under pressure. Content determines context; stuff yourself with the Word against the evil day.
+- **Against comparison and laziness** — Do not compare men of God or preach to impress; empty motivation and "Rhema obesity" — fat on revelation, never exercised in prayer like caged chickens that cannot fly — leave believers unable to rise. Bone is the place of destiny, developed by exercise.
+- **After these things** — God came to Abraham in a vision, "Fear not, Abram: I am thy shield, and thy exceeding great reward" (Genesis 15:1), and Abraham honestly brought his childlessness before God. El Shaddai to Abraham, Jehovah to Moses, now Jesus: all the old power is summarised in the name of Jesus, at which every knee bows.
+
+## Scripture references
+- 1 John 5:4 — whatsoever is born of God overcometh the world (quoted, teaching text).
+- Genesis 3:6 — the first Adam fell (in substance).
+- Genesis 27:27-29 — Isaac blesses Jacob after the venison (in substance).
+- Romans 5:6-8 — Christ died for the ungodly while we were sinners (quoted).
+- Matthew 5:13-16 — salt of the earth, light of the world, let your light shine (quoted).
+- Matthew 4:16 — people in darkness saw great light (quoted; Isaiah 9:2).
+- 1 Timothy 6:12 — fight the good fight of faith (in substance).
+- 2 Corinthians 5:21 — made the righteousness of God (in substance).
+- Hebrews 8:12 — sins remembered no more (in substance).
+- Matthew 8:17 — Himself took our infirmities (in substance).
+- John 7:38-39 — rivers of living water (in substance).
+- Ephesians 2:14 — middle wall broken down (in substance).
+- Ephesians 5:18 — be filled with the Spirit (in substance).
+- Romans 12:2 — renewing of the mind (in substance).
+- Galatians 3:20-21 — a mediator is not of one; law not against promises (quoted).
+- Genesis 12:1-3 — Abraham called out with promises (in substance).
+- Genesis 13:10-15 — Lot chooses the plain; Abraham looks as far as he can see (in substance).
+- Genesis 14:16-24 — recovery of Lot, Melchizedek's bread and wine, Sodom's bargain, tithes of all (quoted).
+- Genesis 11:31-32 — Terah settles and dies in Haran (in substance).
+- Genesis 1:28 — be fruitful, multiply, subdue (in substance).
+- Matthew 14:28-31 — Peter walking and sinking (in substance).
+- Galatians 3:1 — O foolish Galatians, who hath bewitched you (in substance).
+- 1 Corinthians 11:27-30 — communion unworthily, weakness and sickness (in substance).
+- 1 Corinthians 6:16 — joined to a harlot, one body (quoted).
+- John 10:10 — life more abundantly (in substance).
+- Revelation 13:8 — Lamb slain from the foundation of the world (in substance).
+- Genesis 15:6 — Abraham believed, counted righteousness (quoted).
+- James 2:23 — friend of God (in substance).
+- John 19:30 — It is finished (in substance).
+- Exodus 4:2-5 — rod turned serpent (in substance).
+- Genesis 18:1-8 — Mamre, three men, favour, the meal (quoted).
+- Genesis 18:23-32 — intercession for Sodom (in substance).
+- Revelation 19:10 — angel refuses worship (in substance).
+- 1 Corinthians 5:7 — Christ our Passover sacrificed (in substance).
+- Matthew 22:37 — love the Lord thy God (in substance).
+- John 3:16 — God so loved the world (quoted).
+- 1 John 4:19 — He first loved us (quoted).
+- Romans 7:15-24 — the good I would, I do not (in substance).
+- Zechariah 4:7 — mountain becomes plain, Grace, grace unto it (quoted).
+- John 1:16 — grace for grace (quoted).
+- Psalm 23:4 — Thy rod and Thy staff comfort me (in substance).
+- 1 Timothy 3:16 — God manifest in the flesh (in substance).
+- Psalm 139:7-10 — where shall I flee from Thy presence (in substance).
+- Romans 10:8-9 — word near thee, confess with thy mouth (in substance).
+- Colossians 1:27 — Christ in you, the hope of glory (in substance).
+- Matthew 4:11 — angels came and ministered to Him (in substance).
+- Hebrews 7:7 — the less blessed of the better (in substance).
+- 2 Corinthians 9:6 — sowing sparingly (in substance).
+- Isaiah 4:1 — seven women take hold of one man (quoted).
+- Ezekiel 18:4 — all souls are mine (in substance).
+- Ephesians 6:13 — withstand in the evil day (in substance).
+- 1 John 4:4 — greater is He that is in you (in substance).
+- Genesis 15:1-2 — Fear not, Abram; what wilt thou give me, seeing I go childless (quoted).
+- Philippians 2:10 — at the name of Jesus every knee bows (in substance).
+- Genesis 2:21-23 — bone taken from Adam, Eve made (in substance).
+- Ezekiel 37:1-10 — dry bones become an army (in substance).
+- Judges 15:15-16 — Samson and the jawbone (in substance; he said three thousand, text one thousand).
+- Genesis 50:24-25 — Joseph's bones not left in Egypt (in substance).
+
+## Key quotes
+- "Victory cannot be defined without the face of opposition."
+- "Darkness means absence of light."
+- "Faith is a person."
+- "Grace was before law."
+- "He gave; he did not pay."
+- "Do not give tithe to those who never blessed you."
+- "You do not meet Sodom with your brain."
+- "The church needs to wake up."
+- "What you study is what you give out."
+- "Greater is He that is in me than he that is in the world."
+- "It is what you garbage in that you can garbage out."

@@ -1,0 +1,52 @@
+# Corrections / uncertain decodes — Queue 262
+
+Caption quality: poor to fair. Nigerian English and Pidgin are misheard throughout, names and place names are frequently garbled, and the worship and ministration spans are largely music, laughter and applause markers. Every teaching sentence was decoded by sense; unrecoverable names and clauses were generalised, omitted or marked [unclear] (3 in the body) rather than guessed. Significant decodes below, by timestamp; full chunk-level lists are in work-b27/draft262-a-notes.md through draft262-e-notes.md.
+
+- 34:28–34:31 "a b great CL" → "Apostle Borngreat Clement," celebrated by the speaker as "our Father." High.
+- 35:12 "forget your bance" → "forget your burdens"; 36:33–36:35 "your word will have free cost" → "free course." High. Both in skipped pre-teaching material.
+- 37:34–37:37 tyres ridden with a Y-shaped guava stick — "Cava" decoded as guava from the Nigerian childhood tyre-rolling illustration. Medium-high.
+- 38:02–38:10 "entered second School J to" → entered secondary school, still riding a tyre in JSS2. Medium-high.
+- 38:21–38:23 fellow girls checking the mirror for bodily development — rendered discreetly as "checking the mirror to see if they had developed." Medium-high on sense.
+- 38:28–38:32 place word unintelligible ("un packed," possibly a place name or "one park") — generalised to "a place" to keep a complete meaningful sentence. Low-medium.
+- 38:41–38:44 "I would B my hair C it" → "I would barb my hair and cut it." High.
+- 41:26–41:28 truncated word rendered "even we, as God's children" from "we got that from our father" (41:37–41:40). Medium.
+- 42:37–42:41 God saying "Earth, be" — her paraphrase of Genesis 1, not a quotation. Medium-high.
+- 44:14–44:18 "it is powerfi" → "it is power-filled." High.
+- 46:36–46:39 unintelligible aside while locating Luke 1:35 — omitted as meta talk, no teaching content lost. Low.
+- 49:02 place or word unclear in a promise clause — clause omitted, surrounding teaching kept. Low.
+- 50:51–50:54 "the Earth is the earth of man" → Psalm 115:16 in substance. Medium-high.
+- 51:02–51:18 "accessories / you are the access" — deliberate access/accessory wordplay, kept. Medium-high.
+- 53:38–53:50 "given better / give back to it" → "given birth to / give birth to it." High.
+- 55:36–55:43 witches "pressing" (oppressing) — rendered by sense. Medium-high.
+- 58:17–58:28 accountancy/newscaster illustration is halting in the captions — rendered as one complete example sentence, fragment aside omitted. Medium.
+- 59:20–59:25 Peter not as learned as Paul and not taught water-walking — rendered by sense. Medium-high.
+- 01:04:50 "we still go down you know he sank" → "we will still get to the fact that he sank." Medium-high.
+- 01:05:04 "Matthew verse4" unclear, possibly Matthew 4 ahead of the verse 19 discussion at 01:08:46 — not treated as a separate quotation. Medium-low.
+- 01:09:06 "learning telling" → learning tailoring; "match the machine" kept as heard. Medium-high.
+- 01:13:00 "you are lying to become that person" → "you are aligning to become that person." High.
+- 01:14:01 place name unclear ("beyond the walls of onuka") — rendered "Onitsha [unclear]." Low; one [unclear] kept in the body.
+- 01:16:36 a bishop's name appears lost or garbled — rendered simply "Bishop." Medium.
+- 01:17:52–01:18:11 she cited "Hebrews 5… Hebrews 4" for God bearing witness with signs and wonders — true reference Hebrews 2:4 kept in points and scriptures.
+- 01:18:55 "dunam juice" → "dunamis juice." Medium-high.
+- 01:20:54 leg shaking under night pressing — rendered descriptively. Medium.
+- 01:26:05 "take over the NS / the N" → "take over the nations." Medium-high.
+- 01:26:55 "thirteen days became forty years" kept as spoken; the short journey is Deuteronomy 1:2-3, noted in points and scriptures.
+- 01:29:11 "lava… POA" → larva, pupa. High.
+- 01:33:58–01:34:01 "now you are 4[0]" → "now you are forty"; 01:34:14 "abakiliki" → Abakaliki. High.
+- 01:36:12 "your 32 T is showing" → "your thirty-two teeth are showing." High.
+- 01:37:40 verb unintelligible in "pastors that have [unclear] giving" — marked [unclear] rather than guessed (possibly "despised"). Low.
+- 01:38:22–01:38:28 tithe sentence trails off and restarts — restart preserved without inventing the missing completion. Medium-high.
+- 01:39:16 / 01:39:23 "num domain / new domain" → Pneuma Domain. High.
+- 01:39:51 "have your patience convictions" → "have your personal convictions," repeated correctly at 01:39:53. High.
+- 01:40:32–01:40:49 "buzer / bz" → bursar, bursar's office and officers. Medium-high.
+- 01:41:33–01:41:41 name unintelligible in the slap illustration — rendered "something [unclear] taught me." Low for the name; meaning clear.
+- 01:42:02 "give myself a Bo" → "give myself a blow"; 01:42:15 garment wording uncertain, point clear. Medium-high / medium.
+- 01:43:44 "chipping yourself" → "cheapening yourself." Medium-high.
+- 01:45:27 itel phone kept as the brand name. High.
+- 01:46:03 "quing" → quarrelling; 01:46:52 "even Gary you know the sell" → "even garri you are not selling." High.
+- 01:47:38 / 01:47:44 place name "medre" → Maiduguri. Medium only; the teaching point does not depend on the name.
+- 01:48:58–01:49:02 "God waited for Moses for 30 years" and the 430/400 years kept as preached, without correction. High as her words.
+- 01:51:49–01:51:55 "became a boy boy rearing sheep" → "became a boy rearing sheep for his father-in-law." Medium-high.
+- 01:52:18 "he da on Moses" → "it dawned on Moses." High.
+- 01:55:13 / 01:55:28 "jutters / CHS" → jotters (notebooks). High.
+- Scripture allusions inside skipped ministration after 01:55:53 (Deuteronomy 1:6, Exodus 3, Matthew 14:28-29, Matthew 19:29/Mark 10:30, Matthew 10:8, Ephesians 5:16/Colossians 4:5) are documented in notes.md and excluded from the teaching scriptures.

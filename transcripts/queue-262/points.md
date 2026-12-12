@@ -1,0 +1,87 @@
+# Notable Points — Come: The Ability Is in the Word
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 27 October 2024 · Preaching 36:42 – 01:55:53
+
+## Points
+- **Topic: "Come"** — From Matthew 14:23-29, Jesus walking on the sea and Peter asking, "bid me come unto thee on the water," the topic is the single word "Come"; transformation comes by the opening of the eyes, when there is a dawning in the spirit.
+- **Dawning illustration** — Riding tyres with a Y-shaped guava stick into secondary school, barbing her hair while fellow girls checked the mirror, she only changed when it dawned on her that it was not normal for a girl; change follows dawning.
+- **The word carries ability** — Every word God says comes with a dynamic ability to bring it to pass; when He releases a word He releases everything that will bring that word to pass, and the word contains its own sustenance.
+- **Creation** — God did not form the earth with His hands; He spoke, and the earth and sun came with everything needed to sustain them, so a spoken promise needs no energy fetched from another place.
+- **Instruction contains obedience** — There is nothing God has told a man that that man cannot do, if he understands the ability came with the instruction; religious "I can't" thinking is answered by the size of the word carrying its own ability.
+- **Mary and the Holy Ghost** — To Mary's "How can this thing be?" the angel answered with the Holy Ghost coming upon her (Luke 1:35); anywhere the word of God is, the Holy Ghost is found, and He is in charge of manifestation.
+- **Channels, not sources** — Laying hands on the sick, the believer is a channel and access point, because the earth is given to men and the Holy Spirit needs a man to give Him access; we are accessories, not the power source.
+- **He has come** — It is not by power or might but by the Holy Spirit already in the believer, so she can do, become and manifest anything; to Mary He would come upon her, but He has already come into us.
+- **The Maker and the made** — All things were made by the Word (John 1:1-3), the maker is ahead of and over what He made, and the believer, one with the Maker and a carrier of the Word, finds promised things subject to her.
+- **Word of a king** — Where the word of a king is, there is power, not merely where a king is; a king who cannot talk is already defeated, so words must be released against oppression instead of silently relying on identity.
+- **No precedent needed** — Peter had never seen or tried water-walking and was not schooled for it, yet the ability was in "Come"; Gideon the least of the least became a mighty man, so village, family and poverty excuses do not cancel God's word.
+- **Respond, do not wait to be carried** — Peter came down out of the ship at once; he did not wait for a second hearing, a nudge, or power to lift him from the boat, because a second hearing is for those not yet sure.
+- **Process and alignment** — When God speaks there is a process, and the process time depends on how quickly the mind aligns to what He has said; Jonah's refusal bent a straight journey into the fish, and Israel's thirteen days became forty years.
+- **Made in three and a half years** — "Follow me, and I will make you fishers of men" (Matthew 4:19): ordinary men became soul winners, miracle workers and apostles in three and a half years of alignment, while years in church without transformation is refusal to yield, for God will not force anyone who hears and refuses to live.
+- **Another Comforter** — The disciples had Jesus physically; believers have the Holy Spirit in them, so with this Comforter they can become anything God has shown them.
+- **Scripture first** — God speaks first through Scripture: hold 3 John 1:2 and Psalm 1 over a struggling business, Hebrews 2:4 over a ministry, and Psalm 112:2 over children, internalising and speaking the verse as God's own voice; believers are doers of the word.
+- **Grow above oppression** — The anointing breaks the yoke as a person gets fat on the word; some oppression is outgrown by word level rather than prayed above, and crooked places straighten under a received word (Isaiah 45:2).
+- **Transformation is on us** — God is already at the end point waiting, as with the butterfly egg; the egg must become larva and pupa, so each day ask, "Did I change? Did my reasoning change?" while the spirit man is already perfect.
+- **Manifestation on earth** — The earth waits for the manifestation of the sons of God here in the physical, not merely claimed in the realm of the spirit; transformation brings a believer to that level.
+- **Cheerful, increasing giving** — God loves a cheerful giver; give with the thirty-two teeth showing, increase the offering as income and promotion increase, and do not join pastors who have [unclear] giving.
+- **Know God for yourself** — Keep personal convictions, testimonies, fellowship and encounters recorded; do not join in criticising pastors, for who are you to judge another man's servant, and do not judge, that you may not be judged.
+- **Behold Jesus, not your neighbour** — Focus on Jesus rather than gossiping about people; Enoch set himself apart day by day, week by week, month by month, until he was no longer found, so do not cheapen yourself with availability everywhere.
+- **Realign, do not give up** — The gifts and calling of God are without repentance; a dormant gift has not failed, the channel is only out of position, and giving up quenches the Holy Ghost who needs the believer to manifest the vision.
+- **God waited for Moses** — Israel stayed 430 years instead of 400 because Moses missed it, yet God waited thirty years while he reared sheep and used the burning bush in Exodus 3 to reawaken him; do not let cows follow you when nations should.
+- **Go back to the visions** — Peter sank but looked to Jesus and called for help instead of giving up; return to the jotters where God spoke, tell yourself the ability is in the word, and go back to those visions.
+
+## Scripture references
+- Matthew 14:23-31 — Jesus on the sea, "Come," Peter walking, sinking and caught (read/quoted; topic passage).
+- Genesis 1:1-3 — creation by God's spoken word (in substance).
+- John 1:1-3 — in the beginning was the Word; all things made by Him (named, quoted).
+- Luke 1:34-35 — Mary's question and the Holy Ghost overshadowing (in substance, then quoted).
+- Mark 16:18 — laying hands on the sick (in substance).
+- Psalm 115:16 — the earth given to men (in substance).
+- Zechariah 4:6 — not by power nor by might (in substance).
+- Philippians 4:13 — I can do all things (in substance, adapted).
+- Ecclesiastes 8:4 — where the word of a king is, there is power (quoted in substance).
+- Judges 6:12-15 — Gideon, least of the least, made a mighty man (in substance).
+- Jonah 1:2 — assignment to Nineveh (in substance).
+- Jonah 1:17 — three days in the fish (in substance).
+- Matthew 4:19 — follow me, fishers of men (quoted).
+- John 5:25 — as many as hear shall live (in substance).
+- John 14:16 — another Comforter (in substance).
+- 3 John 1:2 — I wish above all things that thou mayest prosper (quoted in substance).
+- Psalm 1:1-3 — blessed is the man, yielding in season (named, in substance).
+- Hebrews 2:4 — God bearing witness with signs and wonders (in substance; she cited Hebrews 5/4).
+- James 1:22 — doers of the word (in substance).
+- Isaiah 10:27 — the anointing breaks the yoke (quoted phrase).
+- Psalm 112:2 — seed of the righteous mighty upon the land (quoted in substance).
+- Isaiah 45:2 — make every crooked place straight (quoted in substance).
+- Deuteronomy 1:2-3 — the short journey that became forty years (in substance; she said thirteen days).
+- Romans 8:19 — manifestation of the sons of God (quoted in substance).
+- 2 Corinthians 9:7 — God loves a cheerful giver (quoted in substance).
+- Romans 14:4 — judge another man's servant (quoted).
+- Matthew 7:1 — judge not, that ye be not judged (quoted in substance).
+- John 12:24 — except a corn fall to the ground (quoted in substance).
+- Hebrews 12:2 — behold Jesus (in substance).
+- Genesis 5:24 — Enoch walked with God and was not (quoted in substance).
+- Romans 11:29 — gifts and calling without repentance (quoted).
+- Exodus 12:40-41 — Israel's 430 years (in substance).
+- Genesis 15:13 — the 400 years behind the 430 (in substance).
+- 1 Thessalonians 5:19 — quench not the Holy Ghost (in substance).
+- Exodus 3:1-10 — Moses, the flock and the burning bush (chapter named, in substance).
+
+## Key quotes
+- "Transformation comes by the opening of the eyes; when there is a dawning in your spirit, if it dawns on you, you will change."
+- "Every word that God says comes with a dynamic ability to bring it to pass."
+- "When God releases a word, He releases everything that will bring that word to pass."
+- "Anywhere the word of God is, the Holy Ghost is found, and the Holy Spirit is the one in charge of manifestation."
+- "We are called to be channels; the power to manifest is not coming from us, but from the person who is inside us."
+- "Where the word of a king is, there is power; a king who cannot talk is already defeated."
+- "Did God say it? Once the answer is yes, then the ability to become is in that word."
+- "When Jesus said 'Come,' the ability to walk on water was in that word."
+- "A second hearing is for those who are not yet sure."
+- "When God speaks, there is a process, and the process time depends on how quickly we can align our mind to what God has said."
+- "God will not force you to change; he expects you to hear and live."
+- "You do not pray above oppression; you grow above it."
+- "Transformation depends on us; God will not transform you, you will transform yourself."
+- "The earth is waiting for the manifestation of the sons of God, not in the realm of the spirit, but here on earth."
+- "Know God for yourself; have your personal convictions and stand by them."
+- "We are called to behold Jesus; do not behold your neighbour."
+- "The gifts and calling of God are without repentance, so because He has said it, the ability is still there."
+- "Do not allow cows to be following you when nations are supposed to be following you."
+- "The word has come; the ability is in the word; I must manifest it."

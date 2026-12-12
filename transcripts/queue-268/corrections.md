@@ -1,0 +1,42 @@
+# Corrections / uncertain decodes — Queue 268
+
+Caption quality: worship and ministration sections very poor and fragmentary; teaching mostly intelligible with Nigerian English/Pidgin mishearings corrected sentence by sentence. Scripture reading largely recoverable and completed to standard wording. [unclear] count in the body is 3. Uncertain passages below were rendered by sense and flagged, never silently guessed.
+
+- 25:14 "virtues... assumption cannot give" — rendered by sense.
+- 25:38–25:44 "sanguine, melancholy, phlegmatic" — temperament terms decoded by sense.
+- 26:11–26:17 will/"pivot of choice" passage — rendered by sense.
+- 27:19 "you can't be a key for yourself" — rendered "you cannot be a king for yourself" (uncertain).
+- 27:43 "Apostle D" — name uncertain, kept as heard; key speaker-evidence point, reconciled in notes.md.
+- 28:29–30:29 Bible-training class and kidnapped-leader details — partly garbled, rendered conservatively, names not guessed.
+- 30:31 "sent word" — caption alternates "scent word"/"sent word"; confirmed by Psalm 105 context.
+- 32:16 "Potiphar's house" — caption "Piper's house", decoded from the Joseph narrative.
+- 33:05 Super Eagles illustration — Nigerian national team assumed from context, flagged.
+- 35:28–35:47 Pastor Denis training places unresolved — one [unclear] retained; name spelling as captioned.
+- 37:02–37:09 Catholic monk "not seeing the sun" — rendered by sense (uncertain).
+- 38:37 "IGC season" — acronym kept as heard.
+- 39:12 principal "Reverend Father John [unclear]" — surname unintelligible; second [unclear] retained.
+- 42:44–42:51 "President Pastor M" and motto wording — name initial and wording uncertain.
+- 43:10–44:17 Indomie/medical illustration and "Branti", "water-water Indomie" — rendered by sense, local terms kept as spoken.
+- 45:04 decision/position wording — sense probable, wording uncertain.
+- 47:19 "refuges of Glory" — rendered "effulgence of glory".
+- 52:23 "Hebos" — kept as heard, meaning uncertain.
+- 55:24–55:43 praying-in-the-spirit illustration — rendered by sense.
+- 58:35 "salon" — kept as heard, possibly "shalom".
+- 59:10–59:17 the word "but" passage — rendered by sense.
+- 01:02:14 "one Corinthian or two or 2 Chronicle chapter 11" — kept as spoken in the body; true narrative reference is 1 Chronicles 11:4-9.
+- 01:08:15–01:08:25 road/gatekeeper local terms — rendered by sense, terms unrecoverable.
+- 01:16:10–01:16:29 kidnapping account times (7:30, nine, eleven) — kept as heard.
+- 01:18:20 "blood of Linton" — rendered "blood of the lamb... on the lintel".
+- 01:20:34 "time in J" — rendered "at a time in Jos" (place uncertain).
+- 01:21:37–01:21:51 masquerade/idol illustration — heavily garbled, rendered by sense.
+- 01:30:48 Paul "fullness of the glory" — treated as Romans 15:29 repeat, flagged uncertain.
+- 01:34:19 "pruch" — rendered proseuche, Greek for prayer.
+- 01:42:05–01:42:56 village drama in Pidgin — rendered by sense, "wahala" kept.
+- 01:43:55–01:44:46 cult names "Black Axe, Buccaneers, Vikings", capons/grandmasters — rendered by sense; one [unclear] retained at the campus capon illustration.
+- 01:46:29 and 01:57:45 "Barracks Junction" — place name uncertain.
+- 01:47:05 "Apostle D" — name not expanded.
+- 01:47:44–01:50:10 Zoom/social-media and school-assignment illustration — Pidgin voice kept, anecdote rendered by sense.
+- 01:53:54–01:56:25 "Mama Akad", "Shanahan" hospital, girls' names and ages — as captioned, uncertain; "breech" for caption "Bridge".
+- 02:00:00 "coming from Inu" — rendered "Coming from Enugu" (place uncertain); junction name at 02:00:04 unintelligible and not invented.
+- 02:00:53–02:01:28 mechanic/vehicle and third-occasion details — rendered by sense without place names.
+- 02:01:53–02:02:48 rumour-of-death illustration and "disperse that realm" — rendered by sense, exact verb uncertain.

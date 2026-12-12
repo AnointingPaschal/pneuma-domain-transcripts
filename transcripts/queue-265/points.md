@@ -1,0 +1,142 @@
+# Notable Points — Staying in Victory
+Speaker: Apostle Borngreat Clement · Uploaded 31 October 2024 · Preaching 34:04 – 02:42:16
+
+## Points
+- **Get the word tonight** — When you sing before the King you must work on yourself and ask God for the word, because there is a place of soaking and that is where growth is; desperation for the word, not religious attendance, opens the heart to the anointing.
+- **The gift of men** — The highest thing God can give a man is the gift of men (Ephesians 4:11); discern and connect with the content men carry and become it, rather than merely bearing a great man's name or denomination.
+- **Battles of sonship** — Familiarity is a battle of sonship: a voice accommodated in your familiarity zone cannot form light into marriage or breakthrough, so settle in the ground God positioned you in and acclimatise to that system.
+- **Guard your altar** — When God gives you virtue and a position in the house — choir, ushering, protocol — that position is where your miracle is, and the enemy will first shift you from it; guard your altar and your prayer consistency.
+- **Fight the good fight of faith** — The fight of faith is fought in the private closet to keep what joins you to God constant; the devil attacks consistency, not prayer itself, and blame-shifting ends the fight.
+- **Expectation in meetings** — Come to meetings with expectation and hunger, not fear: the church in Acts 12 prayed for Peter without expectation and called Rhoda mad, yet unity activated angels and mercy released him.
+- **Strike the shepherd** — Social-media attacks on shepherds are aimed at the sheep's faith, to weaken belief in men of God until another faith replaces it, as happened to the Ephesian church; the critic spirit must be subdued in the flesh.
+- **Staying in victory and the forty days** — He announced his topic, staying in victory, with encouragement for the forty days starting tomorrow: like Joseph, use prayer to download wisdom and solutions for the coming year, and expect strange miracles.
+- **Obedience, not stubbornness** — Obediently following the vessel God sent honours God even without anointing or knowledge; distraction often presents itself as opportunity, so guard the heart for obedience.
+- **No longer estranged from God** — The first area of assured victory is that we are no longer estranged from God in sins and iniquities: the finished work, tetelestai, carries an economic benefit, a judgmental escape and a social benefit with no condemnation.
+- **No longer living in fear of God** — The second area is that we no longer live in fear of God uncertain of our relationship: the fear of God is holy reverence, and 1 Corinthians 1:9 says we were called into the fellowship of His Son to co-share His zoe life.
+- **Partakers, heirs, righteous, accepted** — In that fellowship we are partakers of the divine nature (2 Peter 1:4), heirs of God and joint heirs with Christ (Romans 8:17), the righteousness of God in Christ (2 Corinthians 5:21), and accepted in the Beloved (Ephesians 1:6); rejection is over.
+- **Perfect love casts out fear** — Perfect love casts out fear, and fear is torment; remaining fear around people is a deposit that can convert to rebellion, while growing love casts out fear of approach, as in his story of loving Daddy.
+- **Sonship is not gender specific** — The Bible says as many as received Him were given power to become sons of God, not daughters; sonship is an atmosphere of birthing, and women carry extra responsibility as the womb that incubates.
+- **Made nigh by the blood of Christ** — We were without Christ, aliens and far off, but now are made nigh by the blood of Christ — blood shed before the foundation of the world, for the Lamb was slain before the foundation; God is not mad at you, and your warfare is accomplished.
+- **Ye are gods** — Believers are associates of the God kind, children of the most high; death enters only where the will is surrendered through fear, so stay in life's perimeter by the software of faith.
+- **Called to koinonia, not denomination** — God called us to the fellowship, koinonia, of His Son, not to a denomination, for no general overseer died for you; returning to koinonia consciousness resolved even his blood-pressure story.
+- **Already healed** — By His stripes ye were healed: God is not healing anybody as a new work tonight, so update consciousness to the healing already available and let symptoms yield as that consciousness perfects the cells.
+- **Jeremiah's original version** — Before Jeremiah was formed in the womb God knew him, and that original version was not sick; fear entered through the womb after Adam's fall, and preaching activates the originality in the hearer.
+- **Mind renewal by light** — God drops things in thought, Satan fights at thought, and only the entrance of God's words giving light penetrates the soul's mind; mind renewal decides how much of the spirit passes through.
+- **Theology versus presence** — Knowing God is greater than gifting, and the leftover basket of the five thousand is for the remnant partakers; God does not call His people home in defeat.
+- **Saviours on mount Zion** — One Saviour mass-produces many saviours: saviours shall come up on mount Zion, for except a corn of wheat falls into the ground and dies it abides alone.
+- **Gentiles brought in** — Jesus was sent to the lost sheep of Israel and His own received Him not, so the wedding feast was opened to people from the streets; rejection is direction, and if any man be in Christ he is a new creature.
+- **Ordinary men recruited** — Jesus abandoned the temple and recruited ordinary men by the waterside to be with Him before sending them, so no one should believe the devil's lie that he cannot be used; circumcision counts for nothing, Christ in you is all.
+- **He is our peace** — Ephesians 2:14-16: Christ is our peace, has broken down the middle wall of partition, abolished the law of commandments contained in ordinances, and reconciled both unto God in one body by the cross.
+- **What the law could not do** — Romans 8:3: what the law could not do, weak through the flesh, God did by sending His Son and condemning sin in the flesh; demons' tenure has expired, so do not pray as if the devil were undefeated.
+- **Ordinances blotted out** — Colossians 2:14-15: the handwriting of ordinances against us was blotted out and nailed to the cross; keep all the law and break one point and you are guilty of all (James 2:10), and Christ is the end of the law for righteousness.
+- **While we were yet sinners** — Christ died for us while we were yet sinners, so no self-righteous judging; Abraham walked with God by grace, man demanded the law at Sinai, and the law was given to show man he cannot meet his own promises.
+- **The gospel is power** — Romans 1:16: the gospel is the power of God unto salvation, needing no separate asking for power; believe God's word over the enemy's, for there is no enchantment against Jacob and you shall live and not die.
+- **The chain broken** — Flesh charges law, law charges sin and sin charges death, for the sting of death is sin and the strength of sin is the law (1 Corinthians 15:56); Jesus nailed the law, so sin is disabled and death powerless.
+- **No condemnation, a new law** — Romans 8:1-2: there is now no condemnation to them in Christ Jesus, for the law of the Spirit of life has made us free from the law of sin and death; principles without Christ leave room, but the Christed man stands.
+- **Life more abundantly** — The thief steals, kills and destroys, but Christ came that we might have life more abundantly; the zoe life co-shared from 1 Corinthians 1:9 is superior to sickness and venom, as Paul shook the Malta snake into the fire.
+- **Blessed before the earth** — Genesis 1:26-28 and 2:7: man was created, blessed and given dominion in the spiritual realm before being formed from dust, and Ephesians 1:3 says we were blessed with all spiritual blessings in heavenly places in Christ.
+- **Whatsoever God doeth is for ever** — Ecclesiastes 3:14-15: what God does is forever, nothing can be added or taken away, and that which is to be has already been; enemies cannot reverse the blessing, and faith is the response of the human spirit to the Word.
+- **Created man and formed man** — The outward man perishes while the inward man is renewed daily (2 Corinthians 4:16); the created spiritual man and the formed physical man are two different things, so stock yourself with the Word for the valley.
+- **Reconciled and presented holy** — Colossians 1:20-23: peace was made through the blood of His cross, we who were enemies in our mind have been reconciled, and His death presents us holy and unblameable; continue grounded and settled in the faith.
+- **Preached to every creature** — The gospel was preached to every creature under heaven, so the fig tree heard Jesus, the sun and moon hear the believer, the storm obeys and the Red Sea parted; whereof I, Borngreat, am made a minister — I cannot preach another thing.
+
+## Scripture references
+- Psalm 29:3 — used in the teaching (see scriptures page for wording and explanation)
+- Ephesians 4:11 — used in the teaching (see scriptures page for wording and explanation)
+- 1 Corinthians 14:33 — used in the teaching (see scriptures page for wording and explanation)
+- 1 Timothy 6:12 — used in the teaching (see scriptures page for wording and explanation)
+- Acts 12:13-15 — used in the teaching (see scriptures page for wording and explanation)
+- Zechariah 13:7 — used in the teaching (see scriptures page for wording and explanation)
+- Genesis 41:48-49 — used in the teaching (see scriptures page for wording and explanation)
+- Matthew 14:19-20 — used in the teaching (see scriptures page for wording and explanation)
+- John 3:16 — used in the teaching (see scriptures page for wording and explanation)
+- John 19:30 — used in the teaching (see scriptures page for wording and explanation)
+- Romans 8:1-2 — used in the teaching (see scriptures page for wording and explanation)
+- 1 Corinthians 1:9 — used in the teaching (see scriptures page for wording and explanation)
+- Genesis 22:13 — used in the teaching (see scriptures page for wording and explanation)
+- Proverbs 9:10 — used in the teaching (see scriptures page for wording and explanation)
+- Hebrews 12:2 — used in the teaching (see scriptures page for wording and explanation)
+- 2 Peter 1:4 — used in the teaching (see scriptures page for wording and explanation)
+- Romans 8:17 — used in the teaching (see scriptures page for wording and explanation)
+- 2 Corinthians 5:21 — used in the teaching (see scriptures page for wording and explanation)
+- Ephesians 1:6 — used in the teaching (see scriptures page for wording and explanation)
+- Ephesians 2:14 — used in the teaching (see scriptures page for wording and explanation)
+- 2 Corinthians 2:14 — used in the teaching (see scriptures page for wording and explanation)
+- 1 John 4:18 — used in the teaching (see scriptures page for wording and explanation)
+- John 1:11-12 — used in the teaching (see scriptures page for wording and explanation)
+- Genesis 1:26-28 — used in the teaching (see scriptures page for wording and explanation)
+- Ephesians 2:12-13 — used in the teaching (see scriptures page for wording and explanation)
+- Isaiah 40:1-2 — used in the teaching (see scriptures page for wording and explanation)
+- Revelation 13:8 — used in the teaching (see scriptures page for wording and explanation)
+- Deuteronomy 34:5 — used in the teaching (see scriptures page for wording and explanation)
+- Psalm 82:6 — used in the teaching (see scriptures page for wording and explanation)
+- 1 Peter 2:24 — used in the teaching (see scriptures page for wording and explanation)
+- Jeremiah 1:5 — used in the teaching (see scriptures page for wording and explanation)
+- Jeremiah 1:8 — used in the teaching (see scriptures page for wording and explanation)
+- Jeremiah 1:10 — used in the teaching (see scriptures page for wording and explanation)
+- Jeremiah 29:11 — used in the teaching (see scriptures page for wording and explanation)
+- Psalm 119:130 — used in the teaching (see scriptures page for wording and explanation)
+- John 1:1 — used in the teaching (see scriptures page for wording and explanation)
+- Obadiah 1:21 — used in the teaching (see scriptures page for wording and explanation)
+- John 12:24 — used in the teaching (see scriptures page for wording and explanation)
+- Psalm 8:2 — used in the teaching (see scriptures page for wording and explanation)
+- Matthew 15:24 — used in the teaching (see scriptures page for wording and explanation)
+- Matthew 22:9-10 — used in the teaching (see scriptures page for wording and explanation)
+- 2 Corinthians 5:17 — used in the teaching (see scriptures page for wording and explanation)
+- Mark 3:14 — used in the teaching (see scriptures page for wording and explanation)
+- Galatians 6:15 — used in the teaching (see scriptures page for wording and explanation)
+- Ephesians 2:15 — used in the teaching (see scriptures page for wording and explanation)
+- Romans 8:3 — used in the teaching (see scriptures page for wording and explanation)
+- Mark 1:24 — used in the teaching (see scriptures page for wording and explanation)
+- Colossians 2:14-15 — used in the teaching (see scriptures page for wording and explanation)
+- James 2:10 — used in the teaching (see scriptures page for wording and explanation)
+- Romans 10:4 — used in the teaching (see scriptures page for wording and explanation)
+- Romans 5:8 — used in the teaching (see scriptures page for wording and explanation)
+- Exodus 19:8 — used in the teaching (see scriptures page for wording and explanation)
+- Romans 1:16 — used in the teaching (see scriptures page for wording and explanation)
+- Numbers 23:23 — used in the teaching (see scriptures page for wording and explanation)
+- Psalm 118:17 — used in the teaching (see scriptures page for wording and explanation)
+- Ephesians 2:16 — used in the teaching (see scriptures page for wording and explanation)
+- Colossians 1:27 — used in the teaching (see scriptures page for wording and explanation)
+- 1 Corinthians 15:56 — used in the teaching (see scriptures page for wording and explanation)
+- Genesis 2:16-17 — used in the teaching (see scriptures page for wording and explanation)
+- Ezekiel 18:20 — used in the teaching (see scriptures page for wording and explanation)
+- Genesis 18:12-15 — used in the teaching (see scriptures page for wording and explanation)
+- Ephesians 4:20 — used in the teaching (see scriptures page for wording and explanation)
+- John 10:10 — used in the teaching (see scriptures page for wording and explanation)
+- Acts 28:3-5 — used in the teaching (see scriptures page for wording and explanation)
+- Ephesians 2:6 — used in the teaching (see scriptures page for wording and explanation)
+- Genesis 2:7 — used in the teaching (see scriptures page for wording and explanation)
+- Ephesians 1:3 — used in the teaching (see scriptures page for wording and explanation)
+- Ecclesiastes 3:14 — used in the teaching (see scriptures page for wording and explanation)
+- Ecclesiastes 1:2 — used in the teaching (see scriptures page for wording and explanation)
+- 2 Corinthians 4:16 — used in the teaching (see scriptures page for wording and explanation)
+- Ecclesiastes 3:15 — used in the teaching (see scriptures page for wording and explanation)
+- Psalm 23:4 — used in the teaching (see scriptures page for wording and explanation)
+- Colossians 1:20 — used in the teaching (see scriptures page for wording and explanation)
+- Colossians 1:21 — used in the teaching (see scriptures page for wording and explanation)
+- Colossians 1:22 — used in the teaching (see scriptures page for wording and explanation)
+- Colossians 1:23 — used in the teaching (see scriptures page for wording and explanation)
+- Mark 11:20-21 — used in the teaching (see scriptures page for wording and explanation)
+- Psalm 121:6 — used in the teaching (see scriptures page for wording and explanation)
+- Mark 4:39 — used in the teaching (see scriptures page for wording and explanation)
+- Exodus 14:21-22 — used in the teaching (see scriptures page for wording and explanation)
+
+## Key quotes
+- "The highest thing God can give to a man is the gift of men."
+- "There is a place of soaking, and that is where growth is."
+- "The devil attacks consistency, not prayer itself."
+- "Sonship is not gender specific."
+- "God is not mad at you; your warfare is accomplished."
+- "By His stripes ye were healed; God is not healing anybody as a new work tonight."
+- "The entrance of God's words gives light, and only that light penetrates the soul's mind."
+- "Rejection is direction."
+- "If any man be in Christ, he is a new creature, whether Jew or Gentile."
+- "Christ is our peace, who has broken down the middle wall of partition."
+- "The gospel is the power of God unto salvation; it needs no separate asking for power."
+- "The sting of death is sin, and the strength of sin is the law."
+- "There is therefore now no condemnation to them which are in Christ Jesus."
+- "You were blessed before you came to the earth."
+- "Whatsoever God doeth, it shall be for ever; nothing can be put to it, nor anything taken from it."
+- "His death presents you holy; you do not present yourself by good works."
+- "I am made a minister of the gospel; I cannot preach another thing."

@@ -1,0 +1,116 @@
+# Notable Points — Programming the Seed of God in Us
+Speaker: Apostle Borngreat Clement · Uploaded 27 October 2024 · Preaching 00:50:20 – 03:14:24
+
+## Points
+- **Worship defined** — Worship is not singing a programmed hymn book; from the Greek proskuneo and proseuche, prayer brings out what is already talking in you, so a man without words in him will only float and talk rubbish in the place of prayer.
+- **Purpose and criticism** — Do not criticise a man ahead of you in result until you have the capacity he has; a bishop taught him that law, and insulting a father or a man of capacity makes a life begin to go down.
+- **Custodianship** — He is a custodian of life and immortality, enviable prosperity, the eternal life of God and episkiazo, the overshadowing anointing that breaks every ground; his movement in a service is not dancing but setting angels in motion to change destinies, as in the Calabar angels story.
+- **Honour releases the oil** — The cement-shop woman and the lawyer who later became legal adviser show that honour, not closeness or noise, draws what a man carries; every man has his ground — Samuel had Ramah and Naioth, Elijah had Carmel — and honour anywhere releases the anointing.
+- **Dishonour kills** — A lady must not marry a man she cannot honour and submit to, however rich, because dishonour can kill a woman before her time; pretending submission is digging one's own grave.
+- **Dishonour, Satan's tool** — Prophet Mike, the Awka students who honoured him in a hotel, and his own children show honour as a system; the talent in many is not manifesting because of dishonour, and familiarity in the heart while close in body does not work.
+- **The seed texts** — Luke 8:1-11, Revelation 12:17, Genesis 1:11-12, Genesis 3:15 and Genesis 13:15-16 are read together because one word runs through them: seed — the remnant of her seed, the seed in itself, thy seed and her seed, and thy seed as the dust of the earth.
+- **Seed of honour** — Stopping for the auntie in Kogi who raised them illustrates that whatever honour activates, God cannot deny; show yourself as a seed of honour and things will start happening in your destiny.
+- **Lateness is dishonour** — Promptness learned at St Teresa's College, Nsukka, is honour as a lifestyle; coming late to church and to the things of God is a programming of dishonour, and the coming IGC must not be wasted by it.
+- **You are a seed** — Programming the seed of God in you begins here: you are a seed, and a seed is God's storage device, carrying a whole future in a small container, as the tiny mustard seed becomes a mighty tree.
+- **Plant before seed** — God created the plant before the seed, and the seed is in the fruit, so every seed has a source; to cure littering seed you cut the plant, not sweep the seed, and the seed produces after its source.
+- **Witchcraft begins in the flesh** — Witchcraft is not first a spiritual exercise; it is a work of the flesh (Galatians 5:19-20) beginning in bitterness, complaints, criticism and pride, hosted until a spirit enters and takes over what was hosted.
+- **Jurisdiction law** — No spirit enters without a hosted landing site; adultery, fornication, addiction and idolatry all begin as one act of the flesh, become habit and pattern, and then a spirit takes over so the person cannot stop.
+- **Morning and night** — Saul ate with Samuel and entered his morning, but disconnected from his source he ate the witch of Endor's fatted calf and entered his night; who you eat with and host determines morning or night, and destiny is lured gradually through friendships.
+- **Settled word, settled boundary** — God's word is for ever settled in heaven, and respecting its jurisdiction keeps a gifted, anointed man from error; do not bind what you have not studied.
+- **Ageless realm** — Psalm 90:1-2 and 2 Timothy 1:9 show believers were in Him before time; the fall brought us into the time zone where attacks are programmed by age, so log out of time into the timeless, eternal realm — generation comes from gene, God's DNA coded through the ages.
+- **New creature, soft life** — If any man be in Christ he is a new creature, yet people resist the simple gospel and prefer hard messages; poverty is an imposer of clothes, food and environment, and the believer is called into a soft life in the Spirit.
+- **Nothing in me** — The prince of this world cometh and hath nothing in Jesus; the devil needs a deposit of the works of the flesh — complaining, murmuring, unforgiveness — in a man before he can hold him.
+- **Seed of Abraham, incorruptible seed** — Every blessing pronounced on Abraham is inside the believer, and he is born again not of corruptible seed but of incorruptible seed, sperma, by the word of God; a great future was coded in at birth, and the enemy fights that seed.
+- **Battle of seeds** — Genesis 3:15 prophesied the battle of seed; depression, inferiority and low self-esteem are a contrary seed deprogramming the original, so programme the mind daily with the word — prosperity paired with glory, greatness paired with humility, as DNA pairs.
+- **Seed is the middle** — The seed is not the beginning of life; it carries the information of the beginning and of the future and is on a journey, which is why the devil, who cannot reach the source, attacks the seed in the middle.
+- **Preserve the seed** — Farmers tie and smoke-dry their best corn and will not eat it in hunger, because that is next season's planting; preservation of the seed is superior to its viability, and God's word is the device that programmes and preserves it.
+- **Partakers, not circumstances** — As God's seed you are a partaker of the divine nature; check yourself as a seed to see your destination, look not at the things which are seen, and stop coding backwardness by rehearsing unemployment and hatred.
+- **Translated, not interpreted** — Believers are translated out of the kingdom of darkness into the kingdom of His Son; translation brings out word for word, interpretation brings the message out, and Stephen, full of the Holy Ghost, interpreted until the high priest asked, "Are these things so?"
+- **Sent word heals** — He sent His word and healed them; a genuine man of God with consecration does not need to visit every shop to pray, and like Joseph interpreting Pharaoh's dream, prayer must download solutions.
+- **Seventh man, rest** — Jesus moved from teaching to prophecy with the Samaritan woman: five husbands, the present man not her husband, and He as the seventh brought rest; she left her waterpot and became an evangelist without ordination, and the gospel is without condemnation.
+- **Attacked seed, safe source** — Isaac re-dug Abraham's wells that the Philistines seized; the devil attacks the seed, not the source, and now Christ the source is in us, so the seed of Abraham cannot fail.
+- **Word sustains and programmes** — He upholds all things by the word of His power; everything God created is sustained by the word, and the word is the programming language for the seed, the future and greatness.
+- **Speaking programmes** — Saying "head and not the tail" re-energises the seed of God in you, the more you say the more you see, God gives a mouth and wisdom adversaries cannot resist, and you decree a thing and it is established.
+- **No idle words** — Every idle word will be accounted for, so use real words — success, victorious, superior to sickness, failure and shame — and guard your heart diligently, filtering what you listen to so the content is not destroyed.
+- **Scent of water** — After bush burning, hidden tiny seeds survive the ashes and bud at the scent of water within days; pass through the waters first — the word and revelation — and then the fire cannot burn you.
+- **Affliction for the word's sake** — Teaching prosperity, healing or freedom from sin triggers contrary symptoms that week; do not speak the symptoms, but convert increased pain after prayer into thanksgiving, which is the highest point at which you can weaken the devil.
+- **Thanksgiving activates** — Thanking God for admission, internship and placement while nothing seems to be happening denies the enemy permanently and makes the seed of greatness resonate and vibrate in harmony with your future.
+- **Drawing grace** — Much people came to Jesus out of every city, and even John the Baptist calling them a generation of vipers could not stop them; something in the spirit draws people, and customers likewise come to a believer's business because Jesus lives in him.
+- **Stay and be rubbed off** — Come battered and listen nonstop for six months and there must be a rub-off; jumping from man to man prevents it, and honouring custodians and fathers — as in the Kaduna honour seed — opens a territory.
+- **Seed produces after its kind** — First thing to consider: every seed produces after its kind, so sow a seed of honour and receive honour; you cannot plant one seed and harvest orange.
+- **Environment of the seed** — Second: the environment of the seed matters and we play a role in nurturing it; wayside and stony ground waste the seed, so grow in a godly environment away from unbelievers and rebels who castigate.
+- **Consciousness activates dominion** — Third: walking in the consciousness of the seed of God activates dominion over sin, for whosoever is born of God doth not commit sin because His seed remaineth in him; programme the seed with that verse instead of head knowledge.
+- **Honour your sources** — The uncle who helped when UNN fees could not be afforded and the chemistry teacher honoured years later show that honouring those who fed your seed keeps the seed alive and fruitful.
+- **Giving out of poverty** — He gave himself out of poverty by giving and giving; confession of giving and greatness programmes the seed, while speaking emptiness and poverty gives Satan a landing site.
+- **Already redeemed** — Christ has already redeemed us from the curse of the law; God did not wait for complete change, tithing or sinlessness, eternal redemption is once and for all, there remaineth no more sacrifice, and observing lying vanities forsakes your own mercy.
+- **Atmosphere programmed with words** — Every seed's atmosphere can be programmed with words; Jesus' words are spirit and life, so present-tense confession of the word, not fleshly trying or repeated deliverance, stops fleshly sin, as with the drinking young man and Pastor Chris's malaria.
+- **Clouds full of rain** — If the clouds be full of rain they empty themselves upon the earth; keep confessing until the atmosphere is full and it manifests, for you use your mouth to password your next level of greatness.
+
+## Scripture references
+- 2 Timothy 1:10 — life and immortality brought to light (in substance).
+- Luke 1:35 — the Holy Ghost shall come upon thee, overshadow (in substance; episkiazo).
+- 1 Samuel 19:18 — Samuel at Ramah and Naioth (named places, in substance).
+- 1 Kings 18:20 — Elijah and Carmel (named place, in substance).
+- Ephesians 5:22-24 — wives submit to their husbands (in substance).
+- Luke 8:1-11 — the sower, the seed is the word of God (read aloud; verse 4 also expounded later).
+- Revelation 12:17 — war with the remnant of her seed (read aloud).
+- Genesis 1:11-12 — herb yielding seed, seed in itself (read aloud).
+- Genesis 3:15 — enmity between thy seed and her seed (read aloud).
+- Genesis 13:15-16 — land and seed as the dust of the earth (quoted).
+- Esther 6 — named only as the coming prayer point; not expounded in the teaching.
+- Matthew 13:31-32 — mustard seed becoming a tree (in substance).
+- Galatians 5:19-20 — works of the flesh, including witchcraft (named, quoted in part).
+- 1 Samuel 9:22-24 — Saul eating with Samuel (in substance; he cited chapter 10).
+- 1 Samuel 28:24-25 — the witch of Endor's fatted calf (in substance; verse 3 also alluded).
+- Psalm 119:89 — thy word is settled in heaven (in substance).
+- Psalm 90:1-2 — our dwelling place in all generations (quoted in part).
+- 2 Timothy 1:9 — purpose and grace given before the world began (quoted).
+- 2 Corinthians 5:17 — if any man be in Christ, a new creature (in substance).
+- John 14:30 — the prince of this world hath nothing in me (quoted).
+- Galatians 3:29 — Abraham's seed, heirs according to the promise (in substance).
+- 1 Peter 1:23 — born again of incorruptible seed (quoted).
+- 2 Peter 1:4 — partakers of the divine nature (in substance).
+- 2 Corinthians 4:18 — look not at the things which are seen (quoted in part).
+- Genesis 1:28 — be fruitful and multiply (quoted in part).
+- Colossians 1:13 — translated into the kingdom of His dear Son (in substance).
+- Acts 6:3 — men full of the Holy Ghost chosen (in substance).
+- Acts 7:1-2 — are these things so; men, brethren and fathers (in substance).
+- Psalm 107:20 — He sent His word and healed them (quoted).
+- Genesis 41:38-39 — Joseph, a man in whom the Spirit of God is (in substance).
+- John 4:18 — five husbands, the present man not thy husband (in substance; verse 28 alluded).
+- Genesis 26:18 — Isaac digging again Abraham's wells (in substance).
+- Hebrews 1:3 — upholding all things by the word of His power (quoted).
+- Deuteronomy 28:13 — the head and not the tail (quoted in part).
+- Mark 11:23 — say to this mountain (in substance).
+- Luke 21:15 — a mouth and wisdom adversaries cannot resist (in substance).
+- Job 22:28-29 — decree a thing, lifting up (quoted).
+- Matthew 12:36 — every idle word accounted for (in substance).
+- Proverbs 4:23 — keep thy heart with all diligence (in substance).
+- Job 14:9 — at the scent of water it will bud (in substance).
+- Isaiah 43:2 — through the waters and through the fire (in substance).
+- Mark 4:17 — affliction or persecution for the word's sake (in substance).
+- Matthew 3:7 — generation of vipers (in substance).
+- Matthew 14:19-21 — five loaves feeding about five thousand (in substance).
+- John 3:16 — God so loved the world (named as an example only).
+- Luke 8:11-15 — sower environments, good ground (in substance).
+- Romans 4:17 — calleth those things which be not as though they were (in substance).
+- 1 John 3:9 — His seed remaineth in him, he cannot sin (quoted).
+- Galatians 3:12-13 — Christ hath redeemed us from the curse of the law (read).
+- Hebrews 9:12 — eternal redemption obtained once for all (in substance).
+- Hebrews 10:26 — there remaineth no more sacrifice for sins (in substance).
+- Jonah 2:8 — they that observe lying vanities forsake their own mercy (named, quoted).
+- John 6:63 — the words that I speak are spirit and life (in substance).
+- Ecclesiastes 11:3 — clouds full of rain empty themselves (quoted).
+
+## Key quotes
+- "worship is not singing a hymn book that is already programmed, as religions have taught us."
+- "Whatever honour activates, God cannot deny it, irrespective of anything."
+- "Leave this service and show yourself as a seed of honour; you will see things that will start happening in your destiny."
+- "Witchcraft is a work of the flesh."
+- "So the seed is not the beginning of life, but the seed carries the information of the beginning and the information of the future."
+- "The preservation of every seed is superior to the viability of the seed."
+- "And the law is that the more you say, the more you see."
+- "Every seed produces [after its] kind."
+- "The environment of the seed matters."
+- "I gave myself out of poverty."
+- "You use your mouth to password your next level of greatness."
