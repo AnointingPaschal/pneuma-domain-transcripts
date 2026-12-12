@@ -63,12 +63,9 @@ Speaker: Apostle Borngreat Clement · Uploaded 28 November 2020 · Preaching 03:
 ## Key quotes
 
 - "God does not control your atmosphere."
-- "the problem is not the Holy Ghost inside of a man; the problem is the outlet, the outflow."
+- "The problem is not the Holy Ghost inside of a man; the problem is the outlet, the outflow."
 - "Nothing is wrong with the broadcast of heaven; the problem is the receiving end."
-- "you can't control what you don't understand."
-- "Stop believing; believe!"
-- "It is the location of the window that makes it relevant."
-- "There is an underground help."
+- "You can't control what you don't understand."
 - "Little obedience is what God counts on, not the quantity you are bringing to a man, because He's not a man."
 - "So you have to use epignosis to counter diagnosis."
 - "How does principality reach you? They reach you through imagination."
