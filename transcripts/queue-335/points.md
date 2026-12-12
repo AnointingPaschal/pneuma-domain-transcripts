@@ -1,0 +1,110 @@
+# Notable Points — What to Avoid to Fulfill Your Prophecy for the Year
+Speaker: Apostle Borngreat Clement · Uploaded 5 January 2025 · Preaching 31:23 – 02:50:58
+
+## Points
+- **Learn to talk to God** — Stopping the worship, he taught that a generation goes to prayer houses and altars yet cannot talk to God; audible thanksgiving, the calves of our lips, is fellowship with Him, and believers must learn to talk to God and hear God back.
+- **The thief's threefold mandate** — John 10:10 shows Satan's ministry to steal destiny and time, kill vision and business, and destroy mission, because his nature is to see people cry rather than happy.
+- **Confession unto possession** — Faith is talking what you believe until you see it; let the weak say, "I am strong," and let the poor say, "I am rich," because what stays only in the heart and is not voiced cannot manifest.
+- **Keep learning** — He drank from faith preachers' wells and still drinks; the day a minister stops learning, his ministry dies, even if the manifestation takes thirty-something years to catch up.
+- **The sure word of prophecy** — There are prophecies everywhere for the year, but believers must hack into the original sure word of prophecy rather than chase predictions.
+- **Embrace and talk the prophecy daily** — A prophecy must be embraced, believed and spoken daily, not only heard; gifts can be diverted by Satan, so discernment and a prayer lifestyle are needed.
+- **Prayer as a lifestyle** — Men ought always to pray; prayer is a kingdom economy that generates discernment, and after prayer the believer must work, because faith without works is dead.
+- **Jesus is the Way** — Jesus is not a way maker; He is the Way, John the Baptist prepared the way, and as the Father sent Jesus, Jesus sends the believer, who becomes the way to others.
+- **Watch in all things** — From 2 Timothy 4:5: watch character, time, mind and attention, endure afflictions and hardship, do the work of an evangelist and fulfil your ministry, taking courses and staying busy rather than folding the hands.
+- **Avoid arrival mentality** — The first thing to avoid is early satisfaction: arrival mentality is caused by environment, comparison and other factors, and it makes a man settle at a level far below what God has for him.
+- **Mary Magdalene persisted** — Delivered of seven demons, Mary followed Jesus, sponsored His ministry with the other women, and at the tomb ignored even angels rather than settling for an encounter; she persisted until she found her Master.
+- **Christ in you makes you holy** — God refused distant heavens and came to live in the believer, whose body is now the temple of the Holy Spirit; holiness is automatic by His indwelling, not earned by holy acts, and Hebrews 2:10 shows many sons brought to glory.
+- **One sacrifice perfects for ever** — Jesus offered one sacrifice for sins for ever and sat down; by one offering He has perfected for ever them that are sanctified, so no sacrifice buried at a junction can succeed against a believer.
+- **No family-pattern deliverance for Jesus** — Rahab, Tamar, Ruth and Bathsheba stand in Jesus' genealogy; if He returned disguised, some pastors would give Him deliverance for family pattern, but God is not stopped by a family's past.
+- **Touch me not, then brethren** — Jesus told Mary not to touch Him as high priest going to the Holy of Holies, then called the disciples His brethren; servants became friends, and friends became brethren, so the new creation must drop servanthood mentality.
+- **Thoughts are strongholds** — As a man thinketh in his heart, so is he; strongholds are thoughts, imaginations and high things, and poverty or suffering hosted in the mind must be pulled down.
+- **Mercy, goodness and love** — The throne of grace gives mercy as preservation, provision and direction; the goodness of God leads men to repentance, so evangelism shows love to people as they come rather than preaching wrath.
+- **Position versus condition** — Jesus is Alpha and Omega, first and last; the believer's position in Him, not his present condition, decides his standing, and pride and arrival mentality stop a man hearing God through his wife, daughter or others.
+- **A malleable heart** — David was a man after God's heart because he was quick to repent when Nathan confronted him; Moses interceded and God took back the wisdom He had deposited in him, so people you teach should be able to counsel you back.
+- **Much land remains** — Joshua listed thirty-one kings and God answered that there remained yet very much land to be possessed; counting achievements is arrival mentality, and more souls, cities, estates and territories remain.
+- **Never grow above prayer** — However big a man becomes, he must not grow above prayer, humility and learning; illustrations of younger ministers and of buying time in Calabar show holy anger, provocation and managing the glory God allotted.
+- **Complacency destroys** — Proverbs 1:32: the complacency of fools will destroy them; self-satisfied smugness stops the year's prophecy, so improve yourself, win more souls and give like never before.
+- **Submission and covering** — Covering is angelic authority and alignment, and the centurion shows you must be under authority to command authority; unsubmitted people wanting authority is why things do not happen.
+- **Excuses are already in the Bible** — Luke 14's land, oxen and marriage are every excuse for dodging responsibility and service, yet there is still room, and God will raise others who will serve and sponsor the kingdom.
+- **Avoid discouragement** — The second thing to avoid is discouragement: preaching to itching ears removes courage, so preach in season and out, endure affliction, improve yourself, and remember God speaks from your spiritual realm, as with Gideon.
+- **Moses discouraged** — In Numbers 11 the murmuring people made Moses ask God to kill him; leaders and breadwinners carrying others are targets for discouragement, which would have stopped the journey before Joshua was ready.
+- **Elijah discouraged** — In 1 Kings 19 Elijah also requested to die after Jezebel's threat, and God refused both men because He had put too much in them; suicidal thought is not God's will and there is hope.
+- **Jezebel and the seized voice** — Jezebel, Ethbaal's daughter, took over Ahab through the marital atmosphere; John came in Elijah's spirit and his head was demanded, the same voice-seizing pattern, so a programmed voice through a spouse must be watched.
+- **Why Elijah locked heaven** — Israel credited Baal with fertility and rain, so Elijah shut heaven for three and a half years; on Carmel Baal could not answer, God's fire licked up the stones, and the Baal prophets were slaughtered.
+- **Mercy swallows judgment** — In the old covenant judgment stood higher than mercy, but in the New Testament mercy triumphs over judgment.
+- **Restoration ministry** — Every genuine apostolic ministry is a restoration ministry, and restoration comes through servicing, sowing, loyalty and serving under it.
+- **Anointing upon versus within** — Elijah had the anointing upon but not within; the gift works independent of knowledge, for the gifts and calling of God are without repentance, so courage must come from the Spirit, the word and the anointing within, serviced by prayer and study.
+- **Water in the wilderness** — The wilderness turns to a fruitful field and Ishmael's finished bottle gave way to a well; where you are in business, money is coming out, so do not quit and do not be discouraged.
+- **Unfinished sermon** — He closed by packaging the remaining food for the next day, asking how a first-class prophet could run from a city because of a Jezebel, whose spirit showed up again in Herodias' daughter demanding a prophet's head.
+
+## Scripture references
+- Hosea 14:2 — the calves of our lips (quoted in substance)
+- John 10:10 — the thief cometh to steal, kill and destroy (named and quoted)
+- Romans 10:10 — confession is made unto possession (quoted in substance, wording adapted)
+- Joel 3:10 — let the weak say, I am strong (quoted)
+- Psalm 107:2 — let the poor say, I am rich (quoted in substance, adapted saying)
+- 2 Peter 1:19 — the sure word of prophecy (quoted in substance)
+- Luke 18:1 — men ought always to pray (quoted in substance)
+- James 2:26 — faith without works is dead (quoted in substance)
+- John 14:6 — Jesus is the Way (quoted in substance)
+- Isaiah 40:3 — John preparing the way (quoted in substance)
+- John 20:21 — as the Father sent Jesus, Jesus sends the believer (quoted in substance)
+- 2 Timothy 4:1-5 — watch in all things, endure afflictions, fulfil your ministry (named and read)
+- Luke 8:1-3 — Mary Magdalene and the women who sponsored Jesus (quoted in substance)
+- Luke 24:5-6 — why seek the living among the dead (quoted in substance)
+- Colossians 1:27 — Christ in you, the mystery hidden from ages (quoted in substance)
+- Hebrews 11:10 — Abraham looking for a city whose builder is God (quoted in substance)
+- Isaiah 66:1 — heaven is my throne, earth my footstool (quoted in substance)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Spirit (quoted in substance)
+- Hebrews 2:10 — bringing many sons unto glory (named and read)
+- Hebrews 10:12 — one sacrifice for sins for ever (named and read)
+- Hebrews 10:14 — by one offering perfected for ever (quoted)
+- Matthew 1:3-6 — Rahab, Tamar, Ruth and Bathsheba in the genealogy (quoted in substance)
+- John 20:17 — touch me not; go to my brethren (quoted in substance)
+- Daniel 3:18 — Shadrach, Meshach and Abednego would not bow (quoted in substance)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted in substance)
+- Proverbs 4:23 — out of the heart are the issues of life (quoted in substance)
+- 2 Corinthians 10:4-5 — pulling down strongholds and imaginations (quoted in substance)
+- John 15:15 — no longer servants but friends (quoted in substance)
+- Hebrews 4:16 — come boldly to the throne of grace (quoted in substance)
+- 2 Corinthians 4:18 — look not at the things which are seen (quoted in substance)
+- Romans 2:4 — the goodness of God leads to repentance (quoted in substance)
+- Revelation 22:13 — Alpha and Omega, first and last (quoted in substance)
+- Acts 13:22 — David, a man after God's heart (quoted in substance)
+- Luke 19:40 — the stones would cry out (quoted in substance)
+- Joshua 12:24 — all the kings thirty and one (quoted in substance)
+- Joshua 13:1 — there remaineth yet very much land to be possessed (named and read)
+- Proverbs 1:32 — the complacency of fools will destroy them (named and read)
+- 1 Corinthians 11:10 — covering and angelic authority (chapter named, quoted in substance)
+- Matthew 8:9 — the centurion, a man under authority (quoted in substance)
+- Luke 14:16-22 — the great supper and its excuses (named and read)
+- Judges 6:12 — Gideon, mighty man of valour (quoted in substance)
+- Numbers 11:11-15 — Moses cannot bear the people alone (named and read)
+- Joshua 1:9 — be strong and very courageous (quoted in substance)
+- 1 Kings 19:1-4 — Elijah discouraged and requesting to die (named and quoted)
+- 1 Kings 16:31 — Jezebel, daughter of Ethbaal (quoted in substance)
+- Matthew 11:14 — John in the spirit of Elijah (quoted in substance)
+- 1 Kings 17:1 — Elijah locks heaven (quoted in substance)
+- James 5:17 — Elijah prayed that it might not rain (quoted in substance)
+- 1 Kings 18:21 — if God be God, let Him be God (quoted in substance)
+- 1 Kings 18:38-40 — fire licked up the stones; Baal's prophets slaughtered (quoted in substance)
+- James 2:13 — mercy triumphs over judgment (quoted in substance)
+- Romans 11:29 — gifts and calling without repentance (quoted in substance)
+- Isaiah 32:15 — wilderness turned into a fruitful field (quoted in substance)
+- Genesis 21:19 — a well for Ishmael in the wilderness (quoted in substance)
+- Matthew 14:6-11 — Herodias' daughter demanded John's head (quoted in substance)
+
+## Key quotes
+- "I must teach you how to talk to God and hear God back."
+- "As long as it is in your heart and you have not voiced it, it cannot manifest."
+- "The day you stop learning as a minister, your ministry dies."
+- "I do not have a way maker; I have the Way inside me."
+- "We are too quick to give up — arrival mentality and early satisfaction."
+- "He has perfected you already, whether you can do holy things or not, by the blood of Jesus."
+- "The church today, they pray down the stronghold in ignorance."
+- "It is the goodness of God that brings men to salvation, not the preaching of the wrath of God."
+- "Your self-satisfied smugness is what is called complacency."
+- "You have to be under authority to command authority."
+- "Every excuse is there."
+- "Live a prayer life; study, because the gift is working independent of knowledge."
+- "If you say you are in the wilderness, it is enough; come out of the wilderness."

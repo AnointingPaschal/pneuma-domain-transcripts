@@ -1,0 +1,88 @@
+# Notable Points — The Dominion Mandate: Image, Body and Authority
+Speaker: Apostle Borngreat Clement · Uploaded 9 January 2025 · Preaching 24:17 – 02:10:26
+
+## Points
+- **Authority needs the dominion mandate** — Continuing from Luke 10, he teaches that the dominion mandate must be understood before the authority of a believer can be used well; believers should command situations directly, because the mountains were designed to hear us, instead of always calling on the Lord to handle what He gave them a mouth to address.
+- **Jesus lived by the sea** — From Matthew 3 and 4, Jesus was stationed around Galilee and dwelt in Capernaum by the sea coast, against modern fear-teaching about water bodies and marine demons; the altars by the water did not torment Him.
+- **Jesus had a house** — "The Son of man hath not where to lay his head" describes His itinerant evangelistic ministry, not homelessness; the four friends lowered the sick man through the roof of the house where He lived in Capernaum, so believers should desire and have where to settle.
+- **A new assignment brings opposition** — Leaving Nazareth for Capernaum, the new ministry brought storm and Satan's opposition; ministers must not judge others in their examination season, but survive tests by the word and the energy of the Spirit, with the mind as the ground of the dominion mandate.
+- **Divine positioning, not comfort** — Isaiah saw light shining in afflicted Zebulun and Naphtali because Jesus stayed there; assignment determines marriage, school and positioning, the will of God is not a comfort zone or a smooth road, and a daughter's shop was positioned where a member's destiny would be saved.
+- **Purpose even in death** — Samson, even in his death, fulfilled purpose and died with three thousand Philistines; this is what he calls the postgraduate will of God.
+- **Light has already sprung up** — Isaiah spoke in the future, but Matthew records it fulfilled in Jesus in the past tense; the believer is already the light of the world and has prevailed over circumstances before the trouble comes, like Paul giving thanks in the place of battle.
+- **Repent is metanoia** — Jesus preached Isaiah's and John the Baptist's message, "Repent: for the kingdom of heaven is at hand"; repentance is a change of mind, not merely stopping habits, and a changed mind disconnects a person from habits and sin. He is the kingdom, at hand means close, and the kingdom went into effectiveness at the resurrection.
+- **God is ageless** — The Ancient of Days is not old but ageless, in a dateless zone, operating in eternity and not human timing.
+- **See God as Father, King and Warrior** — Revelation of who God is limits or enlarges worship, prayer, giving, territory-taking and soul-winning; a ceremonial Jesus produces ceremonial Christianity, while a kingdom-minded Jesus produces kingdom advance.
+- **The secret place makes the warrior** — David's size of God, formed killing the lion and the bear as a shepherd in the wilderness, killed Goliath; war is learned in the secret place and practised on the warfront, and the Apostolic Inspirational Teacher calling flows from that place.
+- **Positioning finds helpers** — Jesus was already preaching before He walked by the Sea of Galilee and met the disciples; disciples did not start His ministry, and had He stayed in the wrong place He would have missed the ordained helpers, so purpose positioning and discerning the season in prayer matter, as in his own Nsukka assignment.
+- **Corporate prayer and the body of Christ** — Men ought always to pray, and bitterness isolates; it is the body of Christ fused to the head, not merely the body of Jesus, the head cannot do without the body and the body cannot do without the head, and the enemy scatters the church because unity of the faith is dangerous to him.
+- **Authority is the syringe, dominion the substance** — Authority is like the syringe and needle, dominion the substance drawn and pushed through it; until a believer knows the dominion mandate, he is only commanding authority in vain.
+- **First reason for dominion: the image of God** — Man is created in the image and likeness of God, in the God kind, not the animal or angelic kind, an associate of God's realm whose spirit is in God's realm though trapped in a body; that is why nature must obey when he speaks, as with Jesus and the fig tree, and why dominion belongs to man as the container of male and female, not to males only.
+- **Speak to things** — Every creature has a corresponding opening for hearing; Jesus spoke to the fig tree, and the believer should speak to his body and refuse sickness before malaria comes, setting a boundary in the spirit realm.
+- **Second reason for dominion: the human body** — Demons are disembodied spirits who need a body and a faculty to find expression; the earth is not theirs, their operations are illegal authority, and the believer with a human body should speak — "if ye shall say" — rather than calling God to deal with them.
+- **Demons hotspot with human souls** — As a phone without data tethers by hotspot to another phone of any brand, demons hotspot with human souls and use the person's language faculty, so a demon speaking English or French is using the understanding the person already had.
+- **Knowledge must back anointing** — The seven sons of Sceva had anointing without knowledge and revelation; the demon knew Jesus and Paul but assessed their empty minds, while demons sensed Jesus' presence and light before He spoke and asked if He had come to destroy them before their time.
+- **Hosts and faculties** — The serpent was the first host used to talk to Eve, Balaam's donkey spoke when God used its faculty, and plants and animals have frequencies; God and angelic beings can use a faculty, and so can demons.
+- **Of God before sent from God** — The believer's kingdom is not of this world; he is in the world but not of the world, cut off from village covenants, and "ye are of God" is superior to merely being sent from God, as John was a man sent from God.
+- **The body is Christ's temple** — The born-again body belongs to Christ and He lives in it, with the faculty of the supernatural deposited in it, so the body must not be joked with; God programmed dominion into the first Adam's body and even the last Adam, Jesus, needed a body.
+- **Renewing of the mind** — God's programming in the soul is maintained by daily meditation on Scripture, cleansing by the water of the word, and taking heed according to the word; without it there is vacancy and relapse, and the answer after falling is to return to the basics of God's word.
+- **Demons do not die** — Angels that did not keep their estate have a reserved place; spirits do not die, manipulation seeks an innocent human host, and the believer must never be a victim of circumstances.
+- **A life-giver** — In his Sunday accident illustration he put life into a lady who had passed out, carried her to hospital and saw her restored; the anointing is for activity beyond church gathering, not for fun, and temptation to lust or steal must be refused.
+- **Rebellion is witchcraft** — Rebellion and disloyalty to authority, including a husband or any authority, operate in the outlaw atmosphere; rebellion is as the sin of witchcraft, and no one should take offence at being told so.
+- **Walk in love by the image** — Because people are created in the image and likeness of God, look for the glory of God and something beautiful in them rather than their faults; that is how to walk in love, with the Holy Ghost as peace Himself, greater than therapists and rehabilitation, if His therapy and process are allowed.
+- **Generate your own joy** — The Holy Ghost in the believer is a system to generate joy anywhere, even in a kitchen in a troubled home; His presence does not mean the absence of trouble, but in all these things the believer is more than a conqueror and the Holy Ghost takes over.
+- **Financial grace** — Knowing the prophet over you matters; he carries financial grace, a young man donated land to the church that morning, and every system God creates also has people God creates for it, whatever the value of the gift.
+
+## Scripture references
+- Luke 10 — authority of the believer, the continuing subject (chapter named only, no verse quoted)
+- Matthew 3:12-13 — the fan in His hand, and Jesus coming from Galilee to Jordan to be baptized of John (quoted)
+- Matthew 8:20 — "The Son of man hath not where to lay his head" (quoted in substance, no reference given)
+- Matthew 4:12-16 — departing into Galilee, leaving Nazareth, dwelling in Capernaum by the sea coast in the borders of Zabulon and Nephthalim, that Isaiah might be fulfilled (quoted)
+- Mark 2:1-5 — four friends lowering the sick man through the roof (narrated, no reference given)
+- Isaiah 9:1-5 — dimness and vexation in Zebulun and Naphtali, great light in the land of the shadow of death, joy in harvest, the broken yoke, and battle garments rolled in blood (quoted)
+- Judges 16:30 — Samson dying with three thousand Philistines (in substance, no reference given)
+- Matthew 5:14 — "You are already the light of the world" (in substance)
+- Matthew 4:17 — "Repent: for the kingdom of heaven is at hand" (quoted)
+- Matthew 3:2 — John the Baptist's repentance message (in substance)
+- Daniel 7:9 — the Ancient of Days (title, in substance)
+- 1 Samuel 17:45 — David coming in the name of the LORD of hosts (in substance)
+- 1 Samuel 17:34-36 — David killing the lion and the bear (in substance)
+- Matthew 4:18 — Jesus walking by the sea of Galilee (quoted)
+- Psalm 80:1 — He who dwells between the cherubim (in substance, no reference given)
+- Luke 18:1 — men ought always to pray (in substance)
+- Colossians 1:18 — Christ the head and the body of Christ (in substance, no reference given)
+- Ephesians 4:13 — the unity of the faith (in substance)
+- Genesis 1:26-28 — created in the image and likeness of God, male and female, with dominion (quoted in substance, repeated)
+- Mark 11:14 — Jesus speaking to the fig tree (in substance)
+- Mark 11:20-23 — the withered fig tree and "if ye shall say" (in substance)
+- Genesis 2:7 — dominion programmed into the first Adam's body (in substance)
+- Acts 19:13-16 — the seven sons of Sceva, "Jesus we know, and Paul we know" (in substance)
+- Matthew 8:29 — "Have you come to destroy us before our time?" (in substance)
+- Genesis 3:1-5 — the serpent talking to Eve (narrated, no reference given)
+- Numbers 22:28-30 — Balaam's donkey speaking (in substance)
+- John 18:36 — "My kingdom is not of this world" (quoted)
+- John 17:14-16 — in the world but not of the world (in substance)
+- 1 John 4:4 — "Ye are of God" (quoted in part)
+- John 1:6 — a man sent from God, whose name was John (cited)
+- 1 Corinthians 6:19 — the body as Christ's temple (in substance, no reference given)
+- Romans 12:2 — transformed by the renewing of the mind (in substance)
+- Ephesians 5:26 — cleansing of the water by the word (in substance)
+- Psalm 119:9 — a young man cleansing his way by taking heed according to the word (in substance)
+- Jude 1:6 — angels that did not keep their estate (in substance, no reference given)
+- 1 Samuel 15:23 — rebellion is as the sin of witchcraft (in substance)
+- Romans 8:37 — in all these things more than a conqueror (in substance)
+- Song of Solomon 5:10 — the fairest, chiefest among ten thousand (hymn wording at the close)
+
+## Key quotes
+- "The dominion mandate needs to be understood before authority can be used well."
+- "Those mountains have been designed to hear us."
+- "Being in the will of God is not a comfort zone."
+- "You are not going to be the light; you are already the light of the world."
+- "Repentance is a change of mind, and a changed mind disconnects a person from habits and sin."
+- "God is ageless, not old."
+- "War is learned in the secret place and practised on the warfront."
+- "Until you know what the dominion mandate is, you are only commanding authority in vain."
+- "Demons hotspot with human souls."
+- "You must be of God before you are sent from God."
+- "Never be a victim of circumstances."
+- "Rebellion is as the sin of witchcraft."
+- "He does not bring the absence of trouble, but in all these things I am more than a conqueror."

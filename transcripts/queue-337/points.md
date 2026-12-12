@@ -1,0 +1,100 @@
+# Notable Points — Four Things to Avoid in Fulfilling Prophecies
+Speaker: Apostle Borngreat Clement · Uploaded 6 January 2025 · Preaching 10:01 – 02:17:20
+
+## Points
+- **A pastor trains you into maturity** — God gave pastors and teachers to equip the saints for the work of the ministry; pastors are not merely to pray for you, and one training is how to worship God, which is expressing yourself in His presence, not merely singing.
+- **Stir the energy within** — Every believer carries a power within that must be stirred before God's word, prophecy or healing can be received; people fail to receive because they never stir that engine, and sitting silent scoring the choir is religion, not worship.
+- **Change brings battle** — The earth is not a place of ease; change is resisted, Nigeria's systems fight discipline, and the church must wake up, because when the righteous rule the people rejoice.
+- **Principles of promotion and angels** — Promotion follows principles, batches of angels are released to those who contend, and a lifestyle of thanksgiving and heavenly consciousness keeps a believer rising while witches wish him down.
+- **Heavenly language** — Heaven speaks in the present tense: "I am what I am by the grace of God," and "let the weak say, I am strong"; learn to talk well, without "shall" and "will."
+- **Fulfilment of prophecy: receive, respond, act** — A prophetic word must be received, responded to in talk, and acted on in consciousness, or it will not come to pass; negative words are remembered for years while good encounters are forgotten in thirty minutes, so lay hold on good words deliberately.
+- **Lay hold on your prophecies** — The devil programmes people into disarray so good words are not laid hold of; Paul said to lay hold on eternal life, and the recorded 2025 word of riding the glory cloud must be played back, memorised and prayed, which is fighting the good fight of faith.
+- **God's word is final authority** — His 2016 ordination words were kept and replayed rather than treated as ceremony; God's word works, believers are protocol breakers in the enemy's camp, and God lives in men, so specific men carry your voice and your healing, as Peter carried the lame man's.
+- **Avoid arrival mentality** — Early satisfaction stops people moving forward, sponsored by ignorance, pride, environment and a poverty mindset; a man of vision does not settle, and vision is different from revelation and dream.
+- **Vision in every field** — Vision works in catering, in Pneuma Domain, in engineering and in land agency; the Roban owner stuck to his vision and could not be shut down, and prosperity is biblical, for it is the love of money, not money, that is the root of all evil, and money answereth all things.
+- **Discouragement is witchcraft** — The second thing to avoid is the spirit of discouragement, a spirit of witchcraft worked through the Jezebel system: Ahab told Jezebel all Elijah had done, Jezebel owned the Baal system, and manipulation turns hearts from God's record to a fake system, as a friend talks a woman out of the hairstyle everyone appreciated.
+- **Elijah was raised against Baal** — Israel credited Baal with fertility, harvest and children, so God raised Elijah to lock heaven three and a half years and expose Baal; a person who does not know why he was raised will have his purpose killed off.
+- **Comfort, not wrath** — Against billboard preaching that only cries "flee the wrath of God," Isaiah 40 says comfort ye my people, warfare accomplished and iniquity pardoned; God's agenda is life, not wrath.
+- **Genesis 2 exegesis** — The river out of Eden, assignment before the woman, alone not lonely because the Holy Ghost is the helper, Adam naming the creatures and calling the year, the rib and bone marrow and life in the blood, and the woman brought to the man are prophetic pictures for the new creation.
+- **The last Adam's side opened** — As the first Adam's side was opened to birth the woman, the second Adam's side was pierced and blood and water came out to birth the Church; Revelation's river and gold show the new-creation atmosphere, where a born-again person cannot live in lack.
+- **Eternal life now** — The tree of life was guarded until Jesus came to give life; believers know they have eternal life now, and laying hold on it, a believer cannot be sick or taken to a coven.
+- **Beware messengers and pictures** — Jezebel sent a messenger with a self-curse and a deadline; hearing produces pictures, Elijah saw what was said though Jezebel never met him, and the devil uses relatives and prayer-house people to pass fear because he is afraid of the believer who has scripture inside.
+- **Stand on your watch** — Habakkuk stood on his watch to see what God would say, and Abraham received as far as his eye could see; every man has his watch, a prayer altar from which withdrawals are made, and the angel of the commission backs the accumulation.
+- **Discouragement drives leaders to ask for death** — Elijah fled to Beersheba, left his servant in isolation, and under the juniper tree asked God to take his life, as Moses had in Numbers; suicidal thoughts and depression are a witchcraft sequence that must be stopped at the first phase.
+- **Answer word with word** — Goliath's threat paralysed Israel's soldiers with a picture, but David answered, "I come to you in the name of the LORD of hosts"; do not let the enemy's words give you an image to act on.
+- **Smite the shepherd, scatter the sheep** — Zechariah 13:7 shows the devil's strategy: strike the shepherd, manager, financier or capital with discouragement so the sheep, factory or shop scatter and close; propaganda pictures must be countered in prayer.
+- **God feeds the exhausted** — Emotional stress and burnout lead to discouragement, and God gave Elijah food that kept him forty days; one encounter from God brings tremendous results.
+- **God does not forget your labour** — Hebrews 6:10: give your company attention, register it as a separate entity with its own account, tithe for it and personally, and speak to it as a baby that must not die in your hand, for greater is He that is in you.
+- **Avoid distraction** — The third thing to avoid is distraction: the servant was busy here and there while the prisoner escaped, so do not let the phone and social media keep you busy while business, career, ministry, study and prayer sleep.
+- **Refuse foolish discussions** — The apostles would not leave the word to serve tables, and Titus warns against foolish discussions and quarrels; focus on your assignment, business, spouse and children instead of discussing people.
+- **Stay on the King's highway** — Numbers 20:17: go by the king's highway, turning neither right nor left, touching neither fields nor wells, focused on God until you pass through the season and break through; know what you want per day and which book has your attention.
+- **Avoid fear** — The fourth thing to avoid is fear: God has not given the spirit of fear, but of power, love and a sound mind that can learn, read once and act; do not bury what God has given you.
+- **Ride the glory cloud** — Early satisfaction, discouragement, distraction and fear avoided, believers are equipped to stand and succeed in the year of the glory cloud, prospering in business, life, academics, family and ministry.
+
+## Scripture references
+- Ephesians 4:11-12 — apostles, prophets, evangelists, pastors and teachers given to equip the saints (named as 4:1, content 11-12)
+- 1 Peter 1:14 — obedient children (in substance)
+- Ephesians 3:20 — the power that worketh in us (in substance)
+- 2 Peter 1:4 — partakers of the divine nature (in substance)
+- Proverbs 29:2 — when the righteous rule, the people rejoice (in substance)
+- 2 Timothy 4:7 — fought the good fight of faith (in substance)
+- Isaiah 54:17 — no weapon formed against my servant shall prosper (in substance)
+- 1 Corinthians 15:10 — "I am what I am by the grace of God" (quoted)
+- Joel 3:10 — let the weak say, I am strong (in substance)
+- Joshua 1:5 — no man shall stand against me in this land (in substance, spiritual father's prophecy)
+- 1 Timothy 6:12 — lay hold on eternal life; the good fight of faith (quoted)
+- Joshua 1:3 — wherever the sole of your feet steps (in substance, recounted ordination words)
+- Acts 3:6-8 — Peter and the lame man healed (in substance)
+- 1 Kings 19:1 — Ahab told Jezebel all Elijah had done (quoted repeatedly)
+- Numbers 11:14-15 — Moses asks God to take his life (in substance)
+- 1 Timothy 6:10 — the love of money is the root of all evil (quoted)
+- Ecclesiastes 10:19 — money answereth all things (quoted)
+- 1 Kings 17:1 — Elijah locks heaven (in substance)
+- 1 Kings 18:21 — if the LORD be God, follow Him (in substance)
+- Isaiah 40:1-2 — comfort ye my people; warfare accomplished (read)
+- Genesis 2:10-14 — river out of Eden parted into four heads (read in part)
+- Genesis 2:15 — put in the garden to dress and keep it (read)
+- Genesis 2:16 — of every tree freely eat (in substance)
+- Genesis 2:18 — not good that man should be alone (read)
+- Genesis 2:19-20 — Adam names the creatures; no help meet found (read)
+- Genesis 2:21 — deep sleep, rib taken (read)
+- Leviticus 17:11 — the life is in the blood (named, in substance)
+- Genesis 2:22 — rib made a woman and brought to the man (read)
+- Genesis 2:23 — bone of my bones, flesh of my flesh (read)
+- John 19:34 — blood and water from His pierced side (named and read)
+- Revelation 22:1 — river of water of life from the throne (in substance)
+- Revelation 21:21 — gold of the new Jerusalem (in substance)
+- Genesis 3:24 — cherubim guard the tree of life (in substance)
+- John 10:10 — I came to give life (quoted in part)
+- 1 John 5:13 — that ye may know ye have eternal life (in substance)
+- John 3:16 — whosoever believeth has everlasting life (in substance)
+- 1 Kings 19:2 — Jezebel's messenger, curse and deadline (read)
+- Genesis 18:10 — according to the time of life, Sarah shall have a son (in substance)
+- Habakkuk 2:1 — stand upon my watch to see what He will say (quoted)
+- Genesis 13:14-15 — as far as your eye can see (in substance)
+- 1 Kings 19:3 — Elijah arose and fled to Beersheba (read)
+- 1 Kings 19:4 — under the juniper tree, take away my life (read)
+- 1 Samuel 17:44-45 — Goliath's threat and David's reply (in substance)
+- Zechariah 13:7 — smite the shepherd, sheep scattered (named and read)
+- 1 Kings 19:8 — one meal kept Elijah forty days (in substance, verses 5-8)
+- Hebrews 6:10 — God is not unrighteous to forget your labour (named and read)
+- 1 Corinthians 6:13 — food for the belly (in substance)
+- 1 John 4:4 — greater is He that is in you (in substance)
+- 1 Kings 20:39-40 — busy here and there, the prisoner escaped (named and read)
+- Acts 6:2-3 — not leave the word to serve tables (named and read)
+- Titus 3:9 — avoid foolish discussions (read from NLT; named 9-11)
+- Numbers 20:17 — go by the king's highway (named and read)
+- 2 Timothy 1:7 — not fear, but power, love and a sound mind (named 6-7, verse 7 quoted)
+
+## Key quotes
+- "The purpose of God giving you a pastor is to train you."
+- "Worship is not song, as you think; worship is your ability to express yourself in His presence."
+- "It is the programming of the devil to keep people in disarray, so that good words which have an effect on our future are not laid hold of by us."
+- "Many people fall victim to not moving forward because of arrival mentality."
+- "The spirit of discouragement is a spirit of witchcraft."
+- "Elijah knew why he was raised."
+- "What you call the year is what will function in your life."
+- "He has been in the business of bringing."
+- "May the words of your enemy not give you a picture or image to act on."
+- "We will stay on the King's road and never leave it until we have passed through your territory."
+- "In fulfilling prophecies, four things to avoid: early satisfaction, the spirit of discouragement, distraction, and fear."

@@ -1,0 +1,34 @@
+# Corrections / uncertain decodes — Queue 335
+Caption quality: poor in singing, worship and ministration; fair in the teaching, with Nigerian English and Pidgin frequently misheard and names/places often garbled. Unintelligible sentences were omitted rather than guessed, so no [unclear] markers remain in the published text. Significant decodes below are rendered by sense and flagged, never silently guessed.
+
+- 31:28–31:37 — His teaching being misread as the pastor complaining, and "the apostolic in me": decoded by sense; exact wording uncertain.
+- 32:11–32:16 — "Nobody taught you how to quarrel with your neighbour" decoded from garbled captions; the silent-thanksgiving rebuke rendered by sense.
+- 33:25 — "onia" decoded as koinonia (fellowship) from context.
+- 35:08–35:28 — Thanksgiving offerings ("bring yam") and the medical-licence line are uncertain; the unintelligible clause was omitted.
+- 38:39–38:42 — A named late prophet is unidentifiable in captions; the name was omitted.
+- 39:53–40:15 — The faith preacher he met on campus when born again ("CH SCS") is unintelligible; rendered generically as a personality of faith. Don Jones, Kenneth Copeland and Frederick K. C. Price are recognisable and kept.
+- 40:36–40:48 — Topic restated as how to fulfil the prophecy over your life for the year, continued from the first service.
+- 49:00–53:01 — Northern house features and the categories great prophets end up as are garbled; unintelligible clauses omitted.
+- 55:50 — Name of the teacher who said "you don't need God to succeed" is unclear and omitted.
+- 1:09:36–1:11:52 — Arrival-mentality place names (possibly Nsukka/Abuja), a fuel amount and a quoted phrase are uncertain; not asserted.
+- 1:13:24–1:17:44 — Places Mary followed Jesus, personal names besides Maka and Bong Clement, and the old-covenant mountain list are garbled; unintelligible names omitted.
+- 1:18:58–1:19:57 — A third Hebrews reference is garbled; he settles on Hebrews 10:12, which is what is kept.
+- 1:20:20 — Fanta bottles at the junction kept as heard; 1:21:53 "one litre of blood" inferred.
+- 1:26:01–1:28:06 — Akara, the Gombe/charcoal calculation, aboki sellers and Nsukka are inferred or partly omitted; figures not asserted.
+- 1:31:49–1:36:27 — Clothing words, "Odogwu Boutique" and village-people phrases are inferred from context.
+- 1:38:08–1:40:24 — Council-of-elders passage partly unclear; "counsel" inferred; the instrument God used to talk to a generation is unintelligible and omitted rather than guessed as a Balaam reference.
+- 1:44:15–1:49:02 — A bishop's name, part of the 2 Timothy 4:5 quotation, the Nigeria tribulation sentence and oil phrases are uncertain; unintelligible clauses omitted.
+- 1:50:41–1:54:20 — The "Chris Christian" illustration: name, hometown and local government are unclear and not published as fact; Kano, Surulere and Lekki inferred; Rev. Victor Mark kept, a second imparting name omitted.
+- 1:55:03–1:59:35 — Wife comparison, customs-paper and Mercedes phrases, chanting passage and the 5 a.m. "man of God" phrase are partly unclear; rendered by sense or omitted.
+- 2:01:37 — "Give me the pulpit to preach" decoded by sense. 2:02:48 Pastor Denis spelling uncertain.
+- 2:03:25 — "Bimbo" decoded for the popular woman minister who died in an aircraft; surname not spoken and not added.
+- 2:08:12–2:09:00 — NNPC staff and oil magnate decoded by sense.
+- 2:17:30 — Jos and Apostle Danjuma both partly unclear, flagged here.
+- 2:18:44–2:19:33 — Corper in the north, St. Teresa and okpa decoded by sense.
+- 2:24:48 — Roban Stores decoded from "robans" in context.
+- 2:26:06 — He first says "number 14" then corrects to Numbers 11; Numbers 11 kept. 2:27:04 Acts 6 identified from the widows/food content.
+- 2:32:34–2:32:51 — Ethbaal decoded per 1 Kings 16:31; a deity name is unintelligible and rendered generically.
+- 2:34:46–2:35:49 — "Custodians of a realm in a city" and "custodian of Nsukka prosperity" are probable but not certain.
+- 2:36:52 — "The anger was still hanging" decoded by sense. He says about four hundred Baal prophets; kept as spoken.
+- 2:45:14–2:49:51 — "Not slogans", the servicing/sowing passage, assurance from the anointing within and Ishmael's bottle of water decoded by sense.
+- 2:50:44–2:50:58 — "Herodias' daughter danced" decoded from garbled captions; closing line kept as the end of the recording.

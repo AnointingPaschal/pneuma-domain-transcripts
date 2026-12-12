@@ -1,0 +1,108 @@
+# Notable Points — Functioning in the Believer's Authority
+Speaker: Apostle Borngreat Clement · Uploaded 2 January 2025 · Preaching 00:01:19 – 02:01:34
+
+## Points
+- **Prayer for the church and the end-time calendar** — Some atrocities across the nations were, by heaven's calendar, meant for after the church has left the earth; somebody wants to skip his timetable, and the church must deal with him at that level rather than glory in eschatology teaching that produces fear and no usefulness on earth.
+- **Soul-winning is the burden** — He needs the word that energises a man to go to hard places; youths returning to idolatry and masquerades show why the gospel must be preached with power.
+- **The gospel of wisdom** — There is a gospel of wisdom, the enforcement of God's ordinances, which the church lacks; saved people folding their hands waiting for the rapture end up poor and oppressed.
+- **Ephesians 1:17** — The spirit of wisdom and revelation: the Greek "and" means "which is," so wisdom is not separate from revelation; the wisdom of God is the revelation of the knowledge of Christ, and gathering who Jesus is, what He did and what believers are mandated to do gives the totality of God's wisdom expressed through the believer.
+- **Ephesians 1:18** — The eyes of the understanding are already enlightened at the new birth; believers have two pairs of eyes, while the unborn-again have only biological sight, and quickened eyes expose a man to the hope of his calling and the riches of the glory of God's inheritance in the saints.
+- **Commend before you correct** — Paul commended the church's strength before correcting in love, unlike condemnatory pastoring that drives people away; HIRAN is a glory cloud where people are stirred, not condemned.
+- **Meditative prayer** — David's prayer in Psalm 23 declares already-done reality in the present tense instead of begging God; such thanksgiving declarations birth reality and atmosphere and keep the devil at a distance.
+- **All things are yours** — The believer is not waiting for the sweet by and by; wisdom is at work now, knowing what to say, whom to meet and where to go.
+- **Rapid progress** — Ezra 5:8 was the second prayer point for the year: rapid progress in spiritual growth and physical achievement, and prayer itself is first fellowship with the Father, beginning with worship rather than only presenting problems.
+- **Full of power** — Micah knew he was full of power by the Spirit of the Lord, though he was not born again; born-again believers indwelt by the Holy Ghost must not talk as if God did nothing, and power moves into action when it is voiced.
+- **Judgment is discernment** — Judgment in Micah 3:8 is being sound and differentiating right from wrong, as Solomon judged between the two women; it is not a year of knowing only, but of knowing and speaking.
+- **Functioning in the believer's authority** — The series anchor is Luke 10:19: God has already given power to the believer, and there is no negotiation about it.
+- **Jesus, the embodiment of God** — No man comes to the Father except through Jesus; to see Him is to see the Father, and believers now are the express image of Christ, His body on earth.
+- **Holiness is nature** — The angels cry "Holy, holy" uncoached, announcing God's nature; holiness is nature before conduct, and the saints are the set-apart ones carrying God's inheritance.
+- **Sinai versus indwelling** — At Sinai the people demanded to hear God and were satisfied with thunder and lightning, but in the new creation God lives inside the believer and speaks by the inner voice of the Holy Spirit.
+- **Christ in you, the hope of glory** — The mystery hidden from ages is now revealed; the God of Abraham is honoured as foundation, but now God lives inside the believer, and the mystery is Christ.
+- **Christ and the assignment name** — Jesus is the Saviour name for earth and redemption, while Christ is the eternal personality; salvation returns man into Christ and Christ enters man, a mutual soaking like the man in the tank and the tank in the man.
+- **Stir up the gift** — Laying on of hands transfers virtue; do not speak against the one who laid hands on you, or the deposit corrupts from within, and like Timothy stir the gift rather than seeking constant laying on of hands.
+- **Not the spirit of fear** — God has given the Spirit of power, of love and of a sound mind; fear is a spirit and is not from God, while the fear of God is holy reverence that acknowledges Him as source.
+- **The throne of grace** — Through Jesus' blood as High Priest the unapproachable throne became the throne of grace, and believers have come to Mount Zion, the heavenly Jerusalem and the assembly of the firstborn.
+- **Time and chance** — Ecclesiastes 9:11: being in the right place at the right time matters, and rejecting a prophet or a meeting can reject one's time and chance, so discernment is needed around the church.
+- **Love shed abroad** — Hope does not make ashamed, because the love of God is shed abroad in our hearts by the Holy Ghost, who is the custodian of love; stirring the gift stirs love, excellence and power so nothing settles at the bottom.
+- **Picture and consciousness** — What you picture and say determines what you see; the husbandman is first partaker of the fruits, so whoever cooks trouble by his words eats his own trouble, while the believer is meant to see the goodness of the Lord.
+- **A man can call another to ministry** — Moses the stammerer received Aaron as his prophet, and receiving from God then voicing it is functioning as a prophet; echoes follow voices, and commissioned men must be recognised.
+- **Murmuring is a symptom of growth** — The first murmuring in Acts arose over sharing food as numbers grew; position-conscious people murmur, and maturity means no longer criticising pastors like a child still in Pampers.
+- **Boldness against fear** — The righteous are bold as a lion; when fear shows up the devil has shown up, so speak and pray in tongues until boldness and love return.
+- **Dominion is your heritage** — Man was created in God's image and likeness for dominion, male and female versions carrying power dominion and managerial dominion; everything is wired into man as an authoritative atmosphere powered by dominion.
+- **The fall corrupted but did not remove dominion** — The first Adam fell and dominion was corrupted to a level, not removed permanently; man is powerful born again or not, and greater is He that is in the believer.
+- **Lordship transferred at confession** — A man is not born again by confessing sin but by confessing the lordship Jesus manifested over sin on the cross; confessing the Lord Jesus makes the believer a lord in a realm who can lord it over sickness, finances, principalities and circumstances.
+- **The great exchange** — He took our infirmities and our nature and gave us His divine nature; sin was exchanged for righteousness and poverty for riches, so the believer is righteous and rich by exchange, not by his own deeds.
+- **Confession as initiation** — Lordship is activated in confession at entry; cults copied confession as initiation, and renouncing by confession is also the way out of a cult.
+- **Jeremiah 20:11** — The Lord is in the believer as a mighty terrible one, more than He was with Jeremiah; persecutors stumble and do not prevail, and everlasting confusion is the lifestyle of the wicked.
+- **Made sin, made righteousness** — He who knew no sin, with no partaking or corruption in it, was made sin so that we might be made the righteousness of God; neither was by their own deeds, and righteousness is singular, not activities.
+- **Born of incorruptible seed** — The believer is born of the incorruptible seed of God, not of the corruption system, and is therefore superior to witches and the devil.
+- **Born King, not crowned King** — Jesus was born King of the Jews while others are born princes; the born King births other kings, and He has made us kings and priests in the Melchizedek system.
+- **Melchizedek and the Aaronic interruption** — The Melchizedek priesthood came before the Jewish nation; the Aaronic system was an interruption because of Moses' speech, and John baptising Jesus joined the Levitical priesthood to the kingly line from Judah, making Him kingly priest and High Priest.
+- **Sensitivity to seasons and mantles** — Ancient mantles are being arranged for the next generation; Elijah's mantle fell to the ground and was picked up in humility, impartation only activates, and the church needs discernment of a man's season like never before, lest it join the enemy to fight those it should stand for.
+
+## Scripture references
+- Ephesians 1:17-18 — spirit of wisdom and revelation; eyes enlightened; riches of glory of His inheritance in the saints (read/quoted)
+- Psalm 23:1-3 — the Lord is my shepherd; green pastures; He restoreth my soul (quoted)
+- 1 Corinthians 3:21-23 — all things are yours (quoted in substance, reference not named)
+- Ezra 5:8 — the work is carried on with diligence and making rapid progress (read, NIV named)
+- Luke 10:19 — behold, I give unto you power (quoted)
+- Micah 3:8 — full of power by the Spirit of the Lord, and of judgment and might (quoted)
+- 1 Kings 3:25-26 — Solomon calls for the child to be divided between the two women (alluded)
+- John 14:6 — no man cometh unto the Father but by me (quoted in substance)
+- John 14:8-9 — show us the Father; he that hath seen me hath seen the Father (quoted)
+- Hebrews 1:3 — the express image of His person (quoted in substance)
+- Revelation 4:8 — holy, holy, holy, Lord God Almighty (quoted in substance)
+- Exodus 19:16-20 — thunder, lightning and the thick cloud upon Mount Sinai (alluded)
+- Colossians 1:26-27 — the mystery revealed: Christ in you, the hope of glory (quoted)
+- John 1:1 — in the beginning was the Word (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted)
+- 1 Timothy 3:16 — the mystery of godliness: God was manifest in the flesh (quoted)
+- 2 Timothy 1:6 — stir up the gift of God by the putting on of my hands (quoted)
+- 2 Timothy 1:9 — who hath saved us and called us with an holy calling (quoted)
+- 2 Timothy 1:7 — not the spirit of fear, but of power, love and a sound mind (quoted)
+- Proverbs 9:10 — the fear of the Lord is the beginning of wisdom (quoted in substance)
+- Hebrews 4:16 — come boldly unto the throne of grace (quoted)
+- Hebrews 12:22-23 — Mount Zion, heavenly Jerusalem, assembly of the firstborn (quoted)
+- 1 John 4:18 — fear hath torment (quoted in substance)
+- Ecclesiastes 9:11 — time and chance happeneth to them all (quoted in substance)
+- Romans 5:5 — hope maketh not ashamed; love shed abroad by the Holy Ghost (quoted)
+- 2 Timothy 2:6 — the husbandman first partaker of the fruits (quoted)
+- Psalm 27:13 — to see the goodness of the Lord in the land of the living (quoted in substance)
+- Exodus 7:1 — I have made thee a god to Pharaoh; Aaron thy brother shall be thy prophet (quoted)
+- Acts 6:1 — murmuring over the daily ministration to widows (quoted in substance)
+- Psalm 23:4 — though I walk through the valley, I will fear no evil (paraphrased in illustration)
+- Proverbs 28:1 — the righteous are bold as a lion (quoted in substance)
+- Genesis 1:26-28 — made in our image; have dominion; subdue and replenish the earth (quoted)
+- 1 John 4:4 — greater is he that is in you (quoted)
+- Romans 10:9 — confess with thy mouth the Lord Jesus (quoted; he said "Romans 10:8")
+- Genesis 2:7 — the LORD God formed man of the dust of the ground (quoted)
+- John 1:29 — behold the Lamb of God, which taketh away the sin of the world (quoted)
+- Isaiah 53:4 — himself took our infirmities (quoted)
+- 2 Peter 1:4 — partakers of the divine nature (quoted in substance)
+- 2 Corinthians 5:21 — made sin for us, that we might be made the righteousness of God (quoted)
+- 2 Corinthians 8:9 — though He was rich, yet for your sakes He became poor (quoted in substance)
+- Jeremiah 20:11 — the Lord is with me as a mighty terrible one; persecutors shall stumble (read/quoted)
+- Philippians 2:10 — at the name of Jesus every knee should bow (quoted in substance)
+- 1 Peter 1:23 — born again of incorruptible seed (quoted in substance)
+- Matthew 2:2 — where is he that is born King of the Jews (quoted)
+- Revelation 1:6 — made us kings and priests unto God (quoted in substance)
+- Revelation 5:10 — made us kings and priests; we shall reign on the earth (quoted in substance)
+- Genesis 14:18-20 — Melchizedek king of Salem, priest of the most high God, blessed Abraham (alluded)
+- 2 Kings 2:13-14 — Elisha took up the mantle of Elijah that fell from him (alluded)
+
+## Key quotes
+- "The wisdom of God is the revelation of the knowledge of Christ."
+- "At the new birth, the inner eye is already quickened."
+- "Prayer is first fellowship with the Father, not only presenting problems."
+- "It is not a year of knowing only; it is a year of knowing and speaking."
+- "Judgment is discernment: being sound and differentiating right from wrong."
+- "Holiness is nature before it is conduct."
+- "Christ in you is the hope of glory."
+- "Do not speak against the one who laid hands on you, or the deposit corrupts from within."
+- "Fear is a spirit, and it is not from God."
+- "Murmuring is a symptom of growth."
+- "Dominion is your heritage; man was created in it, for it and with it."
+- "You were not born again by confessing sin; you were born again by confessing the lordship He manifested over sin on the cross."
+- "I am righteous, not because I do righteous things; it was an exchange."
+- "Jesus was born King, not crowned King, and the born King births other kings."
+- "That discernment, the church needs it like never before."

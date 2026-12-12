@@ -1,0 +1,69 @@
+# Corrections / uncertain decodes — Queue 336
+Caption quality: poor in singing, where long stretches are fragmentary words or music markers; fair in the teaching, with Nigerian English and Pidgin misheard throughout. Every kept sentence was decoded by sense; unintelligible fragments were omitted rather than guessed, and 5 [unclear] markers remain where a name or word could not be recovered. Significant decodes and uncertainties are flagged below and never silently guessed.
+
+- 18:53 "I need a new yourself" rendered "I need you to renew yourself" by sense.
+- 19:59 "at the downside of your life" rendered "Down the line of your life" by sense; uncertain.
+- 20:31–20:37 resisting an usher's "sit down here" is unintelligible; rendered by sense as "you resist it". Flagged.
+- 20:47 "take rap to just take an attentive move" rendered "take an attentive step"; uncertain.
+- 22:51 "you rob all the errors there" rendered "you repeat all the errors there"; uncertain.
+- 23:37 "year of riding the glory" kept as heard; could be "riding on the glory".
+- 24:44–24:50 family names unintelligible; rendered generically "one family or another". Flagged.
+- 24:59 "they are not buing" rendered "they are not barren" by sense.
+- 25:57 "that joyful actart on the street" rendered "that joyful attitude on the street"; uncertain.
+- 26:33 "once you are out of the day" rendered by sense "once you are going through something"; uncertain.
+- 28:47 teacher and peanut-salary illustration rendered by sense, including "once it is the twentieth, he will flog every child in the school".
+- 29:09 "you're going to war with these words" echoes 1 Timothy 1:18 but is unnamed and in his own wording; flagged as a possible allusion only, not listed as a scripture entry.
+- 30:06–30:10 "as an user / write people in glory" rendered "as an usher / usher people in glory" by sense.
+- 30:27 "doing real" rendered "doing riffs" (singing runs); uncertain. 31:32 "speak to sittings" rendered "speak to settings"; uncertain.
+- 32:28 "I see God to do many things" rendered "I seek God to do many things"; uncertain. 33:15 verb before "our body" rendered "charged"; uncertain.
+- 37:28–37:35 exact crossover time in audience answers omitted as audience response; not stated in the text.
+- 41:35 "right time to abortion your life" rendered "reorder your life"; uncertain. 41:58 "keep all hand on clock" rendered "keep all hands on deck".
+- 42:15 "buchina Faso" rendered Burkina Faso; 42:17 "land M" rendered "land mass".
+- 42:43 "the earth has been given to man" is a possible allusion to Psalm 115:16; uncertain, flagged and not listed as a scripture entry.
+- 43:51–44:14 University of Nigeria shuttle illustration rendered by sense; "10 change" rendered ten naira change.
+- 45:01 "smoking him" rendered "smoking hemp"; uncertain. 45:23 fragment dropped as unclear.
+- 46:37 "benefit of sometime" rendered "benefit of somebody"; uncertain.
+- 47:13 "obolo" rendered Obollo (place name, goat market); "aboki goat" kept as spoken.
+- 48:05 "make it a rem world to your life" rendered "made it a realm to your life"; uncertain.
+- 49:53–49:59 "determinant gure" rendered "determinant posture" and the phone sentence completed at the chunk join by sense.
+- 50:38 drunkard new-year custom rendered by sense: they do not insult anybody that day.
+- 51:24 "how God take away G from your neck" rendered "took away a growth from your neck" (possibly goitre).
+- 52:18 "God will now open this car and bring the miracle" kept close to captions; possibly "open the sky". Flagged.
+- 52:24 "archive of your spiritual accommod..." rendered "archive of your spiritual accumulation".
+- 53:45 a garbled comparison before the Santa illustration dropped; illustration rendered from 53:48 onward.
+- 54:21 bishop's name unintelligible, rendered "Bishop [unclear]"; Global Flame kept as heard.
+- 55:33 "if you on a ground if you can bet a ground" rendered "if you own a ground; if you can birth a ground".
+- 56:08 "their tit is in synagogue... commitment is in ofm" rendered tithe in Synagogue, commitment in OFM.
+- 57:33 "they go to our and discover where they buy clothes cheap" rendered "they go to Aba"; uncertain.
+- 58:51 unintelligible clause dropped; sentence rendered by sense without it.
+- 59:34 "I love the devil when you are distracting yourself" rendered "The devil loves it when you are distracting yourself".
+- 01:00:35 "you Sav my own and added jar for me" rendered "you served my own and added jara for me" (Pidgin jara, extra).
+- 01:01:13 "go back to your J in igc" rendered "go back to your jottings in IGC".
+- 01:01:48 "the word is not a respecter of man" possibly echoes Acts 10:34 with the subject changed; unnamed and uncertain, flagged and not listed as a scripture entry.
+- 01:03:36 couple and France dates rendered by sense, including "I typed for them, bonjour".
+- 01:03:56 footballer's name rendered "brother Modesta"; name uncertain.
+- 01:04:53 unintelligible phrase about the Possibility Ground dropped; sense kept.
+- 01:06:58 "they Se my yellow fever whatever" rendered "they seized my yellow fever card".
+- 01:07:40 place or denomination of Baba's pastor unclear; rendered "pastor of one of my friends".
+- 01:08:09 "why har will do well than you" rendered "why a herbalist will do well more than you"; 01:08:34 "farm of as wine" rendered "farm of a shrine".
+- 01:09:03 visa figures "about 97 people 90 people no Visa the first 90" kept as spoken, not reconciled.
+- 01:09:31 supervised-fasting wording rendered by sense; partly unintelligible.
+- 01:10:58 "Benway" rendered "Benue"; plausible, not certain. 01:11:19 "approaching 17" rendered "approaching seventy" by sense.
+- 01:12:17 "I give familiarity" rendered "I break familiarity" by sense; flagged.
+- 01:13:10 name before "followed for 32 years" unrecoverable; rendered by sense without inventing a name.
+- 01:19:25 "Pastor CH favor" rendered "Pastor [unclear] Favour"; name uncertain.
+- 01:20:41 seat complaint rendered by sense. 01:20:57 "akuro / auro" rendered "Akure"; plausible.
+- 01:21:15 subject of "she is back" uncertain; rendered by sense.
+- 01:22:20 place names rendered "Lagos / Nsukka / Owerri"; Lagos and Nsukka fairly confident, "Owerri" a guess. Flagged weak.
+- 01:25:54 "starve you of information" rendered by sense.
+- 01:27:46 "he kill go at 17" rendered "he killed Goliath at seventeen"; confident.
+- 01:29:20 shop illustration ends "waiting for [unclear]"; one word unrecoverable.
+- 01:32:36 "Numa domain" rendered "Pneuma Domain"; confident.
+- 01:34:23 "Abu" kept as spoken, likely a local term for a church programme item; not decoded further. Flagged.
+- 01:35:36 "four enemies in your chamber" kept as spoken, mocking a prophecy style.
+- 01:36:14 "those papers should be falling under anointing" rendered close to captions; likely "people falling under the anointing". Flagged.
+- 01:37:11 "your consecrations came me" rendered "Your consecrations [unclear] me"; verb unrecoverable.
+- 01:37:28 "haral / harist" rendered "herbalists" by sense; fairly confident.
+- 01:38:18 prophetic-action passage rendered with one [unclear] ("a wine [unclear]"); weak passage about waving hands and bringing village sand.
+- 01:39:27 recording cuts off mid-sentence after "You have not arrived"; the incomplete final sentence was omitted rather than completed by guess.
+- Scripture quotations completed to standard wording where identifiable; names, places and figures above remain as flagged.

@@ -1,0 +1,48 @@
+# Corrections / uncertain decodes — Queue 331
+Caption quality: poor in singing, testimonies and ministration, where long stretches are music or fragmentary words; fair in the teaching, with Nigerian English and Pidgin misheard throughout. Every kept sentence was decoded by sense; unintelligible fragments were omitted rather than guessed, so no [unclear] markers appear. Significant decodes and uncertainties are flagged below and never silently guessed.
+
+- 01:07 "I was in jge and Bishop table" rendered "I was in Johannesburg, and there was a Bishop there"; "jge/Jobs" at 02:39–02:43 consistently rendered Johannesburg. The Bishop's name is not recoverable and was omitted, not guessed.
+- 01:16 "he J stadium in South Africa" rendered "he filled a stadium in South Africa"; verb uncertain.
+- 01:37–01:42 table-pushing wording rendered by sense as the table hooking his seat.
+- 02:23–02:26 "check anointing everywhere you be" rendered "Check anointing everywhere you go"; the tail fragment was dropped as unintelligible.
+- 02:55 "the only son is living for us this week" rendered "leaving for us this week" by the America context at 03:17.
+- 03:04 "in between me and my tires" rendered "in between me and my wife".
+- 03:19–03:38 the Adam-and-Steve illustration is kept as spoken; its final clause was fragmentary and rendered "without being changed". Flagged.
+- 08:56–09:02 "humility is a key it will liap the door" rendered "Humility is a key; it will open the door for you. Pride will kill you this year."
+- 09:02–09:21 meeting, pictures and seed passage heavily garbled; rendered conservatively as going to a meeting with a seed for those ministering alongside. Weakest kept passage.
+- 10:06–10:11 "the more you testify the more God" was cut off by interruption; the fragment was omitted rather than completed.
+- 11:18–11:23 "cut you up today because Usha did not give you seat" rendered "cut you off today because an usher did not give you a seat"; a garbled tail clause was omitted.
+- 11:35 "the vision you been seeing is fault" rendered "is faulty".
+- 12:39–12:48 the object that would never respond is unintelligible; rendered as a plain warning not to waste money, and "e concern me?" kept as Pidgin as spoken.
+- 28:28 the electronics seller's place name is unrecoverable and was omitted; 28:54 "ocean of world" rendered "ocean of wealth".
+- 29:08–29:14 the tithe critic's name (captions suggest a public figure) was not certain enough to name and was rendered generically.
+- 29:20 "if God say tight is not too late I will keep titing" rendered "if God says tithe is not too late, I will keep tithing"; sense uncertain.
+- 29:40 "apost that was saying something" rendered "An apostle was saying something"; the apostle is unnamed.
+- 30:41–30:52 account "six zeros" kept as spoken; no seed amount was invented.
+- 31:19, 45:25, 52:12 third-person references to "Apostle" and a morning segment kept as spoken; see notes.md on speaker evidence.
+- 31:40 "under auction" rendered "under the unction"; 32:19 "fou 35,000" rendered fowl at thirty-five thousand.
+- 33:00–34:47 "trackers" wording attributed by the preacher to translations he asked the media team to check; kept as his explanation, not asserted as a translation quotation.
+- 35:51–36:18 Arena Hotel, forest and signboard remarks fragmentary; retained only in general sense.
+- 40:53–41:25 "smth… Allan" rendered Smith and Allen; the white-suit preacher's name is unrecoverable and was omitted.
+- 41:39 "stay in your B" rendered "stay in your lane".
+- 43:33–43:55 election and faculty details partly garbled; names omitted, doctor and professor sense retained.
+- 46:12 "we have many men in this city" identified as Acts 18:10 quoted in substance; reference not named by the preacher.
+- 47:37–47:56 "sidles/salon" rendered Cnidus and Salmone from Acts 27:7 geography.
+- 48:41–49:04 car-to-a-pastor story pronouns and timing unclear; sense retained, flagged weak.
+- 51:42 and 59:21 "Calo/candal" rendered scandalon, his message title on offence.
+- 52:28–52:49 Benue invitation place and reverend's name uncertain; rendered as a Benue invitation from a reverend, flagged.
+- 53:18–53:46 fasting rendered seven months from May, as repeatedly stated.
+- 54:53–55:06 football wording rendered Manchester United and Chelsea from Nigerian context; flagged.
+- 56:16–56:20 "big church around Jive Gat" rendered around Jabi; uncertain. 56:38 "loan from num domain to galatas" rendered on loan from Pneuma Domain, keeping his football joke.
+- 57:12 "vica the Baba" rendered "the vicar, the Baba".
+- 59:15 sickness list unintelligible; specifics omitted.
+- 1:03:50 event name at Global Flame uncertain and omitted; the offering illustration kept.
+- 1:07:03 his father's name and title unclear; rendered "following my father". 1:07:26–1:07:34 wife and children wording uncertain; rendered by sense.
+- 1:08:16 dates or years unintelligible and omitted.
+- 1:14:11 "going to J and coming" rendered going to Jos and coming back; place probable, not certain.
+- 1:17:08 example company name heard as "Gideon Electric Car"; spelling uncertain, kept as an example name.
+- 1:17:35 "assignment rment" rendered "assignment and commitment"; 1:19:27 poultry and corporate documents decoded from the egg-money context.
+- 1:19:44–1:19:55 named individual's signatory instruction omitted as personal direction; the corporate-account principle kept.
+- 1:20:14–1:20:22 personal and family name exposing the company to tracking attacks; wording approximate.
+- 1:21:06 "great things and days are here" kept as a spoken slogan; possibly a year-theme phrase, uncertain.
+- 1:21:53–1:22:00 thirty-nine wheelchairs and one hundred wheelchairs as heard; numbers flagged.

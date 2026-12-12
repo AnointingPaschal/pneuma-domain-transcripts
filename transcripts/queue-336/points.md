@@ -1,0 +1,87 @@
+# Notable Points — Fulfilling Your Prophetic Mandate for the New Year
+Speaker: Apostle Borngreat Clement · Uploaded 5 January 2025 · Preaching 18:53 – 01:39:27
+
+## Points
+- **Renew yourself and think ahead** — A steward thinks ahead and is calculative; the church system is where administration, discipline and routine are learned, bringing a life to regimented attention like a soldier's, and a man who gives instruction must also be under instruction.
+- **Entitlement mentality** — Walking in church expecting money from God, or expecting the church to build you a house, is witchcraft, an entitlement mentality that reduces God to materialism.
+- **Jesus' meat** — "My meat is to do the will of him that sent me, and to finish his work" (John 4:34); meat is not physical food but desire, purpose, motive and the reason he was on earth, and Jesus was conscious of a time frame for his assignment.
+- **Teaching stabilises** — Paying attention under a teaching ministry stabilises a believer in permanent victory; otherwise he jumps from place to place, starting life afresh and repeating all the errors there.
+- **Riding the glory is not a slogan** — The year's word, a year of riding the glory, has modalities; there are things you can do to key into that word and it will start working immediately, and if you do not care it will remain as it is.
+- **Sent for a reason** — "I must work the works of him that sent me" (John 9:4), work singular and works plural; you were not born merely because your parents needed babies, wanted to prove they were not barren, or needed someone to inherit land and property.
+- **Purpose removes transferred pain** — Grabbing the reason you are born makes God's blessing bubble in your heart; no man is the source of your problem, so do not transfer what you are passing through to innocent people.
+- **The Samaritan woman and appetite** — Jesus rejected the food the disciples brought because the joy of the Spirit from that encounter occupied his physical appetite; unactivated divine purpose leaves the soul and body craving.
+- **War with the words** — Words have gone ahead of you and you go to war with them; in Gym-Tonguing every prophecy is prayed in line with the theme, the vision and the expectation for the year, and you cannot act opposite to what is declared and become fulfilled in your destiny.
+- **A word to one man, a nation benefits** — God shows His word unto Jacob and His statutes unto Israel (Psalm 147:19); Jacob is a personality and Israel a nation, so the vision given to Jacob was fulfilled in Israel, and the year's word voiced by him is for the congregation to grab all through the year.
+- **Why am I here?** — Go home and think before 9:00 p.m.: why am I born, why am I here? When purpose is known, that becomes the work, and from that purpose you create jobs; you are not here merely pursuing marriage or a job.
+- **Purpose charges the body** — He preached three segments at a conference, drove five hours to and fro, attended to family, studied in the night and still preached first and second service without breaking down, because purpose and focus charge the body; the same Holy Ghost lives in the hearer, whose focus is diverted to what is not his purpose.
+- **Focus and the barking dogs** — If you must fulfil destiny this year, do not look back to throw a stone at every dog that barks at you on the street; depression is a product of looking at yourself, and progress is a function of looking at God.
+- **Work while it is day** — The night that comes when no man can work is not absence of light but a season when desire remains and strength is gone; answering a ministry call at seventy or eighty, as Moses did at eighty, has a limit to how far strength can carry it.
+- **Twelve hours in the day** — God's calendar day is twelve hours of sunlight for full activity, not science's twenty-four; on the 31st night they entered 2025 in darkness and met light only in a portion of the day, so productive light sits between two darknesses.
+- **One day between two nights** — A baby is carried, then carries himself, then at eighty or ninety is carried again and led by hand; there is a time for what you have to do as worker, minister and professional, with no room for laziness.
+- **Eternal life, but not eternity on earth** — Ecclesiastes says He has set eternity in our heart, and Solomon saw ahead the generation carrying eternal life, but we do not have the whole of eternity on earth to do what God called us to do.
+- **Make use of the day** — Do not end up apportioning blame; Nigeria owes you nothing, the whole earth is your perspective, every nation needs help, and a mind not renewed or bombarded with the light of knowledge stays stagnant regardless of prophecy.
+- **Played with their morning** — Retired University of Nigeria staff driving shuttle in their sixties and seventies are in the evening of their destiny still hustling because they played with their morning; do not play with your morning, or in your evening you will still be struggling.
+- **Prayer watches are a privilege** — Those set into prayer watches were not being punished; nothing done in church is for somebody else's benefit, and a structure is being set where your own energy can deposit to take you where you are going.
+- **Personalise the prophecy** — Do not leave it as what Pneuma Domain declared; like a goat or fowl fed tied at home until it will not leave the compound, hijack the prophecy, keep it and make it yours until it becomes a realm to your life.
+- **Set it rolling in January** — There is a determinant posture you can take for the year, and the year will submit; it is not by lying over it, pressing your phone and talking.
+- **Something new, do something new** — You cannot carry the old approach, the way you reason and sleep and gossip, into the new year and expect it to give you what you are looking for; even drunkards in those days would not drink or insult anybody on the first day.
+- **Ordinances and principle** — God runs on principle; the January and June ordinances series teaches how God runs, and unbelievers succeed more than some who speak in tongues because everything is not about tongues.
+- **Live by faith, not miracle** — Salvation is the highest miracle; healings are the children's bread to lure you into the Kingdom, but in the Kingdom the mode of operation is faith, and with faith all things are possible.
+- **Prayer, then action** — After prayer they do not take action, expecting God to open the sky and bring the miracle; take steps by faith so the archive of your spiritual accumulation assists the business and differentiates it from unbelievers' businesses.
+- **Participate in the proceeding word** — Colossians 4:17 is the anchor: we are called to participate in every word that comes out of the altar, for there is a proceeding word in every ministry and a word for a season.
+- **The Holy Spirit left standing** — This is the dispensation of the Holy Spirit, who birthed, equips and supervises the church, but the church went for His product and left Him, like children packing Santa's gifts and leaving Santa standing.
+- **A moment's instruction is not a ministry** — A man told to buy scissors and cut a mad man's hair, who then started a scissors ministry, shows the problem of not carrying the Holy Ghost: that instruction may be for that moment.
+- **Ministry angels and divided commitment** — God assigns ministry angels and specific angels to a man; some are here while their tithe is in Synagogue, their commitment in OFM and their commitment to an idol in their village, and they stagnate every year.
+- **Take heed and fulfil it** — "Say to Archippus, take heed to the ministry which thou hast received in the Lord, that thou fulfil it"; prophecy does not fulfil itself, and that it is spoken over you does not mean it will work until you activate it.
+- **No secret but the calling** — Ministers asking for his secret are rebuked: do you not have your Bible, did God not call you, what are the terms of the calling and what did the Lord tell you?
+- **Discipline your talk and excuses** — Some talk too much; the devil loves it when you distract yourself and put excuses in your mouth, so walk away from excuse-givers and do not defend yourself in everything.
+- **Personalise the jottings** — Go back to your IGC jottings or the online videos, write out the glory teachings and utterances, print them and put your name on top: this is my word, no longer for Nigeria or for the church; the word works for the one who takes it personal and acts on it.
+- **Watch thou in all things** — Second Timothy 4:5 continues the charge: watch including the word spoken over your life, because prophecies are weapons, not a style every church does, and an environment where the prophetic has been released is not for a joke.
+- **Testimonies of the word at work** — A couple who received the word in March flew to France on the first of the new year, and a young footballer received millions within three hours of hands being laid on him outside church and reached his European club.
+- **Angelic confusion** — A heart not connected, gossiping and running to many prayer houses, leaves angels looking at one another for the one of priority; that is why miracles are delayed for people stagnant where others testify.
+- **God of all flesh** — A Lagos visa seeker was kept fourteen days by Baba in the Apostolic Church under supervised fasting and received what the qualified were refused; God cannot be customised as your favourite, and rain prayed for your vegetable farm blesses the whole city, including the farm of a shrine.
+- **Fasting deals with unbelief** — Fasting does not boost faith and does not increase God; it deals with unbelief, because you can have faith and unbelief at the same time.
+- **Break familiarity** — Every day say, "Lord, I break familiarity with the anointed"; people used to orthodox reverends transferred every two years rebel because they were never designed to have a pastor for ten years or sit under the rain of a spiritual accumulation.
+- **Changing fathers is a sickness** — After two years some are bored and tired, keeping a file of weaknesses to pull out; the more you stay under a certain man of God, the more they pile up and give you harvest.
+- **God is not man** — If you are tired of a man or a man offends you, that does not mean God is tired of him; God is always merciful, and it is God who lifts men and brings connection, so take your attention from men and put it on God.
+- **Endure afflictions** — Watch your prophecy, step and conversation, with no detail left, and endure afflictions rather than reacting to every barking dog or issue.
+- **Make full proof of thy ministry** — Ministry is service, not holding a microphone; make proof of your career and business, because a spell finds footing only on the nature inside you, and bad character and cheating customers, not village people, kill a business.
+- **Keep relationships** — He is still in touch with the first pastor who pastored him and with Pastor [unclear] Favour, who joined him and his wife and calls every New Year's Day; work on your relationship, because today's quarrel can block tomorrow's help, even a child's marriage.
+- **Suspicion is not discernment** — This generation of Christians has replaced discernment with suspicion; genuine discernment is in line with the will of God, and it would discern those who genuinely love you, not only those you hate.
+- **Urgency** — There must be a sense of urgency in career, business, study and ministry; it is the year that you watch all things.
+- **Avoid arrival mentality** — The first of four things to avoid this year is arrival mentality or early satisfaction; David, a man of war who killed Goliath at seventeen, was on his bed at the time when kings go to war and so saw Uriah's wife, resting where he should have been on duty.
+- **Discipline and time** — Put reading in a compulsory schedule, withdraw time backward, be time-conscious because time is money, and be in charge of your life, for the body is like a car tyre that follows where it is steered.
+- **Speaking in tongues** — Tongues is not a language to confuse the devil but a family thing; praying in the Holy Ghost arrays angels in your atmosphere, sets your day in order and makes you supernaturally intelligent, but the question is whether you relate with Him.
+- **Unique grace and light** — There is a prayer that brings the rain and a prophecy that brings the wind, and a unique grace given to individuals humbles us to connect to other graces; the focus should be light, not darkness, for light given makes darkness disappear.
+- **Prophecy-only ministry rebuked** — Telling people of four enemies in their chamber without equipping them creates a problem of BP and frowning faces, which cannot be the message of Jesus; no fake man of God can have time for the Word, though he has time for activities.
+
+## Scripture references
+- John 4:34 — "My meat is to do the will of him that sent me, and to finish his work" (named and quoted; the Samaritan woman at the well narrated in substance from John 4)
+- John 9:4 — "I must work the works of him that sent me, while it is day: the night cometh, when no man can work" (named and quoted)
+- Psalm 147:19 — He shows His word unto Jacob, His statutes and judgments unto Israel (quoted in substance, reference unnamed)
+- John 11:9 — "Are there not twelve hours in the day?" (quoted in substance, reference unnamed)
+- Ecclesiastes 3:11 — He has set eternity in our heart (book named, quoted in substance)
+- Matthew 15:26 — healings are the children's bread (quoted in substance, reference unnamed)
+- Mark 9:23 — with faith all things are possible unto you (quoted in substance, reference unnamed)
+- Colossians 4:17 — "Say to Archippus, take heed to the ministry which thou hast received in the Lord, that thou fulfil it" (named and quoted)
+- 2 Timothy 4:5 — "But watch thou in all things, endure afflictions, do the work of an evangelist, make full proof of thy ministry" (named and quoted in parts)
+- Jeremiah 32:27 — "He is the God of all flesh" (quoted in substance, reference unnamed)
+- Numbers 23:19 — "God is not man" (quoted in substance, reference unnamed)
+- 2 Samuel 11:1-2 — David on his bed at the time when kings go to war, and Uriah's wife (narrated in substance, reference unnamed)
+- Exodus 7:7 — Moses answering God at eighty (narrative allusion only, no verse quoted)
+- 1 Samuel 17 — David killed Goliath at seventeen (narrative allusion only, no verse quoted)
+
+## Key quotes
+- "A man that must give instruction will also be under instruction."
+- "When you pay attention and you are thoroughly taught, the teaching ministry stabilises you and keeps you in permanent victory."
+- "You cannot act opposite to what is declared and become fulfilled in your destiny."
+- "Depression is a product of looking at yourself, and progress is a function of looking at God."
+- "You have eternal life in you, but you do not have the whole of eternity to do what God called you to do."
+- "Do not play with your morning, because in your evening you will still be struggling."
+- "You want something new, do something new."
+- "Prophecy does not fulfil itself; you fulfil prophecy by receiving it and acting on it."
+- "That it is spoken over you does not mean it is going to work; you have to activate it."
+- "Fasting does not increase God; it deals with unbelief."
+- "If you are tired of a man, that does not mean God is tired of him."
+- "This generation of Christians has replaced discernment with suspicion."
+- "Arrival mentality: avoid it this year. You have not arrived."

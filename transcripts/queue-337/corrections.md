@@ -1,0 +1,47 @@
+# Corrections / uncertain decodes — Queue 337
+
+Caption quality: poor in worship and ministration, fair-to-poor in teaching; Nigerian English/Pidgin misheard throughout ("wish" for witch, "staring" for stirring, "Roth" for wrath, "reap" for rib, "habac" for Habakkuk). Decoded sentence by sentence by sense; scripture quotations completed to standard wording; [unclear] count 22. Significant decodes below; names and figures flagged were never silently guessed.
+
+- 10:09 he names "Ephesians 4:1" but the words quoted are Ephesians 4:11-12; the true reference is kept.
+- 10:57 "refuse to Peck" rendered "refuse to yield to it" by sense.
+- 15:42 water-tanker little-engine illustration fragmentary, interrupted by the sound rebuke; joined by sense.
+- 20:37 "EG nyac" read as NYSC; 21:05 "Bina F" as Burkina Faso, "ner" as Niger.
+- 22:01–22:19 garbled named-person anecdote ("chu/Charles") omitted except the discipline point.
+- 22:46 "not inuk land" read as Nsukka land; 23:01 UNN; 23:21 place/word [unclear] in the prince illustration.
+- 27:43 "natasi" rendered Nathaniel (Trump inauguration context); surname not in captions, not added. 28:00 rumour content [unclear]; 28:35 minister who "took over Abuja" name unrecoverable, [unclear].
+- 29:23 "Badges of angels" read as "batches of angels"; 31:30 phone item [unclear].
+- 32:02–32:33 thanksgiving branch places, yam seller and gift item unintelligible; four [unclear]s.
+- 33:00 "rap stud of today" kept as "rap study of today," uncertain; 33:37 "my Bible have lied to me" rendered "has told me" by sense. Millennium allusion there is unnamed and not listed as a scripture entry.
+- 34:28–36:03 "wish" read as witch throughout; witch-doctor/masquerade story decoded by sense.
+- 37:55 "fight and trans s with your prophecy" read as "fight and transact with your prophecy"; 38:32 "traveling to en" as Enugu.
+- 39:59–40:01 join: negative words remembered, good encounters forgotten "after thirty minutes," completed across the chunk boundary.
+- 48:18 ordaining apostle's name unintelligible; omitted, not guessed. 48:40–49:00 "advert/dimensions" phrases rendered by sense.
+- 50:13–50:24 protocol-breakers song wording uncertain; rendered by sense.
+- 51:03 parish-cap place and 51:19 ministry town unintelligible; omitted, sense kept.
+- 54:36 "pastors in usuka" read as Nsukka; 56:54–57:28 wig illustration partly garbled, sense kept.
+- 58:51 "bribe death" rendered "defy death"; verb uncertain. 59:35 revelation/inspiration rendered by sense.
+- 1:00:03 catering example names garbled; rendered generically, 4,000 guests kept as captioned.
+- 1:02:43–1:03:23 Roban owner, staunch Catholic, Shoprite competitor and Sunday-closing vow are decodes; owner's name not given and not supplied.
+- 1:04:45 policeman's place name unintelligible; omitted, Cross River kept. Figures kept as captioned.
+- 1:06:06 captioned "400 prophets of Baal" against 450 in 1 Kings 18:19; the body avoids the number. 1:06:16 "edbar" read as Ethbaal.
+- 1:10:03 "close to robans" rendered "close to Roban"; bishop's name unintelligible, rendered "a bishop's face."
+- 1:12:41 "Pastor Dave" dropped with verse-hunting; 1:14:52 "spato" read as spermatozoa; 1:15:49 Trump line rendered by sense.
+- 1:18:44–1:19:55 rib-count/skeleton claim kept as his assertion, not endorsed as fact.
+- 1:20:19 biology lecturer "Dr Kell" [unclear]; "CH Darwin" read as Charles Darwin, "8 days" as atheism.
+- 1:21:27 "them which receive" fragment, possibly John 1:12; rendered generically, not listed as a scripture entry.
+- 1:24:24 Revelation 21 and 22 named, not read; narrowed to Revelation 22:1 and 21:21 in scriptures, quoted in substance.
+- 1:28:49 "taken to K" read as "taken to a coven" by sense.
+- 1:31:35–1:32:16 "sanctum of belief" passage rendered by sense; one fragment dropped. 1:32:44 "oer BP" read as "ulcer, BP."
+- 1:35:17 "by this time tomorrow" saying attributed unclearly, possibly Elisha (2 Kings 7:1); [unclear] kept, not listed confidently.
+- 1:37:51 food-list items decoded by sense; exact items uncertain.
+- 1:40:44–1:41:08 6 a.m. watch "pile-up," UBA withdrawal and angel of the commission rendered by sense.
+- 1:43:15–1:44:04 name jokes partly garbled; rendered by sense. 1:44:28 "Jennifer means Lucifer" kept as spoken, not endorsed.
+- 1:44:42 son's former name unintelligible, [unclear]; new name Excellence clear. 1:45:51 Beersheba associations garbled, rendered cautiously.
+- 1:53:00 unintelligible phrase [unclear]. 1:54:16 company name rendered "Fourth Creation" as captioned; 1:56:13 second company name [unclear].
+- 1:55:10 figures 250,000 / 250 million kept as heard; 1:57:41 land figure rendered "170 million," uncertain.
+- 2:00:30 data/salary figures kept as heard. 2:02:20 pastor's initial uncertain; "JS" read as Jos.
+- 2:02:46–2:03:04 "Mama Margaret" names unintelligible, three [unclear]s, not guessed.
+- 2:03:27–2:04:24 flyer/visibility segment is the weakest stretch; bishop/archbishop names, places and "[unclear] oil" badly misheard.
+- 2:07:40 minister names rendered generically rather than guessed. 2:10:21 word before "a mind that can learn" [unclear].
+- 2:14:24 "Global Flame" and "Daddy" kept as heard, unverified. 2:15:02 maize/corn paraphrase rendered by sense.
+- Scripture quotations completed to standard wording where identifiable; Titus 3:9 and the Numbers 20:17 paraphrase keep the NLT-style wording he read.

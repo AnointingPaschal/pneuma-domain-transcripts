@@ -1,0 +1,52 @@
+# Corrections / uncertain decodes — Queue 340
+Caption quality: poor in singing, worship leading and fast Pidgin illustrations, where long stretches are fragmentary; fair in the main teaching, with Nigerian English and Pidgin misheard throughout, especially proper names, places and figures. Every kept sentence was decoded by sense; unrecoverable names, places and short phrases are marked [unclear] (48 in total) rather than guessed. Significant decodes and uncertainties are flagged below and never silently guessed.
+
+- 24:45 Luke 10 named only as the continuing authority subject; no verse quoted, so no verse is asserted.
+- 26:00 a false-start verse number before Matthew 3:12 omitted; 27:20 "Ireland/island" rendered "by the seaside" from the following words; 28:59 "your bios John" rendered "your boss John," confirmed at 31:09.
+- 29:10 daughter's name unclear; the greeting segment was skipped and the name not guessed.
+- 30:14 "make BRS them" rendered "breaks them" by sense — weak.
+- 33:40–33:47 "which F your husband" rendered "that witchcraft [unclear] in your husband will show up in your children" — "witchcraft" is a guess from the caption sounds. Weak spot.
+- 34:20–34:30 two phrases unrecoverable, marked [unclear].
+- 35:12 he says "verse four" for Matthew 4:14; the true reference is kept.
+- 36:25–36:30 "one Borngreat that will land in [unclear] city" — city name not guessed.
+- 37:37–38:29 shop, six/seven in the morning and "knocked down" kept as heard; a vehicle accident is implied, not stated.
+- 39:00 and 39:38 phrases unintelligible, marked [unclear] with the surrounding sense preserved.
+- 40:00 opening words garbled; Samson decoded from the three thousand Philistines context at 40:00–40:12. The sentence before 40:00 is incomplete in the captions and was omitted.
+- 42:03, 53:56, 1:12:28, 1:17:32 general congregational declarations kept briefly; exact wording approximate.
+- 44:32–44:47 school-fees aside, "separate account" for the caption wording; gesture words lost.
+- 45:18 "meton" rendered metanoia, confident by the change-of-mind explanation; Matthew 4:17 restored to the standard "kingdom of heaven" where captions read "kingdom of God."
+- 47:33–48:25 song and new-year aside heavily garbled; kept only as decoded, low confidence.
+- 49:38, 54:42, 57:45 Nsukka decoded from context, including "still inuk" at 57:45.
+- 50:21–51:14 handkerchief and mentee drama stage directions inferred from captions; sense kept.
+- 52:04–52:27 Apostolic Inspirational Teacher realm names unintelligible and left [unclear], not guessed; 52:58 place name [unclear].
+- 54:46–55:20, 56:13–56:40 names, song title and street name partly [unclear], except the number 13.
+- 58:56–59:01 Voltron names partly [unclear].
+- 59:56–1:01:42 function anecdote names and town weak as captioned; sense kept, proper names not asserted beyond the captions. "Apostolic crown" at 1:01:46 as captioned, sense uncertain.
+- 1:04:59–1:06:01 conference anecdote names partly [unclear]; 1987 and Ghana details as captioned.
+- 1:06:59–1:07:03 hearing-opening wording approximate as captioned.
+- 1:08:19–1:09:49 toll-gate figures — Jos, seven or ten toll gates, fifteen years, 15,000 each way — are the preacher's claims as captioned and unverified; charge and destination partly [unclear].
+- 1:10:19–1:11:12 son-abroad anecdote ending partly [unclear].
+- 1:13:53–1:14:39 captions "string" rendered syringe, confident by the injection context; two and five centimetres as captioned.
+- 1:15:48–1:16:04 garden animals partly [unclear]; Maasai and tiger counts inconsistent in captions and kept as spoken. 1:17:10 "small full boy" rendered small Fulani boy from the cows context.
+- 1:18:14–1:18:22 "demons don't speak evil" rendered by sense as demons not speaking out on their own.
+- 1:20:00 phone brands decoded Tecno, iPhone, Samsung, Infinix and Oppo; list order uncertain. 1:20:33 "if any of them lack" is a fragment in a data context and is not treated as James 1:5.
+- 1:22:28–1:22:35 the demon "just finished writing JAMB" is his humorous illustration; the following phrase is [unclear]. Acts 19:15 restored to standard wording in sense, "Jesus I know, and Paul I know."
+- 1:23:20 "destroy us before our time" kept as spoken for Matthew 8:29 "torment us before the time."
+- 1:24:22 "lawyer spirit" uncertain; 1:26:54 "which leaf cures what" decoded by sense.
+- 1:26:12–1:26:21 captions reversed Balak and Balaam; corrected to Balak hired Balaam, and the donkey's words kept in substance.
+- 1:27:30 "Mummy was teaching us yesterday" — the name is uncertain and kept as Mummy.
+- 1:28:42 magicians decoded; "interview them" uncertain. 1:29:39–1:29:56 titles list partly [unclear].
+- 1:30:03 "Sanga" rendered sangoma, confident in sense. 1:30:45–1:34:20 place and cult names unrecoverable from captions and generalised as "people of that place," with [unclear] markers; a specific hometown or place name may be intended. Weak spot.
+- 1:33:16 captions "john6" rendered John 1:6, confirmed by "there was a man sent from God" at 1:36:32; flagged as a possible mishearing.
+- 1:35:05 masquerade age groups decoded from the later masquerade context; 1:35:13 Boko Haram decoded from the bullets and terrorists context — uncertain.
+- 1:37:24, 1:38:16, 1:39:42, 1:42:31, 1:42:57–1:43:08, 1:43:34, 1:45:29, 1:46:22–1:46:51 names and phrases partly [unclear], including a bishop's name and a possible Lagos reference.
+- 1:40:52–1:40:59 he merges Ephesians 5:26 and Psalm 119:9 in one sentence; both references are entered separately on the scriptures page and the merging is noted there.
+- 1:48:14–1:48:21 collapsed-friend dialogue reconstructed and weak; 1:48:53–1:48:56 sentence completed minimally around an [unclear].
+- 1:50:02–1:53:36 accident illustration is fast, Pidgin-heavy and caption-garbled; the sequence is reconstructed, the hospital name omitted as unintelligible, and exact accident mechanics uncertain. 1:52:27 scan rendered MRI scan; 1:53:17 spirit of death decoded in substance.
+- 1:54:00–1:55:10 lust and stealing passage and the "not available for poverty" song aside reconstructed in substance and fragmentary. Land prices at 1:55:29 kept as heard.
+- 1:58:48 1 Samuel 15:23 quoted in substance; the definition read by a congregant at 1:58:07–1:58:17 is incorporated as his teaching point.
+- 2:01:48–2:02:14 kitchen, fire and dry cassava storage structure decoded in substance; the local name omitted as unintelligible.
+- 2:05:20 temperament list partly [unclear]; 2:07:23 "bong Dynasty" rendered Borngreat Dynasty from the speaker identity.
+- 2:05:56–2:06:49 the sung peace refrain blends Philippians 4:7 and John 14:27; as a skipped singing segment it is not entered on the scriptures page.
+- 2:08:19 kitchen item [unclear]. 2:09:48 captions "donated the blood of" rendered donated land, confirmed by the land value words at 2:10:19–2:10:24. 2:10:00–2:10:12 grace removed and transferred decoded in substance.
+- Scripture quotations completed to standard wording where identifiable; figures, names and places above remain as flagged.

@@ -1,0 +1,34 @@
+# Corrections / uncertain decodes — Queue 333
+Caption quality: poor over music, singing and congregational prayer, where long stretches are only [Music] or fragmentary words; fair in the teaching, with Nigerian English and Pidgin misheard throughout. Every kept sentence was decoded by sense; 18 [unclear] markers remain where words were truly unrecoverable. Significant decodes and uncertainties are flagged below and never silently guessed.
+
+- 08:12–17:44 prayer-anchor readings decoded to standard wording: Isaiah 26:3, Psalm 103:7 ("mes" = Moses, "Hearts" = acts), Exodus 33:14-15 ("carry us not offense" = carry us not up hence), Psalm 42:1 ("heart" = hart, "water BR" = water brooks); all in skipped prayer segments.
+- 13:31 "writing the glory clouds" rendered "riding the glory clouds," confirmed by 13:51; skipped prayer point.
+- 26:07 place name in the evangelism prayer captioned "Huka"/"unuk," possibly Enugu; not asserted, skipped segment.
+- 30:58 "Genesis 47" rendered Ezekiel 47 from the explicit "Ezekiel chapter 47" at 33:41; flag for audio check.
+- 32:12 "we are sters of the kingdom" rendered "stewards [unclear] of the kingdom"; could be "ministers."
+- 33:14 "get into your J" rendered "journal [unclear]"; could be a notebook or jotter for IGC teachings.
+- 33:20–33:25 decoded by sense as "He is not coming; He is already in you. You have to stay turned on."
+- 34:26–34:28 rendered "more than we win souls in this season [unclear]."
+- 37:04–37:15 war figures as preached: over 54,000 soldiers, about 160-something thousand [unclear] soldiers; not verified.
+- 37:25 "the bses" rendered "the bases [unclear]"; 37:40 forefathers clause partly unintelligible, "sick Alliance" fragment omitted.
+- 38:04 "eat purple" rendered "eat pawpaw [unclear]" by Nigerian context.
+- 38:21–38:26 partly unclear; rendered "leave the holiday and the consciousness of [unclear], and come to realization."
+- 39:24–39:29 ember-months wording uncertain; rendered by sense with September to October and redundancy kept.
+- 42:01 "sugar D super" rendered Dangote as the business-concentration example; the following word was unrecoverable and omitted.
+- 42:19 "kardona" rendered Kaduna and 42:24 "station in order" rendered stationed in Ota, both confident by Living Faith context.
+- 45:32 village-travel passage unrecoverable in part; kept minimal with [unclear].
+- 47:02 "massive Exodus into Omen" rendered "massive exodus into idolatry [unclear]" from the youth returning to idols in the next line; uncertain.
+- 47:07 "eand" rendered England, moderately confident.
+- 50:57 "Holy gistic" rendered Holy Ghost; 51:02–51:05 voicing Him out via the word and channel of the word decoded by sense.
+- 53:15–53:49 angels in the water, Satan's counter and doubt-ministry passage heavily garbled; rendered faithfully with [unclear] where unrecoverable. Weakest kept passage.
+- 54:11 children's school fees confident by January resumption context; 54:18–54:32 declaration fragment unintelligible and largely skipped.
+- 55:10 captioned "Psalm 81" but content matches Psalm 89:25 (hand in the sea, right hand in the rivers); body cites it generically as "the Psalm" and scriptures.md keeps the true reference with the discrepancy noted.
+- 55:16, 56:00, 58:17 and 58:20 short phrases unrecoverable, marked [unclear].
+- 58:36 "num domain" rendered Pneuma Domain and "auction of teaching" rendered unction of teaching, both confident.
+- 01:00:03 "partnership in conon" rendered partnership in communion by context.
+- 01:01:11–01:01:15 "the LIE the Fortis" rendered "the life, the fullness," leading into the Colossians 2:9 line.
+- 01:02:22–01:02:27 marine-demons wording uncertain; sense clear from what follows.
+- 01:02:53–01:02:59 "the Holy Ghost lives in you; there is a river, the water coming out of you" decoded by sense; possibly "realistic in you."
+- 01:03:34 "end of Ezekiel 4" rendered Ezekiel 47, the chapter under discussion.
+- 01:04:15 "Apostle bong Clement" rendered Apostle Borngreat Clement in notes only; testimony skipped.
+- 01:05:39–01:05:43 unintelligible fragment omitted; high blood pressure and sickness sense kept.
