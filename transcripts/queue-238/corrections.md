@@ -1,0 +1,45 @@
+# Corrections / uncertain decodes — Queue 238
+
+Caption quality is poor during singing and fair-to-poor in the teaching (29:03–02:05:08), with typical Nigerian English/Pidgin auto-caption errors ("him book" = hymn book, "NYC" = NYSC, "thre" = trek, "lead" = lid, "auka" = Awka, "grut" = groundnut, "spoed" = spoiled, "class prefet" = class prefect, "beer P" = beer parlour, "Nepal light" = NEPA light, "panel" = panel beater, "bomber" = bumper). The teaching was decoded sentence by sentence by sense; 24 [unclear] markers remain, most in 01:00–01:30. Significant decodes:
+
+- 29:22–29:25 — "in his realm, it is a place that is settled": antecedent of "it" not explicit in captions; kept close to sense.
+- 29:47–29:53 — believers speaking as if some demons went on an errand when Jesus defeated the devil, kept close to caption; humorous rebuke, exact wording uncertain.
+- 36:00 — "Paul would say I'm being persuaded": likely Romans 8:38, too short to list as a scripture used.
+- 37:19 — "by Lego system" rendered "by a legal system" (legal/vital contrast); wording uncertain.
+- 39:50–39:58 — mother-preservation rebuke kept faithfully as spoken, decoded "your error led into her death".
+- 40:26 — "why am I not in r" rendered "Why am I not in rehearsal?"; uncertain.
+- 45:42 — new-creation quoting scripture sentence rendered by sense; uncertain.
+- 46:00–46:09 — NYSC allowance kept as thirty-five/thirty-seven thousand as captioned.
+- 51:31 — brother's name/initials unintelligible and dropped; block-industry illustration decoded by sense.
+- 52:47–55:20 — Abuja flight anecdote: airline message, curfew (election context), "Daddy, you need to rest" decoded by sense; "Satan planned yesterday" uncertain; strength wording at 55:25 and place name at 56:10 marked [unclear]; "seller" at 58:17 [unclear].
+- 01:00:35–01:01:34 — place names rendered Jos and Keffi (Abuja–Keffi route plausible); verify. Nsukka rendered from several mangled variants (01:05:58, 01:11:57, 01:19:57, 01:20:06).
+- 01:06:35–01:06:42, 01:15:11–01:15:23 — abroad-gift contents and vessel/shop illustration partly [unclear], rendered by sense.
+- 01:15:28–01:16:02 — National Mosque, golden nation/new domain branch, nightclub/hotel home cell rendered by sense; names uncertain.
+- 01:16:17–01:17:18 — Denis, Delta ICT 1.9 billion / 250 million (caption "250,000 million"), Alan/Canada, Marvelous Store, Spring, Lexus, Malaysia follower: names and figures as heard, flag before quoting.
+- 01:17:48–01:18:17 — borrowed-car item and occultism terms partly [unclear].
+- 01:20:19–01:20:50 — repeated testimony partly [unclear] (companion name, passing place).
+- 01:21:22 — "n of King" rendered "nerves of kings"; uncertain idiom.
+- 01:21:54–01:22:03 — stress/malaria anecdote partly [unclear]; "God is not a food" rendered "not a fool"; "trapa" = tripartite.
+- 01:23:26–01:24:07 — song lyric "I can't kill myself, allow me to flex" kept as quoted.
+- 01:25:48–01:26:17 — village food names [unclear], not guessed; "principalities of wishes" rendered principalities over witches and wizards.
+- 01:28:19 — "hair grow back" kept as heard in the trimmed grace declaration; uncertain.
+- 01:29:54–01:29:56 — stand/walk instruction partly [unclear].
+- 01:30:01 — opening words joined to the previous span: "Jesus went to hell because of my own sin" (01:29:59) into "This is the gospel: Jesus went to hell."
+- 01:32:03–01:32:14 — Abuja reconciliation dialogue garbled; rendered conservatively by sense.
+- 01:33:36–01:33:46 — only "homeless devil" kept with confidence; unresolved word dropped.
+- 01:34:22–01:35:34 — no intelligible captions; documented as a gap, not reconstructed.
+- 01:36:49–01:37:14 — Faith Foundation medical-condition story garbled; rendered conservatively.
+- 01:38:18–01:38:26, 01:42:16, 01:42:24–01:42:31, 01:50:01, 01:55:00 — names/places unresolved ("Uncle", village place, sharing man's name) and rendered without the name rather than guessed.
+- 01:40:41 — "you have hide the name" rendered "you have hyped the name of the sickness"; alternative reading possible.
+- 01:41:40 — "they are Fring in the spirit" rendered "trembling in the spirit"; uncertain.
+- 01:45:36 — Pidgin term for the naked body ("malinga") rendered without the term; restore only if confirmed from audio.
+- 01:49:26–01:49:57 — wife/teacher passage partly garbled; rendered by sense.
+- 01:51:18 — "all Jesus was doing is just management" rendered "all that was happening was just management" to avoid misattribution before the anointing point at 01:57; check against audio.
+- 01:52:15 — Nigerian heat/NEPA joke rendered by sense; exact wording uncertain.
+- 01:59:26–01:59:36 — cloth-changing witchcraft example partly garbled; rendered by sense, joining into the parents/career illustration at 02:00.
+- 02:00:02–02:00:14 — parents/lawyer opening badly misheard; rendered by sense (parents with no lawyer wanting a child to study law to sue relatives).
+- 02:00:54–02:01:01 — "mess plus mumu" kept as his Pidgin grammar point; exact wording uncertain.
+- 02:02:47 — one clause unintelligible and omitted rather than guessed; possibly about the seven areas for the second service.
+- 02:03:29 — "Luke chapter 10" named aloud but Matthew 28:18 quoted; true reference kept, discrepancy noted.
+- 02:04:01–02:04:23 — manifestation-sponsor agent not clearly captioned; rendered without naming the sponsor.
+- Prophecies, declarations, testimonies and ministration inside and after the teaching span were omitted rather than corrected; they are listed in notes.md.

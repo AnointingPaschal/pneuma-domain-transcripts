@@ -1,0 +1,126 @@
+# Notable Points — Oneness With the Holy Spirit
+
+Speaker: Apostle Borngreat Clement · Uploaded 21 September 2024 · Preaching 01:01 – 02:19:17
+
+## Points
+
+- **Teaching that stays** — Continuing last week's topical teaching on John 15, he distinguishes stirring emotions in a thirty-second clip from leaving understanding in the mind to put to work; teaching of this kind is rare where preachers only preach, shout and scream.
+- **Created, then formed** — Man became a living soul when God breathed into the formed man; before Jeremiah was formed God knew him, and the Lord has been our dwelling place, so man was in God before appearing on earth. In Him we live, move and have our being.
+- **Do things through Him** — "I can do all things through Christ" is not Christ appearing to help but a consciousness tuned to His function in you; lecture, work and live through the Holy Ghost, incubating every thought around Him.
+- **The will and the renewed mind** — God's regret in Genesis 6 concerned the will-unit in the soul that lets man partner or withdraw, unlike a robot; transformation comes by renewing the mind, faith by hearing, and the soul under daily programming by the word.
+- **One spirit, same life** — He that is joined unto the Lord is one spirit; the branch carries the stem's names and life — sons of God, spirit, partakers of the divine nature — and the good fight of faith is retaining that consciousness against the devil's daily suggestion.
+- **Root, water and fruit** — Pour water on the root, not the leaves; Mother Earth's elements are in man's body, Isaac's inner water located wells, and the treasure, silver and gold are inside before they appear outside. Fruit of the Spirit is singular, love first, borne by connection not prayed for while disconnected.
+- **Pruning is not cutting off** — Comparing translations of John 15:2, the Father lifts and props up the fruitless branch and prunes the fruitful to bear more; He will never leave nor forsake you, so fear and condemnation, not departure, are the problem. Come to Scripture to be serviced first, not for sermon material.
+- **Servants upgraded to friends** — Henceforth I call you not servants but friends, for all things heard from the Father are made known; friendship is joining. He chose and ordained us to go and bring forth fruit that remains — a commission, not stagnation — and repairers of the breach raise foundations of many generations.
+- **Consecration and the glory realm** — Silence, phone-fasting, meditation and locking up before meetings differ by person and calling; virtue deposits on the body, as Peter's shadow healed, and the Holy Ghost gives a mouth and wisdom. Know yourself and your own consecration pattern.
+- **The Comforter's three convictions** — John 16: He convicts the world of sin, believers of righteousness already given, and Satan of judgment already passed. Evangelism rests on His convincing; Romans 10 is confession of lordship, not of sin, and there is no condemnation in Christ.
+- **Righteousness is a place** — In righteousness shalt thou be established: Christ is made unto us wisdom, righteousness, sanctification and redemption, seated with Him in heavenly places, come to Mount Zion and the church of the firstborn. As He is, so are we.
+- **The Lord's Prayer fulfilled** — Our Father is now inside you, the kingdom within you, daily bread His word, sins forgiven and deliverance from evil already supplied in redemption; kingdom, power and glory are given, received and called to.
+- **John 17, the oneness prayer** — Eternal life is knowing the only true God and Jesus Christ; they are thine, all mine are thine, that they may be one as we are. Not of the world, sanctified through the word, sent as He was sent, and included from verse 20 if we believe through their word.
+- **Glory is the factor of oneness** — The glory Jesus received He has given us, bringing many sons unto glory; grow above anointing into the glory realm, God's presence and heartbeat harmony. I in them and thou in me: God loved us as He loved Christ — where is condemnation coming from?
+
+## Scripture references
+
+- John 15:1-5 — (named and read).
+- Genesis 2:7 — (named and quoted in part).
+- Jeremiah 1:5 — (quoted in substance).
+- Psalm 90:1 — (named and quoted).
+- Acts 17:28 — (quoted).
+- 2 Corinthians 5:17 — (quoted in substance).
+- Colossians 1:27 — (quoted in substance).
+- 2 Timothy 1:8-9 — (named, verse 9 quoted in part).
+- Philippians 4:13 — (quoted).
+- Romans 5:8 — (quoted in substance).
+- Genesis 1:26-27 — (named and quoted in substance).
+- Matthew 14:17-21 — (alluded to in substance).
+- Genesis 6:6 — (quoted in substance).
+- John 16:8-11 — (named, read and explained).
+- Romans 12:2 — (quoted in substance).
+- 2 Timothy 1:10 — (quoted in substance).
+- Romans 10:15-17 — (quoted in substance).
+- 1 Corinthians 6:17 — (named and quoted).
+- Isaiah 26:3 — (quoted in substance).
+- John 14:16-17 — (named in substance).
+- Isaiah 11:1 — (quoted in substance).
+- John 1:14 — (quoted in substance).
+- John 1:12 — (named and quoted).
+- John 4:24 — (named in substance).
+- John 3:6 — (named and quoted).
+- 2 Peter 1:4 — (quoted in substance).
+- Galatians 2:20 — (quoted in substance).
+- John 5:26 — (quoted in substance).
+- John 10:10 — (quoted in substance).
+- 1 Timothy 6:12 — (quoted in substance).
+- Genesis 26:18-22 — (alluded to in substance).
+- Haggai 2:8 — (quoted in substance).
+- Isaiah 45:3 — (quoted in substance).
+- 2 Corinthians 4:7 — (alluded to in substance, wording uncertain).
+- Matthew 5:16 — (quoted in substance).
+- Galatians 5:22-23 — (read in substance; he named it as Ephesians 5:22 in the teaching).
+- Hebrews 4:16 — (quoted in substance).
+- Luke 15:20-24 — (alluded to in substance).
+- John 7:38 — (quoted).
+- Ephesians 5:23 — (quoted in substance).
+- Psalm 51:11 — (quoted as a wrong prayer).
+- 2 Corinthians 4:4 — (named).
+- Luke 18:1 — (quoted in part).
+- Hebrews 13:5 — (quoted).
+- Ephesians 1:17-18 — (quoted in substance).
+- 1 Timothy 6:16 — (quoted in substance).
+- 2 Timothy 2:15 — (quoted in substance).
+- Psalm 103:20 — (quoted in substance).
+- John 15:14-17 — (named and read).
+- Matthew 6:22 — (quoted in substance).
+- Isaiah 58:12 — (named as Isaiah 58 and quoted in substance).
+- Acts 5:15 — (quoted in substance).
+- Acts 5:1-11 — (quoted in substance).
+- Acts 15:28 — (named approximately and quoted).
+- Luke 21:15 — (quoted in substance).
+- John 16:1-7 — (read verse by verse).
+- Matthew 20:20-21 — (alluded to in substance).
+- Romans 10:9-10 — (named as Romans chapter 10 and quoted).
+- John 10:28-29 — (quoted in substance).
+- Ephesians 2:6 — (quoted in substance).
+- Isaiah 54:14 — (quoted).
+- 1 Corinthians 1:30 — (read in other translations and quoted).
+- Hebrews 12:22-23 — (quoted in substance).
+- 2 Corinthians 5:20 — (quoted in substance).
+- 1 John 4:17 — (quoted in substance).
+- John 14:6 — (quoted).
+- Romans 8:1 — (quoted in substance).
+- John 16:12 — (read and explained).
+- John 1:29 — (quoted in substance).
+- Matthew 11:2-3 — (alluded to in substance).
+- Matthew 14:10-12 — (alluded to in substance).
+- Matthew 6:9-13 — (read phrase by phrase).
+- Luke 17:21 — (quoted in substance).
+- John 6:35 — (quoted in substance).
+- Luke 12:32 — (named as Luke 12 and quoted in substance).
+- Acts 1:8 — (quoted in substance).
+- 2 Peter 1:3 — (quoted in substance).
+- John 17:1-5 — (read verse by verse).
+- Genesis 4:1 — (quoted in substance).
+- Romans 3:23 — (quoted in substance).
+- Genesis 3:8 — (quoted in substance).
+- John 17:6-11 — (read verse by verse).
+- Proverbs 4:18 — (quoted in substance).
+- Matthew 5:14 — (quoted).
+- John 17:13-19 — (read verse by verse).
+- John 17:20-23 — (read verse by verse).
+- Hebrews 2:10 — (named).
+- Colossians 2:10 — (quoted in substance).
+- John 1:16 — (quoted).
+
+## Key quotes
+
+- "It is one thing to stir people's emotions when you preach, and it is another thing for them to close from that meeting and still have an understanding in their mind to put to work."
+- "We are one with Him spiritually. We are one with Him."
+- "If you develop this consciousness, you cannot sin, you cannot lie."
+- "Anything God has put in your life, the consciousness activates it; it is still there."
+- "In servanthood they are not connected, but in friendship there is a joining."
+- "He will never leave you nor forsake you."
+- "Righteousness is right standing before right living."
+- "In righteousness shalt thou be established."
+- "We have been born into that place; the presence of God is not what a new creation comes to."
+- "Stop fighting over membership."
+- "God did not love me as me; God loved me as He loved Christ. Where is condemnation coming from?"

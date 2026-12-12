@@ -1,0 +1,41 @@
+# Corrections / uncertain decodes — Queue 235
+
+Caption quality is poor throughout: Nigerian English badly misheard, overlapping applause and shouts, rapid speaker changes in the testimony session, and run-on lines without punctuation. The opening teaching (00:00–11:51) was decoded sentence by sentence by sense; the brief teaching asides between testimonies are short and their sense is mostly recoverable. Twenty-two [unclear] markers remain in the published text. Testimonies, prophecies and declarations were omitted rather than corrected and are listed in notes.md; names and figures inside them were not verified. Significant decodes:
+
+- 00:00 "this second this our destiny journey tonight" — opening words unclear; rendered with [unclear]. The teaching is already in progress.
+- 00:16–00:19 "as if it's your [unclear]" — the object of the enemy's projection is lost.
+- 00:43–00:59 woman/children passage: "stampage" unintelligible (possibly stagnation), "they say not they talk" rendered "they say they are not talking"; sense approximate.
+- 01:32 "number two" kept as spoken; point one of the list is not clearly stated anywhere in the recording.
+- 01:37–01:39 "short seced spiritual understanding it short secut" — rendered "short-sighted spiritual understanding; it short-circuits it" by sense.
+- 02:20–02:30 "is it Andrew triplet… they see the S and they open that door you have taken them back yet he had those TNS" — names and details uncertain, kept close to the captions.
+- 02:39–02:41 "there's one I can't talk until that one" — the condition is unclear; rendered with [unclear].
+- 03:11 "he just care" and 03:16 "they bondle the husband" — unclear; rendered [unclear] and by sense respectively.
+- 04:42–04:47 "it is the voice of who what God invest that he honor your word" — rendered by sense; exact wording uncertain.
+- 06:10–06:12 "you need to understand what is yes" — unclear, rendered with [unclear].
+- 06:23–06:26 place names in the UNN student's story ("wada to K from K") unintelligible; rendered [unclear]. UNN itself is clear.
+- 06:41–06:46 "miracle that you see in the ground 1 2 3 don't alter it because you mean some he kills" — largely unclear; only the intelligible core kept, with [unclear].
+- 07:45–07:55 primary-school illustration: "those things buy them" unclear, rendered with [unclear].
+- 09:28–09:31 "that's no moment to Sing" — unclear, rendered with [unclear].
+- 10:29–10:38 "testimonies are direct confirmation… it's what rekindling" — the object of rekindling is unclear, rendered with [unclear].
+- 10:52 "p will said in Psalm 19" — who said it is unclear; rendered "It is said in Psalm 19" rather than guessing a name.
+- 11:08 "I cover and not fail" — rendered "it will cover [unclear] and not fail".
+- 11:34–11:38 "touch things are getting better moreful" — rendered by sense with [unclear].
+- 21:24–21:29 "Satan will fight you today to [unclear]" — the purpose clause is lost.
+- 36:22–36:28 middle clause of the testimony-operation aside is garbled ("the area God that I'm doing this is a message on it"); rendered by sense as knowing God's operation and the area in which He is moving. Weak; verify against audio before quoting.
+- 46:59 "you can't buy yourself off widowhood" — rendered "you cannot buy yourself out of widowhood"; sense is that money cannot undo widowhood.
+- 47:11 "help them to manage BP in this government" — BP rendered "blood pressure"; "in this government" kept as spoken.
+- 57:21 "even if he's preaching 1900 you key in" — rendered "even if he preached it long ago"; "1900" may be a mishearing of an old message or year. Uncertain, flagged.
+- 01:01:24 "then you cannot make the Stream" — unintelligible clause in the business aside; omitted rather than guessed.
+- 01:03:08 / 01:03:16 "eye of Gaza / eye of gazar" — term as captioned twice, possibly a coined term for seeing by faith; kept as "eye of gazar [unclear]" with the preacher's own clear definition.
+- 01:04:50 "Grace will be fetch into your home" — rendered "grace will be brought into your home" by sense.
+- 01:05:11–01:05:17 morning-prayer comparison ("even if it's one week do it in a month cos in even two days you will see changes than just to back off entirely") — rendered by sense; exact wording uncertain.
+- 01:10:18 "internal life" — decoded "eternal life"; the testifier's correction at 01:10:21 confirms it.
+- 01:12:49–01:12:53 "g o s o p o" — decoded "general overseers" (G.O.s) from the list pastors, apostles, evangelists; sense clear, trailing letters uncertain.
+- 01:13:01–01:13:08 "release that element name and there will be a substance called healing" — "element" kept as spoken; the preacher does not explain it further.
+- 01:21:28 "don't check the grace that is working for who you are under" — verb uncertain; rendered "do not overlook the grace" by sense. Flagged, not certain.
+- 01:21:49–01:21:57 "just come down and align fast for 40 days Drive fasting" — rendered "just calm down, align… fast for forty days, doing dry fasting"; sense decodes, moderately confident.
+- 01:29:54 "sometime some delay if God open your eyes it's a Thanksgiving" — rendered by sense as delay being a reason for thanksgiving.
+- 01:33:57 "virro" = biro; 01:34:08 "little nudes" = little nudges; both clear from context.
+- 01:45:42–01:46:08 angelic-encounter aside partly garbled ("perception take away a lot of", "don't be too carried away by"); only the intelligible general statements kept. Weak; verify against audio before quoting.
+- 01:49:28 "fighting or relying the good fight of faith" — rendered "fighting the good fight of faith"; 01:49:37 "beard and lion" = bear and lion; 01:49:43 "begat" kept as "beget".
+- Scripture identifications: Psalm 19 and Jeremiah are named by the preacher without chapter or verse and were narrowed to Psalm 19:1 and Jeremiah 33:20–21 from his explanation. David and Goliath, the good fight of faith, wiser than the serpent, the end from the beginning and signs following believers carry no named reference; 1 Samuel 17:34–37, 1 Timothy 6:12, Matthew 10:16, Isaiah 46:10 and Mark 16:17 are the closest matches, flagged as quoted in substance. The Isaiah identification rests on one phrase and is the weakest.

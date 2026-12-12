@@ -1,0 +1,54 @@
+# Corrections / uncertain decodes — Queue 239
+
+Caption quality is fair to good through most of the teaching (01:29:14–02:40:40), with Nigerian English and Pidgin misheard in the usual places and decoded sentence by sentence by sense. It is weakest at 02:00:11–02:08:50, where several illustrations survive only in part, and there are no captions at all from 02:09:20 to 02:13:50. No [unclear] markers remain in the published text; unintelligible fragments were omitted rather than guessed. Significant decodes:
+
+- 01:29:14 — teaching fragments begin inside ministration; the opening prophecy reference to an individual was removed and the teaching kept from "You must understand the order."
+- 01:30:18 — "Moses in 7" decoded as Exodus 7, "I have made you a god unto Pharaoh" completed to standard wording; "Ye are gods" identified as Psalm 82:6, not named aloud.
+- 01:31:07–01:31:16 — house testimony place/person name ("Ado/adero") not recoverable; rendered generically.
+- 01:33:51 — "Jim tonging conference" decoded as Gym-Tonguing Conference (known event name); the personal declaration around it was skipped.
+- 01:36:47 — "poor bong" decoded as "Pastor Borngreat" (speaker evidence).
+- 01:37:28–01:37:39 — mock saint names ("St Monica / St Basilica of obago") partly unclear; kept as heard in sense.
+- 01:40:41–01:40:44 — the son's exact words in the marriage illustration partly reconstructed from context.
+- 01:41:37–01:41:49 — "pencil light and ra black color a four" decoded as pencil-light car to black A4 car; car models uncertain.
+- 01:42:36–01:42:42 — "Satan gave you a ride but you can jump out of that" completed as "jump out of that ride"; final noun missing in captions.
+- 01:45:49 — "MVP Department" kept as heard; may be a media/ushering unit abbreviation.
+- 01:46:56–01:47:13 — Obed-Edom gate/worship details compressed from broken captions; sense preserved, wording reconstructed.
+- 01:48:28–01:48:38 — "you depend on the Corum" fragment omitted; rendered "you depend on the finished work" from context.
+- 01:54:06 — "close your GT account" kept; GTBank assumed.
+- 01:57:23–01:57:29 — garbled clause omitted; sense (the lifted one) supplied from following sentences.
+- 01:58:23 — "whatever F being a millionaire was upon" rendered "whatever torment there was, it was upon Jesus"; original noun unclear.
+- 01:59:27–01:59:48 — media/money fragments omitted as unintelligible.
+- 02:00:11–02:00:49 — "thisy foolish", "myonal empty religion" decoded as empty religion/religious profession and getting strength in the spirit; exact wording uncertain.
+- 02:00:54–02:01:16 — bathroom/mirror illustration: the object put on (makeup/wig/appearance) is not recoverable; rendered minimally without inventing it.
+- 02:01:19–02:02:36 — "suddenly" discovery, job, lost things returning and the "sound / not English" passage, possibly about tongues; several clauses unintelligible and omitted.
+- 02:04:01–02:05:22 — South Africa, family visit, car, wounded soul, militant/defeated church fragments; "militant" is a guess.
+- 02:05:38–02:06:48 — enchantment spending and friend illustration largely lost in caption gaps.
+- 02:06:48–02:07:45 — hotel illustration: "overaging the Flor" decoded as living on a floor like a house; "kubana Money Stop" proper name not recoverable, rendered "another man's money"; the closing declaration sentences were omitted.
+- 02:08:04–02:08:50 — friend's bill rounded to the next significant figure; its point is cut off by the caption gap.
+- 02:09:20–02:13:50 — no captions whatsoever; documented as a gap, not reconstructed. Fragmentary lines 02:13:50–02:14:46 omitted.
+- 02:14:46–02:15:33 — senior staff club, parents' cars, drugs and father's-house anecdote partly uncertain; children's speech/generation point kept in general form.
+- 02:16:33–02:16:46 — "two set demons stand on to it" decoded as what demons stood on (the record); Colossians 2:14 slide wording reconstructed from context.
+- 02:17:02 — "by around 300 p.m." kept as "by around 3 p.m."; precise sense uncertain.
+- 02:18:42–02:18:48 — demonstration volunteers reading the slide rendered as a reading cue.
+- 02:20:21–02:20:28 — "Atlanta 96" decoded as Atlanta 1996, Nigeria–Brazil football.
+- 02:22:16–02:22:28 — Romans quotation breaks off in captions; completed only to "righteousness entered".
+- 02:23:05–02:24:27 — zobo/kunu story prices (300/100 naira, 15–16 bottles, 2,000 naira) as captioned; "relationship evangelism" decoded by sense; the personal prophecy sentence to the seller was omitted.
+- 02:26:15–02:26:32 — "procession of trial" decoded as "procession of triumph" from the Colossians 2:15 slide.
+- 02:26:59 — "power your ignorance Zone to the enemy" decoded as "power your ignorance loaned to the enemy".
+- 02:27:12–02:27:24 — time-pressure exclamations partly uncertain; the personal prophecy to a couple that followed was skipped.
+- 02:27:55–02:28:47 — abroad-husband/Lagos-weekend-husband examples; a place name ("in Soo", possibly Sokoto) omitted rather than guessed.
+- 02:29:42–02:30:11 — milk/yoghurt anecdote items decoded by sense; exact item uncertain. 02:30:11–02:30:24 pregnant woman begging for an unrecoverable object, omitted.
+- 02:31:18–02:31:36 — wedding decoration/reception item unrecoverable; kept in general form.
+- 02:32:18, 02:32:38 — Bishop's and apostle's names unrecoverable; left unnamed.
+- 02:33:14–02:33:22 — sofa in her house, wife interacting, decoded by sense; the "receive it now" declaration omitted.
+- 02:33:42–02:33:50 — relationship expert names unrecoverable; rendered generally.
+- 02:34:44–02:35:10 — white-rice-to-jollof slogan; "Logan" decoded as "slogan".
+- 02:35:33–02:35:45 — Coke/stone saving-for-wedding lines partly unintelligible; only the saving point kept.
+- 02:35:58–02:36:10 — wife brought an item four times, rejected at headquarters; decoded cautiously as "the form".
+- 02:36:26–02:36:42 — "reap where you did not sow" completed from "reap where did not"; flagged as completion.
+- 02:37:09–02:37:20, 02:37:35–02:37:49 — jeans/T-shirt crowd claim and wedding envelope/choir cooking clauses partly uncertain.
+- 02:38:20–02:38:23 — "people will turn you to M" rendered "turn against you".
+- 02:38:56–02:39:02 — "that hand will destroy you from within" rendered by sense.
+- 02:39:35–02:39:44 — slide point "no longer estranged from God in sins and iniquity" possibly Colossians 1:21 in background; not named or quoted, so not listed as a scripture used.
+- 02:40:06–02:40:11 — "come into SP submission" rendered "come into submission to the Spirit"; list numbering checked against the seven assured victories previewed before 02:40:00, so "number four" introduces the sickness item.
+- Prophecies, declarations, healing ministration, testimonies, announcements and singing inside and around the teaching span were omitted rather than corrected; they are listed in notes.md. Uncertain names and places in skipped material (wedding couples, testifiers, prophecy locations, vote figures) were not decoded, as that material is excluded.

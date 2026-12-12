@@ -1,0 +1,16 @@
+# Corrections / uncertain decodes — Queue 237
+
+Caption quality is fair in the first hour and poor thereafter, especially 01:00–02:00, with Nigerian English, names and place names badly misheard. The teaching was decoded sentence by sentence by sense; 78 [unclear] markers remain. Significant decodes:
+
+- 01:01–30:00 — chart/chalkboard, created vs formed man, consciousness, imagination/incubation and branch demonstration decoded by sense. Uncertain: a Visionary's name (~07:05), a light-dimension qualifier (~15:37), a tongues phrase (~16:28), a place in the John 15 illustration (~24:16), a Greek life-word (~26:45), regime/government utterance (~27:53), origin phrase (~28:19), and the plant tissue before phloem (~29:23, likely xylem) — all marked [unclear] or rendered conservatively.
+- 30:01–30:07 — incomplete opening fragment of the Mother Earth illustration omitted; text begins at the first complete sentence.
+- ~32:54 — "treasure is inside you first" quotation uncertain; possible 2 Corinthians 4:7 allusion, flagged, do not publish as a firm quotation without audio check.
+- ~33:43 — branch names as heard, spelling unverified.
+- ~35:09 — "Ephesians 5 from 22" preserved as spoken in the text; the list read is Galatians 5:22-23.
+- ~38:40–39:32 — psychiatric-hospital and denomination claims as spoken, no denomination named; "every spirit crushes on men, especially women" decoded literally.
+- ~51:59–52:20 — "fight of faith" received while mopping anecdote partly garbled, [unclear] marked. ~53:11 "on Iran" decoded HIRAN, unverified in this recording. ~55:23 healing-evangelist story details as heard, evangelist unnamed.
+- 01:00–01:30 — many uncertain phrases marked [unclear]: exam-hall and fasting phrases, a bishop's name, Solomon and mechanic phrases, card/destination/ministry phrases, place and trainer names, glory/supernatural nouns, book source, and the lock-up phrases at the join into the next span (trimmed to complete sentences). Names rendered from context: Benny Hinn, E. W. Kenyon, Dominion City, Pneuma Domain, Enugu; "32,000 M" rendered 32,000 feet.
+- 01:30–02:00 — uncertain: sorrow fragment (~01:33), "not your tricks" (~01:40, [unclear]), airplane-story details, Pidgin slang (~01:41), righteousness verb (~01:44), Passion reading opening (~01:45), young-lady illustration (~01:54), and several short phrases 01:57–01:59 marked [unclear]. Pidgin retained where clear ("gisting", "small small children").
+- 02:00–02:19 — Elijah/Herodias wording (~02:00), delivered-from-evil phrase (~02:03), "vibrate a sound in your spirit" kept as heard (~02:04), Greek zoe aionios order (~02:05), Adam-knowing phrases with two [unclear] markers (~02:06), ownership pronoun sense (~02:09), "your prayer is a limitation" kept as heard (~02:10), joy/mind aside (~02:12), "debt/death is far from you" decoded as death from context (~02:13, could be debt), condemnation-preaching contrast (~02:14), separation and acceptance phrases (~02:14–02:15), name "Denis" as heard, and glory phrases (~02:17) with [unclear] markers.
+- John 17:10 mis-numbered "verse 16" at 02:09:39; text follows the words read.
+- Prophecies, declarations, impartation and healing ministration inside the teaching span were omitted rather than corrected; they are listed in notes.md.
