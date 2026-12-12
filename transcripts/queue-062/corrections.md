@@ -1,0 +1,57 @@
+# Corrections / uncertain decodes — Queue 62
+
+Caption quality poor; [unclear] marks words (mostly names, places, figures) that could not be decoded without inventing. Main uncertain areas:
+
+- 42:48 barber/salon exchange ("they all Abus his soing") — rendered in sense, one phrase [unclear].
+- 45:29 "lipin and two cube of sugar all through kashion" — Lipton decoded; final word [unclear].
+- 48:10 herbalist/pastor film gesture — [unclear].
+- 51:40 "mop Mentor me" — decoded as Bishop Oyedepo mentored me (context: covenant/dominion mandate, audacity); name not in captions at that point, supplied from 52:07 "everything abouto is Covenant" and later Oyedepo references. Flagged as inferred.
+- 53:22–54:44 trending ministers passage — several phrases [unclear]/rendered in sense.
+- 56:51–57:10 childhood cars (Benz, keke, "Boris", Camry, bicycle rim) — vehicle names partly garbled.
+- 58:55 "that Fe" — a minister's name, [unclear].
+- 59:52–01:01:21 Reverend Chris birthday video story — Nsukka decoded from "Suka"; bookshop arrest detail rendered in sense.
+- 01:02:11–01:02:27 daughter at prayer houses / "Queens" — place names [unclear].
+- 01:09:27 Faithful/Rhema childhood anecdote — one phrase [unclear].
+- 01:14:56–01:16:04 daughter losing strength; car-sticker word skipped as personal prophecy.
+- 01:19:48–01:20:12 petrol price figure ("almost one L 1,000") rendered in sense.
+- 01:26:43 wife's family house place ("in an am") — [unclear].
+- 01:27:11 "them lipes" — [unclear].
+- 01:28:02 brother/shape joke — one word [unclear].
+- 01:32:48 triplet children's names ("Isaac blome and B") — [unclear].
+- 01:34:50 "insult AP" — a name, [unclear].
+- 01:35:28 "c t be everywhere" — [unclear].
+- 01:36:06 NYSC in Zamfara decoded from "Serv in Z desper"; degree phrase [unclear].
+- 01:37:36 monarch/chief and land names — [unclear]; 01:38:34 "Umba" name [unclear].
+- 01:40:02 "EUR men that cook" — Yoruba/Habakkuk wordplay, rendered in sense with [unclear].
+- 01:40:28 "asuku Talking" — [unclear]. 01:41:25 licence type ("AC ACR") rendered as licence.
+- 01:42:40 Abidjan decoded from "AB"; 01:43:19 generator phrase [unclear].
+- 01:45:50 Starlink/data provider name ("what we styling", "give data to CJ") — [unclear].
+- 01:47:36 commissioner phone exchange — one phrase [unclear].
+- 01:49:27–01:50:18 solar-farm village / UN lady details — several [unclear].
+- 01:52:04 DSS officer programme place and governor's state ("Soo State") — [unclear]; 01:53:13 Akwa Ibom inferred from "aqu".
+- 01:54:00 wife-quarrel formula phrases rendered in sense.
+- 01:59:42 cousin/Libya anecdote name [unclear].
+- 02:01:06 "General moo D moo" — a teacher's name, [unclear].
+- 02:05:25 pastor in market / Lagos church story — names [unclear].
+- 02:09:27 Shoprite place ("in any") — [unclear].
+- 02:10:22 Bishop drinking detail [unclear]; 02:11:18 forest/city place names [unclear].
+- 02:12:09 Kaduna association / Mama detail [unclear]; 02:12:40 chilled water phrase rendered in sense.
+- 02:14:40 advert / "super ego" platform [unclear]; Princess kept as heard.
+- 02:16:17 airport person ("pigment") [unclear]; 02:16:57 viewing place [unclear].
+- 02:20:17 "faith will punch you" rendered as punctured (sense).
+- 02:21:34 Kogi State meeting, native name call, brother's name, town — [unclear].
+- 02:23:09 uncle's rank/name ("superu") [unclear]; 02:24:35 security man's name rendered "Super".
+- 02:25:11 Daniel Motors name partly [unclear]; school name "St [unclear] College"; call-to-land place [unclear].
+- 02:26:39 professor's name [unclear]; 02:27:04 family name phrase [unclear].
+- 02:28:35 former office holder name [unclear]; 02:29:34 Salem City hares/harvest phrase rendered in sense with [unclear].
+- 02:30:42 retain-one phrase [unclear]; 02:31:07 compound/wives passage rendered in sense.
+- 02:32:49 retreat/books detail [unclear]; 02:33:42 spiritual mum's town [unclear].
+- 02:34:18 Range Rover model phrase [unclear]; 02:34:43 Kenty/shoe exchange rendered in sense.
+- 02:35:17 compound/restaurant/landlord names [unclear].
+- 02:36:11 Nat's father's office, school principal name, sums (550/545) as heard, uncertain.
+- 02:38:51 door repair word [unclear]; 02:40:05–02:40:28 honoured man of God / Baba detail [unclear].
+- 02:41:43 bishop/airport/airline details [unclear]; 02:43:21 Eastern Nigeria passage rendered in sense; 02:43:33 Ojukwu decoded from "OKO late okad".
+- 02:44:16 Igbo land / Malaysia-Japan passage rendered in sense; 02:44:59 northern town name [unclear].
+- 02:45:13 ministry-names list partly [unclear]; 02:46:26 Yoruba honour passage, place names [unclear].
+- 02:47:23 northern settlement names [unclear].
+- 02:48:44 Redeemed car dedication / Mom J / AIG details rendered in sense; duplex town [unclear].

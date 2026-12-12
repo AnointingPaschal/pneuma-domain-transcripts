@@ -1,0 +1,43 @@
+# Corrections — Queue 63 (Sunday First Service)
+
+Uncertain decodes and notable caption corrections. The transcript is corrected sentence by sentence from YouTube auto-captions; the items below are where the caption was garbled and the decode is uncertain or interpretive.
+
+- 38:47 — caption "forain field clouds" decoded as "rain-filled clouds" (the first operation of the promises from Queue 60).
+- 39:13 — "koboko" kept as spoken (a whip); not a caption error.
+- 42:46, 44:35 etc. — "our father" kept as spoken; this is the speaker referring to Apostle Borngreat Clement, key speaker-identification evidence.
+- 44:11 — caption "the Ws of the devil" decoded as "the wiles of the devil" (Ephesians 6:11).
+- 44:41 — caption "he doesn't have any impute one" rendered in sense: "He does not have any of his own."
+- 45:10 — "aa aa people" decoded as "AA people" (blood genotype AA); AS/SS at 45:52 likewise.
+- 47:01 — caption "Papa Hein" decoded as "Papa Hagin" (Kenneth Hagin); the bird-perching saying is his.
+- 48:33 — caption "tut two / two two" decoded as "two-two" (second-class lower degree).
+- 51:08 — caption "first John 2 vers 3:2" decoded as 3 John 2 (the prosperity/health verse); uncertain — she may have meant 1 John or John 3:2, but the wealth-scripture context points to 3 John 2.
+- 52:20 — caption "something will prop up" kept as "prop up" (Nigerian English for "pop up"); may have been "pop up".
+- 53:19 — caption "downloaded that app" in the prayer excuse illustration is garbled; rendered in sense as sleeping through the night without praying. Exact words uncertain.
+- 54:20 — caption "you are a business you an evil businessman" rendered as "you are a businessman"; "evil" dropped as likely mishearing.
+- 57:02 — caption "zo way" decoded as "zoe" (the life of God).
+- 59:49 — caption "rapsod" decoded as "Rhapsody" (Rhapsody of Realities devotional).
+- 01:01:00 — "Legos" decoded as "Lagos".
+- 01:03:04 — caption "cured the devil" decoded as "cursed the devil".
+- 01:06:57–01:07:28 — Isaiah 53 verse search: she first quotes verse 10, then corrects "pleased" to "satisfied" (verse 11); transcript keeps both quotations and her correction.
+- 01:08:46 — caption "his sin nature was put on him" decoded as "our sin nature was put on Him" (sense of the passage); uncertain.
+- 01:12:12 — caption "I said to Sophia what somebody say" garbled; rendered as "something somebody said on social media." The 2K/100K saying itself is clear.
+- 01:13:47 — caption "we are no braggadocious" decoded as "we are not braggadocious" (Pastor Chris saying).
+- 01:15:22 — caption "b boing" decoded as "boxing"; Pidgin aside "me I not go g" decoded as "me, I no go gree" (I will not agree).
+- 01:16:10 — caption "jeel" decoded as "Ezekiel".
+- 01:17:36 — "three places you store scripture" (brain, mind, spirit) kept; caption is fragmentary here.
+- 01:18:27 — caption "she you say you be Son of God" decoded as Pidgin "shey you say you be Son of God" and rendered in standard English.
+- 01:23:42 — caption "Anisha" decoded as "Onitsha" (Anambra city); could be another place name — uncertain.
+- 01:25:47 — caption "Key of David" decoded as "key of death" (Revelation 1:18 context, Jesus in hell); uncertain — she may have said "key of death and hell".
+- 01:26:05 — the "another translation" of Colossians 2:15 ("On the cross Christ won the fight against all the bad spirits that have authority") is a paraphrase translation as read aloud; kept close to captions.
+- 01:28:53 — caption "five smallo Stones" decoded as "five small stones" (David).
+- 01:34:50 — caption "be not Slaughter" decoded as "be not slothful" (Hebrews 6:12).
+- 01:37:11 — "this woman is talking" kept verbatim; speaker-identification evidence.
+- 01:39:33 — caption "God is Not OBO you be patient" unintelligible; rendered "God is not [unclear]. You must be patient." Possibly a Pidgin phrase.
+- 01:42:30 — caption "Reverend Chris chrisan" — surname unrecoverable; rendered "Reverend Chris [unclear]".
+- 01:43:35 — caption "caged" kept as spoken throughout the process section (her word).
+- 01:49:57 — caption "flows" decoded as "floors" and "fats" kept (Joel 2:24 KJV "floors... fats").
+- 01:51:42 — she asked for "Matthew 18:17" but read verse 18 (Message Bible); transcript cites 18:18.
+- 01:54:54 — caption "what you want is a messages" decoded as "what you want is a Mercedes"; uncertain but the bike contrast supports it.
+- 02:03:34 — caption "bringing you to a real we about" rendered in sense: "bringing you to a realm where..."; exact words uncertain.
+- 02:09:53 — caption "gazi" decoded as "Gehazi" (2 Kings 8).
+- Repeated call-and-response lines ("say...", "tell your neighbour...") were reduced to single statements where they carry teaching, and removed where purely congregational.

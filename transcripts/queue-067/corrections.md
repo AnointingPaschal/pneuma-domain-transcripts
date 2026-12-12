@@ -1,0 +1,57 @@
+# Corrections — Queue 67 (uncertain decodes)
+
+Caption decodes that are uncertain or could not be recovered; [unclear] marks in transcript.txt correspond to these. Nothing was invented to fill them.
+
+- 09:53 "brought ion away the life of God" — rendered "brought the life of God into you" (sense clear, exact word lost).
+- 12:01 "regeneration of the spirit according to First Thessalonian" — reference garbled; rendered without the reference.
+- 14:13 "I have no business with your besy" — rendered "your business" (sense from context).
+- 15:03 "board of trusting meeting in the Heavenly" — rendered "board of trustees meeting in the heavenlies".
+- 20:36 "Paco children" — rendered "Jacob's children" (caption "J Paco"; uncertain).
+- 21:21 "CH go" throughout — rendered "Chinedu" (a generic name he uses; exact name uncertain).
+- 23:05 "touching body in the spirit" — fragment dropped, sentence rendered by sense.
+- 25:05 "the E Theology of your" — rendered "the aetiology" (his medical field; plausible, not certain).
+- 27:37 "taking you on the right" — rendered "taking you on the ride".
+- 28:52 "Psalm 991" — rendered Psalm 23 (goodness and mercy following; verse numbering as he used it).
+- 32:55 "my son that the sver… one of our protoc" — rendered "my son, one of our protocol" (detail lost).
+- 33:16 "our PE should be in what we use" — [unclear] retained in transcript.
+- 37:54 "why you are inuka" — rendered "in Owerri" with [unclear] (place name uncertain).
+- 39:43 "train you in heaven" — rendered "train you in Harvard" with [unclear].
+- 40:04 "ab boy AB" — rendered "Abraham, Abraham, my boy" (his imagined dialogue).
+- 44:19 "it's not a go deer" — rendered "it's not a 'go there'" (uncertain).
+- 47:37 "stranded in ki State" — rendered "Kogi State" with [unclear].
+- 48:30 "the kind of music I was playing I put the anointing is already St" — rendered in sense, fragment marked by ellipsis.
+- 50:19 "out for meance of the Gospel" — rendered "merchandising of the gospel".
+- 53:14 "his name is m gson" — rendered "Mel Gibson" with [unclear] (actor reference garbled; he may mean another actor).
+- 54:45 "if you do business in mid the whole East… hisan Nigeria" — rendered "in the whole East, as far as eastern Nigeria is concerned".
+- 59:53 "some I will detering faces" — rendered "some I will determine faces".
+- 01:01:03 "the egyan title" / "oora one… o three" — rendered "eze title", "Ezeora one/three" with [unclear] (Igbo title uncertain).
+- 01:01:35 "job will crash in konu" — place name [unclear] retained.
+- 01:05:54 "husband at home it was squ they using" — [unclear] retained.
+- 01:07:51 "hope that is within Faith bandage" — rendered "within faith's bandage" with [unclear] (his slide wording uncertain; sense = valid hope).
+- 01:09:00 "you tell you go and bring" — fragment dropped.
+- 01:12:00 "naked and his MinGa" — [unclear] retained.
+- 01:16:14 "Junior court bger and a the burger people" — rendered "Junior Court, Buccaneer and Aye" (cult group names partly uncertain).
+- 01:16:38 "black eyes… a that they mold" — rendered "Black Axe… axe that they mould".
+- 01:17:28 "that sheep will go into anide" — [unclear] retained.
+- 01:18:31 "something is leaving you with Supernatural El" — [unclear] retained.
+- 01:19:05 "root of congested" — [unclear] retained.
+- 01:19:51 "rain beating people back from what" — rendered "back from [church]" (uncertain).
+- 01:20:29 "Bishop an" — rendered "Bishop Ann" with [unclear].
+- 01:24:10 "that your wife's name Chima" — rendered with [unclear].
+- 01:31:02 "I'm a gasu product" — rendered "Gaksu" with [unclear] (spiritual father reference uncertain).
+- 01:37:22–01:37:35 garbled night-prayer lines — rendered in sense with [unclear] for the time phrase.
+- 01:38:51 "doing Mo drinking Buu drinking kind K" — rendered with [unclear] (burkutu/kind of drink).
+- 01:40:56–01:41:15 wife/cooking lines partly garbled — rendered in sense, fragments dropped.
+- 01:42:44 "iron pillar H5" — [unclear] retained.
+- 01:43:14 "when tance is come" — rendered "when [pressure] comes".
+- 01:44:49 "is a house in town pick him up" — [unclear] retained; the following declaration skipped.
+- 01:47:25 "I love this seway" — rendered "this senior" with [unclear].
+- 01:47:38 "a un retiree came to Bas that man that Fe Miro" — rendered in sense with [unclear].
+- 01:48:04 "bill was 35… standing Bill 2,000" — rendered "3,500" with [unclear].
+- 01:49:57 "when break fast po" — rendered "when [unclear] breaks" at chunk boundary; completed in next chunk as brake pads.
+- 01:52:49–01:53:03 "he's not a CH don't buy" — fragment dropped; "L will start speaking hallu" rendered "Lagos will start speaking" with [unclear].
+- 01:54:37 "put chingum everything" — rendered "put chewing gum" (Christmas tree decorations).
+- 01:55:04 "come to Deno… I'm in parac" — rendered with [unclear] place names.
+- 01:56:17 "one day chees was doing this thing" — rendered with [unclear] (child's name).
+- 01:57:52 "from helr to n all the gr" — app names garbled; rendered with ellipsis.
+- 01:57:55 "you become a kilogram P" — rendered "you become a kilogram…" (sense: wasted time).

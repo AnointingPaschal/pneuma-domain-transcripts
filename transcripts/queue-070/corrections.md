@@ -1,0 +1,79 @@
+# Corrections / uncertain decodes — Queue 70
+
+Caption quality poor; Nigerian English and Pidgin heavily misheard. Uncertain decodes kept as [unclear] in transcript (28) or rendered by clear sense:
+
+- 00:?? "Salem City odeno unuka Nigeria" (10:02) — place name after Salem City undecodable; rendered "Salem City, [unclear], Nigeria".
+- 08:28 "faith is not to B you as that moo will say" — rendered "faith is not [unclear]; as that [unclear] will say".
+- 10:56 "15 prayer whatever you follow online" — rendered "fifteen prayer [points]".
+- 11:26 "Jesus understanding this from the one" — rendered "from the [beginning]".
+- 12:27 "no twoo Feast, no heal strength" — first item dropped, second [unclear].
+- 13:39 "Christianity is a scal / is his Cal" — decoded "is a scam".
+- 16:57 "how many pastors can pull rain like I did" — kept as heard.
+- 17:09 "the weather children we lost a baby" — rendered "the [unclear] children".
+- 18:35 "Andrew W's book... The Better Way to Pray" — decoded Andrew Wommack.
+- 21:39 "a VI whatever" (Genesis creation) — rendered "[spiritual] whatever".
+- 22:01 "aito left David... cancel of a" — decoded Ahithophel / counsel of Ahithophel; "her get up go to his Camp" decoded Hushai.
+- 25:10 "men of utam" — [unclear].
+- 25:31 "living in the m" — rendered "living in the house".
+- 26:04 "Bar J" junction — rendered "the junction".
+- 27:28 "my daughter need this morning... I have woman feeling" — partly [unclear]/sense-rendered.
+- 28:05 "JS taught me from school" — rendered "Jesus taught me".
+- 28:25 "gathered in Jo just gting" — sense-rendered "gathered together".
+- 28:46 "on your last Street Victoria Island" — street name dropped.
+- 30:27 "raise his T" — rendered "raise the storm".
+- 32:15 Greek word for joined ("coetus") — [unclear]; not guessed.
+- 33:00 "PhD in Synology" — rendered "[theology]".
+- 34:44 "license into the at" — rendered "licence into the [earth]".
+- 36:13 "barister Ferdinand who go and bar Empress" — name dropped, "a barrister".
+- 37:40 "Volcan iser" — decoded vulcaniser.
+- 38:31 "woman from IG land... put Joshua K this is guag" — [unclear] land; flat rendered by sense.
+- 38:57 "Pastor tund B... le suai" — decoded Pastor Tunde Bakare / Lester Sumrall (well-known account).
+- 40:23 crusade gadget/coasters illustration — sense-rendered.
+- 42:53 "Jonathan je... entrance of Salem City" — decoded Jonadab and Jehu; place dropped.
+- 43:55 "rabite" — decoded Rechabites.
+- 45:34 "aromatic snap... hero" (drink names) — segment skipped.
+- 46:37 "ugon" — [unclear], proclaiming kept.
+- 48:48 "the ultr that is called" — dropped.
+- 50:03 "bican word to B" — [unclear].
+- 52:05 "I call him he provided so much" — [unclear] name.
+- 53:23 "collap IC brain cells", "grammar of my love profession" — decoded law profession; first phrase sense-rendered.
+- 54:12 "98.9%... 0.1%" — kept as heard.
+- 56:21 "kingdom is love joy peace and joy" — kept; likely Romans 14:17 sense.
+- 57:33 "on my way from kick stone" — dropped place.
+- 58:50 "you T for 15 hours" — dropped verb.
+- 59:14 "in one Corinthian Paul wrote 3:21" — corrected to 2 Corinthians 1:20 by content.
+- 01:00:28 "demo" wordplay on demonstration — kept.
+- 01:03:49 "faith live in the remed reality" — sense-rendered.
+- 01:04:43 "filimon 16" — corrected Philemon 1:6.
+- 01:06:07 roommate name "IM man" — [unclear]; blue car/blue shoe illustration sense-rendered.
+- 01:07:48 "that is crch" — rendered church talk.
+- 01:09:01 catheter/prostate illustration names ("K 8 n", "malinga", "jing") — [unclear]s remain; sense kept.
+- 01:10:05 "pfran army" — decoded Biafran army.
+- 01:13:52 "Sister Juliet... pick K" — transport sense-rendered.
+- 01:14:44 "why Yom is different" — rendered "why it is different".
+- 01:15:48 "Dr V was here July" — [unclear].
+- 01:16:24 children/ice-cream dialogue — sense-rendered.
+- 01:18:16 "if I wi you 1 billion" — rendered "give you".
+- 01:20:55 "gave her three CS" — rendered "gave out three cars" (uncertain).
+- 01:21:11 law-school girl illustration — sense-rendered.
+- 01:22:13 "that guy that you bought for" — rendered "bought a car for" (uncertain).
+- 01:24:18 "John 17:22" — corrected John 17:3 by content.
+- 01:25:19 "pool of bada" — decoded Bethesda.
+- 01:26:27 "symptoms of inra gratitude... mat I even have gotten Jam" — decoded ingratitude / JAMB.
+- 01:27:42 English-teacher name — dropped.
+- 01:29:18 "foro branch" — sense-rendered branch list.
+- 01:31:27 campus/daughter description — sense-rendered.
+- 01:32:39 "season of daying your day... no grief" Pidgin slogan — sense-rendered, wording uncertain.
+- 01:34:11 "give your fact I need 3 million" — sense-rendered.
+- 01:37:44 altar/power and federal-government passage — sense-rendered, several [unclear].
+- 01:38:23 "Ganda... canu or zanar" — rendered Kano/Zamfara by sense, name [unclear] dropped.
+- 01:40:10 "Lim tun tea... in orando... nmpc... esbc" — decoded Lipton, Orlando, NNPC; last dropped.
+- 01:40:50 "power cushion" — [unclear] kept in brackets sense.
+- 01:44:59 chart tube/box/gates — visual references decoded by narration.
+- 01:46:39 "in Oru" place — dropped.
+- 01:48:26 "Mumu button" — kept concept, adjective [unclear] removed.
+- 01:49:47 "Papa deos his video" — name dropped.
+- 01:52:12 "Jeremiah 20... Jerry" — corrected Jeremiah 29:11 by content.
+- 01:52:32 "sem only gate" — [unclear].
+- 01:53:10 sexual-feeling Pidgin — sense-rendered.
+- 01:54:00 "belan 48" — corrected Philippians 4:8.
