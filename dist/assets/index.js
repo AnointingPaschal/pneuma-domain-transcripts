@@ -188,4 +188,59 @@
     });
     hero.addEventListener("pointerleave", () => { stack.style.setProperty("--px", 0); stack.style.setProperty("--py", 0); });
   }
+
+  /* ---------- hero poster stack: reshuffle rotation ---------- */
+  const stackDataEl = document.getElementById("stack-data");
+  if (stack && stackDataEl && !reduced) {
+    let items = [];
+    try { items = JSON.parse(stackDataEl.textContent); } catch {}
+    const cards = [...stack.querySelectorAll(".sk")];
+    if (items.length > 3 && cards.length === 3) {
+      let next = 3, busy = false, paused = false;
+      const setCard = (card, item) => {
+        card.href = item.href;
+        card.setAttribute("aria-label", item.title);
+        const img = card.querySelector("img"); if (img) img.src = item.img;
+        const t = card.querySelector(".ovtitle"); if (t) t.textContent = item.title;
+        const meta = card.querySelector(".ovmeta"); if (meta) meta.textContent = item.meta;
+        const ovt = card.querySelector(".ovt");
+        let badge = card.querySelector(".badge.on-dark");
+        if (item.badge && !badge && ovt) {
+          badge = document.createElement("span");
+          badge.className = "badge on-dark";
+          badge.innerHTML = '<span class="dot"></span>Latest transcribed';
+          ovt.prepend(badge);
+        } else if (!item.badge && badge) badge.remove();
+      };
+      const syncA11y = () => cards.forEach((c) => {
+        const front = c.classList.contains("sk-1") && !c.classList.contains("leaving");
+        c.tabIndex = front ? 0 : -1;
+        if (front) c.removeAttribute("aria-hidden"); else c.setAttribute("aria-hidden", "true");
+      });
+      const rotate = () => {
+        if (busy || paused || document.hidden) return;
+        busy = true;
+        const front = cards.find((c) => c.classList.contains("sk-1"));
+        const mid = cards.find((c) => c.classList.contains("sk-2"));
+        const back = cards.find((c) => c.classList.contains("sk-3"));
+        if (!front || !mid || !back) { busy = false; return; }
+        front.classList.add("leaving");
+        mid.classList.replace("sk-2", "sk-1");
+        back.classList.replace("sk-3", "sk-2");
+        syncA11y();
+        setTimeout(() => {
+          setCard(front, items[next % items.length]); next++;
+          front.classList.remove("leaving", "sk-1");
+          front.classList.add("sk-3", "entering");
+          setTimeout(() => { front.classList.remove("entering"); busy = false; }, 680);
+        }, 660);
+      };
+      stack.addEventListener("pointerenter", () => { paused = true; });
+      stack.addEventListener("pointerleave", () => { paused = false; });
+      stack.addEventListener("focusin", () => { paused = true; });
+      stack.addEventListener("focusout", () => { paused = false; });
+      syncA11y();
+      setInterval(rotate, 4500);
+    }
+  }
 })();
