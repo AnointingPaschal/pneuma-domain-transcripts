@@ -1,0 +1,159 @@
+# Notes — Divine Acquittal: Righteousness as Right Standing (Queue 94)
+
+- Video: x0ZHwhV5q_w, uploaded 2024-04-01, duration 03:18:54. Title on YouTube: "Healing and Prophetic Service With Pastor Borngreat Clement"; category Healing & Prophetic. A Monday (1 April 2024, new month) healing/prophetic service with communion; teaching is interleaved with prophecy, declarations and healing ministry, all skipped.
+- Speaker identification: Apostle Borngreat Clement. Evidence: the video title names Pastor Borngreat Clement; at 01:48:05 the congregation's words are captioned "Pastor Borngreat, you play too much"; he refers to his wife (a pharmacist, 02:34:53), his son Zoe, his spiritual father, Pastor Rhema (02:51:04), Pastor CJ and Pastor Fine as sons, and his own calling, commission and church history (first wedding in the church). Single teaching speaker throughout; other voices are brief testimonies/audience answers and a lawyer on the phone (01:47:40), all skipped except the lawyer's definition of acquittal, kept in brackets.
+- Teaching start: 34:18 — after opening prayer (00:00–01:28) and about 33 minutes of praise/worship (01:28–34:04), he seats the congregation and begins sustained teaching: "You know you are here to receive the word. God does not do anything outside His word."
+- Teaching end: 03:11:15 — the last teaching is Hosea 14:2, "calves of our lips"; from 03:11:15 to the end (03:18:54) the service is April prayer points, declarations/prophecy, announcements, first-timer greeting and closing singing, not transcribed. Teaching after about 02:40:00 is interleaved with healing ministry, communion prayer and declarations; only the teaching sentences are kept.
+- Source: YouTube timed auto-captions (work-b10/chunks-094/, 20 chunks), corrected sentence by sentence. Caption quality: poor — Nigerian English and Pidgin heavily misheard, names/places/Bible references garbled. 80 [unclear] remain, mostly personal/place names in illustrations that could not be decoded without inventing (see corrections.md). This is a weak spot: the doctrinal flow is clear, but illustration names are frequently unrecoverable from captions alone.
+- Spoken slips transcribed as spoken and flagged: "Paul and Silas" for the Acts 13 sermon, "Enoch found grace" (cf. Noah, Genesis 6:8), and "Third Heaven which is the flesh" at 53:51 rendered as first heaven to match his spirit/third–soul/second scheme (verify against audio). Isaiah 38:17 was requested at 02:34:07 but never read.
+
+## Skipped segments (not transcribed)
+
+- Audience responses throughout ("amen", applause, shouts, call-and-response, neighbour prompts) removed; only the preacher's own teaching words kept.
+- [00:00]-[01:28] Opening prayer / exhortation to pray and place a demand on the meeting, including communion and supplying the Spirit of Christ upon "our father" — opening prayer, not teaching.
+- [01:28]-[34:04] Praise and worship songs ("Jesus You have done it again", "There is power in the blood", "I never see this kind God before", "Glory to the Lamb / You are the Lamb", "You are mighty on Your throne", "Blessed Jesus I adore You"), with worship exhortations, dancing/celebration calls, applause and ministering to the Lord — praise/worship.
+- [34:04]-[34:18] Seating the congregation, keyboard sound check — general talk.
+- [38:40]-[38:52] "Lift up your right hand, say Lord take me on a journey of knowledge again... I receive knowledge tonight, amen" — led prayer/declaration, not teaching.
+- [40:38]-[41:11] Calling a husband and wife to stand/come to the altar, seating instruction — general talk / illustration set-up.
+- [41:17]-[42:34] Questioning the couple on their wedding date, suit colour, best man and day of the week, with their answers — general talk / audience interaction.
+- [42:34]-[43:23] Calling for "Goldie", plastic-boat/Atlantic-ocean imagery and declaration that hearers will sink/swim in the Holy Ghost, hallelujah calls — declaration/general talk, not teaching.
+- [45:00]-[45:34] Second couple's wedding date (6 November 2016), first wedding in the church, and prophecy/declaration over the couple and hearers' marriages — general talk and prophecy to individuals.
+- [49:50]-[49:59] "Say wonderful, gentle, sweet Holy Spirit... cram it from me" call-and-response, cut off at end of chunk04 — call-and-response.
+- [unclear] items:
+- [36:48] "all your [unclear] is in vain" — caption "ccas"; word after WAEC failure unintelligible.
+- [38:28] "be a [unclear] without really knowing" — caption "a new"; noun unintelligible.
+- [43:53] "The original is the [unclear], and the [unclear]" — caption "a wine and the is a more"; unintelligible.
+- [44:05] "you see those fake [unclear]" — caption "fake you mind to slap them"; noun unintelligible.
+- [44:20] "who will come to indwell [unclear]" — object of indwell cut/garbled in captions.
+- [45:59] "one member of [unclear] Domain" — caption "new domain"; church name as spoken unclear in this segment.
+- [46:53] Sentence ending "what I hammered in the first service and part of the second service [unclear]" — trailing clause missing in captions.
+- [49:07] "He [unclear] understanding" — caption "he an understanding"; verb unintelligible.
+- [49:26] "and [unclear]" after the Islam sentence — caption "and they said and Court"; garbled transition into cult comparison.
+- [50:15]-[50:28] audience response / call-response and general talk about meeting people after church to learn hearing Him; teaching sentence "He talks; He lives in me" retained.
+- [51:51]-[52:28] joke/general talk about Nigerian sisters, brothers and Jamaica, and prophecy about Jamaican singers coming to Nigeria/London; skipped as general talk and prophecy.
+- [53:02]-[53:06] call-response to neighbour; skipped.
+- [57:10]-[57:35] declaration/prophecy over communion, invisible battles, enemies and protection; skipped as declaration/healing ministry.
+- [58:11]-[58:17] greeting/thanks to a named guest; skipped.
+- [01:00:02]-[01:00:07] prayer instruction/call-response; skipped.
+- [01:00:37]-[01:00:53] call-response and announcement/invitation to Tuesday Gym-Tonguing prayer, with general talk; skipped, except community teaching from [01:00:53].
+- [01:02:24]-[01:03:34] prayer, personal declaration/prophecy over the new month/quarter, visa, marital proposal, open door and impossibility; skipped as prayer/prophecy/declaration.
+- [01:04:31]-[01:04:48] call-response and personalised blessing/jealousy aside naming an individual; skipped, general envy teaching retained later.
+- [01:06:44]-[01:07:15] prayer instruction, general talk about sermon length/time and closing; skipped.
+- [01:07:22]-[01:07:32] prophecy of a new car/SUV to an individual; skipped.
+- [01:09:47]-[01:09:52] prayer instruction/call-response; skipped.
+- [01:10:56]-[01:11:01] call-response; skipped.
+- [01:11:54]-[01:12:05] call-response/audience amens; skipped.
+- [01:13:41]-[01:13:48] and [01:14:01]-[01:14:07] hand-raising instructions; skipped.
+- [01:14:43]-[01:15:09] worship song singing ("Amazing God"); lyric point retained in teaching, singing skipped.
+- [01:20:00]-[01:20:15] general talk and prophecy/declaration that grace will speak in ministry/business/suit/endeavour; skipped, grace teaching retained from [01:20:15].
+- [01:22:31]-[01:22:35] call-response ("shout grace"); skipped.
+- [01:23:19]-[01:23:27] blessing/declaration to congregation; skipped.
+- [01:24:14]-[01:24:29] applause/music and general talk; skipped.
+- [01:24:37]-[01:24:59] call-response/touch-neighbour instruction; underlying recognise/respect/receive teaching retained.
+- [01:25:26]-[01:26:58] prophecy/declaration of recognition, honour, book of remembrance, April/four pillars, blessings and prayer for recognition, with applause/music; skipped as prophecy/declaration/prayer.
+- [01:28:31]-[01:28:49] prophecy/declaration of shift/lifting; skipped.
+- [01:29:41]-[01:29:52] declaration about communion shift; skipped.
+- [01:30:52]-[01:31:34] prophecy/declaration of lifting, marriages, open doors and resurrection of destinies after communion; skipped.
+- [01:33:32]-[01:34:14] prophecy/warning to two individuals about rebelling/leaving in May/June and general talk; skipped as prophecy to individuals, fatherhood teaching retained around it.
+- [01:34:33]-[01:34:36] call to celebrate; skipped.
+- [01:35:17]-[01:35:47] declaration over communion/lifting and general talk about signboard/ministry location and progress; skipped.
+- [01:36:07]-[01:36:34] general talk, thanks to the Holy Spirit, and call-response about being a prophet; skipped.
+- [01:37:38]-[01:38:49] prophecy/declaration about financial channels, rejection, car gift and job released; skipped, with intervening general teaching retained where separable.
+- [unclear] items:
+- [53:51]-[53:56] caption reads "Third Heaven which is the flesh"; rendered as first heaven (flesh) to match his spirit/third, soul/second scheme; verify against audio.
+- [58:50]-[58:55] qualifications phrase for Apollos-like preacher partly unintelligible; retained only clear words, marked [unclear].
+- [01:08:21] place name before "Mummy fired us today" unintelligible.
+- [01:08:59] name of apostle over whom prophecies were spoken unintelligible.
+- [01:19:29] insulting word to a child in the law illustration unintelligible.
+- [01:19:53]-[01:19:57] exam-question numbers partly unintelligible.
+- [01:21:24] "Dr [unclear]" name unintelligible.
+- [01:23:33] father's name/title in captions ("Apostle D...") unintelligible; not guessed.
+- [01:24:06] Methodist body/committee name ("in their Cod") unintelligible.
+- [01:24:45]-[01:25:02] word rendered "hour" in recognise/respect/receive sequence unintelligible; sense retained, word marked [unclear].
+- [01:32:03]-[01:32:06] word for pretending/moving around unintelligible.
+- [01:32:39] calling description ("paron calling") unintelligible.
+- [01:34:31] phrase about Pastor Fine having no one unintelligible.
+- [01:34:53] court/army discipline word unintelligible.
+- [01:35:06] "church district" phrase unintelligible.
+- [01:36:52] phrase about key people leaving unintelligible.
+- [01:38:29]-[01:38:36] completion of "confirm your apostolic..." unintelligible.
+- [1:41:55]-[1:42:17] Declaration/sending angels into destiny; grace has found you — declaration to congregation, skipped except the eternal-realm teaching sentence retained.
+- [1:42:31]-[1:43:35] Stand up, announce to seven people, "I've been separated/marked for rising" call-and-response and prophecy of light shining — skipped.
+- [1:44:02]-[1:44:20] Prophecy/call-and-response ("I'm righteous" to neighbour) — skipped.
+- [1:44:41]-[1:45:18] Asking for a lawyer, calling Pastor CJ / Ferdinand / Empress on the phone — general talk/interaction, skipped.
+- [1:46:15]-[1:47:40] Phone-call interaction, greetings, putting phone on speaker, pauses — skipped; only the lawyer's legal definition of acquittal retained in brackets at [1:47:40].
+- [1:47:57]-[1:48:51] Blessing the lawyer, "Pastor Borngreat you play too much," leadership/grace-abuse general talk to congregation — skipped.
+- [1:50:08]-[1:50:18] Call-and-response ("God is my father") — skipped.
+- [1:53:29]-[1:53:37] Call-and-response (atonement cover / remission washing chant) — skipped as audience response; teaching sentences retained.
+- [1:59:29]-[2:00:02] Asking women about stopping breastfeeding, calling a mother up, audience answers — interaction skipped; illustration summarised in brackets.
+- [2:00:02]-[2:00:36] Mother's answers, shout of "Mercy" call-and-response, dismissal — skipped except teaching point.
+- [2:02:35]-[2:02:45] Prayer that hearers not take matters seriously — prayer/declaration, skipped as such; teaching point retained in sentence form.
+- [2:03:34]-[2:03:39] "You are blessed" declaration and music — skipped.
+- [2:04:19]-[2:04:40] Rolling away circumstances, opening eyes, breaking yoke, post-communion repentance declaration — prophecy/declaration, skipped.
+- [2:04:57]-[2:05:14] Prophecy of lifting in life/career/children, "receive it" — skipped.
+- [2:05:45]-[2:05:52] Amen call-and-response — skipped.
+- [2:07:03]-[2:07:07] Amen call-and-response — skipped.
+- [2:11:45]-[2:11:56] "I'm ten times better" call-and-response — skipped.
+- [2:13:22]-[2:13:28] "I can do all things" call-and-response — skipped as audience response; sentence retained as teaching.
+- [2:14:51]-[2:15:02] Appreciate grace / applause pause — skipped.
+- [2:17:25]-[2:17:45] Husband/wife illustration joke, general talk — skipped.
+- [2:19:32]-[2:19:36] Amen call-and-response — skipped.
+- [2:20:00]-[2:23:45] Singing/worship ("My life is for Your glory," "Except You build a house"), rejoicing, and prophecy/prayer for "Prof" (two opportunities in June/July, breaking resistance, no limitation) — worship and prophecy to an individual, skipped entirely.
+- [2:26:42]-[2:26:48] "Bring communion table out, time is far spent" — announcement/general talk, skipped.
+- [2:29:06]-[2:29:58] Call-and-response ("I can never lose anything"), singing ("He is the Holy Ghost, the Spirit of the living God") — skipped; chunk ends mid-sentence at [2:29:58].
+- [unclear] items:
+- [2:03:05] Name/source he did not borrow money from to buy church land — [unclear].
+- [2:03:31] Name before "demon cannot stop what I am pronouncing" — [unclear].
+- [2:07:56]-[2:08:00] What curses/demons come to do in a dream to put fear — partly [unclear].
+- [2:08:10]-[2:08:18] 1979 Bishop's book: author names ("Dr [unclear]" and "S. M. [unclear]") — [unclear]; not guessed.
+- [2:09:06]-[2:09:11] What visiting ministers do in town / deliverance remark — partly [unclear].
+- [2:10:00]-[2:10:06] What people bring (charms etc.) to the forest land — partly [unclear].
+- [2:10:09] "Two [kings] cannot be in one territory" — word supplied from context, caption garbled.
+- [2:10:26]-[2:10:32] Place name and verb ("I tear the forces in [unclear] land") — [unclear].
+- [2:12:05]-[2:12:08] Legal term rendered "allocutus" from caption "alus" — context (plea in mitigation after guilt) supports it, but caption is garbled.
+- [2:13:46]-[2:13:49] Place names in traffic-light illustration — [unclear].
+- [2:16:59]-[2:17:05] Exodus chapter number for Israel asking for the law — [unclear] in caption ("chapter 7" as captioned does not fit; not corrected by guessing).
+- [2:19:39]-[2:19:45] Remark about legalism preaching — partly [unclear].
+- [2:20:00] Place/purpose "travel to [unclear] tonight" before singing — [unclear].
+- [2:24:41]-[2:24:46] Daughter/friend names and "Apostle" remark — partly [unclear].
+- [2:25:14] Exodus reference repeated — [unclear] as above.
+- [2:32:48]-[2:33:20] Call-response declarations ("I'm reigning... I am the righteousness of God") and neighbour greeting — audience/call-response.
+- [2:33:53]-[2:34:14] fragmentary aside / scripture-slide request, partly unintelligible.
+- [2:37:16]-[2:37:25] Music/applause.
+- [2:39:21]-[2:40:04] Call-response ("after this communion English will not destroy your destiny...") — declaration/call-response.
+- [2:40:04]-[2:41:29] Healing ministry to individuals who came forward (water given, checking bodies) — healing ministry/testimonies.
+- [2:41:43]-[2:43:32] Individual healing testimonies (weakness, headache, hotness in hand) and ministry to them.
+- [2:43:52]-[2:47:10] Individual healing testimonies/ministry (sharp pain, handkerchief, leg, epigastric pain/palpitation, leg pain), applause, and a corporate declaration to point toward village/release power.
+- [2:47:22]-[2:47:33] Declaration ("something is burning, enemies are in trouble").
+- [2:50:31]-[2:50:35] Audience amen/call-response.
+- [2:53:11]-[2:56:47] Prophecy/declarations to individuals and congregation (witch holding family, blood declarations for April, money/favour/breakthrough), music, shouting/call-response. A Passover/Egypt reference at [2:55:02] is embedded in this declaration and was not extracted.
+- [2:57:20]-[2:59:26] Declarations/prophecy (sickness, marriage, business breakthrough, anointing impartation to a row/individuals), shouting, music.
+- [2:59:41]-[3:00:20] Singing ("let the blood of Jesus speak").
+- [3:01:27]-[3:08:03] Communion prayer and declarations/prophecy (sickness broken, court case, debt, April blood declarations), singing/music [3:03:38]-[3:07:20], instructions to stand/take communion and pray in the Holy Ghost. Philippians 1:6 is cited inside this prayer/declaration.
+- [3:08:30]-[3:08:34] Reading cue only; Hosea 14:2 teaching follows and is included.
+- [3:09:56]-[3:10:02] Call-response thanksgiving cue.
+- [3:10:45]-[3:10:52] Call-response praise cue.
+- [3:11:15]-[3:16:20] Prayer points, corporate declarations and prophecy for April (praise, divine appointments, open doors, angelic visitation), with music/praying gaps — prayer/declaration/prophecy.
+- [3:16:20]-[3:18:54] Announcements (Gym-Tonguing 4-6 a.m., 10th/11th Nights of Glory at Enugu branch venue [names garbled], April slogan "my praise raises my standard"), first-timer greeting/handshake, closing singing. End of video.
+- [unclear] items:
+- [2:31:35]-[2:31:46] Place names in the junction illustration ("forba/muani/Barack Junction") unintelligible; sense preserved with [unclear].
+- [2:33:37] "let me kiss all of them" — verb unintelligible.
+- [2:33:59]-[2:34:03] Sentence about sin/God supposing unintelligible.
+- [2:36:24]-[2:36:31] Wheelbarrow water-heaping detail partly unintelligible.
+- [2:37:57]-[2:38:43] Professor Tony's surname, Fidelity Bank manager's name, and related names garbled.
+- [2:48:08] "this is my I I" unintelligible.
+- [2:49:54]-[2:49:59] Religion/example names ("habal man... hars") unintelligible.
+- [2:50:58]-[2:51:10] Joke inserting Pastor Rhema into Acts 13:2 separation partly unintelligible; "B" read as Barnabas from context.
+- [2:51:36]-[2:51:42] Synagogue response fragment unintelligible.
+- [3:00:25]-[3:00:29] "the book of usei" unintelligible (Ephesians 2:9 context).
+- [3:01:22] "he perform he do you you run" partly unintelligible.
+- [3:09:24]-[3:09:26] Bishop's name before Copeland unintelligible; [3:10:13] visitor's name ("myor") unintelligible.
+- [3:10:59] "[Unclear] who disgraced religion in our era" subject unintelligible.
+
+## Gaps and uncertainties
+
+- 80 [unclear] markers, concentrated in illustration names/places (couples, professors, a Fidelity Bank manager, junction/place names, a 1979 Bishop's book authors) — not guessed; see corrections.md.
+- The legal term "allocutus" (02:12:05) is rendered from garbled caption "alus" on context (plea in mitigation after guilt) and flagged.
+- The Exodus chapter number for Israel asking for the law is captioned "chapter 7", which does not fit; left [unclear], not corrected by guessing.
+- Chunk boundaries occasionally fall mid-sentence (e.g. 49:59, 01:39:58, 02:29:58); flow is preserved across paragraph breaks.
+- Illustrative stories told as teaching (WAEC/kingdom standard, belt/intimacy, professor vs bank manager, traffic light, land) are kept in flow; testimonies, prophecy and general-talk digressions are skipped as logged above.

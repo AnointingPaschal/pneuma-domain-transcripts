@@ -1,0 +1,23 @@
+# Notes — The Month of Praise: Grow, Do Not Blow — Assurance of Eternal Life (Queue 95)
+
+- Video: wXsgdMsPp4s, uploaded 2024-04-02, duration 01:09:16. Title on YouTube: "DAY 1 OF APRIL GYMTONGUING PRAYER MEETING With Pastor Borngreat Clement"; category Teaching. Day 1 of the April 2024 Gym-Tonguing prayer meeting; April is declared the month of praise.
+- Speaker identification: Apostle Borngreat Clement. Evidence: the video title names him; the long opening prayer-leading (12:05–54:49) is led by another minister who prays for "the graces upon our set man, Apostle Borngreat Clement" and thanks God "for the gift of our father, Borngreat Clement" (43:10–49:55), after which the teaching voice takes over at 54:53. The teacher speaks with the authority of the set man over the house — "I will never worship any of you here… you are not going to father me… God's order and structure that He set here over you" (01:01:04–01:01:26) — and refers to "yesterday evening we saw from Hosea 14:2" (55:13), continuing his own series.
+- Teaching start: 54:53 — after about 55 minutes of prayer-leading, worship and tongues, he calls Psalm 22:3 and begins sustained exhortation/teaching on the month of praise, moving into growth versus blowing up and the assurance of eternal life.
+- Teaching end: 01:08:19 — the main teaching ends at about 01:05:58 with the Moses/rock prophetic picture; after skipped prophecy and prayer (see below) a final short teaching word, "activate praise in the midst of every circumstance," runs 01:07:59–01:08:19 and is kept. From 01:08:19 the meeting is thanksgiving prayer and dismissal, not transcribed.
+- Source: YouTube timed auto-captions (work-b10/chunks-095/), corrected sentence by sentence. Caption quality: very poor in the prayer/worship sections (tongues and singing reduced to fragments) and poor in the teaching, with Nigerian English heavily misheard (e.g. "cves of our lips" for calves of our lips, "plug them out" for pluck them out, "H of sanctuary" for HOD of Sanctuary). 4 [unclear] remain where a word could not be decoded without inventing (see corrections.md). The teaching is brief relative to the video because most of the meeting is prayer-leading, worship and tongues, which are not transcribed.
+
+## Skipped segments (not transcribed)
+
+- Audience responses throughout ("amen", applause, shouts, call-and-response) removed; only the preacher's own teaching words kept.
+- 00:29–12:04 — silence/music; captions are single garbled syllables.
+- 12:05–54:49 — opening prayer-leading by another minister: thanksgiving for April, the month of praise (Psalm 91:2), for Pneuma Domain Ministry family worldwide, for God's glorious works (Exodus 15:11), grace for followership (Hebrews 6:12), understanding of kingdom service (Romans 12:11), consciousness of praise as a kingdom tool (Psalm 63:3), revelation of the ordinances of praise (Ephesians 1:17), keeping in step with the Holy Spirit (Acts 16:7), eyes set on things above (Colossians 3:1), God's strong and mighty hand on the ministry ground (1 Chronicles 16:34), and thanksgiving for the graces and gift of Apostle Borngreat Clement (Ephesians 4:7–8, 11–12), with worship songs interspersed ("Bless the Lord, oh my soul", "You are Yahweh", "You are the Lord most high", "Everybody lift Him up"). Prayer-leading and worship, not teaching.
+- 59:13–59:26 — prayer prompt ("Lord, thank you for my life…") leading the congregation; teaching resumes with the marriage/divorce argument.
+- 01:05:58–01:06:44 — prophetic declarations over the congregation (eyes opened, sickness/affliction/accusation not real, hearts hooked to the realm of God, shame disappeared); not transcribed.
+- 01:06:44–01:07:59 — call-and-response prayer and declarations over the congregation (thanksgiving, not growing faster than spiritual maturity, praise through the month, Psalm 22:3 prayer, yokes broken, angels' influence, fortification, doors of provision, direction); not transcribed. The brief teaching word at 01:07:59 is kept.
+- 01:08:19–01:09:16 — closing thanksgiving prayer, "God bless you", dismissal and music.
+
+## Gaps and uncertainties
+
+- The four [unclear] spots (01:00:32, 01:01:54, 01:02:22, 01:05:54) are single words/names garbled beyond safe decoding; see corrections.md.
+- The Greek-life terms at 01:02:17–01:02:32 are decoded as psuche / aionios / bios / Zoe from very garbled captions ("su", "anos", "bi us", "Zoe"); Zoe and bios are clear in sense, psuche and aionios are best-effort decodes flagged in corrections.md.
+- Illustrative material told as teaching (bloggers debating men of God, HOD pride, the portals-and-realms teacher) is kept in flow; the individuals are not named in the recording and none have been guessed.

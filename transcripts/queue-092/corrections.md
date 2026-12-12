@@ -1,0 +1,65 @@
+# Corrections — Queue 92 (hz0yUGi4HaI)
+
+No [unclear] markers remain in the published transcript. Uncertain decodes and dropped fragments, by approximate timestamp:
+
+- 36:37–36:44 — "pieces the dimension of SE" and the Colossians reference request are garbled; rendered from context as asking for Colossians 2:6, which he returns to at 02:01:18.
+- 40:51 — "there's a place you are heing from" decoded as "hailing from".
+- 42:35–42:40 — "sons and daughter of a conqu family so that the CES from Moses or noi n" decoded as conquered family / curses; the second name dropped.
+- 43:59–44:13 — "spammer" throughout decoded as Greek *sperma* (seed); "igala Land" kept as Igala land.
+- 45:42 — "C is he that is hung" decoded as Galatians 3:13, "Cursed is he that is hanged on the cross".
+- 50:56 — "Pastor bong protocol ah that guy is a multi-billionaire" decoded as Pastor Borngreat becoming a multi-billionaire; the middle word dropped.
+- 52:05–52:47 — "Rebo of Pistons", "drenching", "drain", "sheep" decoded as rebore, dredging, dredge, ships; the ship destination name dropped.
+- 53:13 — "if you don't have aada" decoded as "if you do not have a car"; "when he's Tiana" dropped as unintelligible.
+- 58:50–59:10 — "spammer… patoa is a Greek word" decoded as sperma.
+- 01:03:14–01:03:30 — "how Bosa took over a forest in Ben" decoded as Benson Idahosa in Benin; "apost danima went to a lungo" decoded as Apostle Danjuma, place name dropped; "Global flame" kept as Global Flame.
+- 01:04:22 — "your brother take announcement and you are whoring it" decoded as hearing the announcement.
+- 01:07:03 — "higher Apostolic Network" kept as HIRAN expansion as spoken.
+- 01:08:24–01:09:25 — "feel / filio / hero / AAP / agapow" decoded as phileo, eros, agape.
+- 01:10:05 — "entered that Santos" rendered "entered that realm"; original word uncertain.
+- 01:13:42 — "UT brought my lunch" rendered "someone brought my lunch"; name unintelligible.
+- 01:14:30 — "take volume Five" decoded as Valium Five.
+- 01:15:34 — "baby yongo" dropped as unintelligible.
+- 01:16:22 — "writing to thalon Ian Church" — he says Paul to the Thessalonians, then reads Titus 3:5; both kept as spoken.
+- 01:17:40–01:18:24 — "holistic the dimension", "anoint toere", "kingdom NPK fertilizers" decoded as air/Spirit, anointing atmosphere, NPK fertilisers.
+- 01:19:17 — "soteria the soo" decoded as soteria/sozo.
+- 01:24:24 — Isaiah reference spoken as 61:4; the trees-of-righteousness text is Isaiah 61:3, cited as such in points.md.
+- 01:26:44–01:27:25 — policeman illustration: several Pidgin phrases ("you get CH", "send you toally") dropped or rendered generically.
+- 01:30:10 — "ethopian uno", "JP Jerusalem prage", "join that child" decoded as Ethiopian eunuch, Jerusalem pilgrim, join that chariot.
+- 01:31:38 — "choosing Gene" decoded as chosen gene throughout.
+- 01:32:02–01:33:15 — "Terror" decoded as Terah; "gag g g Satan came B ishma came" rendered generically.
+- 01:33:31–01:33:36 — "ki State… in aun" decoded as Kogi State, second place dropped.
+- 01:35:00 — "Satan went through the hab" — the agent dropped.
+- 01:35:33–01:36:14 — "Moda" decoded as Mordecai; Esther reference spoken as 6:13, kept.
+- 01:36:35–01:37:02 — "golden mon", "meal to aqu", "eating Aid… two RP of Aid" decoded as Golden Morn, meal changed, agidi two wraps; the replacement food name dropped.
+- 01:39:40 — "if that Chino is of the seed of Christ" — name dropped, rendered "that person".
+- 01:40:18 — "Tom is the carelessness of the gardener" kept as spoken; "Tom" may be a name or a mishearing.
+- 01:41:33 — "May God not allow you as a con to receive what is favorable for the growth of being" decoded as corn/beans; the whole declaration was then skipped as a declaration (see notes.md).
+- 01:41:55 — "supposed to be Ben" rendered "a power minister"; name uncertain.
+- 01:43:36 — "portion that was faled" rendered "cultivated".
+- 01:48:37–01:49:15 — student illustration: "boiling me", "C ofi bag of" dropped/rendered generically; "witchcraft in usuka" decoded as Nsukka.
+- 01:51:45 — "not be winable", "not cable" decoded as not bewitchable.
+- 01:52:43 — a name in the "He called you out" list dropped.
+- 01:54:53 — "Tupac umaru shako" rendered as Tupac only.
+- 01:56:21 — "my S will be said shortly" rendered "my time"; 01:56:35 names (Pastor, Kalista) dropped/rendered generically.
+- 01:57:51 — relatives' names/places in the pictures illustration partly garbled; Angelina/America and Angela/Abuja kept as heard.
+- 01:59:51 — Psalm 1 quotation garbled; completed from the psalm text and flagged here.
+- 02:00:32 — "in that g" decoded as in agriculture; dispersion agents partly dropped.
+- 02:02:14 — Titus reference spoken as 21, decoded as Titus 2:11.
+- 02:06:44 — "Hail Mary full of grace" kept as spoken.
+- 02:08:10 — "the polar of there" dropped.
+- 02:11:25 — "any little begin scream they do spirituality" rendered generically.
+- 02:16:35 — "GTO Genesis from the premod cells" decoded as gametogenesis from primordial cells; "over of a matured man" rendered "seed of a matured man".
+- 02:17:40 — "parabolic cff… parabolic a pro" decoded as parabolic curve.
+- 02:21:57 — Delta military illustration kept; details as heard.
+- 02:25:48 — "call Pastor baby" name dropped.
+- 02:27:33 — "radical and the PLO" decoded as radicle and plumule; "endospan/Endo Camp" as endosperm; formula spoken garbled, rendered C6H12O6.
+- 02:32:59 — "aerous root" decoded as adventitious root.
+- 02:33:27 — "appear in a d as a Budd", "a buddh that came use leg and SPO our road", "chain Gallop" rendered generically (bulldozer/effect).
+- 02:36:01 — "Pastor CJ" and the Easter video kept as heard; identity unverified.
+- 02:38:03 — "harest take it" declaration skipped (see notes.md).
+- 02:42:43 — "walk to five5" dropped.
+- 02:43:31 — "I want to pret" dropped; canvas size 42 kept as heard.
+- 02:44:29 — "changing Church like Rapa Rapture", "when they want to M your character you C" rendered generically.
+- 02:46:35 — mall name before Shoprite dropped.
+- 02:51:08 — school-gate illustration: "the G man", "my own TR out no be there" rendered generically.
+- 02:52:25 — "Koko service C Service" rendered as candle service only.
