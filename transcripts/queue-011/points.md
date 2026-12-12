@@ -43,4 +43,3 @@ Speaker: Apostle Borngreat Clement · Uploaded 15 November 2020 · Preaching 01:
 
 - "Give unto the LORD, O ye mighty, give unto the LORD glory and strength"
 - "I refuse to lose my peace now"
-- "Ye are gods"
