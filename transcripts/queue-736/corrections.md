@@ -1,0 +1,98 @@
+# Corrections / uncertain decodes — Queue 736
+Caption quality: worship sections fragmentary, with repeated sung words misheard (e.g. "Heat", "exhausted" for "exalted") and skipped entirely; teaching section (42:54–03:06:32) mostly intelligible Nigerian English, decoded sentence by sentence, with Greek terms, names, pidgin passages and anecdotes garbled in patches and flagged below. Scripture quotations completed to standard wording where captions dropped clauses. [unclear] used 3 times, all for the Greek terms heard as "dilemma"/"BMA" in the dunamis-versus-glory-realm passage at about 02:54.
+
+## Significant decodes / uncertain items
+- 12:52–17:23: repeated caption word "Heat" during music — almost certainly a repeated sung word/phrase misheard by the auto-captions (possibly a chant); exact word not recoverable from captions alone. It is inside worship singing, so it does not affect the teaching text.
+- 01:43–03:44: song line rendered "You got so much I cannot tell you" — likely "You've got so much, I cannot tell it all" or similar; exact lyric uncertain. Worship only, skipped.
+- 04:23–06:41: "We are the glory / We are the honour" — likely a lyric such as "We give the glory / We give the honour"; exact wording uncertain. Worship only, skipped.
+- Various fragmented caption lines during singing (e.g. 07:11–09:35, 18:15–19:58, 20:23–22:59, 25:14–29:45) are partial song lyrics; none is spoken teaching.
+- 33:06–33:15: "God, you have your hand. You are exalted… You are a papa. You are exhausted" — caption garbling of the "You are exalted" song; "exhausted/extortion/exhort" throughout 31:38–33:34 are mishearings of "exalted". Worship only, skipped.
+- 42:17–42:21 "what you hear is not an evil kingdom activity" — sense unclear; omitted with the sharing appeal.
+- 43:56 "you puff your but arrow can see on the earth" — decoded as "some of you puff up" from context.
+- 44:23 "eternal wars" — kept as "eternal words" (paired with "eternal things… revelation things"); could be "eternal words" as spoken.
+- 45:05–45:08 "his father was a venerable of a night church" — likely "venerable of an [Anglican?] church"; inside skipped testimony.
+- 49:23–49:38 "potter / Potacord" — decoded as Port Harcourt in sense; inside skipped testimony, not used.
+- 50:06 "Sophia something something" — surname unintelligible; inside skipped testimony.
+- 52:35 "was inu here" — unintelligible fragment; inside skipped testimony.
+- 53:43–53:57 fragment about the early-morning encounter timing — garbled; only the following clear teaching kept.
+- 56:26–56:44 gap after "the day you fly" — missing words; rendered minimally.
+- 57:01 "medation" — decoded as "ministration". 57:27 "my father is not dang—" — evidently "Dangote", cut off; omitted.
+- 57:35–57:41 "France Cameonian France" — Cameroonian francs; condensed out.
+- 59:36–59:44 "to trust in a team or person" — decoded as "to trust in a thing or a person".
+- 01:00:50–01:00:54 "dtomi / dto" — decoded as Greek dechomai (passive receiving), matching his passive/active contrast.
+- 01:01:01–01:01:38 "lambo / Catalano / Paralano" — decoded as lambano, katalambano, paralambano. He says there are five classes of the lambano family but names only these and declines to give the rest.
+- 01:01:53–01:02:12 phone-seizing illustration — "scatter" repeated; decoded as "seize" from his own gloss "you seize".
+- 01:04:51 "the valley shall take it" — decoded as "the violent shall take it".
+- 01:06:49–01:06:58 chant example partly unintelligible; kept only the conclusion that such chants are spiritism.
+- 01:07:31 "the kum" — unintelligible (possibly a chant name); omitted.
+- 01:08:06–01:08:53 "Londo/London/Lunder" chant parody — exact words uncertain; omitted as demonstration.
+- 01:09:06 "kindred oil" — kept as spoken; sense uncertain (possibly "kindred" as in a distinct anointing).
+- 01:09:48–01:10:16 "Michael Jansy" — decoded as Michael Jackson; "people die in massing concert… rolling on some f—" decoded as dying in mass at concerts, rolling on the floor, taken by ambulance.
+- 01:10:34–01:10:44 "water pouring water in your Andrew liver shots… the fer said that back" — unintelligible metaphor for sparking faith; omitted, keeping the clear "faith is already in you" statement.
+- 01:12:52 "mind which is mainly a passive atmosphere" — decoded as dechomai from the earlier pairing.
+- 01:14:36 "fourth dimension by Paul Yongi Cho" — decoded as Paul Yonggi Cho, The Fourth Dimension; "pregnant with chair and table" kept as spoken.
+- 01:15:44–01:15:50 "nosis / dire" — decoded as gnosis and dia- (diagnosis = dissecting with light, as he explains).
+- 01:16:11–01:16:22 "wardos scope… W O R O D O S" — he spells it out; rendered "Word-o-scope" (W-O-R-D-O-S-C-O-P-E).
+- 01:17:02 "fat which is nosis" — decoded as "facts, which is gnosis".
+- 01:18:17–01:18:53 "on your mandates… on this bus I shall stand" — sung refrain; rendered once as "On your mandate, Isaiah, on your mandate I shall stand."
+- 01:19:55–01:19:59 ending cut off mid-sentence at chunk boundary; teaching continues into the next span.
+- 01:22:36-01:22:39 "your problem is not because you are inuka we all here" — decoded as "your problem is not your location"; place-name unrecoverable, sense preserved from context.
+- 01:23:52-01:24:03 curfew detail ("coffee in town... leaving here 6 on the door to close... use K and bike... stay in the compound till 11") — decoded as curfew closing time, okada/bike riders hurrying home, car owners allowed to remain; exact times/wording uncertain.
+- 01:24:39-01:24:56 "do you know who introduced this law? only flock people inside... the force one you think it's government" — garbled; only the clear point (rules against those without cars; car owners not stopped) kept.
+- 01:25:43 "in Hebrew chapter 11 the hallmark of faith" — decoded "hall of faith", Hebrews 11.
+- 01:28:04-01:28:10 "condition of the wife is not physically from the third dimension visible again. Abraham enter fourth dimension" — decoded as Sarah's body beyond natural possibility / Abraham operating in the fourth dimension; wording approximate.
+- 01:30:53-01:30:56 "They killed our faith at crucification and bet the one we'll be using" — decoded "our faith was dealt with at the crucifixion, and God gave us the faith we are to use"; exact verb ("bet" = ?birthed/gave) uncertain.
+- 01:31:52 "you can't carry gloria and be alive" — decoded "you can't carry glory and be alive [to yourself]".
+- 01:32:05-01:32:08 "Some recent plantation put a holy spirit" — decoded "some recent translations put Holy Spirit".
+- 01:35:07 "1 Corinthians 3... all the promises of God in him are yes and amen" — reference corrected to 2 Corinthians 1:20 on wording; he may have misspoken the reference.
+- 01:35:53-01:35:58 "allegory in Romans chapter 4, he talk about man Zion and mansi, the circumcision and the uncircumcision" — decoded as Galatians 4 allegory; "man Zion and mansi" unrecoverable (possibly names of groups), omitted.
+- 01:38:07-01:38:14 "holy wages / holy wedges... come to the east and ask them" — joke term unrecoverable; rendered generically as outward religious appearance.
+- 01:40:24-01:40:44 "You go carry people mapp for head... the preacher they believe they stumble with the devil and losing battle me we our own judge" — pidgin passage decoded for sense (carrying the law on your head; law preachers fight a losing battle).
+- 01:41:24-01:41:29 "Pastor Frank, I'm doing the CJ. I'm just napping so that when I enter faith, you go hide" — "CJ" unrecoverable; aside skipped.
+- 01:41:51-01:42:36 beans/leaf anecdote ("pop", "Brother Linton/Broadin", names) — decoded for sense; names and exact substance omitted as uncertain.
+- 01:43:43-01:44:15 "We are few on this part... These guys are not think I think I like her... See Vicki here" — partially garbled; only clear narrow-way/broad-way point kept.
+- 01:44:49-01:44:51 "Even these men that came by mistake" — decoded as Ishmael's descendants/Esau context; phrasing approximate.
+- 01:46:18-01:46:51 garbled seed/liberation aside — only clear sentence kept ("The blessing of the Lord makes rich", cf. Proverbs 10:22, uncited by him).
+- 01:48:02 "the second and the last Adamu" — decoded "second and last Adam".
+- 01:49:12 "Mark 10:38" — wording is Acts 10:38; reference corrected.
+- 01:50:17-01:50:39 herb extraction passage ("that was the gold that our forefathers drink") — decoded "medicine"; "gold" possibly "herb/concoction".
+- 01:51:41-01:51:59 "diabolic men... bush baby will carry them and hide for 14 days... men bone through truth" — decoded for sense (spirit reveals leaves; bone-setting); details approximate.
+- 01:52:45-01:52:53 "anointed men of God regreted and Paul smelling poverty up and smoking religion" — decoded "smelling of poverty and smoking religion"; "regreted and Paul" unrecoverable.
+- 01:54:39-01:54:45 "The New Testament is only in chapter 24 of Matthew. That moment he resurrected" — kept as his claim (resurrection begins New Testament operation); exact phrasing approximate.
+- 01:55:38-01:55:40 "he he already makes made spirits" — decoded "it already makes sense in the spirit".
+- 01:56:39-01:56:53 offering/goat/high priest exchange — decoded for sense (who eats the sacrifice? the high priest).
+- 01:59:29-01:59:59 "I went to toab and I wanted to see donor... one to 10 nurses... open the back of the hill" — place/name unrecoverable ("toab", "donor"); decoded as meeting about ten student nurses going for posting and giving them a lift; anecdote continues beyond span.
+- 02:01:46-02:01:48 "total roundabout" kept as Total Roundabout (place name, uncertain).
+- 02:01:57 "Mrs. Kuku" lecturer name kept as heard.
+- 02:03:08-02:03:20 "decassune/kasune" decoded as dikaiosune.
+- 02:08:04 "law of bearing" kept as heard; sense unclear, possibly "burying".
+- 02:09:44-02:09:50 "gospel lobish... tiffy man from Ben state" decoded as "gospel of rubbish... thiefy man from Benue State" (uncertain).
+- 02:12:10-02:12:13 "Grace shack you" decoded as "Grace will shock you".
+- 02:18:51-02:18:56 Paul dusting feet town name unintelligible; rendered generically "in one town".
+- 02:22:38-02:22:42 "have to go" decoded as Epaphras (Colossian church planter) from context; name not clearly heard.
+- 02:23:10 "church in Osoka" decoded as Osogbo (uncertain, humorous aside).
+- 02:23:37 "butter teaching on quarters" decoded as "bogus teaching on portals".
+- 02:26:48 "Dr. Tosb" decoded as Dr Tosin (uncertain).
+- 02:34:10-02:34:16 marriage aside partially garbled; rendered to nearest coherent sense, some lines dropped.
+- 02:36:05 "stand up on your worktop" kept as heard (possibly "watchtower"?).
+- 02:40:16–02:40:32 — "According to to… sound like swallow in the normal language… honor… names": unintelligible exchange, skipped.
+- 02:41:42 — "were b with it" decoded as "we were born with it" from context.
+- 02:42:42 — "nice automocr" (mixing the three dimensions of faith): word unclear, rendered without the unclear noun.
+- 02:44:02 — "Moses was born in stamina": decoded as Moses opposed from birth; exact phrase uncertain.
+- 02:45:00 — "anywhere you try to transfer it to his problem": decoded as sensing a problem pressing in; uncertain.
+- 02:46:14–02:46:19 — "brethren should gather for you. How you this one? Start your meo j my friend": partly unclear, rendered as not relaxing while evil gathers.
+- 02:47:00–02:47:03 — "when you are jing camera": decoded as acting under a camera; uncertain.
+- 02:47:48–02:47:59 — excursion place-names ("escortion… calaba… banana in Los"): unclear, rendered generically.
+- 02:48:36 — "Keep yourself in Roma": decoded as "keep yourself in purpose" from context; uncertain.
+- 02:50:33–02:51:07 — chair/vision illustration details (stage chairs, graduates, flashing a photo) partly unclear; rendered in general terms.
+- 02:52:51–02:53:26 — "knock your head media there", "see bomb", Canada conference year "2000… 30 or thereabout", "overthrow stone": unclear asides, skipped; teaching point kept.
+- 02:53:47–02:54:31 — Greek terms heard as "holyistic", "use the Galma", "dilemma" and "BMA": decoded tentatively as dunamis versus a glory realm, with [unclear] markers in the draft; exact terms uncertain.
+- 02:55:02–02:55:17 — "English for school Greek and Hebrew. Me posted one of his Greek book… Frank is challenging me": names/details unclear, aside skipped.
+- 02:55:56–02:56:13 — food illustration at home ("I want to eat this when they cook it again… That's the realm of the spirit… It's called priority"): unclear, largely skipped.
+- 02:58:45 — "Roman 18" decoded as Romans 1:8 from the "faith spoken of in the whole world" wording.
+- 02:59:41 — "I conffort with every activity of hell" decoded as "I confront every activity of hell".
+- 03:00:30–03:00:34 — "leave English for me and Dr. Paulen": name uncertain (possibly Dr Paul Enenche); passage skipped as digression.
+- 03:01:21–03:01:47 — "tune to ww.com… take it to Chris… then a tear is he still alive": unclear names; passage skipped.
+- 03:02:54 — "Colossians 2:5 colo 57 and 6" decoded as Colossians 2:5–7 (verses 5, 6, 7 read in sequence).
+- 03:05:49–03:05:58 — "the detine and the lambo passive reception and active reception": unclear reference to earlier illustration; rendered as victory being what you hear / speaking it daily.
+- 03:06:16 — "Romans 10:810" decoded as Romans 10:8–10.

@@ -1,0 +1,154 @@
+# Corrections / uncertain decodes — Queue 734
+Caption quality: worship/prayer sections fragmentary (skipped entirely); teaching section (40:29–03:02:13, with ministration islands) mostly intelligible Nigerian English, decoded sentence by sentence, with the garbled patches below rendered by sense and flagged. Scripture quotations completed to standard wording where captions dropped clauses. [unclear] used 23 times, only where truly unintelligible.
+
+## Span 00:00–39:51 (skipped worship/prayer)
+All uncertain material is in skipped singing/prayer, so nothing uncertain enters the draft. Noted for the record:
+
+- [02:34]–[02:56] "Oh your mouth" — almost certainly "Open your mouth" (worship exhortation), but skipped either way.
+- [07:58] "Blessed Lordless" and [08:09] "Glorless" — garbled worship-song lines, unrecoverable in detail; skipped.
+- [21:35] "crazy" within "He has done great" refrains — likely a garbled song word (possibly "great things"); skipped.
+- [24:46]–[24:52] "holy nameless / nameless" — garbled "holy name" song line; skipped.
+- [35:17] "streng." and surrounding fragments [34:29]–[36:57] — fragmentary song lines ("Israel… Elohim…"), not reliably decodable; skipped.
+- [38:20]–[38:26] "your human spirit is activated by you to listen and pick the wall" — "pick the wall" is almost certainly a mishearing (possibly "pick the word"); in skipped led-prayer exhortation, so not carried into the draft.
+- [39:22] "ate" and [39:51] "the hand of" — isolated fragments, second one cut off at the chunk boundary; no complete sentence.
+
+## Span 40:02–01:19:57
+- 40:53–42:32 — captions badly broken (long gaps, fragments: "discussion about the word of God", "Holy Spirit actually", "anything", "of packaging"). Draft keeps three [unclear] markers and the recoverable line "God is a God of packaging… in every generation he package everything in different format". Assembler should check the join with the previous chunk group; the sense (God packages truth differently per generation; reading without spiritual understanding loses you) is clear from 42:32 onward.
+- 43:28 "they were knacking it" — Nigerian Pidgin for knocking/nailing planks; rendered "they were knocking it".
+- 44:54–45:02 "prophetic is by calling name and those jamboree" — clear in sense.
+- 47:37 "a man named Sami in this land" — name uncertain (Sami/Sammy?); kept as heard.
+- 47:53–48:00 "you got to shut down or shut up the voice… it has not happened to anyone who can [unclear]" — instruction to the businessman partly lost; one [unclear] kept.
+- 48:10 "victim of MM" — decoded as MMM (the Nigerian Ponzi scheme); repeated at 01:05:00 "mm all those platform". Confident.
+- 49:04 "Pharaoh was able to please Joseph" — decoded "place Joseph" (set him over Egypt).
+- 50:40 "mana for they drank water from the hawk" — "manna… water from the rock".
+- 51:50 "they are dumb in life" — decoded "dull in life" (no spark); could be "dumb" as spoken.
+- 53:01 "Keep Jesus a BIG HEAD" — uncertain; rendered "Keep Jesus a big hand" (fits the four-hands theme) — assembler may prefer [unclear] here.
+- 53:16 "There's nothing that men cannot do without your rising" — kept close to captions; sense is men will talk/do anything around your rising.
+- 53:46 "no belief system that have both bars than Christianity" — decoded "more heartbreak than Christianity" from immediate context (53:32–54:18 heartbreak theme).
+- 54:44 "media put my message for them" — instruction to media team to display the topic; kept.
+- 55:51 "so orthodoxy, so very undiplomatic" — rendered "so orthodox, so very undiplomatic".
+- 56:14 "without it to the internet" — dropped as garble; sentence rebuilt from 56:17.
+- 59:34–59:39 "you pr know knowingly they out of your street not to talk off your [unclear]" — partly lost; one [unclear] kept.
+- 01:00:19 "Metama" — Maitama (Abuja district). Confident. "Kadona" = Kaduna throughout.
+- 01:01:21 "talking as untooka people" — rendered "as unto a small people"; uncertain.
+- 01:02:41 "I'm measuring this million to rebas" — "mentioning this million to rebase your mind".
+- 01:03:46 "first one billion seat" / 01:04:33 "1 billion NRA seal" — "one billion seed" / "one billion naira seed".
+- 01:04:08 "they make hand card" — kept as "hand cards"; sense unclear (children's offering cards?).
+- 01:04:15–01:04:18 "in saying that the kumu that the all these people" — garbled; omitted, sentence rebuilt.
+- 01:04:26 "major partner of Copagen" — decoded "Copeland" (Kenneth Copeland Ministries partnership); plausible but not certain.
+- 01:04:43 "you have been to sis all the world" — rendered "he has been all over the world", one [unclear] kept.
+- 01:05:46 "Don't nature" — kept as "Do not nature it" (do not nurture that mindset); uncertain.
+- 01:05:52 "high as they build upstairs everywhere" — rendered "They build upstairs everywhere".
+- 01:06:52 "pastor in that fame with an a do you go boom" — film scene garbled; rebuilt without [unclear].
+- 01:08:55 "Adis Bababa" — Addis Ababa. 01:10:22 "the way we get to this" — "the way we got to Addis".
+- 01:11:09–01:11:16 airport announcement imitation ("I'm peace boy my train of legos in ready for boing") — rendered as a boarding announcement to Lagos; exact words unrecoverable, sense (miss your flight if you cannot follow announcements) kept.
+- 01:11:48 "I was in short price yesterday" — Shoprite. Confident.
+- 01:12:23–01:12:30 "They bring all manner of things that you like it. You be naughty. When they go, you can't taste it" — kept close; sense (unfamiliar food abroad) uncertain.
+- 01:13:06–01:13:19 spark-plug illustration ("when donor want to checking firing… put the bomber of the plug on top… lights packing up") — rebuilt as checking a plug's firing; "sparking up" kept.
+- 01:14:23–01:14:27 "the prophet from Josh apostle man my father already told me say bony face" — "the prophet from Jos, Apostle [unclear], my father, already told me, 'Bonny, face it'". Apostle's name lost ([unclear]); "Bonny/Boni" may be how his father addresses him — uncertain.
+- 01:15:33 "she came cheesy came" — rendered "Chizzy came" (daughter's name/nickname); uncertain.
+- 01:15:59 "my calling is not pit alone" — rendered "my calling is not that alone"; uncertain.
+- 01:16:37 "I was abusive he refused to stop" — "abusive" dropped as garble (rain refused to stop).
+- 01:17:02 "those bats" — dropped; "some, it is your faith enemy is targeting".
+- 01:17:34 "the cousin… went and collected" — object lost; rendered "collected her".
+- 01:18:45 "sometime is not rem they are catching" — "not the message they are catching" (rhema?).
+
+## Span 01:20:00–01:59:59
+- 01:20:22–01:20:26: "pastor Ajima cucku or kaka" — names unintelligible; draft generalises to "certain people". No [unclear] used.
+- 01:22:22: "bandits... now in Usuka" decoded as Nsukka (consistent with 01:36:19, 01:57:51). Confident.
+- 01:23:50: "THAT A BALLER IS KILLING PEOPLE" — likely "Ebola is killing people" given 01:23:54–01:23:56; draft renders generically as "a disease is killing people", then Ebola/COVID as spoken.
+- 01:24:24–01:24:44: Goshen passage garbled ("gosh", "Pero", "geographical demarcation stayed in gosh kilometers"); decoded from Genesis 46 sense. "Kilometres away" approximate.
+- 01:25:01–01:25:06: "will break the opening. The open I got to write now" — partly unintelligible; draft keeps "that light will break the opening" and drops the rest as stage direction.
+- 01:26:55–01:27:05: five gates list — fifth gate "what you perceive" (smell/taste unclear; mouth named separately). Draft keeps preacher's wording "what you perceive".
+- 01:28:29–01:28:48: "some worship the sun like Islam and the rest of them... time the ebo nation the hidden EOS" — decoded as sun-worshippers generally and "the hidden ones in the Igbo nation"; specific group name unintelligible, generalised.
+- 01:28:51: "they are drinking here" — decoded as pouring drink/libation on the soil (cf. 01:29:11).
+- 01:29:16–01:29:19: "I don't buy so much in this church" — sense decoded as not buying into much happening in church today.
+- 01:30:04: "the who? In the realm of God" — unintelligible fragment, omitted.
+- 01:31:48–01:32:02: "faith system... getting [weak?]" and "speaking tongue will become different" — decoded in sense (faith weakening; tongues becoming difficult).
+- 01:32:15–01:32:21: "heavenly RACE... YOU ARE IGING DOCTRINE" — decoded as judging doctrine without these details; "heavenly race" fragment dropped.
+- 01:32:42: "in Han" after Colossians — unintelligible, omitted.
+- 01:33:30–01:33:37: "the only one that can activate your human spirit IS ABLE BY HIMSELF. YOU by yourself" — decoded as "the only one who can activate your human spirit is you, by yourself".
+- 01:35:05–01:35:13: "they lock up the football news. They defeated Jesse, which is your God as your club" — club name unintelligible (possibly Chelsea); draft says "their club was defeated... that club is like their god".
+- 01:35:30–01:35:32: "your man that did you one car" — decoded as a man dented their car.
+- 01:36:19–01:36:36: "USUKA PUT RALLY for Governor Peta" — Nsukka rally for "Governor Peter" (surname not stated intelligibly); draft says "the governor" and "from the capital". Officials/report sense reconstructed.
+- 01:37:18–01:37:24: customer text illustration, "oh this K again I be" — name unintelligible; generalised.
+- 01:37:28–01:37:41: mechanic/visiting illustration partly garbled; decoded in sense.
+- 01:38:20–01:38:26: "you are not even resembling this wine with your prayer life" — "wine" unintelligible; draft renders "you are not even resembling this in your prayer life".
+- 01:39:13–01:39:16: "your own renewed mind will force you" — context requires *unrenewed* mind; draft corrected accordingly.
+- 01:40:07–01:40:13: "Is to be on Lord Jesus coming to my once you come in" — decoded in sense (once you come in, you are a heavenly candidate).
+- 01:40:44–01:40:47: "BENNY OR APOSTLE DANIEL stretch hand" — Benny Hinn assumed for "Benny"; second name uncertain, draft says "another apostle".
+- 01:41:10–01:41:15: "PUTTING THAT JAGGER ON THE GROUND" — unintelligible object; draft says "putting things on the ground".
+- 01:42:39–01:42:52: "regimen spirituality scare me... extremely mad" — decoded as his spiritual father's intense spirituality; "extremely on fire" substituted for "extremely mad" in sense.
+- 01:43:31–01:43:42: graduating student names ("moah") unintelligible — announcement skipped.
+- 01:43:43–01:44:43: Rhapsody/Pastor Chris passage ("rap story... salmon j of pastor Chrisum... sermon jter is the rap study") decoded as Rhapsody of Realities / Pastor Chris Oyakhilome's sermon jotter. Confident in sense.
+- 01:45:17–01:45:24: "number seven rule of being on top" — kept in sense as a worldly rule of secrecy.
+- 01:45:51–01:46:02: "completed four flat of barist... the pent... German floor" — owner ("barist", possibly a barrister/brother's name) unintelligible; draft says "a brother"; "pent" decoded as paint.
+- 01:46:47–01:47:01: "devil doesn't cross between soul and body... Region against him in the soul and body" — partly garbled; decoded in sense (advantage in spirit realm with Holy Ghost).
+- 01:47:40–01:47:47: "you shout and I get result more than you cuz after shouting this is the real" — decoded in sense.
+- 01:51:17–01:51:22: "Papa Hagen... Rama Bible School" decoded as Papa (Kenneth) Hagin, Rhema Bible School. Confident.
+- 01:51:34–01:51:45: "prosperity, rich income, come and all manner of calm down... wouldn't have had parchment ar together" — decoded in sense (attacks on faith movement; early fathers put things together for us).
+- 01:52:34–01:52:40: "Dr. LOSBORN" decoded as Dr T. L. Osborn. "Christian climb mountain" kept.
+- 01:53:06–01:53:17: "Abara 19 1930 Abara Abara 1930 Apostle Baba Lola" decoded as 1930 revival of Apostle (Joseph) Babalola. Confident in sense.
+- 01:53:28–01:53:36: "Dr. Mumbai grave" — name unintelligible (possibly a recently deceased minister); draft generalises to "another man's grave".
+- 01:54:30: "That's the chromos" — unintelligible, omitted.
+- 01:55:23–01:55:32: "CD of Linda all the people that came back FROM HELL... you have a manaloney" — names/phrase unintelligible; draft generalises.
+- 01:56:00–01:56:22: snake-bite illustration decoded in sense; "your awareness mean you saw when he bite you" rendered accordingly.
+- 01:57:00–01:57:20: shop-visiting / "countering" / "preface for two days. No light" — partly garbled; decoded in sense.
+- 01:57:40–01:57:51: "prayer from four the they hold me walk almost to 5 enter peace rose" — decoded as praying about 4–5 o'clock, entering peace, receiving victory.
+- 01:58:11–01:58:24: "two African president with this money. They have the same name. Gambia Paul deon Paul" — unintelligible; draft keeps only intercession for nations/presidents in general terms.
+- 01:58:36–01:59:32: Zimbabwe/Harare passage — "when I came muggab" (Mugabe era), "my whole spam" (bags not searched), "this is 67" (unintelligible, omitted), "monapotia" decoded as Monomotapa (hotel). Sense reconstructed.
+- 01:59:55–01:59:58: closing fragment cut off mid-sentence (see span end above).
+
+## Span 02:00:00–02:40:00
+- 02:00:00–02:00:05: span opens mid-sentence; "can't stay or I chase her away and the baby… God she could not wait" decoded as Sarah demanding Hagar and the baby be sent away after she could not wait for God's promise. The name Sarah/Hagar is not in these captions; draft keeps it generic ("she") — assembler should check join with previous chunk group.
+- 02:00:22–02:00:27: neighbour illustration dialogue partly garbled ("make leave the woman you talking with him that man is dangerous say no not to me"); decoded in sense.
+- 02:00:40: "be the manal" decoded "be the man" (repeated theme; possibly "be the man, all…").
+- 02:02:56: "Alexander the Smith" — possibly Alexander the coppersmith (2 Timothy 4:14) named among image-carvers; kept as "Alexander the coppersmith". Uncertain.
+- 02:03:18: "emperatan" decoded "the emperor" (Constantine making Christianity a public religion in Rome). 02:03:22–02:03:26: "including even this pit this is from Buddhaism" decoded "including even this pulpit, this is from Buddhism".
+- 02:04:52: "it's only for him. And we may even use it today just to help your own faith" — antecedent unclear (possibly the handkerchief/oil); decoded lightly, sense kept.
+- 02:05:06: "the oil is in abut" decoded "the oil is in Abuja" (forgotten there). Uncertain place name.
+- 02:06:40–02:06:49: prayer-house vision illustration garbled at the end ("not even in the witch who went for witchcraft"); decoded in sense.
+- 02:07:00: "baby fues and mother through placenta feeding" decoded as baby-and-mother transmission through placenta feeding.
+- 02:08:32: "Roma carrier" decoded "rumour carrier". 02:08:37: "the android of our generation" kept as Android (phones).
+- 02:08:42–02:09:08: bicycle/village/stream courtship illustration heavily pidgin-garbled ("go to amaja", "the girl even talk to the go"); decoded in sense; village name dropped.
+- 02:09:53–02:10:02: "have you guys sp… he just sent today? Now look at look at you see confirmation" decoded in sense.
+- 02:10:08: "They only they just need your oing" decoded "they just need your anointing — your endorsement".
+- 02:10:15: "Apostle Bret" decoded "Apostle Borngreat" (speaker evidence).
+- 02:11:10: "You go to Denimbo to buy something" — place/market name uncertain; draft says "the market".
+- 02:12:22–02:12:31: "went to work I carry cheesy one day I Sophia went out… Jesus started crying. I bet I'm no way" decoded "I carried Chizzy one day; Sophia went out to buy something, and Jesus started crying. I didn't know what to do." Children's names (Chizzy, Jesus) as captioned; verify spelling if used publicly.
+- 02:13:27–02:13:35: mother/choir-member song illustration garbled; decoded in sense.
+- 02:17:20–02:17:29: "for daring now here oh man what do I Gentian 2020" decoded "Galatians 2:20" (context confirms).
+- 02:17:47: "this is rigging" — audience/preacher aside, dropped. 02:18:17–02:18:28: "he a / he" decoded as Hebrew "Ehyeh" (I AM).
+- 02:19:09: "the peel is on him" — unintelligible; marked [unclear] in draft ("the [unclear] is on him").
+- 02:20:55–02:21:12: Yahoo-boys/PIN/ATM/generator illustration decoded in sense ("ping code" = PIN code; "gen cannot off" = generator must not go off).
+- 02:21:24–02:21:28: "now even can walk" — subject missing; marked [unclear].
+- 02:21:55: "marry Naka" — son's wife's name uncertain; dropped from draft. 02:22:11–02:22:14: "the household would have gotten" — object missing; [unclear].
+- 02:22:32–02:23:06: Kaduna meeting story — names garbled ("brother Jonathan", "Romati/Brati"); draft keeps Jonathan, marks the other brother [unclear], and "raise a now" / "sharing remma" decoded as "raise a [unclear] now" / "sharing rhema"; "They took him back home. Cri" decoded "crippled".
+- 02:23:17–02:23:29: beer-parlour kidnapping illustration decoded in sense ("ner you go drink" dropped).
+- 02:25:45: "give me Roman 18" decoded Romans 1:8 (quotation confirms). 02:26:14: "OPEN BIG CHURCHING LIE" — "lie" possibly an audience challenge; dropped. 02:26:24: "our born enter Salem CITY" decoded "our brother entered Salem city" — who exactly is uncertain.
+- 02:27:20: "Americans are indeped. European are inepted" decoded "indebted" both times.
+- 02:28:11–02:28:27: Islam bead/rosary passage garbled ("they have chi that bead… carry caton can't be whatever is 10 one into five places"); decoded in sense as the prayer bead carrying Islam into five continents; details uncertain.
+- 02:28:58: "even cis" unintelligible, dropped. 02:29:31: "they smoke him" — object uncertain; [unclear] in draft.
+- 02:30:16–02:30:25: "Hello grandma… turn to jackpa jackp" — mock-abroad voice; "japa" kept, preceding words [unclear].
+- 02:30:44: "I came for faith cleaning" decoded as captioned ("faith cleaning"); possibly "faith clinic". Uncertain.
+- 02:31:22–02:31:45: "they penetrate PFM penetrate can" decoded PFN and CAN (Pentecostal Fellowship of Nigeria; Christian Association of Nigeria); "this is just a sub" decoded "subvention". 02:31:55: "I'm not part of K" decoded "I'm not part of CAN".
+- 02:33:06: "give me the thread before I let I will come" decoded "give me the thread before I let you go; I will come [back to it]" — possibly "thread" = line of thought; uncertain.
+- 02:34:03: "I see Dr. Ob saying" decoded "Dr Obi"; name uncertain. 02:34:20: "look for those aar you" unintelligible, decoded in sense ("those other things").
+- 02:34:58–02:35:00: "When they turn into positive become a cotic that's your solish travel" decoded "when they turn into [unclear], they become occultic; that's your soulish travel".
+- 02:35:34–02:35:41: Facebook/marketing passage decoded in sense. 02:36:31–02:37:11: daughter/father necromancy illustration decoded in sense; "you are woriing necromancy" = "you are working necromancy".
+- 02:39:01–02:39:12: midnight-prayer passage: "One ignorant contra" partly unintelligible; [unclear] marked. 02:39:36: "people believe the level 99" kept as captioned (possibly a prayer-level superstition); uncertain.
+
+## Span 02:40:01–03:03:06
+- 02:40:01 — span opens mid-sentence ("epistol to tell any Christian to use faith"); decoded as "[There is no] epistle [that] tells any Christian to use faith" from the argument that follows. The preceding chunk should supply the sentence's true beginning; assembler should check the join.
+- 02:40:29 — "follow come" kept as spoken (Nigerian expression for what comes packaged with a purchase), glossed by the phone illustration that follows.
+- 02:40:49 — "steer it by hearing" decoded as "stir it by hearing".
+- 02:41:00–02:41:04 — "If time permit us will touch all those things the second" decoded as "If time permits, we will touch all those things in the second service", consistent with his repeated second-service references later; "service" is supplied, not clearly captioned.
+- 02:42:40 — "crucified with it" decoded as "crucified with Him" (Galatians 2:20 sense).
+- 02:56:31 — "Don't come to teach rubbish" (immediately after the topic statement) left out: direction/meaning unclear in context.
+- 02:56:36–02:56:43 — "You are back there" left out as unclear; "all manner of social" completed as "all manner of social media".
+- 02:56:50–02:56:59 — "but you have a permanent opera customer you know what bewitch you in harm 5:00 a.m. You're already longing for the…" partly unintelligible; rendered with two [unclear] markers ("a permanent [unclear]… longing for [unclear]") rather than guessing (possibly a phone/data or food reference).
+- 02:57:10–02:57:16 — "But if I step back while I go there and I'm back" partly unclear; rendered as "If I step back there and I am back" to complete the sentence; sense (returning to his fasting consecration) is clear from context.
+- 02:57:23–02:57:27 — "When you get in things will be there. May you get rich quick. God, you'll be tired of riches" decoded as "When you get Him, things will be there. You will be tired of riches"; the "rich quick" fragment was dropped as unintelligible in context.
+- 02:57:31 — "Melania committing suicide" decoded as "millionaires committing suicide", required by the following sentences ("They have the money, they committing suicide… your problem is not money").
+- 03:00:55–03:01:46 — political-prophecy names ("Bob or Bimia", "boo", "B2B", etc.) unintelligible; the whole stretch was skipped as prophecy and no names were guessed.
+- 03:02:07 — "daddy told us we bring our leaf in seasons" kept as "Daddy told us we bring forth our leaf in season"; who "Daddy" is was not stated in this span.

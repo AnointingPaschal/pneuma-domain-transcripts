@@ -1,0 +1,97 @@
+# Notable Points — Christ Is Enough — Not Christ Plus Anything
+Speaker: Apostle Borngreat Clement · Uploaded 11 June 2026 · Preaching 29:13 – 03:06:23
+
+## Points
+- **A serious study begins** — After worship, the Apostle opens an unhurried, verse-by-verse study of Colossians that may run up to eight months into 2027, shifting from routine religious activity to knowing who God is, for "they that know their God shall be strong, and they shall do exploits" (Daniel 11:32); the last move of God is the teaching ministry.
+- **Paul does not write anyhow** — Each of Paul's letters answered a specific condition in a specific church: Galatians confronted legalism, and the Ephesians study at the Wonders weekend spent seven to eight hours on the first five verses; Colossians must be read for Paul's motive, not topically.
+- **Respond to the word** — Faith is the response of the human spirit to the word of God, so the study is not a public lecture; hearers must lambano, take hold of, what is taught.
+- **Christ is enough** — Pastor Annie read the prepared history: Paul wrote from a Roman prison to a forgotten town, Colossae in the Lycus Valley, once famous for red wool, bypassed by trade and never rebuilt after an earthquake; the letter's message is "Christ is enough — not Christ plus anything," answering the "Jesus plus" confusion.
+- **Epaphras and the home cell** — Epaphras heard the gospel at Ephesus, birthed the Colossian church, and Philemon opened his house like a home cell; the things seen in church today were there historically, so nothing is new.
+- **Do not compete; receive your calling** — Erroneous teaching and competition mark today's church, but Paul rejoiced that Christ is preached even in pretence (Philippians 1:18); ask the Holy Spirit for the template of your calling, as Paul received his directly from the Lord on the Damascus road (Acts 9).
+- **False teaching is "Jesus is good, but not enough"** — Jewish legalism and Greek philosophy both added to Christ at Colossae, and the same addition, in new packaging, is the error of every generation.
+- **Covenant, not performance** — Against "if you slack, you lack," Mephibosheth ate at David's table for Jonathan's sake (2 Samuel 9): you can slack and not lack, because covenant lifts a person from where he is to where he ought to be.
+- **Believe what is written** — Make up your mind to believe what is written, not somebody's experience; hate the error if you must, but teach in love to open eyes rather than fighting preachers online.
+- **Do not force a gift you do not have** — If you are not a core teacher, forcing yourself will teach error to a generation, as the Branham illustration warned; mentorship and calling stories (Pa Elton, Idahosa, Gordon Lindsay, Oyedepo) show confirmation, territory and the danger of rebellion.
+- **Permissive and perfect will** — Saul was released early when Israel demanded a king, though the sceptre was ordained for Judah's line (Genesis 49:10); troubling heaven can yield permissive will, for which a person bears responsibility.
+- **Paul revealed Christ, not philosophy** — The reader summarised Colossians: Jesus is the image of the invisible God, all things hold together in Him, He is head of the church, the fulness of God dwells bodily in Him, the debt was cancelled at the cross, and believers are raised with Him to put on compassion, humility, forgiveness and love.
+- **Read contextually** — Chapters and verses were added later for identification; no scripture has private interpretation (2 Peter 1:20), so read the verses before and after, for if you miss the text you miss the content.
+- **Justified means declared not guilty** — Romans 3:22–24 read in order: righteousness by faith, all sinned, then justified freely by grace; we were actually guilty, but His blood declares us not guilty.
+- **The Lamb takes away sin** — John 1:29 against every denial of sin; Jesus was charged as a criminal and hanged on a tree (Deuteronomy 21:22–23) so the curse fell on Him.
+- **The mission is the world, not condemnation** — John 3:16 is the proposal, John 3:17 the mission: God sent His Son not to condemn the world; the woman caught in adultery, Ananias and Saul, and Corinth all prove you cannot convert who you condemn.
+- **Remember my chains** — Paul wrote Colossians excited about Jesus in prison (Colossians 4:18), devoted to prayer, wise toward outsiders and gracious in speech; the true gospel provokes argument and persecution, as at Ephesus over Diana (Acts 19).
+- **Be yourself** — That you cannot quote Scripture does not mean you are not in love with God; your purpose is your purpose, and the first goal in working with God is to know your wiring.
+- **Christ must have the preeminence** — In knowledge and in all things He has the preeminence (Colossians 1:18–20); meditation merges spirit and soul until the fulness of the Godhead dwelling in the believer becomes experience.
+- **Simplicity of the gospel** — Realms, portals, dimensions and fifteen hours of tongues are "Christ plus something"; Africa pursues a heavenly race while others take her resources, yet every good gift comes from the Father (James 1:17) and the church failed to disciple gifted men.
+- **A joint account with Christ** — Jesus is the believer's access to the spirit realm and the believer is His access to the earth (Philippians 4:13; Acts 9:15); serve without complaint, for God channels His work through yielded vessels and trust in Him completely, as the medical council exam testimony illustrated.
+- **Complete in Him** — In Him dwelleth all the fulness of the Godhead bodily and ye are complete in Him (Colossians 2:9–10); risen, dead and hid with Christ (Colossians 3:1–4), the believer is too secure to pray for protection.
+- **Results do not prove approval** — Moses struck the rock and water still came (Numbers 20); oil, mantles and results can become idols, for you can be disobedient and still have results.
+- **Born a spirit** — That which is born of the Spirit is spirit (John 3:6): the believer is a spiritual being having a human experience, not a human trying to be spiritual.
+- **Beguiled and spoiled** — Enticing words (Colossians 2:4–5) and philosophy and vain deceit (Colossians 2:8) spoil the Gentile side; tradition called "doctrine" must be named for what it is, for doctrine simply means teaching.
+- **The law blotted out** — To the Jewish side, the handwriting of ordinances was nailed to the cross and principalities spoiled (Colossians 2:12–15); offend in one point of the law and you are guilty of all (James 2:10), for the law has always been against us, never for us.
+- **Shadows and angels** — Meat, drink, holydays and sabbaths are shadows and Christ is the body (Colossians 2:16–17); voluntary humility and worshipping of angels (Colossians 2:18) add to Christ, and any addition loses Christ.
+- **Every believer is a saint** — Paul wrote to the saints at Ephesus (Ephesians 1:1); hagios means holy and set apart, so no one needs to die to be a saint, and relating to dead saints is necromancy.
+- **No message from the dead** — The rich man could not return to preach (Luke 16); hell-tour testimonies are a deviation, and Satan has no new trick, only recycled ones.
+- **Assurance of salvation** — Apostles and prophets equip the saints (Ephesians 4:11–12); if the saints would not make heaven, God would send converts straight there, so the believer must be sure where he is going.
+- **An apostle, not a title** — The study proper begins next week at Colossians 1:1, "Paul, an apostle of Jesus Christ by the will of God": apostolos means a sent one, separated by the Holy Spirit (Acts 13:2), and apostolic, pastoral and evangelistic callings are works to do, not proper nouns to bear.
+
+## Scripture references
+- Daniel 11:32 — "they that know their God shall be strong, and they shall do exploits" (quoted in substance, unnamed)
+- Philippians 1:18 — Christ preached even in pretence (quoted in substance, unnamed)
+- Acts 9:3-6 — Paul's conversion and commission
+- 2 Samuel 9:1-7 — Mephibosheth at David's table (quoted in substance, unnamed)
+- Genesis 49:10 — the sceptre shall not depart from Judah (quoted in substance, unnamed)
+- Colossians 1:15-20 — image of the invisible God, preeminence, all fulness
+- Colossians 2:4-5 — beguiled with enticing words
+- Colossians 2:8-10 — spoiled through philosophy; complete in Him
+- 2 Peter 1:20 — no private interpretation (quoted in substance, unnamed)
+- Romans 3:22-24 — justified freely by grace
+- John 1:29 — the Lamb of God taketh away the sin of the world
+- Deuteronomy 21:22-23 — hanged on a tree
+- John 3:16-17 — God so loved; not to condemn the world
+- John 8:10-11 — "Neither do I condemn thee" (quoted in substance, unnamed)
+- 1 Corinthians 5:1-2 — the Corinthian sin (quoted in substance, unnamed)
+- Colossians 3:23 — do it heartily, as to the Lord (quoted in substance)
+- Colossians 4:2 — continue in prayer (quoted in substance)
+- Colossians 4:5-6 — walk in wisdom, speech with grace (quoted in substance)
+- Colossians 4:18 — "Remember my chains"
+- Acts 19:28 — "Great is Diana of the Ephesians" (quoted in substance)
+- Philippians 4:8 — think on these things (quoted in substance, unnamed)
+- James 1:17 — every good gift cometh from the Father
+- 1 John 1:1 — handled the Word of life (quoted in substance)
+- Philippians 4:13 — "I can do all things through Christ"
+- Acts 9:15 — a chosen vessel unto me
+- Numbers 20:8-11 — Moses struck the rock (quoted in substance, unnamed)
+- Exodus 7:1 — a god to Pharaoh (quoted in substance, unnamed)
+- John 3:6 — born of the Spirit is spirit
+- Ephesians 4:11-12 — He gave some apostles (quoted in substance)
+- Colossians 3:1-4 — risen, dead, life hid with Christ
+- Colossians 2:12-15 — handwriting blotted out, principalities spoiled
+- James 2:10 — guilty of all
+- Colossians 3:16 — let the word of Christ dwell in you richly
+- Colossians 2:16-17 — shadows; the body is Christ
+- Colossians 2:18 — worshipping of angels
+- Ephesians 1:1 — to the saints at Ephesus
+- Luke 16:27-31 — the rich man and Lazarus (quoted in substance, unnamed)
+- Acts 13:2 — separate me Barnabas and Saul (quoted in substance, unnamed)
+- Colossians 1:1 — "Paul, an apostle of Jesus Christ by the will of God"
+
+## Key quotes
+- "The last move of God is the teaching ministry."
+- "Christ is enough. Not Christ plus anything."
+- "Paul does not write his letters anyhow."
+- "You can have F9 in class and have A1 in life."
+- "You can slack and not lack; it depends on the covenant."
+- "Make up your mind to believe what is written, not somebody's experience."
+- "If you miss the text, you miss the content."
+- "You cannot convert who you condemn."
+- "The only way to defeat darkness is to turn on the light."
+- "That you cannot quote Scripture does not mean you are not in love with God. Your purpose is your purpose."
+- "The first goal in working with God is to know your wiring."
+- "Jesus is my access to the spirit realm, and I am his access to the earth realm."
+- "That there is result doesn't mean God's hand is there."
+- "I am not a human being trying to be spiritual; I am a spiritual being having a human experience here on earth."
+- "The law has always been against us; it has never been for us."
+- "Every born-again child of God is a saint. You don't need to die to be a saint."
+- "Christ alone is the message. Any addition is an error. When you add something to Christ, you lose Christ."
+- "Satan has no new trick; he only recycles tricks in every generation."
+- "The apostolic calling is not a title. It is a work to do."

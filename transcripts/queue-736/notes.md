@@ -1,0 +1,92 @@
+# Notes — Sparking Up Your Faith: The Faith of God in the New Creation (Queue 736)
+- Video IqcTwwWvJGo, uploaded 2026-06-15, duration 03:10:56 (11456 sec), title "MONDAY HEALING AND PROPHETIC MEETING WITH APOSTLE BORNGREAT CLEMENT", category Healing & Prophetic.
+- Speaker: Apostle Borngreat Clement throughout the teaching. The title names him; he says "tonight I'll be doing justice to that again sparking up your faith" (42:54), "I'm an apostolic teacher" (01:09:09), "my topic is sparking up faith" (01:45:26), "I'm born great because my God is a great God" (01:45:13), "I'm the pastor of that church" (02:01:08) and "My name is B Clement" (02:59:48), referring to his wife, his late father Clement and his Hilux. No second teacher.
+- Teaching start 42:54 — "Yesterday I stopped somewhere. We were talking about the sparking up of faith… tonight I will be doing justice to that again: sparking up your faith." Substantive exhortation on humility, hunger and character from 42:54, interleaved with testimonies; formal word teaching from 56:01 ("Let's get into the word").
+- Teaching end about 03:06:32 — "your spirit is designed to respond to your voice. Stand up on your feet. I'm done," before closing announcements, offering and singing.
+- Source: YouTube auto-captions, corrected sentence by sentence. Worship captions fragmentary (skipped); teaching captions mostly intelligible Nigerian English with garbled Greek terms, names and anecdotes flagged in corrections.md. [unclear] count in body: 3 (all about 02:54, Greek terms in the dunamis/glory-realm passage).
+
+## Skipped segments (not transcribed)
+- 00:00–00:07 — Opening call: "Put your hands together." / "Glory to God." (greeting/praise call, skipped)
+- 00:07–11:38 — Congregational singing/worship throughout. Discernible repeated song lines include "You got so much I cannot tell [it all]" (approx. 01:43–03:44) and "We are the glory / We are the honour" (approx. 04:23–06:41). Long stretches are music/singing only in the source captions. (worship, skipped)
+- 11:38–11:58 — Brief spoken thanksgiving over music: "Hallelujah. Thank you Jesus. Father we thank you. Father we honour you. Father we glorify your name. Be thou exalted God." (opening thanksgiving/prayer, skipped)
+- 11:58–23:20 — Continued singing/worship, including repeated chants rendered in the captions as "Heat" (approx. 12:52–17:23, clearly a repeated sung word/phrase misheard by the captions, in a musical context) and further song lines such as "You are enough" (17:58) and fragments around 19:08–19:58. (worship, skipped)
+- 20:03–23:20 — Continued singing; discernible lines include "You are good. You are good. Lord, you are wonderful. Lord, you are so beautiful" (21:06–21:17). (worship, skipped)
+- 23:20–23:28 — Worship-leading exhortation: "Lift up your hands and worship him." (skipped)
+- 23:28–29:54 — Singing: repeated "You are the king" song (from 23:54), with lines such as "We give you all the praise" (28:16–28:19). (worship, skipped)
+- 29:54–29:59 — Worship-leading exhortation: "Can you lift up your hands and worship him?" (skipped)
+- 29:59–33:43 — Singing: "You are the king" continuing into "You are exalted" (from 30:45), including "There is nobody else like you" (32:05) and "We worship you, Lord" (32:46–32:52). (worship, skipped)
+- 33:43–35:06 — Spoken praise exhortation / thanksgiving prayer by the worship leader: "Unlimited God, give him praise. Just magnify him. Just lift your voice. Let your heart pour before him. Just lift that voice in thanksgiving. Just appreciate him. He's an unlimited God. There's no limitation to what you receive tonight. Just thank him. Appreciate him. Give him praise… We have identified with you because you are the unlimited God. Tonight, oh Lord, you will pour upon us again your unlimited revelation, insight into reality of your word. Oh Jesus, we love you. Thank you, Lord." This is worship-leading and opening prayer, not teaching or scripture exposition. (skipped)
+- 35:06–39:53 (end of span) — Singing: repeated "You are worthy / You are worthy to be glorified" song, with a brief exhortation at 38:04–38:06, "Give him all the worship tonight. Come on." (worship, skipped)
+- 40:00–41:22 — worship singing ("You are worthy to be glorified").
+- 41:23–41:57 — opening prayer over the meeting; seating instruction.
+- 41:58–42:54 — greeting to online viewers / invitation to share the stream (announcement; the "share in the kingdom" exhortation inside it was not carried into the body as it was part of the sharing appeal).
+- 43:17–43:38 — brief declarations over the congregation / VIP remark.
+- 44:38–51:39 — first testimony (young man, mentoring class, Ezekiel assignment, seed, marriage to Sophia, PhD scholarship) with declarations and audience-response remarks interleaved (46:12–46:28, 48:24–48:50 partly). General teaching points embedded in it (encounter sleep vs demonic sleep, good fight of faith, nightly reading, spiritual hunger) were kept; the personal story, names and outcomes were omitted.
+- 51:42–53:57 — second testimony (encounter in Germany, son in Enugu, UK/Germany travel) omitted; the general point about spirit encounters and what chokes that atmosphere (53:57 onward) was kept.
+- 54:17–54:46 — church-issue anecdote about a sister speaking in tongues; kept only as the general point "do not be deceived by speaking in tongues; character and attitude are an atmosphere."
+- 55:23–56:00 — social-media post exchange kept in substance (A = attitude before B = beauty) as teaching illustration.
+- 56:26–56:44 — gap/fragment around "I believe I can fly" illustration; rendered as the belief example only.
+- 57:13–57:52 — Cameroon currency/offering anecdote condensed to the teaching point (pastors not giving; discipline), keeping the Orthodox-church observation.
+- 58:14–58:27 — envelope aside / humour omitted.
+- 59:05–59:26 — clapping joke ("love your neighbour as yourself", Pastor Emma Clement remark) omitted.
+- 01:00:23–01:00:38 — media/sermon-title aside omitted.
+- 01:01:06–01:01:22 — demonstration gap (physical lambano demonstration with a lady); rendered from the surrounding explanation.
+- 01:02:15–01:03:03 — declarations ("you will seize your miracle tonight", "may the Lord do for you… exceedingly abundantly") omitted; the paralambano two-hands point kept.
+- 01:03:28–01:03:36 — prophetic declaration ("I prophesy tonight, you are taking it") omitted.
+- 01:05:36–01:06:30 — announcement: Advanced School of Reality forms, 30 vacancies, resident pastor Mathias taking the spiritism course, graduation the previous day. Omitted except the spiritism-vs-spirituality teaching around it.
+- 01:06:49–01:09:03 — chant demonstration / "Londo/London" parody and "oh your neighbour" routine omitted; kept as the teaching that chant is spiritism, not in the Bible, a recent practice.
+- 01:09:16–01:09:22 — school registration appeal omitted.
+- 01:10:23–01:11:27 — "spark up" call-and-response and declarations over mountains of fear/confusion, hope/courage/direction, and a marriage remark omitted; kept "faith is already in you; I am not giving you faith."
+- 01:11:27–01:12:37 — personal prophetic ministration story (young lady, Lagos, quarrel, four-and-a-half years) omitted; kept the general points (bury pride, early-relationship fights, follow the Holy Spirit for interpretation).
+- 01:15:33–01:15:38 — school-of-reality appeal omitted.
+- 01:17:40–01:17:50 — aside to an individual ("see, it seems he needs something from me") omitted.
+- 01:18:17–01:18:53 — sung "on your mandate" refrain reduced to one line; the meditation/picturing teaching kept.
+- Audience responses throughout ("yes sir", "amen", laughter, screaming, singing/music markers): removed per rule; preacher's sentences completed without them.
+- 01:21:41-01:22:30 — envelope/seed call-and-response, handing out foreign currency, declaration to an individual ("that mean you should go to America"): individual declaration/ministration moment, skipped; surrounding vision/provision teaching kept.
+- 01:23:49-01:25:08 (partial) — curfew/logistics detail, "walk to five people", led confession "I refuse to be poor forever": kept only the teaching point (society isolating the poor; refuse poverty), removed led confession and movement instructions.
+- 01:29:31-01:30:27 (partial) — "we'll cook Habakkuk" banter, media/translation instructions (King James vs NIV on screen): removed stage directions; Galatians 3:29 teaching kept.
+- 01:33:21-01:34:35 — collar/weight joke, asking household to deny him food: personal banter, skipped; resumed at "pastor you know they hide any secret" teaching point.
+- 01:37:42-01:38:20 (partial) — "push your neighbour, say Christ" call-and-response and "holy wedges" joke: kept the doctrinal contrasts (not penance/restitution/weeping/appearance), removed repetition/joke.
+- 01:41:20-01:41:55 — asides to Pastor Frank, Fela smoking reference setup: trimmed to the teaching illustration that follows.
+- 01:45:16-01:45:59 (partial) — prophecy/declaration and "walk to five people, tell them I will never be small": declaration/led confession skipped; generational-blessing teaching kept.
+- 01:46:18-01:47:42 — garbled aside about seeding to liberate oneself, then prophecy/prayer against a named situation ("the woman want to kill you... let me prove to you... I laid that woman to rest", "Father, let the angel of weakness go down, suffocate this woman unless she confess"): prophecy to individuals + led prayer, skipped entirely.
+- 01:50:43-01:51:41 — declarations over individuals/Pastor Frank ("may God show you that leaf tonight", "Pastor Frank let me bless you, you will be walking on the road..."): individual declarations skipped; general Holy-Ghost-reveals teaching kept.
+- 01:55:48-01:56:01, 01:57:35-01:57:50 — "tell your neighbour" led lines and brief singing: removed, teaching sentences kept.
+- Repeated restatements of Luke 24:49 / Acts 1:8 / Acts 2 / Acts 10:38 at 01:48:12-01:49:44 and Galatians 3:29 at 01:49:54-01:50:04: kept once in full at first occurrence (01:40:44-01:41:18 area and 01:48-01:49 sequence merged), second pass condensed into one summary paragraph to avoid verbatim duplication while preserving content.
+- Audience responses, laughter, screaming, call-and-response prompts throughout (e.g. 02:02:30, 02:03:35-02:04:08 amens, 02:07:18-02:07:40 slap-your-neighbour prompts condensed to the verse content, 02:25:55-02:26:03 neighbour prompts condensed): removed, content kept.
+- 02:04:00-02:04:02 declaration "You will never fall. Your enemy will be surprised forever": prophetic declaration, skipped.
+- 02:27:52-02:27:58 "tonight I prophesy you are going to be active" x3: declaration, skipped (teaching sentence before/after kept).
+- 02:28:58-02:29:16 model decree kept as teaching illustration of speaking faith (not a declaration over individuals).
+- 02:31:28-02:31:34 "Tonight I prophesy, be firm. I declare you reach it": declaration, skipped.
+- 02:35:55-02:35:58 "may he scatter today" kept in context as part of marriage-counsel teaching point, not individual prophecy.
+- 02:36:59-02:37:02 "Tonight I release grace not to give up": declaration, skipped.
+- 02:39:38-02:39:54 declarations over hearers (move husband, billions, loving you): skipped; closing exhortation "Do faith work..." kept.
+- 02:19:54-02:20:10 music/dancing break ("Let's go... shake it"): no teaching content; the following club/Zion comment (02:20:14-02:20:47) kept as teaching application.
+- 02:20:51-02:21:15 time/media housekeeping ("give me 30 minutes", "media let's go to the sermon") condensed into one sentence; faith question kept.
+- No testimonies, healing ministration, impartation, led prayer or singing with content in this span.
+- 02:40:16–02:40:43 — audience interjection / unclear names-and-honour exchange ("sound like swallow… honor… names"); not teaching. Teaching resumes 02:40:43.
+- 02:41:09–02:41:14 — declaration to individuals ("I release daughters here to prosper, receive it"); skipped, teaching sentence after it kept.
+- 02:42:58–02:43:12 — neighbour call-and-response ("Push your neighbor say I specialize in turning things around"); declaration lines skipped, teaching sentences around kept.
+- 02:44:37–02:44:50 — led declaration / audience response ("Lift up your right hand, say… Say hallelujah"); skipped.
+- 02:45:20–02:45:29 — aside to latecomers ("You have not been coming. Did I tell you we're closing?") and laughter; skipped.
+- 02:47:59–02:48:04 — prophecy to individuals ("I prophesy tonight, you are waking up with that vision. Amen"); skipped.
+- 02:48:14–02:48:36 — neighbour call-and-response ("Tell your neighbor, say I'm on fire… Hold somebody… Shake them"); skipped.
+- 02:49:28–02:49:42 — audience check / neighbour instruction ("Are you getting blessed tonight? Yes sir… don't push your neighbor"); skipped.
+- 02:54:37–02:54:56 — prophetic declaration to individuals/online viewers ("Tonight without my permission, your account is being credited… blessings are being manifested"); skipped, glory-realm teaching before it kept.
+- 02:55:02–02:55:24 — personal aside about a Greek book / challenge to an individual and audience response; skipped except the general Greek/Hebrew teaching point that follows.
+- 02:56:24–02:56:49 — neighbour call-and-response declarations ("Slap your neighbor, say I move mountains… I do the impossible… I heal the sick"); first-person teaching statements retained in cleaned form, audience echoes removed.
+- 03:00:15–03:00:30 — audience check and meta comment on the meeting ("Is anybody learning anything tonight?… Yesterday was highly prophetic. Today is highly teachetic"); skipped.
+- 03:00:30–03:02:25 — tongues utterance (gap ~03:00:41–03:01:05), grammar jokes and a political anecdote about a presidential candidate / delegates and money; not teaching, skipped. Teaching resumes 03:02:25 ("release your faith by creativity").
+- 03:02:30–03:02:33 — audience repetition ("Everybody say big doings"); skipped.
+- 03:03:17, 03:04:42–03:04:57 — asides ("I'm consolidating it now"; "I determined to teach tonight… you're not going home"; "Look what they tamper with people. I just forgot"); skipped.
+- 03:05:24–03:05:37 — prophecy to individuals ("I prophesy it's not invisible. You will… they will be proud of you from tonight"); skipped, surrounding teaching kept.
+- 03:06:32–03:10:56 — closing: standing, neighbour instruction, Sunday topic announcement ("faith clinic part two… placing demand on faith"), tongues/interpretation and praise (03:07:06–03:07:50), transport/bike announcements (03:07:52–03:08:23), closing blessing/declaration (03:08:23–03:08:39), offering call and singing/music (03:08:39–03:10:35), and a brief healing-ministration fragment at the very end (03:10:35–03:10:56, "in less than seven days, let that growth disappear. Let her go"); all skipped.
+- Audience sounds/responses ("Yes sir", "Hallelujah", "Amen", laughter, screaming markers) removed throughout.
+- Audience sounds removed throughout; scriptures appearing only inside skipped testimonies, jokes or declarations are excluded from scriptures.md.
+
+## Gaps and uncertainties
+- The first forty-two minutes are opening worship, thanksgiving and prayer with no teaching; teaching is interleaved with two testimonies early on, whose embedded general points were kept and personal stories omitted.
+- Greek terms (dechomai, lambano family, dikaiosune, gnosis) were decoded from garbled caption forms matching his own glosses; the dunamis/glory-realm Greek terms at about 02:54 remain uncertain and carry the body's 3 [unclear] markers.
+- Reference corrections: 2 Corinthians 1:20 was captioned/said as "1 Corinthians 3"; the Galatians 4 allegory was located by him in Romans 4; Acts 1:8 was captioned "Acts 18" and Acts 10:38 as "Mark 10:38" — true references kept and noted.
+- Several anecdote names, place-names and joke terms are unrecoverable from captions and were rendered generically or omitted where they carried no teaching content; see corrections.md.
+- One verbatim repeat pass (Luke 24:49 / Acts / Galatians 3:29, about 01:48–01:50) was condensed to avoid duplication while preserving content.

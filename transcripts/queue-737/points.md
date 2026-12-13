@@ -1,0 +1,150 @@
+# Notable Points — Paul, an Apostle of Jesus Christ by the Will of God
+Speaker: Apostle Borngreat Clement · Uploaded 18 June 2026 · Preaching 18:52 – 02:24:25
+
+## Points
+- **You are His workmanship** — Believers are created in Christ Jesus, are not alone, and have been taken to a realm where the arrows of the enemy cannot access them.
+- **Expository study** — The study raises disciplined end-time disciples who understand the basis of Scripture for themselves and reach their generation, because God's people perish for lack of knowledge (Hosea 4:6) and must follow on to know (Hosea 6:3).
+- **Study, do not fight** — Study to show yourself approved (2 Timothy 2:15), knowing we all know in part (1 Corinthians 13:9); do not reply to teachings with anger, but use light to expose darkness in love.
+- **How the Colossian church began** — Epaphras, a product of Paul's Ephesus school of Tyrannus (Acts 19:9-10), returned to Colosse so others would receive the same light, and the church was birthed.
+- **A church in the house** — Colossians 4:15 salutes Nymphas and the church in his house, the pattern of today's home-cell system.
+- **Exchange the epistles** — Colossians 4:16: the letter read at Colosse must also be read at Laodicea, and vice versa; the word is not specific to one church, and believers must humbly receive what others know.
+- **Take heed to the ministry** — Colossians 4:17: Archippus, and every believer by name, must take heed to the ministry received in the Lord and fulfil it; born again is a calling, and neglecting God's word makes a performance God.
+- **Remember my bonds** — Colossians 4:18: Paul wrote chained in prison for the gospel, so free believers must fulfil their ministry, assisted by workers as he was assisted.
+- **Circumcision and the seal** — Circumcision was God's seal with Abraham that his seed would cover the earth; today the born again are the circumcision of the spirit, and what matters is being in Christ.
+- **Paul, an apostle, small letter** — Colossians 1:1: Paul was not conscious of title per se; the title is nice, but bishop, doctor and apostle title-consciousness is a modern move, and we are not after your title.
+- **Pursue Him, not title** — It will not be long before attention shifts from the gospel into what does not concern the gospel; do not pursue title, pursue Him, and when you get Him your title will be defined.
+- **The seven and the twelve** — When seven men full of the Holy Ghost were chosen (Acts 6), Philip and Stephen did more exploits than the twelve who stayed in Jerusalem arguing, a warning against headquarters and title pursuit.
+- **A Jew–Gentile mixture** — Colossae mixed Jewish legalism with Gentile philosophy, so Paul addressed the philosophers (Colossians 2:5-8) and told legalists the law they forced on new brethren was nailed to the cross (Colossians 2:14-15).
+- **Saul and Paul** — Paul's dual name and citizenship were wisdom, not compromise: he became all things to communicate the gospel (1 Corinthians 9:22), and escaped in a basket (Acts 9:25) when the Spirit said escape.
+- **Faith grows by light** — Faith has levels and is grown into, not assumed; taking drugs while faith is growing does not mean one is not a new creation, because there is room for building up yourself (Jude 1:20).
+- **Sensitivity to the Holy Spirit** — Bishop Benson's window escape and the Apostle's own Kaduna armed-robber encounter teach escaping when God says escape and confronting on other occasions; thanks be to God who always causes us to triumph (2 Corinthians 2:14).
+- **Consistency and programming the body** — The body must be programmed by consistency into prayer, healing and the Spirit's leading, rather than being ruled by emotion.
+- **Grace according to measure** — Ephesians 4:7: nobody is empty, every believer has a grace and a fixed measure, and comparing measures has killed many through assumption; your measure is your measure.
+- **He gave some** — Ephesians 4:11: apostles, prophets, evangelists, pastors and teachers are Christ's giving, not self-taken titles, and every office must teach to extend its calling.
+- **Fulfilment, not success** — Fulfil the ministry you received (2 Timothy 4:5; Colossians 4:17): success is not a kingdom definition, fulfilment is, and exceeding your measure will not last.
+- **With Him, then sent** — Mark 3:14: a calling, a place of fellowship with Him, and sending as assignment; fellowship stirs the capacity to stay in touch with Him.
+- **Depth in one verse** — Ezekiel 47's measured waters rise while the measurement never changes, because the Word cannot change (Matthew 24:35); quoting many Scriptures sometimes is a sign of shallowness, and one verse can be for one year.
+- **He gave men as gifts** — Ephesians 4:8, framed by one body, one Spirit, one Lord (Ephesians 4:4-6): the gift is the man first, so your pastor is your gift, the total package, before prophecy or healing.
+- **Receive the prophet** — Matthew 10:41-42: receiving a prophet in the name of a prophet brings a prophet's reward; receive the man totally, like buying the whole egg for the yolk.
+- **Gifts without repentance** — Romans 11:29: God does not take the gift back, so a gift can function even when the carrier is out of tune if the receiver's faith pulls it, as Lucifer kept his gift.
+- **Reverse gear only** — The devil's corrupted anointing leaves him only reverse gear to take people backward, but the power given to the believer (Luke 10:19) has forward gears, and greater is He that is in us (1 John 4:4).
+- **An apostle of the Lord, not of men** — No one becomes an apostle by the will of men; it has to be by the will of God, so men's rating or condemnation cannot settle your case — take it back to God and leave men out of the equation.
+- **Come boldly** — Ananias wanted to tell Jesus Paul was a murderer, but Jesus refused condemnation; if you fall into error again, come boldly back to God (Hebrews 4:16) as often as needed.
+- **Seated, yet in bonds** — Believers are seated with Christ in heavenly places (Ephesians 2:6), words Paul wrote from prison chains while saying remember my bonds (Colossians 4:18); you can create your world and live in it.
+- **Perfecting of the saints** — Ephesians 4:12 is continuous present tense: the saints are in process until the rapture, so patience is required, and the fivefold equip the saints to do the work of ministry themselves.
+- **An apostle, not the apostle** — God has seven thousand who have not bowed to Baal (1 Kings 19:18); apostles are sent ones who break frontiers and hard ground wherever they land.
+- **Licence to speak** — Acts 21:39-40: Paul asked licence to speak as a citizen of no mean city; end-time short attention spans must not stop believers listening, reading long, or focusing on Jesus.
+- **Revival is discipleship** — Revival is not a stadium jamboree but discipleship one on one; check the burden, for people bringing you a similar problem you solve is a calling, and you cannot quit ministry unless you quit God first.
+- **Ananias and the territory** — Acts 9:3: a hidden intercessor charged Damascus with prayer until Saul could not cross it; there is a vacancy in the spirit for such custodians, whose prayer aura grows from region to world.
+- **Rod and staff** — A genuine father carries a cane, not only ice cream, and the rod and staff comfort (Psalm 23:4); everybody loves an ice-cream seller, but they do not love a cane carrier.
+- **Saul, Saul** — Acts 9:4-6: a sinner heard God, so sin does not stop God talking to you; kicking against the pricks only hurts the kicker.
+- **A chosen vessel** — Acts 9:15-16: Jesus Himself confirms Paul's apostleship, with suffering as part of the calling; Ananias's rumour (Acts 9:13-14) was refused, for Jesus does not listen to rumour.
+- **Signs follow believers** — Mark 16:17: perfected saints heal the sick and cast out demons; you are a member of the body of Christ, not of a church, raised as a minister, not merely a member.
+- **A chosen generation** — 1 Peter 2:9 and Matthew 5:14: let them call you all manner of name, you are a chosen vessel, the light of your generation and society.
+- **Paul's own account** — Acts 26:1-21: happy in chains, judged for the hope of the promise, made a minister and witness to open Gentile eyes, not disobedient to the heavenly vision, and seized in the temple for preaching repentance.
+- **Righteous in Christ** — Romans 10:1-4, 2 Corinthians 5:21 and Isaiah 54:13, 17: Jesus sees you as Himself irrespective of weakness, and no weapon formed against you shall prosper.
+- **Chosen, not self-chosen** — You have not chosen me, but I have chosen you (John 15:16), spoken in Kaduna on 4 June 2004; a call is received from Jesus, not conferred by men.
+- **Translated into light** — Colossians 1:13: delivered from darkness into the kingdom of His Son, turning from darkness to light happens through teaching, and Christ is the message and the common ground.
+- **No condemnation** — Romans 8:1: a minister who falls must ask mercy, not self-condemn, and keep following the light until habits lose control.
+- **Signs of an apostle** — 2 Corinthians 12:12-13: first all patience, then signs, wonders and mighty deeds; every calling is for people, so bring yourself out of the equation.
+- **By revelation** — Galatians 2:1-2: apostles are carriers of revelation, and Paul communicated his gospel privately to those of reputation, in wisdom about where and when to speak.
+- **Know your jurisdiction** — Galatians 2:7-9: the gospel of the uncircumcision to Paul, of the circumcision to Peter; know your boundary and stay there, for grace must be seen by others, not self-declared.
+- **Once blind, now I see** — John 9:25: do not investigate a man of God's downfall instead of your own house; the lame man's healing was meant for Peter (Acts 3), so do not fake a miracle.
+- **Confrontation in love** — Galatians 2:11-14: Paul confronted Peter's withdrawal from Gentiles; apostolic teaching confronts in love, and correction must be received in humility.
+- **Prophets paired with teachers** — Acts 13:1-2: God pairs prophets and teachers so teaching balances prophetic excess; from casting lots for Matthias (Acts 1) to hearing the Holy Ghost, the church grew — you will grow.
+
+## Scripture references
+- Ephesians 2:10 — "his workmanship, created in Christ Jesus" (quoted in substance, unnamed)
+- Hosea 4:6 — "my people perish for lack of knowledge" (cited and partly quoted)
+- Hosea 6:3 — "if you follow on to know" (quoted in substance, chapter cited)
+- 2 Timothy 2:15 — "study to show yourself approved" (quoted in substance, unnamed)
+- 1 Corinthians 13:9 — "we all know in part" (quoted in substance, unnamed)
+- Acts 19:9-10 — school of Tyrannus, Epaphras discipled (chapter cited, described)
+- Colossians 4:15 — Nymphas and the church in his house (read and expounded)
+- Colossians 4:16 — epistles exchanged with Laodicea (read and expounded)
+- Colossians 4:17 — "take heed to the ministry... that thou fulfil it" (read and expounded; once recalled as verse 16)
+- Colossians 4:18 — "remember my bonds. Grace be with you" (read and expounded)
+- Genesis 17:10-11 — circumcision covenant with Abraham (alluded to, narrowed)
+- Philippians 3:3 — "we are the circumcision" (quoted in substance, unnamed)
+- Colossians 1:1 — "Paul, an apostle of Jesus Christ by the will of God" (anchor text, read and expounded)
+- Colossians 1:2 — grace and peace to the saints at Colosse (read, not expounded)
+- Acts 6:3-6 — seven men chosen, hands laid on them (chapter cited, described, narrowed)
+- Colossians 2:5-8 — Paul addressing the philosophers (referenced, not quoted)
+- Colossians 2:14-15 — the law nailed to the cross (quoted in substance)
+- Jude 1:20 — "building up yourself" (quoted in substance)
+- 1 Corinthians 9:22 — "I became all things" (quoted in substance, unnamed)
+- Acts 9:25 — Paul lowered in a basket (described, reference not given)
+- 2 Corinthians 2:14 — "thanks be to God who always causes us to triumph" (quoted in substance, unnamed)
+- Ephesians 4:7 — grace according to the measure of the gift of Christ (read and expounded)
+- Ephesians 4:11 — "he gave some, apostles; and some, prophets" (read and expounded)
+- 2 Timothy 4:5 — "fulfil the ministry" (quoted in substance, unnamed)
+- Mark 3:14 — ordained twelve, to be with Him and be sent (quoted in substance)
+- Ezekiel 47:3-5 — waters measured a thousand cubits (chapter cited, described, narrowed)
+- Matthew 24:35 — heaven and earth pass, His word remains (quoted in substance, unnamed)
+- Ephesians 4:4-6 — one body, one Spirit, one Lord, one God and Father (read aloud)
+- Ephesians 4:8 — "he gave gifts unto men", men as gifts (read and expounded)
+- Matthew 10:41-42 — receiving a prophet, a prophet's reward (quoted in substance; he said John chapter 10)
+- Romans 11:28-29 — gifts and calling without repentance (cited, verse 29 quoted)
+- Luke 10:19 — "I give unto you power" (quoted in substance)
+- 1 John 4:4 — "greater is he that is in you" (quoted in substance, twice)
+- Hebrews 4:16 — "come boldly" (quoted in substance)
+- Ephesians 2:6 — seated with Christ in heavenly places (quoted in substance; he named Colossians 2)
+- Ephesians 4:12 — "for the perfecting of the saints" (read and expounded)
+- John 3:16 — named as an example of teaching depth (mentioned, not expounded)
+- 1 Kings 19:18 — seven thousand who have not bowed to Baal (quoted in substance)
+- Acts 21:39-40 — Paul asks licence to speak (read and expounded)
+- Acts 9:3 — light from heaven near Damascus (read and expounded)
+- Psalms 23:4 — "thy rod and thy staff they comfort me" (quoted in substance)
+- Acts 9:4-6 — "Saul, Saul, why persecutest thou me?" (read and expounded)
+- Acts 9:15-16 — "he is a chosen vessel unto me" (read and expounded)
+- Mark 16:17 — "these signs shall follow them that believe" (quoted in substance)
+- Acts 9:13-14 — Ananias reports Saul's evil (read and expounded)
+- 1 Peter 2:9 — "a chosen generation, a royal priesthood" (quoted in substance)
+- Matthew 5:14 — "ye are the light of the world" (quoted in substance)
+- Micah 5:2 — Bethlehem birthplace prophecy (alluded to; he named Isaiah)
+- 1 Corinthians 15:45 — first Adam and last Adam (alluded to in substance)
+- Acts 26:1-21 — Paul's own account of his apostleship (read in stages and expounded)
+- Romans 10:1-4 — righteousness by faith (cited by reference only)
+- 2 Corinthians 5:21 — made the righteousness of God in Him (cited by reference only)
+- Isaiah 54:13 — taught of the Lord, great peace (cited by reference only, as spoken)
+- Isaiah 54:17 — no weapon formed shall prosper (cited by reference only)
+- John 15:16 — "ye have not chosen me, but I have chosen you" (quoted in substance)
+- Colossians 1:13 — translated into the kingdom of His Son (quoted in substance)
+- Romans 8:1 — "no condemnation to them which are in Christ Jesus" (quoted in substance)
+- 1 Corinthians 9:1 — "am I not an apostle?" (requested by reference only, not read)
+- 2 Corinthians 12:12-13 — signs of an apostle, first patience (read and expounded)
+- Galatians 2:1-2 — went up by revelation (read and expounded)
+- Galatians 2:7-9 — gospel of the uncircumcision and of the circumcision (read and expounded)
+- John 9:25 — "once blind, but now I see" (quoted in substance)
+- Acts 3:6-7 — Peter raises the lame man (referenced in substance, narrowed)
+- Galatians 2:11-14 — Paul confronts Peter (described in substance)
+- Acts 13:1-2 — prophets and teachers at Antioch, "separate me Barnabas and Saul" (read and expounded)
+- Acts 1:23-26 — Matthias chosen by lot (described in substance, narrowed)
+
+## Key quotes
+- "The Bible is not a newspaper."
+- "Born again is a calling."
+- "Take heed to the ministry, not what Satan is doing in your life, not what men are saying."
+- "Do not pursue title; pursue Him. When you get Him, your title will be defined."
+- "Why carry a title you cannot defend?"
+- "We are not called to trend."
+- "Faith is not boldface; you grow into it."
+- "Nobody is empty on earth."
+- "Your measure is your measure."
+- "We are not called to succeed in ministry. Success is not a definition in our kingdom, but fulfilment is a definition."
+- "Quoting many Scriptures sometimes is a sign of shallowness. When you have depth in the kingdom, one verse can be for one year."
+- "He gave men as gifts."
+- "No one becomes an apostle by the will of men. It has to be by the will of God."
+- "Take your case back to God your Maker. Leave men out of the equation."
+- "You can create your world and live in it."
+- "Revival is not the gathering of a stadium jam. We are talking about discipleship, one on one."
+- "Jesus does not listen to rumour."
+- "Let them call you all manner of name; you are a chosen vessel."
+- "You are a member of the body of Christ. You are not a member of any church."
+- "Jesus sees you as himself, irrespective of your weakness."
+- "Do not be disobedient to the heavenly vision."
+- "Apostles are carriers of revelation."
+- "The common ground is Christ."
+- "Know your boundary and stay there. Do not go to where God did not call you."
+- "Do not fake a miracle. Be yourself."
+- "You will grow. You too, you will grow."

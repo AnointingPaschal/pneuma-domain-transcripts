@@ -1,0 +1,92 @@
+# Notable Points — Hindrances to Flourishing
+Speaker: Apostle Borngreat Clement · Uploaded 8 June 2026 · Preaching 54:37 – 02:53:53
+
+## Points
+- **Everything about God is a consciousness** — When we gather, we do not gather for nothing; believers who peg God's activity to Sunday skip their blessing on ordinary days, because His mercies are new every morning and every day carries a fresh existence of God.
+- **Review your value system** — Begging for birthday posts and watching who posts your picture is the mark of a purposeless life; if you are relevant, you do not need to ask, they will pray for you, and enemies are often first to post you.
+- **Desire discernment of spirit** — The goal of God is to bring you to a place of fellowship, not to be an avenue to get things; with discernment you can read the heart of people even as you sit.
+- **The Bible cost lives** — In the beginning was the Word, long before recent alphabets; the same Bible believers no longer read cost a lot of people their lives.
+- **You become who you think about** — The enemy is real, but more real is Jesus; focus on Jesus and you are transformed into Him, and you can package your life so that every day a gift comes, for flourishing is a calibration of the mind.
+- **More than conquerors, unmoved** — Rumour and gossip partition the heart and steal the harvest; like Paul, none of these things should move a man whose kingdom movement is within him.
+- **Character is a seed** — Every attitude is a seed, and the only seed you sow is not money; character is a seed, and as with an apple, you can count the seeds in the fruit but never the fruits in the seed.
+- **Made His righteousness** — The highest human goodness is like a filthy rag before the Lord, and nobody can be good by God's standard, but He made the believer His righteousness.
+- **Leave church, enter the kingdom** — Do not use doctrine to fight one another; Nicodemus came secretly, as ministers still do, and Jesus' answer is to enter the kingdom, for a church person can never go far.
+- **Virtue makes the journey move** — Patience, temperance and the other fruit are ingredients neglected while believers only pray against enemies; most preachers fear preaching character because they will lose the millionaires, and church honours bought with money do not make a man flourish.
+- **Firmness and confidence in ordinances** — God may promise riches or a child and still require ten years of patience; running to fifteen altars in three months leaves a man not knowing which altar produced his testimony.
+- **Know your wiring** — Ministry is all about knowing your wiring; do not try to be like another man, else you lose your consecration, and be sensitive even in ministering to people not to take the place of God.
+- **Horn, oil, then flourishing** — The horn, a symbol of power for defence and identification, is exalted like a city on a hill, fresh oil is poured, and then the righteous man flourishes like the palm tree, which bounces back under pressure, wastes nothing, and knows no dry season.
+- **Hindrance one: no house of planting** — Those planted in the house of the Lord flourish in His courts; many do not flourish for lack of a house of planting and of fatherhood, for planting is an ordinance, not a denomination, and uprooting a seed kills it.
+- **A father is always right** — Peter fished all night, yet said, nevertheless at thy word; Eli no longer heard as before, yet guided Samuel to answer; drop age, connect to the spirit, plant yourself in the ground of fathers, and as they rise, you rise.
+- **Planting has timing** — Even transplanting has timing in agriculture; God does not give fatherhood based on popularity, and He can cause you to meet your father when both of you are just starting.
+- **Hindrance two: lack mentality** — A pastor's mentality rubs off on his people: stinginess, fear, boldness or favour; it is lack of faith in God that makes a man stingy, not a demon, and Philip failed Jesus' test with two hundred pennyworth while Andrew spotted the boy's lunch.
+- **The army of God** — God's army is not only ordained ministers but bankers, entrepreneurs and people on the streets ready to carry fire, as Philip the evangelist turned Samaria upside down and settled fruitful with prophesying daughters.
+- **Prophecy confirms, not informs** — Agabus only confirmed what Jesus had already told Ananias about Paul, so equip yourself with the word settled in heaven and bad news will not wear you down.
+- **Hindrance three: counsel, way and seat** — Blessed is the man who walks not in the counsel of the ungodly, stands not in the way of sinners, and sits not in the seat of the scornful; bloggers and comedians mocking the things of the Spirit are that seat, and a guest minister does not grow a church.
+- **Not called to trend** — He has been trending before he was born, and nothing is new before God; the coat of many colours is one man carrying prophetic, teaching and evangelistic anointing together, which draws hatred.
+- **Hindrance four: lack of wisdom** — After gift and anointing, a man needs wisdom: God filled craftsmen and Bezalel with the spirit of wisdom, and Moses' power ministry imparted wisdom, not power, to Joshua, so that Israel hearkened to him.
+- **Wisdom makes men hearken** — Uniqueness draws people to listen, fame spreads like rumour by the wisdom of God, and God does not need haters' permission to bless a man; be patient, do not rush books or online exposure, and do not comment on other ministers' troubles, for the accuser of the brethren will set the same examination paper for you.
+- **Personality over system** — There is a uniqueness on a man that causes men to come and listen; it is not a system, and the end-time move of God is personality in the system, no longer system-running.
+
+## Scripture references
+- Lamentations 3:22-23 — mercies new every morning (quoted in substance)
+- 1 Corinthians 1:9 — God is faithful, called into fellowship (quoted in part)
+- John 1:1 — in the beginning was the Word (quoted in part)
+- Psalm 92:12 — the righteous shall flourish like the palm tree (quoted in substance)
+- Romans 8:37 — more than conquerors (quoted in substance)
+- Acts 20:24 — none of these things move me (quoted in substance)
+- Isaiah 64:6 — goodness like a filthy rag (quoted in substance)
+- 2 Corinthians 5:21 — made His righteousness (quoted in substance)
+- John 3:1-2 — Nicodemus came to Jesus by night (narrated in substance)
+- Galatians 5:22-23 — patience, temperance and the fruit (quoted in substance)
+- Colossians 1:27 — Christ in you (quoted in substance)
+- Psalm 92:10 — horn exalted, anointed with fresh oil (quoted in substance)
+- Psalm 92:11 — eye sees desire on enemies (quoted in substance)
+- Matthew 5:14 — city set on a hill (quoted in substance)
+- Acts 4:13 — they had been with Jesus (quoted in substance)
+- Isaiah 20:2-3 — prophet naked three years as a sign (quoted in substance)
+- Hosea 1:2 — commanded to marry a harlot (quoted in substance)
+- Joshua 1:8 — this book of the law shall not depart (quoted in substance)
+- Psalm 91:5 — arrow that flies by day (quoted in substance)
+- Proverbs 24:16 — righteous falls seven times and rises (quoted in substance)
+- 1 Samuel 17:34-36 — David, the bear and the lion (quoted in substance)
+- Psalm 92:13 — planted in the house of the Lord (quoted; topic verse)
+- Isaiah 61:3 — trees of righteousness, the planting of the Lord (quoted in substance)
+- Luke 5:4-5 — nevertheless at thy word (quoted in substance)
+- 1 Samuel 3:9-10 — speak, thy servant heareth (quoted in substance)
+- John 6:5-9 — Philip, Andrew and the boy's lunch (quoted in substance)
+- John 14:8-9 — show us the Father (quoted in substance)
+- Acts 6:3-5 — the seven appointed, Philip and Stephen (quoted in substance)
+- Acts 8:5-8 — Philip in Samaria (quoted in substance)
+- Acts 21:8-13 — Philip's daughters, Agabus and Paul (quoted in substance)
+- Acts 9:15-16 — Paul shall suffer for His name (quoted in substance)
+- Psalm 119:89 — thy word is settled in heaven (quoted in substance)
+- Psalm 1:1 — counsel of the ungodly, way of sinners, seat of the scornful (quoted in substance)
+- Genesis 37:3 — Joseph's coat of many colours (quoted in substance)
+- Exodus 28:3 — wise-hearted, filled with the spirit of wisdom (quoted)
+- Exodus 31:3 — Bezalel filled with the Spirit in wisdom (quoted)
+- Deuteronomy 34:9 — Joshua full of the spirit of wisdom (quoted)
+- Luke 4:14 — returned in the power of the Spirit, fame went abroad (quoted in substance)
+- Ephesians 2:2 — prince of the power of the air (quoted in substance)
+- Revelation 12:10 — accuser of the brethren (quoted in substance)
+
+## Key quotes
+- "Everything about God is a consciousness."
+- "If you are relevant, you do not need to ask; they will pray for you."
+- "The goal of God is to bring you to a place of fellowship."
+- "You definitely become who you think about."
+- "The enemy is real, but more real is Jesus."
+- "Every attitude is a seed. Character is a seed."
+- "Do not use doctrine to fight one another. That is why you must leave church and come into the kingdom."
+- "Ministry is all about knowing your wiring. Don't try to be like another man, else you lose your consecration."
+- "Many people are not flourishing because of lack of house of planting."
+- "Wisdom is superior to anointing. Many people are anointed and gifted; they have no wisdom."
+- "Planting has timing. Even transplanting has timing in agriculture."
+- "It is lack of faith in God that makes you stingy; it is not a demon."
+- "May every prophecy be confirmation, not information."
+- "A guest minister does not grow a church. There are protocols of the kingdom that grow a church."
+- "I am not called to trend. Nothing is new before God."
+- "After your gift and anointing, you need wisdom."
+- "Moses had a power ministry, but when he laid his hand on Joshua, it was not power that came on Joshua; it was wisdom."
+- "God does not need their permission to bless you."
+- "Do not draw a battle that is not necessary."
+- "There is a uniqueness on a man that causes men to come and listen. It is not a system."

@@ -1,0 +1,139 @@
+# Notable Points — The Righteous Shall Flourish Like the Palm Tree
+Speaker: Apostle Borngreat Clement · Uploaded 7 June 2026 · Preaching 01:18:45 – 03:55:06
+
+## Points
+- **Coming to God is participation** — Believers transact in words in His presence; being silent is not a sign of being more spiritual but a lack of understanding, and phone addiction must be reduced for sweet fellowship with the Lord.
+- **Design your Spirit style** — The Holy Spirit abides in the believer forever (Hebrews 13:5), so acquaint yourself with Him and build God into every part of your system; that is how to be free from religion.
+- **It is time to access flourishing** — Psalm 92:12, "The righteous shall flourish like the palm tree," is a promise that was futuristic in David's time, because no man could yet be righteous and the Mosaic code could not produce righteousness.
+- **Drop the VIP mentality** — Even if you have raised fifteen dead bodies, be humble and let God visit you; do not depend on gift and anointing, which can introduce you but cannot sustain you.
+- **Trending is an error** — Crowds rushing in for benefits rush out, as when Jesus fed the multitude and then taught on eating His flesh (John 6); there is one thing that cannot change, and that is God's word.
+- **Morality is not the gospel** — A code of conduct is still not the gospel; the gospel focuses on Jesus, and persecution is the lifestyle of the kingdom, with peace given in tribulation (John 14:27; John 16:33; James 1:2).
+- **You already made heaven** — Believers are seated with Christ in heavenly places (Ephesians 2:6), in the very place Satan eyed when he said, "I will exalt my throne" (Isaiah 14:13–14); give commands to the devil from that seated place.
+- **Who is the righteous man?** — A righteous man is not a man who keeps rules and regulations; Jesus was made sin for us in an exchange so that we might be made the righteousness of God in Him (2 Corinthians 5:21), and righteousness is first of all a gift (Romans 5:17).
+- **Be, know, function** — Moses was made a god to Pharaoh (Exodus 7:1) and knew it; "Ye are gods" (Psalm 82:6; John 10:34–35) means it is one thing to be a god, another to know, and another to function as one.
+- **Prayer arranges time and chance** — Prayer does not make God do anything; on the altar of prayer the believer arranges future helpers and connections, so Ecclesiastes 9:11's time and chance fall into place.
+- **Born into the spirit** — Tarrying had a location (Acts 1:4); you are not trying to enter the spirit, you are born into the spirit, and fasting is fellowship and exercise, not yoke-breaking.
+- **Blood allegiance** — Every blood speaks, but the blood of Jesus speaks better things than Abel's (Hebrews 12:24); at the new birth allegiance is transferred to God's blood.
+- **Forsaken so we are accepted** — Jesus cried, "Why hast thou forsaken me?" (Matthew 27:46) so that believers are accepted in the Beloved (Ephesians 1:6–7), with no more rejection.
+- **No steps, Jesus only** — Jesus is not a step; looking unto Jesus, the author and finisher of our faith (Hebrews 12:2), replaces formulas, MMM-style schemes and money-lender bondage, and giving is where learning to hear God starts, for God so loved that He gave (John 3:16).
+- **Law or faith righteousness** — Keep the whole law and offend in one point and you are guilty of all (James 2:10); Levitical mixture and dress rules (Leviticus 19:19; Deuteronomy 22:5) show no one could keep that system, and self-righteousness is arrogance.
+- **The name swallows religion** — The council forbade Peter and John to speak in Jesus' name because the name swallowed their religion (Acts 4:18); the name of the Lord is a strong tower (Proverbs 18:10), and a genuine prophet teaches.
+- **Trees of righteousness** — Beauty for ashes makes believers trees of righteousness, the planting of the Lord (Isaiah 61:3): trees plural, righteousness singular, because righteousness is a person, and trees produce after their kind without struggle.
+- **Planted by the rivers** — Psalm 1:1–3: do not sit in the seat of the scornful mocking the church and men of God; delight in the law of the Lord and be a tree planted by rivers of water, fruitful, unwithered and prospering.
+- **The reserved tree came as Emmanuel** — Cherubim guarded the tree of life from fallen Adam (Genesis 3:24); that tree is the life Jesus came to give (John 10:10), typed in rod, rock and cloud (1 Corinthians 10:4) and closing Revelation (Revelation 22:2).
+- **When you are born again, you are righteous** — Next is flourishing; God delights in the prosperity of His servant (Psalm 35:27) and gives power to get wealth (Deuteronomy 8:18), and righteousness consciousness is the basis of flourishing.
+- **Glory, not steps** — The glory given to Jesus is given to believers (John 17:22), with all things pertaining to life and godliness already given (2 Peter 1:3); believers are translated from darkness (Colossians 1:13) into marvellous light as a royal priesthood (1 Peter 2:9).
+- **Already blessed** — Ephesians 1:3 captures Psalm 1's blessed man as already blessed, and Ephesians runs seated, walking, warfare — the reverse of sit, stand, walk.
+- **Talk to things** — Say to the mountain (Mark 11:23); all things are yours (1 Corinthians 3:21), the righteous are bold as a lion (Proverbs 28:1), and the kingdom is righteousness, peace and joy in the Holy Ghost (Romans 14:17), righteousness first.
+- **Kingdom activity is seeing** — Elisha's portion depended on seeing (2 Kings 2:9–10); the highest thing the devil can do is blindfold your mind against the word, so see how God sees you.
+- **The palm tree never breaks** — As they cut the palm, it uses the cutting to get taller; palm trees are not affected by drought because the root is down inside, and nothing wastes from a palm tree — leaf, broom, basket, soap, oil, kernel, timber and wine all serve.
+- **Fat and flourishing** — "They shall be fat and flourishing" (Psalm 92:14) is the believer's slogan and description, believed above government promises, and all things work together for good (Romans 8:28).
+- **Making many rich** — Believers have come to Mount Zion (Hebrews 12:22) and, as poor yet making many rich (2 Corinthians 6:10), honour those who labour in the word (1 Timothy 5:17) and receive light from the entrance of the word (Psalm 119:130).
+- **The poor make the rich rich** — The economy of every nation is not meant to make anyone rich; the rich get their money from the poor masses through data, blogging, drugs and consumption, so refuse to be part of the masses and receive divine ideas.
+- **You need a Barnabas** — Barnabas took Paul to Jerusalem and later sought and found him (Acts 11:25–26); pride destroys such relationships, and in this kingdom there is no permanent enemy.
+- **Their righteousness is of Me** — No weapon formed against the believer prospers because their righteousness is of God (Isaiah 54:17), credited as Abraham believed and it was counted for righteousness (Genesis 15:6); God fed murmuring Israel manna (Exodus 16:4), dealt with the serpents (Numbers 21:8–9), and Paul shook off the viper unharmed (Acts 28:3–6).
+- **Avoid fake life and money lenders** — Do not put yourself under pressure or buy on credit to impress; avoid fake life and money lenders, and build real business ideas — tailoring, garri processing, a truck, packaging — as the head and not the tail (Deuteronomy 28:13).
+- **Delivered from the present evil system** — Jesus delivered believers from this present evil world, a failed corrupt system (Galatians 1:4); many believers fight to remain where God delivered them from, in the salary "Laban" system (Genesis 31:41), so have a business while you are working and do not leave yourself for government.
+- **Hold on to God's word** — There is a price for ignorance; study the Bible as if you have an exam, refuse the seat of discomfort where mockers sit, and let your view come from the word, not the aeon.
+
+## Scripture references
+- Hebrews 13:5 — "I will never leave thee, nor forsake thee" (quoted in substance)
+- Psalm 92:12 — "The righteous shall flourish like the palm tree" (main text, read)
+- John 6:53 — eating Christ's flesh and drinking His blood (narrated, quoted in substance)
+- John 14:27 — "My peace I give unto you" (quoted in substance)
+- John 16:33 — tribulation in the world, Christ has overcome (quoted in substance)
+- James 1:2 — "count it all joy" (quoted in substance)
+- Ephesians 2:6 — seated with Christ in heavenly places (quoted in substance)
+- Isaiah 14:13–14 — "I will exalt my throne" (quoted in substance)
+- 2 Corinthians 5:21 — made sin for us, made the righteousness of God (quoted, repeated)
+- Exodus 7:1 — Moses made a god to Pharaoh (quoted in substance)
+- Psalm 82:6 — "Ye are gods" (quoted in substance)
+- John 10:34–35 — "If he called them gods" (quoted in substance)
+- Romans 5:17 — abundance of grace and gift of righteousness (quoted in substance)
+- Ecclesiastes 9:11 — time and chance (quoted in substance)
+- Acts 1:4 — tarry in Jerusalem (quoted in substance)
+- Matthew 17:2 — the Transfiguration glory (narrated, quoted in substance)
+- Exodus 7:10–12 — Moses' serpent swallowing the magicians' serpents (narrated, quoted in substance)
+- Hebrews 12:24 — blood of Jesus speaking better than Abel (quoted in substance)
+- Genesis 4:1 — "Adam knew his wife" (quoted in substance)
+- Matthew 27:46 — "Why hast thou forsaken me?" (quoted in substance)
+- Ephesians 1:6–7 — accepted in the Beloved (quoted in substance)
+- Hebrews 12:2 — looking unto Jesus, author and finisher of faith (quoted in substance)
+- John 3:16 — "God so loved the world, that he gave" (quoted in substance)
+- James 2:10 — offend in one point, guilty of all (quoted in substance)
+- Leviticus 19:19 — diverse sorts / mixture laws (cited loosely, quoted in substance)
+- Deuteronomy 22:5 — woman not wearing what pertains to a man (quoted in substance)
+- Acts 4:18 — council forbidding speech in Jesus' name (narrated, quoted in substance)
+- Proverbs 18:10 — name of the Lord a strong tower (quoted in substance)
+- Isaiah 61:3 — trees of righteousness, planting of the Lord (quoted in substance)
+- Psalm 1:1–3 — tree planted by rivers of water (read and revisited)
+- Genesis 3:24 — cherubim guarding the tree of life (quoted in substance)
+- John 10:10 — "I am come that they might have life" (quoted in substance)
+- 1 Corinthians 10:4 — the Rock that followed Israel (quoted in substance)
+- Revelation 22:2 — tree of life bearing fruit, leaves for healing (quoted in substance)
+- Psalm 35:27 — God delighting in His servant's prosperity (quoted in substance)
+- Deuteronomy 8:18 — power to get wealth (quoted in substance)
+- John 17:22 — glory given to believers (quoted in substance)
+- 2 Peter 1:3 — all things pertaining to life and godliness (quoted in substance)
+- Colossians 1:13 — delivered from darkness, translated into the kingdom (quoted in substance)
+- 1 Peter 2:9 — royal priesthood, peculiar people, marvellous light (quoted in substance)
+- Ephesians 1:3 — blessed with all spiritual blessings (quoted in substance)
+- Mark 11:23 — say to the mountain (quoted in substance)
+- 1 Corinthians 3:21 — all things are yours (quoted in substance)
+- Proverbs 28:1 — righteous bold as a lion (quoted in substance)
+- Romans 14:17 — righteousness, peace and joy in the Holy Ghost (quoted in substance)
+- 2 Kings 2:9–10 — Elisha seeing Elijah taken (quoted in substance)
+- 1 Timothy 5:17 — double honour for labour in the word (quoted in substance)
+- Hebrews 12:22 — come to Mount Zion (quoted in substance)
+- 2 Corinthians 6:10 — as poor, yet making many rich (quoted in substance)
+- Psalm 119:130 — entrance of Thy words giveth light (quoted in substance)
+- Romans 8:28 — all things work together for good (quoted in substance)
+- Acts 11:25–26 — Barnabas seeking and finding Saul (narrated, quoted in substance)
+- Isaiah 54:17 — no weapon prospering, righteousness of Me (read)
+- Genesis 15:6 — Abraham believed, counted for righteousness (quoted in substance)
+- Exodus 16:4 — manna rained from heaven (quoted in substance)
+- Numbers 21:8–9 — brazen serpent lifted up (quoted in substance)
+- Acts 28:3–6 — Paul shaking off the viper (narrated, quoted in substance)
+- Deuteronomy 28:13 — head and not the tail (quoted in substance)
+- Galatians 1:4 — delivered from this present evil world (read)
+- Acts 19:27 — Diana of the Ephesians (quoted in substance)
+- Genesis 31:41 — Jacob's fourteen and six years with Laban (quoted in substance)
+- Psalm 92:14 — fat and flourishing (quoted in substance)
+
+## Key quotes
+- "Being silent is not a sign that you are more spiritual; it is a lack of understanding."
+- "I build God into every part of my system. That is how to be free from religion."
+- "Drop your VIP mentality. Even if you have raised fifteen dead bodies, be humble and let God visit you."
+- "Do not ever depend on gift and anointing in your life. It can only introduce you, but it cannot sustain you."
+- "Trending is an error; it does not last."
+- "There is one thing that cannot change, and that is God's word."
+- "Morality is not the gospel. A code of conduct is still not the gospel. The gospel focuses on Jesus."
+- "Persecution is the lifestyle of the kingdom."
+- "You cannot make heaven; you already made it."
+- "I flourish for a living. I do flourishing, and it is not a prayer point; it is my description: the righteous."
+- "Righteousness in the New Testament is not first of all a doing; it is first of all a gift."
+- "Prayer does not make God do anything. Prayer is an avenue where you, in the earth realm, make things happen for yourself."
+- "It is one thing to be a god. It is another thing to know. It is another thing to function as one."
+- "You are not trying to enter the spirit; you are born into the spirit."
+- "He was forsaken so that I can be accepted."
+- "Satan will never tell you to give; that is where to start learning how to hear from God."
+- "Once you know you are righteousness, you flourish."
+- "If I stand on self-righteousness, that is arrogance."
+- "You cannot achieve righteousness by law."
+- "Trees, plural; righteousness, singular. But this righteousness we are talking about is a person."
+- "When you are born again, you are righteous. Next is flourishing."
+- "Righteousness consciousness is the basis of flourishing."
+- "You have spoken to God so much about your problem, but you have not yet been taught how to talk to things."
+- "The highest thing the devil can do to a believer is to blindfold your mind against the truth of the Word."
+- "A palm tree never breaks under pressure of cutting; as they are cutting it, it is using it to get taller."
+- "The palm tree has no wastage. Nothing wastes from a palm tree."
+- "The poor make the rich rich. The rich do not get money from the rich; they get it from the poor masses."
+- "Your condition is not your limitation. It is what your brain cannot hook to heaven to download."
+- "There must be a Barnabas who will take you to Jerusalem."
+- "In this kingdom there is no permanent enemy."
+- "Avoid fake life. Avoid money lenders. I am giving you a clue to a long life."
+- "The economy of every nation is not designed to make anybody rich, so please leave Nigeria out of the game."
+- "Many believers are fighting hard to remain where God delivered them from."
+- "Have a business while you are working. Do not leave yourself for government."
+- "There is a price for ignorance. Wake up; study your Bible; read the Bible as if you have an exam."
+- "Hold on to God's word; live your life from there; let your view come from the Word."

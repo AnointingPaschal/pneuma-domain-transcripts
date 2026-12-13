@@ -1,0 +1,104 @@
+# Notable Points — Secured in Christ
+Speaker: Guest minister (name not stated in the captions) · Uploaded 7 June 2026 · Preaching 54:33 – 02:13:36
+
+## Points
+- **The love that gave redemption** — Jesus was flogged and mocked ("Prophesy, who hit you?"), His visage so marred He no longer looked like a man, and He felt the pain without anaesthesia; only love kept Him on the cross.
+- **The only requirement for salvation** — Romans 10:8-10: believe in the heart that God raised Jesus and confess with the mouth that He is Lord; if you are not sure of your salvation, you cannot be secured in Christ, just as a driver must know where he is going.
+- **Eternal redemption, once for all** — Hebrews 9:12: by His own blood He obtained eternal redemption, "It is finished," with no yearly renewal; everything we do is in the future of the sacrifice, so even tomorrow's sin is handled, and there is no fear in love.
+- **Sealed with the Holy Spirit** — Ephesians 1:13: no man born of a woman can unseal the seal; like a down payment committing a seller, salvation is not in our hands or by our works, good or bad.
+- **Life hid with Christ** — Colossians 3:3-4: God-hidden life is a two-factor authentication no being can find, and since Christ is our life, our actions cannot carry Christ to hell.
+- **Stand on the Word, not testimonies** — God now speaks by His Son, so hell-and-back tapes carry no authority; the rich man was told the living have Moses and the prophets, and heaven and earth pass away but the Word cannot.
+- **Kept from falling** — Jude 1:24: God is able to keep you from falling and present you faultless; you cannot keep or present yourself, and under the law's many commandments no man can be righteous.
+- **A Christian cannot sin** — 1 John 3:9: whosoever is born of God does not commit sin and cannot sin; Romans 7 describes the man under law, while Romans 8:1 declares no condemnation in Christ, and God does not impute trespasses (2 Corinthians 5:19).
+- **The law shows insufficiency** — By law, barbing your hair, mixed fabrics and mixed crops are sins, so heaven would be an empty field; Christ fulfilled the law, works neither save nor condemn, sin is transgression of the law (1 John 3:4), the law is not for a righteous man (1 Timothy 1:9), and sin has no dominion under grace (Romans 6:14).
+- **Know who you are** — Security begins with identity: power to become sons of God (John 1:11-12), the Spirit who raised Christ dwelling in you (Romans 8:11), your body God's temple, the Spirit given without measure and fullness already received — the challenge is consciousness, and stepping out in faith.
+- **One spirit with the Lord** — 1 Corinthians 6:17: the same Holy Spirit is in every believer, with no JSS1 or PhD Holy Spirit; never judge yourself by another man's case, and remember every idle word shall be accounted for.
+- **Children of God, kept by Jesus** — Galatians 3:26: you are not keeping yourself; holiness is a status from God's presence, not a lifestyle achievement.
+- **As He is, so are we** — 1 John 4:17: He is glorified, so we are glorified; He is prosperity, so are we; Jesus already had fish and bread on the fire, giving access to divine provision where the how is not our business; we have life in Him and no business with death.
+- **Know where you are** — Seated in heavenly places in Christ (Ephesians 2:6), having put on Christ (Galatians 3:27), in Christ though physically in a city (Colossians 1:2), placed inside Christ in unapproachable light (1 Timothy 6:16), living and moving in Him (Acts 17:28), and abiding under the shadow of the Almighty (Psalm 91:1), whose shadow does more than Peter's healing shadow.
+- **Who is securing you** — John 10:25-29: no man can pluck His sheep out of Jesus' hand or the Father's hand; Psalm 91:11 adds the angels given charge in all your ways, present whether you do good or mess up because God sent them.
+- **God's attitude to your security** — Psalm 91:14-15: He delivers, sets on high, answers, is with you in trouble and honours you; in 2 Chronicles 20 the battle is not yours but God's, singers praised before the army, enemies destroyed each other and spoil was gathered three days.
+- **Praise removes barriers** — The Lord inhabits the praise of His people; Paul and Silas praised and every prisoner was released, and at Jericho the walls sank so Israel walked straight in.
+- **Too secured to be afraid** — Isaiah 49:24-25: captives of the mighty shall be taken away and the prey of the terrible delivered; the Lord is a mighty terrible One (Jeremiah 20:11) who feeds oppressors with their own flesh (Isaiah 49:26) and will give Egypt for your sake.
+- **Hold your privileges by the Word** — In a brief resumed exhortation inside the ministration: it is always beneficial to go for and stand on the Word of God, for all we have in Christ must be known for yourself.
+
+## Scripture references
+- Luke 22:64 — "Prophesy, who is it that smote thee?" mockery in the flogging (quoted in substance, unnamed)
+- Isaiah 52:14 — "his visage was so marred" (quoted in substance, unnamed)
+- Romans 10:8-10 — confess and believe, the only requirement for salvation (read aloud)
+- Hebrews 9:12 — eternal redemption by His own blood, once (read aloud)
+- John 19:30 — "It is finished" (quoted in substance, unnamed)
+- Hebrews 13:8 — the same yesterday, today and for ever (quoted in substance, unnamed)
+- 1 John 4:18 — no fear in love (quoted in substance, unnamed)
+- Ephesians 1:13 — sealed with the Holy Spirit of promise (read aloud)
+- Colossians 3:3-4 — life hid with Christ in God; Christ our life (read aloud)
+- Hebrews 1:1-2 — God now speaks by His Son (quoted in substance, unnamed)
+- Luke 16:27-31 — the rich man and Lazarus; Moses and the prophets (retold, unnamed)
+- Matthew 24:35 — heaven and earth pass away, the Word cannot (quoted in substance, unnamed)
+- Jude 1:24 — able to keep you from falling (read aloud)
+- John 10:10 — life more abundantly (quoted in substance, unnamed)
+- 2 Corinthians 5:21 — He who knew no sin became sin (quoted in substance, unnamed)
+- 1 John 3:9 — whosoever is born of God cannot sin (read aloud)
+- Romans 7:15 — Paul's struggle under law (quoted in substance, unnamed)
+- Romans 8:1 — no condemnation in Christ Jesus (quoted)
+- Mark 9:23 — to him that believeth all things are possible (quoted in substance, unnamed)
+- 2 Corinthians 5:19 — not imputing their trespasses (read aloud)
+- Leviticus 19:27 — razor on the edges of the head (quoted in substance, unnamed)
+- Leviticus 19:19 — mixed materials and mixed seed (quoted in substance, unnamed)
+- 1 John 3:4 — sin is the transgression of the law (read aloud)
+- 1 Timothy 1:9 — the law is not made for a righteous man (read aloud)
+- Romans 6:14 — sin shall not have dominion over you (quoted)
+- 1 John 1:1 — things handled and tasted (quoted in substance, unnamed)
+- John 1:11-12 — power to become the sons of God (read aloud)
+- Romans 8:11 — the Spirit shall quicken your mortal bodies (quoted)
+- 1 Corinthians 6:19 — your body God's temple (quoted in substance, unnamed)
+- John 3:34 — the Spirit given without measure (quoted in substance, unnamed)
+- John 1:16 — out of His fullness have we received (quoted in substance, unnamed)
+- Colossians 2:10 — complete in Him (quoted in substance, unnamed)
+- 1 Corinthians 6:17 — joined unto the Lord, one spirit (read aloud)
+- Matthew 12:36 — every idle word accounted for (quoted in substance, unnamed)
+- Galatians 3:26 — children of God by faith (read aloud)
+- John 18:9 — of those given Him He loses none (quoted in substance, unnamed)
+- 1 John 4:17 — as He is, so are we in this world (read aloud)
+- Acts 3:13 — God hath glorified His Son Jesus (read aloud)
+- John 13:31 — now is the Son of man glorified (read aloud)
+- John 21:5-11 — fish and bread already on the fire; divine provision (read aloud)
+- Luke 24:39 — a spirit hath not flesh and bones (quoted in substance, unnamed)
+- John 10:9 — He is the door (quoted in substance, unnamed)
+- John 14:6 — He is the way (quoted in substance, unnamed)
+- John 5:21 — the Son quickeneth whom He will (read aloud)
+- John 5:26 — life in Himself given to the Son (read aloud)
+- 2 Timothy 2:15 — study to show yourself approved (quoted in substance, unnamed)
+- Ephesians 2:6 — seated in heavenly places in Christ Jesus (read aloud)
+- Galatians 3:27 — baptized into Christ, put on Christ (read aloud)
+- Colossians 1:2 — brethren in Christ at Colosse (read aloud)
+- 1 Timothy 6:16 — dwelling in unapproachable light (read aloud)
+- Acts 17:28 — in Him we live, move and have our being (read aloud)
+- Acts 5:12-15 — Peter's shadow healing the sick (read aloud)
+- Psalm 91:1 — under the shadow of the Almighty (read aloud)
+- John 10:25-29 — no man can pluck them out of My hand or the Father's hand (read aloud)
+- Psalm 91:11 — angels given charge over thee (read aloud)
+- Psalm 91:14-15 — I will deliver him and honour him (read aloud)
+- 2 Chronicles 20:1-3 — Jehoshaphat sought the Lord (read aloud)
+- 2 Chronicles 20:13-15 — the battle is not yours, but God's (read aloud)
+- 2 Chronicles 20:20-25 — singers before the army; spoil three days (read aloud)
+- Psalm 22:3 — He inhabits the praise of His people (quoted in substance, unnamed)
+- Acts 16:25-26 — Paul and Silas praising; chains broken (quoted in substance, unnamed)
+- Joshua 6:20 — Jericho's walls fell; walked straight in (quoted in substance, unnamed)
+- Isaiah 49:24-25 — captives of the mighty taken away (read aloud)
+- Jeremiah 20:11 — the Lord as a mighty terrible one (quoted in part)
+- Isaiah 49:26 — feed oppressors with their own flesh; mighty One of Jacob (read aloud)
+- Isaiah 43:3 — "I will give Egypt for your sake" (quoted in substance, unnamed)
+
+## Key quotes
+- "If you are not sure of your salvation, you cannot be secured in Christ."
+- "Your salvation is not in your hands."
+- "A Christian cannot sin."
+- "Your works cannot save you, the same way your works cannot condemn you."
+- "Holiness is not a lifestyle. Holiness is a status."
+- "As He is, so are we in this world."
+- "The how is not your business. The why is what you need to know, because you are a son."
+- "You are not holding yourself. You are being held."
+- "The battle is not yours."
+- "We are too secured to be afraid."
+- "The One that is securing us is not smiling when it comes to our security."

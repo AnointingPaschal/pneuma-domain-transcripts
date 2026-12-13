@@ -1,0 +1,121 @@
+# Notable Points — Sparking Up Your Faith: The Faith of God in the New Creation
+Speaker: Apostle Borngreat Clement · Uploaded 15 June 2026 · Preaching 42:54 – 03:06:32
+
+## Points
+- **Sparking up your faith** — Drop your title and anything about your life when you come into His presence, and Jesus will pick you from where you are; the difference between a person and a dead man is breath, so a believer owes God his life.
+- **Humility and spiritual hunger** — Living humbly makes the Lord trust a person with eternal things and revelations beyond human understanding; spiritual hunger is a must in this kingdom and has to be cultivated, and God cannot baptise a person with a realm without hunger in him.
+- **Character is your responsibility** — People under a spell show unforgiveness and an attitude that is not Christlike; God cannot change your character and anointing cannot change your character, for it is your responsibility, and attitude comes before beauty.
+- **Belief plus action equals faith** — To believe means to trust in a thing or a person; when you make your believing system actionable, it is called faith, so passive receiving must give way to actively taking what Jesus has finished on the cross.
+- **Actively take your healing** — Jesus has finished His work and healing has been provided, so the believer seizes it with both hands rather than begging for it; faith is already in you, and the teacher is not giving you faith.
+- **Faith is a force** — The violent take the kingdom by the force of faith, not by clapping or shaking the body; faith has magnitude and direction and magnetises miracles, as the centurion's faith met the faith of Jesus.
+- **Spirituality, not spiritism** — In this kingdom believers are called to spirituality, not spiritism or chanting; God is a Spirit, and whatever is received in the fourth, spiritual dimension can engage the third, physical dimension in line with its fulfilment.
+- **Truth above facts** — Facts report the condition through diagnosis, but truth makes free; by His stripes healing was settled more than two thousand years ago, so picture and meditate on the healed self and stand on that word.
+- **You have what you say** — Mark 11:23–24: the believer has what he says, not what he hears, because the power of every doing is in saying, and speaking activates the human spirit.
+- **Vision brings provision** — Scope means view, and provision is vision with the 'pro' joined to it; if a person is in poverty, no vision is running him, for a running vision shows problems he is called to solve.
+- **A different faith** — The faith the old-covenant people used is not the faith believers now have; Habakkuk's just man lived by his own faith, but the new creation has been given a different faith.
+- **Abraham's seed and heirs** — The singular seed is Jesus, and if you belong to Christ you are Abraham's seed and heirs according to the promise; all the promises of God in Christ are yes and amen, already done.
+- **Redeemed from the curse** — Christ hath redeemed us is past tense, not by penance, restitution or weeping; Jesus took the lineage curses on the cross, so teach generational blessing instead of generational curses.
+- **The promise is the Holy Ghost** — The blessing of Abraham comes on the Gentiles through Jesus Christ that we might receive the promise of the Spirit through faith; that promise is the Holy Ghost Himself, not a car, a house or a big church, and believers go about doing good and healing the oppressed.
+- **Freedom from men's opinions** — Men will talk whether you fail or succeed, so stay in the realm of God who created you for His purpose; religion must not guide how you help people, the Holy Spirit must.
+- **From faith to faith** — Romans 1:17 drops Habakkuk's 'his' because a new faith has been given; it cannot be faith to shame, faith to lack or faith to failure, but faith to faith, grace to grace, glory to glory.
+- **The faith of the Son of God** — Galatians 2:20: the buried version did not rise, and the version that came out is different from the version that was buried; believers live by the faith of the Son of God deposited in them at the new birth.
+- **Not under law, but under grace** — Sin, Satan, poverty and sickness shall not have dominion, for believers are born of incorruptible seed and placed in Christ in another atmosphere.
+- **Knowing, not doing** — In the New Testament the cure is in knowing and awareness that the old man is crucified with Him; you cannot serve grace, for grace serves you and teaches you, and it is not a licence to sin.
+- **No enchantment against Jacob** — If those under animal blood could not be cursed, how much more new-creation people redeemed by the blood of Jesus; my people are destroyed only for lack of knowledge of identity.
+- **Complete in Christ** — Believers carry His fullness and are complete in Him, head of principalities, with no need of philosophy, legalism or modern portals and realms teaching; the law diagnoses like a hospital unit, while grace and truth are the cure.
+- **No faith problem** — God has dealt to every man the measure of faith, so teach the word so people have faith, for without faith it is impossible to please God; faith is how to release divine ability inside you into situations in your life, and faith is boldness, not crying.
+- **Have the faith of God** — Mark 11:22 in the Greek is 'have the faith of God,' the faith that created heaven and earth, given to create and speak what the believer wants to see; partakers of His divine nature already have God's faith.
+- **Do not compete in marriage** — A wife is made in God's image with the dominion mandate and is not taking her husband's place, and a husband is not his wife's competitor; prosperity must be balanced with submission and honour.
+- **Three dimensions of faith** — The word of faith, the gift of faith and the spirit of faith: faith comes by hearing the word, God has dealt the measure of faith as a gift, and having the same spirit of faith, we believe and therefore speak.
+- **Mountains are opposition and darkness** — A mountain represents opposition to God's plan and purposes, and darkness and the works of the devil; the first use of faith is to push the manifestation of God's plan, and every great thing is delivered on the altar of faith and prayer.
+- **Destroy the works of the devil** — Do not explain the devil's works or give them pet names; rise against what Jesus came to destroy, getting angry with sickness, poverty and conditions instead of blaming people.
+- **Complaining is not prayer** — Enemy-conscious complaining rehearses household problems for hours, while faith-filled prayer declares the lines fallen in pleasant places, refuses begging, and speaks the word until faith is spoken of everywhere.
+- **By grace through faith** — The way Christ was received is the way to walk in Him: marriage, work, children and every step are by grace through faith, rooted and established in the faith with thanksgiving.
+- **Your voice activates your spirit** — Believe you have received and stay thanking God; look for the portion of the Bible you need and use your voice, your most valuable asset in the spirit, for your spirit is designed to respond to your voice.
+
+## Scripture references
+- Matthew 11:12 — the violent take the kingdom by the force of faith
+- Matthew 8:8–10 — the centurion: speak the word only (quoted in substance, unnamed)
+- John 4:24 — God is a Spirit; worship in spirit and in truth
+- John 8:32 — know the truth, and the truth shall make you free (quoted in substance, unnamed)
+- Isaiah 53:4–5 — the chastisement of our peace was upon Him; with His stripes we are healed
+- Mark 11:22–24 — have the faith of God; you shall have what you say
+- Habakkuk 2:4 — the just shall live by his faith
+- Romans 4:16 — of faith, that it might be by grace; the faith of Abraham
+- Galatians 3:29 — Abraham's seed, and heirs according to the promise
+- 2 Corinthians 1:20 — all the promises of God in Him are yes and amen
+- Galatians 4:22–23 — the bondwoman and the free woman allegory (he located it in Romans 4)
+- Galatians 3:12 — the law is not of faith
+- Galatians 3:13 — Christ hath redeemed us from the curse of the law
+- Galatians 3:14 — the blessing of Abraham; the promise of the Spirit through faith
+- Proverbs 10:22 — the blessing of the Lord makes rich (quoted in substance, unnamed)
+- Luke 24:49 — the promise of my Father; endued with power from on high
+- Acts 1:8 — you shall receive power, after that the Holy Ghost is come upon you
+- Acts 2:2–3 — the rushing mighty wind sat upon each of them
+- Acts 10:38 — anointed with the Holy Ghost and with power, doing good and healing
+- Romans 5:19 — by one man's disobedience, by one man's obedience (quoted in substance)
+- Galatians 3:1 — O foolish Galatians (quoted in substance)
+- Luke 13:32 — go and tell that fox (quoted in substance)
+- Romans 1:17 — from faith to faith; the just shall live by faith
+- Galatians 2:20 — crucified with Christ; the faith of the Son of God
+- Romans 6:14 — sin shall not have dominion; not under law, but under grace
+- 1 Peter 1:23 — born again of incorruptible seed (quoted in substance)
+- Romans 6:6 — knowing this, that our old man is crucified with Him
+- Titus 2:11–12 — grace that brings salvation has appeared, teaching us
+- Numbers 23:23 — no enchantment against Jacob
+- Hosea 4:6 — destroyed for lack of knowledge (quoted in substance, unnamed)
+- John 20:21 — as the Father sent Me, so send I you (quoted in substance)
+- John 1:16 — of His fullness have we received (quoted in substance)
+- Colossians 2:9–10 — complete in Him, head of principality and power (quoted in substance)
+- John 1:17 — the law by Moses; grace and truth by Jesus Christ
+- Hebrews 11:6 — without faith it is impossible to please God (quoted in substance)
+- Romans 12:3 — God has dealt to every man the measure of faith
+- 1 John 5:4 — the victory that overcomes the world is our faith (quoted in substance, unnamed)
+- 2 Corinthians 8:9 — He became poor, that you might be rich (quoted in substance, unnamed)
+- Psalm 92:12 — the righteous shall flourish like the palm tree (quoted in substance, unnamed)
+- 1 John 3:8 — the Son of God manifested to destroy the works of the devil
+- 1 Timothy 6:12 — fight the good fight of faith (quoted in substance, unnamed)
+- 2 Corinthians 4:18 — look not at the things which are seen (quoted in substance, unnamed)
+- 2 Peter 1:4 — partakers of the divine nature (quoted in substance, unnamed)
+- Genesis 1:26–27 — made in God's image and likeness, with dominion (quoted in substance, unnamed)
+- Romans 10:17 — faith comes by hearing the word of God
+- 2 Corinthians 4:13 — the same spirit of faith; we believe and therefore speak
+- Galatians 3:11 — no man is justified by the law; the just shall live by faith
+- Hebrews 10:37–38 — He that shall come will come; the just shall live by faith
+- Hebrews 11:39 — obtained a good report through faith, but received not the promise
+- Psalm 18:29 — by my God I have leaped over a wall (quoted in substance, unnamed)
+- Hebrews 2:14–15 — destroy him that had the power of death
+- Romans 1:8 — your faith is spoken of throughout the whole world
+- Psalm 16:6 — the lines have fallen unto me in pleasant places (quoted in substance, unnamed)
+- Psalm 37:25 — the righteous not forsaken, nor his seed begging bread (quoted in substance, unnamed)
+- Matthew 16:18 — I will build my church; the gates of hell shall not prevail (quoted in substance, unnamed)
+- 1 Thessalonians 5:8 — the breastplate of faith and love; the helmet of hope
+- Colossians 2:5–7 — rooted, built up and established in the faith with thanksgiving
+- Hebrews 6:1–2 — faith toward God among the foundational doctrines
+- Romans 10:8–10 — the word in your mouth and heart; confess Jesus as Lord
+
+## Key quotes
+- "Spiritual hunger is a must in this kingdom. It has to be cultivated."
+- "God cannot change your character; it is your responsibility. Anointing cannot change your character; it is your responsibility."
+- "Belief plus action equals faith."
+- "Faith is a force because it has magnitude and direction."
+- "In our kingdom, we are called to spirituality, not spiritism."
+- "Faith is already in you. I am not giving you faith; you already have it."
+- "You shall have what you say, not what you hear."
+- "The faith the old covenant people used is not the faith that we have. We have a different faith."
+- "Any man preaching law is not helping you with faith, for the law is not of faith."
+- "The day the church resumes teaching generational blessing, blessing will begin to follow you."
+- "It cannot be faith to shame, faith to lack, faith to failure. It is faith to faith, grace to grace, glory to glory."
+- "The version that came out is different from the version that was buried."
+- "In the New Testament it is a knowing; it is not a doing much. The cure is in knowing and awareness."
+- "You cannot serve grace; grace serves you. Grace is a teacher; it is not a licence to sin."
+- "Faith is how to release divine ability inside you into situations in your life."
+- "Faith is not crying; faith is boldness."
+- "Once you meet a problem, start rejoicing, because what can move it is already deposited in you."
+- "The first and primary use of faith is to push the manifestation of God's plan for your life."
+- "Every great thing is delivered on the altar of faith and prayer."
+- "Do not call the work of the devil by a pet name."
+- "Complaining is not prayer."
+- "The way you received Him is the way you walk: by grace through faith."
+- "Faith is not invisible. It creates testimony and a good report to be had everywhere."
+- "Your voice is your most valuable asset in the spirit."

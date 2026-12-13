@@ -1,0 +1,147 @@
+# Notable Points — Placing a Demand on Faith
+Speaker: Apostle Borngreat Clement · Uploaded 21 June 2026 · Preaching 01:47:00 – 04:16:42
+
+## Points
+- **A culture of excellence** — He is excellence-conscious, and the Holy Spirit must not be localised into a territorial spirit that holds the mind in a stronghold; He opens your eyes to see things at the level of God, to look inward, realise you are a king, and set your life around the arena of a king.
+- **More than conquerors, not fear** — Amid bandits, herdsmen and online news, believers must not live in perpetual fear; in all these things we are more than conquerors, and these are great days, counted all joy.
+- **Placing a demand on faith** — Faith is a spiritual activity in the fourth dimension while the material world is the third; you can only demand what is available, as his daughter demanded chocolate she knew was kept in the house.
+- **While we look not** — 2 Corinthians 4:18 is the anchor: looking precedes seeing, so choose what not to look at — news, social media, symptoms — because whatever you look at draws your attention and you begin to see it; look instead at God's word and heaven's supply.
+- **Faith comes by hearing** — Hospital staff who constantly hear patients and read symptoms can feel the same sickness, though tests show they never had it; what you keep hearing produces an inner voice.
+- **Your problem is not faith** — Paul stayed in the school of Tyrannus discipling the Ephesians until he could speak of the eyes of their understanding being enlightened; Jesus' little-faith sayings belong to the old covenant, and the born-again believer's eyes are already opened.
+- **Wired to see at the level of faith** — Lot's wife looked back and became a pillar of salt, while Abraham looked toward Sodom, saw the smoke and lived; intimacy with God determines what you are permitted to look at.
+- **Satisfy me early** — Psalm 90:14: pray for early satisfaction instead of wasting the day on birthday offence over who messaged you, and keep yourself in a faith atmosphere.
+- **Faith is already available** — In the epistles nobody is accused of lacking faith; God did not call faith afresh at creation but called what already existed in the unseen realm into the natural — "Light, be!"
+- **Demand on faith, not on men** — Instead of placing a demand on faith, people place a demand on men, uncles, aunties and government, looking in the wrong direction.
+- **Saying no to God** — Hezekiah turned to the wall and negotiated on God's principle that the dead cannot praise Him, receiving fifteen more years; the centurion said, "Send your word; don't come," and Jesus marvelled — believing what is written makes spectacular appearances unnecessary.
+- **Attack doctrine, not personality** — Paul in Galatians attacked a system of legalism constructively, as a lawyer, without insulting personalities; teach and attack doctrine, but do not attack the anointed personally.
+- **Thinking things into being** — God is able to do exceedingly abundantly above all we think, His thoughts toward us are plural, and we have the mind of Christ, activated at the new birth for collaboration with Him.
+- **Spirit, soul and mind** — God does not talk to your mind straight; He drops information in your human spirit, joined to the Lord as one spirit, and your human spirit educates your soul, which connects you to the outside world; develop the human spirit by the Word, prayer and meditation.
+- **Negotiate with the Father** — Moses said no when God would waste Israel and start again with him; prophecy can be changed by a mature person and must be warred with, or manipulation will make you walk against it.
+- **Focus, multi-talented one** — Being too gifted and confused is the problem; write what you can do, and focus on the one thing instead of chasing every talent that seems to be prospering.
+- **Power has limits** — Belshazzar feasted before a thousand lords, but there is a God in heaven who rules in the affairs of men; immunity and power have jurisdiction and boundaries.
+- **Do not show your treasures** — The temple vessels reached Babylon because Hezekiah showed his treasures to visitors; there is information that should be with you and die with you, so stop feeding people your progress and family online — feed to grow, and hibernate.
+- **Dedication prophecy** — Even Jesus did not escape prophecy at His dedication, when Simeon and Anna spoke and His whole life was portrayed; parents must listen to dedication prophecy, for it activates destiny and is needed for warfare.
+- **The prophetic archive** — A genuine prophet has a spiritual memory, and isolation and consecration, the gift of His presence, are required to carry God; by talking we lose energy.
+- **God wrote for a cup** — Belshazzar drank from dedicated vessels and praised gods of gold and stone, and God Himself, not an angel, wrote on the palace wall with His finger a second time; how much more will He defend you, the temple of the Holy Ghost, whose property and name cannot be tampered with.
+- **My sheep hear My voice** — Children instantly recognise a parent's voice, as shown live in the service, so believers have no excuse; hearing strangers — fear reports and covetous schemes — leads to loss, and hearing God is trained in little daily steps.
+- **Believe to see** — Mark 11:23: in the Old Testament you were to see before you believe, in the New Testament you believe to see; "seeing is believing" is from the pit of hell, and Jesus moved attention from the fig tree to the mountain.
+- **Demand on your Father** — The cattle upon a thousand hills are His; place a demand on your Father, not on government or rich relatives, and believe He is a healer and rewarder before you ask.
+- **Faith is substance** — Faith is the proof of unseen reality; receive the substance first in the spirit realm, speak "Husband, be! Wife, be!" and call things that be not as though they were.
+- **The good fight of faith** — Waste no more energy complaining and gossiping; use it in the battle of faith that arises from the finished work, and beware pride, which sank the Titanic and turned Herod to worms.
+- **Convert want to desire** — Mark 11:24: God does not grant wants, but the heart's desire of the righteous shall be granted; align the want with God's will, ask how it beautifies the kingdom, and believe you receive before and as you pray.
+- **Receiving right there** — As you kneel praying, the moment you stand up you have received; people pray for a husband or money and leave it on the altar because they never pick it by faith and thank Him.
+- **Enlarge the tent of your faith** — People order more from heaven than the size of their heart can hold, so the miracle hovers; praying in tongues enlarges faith, and answers often come as relationships, character and making peace.
+- **El Shaddai, God of plenty** — Come with a large hand to the all-sufficient One, who is more than money, children or a husband; the Lamb was slain before the foundation of the world, so if it is not working, it must work.
+- **Entered into rest** — Hebrews 4: the works were finished, yet a rest remains; those who have believed have ceased from their own works, so praise continues, husband or no husband.
+- **Talk the Word** — So mightily grew the Word of God and prevailed; growth is a little here, a little there, loading the clouds until they empty themselves, and the Word is shouted and talked at home, not read like literature.
+- **Confidence in Him** — 1 John 5:14–15: confidence is in Him, not in doctors or rich relatives; asking according to His will, what is written, He hears us, and we know we have the petition — whosoever can order whatsoever.
+- **Faith opposition** — When symptoms and opposite circumstances seem to return after prayer, know your prayer has been answered; sickness is everywhere, but refuse to be sick.
+- **Your life is hid in Christ** — Believers fear village arrows because they do not know their life is hidden and they are graven in the palm of His hand; hope, faith and love abide, and hope is built on Jesus, not on Nigeria.
+- **Sing in current light** — Keep the melody but change the vocabulary to your belief system: on Christ the solid rock I live, inside the rock where Moses was hid, and He has made me a sanctuary already.
+- **Ask for Him** — Solomon asked for wisdom; do not ask God for money or things, ask for Him Himself, "that I may know Him," and His presence attracts everything else.
+- **Three realms of receiving** — Confidence that He is able, with dunamis; that He hears us always, so come boldly and do not feel you are disturbing Him; and thanksgiving with continuous declaration, for faith does not deactivate until you end it.
+- **Lay hold on eternal life** — Fight the good fight by laying hold, in thought and consciousness, on the eternal life you already have here on earth, applying Zoe to finance and sickness and professing it before many witnesses; one handled verse is enough.
+- **Before you demand from your husband, demand from faith** — Romans 12:3: God has given to every man the measure of faith; it is already charged and already there, so put it to work.
+
+## Scripture references
+- Romans 8:37 — "in all these things we are more than conquerors" (quoted in substance)
+- 2 Corinthians 4:18 — "while we look not at the things which are seen" (quoted in part repeatedly; anchor text)
+- Romans 10:17 — "faith comes by hearing" (quoted in substance)
+- Ephesians 1:18 — "the eyes of your understanding being enlightened" (quoted in part)
+- Acts 19:9–10 — Paul in the school of Tyrannus (quoted in substance; he said two, three years)
+- Matthew 14:31; Luke 8:25; Matthew 8:10 — Jesus' little-faith and great-faith sayings (quoted in substance)
+- Genesis 19:26–28 — Lot's wife and Abraham looking toward Sodom (retold in substance)
+- Psalm 90:14 — "satisfy me early" (quoted in substance)
+- Genesis 1:3 — "Light, be!" (quoted in substance, Message Bible as cited)
+- 2 Kings 20:1–6 — Hezekiah negotiates fifteen more years (retold in substance)
+- Colossians 1:1 — "Paul, an apostle of Jesus Christ" (quoted in part)
+- Exodus 3:2–3 — the burning bush (quoted in substance)
+- Ephesians 3:20 — able to do exceedingly abundantly above all we think (quoted in substance)
+- Jeremiah 1:5 — "before you were formed in your mother's womb" (quoted in substance; cited by him under Jeremiah 29)
+- Jeremiah 29:11 — God's thoughts toward His people (quoted in substance)
+- 1 Corinthians 2:16 — "we have the mind of Christ" (quoted in substance)
+- 1 Corinthians 6:17 — "he that is joined to the Lord is one spirit" (quoted)
+- Exodus 32:9–14 — Moses negotiates for Israel (retold in substance)
+- Romans 9:1 — "in Christ I lie not" (quoted in substance)
+- 1 Timothy 1:18 — war a good warfare concerning prophecy (quoted in substance)
+- Matthew 19:12 — self-made eunuchs (quoted in substance; attributed by him to Paul)
+- Daniel 5:1 — Belshazzar's feast (quoted)
+- Daniel 4:17 — God rules in the affairs of men (quoted in substance)
+- Daniel 5:2 — the temple vessels brought for drinking (quoted)
+- Luke 2:34–35 — Simeon at the dedication (quoted in substance)
+- Luke 2:36–38 — Anna at the dedication (quoted in substance)
+- Daniel 5:4 — praising gods of gold, silver, brass, iron, wood and stone (quoted)
+- Daniel 5:5–6 — the hand writing on the wall (quoted)
+- Exodus 31:18 — God wrote on the tablets for Moses (quoted in substance)
+- 1 Corinthians 6:19 — temple of the Holy Ghost (quoted in substance)
+- John 10:27 — "My sheep hear my voice" (quoted in substance)
+- John 10:5 — the voice of a stranger (quoted in substance)
+- Mark 11:23 — say unto this mountain (named and quoted)
+- Psalm 50:10 — cattle upon a thousand hills (quoted in substance)
+- Hebrews 11:6 — believe that He is, and a rewarder (quoted in substance)
+- Hebrews 11:1 — faith is substance, proof of unseen reality (quoted in substance)
+- Romans 4:17 — calleth those things that be not as though they were (quoted in substance)
+- 1 Timothy 6:12 — fight the good fight of faith, lay hold on eternal life (quoted in substance; named and quoted at the close)
+- Acts 12:22–23 — Herod acclaimed and struck (retold in substance)
+- Mark 11:24 — what things soever ye desire, believe that ye receive them (quoted)
+- Proverbs 10:24 — the heart's desire of the righteous shall be granted (quoted in substance)
+- Philippians 4:19 — God will supply all your need (quoted in substance)
+- Isaiah 54:2 — enlarge the tent of your faith (quoted in substance)
+- Genesis 17:1 — El Shaddai, God Almighty (quoted in substance)
+- Revelation 13:8 — the Lamb slain before the foundation of the world (quoted in substance)
+- Hebrews 4:9–10 — a rest remains; ceased from our own works (quoted in substance from Hebrews 4)
+- Romans 8:32 — He who spared not His own Son (quoted in substance)
+- 2 Corinthians 2:14 — always causes us to triumph (quoted in substance)
+- Acts 19:20 — so mightily grew the Word of God and prevailed (quoted in substance)
+- Isaiah 28:10 — a little here, a little there (quoted in substance)
+- Ecclesiastes 11:3 — clouds full of rain empty themselves (quoted in substance)
+- 1 John 5:14–15 — confidence in Him; we have the petition (named and expounded)
+- 2 Corinthians 5:17 — if any man be in Christ (quoted in substance)
+- Colossians 3:3 — your life is hid in Christ (quoted in substance)
+- Isaiah 49:16 — graven in the palm of His hand (quoted in substance)
+- 1 Corinthians 13:13 — love, faith and hope abide (quoted in substance)
+- Exodus 33:22 — Moses hid in the rock (quoted in substance; Exodus 33 named)
+- 1 Corinthians 3:16 — temple of the Holy Ghost (quoted in substance)
+- 1 Kings 3:9–12 — Solomon asked for wisdom (quoted in substance)
+- Philippians 3:10 — "that I may know Him" (quoted in substance)
+- Hebrews 4:16 — "come boldly" (quoted in substance)
+- John 14:6 — no man comes to the Father except through Me (quoted in substance)
+- John 10:10 — I came that they might have life (quoted in substance)
+- John 5:26 — the Father has life in Himself (quoted in substance)
+- Acts 28:3–5 — the snake bit Paul (quoted in substance)
+- John 6:39 — of those given to Me I lose none (quoted in substance)
+- Romans 12:3 — God has given to every man the measure of faith (named and quoted in substance)
+
+## Key quotes
+- "You can't localize the Holy Spirit. He's in your life to open your eyes to a certain understanding around him."
+- "You can only demand what is available."
+- "A believer in the New Testament does not lack faith. Your problem is not faith."
+- "We are wired to see at the level of our faith operation."
+- "Faith is already available. It's not what you are trying to get as a new creation. It's just for you to place a demand."
+- "Instead of placing a demand on faith, we place a demand on men, uncles, aunties, government."
+- "If you can believe because it is written, there's no need of Him appearing to you."
+- "God doesn't talk to your mind straight. Anything God has to say, He drops it in your human spirit."
+- "Your human spirit connects you to God. Your soul connects you to the outside world."
+- "Forget those religious beliefs and wrong things that made God complex. He's a Father."
+- "Your problem is your multi-talented system. You are too gifted and you are confused."
+- "There is information that should be with you, and you should die with it."
+- "Our anointing is not for fighting; feed to grow."
+- "A genuine prophet has a prophetic archive, a spiritual memory."
+- "It takes faith to hear the voice of God."
+- "In the Old Testament, you were to see before you believe. In the New Testament, you are to believe to see."
+- "'Seeing is believing' is from the pit of hell. Believing is seeing. That is biblical faith."
+- "Place a demand on your Father, not on government, not on your rich relatives."
+- "Faith is the proof of unseen reality. You do not need to see with your eye."
+- "God does not grant your want; the heart's desire of the righteous shall be granted."
+- "You are not receiving when it arrives; you are receiving right there."
+- "Whosoever can order whatsoever."
+- "Receiving is spiritual; having is physical."
+- "If it is not working, it must work, because it has worked before the foundation of the world."
+- "Sickness is everywhere, but I refuse to be sick."
+- "When the symptoms seem to be coming back, know your prayer has been answered."
+- "Faith doesn't deactivate; it only ends when you end it."
+- "Maintain the melody, but the vocabulary should go in line with your belief system."
+- "Don't ask Him for things; ask for Him. He will give you Himself, and His presence will attract everything you were going to ask for."
+- "You need eternal life here on earth; you have received it, so that you can be a heavenly candidate."
+- "How do you fight the good fight of faith? By laying hold on eternal life."
+- "Before you demand from your husband, demand from faith."

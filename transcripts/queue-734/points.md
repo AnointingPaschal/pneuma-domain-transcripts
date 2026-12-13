@@ -1,0 +1,118 @@
+# Notable Points — Sparking Up Faith
+Speaker: Apostle Borngreat Clement · Uploaded 14 June 2026 · Preaching 40:29 – 03:02:13
+
+## Points
+- **Genesis 1:2 and spiritual understanding** — God created a perfect heaven and earth, and the very next verse is darkness and void; without spiritual understanding a Bible reader can be lost, as Genesis makes Noah's ark look like planks and nails while Hebrews exposes that he built it by faith.
+- **The true prophetic office** — Moses wrote Genesis, including Noah and Joseph, because God opened his eyes; the original ministry of a prophet is downloading things from heaven and writing, as Isaiah prophesied Jesus accurately, not calling people's names and jamboree.
+- **Seed-sowing error** — When you sow seed only wanting money to come, you become a victim of MMM and online platforms; seed opens doors, brings preservation and fights battles, but it is not a money scheme.
+- **Four formats of God's hand** — God helps through a man, as Pharaoh placed Joseph; God helps directly Himself, as with manna, water from the rock and the Red Sea; God helps through your own hand, blessing the work of it; and God helps through enemies' hands, preparing a table in their presence, so do not kill your table enemies and remain poor.
+- **Christianity is not a rosy life** — From darkness in Genesis 1, to the fall, to Cain killing Abel, to Jesus maligned as Beelzebub, almost every chapter is a heartbreak for God, yet He never quit; do not abandon marriage or business over a little pain.
+- **Sparking up faith** — The monthly Sunday faith clinic: without faith it is impossible to please God, and He did not say without prayer; the kingdom is diplomatic and transacts by faith, the specific thing reserved that activates Him into action.
+- **Faith is a substance** — Faith actually exists in the realm of the Spirit, and the things hoped for already exist somewhere there; God demonstrated it over the void earth, and sometimes the substance has to be created in the hearer as an image before it can be spoken.
+- **"Light, be!" not negotiation** — "Let there be light" sounds like negotiation, but God announced light that already existed as substance in His realm into earth's darkness, then separated light from darkness; we do not negotiate with darkness.
+- **Environment, not only demons** — Most problems are exposure and programming, not the devil: the stronghold of ignorance is not subject to the name of Jesus but to the renewing of the mind and socialisation, with mindset and money figures rebased by what you hear and see.
+- **The language of faith** — As a spark plug is checked for firing, faith is sparked up by speaking your future and creating substance in the realm of the Spirit; when a father speaks to a child who understands the operation of faith, miracles become easy.
+- **Heal emotional wounds** — Wounds in the soul from heartbreak and quarrels damage joy and relationships and make people weep from touched wounds rather than the message; healing is known when the offender's name makes you laugh instead of anger.
+- **Faith is one step away from belief** — Trust without acting is mere belief; the moment you act on what you believe, that defines faith, as laying hands on the sick completes the belief that sparks faith.
+- **Faith comes by hearing** — Hearing loads negative or positive faith, so the woman hearing anti-marriage mentors grows in negative faith while saying she believes God for a husband; separate light from darkness in the mind, as Israel was separated in Goshen.
+- **Spirit, soul and the five gates** — He that is joined to the Lord is one spirit, and God does not force Himself on the soul; the mind, fed through five gates, must be guarded and renewed daily, for out of the heart are the issues of life.
+- **Your voice activates your spirit** — The only one who can activate your human spirit is you, by yourself; speak in tongues, meditate on Scripture, and let the word of Christ dwell in you richly against philosophy and the rudiments of the world.
+- **Freely give revelation** — Paul kept back nothing and declared all the counsel of God; freely you have received, freely give, and the more revelation is given out, the more God drops more.
+- **Things multiply in your hand** — God calls things that be not as though they were from substance in His realm; the loaves and fish multiplied in the disciples' hands, not in Jesus' hand, because your hand is designed to multiply God's agenda.
+- **The gospel is the power** — Romans 1:15–16: gospel, Christ, power, salvation, believe; the gospel is the good news of the finished work of Christ, and power comes from studying and meditating on it, not from climbing mountains seeking power.
+- **No messages from the dead** — Saul invoking Samuel was necromancy, and the rich man was refused a return to warn the living; lying on graves and "came back from hell" accounts load the soul's gates with fear and deceive the elect.
+- **Abraham's house** — Sarah could not wait, brought Hagar in, then demanded she be chased away with the baby; bitterness, competition, unrest and doubt choke prophetic grace, and a man must not be an emotional slave but decide as the man.
+- **The church collected the law** — The Jews received gospel plus law, but Gentile believers received the gospel, then dumped it and collected the law and lost power; adding handkerchiefs, oil and mantles to Christ moves faith onto objects, while faith in Christ is a substance in your spirit that cannot be forgotten at home.
+- **Bewitched means mind-twisted** — "O foolish Galatians, who hath bewitched you": witchcraft is influence that twists a mind away from the original gospel into another gospel, not only flying birds.
+- **Righteousness revealed in the gospel** — Romans 1:17: inside the gospel the righteousness of God is revealed from faith to faith, and Christ has been made unto us wisdom, righteousness, sanctification and redemption; knowing He is your righteousness sparks faith.
+- **By the faith of the Son of God** — Habakkuk's just lived by their own faith and Abraham's believing was counted for righteousness, but Paul was crucified with Christ and lives by the faith of the Son of God, who gave Himself as ransom, so no kidnapper can demand ransom for the believer.
+- **Delivered and spoken of worldwide** — Delivered from the kingdom of darkness into the kingdom of His dear Son, walk from faith to faith, not brain to brain in fear; a step of faith on the move, like a church opened in communist China, is spoken of throughout the whole world.
+- **One Peter, one Philip** — While ceremony went on inside, Peter raised the lame man at the gate and Philip carried the gospel to Samaria and Caesarea; faith must produce results beyond religious ceremony.
+- **The measure already given** — God has dealt to every man the measure of faith, so faith is not put into people but pumped and activated; faith is the victory that overcomes the world.
+- **Seated far above** — The Old Covenant heroes got results with their own faith, yet this generation has the faith of Christ and produces less because philosophy, psychology and mediums fight the good fight of faith; seated with Christ far above, your midnight is somebody's morning abroad, and knowledge stabilises you.
+- **Faith is follow-come** — No epistle tells Christians to acquire faith, and Jesus' "of little faith" rebukes predate redemption; faith came complete at the new birth like a new phone with its accessories, and you stir it by hearing — hearing, speaking, acting, doing and expectation of faith.
+- **Faith has no limit** — Your economy and certificate may have limits, but God said from faith to faith, not faith to failure, shame or sickness; it starts with faith, ends with faith, and there is faith in between.
+- **Return to consecration** — Money is not the real problem, since millionaires with money commit suicide; hunger for God in fasting shows where the heart is, popularity is not ministry, and only the Zionites planted by the rivers of water rejoice amid national economic trouble.
+
+## Scripture references
+- Genesis 1:2
+- Hebrews 11:7
+- Exodus 33:18-23
+- Isaiah 9:6
+- Isaiah 7:14
+- Genesis 15:13
+- Genesis 41:39-41
+- Exodus 16:4
+- Exodus 17:6
+- Exodus 14:21-22
+- Ecclesiastes 9:10
+- Deuteronomy 28:12
+- Psalm 23:5
+- Matthew 12:24
+- Genesis 1:1
+- Genesis 3:6
+- Genesis 4:8
+- Hebrews 11:6
+- Hebrews 11:1
+- Genesis 1:3-4
+- Romans 12:2
+- Lamentations 3:22-23
+- James 1:2
+- Romans 10:17
+- Genesis 46:31-34
+- 1 Corinthians 6:17
+- Proverbs 4:23
+- Colossians 2:8
+- Colossians 3:16
+- 1 Timothy 6:12
+- Matthew 10:8
+- Acts 20:20
+- Acts 20:27
+- Romans 4:17
+- John 6:5-9
+- Romans 1:15-16
+- 1 Samuel 28:11
+- Luke 16:27-31
+- Genesis 16:2
+- 2 Corinthians 5:17
+- Galatians 3:1
+- Galatians 1:6-7
+- Romans 12:15
+- Romans 1:17
+- 1 Corinthians 1:30
+- Habakkuk 2:4
+- Genesis 15:6
+- Romans 4:3
+- Colossians 3:4
+- Galatians 2:20
+- Exodus 3:14
+- Colossians 1:13
+- Romans 1:8
+- Acts 3:6-8
+- Acts 8:5-8
+- Acts 21:8-9
+- Romans 12:3
+- 1 John 5:4
+- Ephesians 2:6
+- Ephesians 1:21
+- Matthew 6:30
+- Galatians 3:2
+- Psalm 1:3
+
+## Key quotes
+- "Faith is a substance. It actually exists in the realm of the Spirit."
+- "We do not have negotiation with darkness. God spoke light, and light appeared."
+- "Most of your problem is not the devil; it is exposure."
+- "The stronghold of ignorance that affects the light of your soul is not subject to the name of Jesus. It is subject to the renewing of your mind."
+- "Faith is one step away from belief."
+- "Trust in God without acting on it is mere belief; the moment you act on what you believe, that defines faith."
+- "Learn to separate light from darkness."
+- "Your hand is designed to multiply God's agenda."
+- "The gospel is the good news of the finished work of Christ."
+- "While you are majoring in killing all the enemies, you might kill your table enemies and still remain poor."
+- "Part of your building must come from the enemies."
+- "Faith came when you were born again, and then you stir it by hearing."
+- "The faith of the Son of God is an operation of the Spirit."
+- "Faith has no limit. Your economy has a limit. Your certificate may have a limit. Faith has no limit."
+- "In the eye of God, popularity is not ministry. There are many in the secret place."
+- "No nation is free from economic issues; it is only the Zionites who are rejoicing."
