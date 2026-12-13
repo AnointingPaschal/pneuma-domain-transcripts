@@ -1,0 +1,86 @@
+# Notable Points — Christ Formation
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 11 May 2025 · Preaching 00:27:29 – 01:42:16
+
+## Points
+- **Saved, then mature** — The goal of Christ towards the saints is to bring them to maturity; many cannot differentiate life before salvation from life after it and merely console themselves that at least they will make heaven.
+- **Born again, yet unchanged in experience** — Being born again is God's greatest event: believers were translated from darkness into light and became sons of God, but many do not experience the benefit because they hold on to that encounter alone and keep the same mindset.
+- **Gifts given to perfect the saints** — Ephesians 4:10–13: apostles, prophets, evangelists, pastors and teachers were given for the perfecting of the saints, until all reach oneness of faith and become mature believers at the measure of the fullness of Christ.
+- **The Holy Spirit guides into maturity** — After salvation, the work of the Holy Spirit is to guide believers into maturity so the experience of salvation does not end at salvation; this is also the labour and passion of the man of God for the church.
+- **God rested, yet another work continues** — In Genesis God finished His work and rested, yet there is another ongoing work of God in believers' lives: the Holy Spirit bringing them to the place of maturity.
+- **Fruit only at maturity** — Premature plants do not produce fruit; a big but immature mango tree bears nothing while a smaller mature local mango bears, and in the same way fruit is seen on mature believers.
+- **Joy that circumstances cannot crush** — The fruit of the recreated human spirit, including joy and kindness, is produced effortlessly at maturity; school fees, bills and low fuel, meant to crush and anger a man, instead find him happy and singing.
+- **Christ in you, Christ formed in you** — Colossians 1:27 says Christ is in you, yet Paul in Galatians 4:19 travails again until Christ is formed in you; Paul's first labour got them born again, and he labours again for formation, because as much as salvation is important, Christ formation is important.
+- **Christ dwelling in the heart** — Ephesians 3:17 prays that Christ may dwell in your hearts by faith; He is already in you, and He must come to dwell and be formed in you so His life is physically evidenced.
+- **Saved by grace, work it out** — Ephesians 2:8 says we are saved by grace through faith, and Philippians 2:12 tells us to work out our salvation; this is not contradiction but making the salvation already received known, so a believer need not announce in the office that he is a Christian.
+- **The legal side and the vital side** — The legal side of redemption is our state, what the Judge has pronounced through the death, burial and resurrection of Christ; the vital side is our position, what the Holy Spirit is now enforcing and making real in daily experience.
+- **A pronouncement must be enforced** — A judge's sentence changes nothing without officers to enforce it; redemption has been done, but believers are to enforce its effects.
+- **Redeemed from the curse, yet seeking deliverance** — Galatians 3:13–14 says Christ redeemed us from the curse of the law, yet hundreds of believers still go for the breaking of curses because curse-effects remain evident in their lives.
+- **Honour without understanding** — Psalm 49:20 calls the man in honour who does not understand like the beasts that perish; the legal provision does no good to the one who refuses to believe and appropriate it.
+- **Raised and seated with Christ** — Believers were raised together with Christ and seated with Him in heavenly places in authority, forgiven, dead with Him, the body of sin dead and glorified with Him; these are already provided on the legal side.
+- **Two errors to avoid** — Some take their state to be their position and merely claim truths they have not experienced, while others take their position to be their state and doubt that Christ is in them at all; both errors hinder formation.
+- **No evidence, then backsliding** — Many complain, "If Christ is in me, why do I pass through this?" and draw back because there is no physical evidence; Christ formation makes people unable to differentiate between the believer and Christ.
+- **A system is working for us** — In the Thursday travel story, an overheating vehicle and a soldier's order to turn back kept them from a gory scene; there is no luck, for God works in us to will and to do His good pleasure and has given His angels charge over us.
+- **A genuine encounter is necessary** — A man who once did deliverance went back to his root for riches; it is possible to grow up in church, join the choir and even become a minister without a genuine encounter, and then it is as if nothing has happened.
+- **Not quote, quote, quote** — Declaring the word must be followed with action; commanding authority is not a mouth-to-mouth thing but a mouth-to-heart thing, for out of the abundance of the heart the mouth speaks.
+- **The Holy Spirit makes redemption real** — One work of the Holy Spirit today is to make real in our lives what the death, burial and resurrection of Jesus have provided, so sin shall not have dominion over us.
+- **Put on Christ** — Paul says Christ is in you and then says put on Christ; like everything that will make a baby girl a woman already being in her, what is in the believer must be brought out in maturity.
+- **Saved, but not yet accessing all** — A believer will go to heaven, yet there are things redemption has provided that he will not access until Christ is formed in him and he lives effortlessly the life Jesus lived.
+- **Supernatural body healing practised** — Hearing Pastor Chris on supernatural body healing, the minister keyed into it and saw cuts, a reinforcement-bar injury, a spike wound and a finger wound heal; what he teaches is what he has experienced, and believers must practise what they hear.
+- **The principle of beholding** — At the end of every twenty-four hours a person has changed, positively or negatively; those in addiction did not get there at once, because beholding gradually forms a person.
+- **Jacob's rods and the flocks** — Genesis 30:29–42: after Laban removed every speckled, spotted and brown animal, Jacob set peeled striped branches before the flocks at the watering troughs, and they conceived and bore streaked, spotted and speckled young; in the kingdom, we behold to become.
+- **Strong animals by beholding** — Jacob placed the branches before the strong animals when they bred and withheld them from the sickly, so the stronger were Jacob's and the feebler Laban's; many believers have been putting weakness before themselves.
+- **The word is the mirror** — A cat before a mirror saw a lion, not a tiny sickly thing; the word of God is our mirror, showing the spiritual man, and whatever it says you are is what you are, though we doubt the more authentic mirror.
+- **Changed into the same image** — Second Corinthians 3:18: with open face beholding the glory of the Lord, we are changed into the same image; stop beholding weakness and behold the strong man of valour God created, and Christ will be formed in you.
+- **Jesus is not useless or quiet** — He was silent when led like a sheep, yet He told Herod's messengers, "Go and tell that fox," and escaped those who would cast Him down a cliff; when Christ is formed in you, the work is done.
+- **Yielding determines the measure of change** — Full transformation awaits the rapture, but the percentage of change in a life matches how much a person yields; the devil is not keeping the believer alive, for the devil is at our mercy.
+- **Looking unto Jesus** — Hebrews 12:2: put the picture before you, even of becoming a chief executive next year, and behold it instead of looking at your pocket, for what will bring the money is in the beholding.
+- **Dreams paint pictures to behold** — The devil gives nightmares to paint a picture that forms meditation; instead see angels lined up from where you start to where you are going, and let that occupy your consciousness.
+- **Set Christ before you** — The cosmos is not designed to favour you and daily experiences drop into you, so place another picture before you: set Christ before you, behold Him, and turn into the same image you are seeing.
+
+## Scripture references
+- Colossians 1:13 — translated from darkness into light (quoted in substance, no reference named)
+- John 1:12 — became sons of God at the new birth (quoted in substance, no reference named)
+- Ephesians 4:10–12 — He ascended and gave apostles, prophets, evangelists, pastors and teachers for the perfecting of the saints (named and read)
+- Ephesians 4:13 — unity of the faith, a perfect man, the measure of the stature of the fullness of Christ (named and read, also in the Amplified translation)
+- Genesis 2:2 — God finished His work and rested (quoted in substance)
+- Hebrews 4:3 — the works were finished (quoted in substance, in the same statement)
+- Galatians 5:22–23 — the fruit of the Spirit, joy and kindness (book named, narrowed to these verses)
+- Colossians 1:27 — Christ in you, the hope of glory (named and read)
+- Galatians 4:19 — travail in birth again until Christ be formed in you (named and read, also in the Amplified translation and in substance)
+- Ephesians 3:17 — Christ dwell in your hearts by faith (named and read)
+- Ephesians 2:8 — by grace are ye saved through faith (named and read)
+- Philippians 2:12 — work out your own salvation with fear and trembling (named and read)
+- Galatians 3:13–14 — redeemed from the curse of the law, that the blessing of Abraham might come (named and quoted)
+- Psalm 49:20 — man in honour who understandeth not is like the beasts that perish (named and quoted)
+- Ephesians 2:6 — raised up and seated together in heavenly places (quoted in substance, no reference named)
+- Philippians 2:13 — God works in us to will and to do His good pleasure (quoted in substance, no reference named)
+- Psalm 91:11 — He has given His angels charge over us (quoted in substance, no reference named)
+- John 14:26 — the Holy Spirit will teach us all things (quoted in substance, no reference named)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (quoted in substance, no reference named)
+- Romans 6:4–8 — buried with Him, the body of sin crucified, dead with Christ (quoted in substance, no reference named)
+- Romans 6:14 — sin shall not have dominion over us (quoted in substance, no reference named)
+- Galatians 3:27 — put on Christ (quoted in substance, no reference named)
+- 1 John 1:1 — that which we have seen, touched and handled (quoted in substance, no reference named)
+- Genesis 30:29–42 — Jacob, Laban, the speckled and spotted flocks and the peeled branches (named and read verse by verse)
+- 2 Corinthians 3:18 — with open face beholding, changed into the same image (named and quoted)
+- Isaiah 53:7 — led like a sheep and did not open His mouth (quoted in substance)
+- Luke 13:32 — go and tell that fox (quoted in substance)
+- Luke 4:29–30 — led to the brow of the hill, He passed through their midst (alluded to)
+- Hebrews 12:2 — looking unto Jesus, the author and finisher of our faith (quoted in substance)
+
+## Key quotes
+- "The goal of Christ towards the saints is to bring them to a place of maturity."
+- "Being born again is God's greatest invention."
+- "Premature plants do not produce fruit; fruit is seen on mature plants."
+- "As much as salvation is important, Christ formation is important."
+- "The legal side of redemption is what the Judge has pronounced; the vital side is those who will take that pronouncement and enforce it."
+- "Redemption has been done, but you are going to enforce the effects of that redemption."
+- "Commanding authority is not a mouth thing; it has to come from the place where you are seated."
+- "You can take a horse to the water, but you cannot force a horse to drink water."
+- "Do not stop at the level of coming to church and listening alone; practise what you have heard."
+- "In the kingdom, we behold to become."
+- "If you want to become, you look, and you become that same image you are seeing."
+- "Whatever the word of God says your spirit man is, that is what it is."
+- "You are not at the mercy of the devil; the devil is at your mercy."
+- "The day you wake up is your morning."
+- "As we behold, we become, and Christ is formed in us."

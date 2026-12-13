@@ -1,0 +1,40 @@
+# Corrections / uncertain decodes — Queue 426
+Caption quality: fair to poor. Nigerian English and Pidgin are misheard throughout, worship lyrics are heavily garbled (all skipped), and Greek terms, names and some illustrations needed decoding by sense. Scripture quotations were completed to standard wording. Significant decodes below; uncertain items are flagged, never silently guessed.
+
+- 00:40 — Proverbs 23:18 identified from the moderator's quoted wording in led prayer; not part of the teaching.
+- 35:47–36:53 — Pre-teaching tongues exhortation classified as led prayer/preparation, not teaching; substance documented in notes.
+- 43:17–43:25 — Ministers' conference location rendered "Kogi State" (caption "Ki state", corroborated at 01:18:03); tall elder's name unintelligible, omitted.
+- 45:33 — "Bishop talk about holy anger": which bishop is unnamed; kept generic.
+- 50:58–51:14 — "canality... numatos... sukiko" decoded as carnality, pneumatikos, psychikos, standard foundation-teaching terms; verify against audio if quoting the Greek.
+- 52:01/52:15 — "Oprah/Beirut" decoded Orpah/Ruth from the Ruth 1 context; confident.
+- 55:25–56:58 — "motor" is mortar, in the pounded-yam and white-soup illustration; confident Nigerian English decode.
+- 01:00:13 — "you and Jerry will fellowship": name kept as heard, possibly a well-known prayer figure; verify before publishing the name.
+- 01:09:35 — Reference heard as Galatians 3:29, but the quoted wording is Galatians 3:13; cited as 3:13.
+- 01:10:05–01:10:33 — Claim about the Catholic version being "more aggressive than Islam" and Catholic/ecclesia wordplay partly garbled; rendered faithfully by sense, check audio before quoting this sensitive claim.
+- 01:13:01–01:13:31 — Greek for "entered" in Romans 5:12 heard as "esokcomi/excom", likely eiserchomai; meaning only given, no Greek spelling asserted.
+- 01:13:45–01:14:15 — Roman execution list largely unintelligible; only crucifixion and amphitheatre retained.
+- 01:15:14 — "bet ninja" is Bet9ja, "tramador" is tramadol; gambling term "chaa/chacha" kept as heard.
+- 01:20:04 — "Sin is a legend in the world system": "legend" uncertain, possibly "resident"; closest audible word kept.
+- 01:26:16 — "consult a sea" decoded consult a seer, in the Rebekah illustration.
+- 01:27:26–01:27:39 — "original occult in Christ / real cult" wordplay; exact phrasing uncertain, sense kept.
+- 01:29:52–01:30:04 — Occasion a few kilometres away, "We don near now", adjusting themselves on parking; Pidgin retained where clear.
+- 01:31:31 — "verse number three" rendered verse twenty-three, from the Romans 7:23 context.
+- 01:34:42 — Youth corper (NYSC) in Abuja stage illustration; stage directions compressed, details rendered by sense.
+- 01:38:40–01:38:56 — The preacher's Greek claim on Romans 8:2 ("Spirit and life", not "Spirit of life") reported as his own claim, not endorsed.
+- 01:40:35–01:40:53 — John 5/6 feeding-miracle fragment badly garbled; omitted rather than guessed.
+- 01:44:26 — "mash mas masotic" decoded masochist/masochism; explicit sexual wording at 01:45:12 retained faithfully in cleaned form.
+- 01:47:35–01:48:18 — Clinking glasses while carrying bitterness, and "your HOD's mother's burial", decoded by context; uncertain.
+- 01:49:53 — Caption reference "Psalm 19 what? 30:24" garbled; context points to Psalm 34:20 / John 19:36, expounded at 01:50:05, so no garbled reference asserted.
+- 01:51:17–01:51:33 — Media cue and fragmentary names unintelligible; skipped as stage direction.
+- 01:56:39–01:57:16 — Assignment/house-rent passage heavily misheard; decoded by sense (Satan's assignment against God's).
+- 02:00:44–02:01:12 — Reader's extract mishearings restored to standard historical wording (crucifixion, rulers, murderers, shackled to the victim).
+- 02:03:19 — "katakma" decoded katakrima, sentenced to death.
+- 02:20:53 — Singer name before "listen to these Christ Embassy singers" unclear ("Satch"); rendered without the name.
+- 02:22:05 — "leave the Psalm 17" decoded Psalm 75, the psalm expounded at the close.
+- 02:25:17–02:25:34 — Greek Zoe expressions unintelligible as spoken; only his promise to explain next meeting kept, and his textual claim rendered as the "of" not being in the original.
+- 02:26:54 — "kabashed", Nigerian Pentecostal slang for praying in tongues fervently, retained as his word.
+- 02:27:45–02:28:07 — Song about a quiet Christian dying quietly; singer/song name unclear, rendered without the name.
+- 02:32:47–02:33:13 — "Pedam/profam/pandam" decoded pounded yam throughout, consistent with the yam illustration.
+- 02:33:33 — "It's my hear" decoded "It is HIRAN".
+- 02:33:42 — "William Abraham" name as captioned, unverified; omitted, sentence completed.
+- 02:34:15 — "if you are going to permit me" decoded "if you permit Me [God]"; sense uncertain but fits the horn-exaltation point.

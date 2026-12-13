@@ -1,0 +1,133 @@
+# Notable Points — Walk Through: Some Things Are Time-Locked
+Speaker: Guest minister (name not stated in the captions) · Uploaded 18 May 2025 · Preaching 00:00:00 – 02:07:11
+
+## Points
+- **Walk through, do not stand** — The fire burned only what bound the three Hebrew men and a fourth walked with them; Moses said "stand still," but God said tell Israel to go forward, because He has made believers victors to walk through circumstances.
+- **Do not enjoy pity** — Many people enjoy pity and describe their problem as unique, but there is no problem God has not conquered and nothing new men have not faced and overcome before.
+- **Temporal weeping, lifetime favour** — Weeping and anger are for a moment, favour is for a lifetime, and Paul called affliction light; Psalm 66:12 brings God's people through fire and water into a wealthy place, better than before.
+- **Challenges refine** — Job came through fire refined, and a champion's life includes challenges; Satan left Job's wife as a partner in the house, and a wife must not add to a man's injury when he has lost economic power.
+- **Horns and carpenters** — Zechariah's horns scattered Judah so no man could lift his head, because the enemy wants men walking in shame, but God sends carpenters to amend the destruction.
+- **Guided by God, not calculation** — Motivational talk frustrates if the Spirit does not act on it; poultry calculations fail, businesses opened for men's patronage frustrate, and the crowd that wanted to make Jesus king left when He spoke of eating His flesh, so depend on neither applause nor critics.
+- **Marah before Elim** — After the Red Sea came bitter water, but the stick to sweeten it was already there, because the solution was present before the problem; keeping moving reached Elim's twelve wells and seventy palm trees, the place of abundance Marah must not stop you from reaching.
+- **Move forward with fear and doubt** — Peter cast one net instead of nets and the catch broke it, because heaven had provided for all the nets; obey God's instruction even while Satan rings fear and doubt, and do not stop passing through hell.
+- **Brighter and brighter** — The path of the just shines more and more, God's people go from strength to strength, and there is no better yesterday; tomorrow is far better, so fear of the unknown and mediocrity must not hold a man to one bird when five are in the bush.
+- **Do not exit a season prematurely** — The prodigal son lost it with "give me" and joined the citizens of that country until his prayer became "make me"; begging men to escape a season early brings deformity.
+- **Becoming who God made you** — Christianity is a journey of becoming who God has already made you: Abraham became in experience the father of many nations God had already called him, and the believer lives out the script of a victor already made.
+- **Personal consecration, not imposed bondage** — Samson's consecration was his own, and Saul's imposed fast in battle troubled the land until Jonathan tasted honey and his eyes were enlightened; do not impose your consecration on a congregation or make the whole church suffer for your calling to fast.
+- **Listen to part B** — Students copying a man's one rich meal a day on garri wasted away; ministers who declare hundreds of fasting days eat at arranged tables and look fresh while followers look haggard, so hear the whole message before copying a consecration.
+- **Some things are time-locked** — An instant generation wants thrones without process and ten years of mismanagement reversed in one day, but some things require time and cannot be hurried by anointing alone.
+- **One day, second day, years** — Joshua took Makkedah in one day and Lachish on the second day, because God is not a methodist, and Jerusalem's siege ran from Zedekiah's ninth year to his eleventh; a one-day key would destroy the heart to endure.
+- **Seventy years, not two** — Jeremiah 25, Jeremiah 29 and Daniel 9 fix Babylon at seventy years, while Hananiah the sharp-sharp prophet promised two years and broke the wooden yoke, only to receive an iron one; prayer does not change a time-locked word.
+- **Fullness of time, no comparison** — God operates by His proper time, not man's wristwatch; mates who married and built are no measure, John the Baptist grew in the wilderness until his showing forth, and David returned to work after anointing instead of taking a title.
+- **Hagar must go back** — The angel sent Hagar back to Sarah's harsh treatment because her child needed connection with Abraham; maltreatment is not a reason to leave, and people stepping on your head is a phase that toughens you.
+- **Elisha would not leave Elijah** — Elisha abandoned a thriving business, endured Elijah's anger and repeated dismissals, and saw through the fire to receive a double portion; some relationships cannot be left because destiny is tied to them.
+- **Ruth stayed, Orpah ended** — Orpah turned back from Naomi and her story ended, Ruth cleaved and reached Boaz and Christ's lineage, and Lot's separation from Abraham began his downfall until Abraham rescued him.
+- **When the season is fulfilled** — Years later Hagar left with only a flask of water and God did not send her back, but heard the lad and opened her eyes to a well, because the earlier staying had taught the child to call on God.
+- **Do not overstay either** — Israel had dwelt long enough at the mountain, and the overstayer's bed is too short and covering too narrow; Egypt's four hundred years stretched to four hundred and thirty by overstaying.
+- **Eleventh-hour standing** — The labourers still standing at the eleventh hour were hired, paid the same as the morning workers and paid first; apply again after every rejection and do not give up standing.
+- **Some things are anointing-locked** — Joshua took every city but Gibeon in battle, and God gave Sihon's land yet commanded Israel to contend for it; fight the good fight of faith and lay hold on what God has given, making warfare with the prophecies gone ahead of you.
+- **Some things require wisdom** — The foolish man's labour wearies him because he does not know how to go to the city, and the poor wise man delivered a city yet was forgotten, because wisdom needs money and other people; soldiers were paid to deny the resurrection, so money makes a voice louder.
+- **Victors before they came** — Who shall separate us is asked, not what, and persecution and famine are temporary; Gad is overcome by a troop but overcomes at the last, and Micah says rejoice not against me, for when I fall I shall arise.
+- **God confirms His word through people** — God causes a man to call people whose advice confirms His word, and another man's consecration must not rob you into religious bondage; arise and take Canaan though giants are there.
+- **Firebrand by staying around** — Raised by a roommate three years ahead of him who never condemned him, the preacher taught that staying around a firebrand with an open heart imparts fire in months; a closed mind captures nothing in years.
+- **The touch of faith** — Many touched Jesus in familiarity and pulled nothing, but one touch of faith pulled virtue; reality in the eyes of the Spirit, not men, backs ministry, and pastoral kindness must not be confused with the prophetic.
+- **Solve problems yourself** — Holding back money testimonies over ten percent and referring every village problem to the pastor is wickedness; any problem you can solve, solve it, for he that giveth to the poor lendeth to the Lord.
+- **Understanding superior to gifting** — Daniel read Jeremiah and knew the seventy years while a prophetic voice said two years; a man with knowing and understanding of timing is superior to gifting.
+- **Rejoice before you see** — Rejoicing only when the testimony has happened belongs to an unbelief generation; whatever you rejoice over and celebrate cannot be taken from happening, because you receive before you see.
+- **Sincerity, "I am Your boy"** — Tell the person who will settle with you everything about your background, keep it fresh with the Holy Ghost, and say, "They are calling me apostle, but I am Your boy," for no one can be more prophetic than the Holy Ghost.
+- **Do not use and dump people** — Visit again and again the people you discover and know, especially people of spiritual importance, and do not despise prophecy.
+- **A vision bigger than you** — If what God asks you to do is not bigger than you, it is you; a God-given vision makes you think how money will come, and God will supply the need of that vision.
+- **Fasting by the Spirit's leading** — Ulcer drugs are in demand because people are given fasting unnecessarily and prescribe their own dry fasts; fast and pray, but let it be a leading of the Spirit, as Bishop Abioye's longest fast was three days.
+- **Every man's consecration understood** — Joshua's consecration was on his foot, Samson's on his head and Moses' on his rod, and a singing minister's power is in his song; know your own realm instead of scattering it for grammar.
+- **The will of God is the word of God** — A senior prophet gave seven days for an answer while others pray nineteen months and lose the brother; do not hide delay behind "the will of God" talk, for Isaac received a wife at home while Jacob served fourteen years.
+
+## Scripture references
+- Daniel 3:25–27 — quoted in substance (fourth man walking in the fire; bonds burned)
+- Psalm 23:4 — quoted in substance (walk through the valley of the shadow of death)
+- Exodus 14:13–15 — read and expounded (stand still; go forward into the Red Sea)
+- Psalm 30:5 — quoted in substance (weeping for a moment, favour for a lifetime)
+- 2 Corinthians 4:17 — quoted in substance (this light affliction)
+- Psalm 66:12 — read, then in a simpler version, and recalled at Elim (through fire and water into a wealthy place)
+- Job 23:10 — cited, quotation garbled (tried, coming forth as gold)
+- Job 2:9 — quoted in substance, within Job 1–2 (curse God and die)
+- Zechariah 1:18–21 — quoted in substance (horns that scattered; carpenters)
+- John 6:14–15 — quoted in substance (make Him king after the bread)
+- John 6:53 — quoted in substance (eat My flesh and drink My blood)
+- Psalm 77:19 — quoted in substance, reference garbled as Psalm 7 (His path in the great waters)
+- Hebrews 10:39 — quoted in substance (not of them that draw back)
+- Exodus 15:23–27 — read and expounded (Marah's bitter water; Elim's twelve wells and seventy palm trees)
+- 1 Corinthians 4:5 — quoted in substance (judge nothing before the time)
+- Luke 5:4–6 — quoted in substance (cast thy nets; nevertheless at Thy word; net-breaking catch)
+- Proverbs 4:18 — quoted in substance (path of the just shining more and more)
+- Psalm 84:7 — quoted in substance (from strength to strength)
+- Joel 2:3 — quoted in substance, book name decoded (Eden before them, desolation behind)
+- Luke 15:11–19 — quoted in substance (give me; joined to a citizen; make me)
+- 2 Corinthians 9:7 — quoted in substance (God loveth a cheerful giver)
+- Jeremiah 1:5 — quoted in substance (made a prophet from the mother's womb)
+- Romans 4:17–18 — read and expounded (made thee a father of many nations; against hope believed in hope)
+- Judges 13:5 — quoted in substance, twice (Samson's consecration, on his head)
+- 1 Samuel 14:24–29 — quoted in substance, with verses 44–45 narrated (Saul's fast; Jonathan's honey; my father hath troubled the land)
+- Romans 9:1 — quoted in substance (I say the truth in Christ, I lie not)
+- Joshua 10:28 — read aloud (Makkedah taken in one day)
+- Joshua 10:32 — read aloud (Lachish taken on the second day)
+- Jeremiah 39:1–2 — read aloud (siege from the ninth year to the eleventh)
+- Jeremiah 25:11–12 — verse 11 read, verse 12 named (serve Babylon seventy years)
+- Jeremiah 29:10 — read aloud (after seventy years I will visit you)
+- Daniel 9:2 — read aloud and returned to (understood by books the seventy years)
+- Jeremiah 28:1–4 — read aloud (Hananiah's two full years)
+- Jeremiah 28:10–11 — read aloud, verses 12–17 in substance (wooden yoke broken, iron yoke given)
+- Exodus 12:40 — quoted in substance, with Genesis 15:13 (four hundred years become four hundred and thirty)
+- Galatians 4:4 — quoted in substance (the fullness of time)
+- Luke 1:80 — quoted in substance, named in the teaching as Luke 1:8 (grew in the wilderness until his showing forth)
+- 1 Samuel 16:13 — quoted in substance (David anointed, then back to work)
+- Habakkuk 2:3 — quoted in substance (vision for an appointed time; wait for it)
+- Genesis 16:9–10 — quoted in substance, chapter named (angel sends Hagar back)
+- 1 Kings 19:19–21 — quoted in substance (Elisha called from his business)
+- 2 Kings 2:9–11 — quoted in substance (double portion; chariot of fire)
+- Ruth 1:16–17 — quoted in substance (where you go I will go)
+- Genesis 12:1–4 — quoted in substance (Abraham called alone, Lot taken)
+- Genesis 13:8–12 — quoted in substance, with Genesis 14 narrated (Lot chooses the plain; Abraham rescues him)
+- Genesis 21:14–19 — quoted in substance, chapter named (flask of water; God hears the lad; well opened)
+- Deuteronomy 1:6 — named and quoted in substance (dwelt long enough at this mountain)
+- Isaiah 28:20 — read aloud (bed shorter, covering narrower)
+- Matthew 20:6 — read aloud, parable in verses 1–16 narrated (eleventh hour, why stand ye idle)
+- Joshua 11:19 — read aloud (all other cities taken in battle)
+- Deuteronomy 2:24 — quoted in substance, named in the teaching as Deuteronomy 2:4 (I have given Sihon; contend in battle)
+- 1 Timothy 6:12 — quoted in substance (fight the good fight of faith, lay hold)
+- 1 Timothy 1:18 — quoted in substance (according to the prophecies, make warfare)
+- Genesis 3:15 — quoted in substance (seed of the woman bruise the serpent)
+- Ecclesiastes 10:15 — read aloud (labour of the foolish wearieth him)
+- Ecclesiastes 9:15 — read aloud (poor wise man delivered the city)
+- Matthew 28:11–15 — quoted in substance (soldiers paid to say the body was stolen)
+- Romans 8:35–39 — quoted in substance (who shall separate us; more than conquerors)
+- Genesis 49:19 — read aloud together (Gad overcome, then overcome at the last)
+- Micah 7:8 — quoted in substance, attributed in the teaching to Michael (rejoice not against me; when I fall I shall arise)
+- Joshua 1:2–3 — quoted in substance (arise, take Canaan; consecration on the foot)
+- Mark 5:30–34 — quoted in substance (who touched Me; the touch of faith)
+- Proverbs 19:17 — book named and verse quoted (giveth to the poor lendeth to the Lord)
+- 1 Thessalonians 5:20 — quoted in substance (do not despise prophecy)
+- Philippians 4:19 — quoted in substance (God will supply the need of the vision)
+- Exodus 4:2 — quoted in substance (Moses' consecration on his rod)
+- Isaiah 40:31 — quoted in substance by phrase (wait upon the Lord)
+- Genesis 24:63–67 — quoted in substance (Isaac brought her into his mother's tent)
+- Genesis 29:18–20 — quoted in substance, with verses 27–28 narrated (seven years, then seven more, fourteen in all)
+
+## Key quotes
+- "We do not stand in the face of a problem. We keep walking, because God has made us victors to walk through circumstances in life."
+- "You cannot be guided by calculation. You can only be guided by God."
+- "You cannot depend on the glory of men. You cannot depend on the applause of men. You cannot depend on the critics of men."
+- "The solution was there before the problem came."
+- "When you see a man with challenges, it is a man with a great destiny."
+- "I do not have a better yesterday. My tomorrow is far better than my yesterday."
+- "Christianity is a journey of becoming who God has already made you."
+- "Your personal consecration is not a congregational consecration. You cannot impose your consecration on people."
+- "Some things require time. They are time-locked."
+- "God is not a methodist. He can do it again, but it may not be in the same way."
+- "Maltreatment is not the reason to leave."
+- "A man who has an understanding, a knowing, is superior to gifting."
+- "Whatever you rejoice over and celebrate, nothing can take that thing from happening. You receive before you see."
+- "Do not use people and dump them, especially people who are of spiritual importance."
+- "If what God asks you to do is not bigger than you, it is you."
+- "I fast too, and I pray, but let it be a leading of the Spirit."
+- "Every man's consecration must be understood."
+- "The will of God is the word of God."

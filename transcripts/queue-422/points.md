@@ -1,0 +1,118 @@
+# Notable Points — How to Provoke Favour
+Speaker: Apostle Borngreat Clement · Uploaded 4 May 2025 · Preaching 01:13:42 – 03:39:23
+
+## Points
+- **You owe yourself joy** — strength does not come from a spouse, family, job, career or energy drink; the joy of the Lord is resident inside the believer and must be stirred from within.
+- **Joined to the Lord, one spirit** — at the new birth the human spirit merged with the Holy Spirit, so joy is fruit of the recreated spirit, not something expected from outside.
+- **The fruit is, not are** — joy, peace, longsuffering and the rest are products of love; love opens and the other eight pour out, and faith cannot operate without love.
+- **Love is God Himself** — the Word of God is the will of God and is God Himself, not a book read like a newspaper; love covers the multitude of sins.
+- **Favour is a system, not English** — favour can be diverted, but there is a realm God has born some people into where their favour is not diverted; transact from the Word.
+- **Overturn until it is yours** — hold Ezekiel 21:27 over a promotion or position and keep overturning in the spirit until it is given to the one whose right it is.
+- **Mary, anointed with great favour** — singled out from thousands of virgins to host divinity; the Lord being with her was the favour itself, and if people who promised to favour you change their mind, God brings an alternative.
+- **The God factor** — they looked unto Him and their faces were lightened and not ashamed; the race is not to the swift, so believers no longer live by chances but operate in, by and with favour.
+- **Chronos and kairos** — chronos is the clock belonging to nobody; kairos is the portion you seize out of chronos and use productively, making today your own day of miracle.
+- **Convert dislike to prayer** — what you do not like in a pastor or church should become prayer, not holy gossip; gossiping about the anointed makes their anointing fight you.
+- **Already favoured** — if you are alive, God has granted you life and favour, and His visitation preserves your spirit; the righteous are compassed with favour as with a shield.
+- **Guard your thoughts** — as a man thinketh in his heart, so is he; thought fixed on scripture puts angels on your road, while fear attracts what it rehearses.
+- **Samuel's atmosphere** — favour is an atmosphere a man can be in, growing in favour with the Lord and with men; Jesus the Lord was man's friend from Genesis.
+- **Wisdom sustains the gift** — Jesus increased in wisdom, stature and favour; young ministers must engage knowledge, for knowledge and wisdom sustain and charge the gift further.
+- **Provoke favour with God first** — through tithing, giving, partnership and humanity, then God uses men to give pressed down and shaken together; failure is not God's will and prayer changes things.
+- **Way one: kindness** — a good man obtaineth favour of the Lord; harshness blocks the door of favour, while kindness to people, even paying a child's school fees, provokes it.
+- **David's kind heart** — David refused Saul as an enemy, showed covenant kindness to Mephibosheth in Lo-debar, and favour located the rejected place; crying is not repentance.
+- **Enemies die before the righteous** — Saul, Judas, Herod and Haman fell before those they pursued, so do not hate; be kind and activate favour.
+- **Kindness starts at home** — speak fitly, stand for people, make peace in church, carry no bad news about the kingdom, and let a gracious spirit rule staff and house help.
+- **Way two: wisdom** — Christ has been made our wisdom; wisdom is seeing things God's way, and growing wisdom commands increasing favour.
+- **Way three: prayer** — he shall pray unto God and He will be favourable unto him; praying in the Holy Ghost opens the favour realm, and interceding for others, as Job and Abraham did, precedes your own favour.
+- **Supernatural life** — Moses at one hundred and twenty had undimmed eye and unabated strength; ye are gods, and ordinary men cannot finish a favoured man.
+- **Way four: serve God wholeheartedly** — kingdom service and partnership from the heart, not eye service or pretence, and tithe taught by principle rather than fear.
+- **Way five: faith** — nothing provokes favour like faith; Abraham's servant prayed and God answered, and believers as Abraham's seed should not doubt that God hears.
+- **Way six: mercy** — let not mercy and truth forsake thee; bind them about thy neck, neglect offences, and let God repay instead of taking revenge.
+- **Let God fight for Himself** — as Joash said of Gideon, the God whose hand is on a favoured man is stronger than the god of the land; do not buy kola or subscribe yourself to a shrine to prove innocence.
+- **Way seven: preach the truth** — bind truth around your neck and stand on God's word despite criticism; you cannot preach Jesus and be broke.
+- **Benefits of favour** — favour increases strength, leads men in right paths of victory, brings manifestation and divine authority with the horn exalted, and brings favour with men, as God brought Daniel into favour.
+- **Utterance honoured** — as with little Samuel, no word from the favoured man's mouth falls to the ground; the favour of God makes his utterance to be honoured.
+
+## Scripture references
+- Nehemiah 8:10 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- 1 Corinthians 6:17 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Galatians 5:22-23 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- 1 John 4:8 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- 1 Peter 4:8 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Luke 1:28 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- John 1:1 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- John 1:3 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- John 1:14 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Ezekiel 21:27 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Romans 11:29 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Psalm 34:5 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Ecclesiastes 9:11 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Exodus 33:14-15 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Psalm 102:13 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- James 5:13 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Psalm 105:15 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Hebrews 13:2 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Job 10:12 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Psalm 5:12 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Psalm 91:11 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Proverbs 23:7 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- 1 Samuel 2:26 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Genesis 1:1 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Genesis 1:26 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Genesis 2:7 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Romans 10:9 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Luke 2:52 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Luke 6:38 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Romans 8:28 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Proverbs 12:2 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Proverbs 4:18 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Proverbs 24:16 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- 1 Samuel 24:17 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- 2 Samuel 9:7 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Proverbs 25:11 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- 2 Samuel 1:20 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Matthew 18:6 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Proverbs 22:1 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- 1 Corinthians 1:30 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Job 33:26 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Deuteronomy 34:7 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Exodus 7:1 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Psalm 82:6 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Job 42:10 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Genesis 20:17 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Genesis 24:12 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Proverbs 3:3 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Judges 6:31 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Proverbs 4:11 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- 2 Corinthians 2:14 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- 2 Samuel 15:35 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Psalm 89:17 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- Daniel 1:9 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+- 1 Samuel 3:19 — used in the teaching (see scriptures.md for the complete verse and his explanation)
+
+## Key quotes
+- "You owe yourself joy."
+- "Joy is a resident entity; it is not coming from the outside, so stop expecting it from the outside."
+- "Nothing can give you joy other than you stirring what is already inside you."
+- "You can't operate in faith without love."
+- "The Word of God is the will of God, is God Himself."
+- "Favour is not English; it is a system that works."
+- "If you must transact, you must transact from the Word."
+- "When He touches you, you will be loud; when you touch Him, you will humble; when you touch who touched you, there will be synchronisation."
+- "Favour is beyond material things; it is an atmosphere that can be on a man, and when he recognises it, it will begin to function."
+- "If the people that promised to favour you change their mind, God is bringing an alternative."
+- "It is not who you do not have in your family that is your problem; it is the God you have that you do not know who He is."
+- "Every day is for everybody, but you can make today your own day of miracle."
+- "What you do not like, convert it to prayer."
+- "Things do not just happen on their own."
+- "Favour is an atmosphere."
+- "You can change anything in prayer."
+- "Crying is not a sign of repentance."
+- "The word of God is superior to any experience."
+- "If you have become harsh, you block the door of favour in the spirit."
+- "Kindness provokes favour."
+- "Wisdom is seeing things God's way."
+- "Nothing provokes favour like faith."
+- "You do not need to pay back. Allow God to pay back on your behalf."
+- "You cannot preach Jesus and be broke."
+- "Men of favour do not lose battles."
+- "The favour of God will make your utterance to be honoured."

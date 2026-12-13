@@ -1,0 +1,97 @@
+# Notable Points — Two Kinds of Sentence: Sentenced to Life
+Speaker: Apostle Borngreat Clement · Uploaded 8 May 2025 · Preaching 00:41:22 – 02:34:28
+
+## Points
+- **Thursday is for the word** — Monday is prophetic and healing; Thursday HIRAN soaks deep into the discipleship system of the word so apostolic ministry has balance, and every meeting has its own unction.
+- **Two kinds of sentence** — From Romans 7:20–22, Paul's lament and delight in God's law after the inward man, the Apostle announced two kinds of sentence: sentenced to death or sentenced to life.
+- **Law means a system** — The law of God in the inward man is not the law of Moses but a system, rule and atmosphere governing the spirit man; there is an inward man and an outward man, and the physical is governed by the spiritual.
+- **Two realms through the Bible** — Two trees in Eden, Cain and Abel, Esau and Jacob, Joseph, Judah and Perez, Solomon through David's pain: God gathers even what came through mistake into His record, and all things work together for good.
+- **Inward man renewed daily** — 2 Corinthians 4:16: the outward man perishes, the inward man is renewed day by day, not once; he that is joined unto the Lord is one spirit, and the inner man must be serviced and trained daily.
+- **Ruth followed, Orpah turned back** — Ruth entered Jesus' genealogy by following Naomi to Bethlehem; ending well in God's hand is the call, like the robber who followed Jesus rather than the one who turned away.
+- **Remain a sheep** — My sheep hear my voice and will not hear strangers; no many steps to hear God, only remain a sheep, stay in the house of planting and corporate prayer, and His voice becomes easy.
+- **Death works gradually** — Adam died in the garden yet lived 930 years; the sentence to death works gradually through sickness and decline if permitted, so the believer must behold the word daily and be transformed instead of fading.
+- **Hanged on a tree** — Deuteronomy 21:22 prophesied it thousands of years before Rome; Galatians 3:13, Christ redeemed us from the curse, made a curse for us, and that prophecy on Him was also the believer's.
+- **Sin entered without permission** — Romans 5:12: by one man sin entered the world unannounced and death by sin passed upon all; conversely blessing and breakthrough enter the believer's life without permission, for what happened to Jesus happened to His partakers.
+- **Two worlds** — The world God so loved is humanity, carriers of Adam's nature; love not the world is the world system and its ways, so hate the herbalist's practice but love his person and win him.
+- **Attach to the inward man** — As Rebekah attached herself to Jacob in the womb on the word of his future, Paul attached himself to the inner man; bury pride, attach to potential, and let the inner man matter more than makeup and occasion.
+- **Law in the members, law of the mind** — Romans 7:23: another law wars against the law of the mind; the mind is a pointer, subject it to the spirit and you function in the spirit, turn it to the flesh and you enter the flesh.
+- **Think on these things** — Colossians 3:1–2, Philippians 4:8, Proverbs 23:7: set affection above, think on what is true and of good report, for as a man thinketh in his heart so is he; thinking is an energy.
+- **The body of this death** — Romans 7:24 is a Roman punishment: a living criminal chained face to face to a decomposing corpse, inhaling its stench and sickness until he died gradually and both were buried together.
+- **Spirit and life, sin and death** — Romans 8:2, read with John 6:63, is two systems: the law of the Spirit and life in Christ against the law of sin and death; focus energy on the life you have been brought into.
+- **John was discipled in detail** — Nicodemus and the Samaritan woman are accounts only John captured; light, not the year of being born again, separates one believer from another.
+- **Not one bone broken** — The soldiers broke the others' legs but not Jesus', for Psalm 34:20 saw it ahead; He gave up the ghost voluntarily, pain did not kill Him, and a believer who does not give up is respected even by death.
+- **Tied to life, not to a corpse** — The believer is tied to Christ, the body of Christ where He lives, waking daily in His life and renewed as he looks into Scripture and is transformed into the same image.
+- **Confess life, angels execute the word** — Angels hearken to the voice of God's word while demons execute negative words and the accuser uses pain-confessions; confess daily what you are tied to and life comes into dead business and family.
+- **Katakrima means sentenced to death** — Romans 8:1 is beyond guilt: no sentence to death for those in Christ Jesus, but sentenced to life, joint heirs with Christ, bought with a price, the case closed with no accusing voice.
+- **Brighter every day** — Proverbs 4:18, Psalm 34:5, 1 Peter 1:23: the righteous path shines brighter, faces looking to Him are brightened without shame, born again not of corruptible seed into the incorruptibility realm.
+- **Renewed mind, permanent healing** — Romans 12:2 and the Passion Translation reading: do not conform, be transformed by renewal of the mind through meditation, study and services; word-healing is permanent, dead works and legalism are left behind.
+- **Consciousness, not performance** — Christianity is a consciousness more than performance and effort; stay where God has made you, talk it, see it from the eye of the spirit, and sing songs that declare what you already are, a chosen generation.
+- **Light of the world, say it boldly** — Matthew 5:14 and 1 John 4:4: say what God says you are, greater is He in you; sustained confession superimposes God's word over what the flesh feels, against quiet fearful Christianity.
+- **Lift not up your horn** — Psalm 75:5,10: do not promote yourself before time like the yam jumping out of the motor into sand and dogs; discipleship before apostleship, teaching cannot be faked, and God exalts the horn of the righteous who permit Him.
+
+## Scripture references
+- Romans 7:20–21 — sin dwelling in me; evil present with me (quoted)
+- Romans 7:22 — delight in the law of God after the inward man (quoted, repeated)
+- Genesis 2:9 — tree of life and tree of knowledge (in substance)
+- Romans 8:28 — all things work together for good (in substance)
+- 2 Corinthians 4:16 — outward man perish, inward man renewed day by day (quoted)
+- Ruth 1:16–17 — Ruth follows Naomi (in substance)
+- 1 Corinthians 6:17 — joined unto the Lord, one spirit (quoted)
+- John 10:27 — my sheep hear my voice (quoted)
+- Genesis 5:5 — Adam lived 930 years (in substance)
+- 2 Corinthians 3:18 — beholding, transformed into the same image (in substance)
+- Deuteronomy 21:22 — hang him on a tree (quoted)
+- Galatians 3:13 — redeemed from the curse, made a curse for us (quoted)
+- Romans 5:12 — by one man sin entered into the world (quoted)
+- John 3:16 — God so loved the world (in substance)
+- 1 John 2:15 — love not the world (quoted)
+- Luke 2:46–47 — Jesus at twelve among the doctors (in substance)
+- Genesis 25:23 — two nations in thy womb (in substance)
+- Romans 7:23 — law in my members warring against the law of my mind (quoted)
+- Colossians 3:1–2 — risen with Christ, seek things above (quoted)
+- Philippians 4:8 — think on these things (quoted)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted)
+- Romans 7:24 — who shall deliver me from the body of this death (quoted)
+- 2 Corinthians 4:18 — look not at things seen (in substance)
+- Romans 8:2 — law of the Spirit of life in Christ Jesus (quoted)
+- John 3:3 — born again, Nicodemus (in substance)
+- John 4:23–24 — Samaritan woman, worship in spirit and truth (in substance)
+- John 6:63 — words are spirit and life (quoted)
+- Jude 1:3 — faith once delivered to the saints (in substance)
+- 1 Corinthians 11:29 — not discerning the Lord's body (in substance)
+- John 19:32–33 — legs of the others broken, not Jesus' (in substance)
+- Psalm 34:20 — not one of them is broken (quoted)
+- John 10:18 — no man taketh my life from me (in substance)
+- John 5:24 — passed from death unto life (in substance)
+- Psalm 103:20 — angels hearken to the voice of His word (in substance)
+- Revelation 12:10 — accuser of the brethren (in substance)
+- Romans 7:25 — thank God through Jesus Christ our Lord (quoted)
+- Romans 8:1 — no condemnation in Christ Jesus (quoted)
+- Romans 8:17 — joint heirs with Christ (in substance)
+- 1 Corinthians 6:20 — bought with a price (in substance)
+- Proverbs 4:18 — path of the righteous as shining light (in substance)
+- Psalm 34:5 — looked unto Him, faces not ashamed (in substance)
+- 1 Peter 1:23 — born again not of corruptible seed (in substance)
+- Hebrews 6:1 — repentance from dead works (in substance)
+- Romans 12:2 — transformed by renewing of the mind (quoted)
+- John 10:10 — I came that they might have life (in substance)
+- 1 Peter 2:9 — chosen generation (in substance, via song)
+- Matthew 5:14 — ye are the light of the world (quoted)
+- 1 John 4:4 — greater is He that is in you (in substance)
+- Psalm 75:5 — lift not up your horn on high (quoted)
+- Romans 10:17 — faith cometh by hearing (in substance)
+- Psalm 75:10 — horns of the righteous shall be exalted (quoted)
+
+## Key quotes
+- "There are two kinds of sentence: sentenced to death, or sentenced to life."
+- "The law of God after the inward man is not the law of Moses; it is a system that governs the spirit man."
+- "The inward man is renewed day by day, not once."
+- "My sheep hear my voice; remain a sheep, and His voice becomes easy."
+- "Sin entered the world without permission, so blessing will enter your life without permission."
+- "The body of this death was a Roman punishment: a living man chained to a corpse until he died gradually."
+- "You are tied to life, not to a corpse; every day you wake up in Christ's life and you are renewed."
+- "Condemnation means sentenced to death, and the born-again man is sentenced to life; the case is closed."
+- "Jesus did not die because pain forced Him to die; He gave up the ghost voluntarily."
+- "Christianity is a consciousness more than performance."
+- "You can fake a miracle and you can fake prophecy, but you cannot fake teaching."
+- "Lift not up your horn on high, and God Himself will exalt the horn of the righteous."

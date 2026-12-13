@@ -1,0 +1,31 @@
+# Notes — High Favour: The Power of God's Favour (Queue 424)
+- Video 4K7o1NqOClU, uploaded 5 May 2025, duration 02:53:37, title "MAY COMMUNION SERVICE WITH PASTOR BORNGREAT CLEMENT", category Teaching / Other.
+- Speaker: Apostle Borngreat Clement, on internal evidence, not the title alone. He speaks throughout as the founding pastor of Pneuma Domain ("members of Pneuma Domain", "my members", "my calling", "I am talking to you from the apostolic office"), refers to his wife, to founding the church in the town seven to nine years ago with no signboard, to the Redeemed Christian Church of God as part of his spiritual lineage, to a pastor calling him spiritual father, and near the end uses himself as the illustration ("Borngreat — who is this Borngreat?") and leads the communion. No guest teacher is introduced and no other teacher appears.
+- Teaching start: 00:40:44, "Yesterday, when I was trying to talk about favour, the first point I was talking about was having a kind heart", continuing the previous day's favour teaching after opening prayer, thanksgiving and worship. The exhortation inside the opening prayer (about 00:30:18–00:33:19) is pre-teaching led-prayer exhortation with no title, text or scripture exposition, and is skipped.
+- Teaching end: 02:44:46, on the communion instruction to eat in haste and in faith, discerning the Lord's body. The communion blessing prayer, administration, declarations over Nigeria and Africa and closing healing declarations follow and are skipped; no teaching follows them. A favour recap at about 02:40:34–02:43:23 (definition of favour, high favour and increase, contagious favour and its systems) is teaching and is included.
+- Source: this video has no YouTube auto-captions at all. It was transcribed locally from the audio by speech recognition (faster-whisper, base model) and corrected sentence by sentence. Recognition quality is poor: Nigerian English and Pidgin are misheard badly, phrases are dropped or repeated, and music, tongues and singing produce gaps and false lines. The line at 00:00 naming the preacher and topics is a recognition prompt hallucination over silence/music, not speech, and was ignored. Sentences too garbled to recover with confidence were omitted rather than guessed, so the body carries 0 [unclear] markers; the omissions and uncertain decodes are listed in corrections.md. Body word count 11,642 in 88 paragraphs.
+
+## Skipped segments (not transcribed)
+- 00:00–00:27:55 — Silence and music before audible speech; the single 00:00 line is a recognition hallucination, not speech.
+- 00:27:55–00:39:41 — Led opening prayer in the Holy Ghost, thanksgiving, exhortation while leading prayer (ask the Lord from the heart, obedience and visitation), stage direction calling a singer to the microphone, and worship singing with led-prayer prompts.
+- 00:40:00–00:40:43 — Closing of the opening prayer and seating instruction.
+- About 00:50:59 — Declaration of "18 people" over the congregation.
+- About 00:57:04–00:57:33 — Tongues and a prophecy to an individual lady concerning marriage.
+- About 01:00:15–01:01:04 — "13 people" declaration and ministration.
+- About 01:13:45 and 01:38:47 — Led affirmations; about 01:18:50–01:19:58 and 01:27:15–01:28:22 — favour impartation declarations; about 01:38:14 — singing interlude.
+- About 01:41:03–01:41:22 — Repeated singing/recognition artefact; about 01:44:24, 01:46:07, 01:52:21, 01:57:03–01:59:09, 02:00:00–02:01:15 and 02:02:07–02:02:57 — declaration blocks (gates and open doors, certificates and careers).
+- About 01:46:45–01:49:47 — Tongues and a prophecy to an individual about an uncompleted building, a loan and a house.
+- About 02:11:02–02:11:36 — Garbled prophecy segment; about 02:15:03–02:15:51 — Mary/Holy Ghost singing; about 02:17:42–02:19:28 — tongues, a prophecy concerning Nigeria and "high favour" chanting.
+- About 02:38:34–02:39:06 — "New song" singing; interspersed one-line declarations throughout the teaching were removed and the teaching sentences around them kept.
+- 02:40:00–02:40:26 — Declarations over children and the enemy before the favour recap; interleaved decrees at about 02:43:32 onward.
+- 02:44:48–02:47:16 — Communion blessing prayer and administration, then declarations over Nigeria and Africa, including a named foreign leader and "more than Cyrus".
+- About 02:47:16–02:51:44 — No recognisable speech (communion being taken and music).
+- 02:51:44–02:52:42 — Closing healing declarations, including a prophecy over a family's end-of-May sickness cycle, and the closing charge.
+- Throughout teaching — Congregation responses, applause, shouts and neighbour repetitions removed.
+
+## Gaps and uncertainties
+- The teaching is a continuation of the previous day's favour teaching and he says the definition of favour will come at the end; the display title follows the subject he names repeatedly, the power of God's favour and high favour in May.
+- Reference handling: Psalm 44:3 was spoken with a garbled reference sounding like "Psalm 43", but the wording quoted is Psalm 44:3, which is kept. Psalm 105:37 was heard as "Psalm 105" and narrowed to verse 37. The communion instruction alludes to Exodus 12:11 and 1 Corinthians 11:29 without naming them. A garbled sanctification allusion at about 01:11 and an unidentifiable scriptural figure at about 01:32:56–01:33:42 carry no published reference.
+- Scriptures inside skipped segments only (Psalm 113:3 allusion in opening prayer, the Last Supper words in the blessing prayer, Romans 8:28 in a declaration, and declaration allusions to Cyrus, the pit and "go in this might") are documented here and in corrections.md and have no entry on the scriptures page.
+- Illustrations involving named or unnamed people (the Bitcoin loss, the great man of God, the Aguata chairman, the NTA cameras, church opposition in the town) are kept as preached, with unrecoverable names and details omitted rather than guessed; figures are as recognised and should be checked against the audio before being quoted as fact.
+- Uncertain decodes are listed in corrections.md. Because the source is local speech recognition of the audio with no captions, this message is weaker than caption-based messages and is the first candidate for an audio re-check.

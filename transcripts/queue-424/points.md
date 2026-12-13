@@ -1,0 +1,94 @@
+# Notable Points — High Favour: The Power of God's Favour
+Speaker: Apostle Borngreat Clement · Uploaded 5 May 2025 · Preaching 00:40:44 – 02:44:46
+
+## Points
+- **A kind heart first** — Continuing yesterday's favour teaching, he rebukes unkindness to drivers and security men; little kindness goes a long way, and God will not beg a man to do what he is responsible for, including tithes and seed.
+- **High favour, not ordinary favour** — Ordinary favour has nothing special about it; high favour is the word of the season for May, and what could not be accomplished in twenty years can shift when attention comes into the teaching.
+- **Favour is a system, not magic** — The favour of God is a system of heaven for the man who has the revelation and connects to it; the blessing is in the teaching before communion or laying on of hands, because Jesus' words are spirit and life, and hands then speed up what was heard.
+- **Opposition in the early ministry** — Seven to nine years ago churches and ministers in the town rose against him, yet a senior man who first thought him wicked trusted him with documents and property instructions; it takes the high favour of God to make a man.
+- **Hearing in the spirit, not the flesh** — A vision answered in the flesh, like refusing to greet a neighbour, shows immaturity; we wrestle not against flesh and blood, and God withholds visions from the immature.
+- **Joseph and the throne** — Pharaoh made Joseph number two in Egypt, sharing everything but the throne; that is high favour, and the believer seated with Christ in heavenly places does not climb down into the valley to fight the devil, for this is a triumphant church, not a militant or defeated one.
+- **The divine realm against divination** — Divination, sorcery and enchantment are the counterfeit of the divine realm; both operate by the opening of the mouth, stoma, and spoken words become objects in the spirit realm that hover and impact.
+- **Demons do not die; cast them out** — Jesus did not tell believers to fight or kill demons but to cast them out like throwing a ball; every class of spirit does not die, and that which is born of the Spirit is spirit, so the believer does not die.
+- **Guard the throne of the heart** — Do not share the heart where Christ and the Holy Ghost live with worry, malice and unforgiveness; thoughts that are not divine head toward divination, and the favour factor is far more beneficial than self-effort.
+- **Mary, highly favoured** — Gabriel's "highly favoured" means favour from on high, not from men, producing the unprecedented: a woman pregnant without a man, which happened to Mary and stopped with her; high favour produces in a family what has never happened before.
+- **No signboard, yet a city** — Fathers called his forest word foolishness and threatened to stop their wives coming, yet nine years on there is no signboard and two or three services run; land once cheap now hears twenty-five million, because high favour hit him and was the game changer.
+- **Filling hearts, not auditoriums** — Churches planted around to block people, big halls and best ministers, fill auditoriums while members lack food, school fees and hospital money; millions of Christians are not changed people because filling hearts with the Holy Ghost and the word was exchanged for filling halls.
+- **Favour spoken and imparted, sustained by giving** — Favour can be spoken into people and imparted under the sound of the voice; giving into the kingdom sustains not the immediate result but the future result and preservation to children's children.
+- **Consecration is not legalism** — Coming from a quarrel straight to lead worship is wrong; consecration is the spiritual appreciation that you were bought by His blood, while legalism is fleshly effort to please God, and the minister must impart what he preaches.
+- **An anointed man's words execute** — Whatever topic an anointed apostolic man teaches becomes a focus of heaven and angels execute it, so preaching fear produces fearful people; greater is He that is in you than he that is in the world, which is why his members are bold.
+- **How can you surprise your prophet?** — A man he linked to work in America hid a counterfeit Bitcoin investment, planned a surprise car, and lost the money when the scheme collapsed; when you get something, your prophet should know first, for discernment would have seen the danger.
+- **Do not hide your testimony** — No testimony is too big or small; refusing to testify for fear of tithe expectations lets the enemy cheat you, and the danger of hiding is worse than the danger imagined.
+- **Humility before great men** — After sowing into a great man of God's ministry for over seven years, he released a seed, did protocol, drove and opened doors, and received the hand on his head; ever since that hand touched him, everything tripled, so keep collecting anointings in humility.
+- **Favour is contagious** — Ministries operate in high favour and it spreads to people and environments; a pastor who submitted and called him spiritual father without shame saw his parish grow to great capacity, and houses rise beautifully around where favour lands.
+- **Pray labourers into their lives** — Even Jesus was raised by Joseph; God said to pray the Lord of the harvest to send labourers, not that you would be the labourer for your own family, because a prophet has no honour in his own house and an outsider will be believed where you are not.
+- **Faith and patience, take root** — Uprooting corn for okra every three months and hopping between ministries leaves a man empty in seven years; through faith and patience they inherited the promises, so take root and know who you are.
+- **Life answers to favour, not labour alone** — Labour is good but labour without favour is struggle; labour becomes sweet when favour is attached to it, and every major result in life is a function of invisible, spiritual influence.
+- **Increase in stature and in favour together** — Jesus increased in wisdom, stature and favour; a level that increases without favour brings borrowing and packaging beyond income, while the blessing of the Lord maketh rich and addeth no sorrow.
+- **A favour face** — Beyond a fine face, a man needs a favour face that speaks for him before helpers, judges and contracts.
+- **Favour silences enemy influence** — Exodus 3:21: God gave Israel favour in the sight of the Egyptians, they did not go empty, they spoiled Egypt of silver and gold, none was feeble, and the gold was so much that a few donors moulded the golden calf.
+- **Favour is not location-dependent** — It met Mephibosheth in Lo-debar and Joseph locked unseen in prison, where God gave him favour in the sight of the keeper of the prison and pulled him to the palace; favour is a high frequency of grace and mercy.
+- **Right place, right time, right people** — The Shunammite woman returned from famine to find her land taken, yet Gehazi was recounting her story to the king at the very hour she arrived, and the king restored her land; favour creates the scenario and the meeting.
+- **Esther: high favour breaks protocol** — Esther was not a citizen and by right could not contest to be queen, yet she obtained favour in the sight of all who looked on her, Vashti's refusal created the vacancy, and the king crowned her above all the virgins.
+- **Queen to become an intercessor** — Becoming queen was not the goal; becoming an intercessor was, so when the decree came to waste the Jews, Esther was already in the palace, converted the bedroom into a plea and mobilised fasting; the book of Esther is a typology of the church and the Holy Ghost.
+- **"If I perish, I perish"** — That is the language of radical faith; you are a chosen generation, a royal priesthood, a peculiar people, and the people who failed are not you.
+- **No vessel talked down** — Rahab the prostitute became an ancestor of Jesus, there is treasure in an earthen vessel, and people created in God's image are discipled by teaching, not condemned; stop preaching condemnation.
+- **Possession without personal effort** — Psalm 44:3: they got not the land by their own sword, but by God's right hand and the light of His countenance, because He had favour unto them; favour brings the house, job and appointment without struggle.
+- **Presence commands preferential treatment** — The divine presence on a man commands unusual preferential treatment, illustrated by the Aguata chairman whose refusal of a bribe recommended him to Governor Soludo, the NTA cameras leaving another man for him, rain waiting for his farmland to be cultivated, and relatives seeing him on NTA news.
+- **The definition of favour** — Favour is a divine force on a man that provokes kindness and attention from men; high favour is favour from above and favour that has increased, and if increase takes place without favour upon it, it will vanish.
+- **Systems that make favour work** — When a man carries favour it is contagious, and tithing and walking in love are systems that make the favour system work as increase comes.
+- **Communion in haste, in faith** — As the lamb was eaten in haste, take the bread and cup in haste; eat it in faith, do not eat it in religion, discerning the Lord's body and taking of it spiritually.
+
+## Scripture references
+- John 6:63 — quoted (the words I speak are spirit and life; the blessing is in the teaching)
+- Ephesians 6:12 — quoted in substance (we wrestle not against flesh and blood)
+- Genesis 41:40 — quoted (only in the throne will I be greater than thou; Joseph number two in Egypt)
+- Ephesians 2:6 — quoted in substance (seated with Christ in heavenly places)
+- Mark 16:17 — quoted in substance (in my name they shall cast out devils)
+- John 3:6 — quoted (that which is born of the Spirit is spirit)
+- Luke 1:28 — quoted (hail, thou that art highly favoured)
+- 1 John 4:4 — quoted (greater is He that is in you than he that is in the world)
+- Matthew 9:37–38 — quoted in substance (pray the Lord of the harvest to send labourers)
+- Matthew 13:57 — quoted in substance (a prophet is not without honour, save in his own house)
+- Hebrews 6:12 — quoted in substance (through faith and patience they inherited the promises)
+- Luke 2:52 — quoted (Jesus increased in wisdom and stature, and in favour with God and man)
+- Proverbs 4:18 — quoted in substance (the path of the just shining brighter and brighter)
+- Proverbs 10:22 — quoted (the blessing of the Lord maketh rich, and addeth no sorrow)
+- Exodus 3:21–22 — read and expounded (favour in the sight of the Egyptians; not go empty; spoil the Egyptians)
+- Psalm 105:37 — quoted (brought forth with silver and gold; none feeble)
+- Exodus 12:35–36 — narrated in substance (they spoiled the Egyptians)
+- Exodus 32:4 — narrated in substance (gold donated to mould the calf)
+- 2 Samuel 9:6–7 — narrated in substance (Mephibosheth brought from Lo-debar before David)
+- Genesis 39:2 — quoted in substance (the Lord was with Joseph)
+- Genesis 39:21 — quoted (the Lord gave him favour in the sight of the keeper of the prison)
+- 2 Kings 8:1–6 — narrated and expounded (the Shunammite woman, Gehazi and the king; land restored)
+- 1 Kings 4:24–25 — narrated in substance (Solomon's favour and peace; no nation at war)
+- 1 Samuel 30:11–13 — narrated in substance (the abandoned Egyptian servant who led David to the raiders)
+- Esther 2:15 — read and expounded (Esther obtained favour in the sight of all them that looked upon her)
+- Esther 4:16 — quoted in substance (if I perish, I perish)
+- 1 Peter 2:9 — quoted in substance (a chosen generation, a royal priesthood, a peculiar people)
+- Esther 1:12 — narrated in substance (Vashti refused and the vacancy was created)
+- Matthew 1:5 — narrated in substance (Rahab in the genealogy of Jesus)
+- 2 Corinthians 4:7 — quoted in substance (treasure in an earthen vessel)
+- Genesis 1:26–27 — quoted in substance (created in the image and likeness of God)
+- Matthew 28:19 — quoted in substance (make disciples of all nations)
+- Esther 2:17 — read and expounded (the king loved Esther above all the women and crowned her instead of Vashti)
+- Psalm 44:3 — read and expounded (not by their own sword; because thou hadst a favour unto them)
+- Exodus 12:11 — quoted in substance (the lamb eaten in haste)
+- 1 Corinthians 11:29 — quoted in substance (eating not discerning the Lord's body)
+
+## Key quotes
+- "The favour of God is not magic; it is a system of heaven that helps every man who has the revelation and connects to it."
+- "Life is not answerable to labour alone; it is answerable to favour."
+- "Labour becomes sweet when favour is attached to it."
+- "Favour is a divine force on a man that provokes kindness and attention from men."
+- "If increase takes place in your life and favour does not come upon it, it will vanish."
+- "When a man carries favour, it is also contagious."
+- "High favour breaks protocol and establishes victory."
+- "Favour brings possession without personal effort."
+- "It is the divine presence on a man and with a man that commands unusual preferential treatment."
+- "How can you surprise your prophet? When you get something, your prophet should know about it first."
+- "Do not hide your testimony; no testimony is too big or too small to be given."
+- "Consecration is a responsibility; legalism is the fleshly effort of a man to please God."
+- "Demons do not die; the only thing Jesus asked you to do is to cast them out."
+- "Eat it in faith; do not eat it in religion."

@@ -1,0 +1,59 @@
+# Corrections / uncertain decodes — Queue 430
+Caption quality fair over speech, poor over singing, Pidgin and names, with Nigerian English misheard throughout. The teaching was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. Five [unclear] markers remain in the body (01:23:10, two at 01:33:06–01:33:29, 02:01:04, 02:04:52). Significant decodes, rendered by sense unless flagged:
+
+- 00:00:00–00:00:06 — Opening words partly garbled; sense recovered from the Daniel 3 context.
+- 00:03:29–00:03:37 — Broadcast and students joke decoded loosely; exact wording uncertain.
+- 00:06:31–00:06:39, 00:07:14–00:07:24 — Widow illustration and the wife's Pidgin insult rendered in sense, not verbatim.
+- 00:11:05–00:11:18 — Posters, signboard and publicity joke reconstructed; exact wording uncertain.
+- 00:13:19 — "Psalm 7" garbled; content matches Psalm 77:19. Rendered generically as "in the Psalms" in the body and flagged in notes and scriptures, not asserted as heard.
+- 00:15:46 — "Earlier" decoded as Elim and "12 words" as twelve wells, from Exodus 15:27.
+- 00:18:08–00:18:14 — Peter's Pidgin aside rendered in sense.
+- 00:20:16 — Book name garbled ("dwell") decoded as Joel; flagged, not certain.
+- 00:20:54–00:21:13, 00:22:37–00:22:44, 00:23:33–00:23:37 — Single-ladies illustration, "Someone who is with me" and "just beginning" rendered in sense.
+- 00:25:19 — "Apostle Bret" garbled; almost certainly Apostle Borngreat given the title and context, but not asserted as heard.
+- 00:25:30–00:26:07 — Honour and welcome comment partly garbled, rendered in sense; this passage is key speaker evidence.
+- 00:30:08 — "Sam" decoded as Samson.
+- 00:31:11–00:31:19 — The people's rescue of Jonathan rendered in sense from 1 Samuel 14:45.
+- 00:32:29–00:34:07 — "Victor Mark" name as heard, unverified; "switch" decoded as "rich" from the balanced-diet contrast; neck and eye-holes humour rendered in sense.
+- 00:35:05–00:35:23 — "Mission doom / Ion break" decoded as the Iron Dome missile defence; surrounding sentence reconstructed.
+- 00:39:35–00:39:44 — Jeremiah 28 verse list punctuation ambiguous; read as verses 1 to 4, 10 and 12.
+- 00:40:28, 00:41:29, 00:41:46 — Makkedah, Lachish and Libnah recovered from Joshua 10 context.
+- 00:42:29, 00:42:41 — Zedekiah and Nebuchadnezzar recovered from Jeremiah 39 context.
+- 00:44:45 onwards — "Time lost" decoded as his coinage "time-locked"; likewise "anointing-locked" later.
+- 00:46:41 onwards — "Apostle Sharp Sharp" decoded as Hananiah, nicknamed the sharp-sharp prophet; son of Azur, of Gibeon; Jeconiah son of Jehoiakim.
+- 00:52:35 — Reference spoken as "Luke 1:8"; wording is Luke 1:80. True reference kept and discrepancy noted.
+- 00:56:52 — "Indomie generation" probable for the instant generation; rendered in substance.
+- 00:57:42 — "Match your hair" rendered as stepping on your head.
+- 00:58:36 — Elisha's oxen and ploughs number unintelligible; detail omitted, sense kept.
+- 01:02:05 — Phrase about restoration rendered in sense as God restoring what was lost into Christ's lineage.
+- 01:03:24 — Pidgin insult for Lot rendered without the insult, sense kept.
+- 01:11:01 — Reference spoken as "Deuteronomy 2:4"; reading is Deuteronomy 2:24. True reference kept and discrepancy noted.
+- 01:12:37 — "Upros" decoded as uprooting.
+- 01:14:48 — "Foodie man" decoded as foolish man, parallel to the lazy man.
+- 01:16:44 — "Gave cancer" unintelligible; rendered as delivered the city from Ecclesiastes 9:15 context.
+- 01:17:17–01:17:28 — Fragments rendered in substance: money to announce the resurrection, false story still told.
+- 01:19:54 — "Michael" decoded as Micah from the quotation.
+- 01:22:30–01:22:42 — "Recent in domain" and "confirming His word" rendered in sense; the man called is unnamed.
+- 01:23:04–01:23:10 — "When bro is in the meeting I don't preach" clear; final phrase unintelligible and marked [unclear].
+- 01:24:59 — "The last bus you say arise" decoded as "the last word says, Arise, go"; uncertain.
+- 01:30:43 — "Cubic" decoded as cubicle.
+- 01:32:10 — "That was his roommate" rendered as "I was his roommate," since he was three years ahead of the preacher.
+- 01:32:26 — Food bought for the girl; the food word itself unclear.
+- 01:33:06–01:33:29 — "Kindred oil" kept as heard; two [unclear] markers retained where the sentence could not be recovered.
+- 01:40:30 — "EU land" decoded as Igbo land from the Eastern Nigeria context; uncertain.
+- 01:44:26–01:44:31 — "Joseph" name and prophet and dog wording uncertain, rendered in sense.
+- 01:44:52 — "Victor Max" name as captioned, unverified; possibly the same man as the earlier "Victor Mark."
+- 01:45:42 — "Unbelief generation" decoded from garble.
+- 02:00:01 — Opening fragment of the span unintelligible in context; body resumes from the first clear teaching sense.
+- 02:00:21 — "Gasol drug" decoded as ulcer drug; uncertain, could be a brand name.
+- 02:00:37, 02:01:27 — Short unintelligible phrases omitted, sentences kept to their clear sense.
+- 02:01:04–02:01:09 — Consequence of dry fasting cut off; marked [unclear].
+- 02:01:39–02:01:46 — "Bishop Abioye of Living Faith" decoded from garble; the following son-of clause unintelligible and omitted. Name spelling is a decode.
+- 02:02:30 — "Watched your view" decoded as "watched you"; the singing minister is unnamed.
+- 02:02:45–02:03:26 — China and song illustration heavily garbled; decoded to its clear sense, song words not reproduced.
+- 02:04:52 — Place name unintelligible; marked [unclear].
+- 02:05:18–02:05:28 — "Meet another prophet; give me three weeks" decoded in sense; uncertain.
+- 02:05:47 — "Brush will wait for you" decoded as "the brother will not wait for you"; uncertain.
+- 02:06:15–02:06:21 — "Don't bamboo us" decoded as "don't bamboozle us"; possibly Pidgin kept as spoken.
+- 02:06:26, 02:06:46–02:06:54 — Unintelligible phrases omitted; "did mumu for fourteen years" kept as Nigerian slang for foolish servitude.
+- Names and places in skipped segments (Onishi, Tetonis Road, Kaduna, Makurdi, Pastor Shane, Daddy Timothy, Peace) are as captioned and unverified; none is asserted in the body.

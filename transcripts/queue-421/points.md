@@ -1,0 +1,106 @@
+# Notable Points — How to Provoke Favour
+Speaker: Apostle Borngreat Clement · Uploaded 4 May 2025 · Preaching 00:26:14 – 02:06:54
+
+## Points
+- **Gathering in perilous times** — It is a privilege to see people gathering in His name again and again; gathering is not mere religion, and those within reach should come physically rather than only stream at home, said from understanding and not to condemn.
+- **Prayer is a posture of the heart** — Prayer, proseuche, is bringing what is inside you out, a heart full of Scripture and understanding of who God is, so preaching, singing and smiling through the workday are all prayer.
+- **Growth, and a multifaceted God** — Knowledge and growth are sweet, but you start from where God is carrying you; religion must never cage you into limiting God to your church doctrine, and the aspect of God you enjoy is not the whole of God.
+- **From topics to instrument** — Maturity moves from struggling over what to preach to living for God rather than trying to live from Him, studying for relationship, until you become the preaching instrument in His hand.
+- **Word energy against a report** — The Holy Spirit lives in the believer, so a bad medical report is met with the word energy in you, not fear or fidgeting; the doctor is not the enemy, and faith is a personal journey.
+- **Favour is a system** — The topic is how to provoke favour in the month of high favour; favour, from charis, is a system of God running on the earth, beyond someone merely helping you, and laws govern the earth.
+- **Hold a vessel at 150 percent** — Trust a man of God through whom things work beyond a hundred percent so reductions still leave you above it, as in the holiness illustration of going with 190 percent rather than arriving at 98.
+- **Love the phase you want to enter** — You can never enter a phase or atmosphere you do not love, so do not criticise the very ministry you desire.
+- **Mary highly favoured** — Among thousands of virgins in Israel, where virginity was law and culture, God assigned a favour system to Mary, highly favoured and not merely favoured, which she only knew when Gabriel announced it.
+- **Know where favour worked for you** — A prophecy manifesting in a new church does not make that pastor its source; God is the same, but the graces He put in men on earth are never the same.
+- **Ninety days, built in eighty-two** — His father's word, "Receive grace to build a house in ninety days," was fulfilled in eighty-two days with no savings and repeated on other houses; check a preacher's life before receiving his word.
+- **Chosen generation, chosen gene** — Generation comes from gene; believers carry a unique wiring, so the bigger the challenge, the bigger the destiny yet to be manifested.
+- **Gideon, Mary and the overshadowing** — Gideon protested his family was least, yet became the mighty man of valour he was called; Mary's "how shall this be" is answered not by explanation but by the Holy Ghost overshadowing, episkiazo, coming under His influence.
+- **Even Jesus needed favour** — The Creator Mary hosted still increased in favour with God and man once He entered this realm; nobody here bypasses the favour system, and when it comes on a life it remains.
+- **One father, many mentors** — You can have one father but different mentors for different seasons; denominational caging, protein without vitamins, slows the church, and everything you need is already on earth inside a human vessel.
+- **Refuse an assignment, another is raised** — If a vessel refuses his assignment or helper role, God raises another, for His purpose cannot be altered; treat people well before their season, because access later depends on it.
+- **Chronos and kairos** — Chronos is ever running, but your kairos moment is the time you seize, personalise and utilise; light triggers a kairos moment, and the same sermon is heard at different levels.
+- **Set time is come** — Psalm 102:13: there is a season of favour before the ministry and before Nigeria, and the set time is come, not merely coming.
+- **Thought pulls** — Your thought is a puller of what happens to you; fear dwelt on attracts what Job feared, while favour-consciousness pulls favour, and a stolen phone can be restored by that consciousness.
+- **Near-failure, not near-success** — There is nothing like near-success syndrome; think near-failure and near-poverty instead, for God is an eleventh-hour God and all things work together for good.
+- **Triumphant, not militant or defeated** — Prayer flows from fellowship and communion, not warfare panic; the triumphant church is seated with Christ, while the militant fights to break into realms already theirs and the defeated sees failure everywhere.
+- **Mind stayed, angels charged** — Atmospheric activity is thought-sensitive and the mind is the sensor; keep the heart, let the mind stay on God in perfect peace, and pray God's angels in charge rather than picturing kidnappers.
+- **Marriage for purpose** — Marriage is fifty percent God and fifty percent you; you do not marry for where you are but for where you are going, the will of God is the word of God, and almost every marriage in the Bible is for purpose, not love alone.
+- **Purpose releases strength** — Jacob alone rolled away a stone meant for many herders because purpose was involved, while show-off strength collapses when reality returns.
+- **Know yourself first** — The first thing a young man should pursue is who he is, not who he will marry; knowing God's plan for you determines the kind of spouse who fits.
+- **Favour spreads to the environment** — Favour is not enemy-dependent, and when it is upon your life it rubs on the people and community around you, as in his father's territory and his own settlement.
+- **Sustain favour by giving** — If you do not know favour you cannot sustain it; do not convert it to a selfish thing, train and build people, and do not stop kingdom partnership once begun.
+- **Honour fathers and existing vessels** — Alignment before ministering in another man's territory, a higher voice you affiliate to, and eating the DNA of fathers; you cannot talk of greatness without following great people.
+- **God works through men close to Him** — Eli assisted Samuel though Eli and God were quarrelling; Abraham, Moses and Hezekiah interceded and changed the direction of judgement, for God's favour system works through men He has placed.
+- **Alive, therefore favoured** — Job 10:12: God granted life and favour together and kept us alive for life and favour, so if you are alive you are already favoured of God.
+- **Imitation brings limitation** — Copying a father produces imitation, and imitation produces limitation; fatherhood is a covering whose energy fuels your own assignment, so know your origin and assignment.
+- **A great womb to raise ministers** — His assignment is to raise ministers, people and leaders; highly favoured men are focused, with no time for critics, busy with God and their assignment.
+- **First dimension: a kind heart** — Of seven dimensions for provoking favour, the first is a good, kind heart; favour without kindness to people will go down in time, and resenting what God gave another is witchcraft.
+- **Nobody owes you anything** — Not even a biological father owes you; only God owes you blessing, and expectation of people keeps a person poor while village cases over palm fronds and trees hold families back.
+- **Keep the monument, escape the trap** — The Kaduna house from his late uncle is kept unsold and rent-free as a monument that somebody broke the familiar-spirit yoke; selling a breakthrough inheritance would dent greatness, and it is not every trap we should fall into.
+- **Invest where it glorifies Jesus** — Do not fund village court cases; put money into crusades, medical outreach and schools instead, for a man in high favour is not stopped by placards or court cases.
+- **Favour in the sight of enemies** — Exodus 3:21 with Psalm 23:5: leave the enemy's size, scheme and numbers, bring your mind to God, and you will not go anywhere empty.
+- **Partnership continuously** — A father remains a father even if the son becomes richer; you do not need a father only once but all your life, and it takes wisdom to be in partnership continuously.
+
+## Scripture references
+- 2 Timothy 3:1 — quoted in substance (perilous times)
+- Hebrews 10:25 — quoted in substance (not despising the gathering of the brethren)
+- Luke 1:28 — named and quoted, the central text (hail, thou art highly favoured)
+- Genesis 38:24 — narrated in substance (Tamar brought forth; virginity and the law)
+- 1 Peter 2:9 — quoted in substance (a chosen generation)
+- Judges 6:12 — quoted in substance (the Lord is with thee, thou mighty man of valour)
+- Luke 1:34 — quoted (how shall this be, seeing I know not a man)
+- Luke 1:35 — quoted (the Holy Ghost shall overshadow thee; episkiazo)
+- John 1:1–4 — named and read (in the beginning was the Word)
+- Luke 2:52 — named and quoted (Jesus increased in favour with God and man)
+- 1 Corinthians 4:15 — quoted in substance (ten thousand instructors, not many fathers)
+- 2 Corinthians 4:7 — quoted in substance (treasure in earthen vessels)
+- Psalm 102:13 — named and quoted (the time to favour her, the set time, is come)
+- Job 3:25 — quoted in substance (the thing I greatly feared is come upon me)
+- Romans 8:28 — quoted in substance (all things work together for good)
+- Ephesians 2:6 — quoted in substance (seated together in heavenly places)
+- Proverbs 4:23 — quoted in substance (keep thy heart; out of it are the issues of life)
+- Isaiah 26:3 — named and quoted (perfect peace, whose mind is stayed on thee)
+- Psalm 91:11 — quoted in substance (give his angels charge over thee)
+- Genesis 29:2–10 — narrated in substance (Jacob rolls away the well stone)
+- Exodus 3:21 — named and quoted (favour in the sight of the Egyptians; not go empty)
+- Proverbs 23:7 — quoted in substance (as he thinketh in his heart, so is he)
+- 1 Samuel 3:8–10 — narrated in substance (Samuel called; Eli perceives and instructs)
+- Genesis 18:23–25 — narrated in substance (Abraham draws near for Sodom)
+- Exodus 32:11–12 — narrated in substance (Moses besought the Lord for Israel)
+- Isaiah 40:13 — quoted in substance (who hath directed the Spirit of the Lord)
+- Isaiah 38:5 — narrated in substance (fifteen years added to Hezekiah)
+- Psalm 28:5 — named (Bishop's text that morning on the danger of ingratitude)
+- Job 10:12 — named and quoted (granted me life and favour)
+- Psalm 23:5 — quoted in paraphrase (a table in the presence of mine enemies)
+
+## Key quotes
+- "Religion will never cage you to feel that God can be limited to your church doctrine. God is big."
+- "Faith is a personal journey."
+- "There is a system of God called favour, and it runs on the earth."
+- "You can never enter a phase or atmosphere you do not love."
+- "God is the same, but the graces He put in men on earth are never the same."
+- "When God changes your story, show it; do not keep quiet."
+- "The bigger your challenge, the bigger the destiny you are to manifest."
+- "When a favour system comes on your life, it remains."
+- "You can have one father, but different mentors for different seasons."
+- "Everything you need is already on earth, inside a human vessel."
+- "If you refuse your assignment, God will raise another person; His purpose cannot be altered."
+- "Chronos is ever running, but your kairos moment is the time you seize, personalise and utilise on the earth."
+- "If you are alive, you are already favoured of God."
+- "There is nothing like near-success syndrome; think near-failure and near-poverty instead."
+- "The devil is powerless to a man whose heart is focused on Jesus."
+- "You do not marry for where you are; you marry for where you are going."
+- "The will of God is the word of God."
+- "Favour is not a topic; it is a system of God."
+- "Your favour is not enemy-dependent."
+- "Do not convert favour to a selfish thing; it will not be long, you will go down."
+- "You cannot talk of greatness without following great people."
+- "From copying they become imitation, and from imitation there will be limitation."
+- "Men who are highly favoured are focused."
+- "God cannot give you life without favour."
+- "You cannot walk in favour if your heart is bad."
+- "No man owes you anything, sir — not even your biological father, nobody."
+- "It is not every trap we should fall into."
+- "Leave their size, leave their scheme, leave their numbers. Bring your mind to God."
+- "You do not need a father only once; you need him all your life."
+- "It takes wisdom to be in partnership continuously."

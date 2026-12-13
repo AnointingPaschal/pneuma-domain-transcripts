@@ -1,0 +1,36 @@
+# Corrections / uncertain decodes — Queue 422
+Caption quality: fair overall for the teaching, poor for singing, names and fast illustrative stories. Nigerian English and Pidgin are misheard throughout; every sentence was decoded by sense, scripture quotations completed to standard wording, and unintelligible fragments rendered generically or omitted rather than published as fragments. No [unclear] markers remain in the body; the uncertain items are listed here instead.
+
+- 00:52 Proverbs 23:18 in opening prayer (skipped): caption "expectation of the nation" decoded by standard wording.
+- 38:29 intercessory prayer (skipped): caption reference "Psalm 13:9" and wording unintelligible, likely a "the dead do not praise" text; not published.
+- 41:39–44:20 "Osoka/soccer/Isoka" decoded as Nsukka, Enugu State (skipped prayer).
+- 49:29 Philippians 1:19 captioned as 1:9 in skipped prayer; quotation identifies the verse.
+- 01:14:56 "that betting" decoded "that birthing" (regeneration context).
+- 01:16:04 sound-team aside omitted as non-teaching.
+- 01:19:04 "like Naser Ram" decoded "like a newspaper" — uncertain.
+- 01:25:36 "three corra, one from India" rendered "three charms, one from India"; the charm name is unidentified.
+- 01:26:54 bottle-measured roadside drink; place name unidentified and omitted.
+- 01:28:18 position story roles garbled; decoded minimally without inventing who sought the position or took items to a shrine.
+- 01:33:13 palace/nightclub passage largely unintelligible; only meaningful sentences kept.
+- 01:34:40 Eli priesthood allusion (cf. 1 Samuel 2:36) is inference, no reference spoken; not listed as a scripture entry.
+- 01:39:51 coals-of-fire song (skipped singing); caption "Jeremiah" likely a mishear, not published as a text.
+- 01:40:48 lawyer colleague place names unidentified and omitted.
+- 01:49:52 "the Bishop" flowing into the Pastor Chris story without a clear break; names left as spoken, not harmonised. "paidosa" decoded Pa Idahosa.
+- 01:53:07 camp initials unintelligible; rendered generically.
+- 01:57:18 Exodus chapter number captioned uncertainly ("Exodus 9"); content is Moses and God's presence, rendered Exodus 33:14-15 and flagged.
+- 02:00:56 CNN-loving pastor passage decoded by context; the fan's name is unidentified.
+- 02:11:08 son's purchase unidentified; rendered "what he had been looking for".
+- 02:13:25 "Dango" decoded Dangote and 02:13:33 "art and PB" decoded Atiku and Peter Obi, both contextual and flagged.
+- 02:20:48–02:22:53 Bishop and doctor surnames misheard; rendered generically ("the Bishop", "his two sons") rather than guessed. 02:21:00 "David Bome" decoded David Ibiyeomie contextually.
+- 02:34:01 Judas/Herod/Haman sequence garbled; rendered to the clear pattern only.
+- 02:37:14 barbershop name and staff names unidentified; rendered generically. 02:38:57 Easter phrase decoded by sense.
+- 02:40:54 onward names phonetic (Bishop Abioye, illustrative committee names, drink names); kept only where sense was clear.
+- 02:58:48 student level and place details uncertain; fee of eight hundred thousand retained.
+- 03:11:17 Igbo eye-service terms unintelligible; rendered by sense.
+- 03:16:15 Proverbs 3:3 spoken as "Romans 3:3"; true reference kept, discrepancy noted in scriptures.md.
+- 03:20:29 shrine place/name unclear; rendered generically. 03:22:18 specific shrine name unclear.
+- 03:23:04 prayer-house passage heavily garbled; decoded conservatively to the clear sense.
+- 03:26:40 subject of killing the Philistines unnamed (Samson assumed in working notes only); not listed as a scripture entry.
+- 03:31:18 2 Samuel 15:35 read then disowned by the preacher as the media's wrong quotation.
+- 03:34:56 young-doctor story: PFN chairman's name and a friend's name uncertain and omitted; Oyedepo/Isaac decoded contextually.
+- 03:38:04 place name ("promate lodge") unintelligible; rendered "rushed to meet him". 03:38:56 "city of Josh" decoded "city of Jos" — uncertain.

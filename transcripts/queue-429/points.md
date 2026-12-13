@@ -1,0 +1,111 @@
+# Notable Points — I Have Overcome
+Speaker: Guest minister (name not stated in the captions) · Uploaded 18 May 2025 · Preaching 00:22:13 – 02:22:16
+
+## Points
+- **Gad overcome, yet overcoming at last** — Jacob's blessing over Gad, raided by raiders yet overcoming at the last, and Daniel's horn prevailing against the saints until judgment is given to them, set the sermon's anchor: apparent defeat is not the end.
+- **Even John doubted in prison** — The man who pointed to the Lamb of God later sent to ask whether Jesus was the one to come; when Jesus did not free him as expected, doubt came under opposition.
+- **Fiery darts through the internet** — Satan's fiery darts now come through social media against the church and pastors, poisoning hearts until members attack the church; that there are fake pastors is an indication that there is a real one, so guard your heart.
+- **Allegiance is eternal, not conditional** — This God is our God for ever and ever and our guide even unto death; if worship and service depend on what you get, it is not true worship, and neither the internet nor AI, which is not the Holy Spirit, can guide a life.
+- **Move forward, do not stand still** — The race is not to the swift nor the battle to the strong, and at the Red Sea God answered stand-still talk with go forward; capacity built inside withstands the challenges of life.
+- **Indomie Christians** — A fragile, instant generation that cannot endure a forty-five-minute service, turns back like Ephraim in the day of battle, and leaves God at slight provocation; greater is He in you than he in the world, so prayer must come from faith, not fear.
+- **Opposition is in the script** — Paul was told at conversion how much he would suffer, and through much tribulation we enter the kingdom; God will not allow anything that overpowers you, for problems gravitate towards solutions.
+- **I have overcome** — In the world you will have tribulation, but be of good cheer: Jesus has overcome, and God certifies the believer a victor and overcomer before the battle begins, finishing the project before He starts it; Christianity is becoming who God has made you.
+- **Act according to the script** — Whoever is born of God has overcome, and faith is the victory; running from challenges is not acting according to the script God wrote about you.
+- **Citizen of heaven, ambassador here** — Life is not determined by Aso Rock or the Nigerian economy; God supplies needs according to His riches in glory, and the willing and obedient eat the good of the land.
+- **None of these things move me** — Tribulation, distress, persecution, famine, nakedness, peril and sword cannot separate us from the love of Christ; in all these things we are more than conquerors, and yet praise is a function of who a man has, not of his bank alert.
+- **Mercy, not certificates** — The race is not to the swift and it is not of him who runs but of God who shows mercy; a master's holder can guard a gate, for a certificate does not keep a man — the hand of God does.
+- **Led by God, not by anywhere better** — The anywhere-better-dey confession is greed, not leading; Lot chose a greener pasture heaven had marked for destruction, so do not run after opportunity, be led by God, as his school-teaching and marriage-counselling illustrations showed.
+- **Do not attack the oil you need** — The devil's trick is to make people attack the anointing, mantle and mandate they need, as with Elijah and the widow: he came not from hunger but to sustain her, and social-media outrage would kill the widow.
+- **Giving is a spiritual ordinance** — Tithing and giving are not merely biblical but a spiritual ordinance even an unbeliever benefits from obeying; the church runs on members' contributions, and there is no good life without sacrifice, for Someone sacrificed His life to save yours.
+- **Fear is natural; what it makes you do matters** — Jehoshaphat feared and set himself to seek the Lord; faith comes by hearing, and so do fear and depression, so be careful what you hear, and voice your fears to the Father.
+- **Mercy answers even unbelief** — The church prayed for Peter and called the girl mad, Jesus crossed the sea for the mad man of Gadara by mercy alone, and it is of the Lord's mercies that we are not consumed, not because of our prayer.
+- **David, the man shown mercy** — Left in the bush, uninvited, yet anointed because his blessing was customised with his name; son of David, have mercy, is how men get God's attention, for God would not take His mercy from David as from Saul.
+- **Follow God even with fear** — Peter feared on the sea, the father cried I believe, help my unbelief, Abraham followed with a knife and a three days' journey, and Paul had fightings without and fears within yet followed God; fear is in the mind, not the spirit.
+- **Temporary things, permanent favour** — Weeping endures for a night but favour is for a lifetime; affliction is for a moment, wars cease, mountains depart, but God's kindness, mercies new every morning and everlasting love do not depart.
+- **God as Father** — A son does not pray prayer points or keep a night vigil before school fees are paid, and a father does not stop feeding a child who failed an exam; if evil men give good gifts to their children, how much more the heavenly Father, who feeds birds and clothes lilies.
+- **Eyes on the Master, seated above** — Israel was healed by looking at the lifted serpent, not the biting ones; believers are seated with Christ far above principalities and tread on serpents, rather than pulling principalities down onto themselves.
+- **Firstborns are made, not born** — Previewing the second service: Isaac made Jacob lord, Perez broke forth past the marked twin, and Shimri, though not the firstborn, was made chief by his father; do not mind what men call you, believe what God called you.
+
+## Scripture references
+- Genesis 49:19 — Gad, a troop shall overcome him, but he shall overcome at the last (named and read in several versions; returned to near the end)
+- Daniel 7:21-22 — the horn prevailed against the saints until the Ancient of days came and the saints possessed the kingdom (named)
+- John 1:29 — behold the Lamb of God (in substance)
+- Matthew 11:2-3 — art thou he that should come, or do we look for another (in substance)
+- Ephesians 6:16 — the fiery darts of the wicked (named as Ephesians 6, quoted in substance)
+- Proverbs 4:23 — keep thy heart with all diligence (quoted without reference)
+- Psalm 48:14 — this God is our God for ever and ever, our guide even unto death (cited as 48:1, quoted verse 14)
+- Ecclesiastes 9:11 — the race is not to the swift, nor the battle to the strong (quoted without reference, used twice)
+- Exodus 14:13-15 — stand still, and see the salvation of the Lord; go forward (in substance)
+- Romans 8:35-37 — who shall separate us from the love of Christ; more than conquerors (named and read)
+- Psalm 78:9 — the children of Ephraim turned back in the day of battle (in substance)
+- 1 John 4:4 — greater is he that is in you (in substance)
+- 1 Samuel 17:48 — David ran towards the Philistine (in substance, with lion and bear later)
+- Acts 9:16 — how great things Paul must suffer (in substance)
+- Acts 14:22 — through much tribulation we enter the kingdom (in substance)
+- 1 Corinthians 10:13 — God will not suffer you to be tempted above that ye are able (in substance)
+- John 16:33 — in the world ye shall have tribulation; I have overcome the world (quoted, gives the topic)
+- Matthew 24:13 — he that shall endure unto the end shall be saved (objected to, in substance)
+- 1 John 5:4 — whatsoever is born of God overcometh the world, even our faith (quoted, used twice)
+- Philippians 3:20 — our conversation is in heaven (in substance)
+- Philippians 4:19 — God shall supply all your need according to his riches in glory (in substance)
+- Isaiah 1:19 — if ye be willing and obedient, ye shall eat the good of the land (in substance)
+- Acts 20:23-24 — chains and afflictions abide me; none of these things move me (quoted in substance)
+- Psalm 42:11 — why art thou cast down, O my soul; yet I will praise him (in substance)
+- Romans 9:16 — not of him that runneth, but of God that sheweth mercy (in substance)
+- Genesis 13:10-11 — Lot chose the well-watered plain (in substance)
+- John 2:15 — Jesus made a scourge of small cords in the temple (in substance)
+- Habakkuk 3:17-19 — though the fig tree shall not blossom, yet I will rejoice (named)
+- Psalm 3:1 — Lord, how are they increased that trouble me (named)
+- Ephesians 6:11 — stand against the wiles of the devil (in substance)
+- 1 Kings 17:13-14 — first make me a little cake; the barrel of meal shall not waste (in substance)
+- 1 Corinthians 1:27 — God hath chosen the foolish things of the world (in substance, adapted wording)
+- 2 Chronicles 20:1-3 — Moab and Ammon against Jehoshaphat; he feared and sought the Lord (named and read)
+- Romans 10:17 — faith cometh by hearing (in substance)
+- Acts 12:13-15 — Peter knocked at the gate and they said, thou art mad (in substance)
+- Mark 5:15 — the man sitting, clothed, and in his right mind (in substance)
+- Lamentations 3:22-23 — it is of the Lord's mercies that we are not consumed; new every morning (named, later sung)
+- 1 Samuel 16:12-13 — David anointed in the midst of his brethren (in substance)
+- Matthew 9:27 — thou son of David, have mercy on us (in substance)
+- 2 Samuel 7:14-15 — my mercy shall not depart away from him, as I took it from Saul (in substance)
+- 2 Samuel 11:27 — David took Uriah's wife, yet God did not kill him (in substance)
+- Psalm 61:2 — lead me to the rock that is higher than I (in substance; attributed to Samuel in the captions)
+- Matthew 14:29-31 — Peter walked on the water, feared, and began to sink (in substance)
+- Hebrews 11:6 — without faith it is impossible to please him (in substance)
+- Mark 9:24 — Lord, I believe; help thou mine unbelief (in substance)
+- Genesis 12:1 — get thee out of thy father's house (in substance)
+- Genesis 22:2 — take now thy son, thine only son, whom thou lovest (in substance)
+- Hebrews 11:19 — accounting that God was able to raise him up, even from the dead (in substance)
+- 2 Corinthians 7:5 — without were fightings, within were fears (named, read in several versions)
+- Psalm 30:5 — weeping may endure for a night, but joy cometh in the morning (named and read)
+- Matthew 7:11 — how much more shall your Father give good things to them that ask him (quoted)
+- Matthew 6:26-30 — the fowls of the air and the lilies of the field (in substance)
+- Psalm 34:4 — I sought the Lord, and he delivered me from all my fears (cited as 34:9, quoted verse 4)
+- 2 Corinthians 4:17 — our light affliction, which is but for a moment (in substance)
+- Psalm 46:9 — he maketh wars to cease unto the end of the earth (quoted)
+- Nahum 1:9 — affliction shall not rise up the second time (in substance)
+- Isaiah 40:1-2 — comfort ye my people; her warfare is accomplished (in substance)
+- Isaiah 54:10 — the mountains shall depart, but my kindness shall not depart (first cited as 50:10, corrected to 54:10)
+- 2 Corinthians 1:3 — the Father of mercies (in substance)
+- Jeremiah 31:3 — I have loved thee with an everlasting love (in substance)
+- Numbers 21:8-9 — look upon the serpent of brass and live (in substance)
+- Ephesians 1:20-21 — seated far above all principality and power (in substance)
+- Luke 10:19 — power to tread on serpents and scorpions (in substance)
+- Genesis 27:37 — I have made Jacob thy lord (in substance)
+- Genesis 38:28-30 — Perez broke forth past Zerah (in substance)
+- 1 Chronicles 26:10 — though he was not the firstborn, yet his father made him the chief (named and read at the end)
+
+## Key quotes
+- "That there are fake pastors is an indication that there is a real one."
+- "If your worship and your service to God depend on what you get, it is not true worship."
+- "AI is not the Holy Spirit, and AI cannot be your guide in life."
+- "You can pretend before men, but you cannot pretend before God."
+- "Our allegiance to God is an eternal one; it is not a temporary one."
+- "Problems gravitate towards solutions."
+- "Christianity is a journey or a process of becoming who God has made you."
+- "God will finish a project before He will start it."
+- "You are first a victor even before the battle will come."
+- "When you are running from challenges, you are not acting according to the script."
+- "My life does not depend on things; my life depends on Him."
+- "You do not run after opportunity; you are to be led by God."
+- "It is only hardened things that get broken."
+- "Firstborns are not born; they make them."
