@@ -1,0 +1,92 @@
+# Notable Points — Consecration: The Zadok Priesthood, Purity and the Table
+Speaker: Apostle Borngreat Clement · Uploaded 4 January 2026 · Preaching 00:10:45 – 01:50:32
+
+## Points
+- **Awareness and frequency** — In the kingdom we do not receive and manifest at the same frequency; mature sons, huios not merely teknon, manifest according to light, exposure and experience.
+- **Kingship and priesthood merged** — Tribal prophecy gave kingship to Judah and priesthood to Levi, but redemption harmonises the kingly and priestly offices in the new creation: a royal priesthood.
+- **The prophetic office** — The prophetic office cannot be inherited; a man is either called by God into it or aligns under one who carries it, as Saul prophesied among the prophets.
+- **Zadok against Abiathar** — Abiathar left David's camp while Zadok remained faithful and overlooked yet still serving; that Zadok priesthood, ministering near God's table, is the pattern returning in this season.
+- **Receiving prophecy is not enough** — A prophecy must be matched by knowing what to do to key into it; the determinant is what prayer gives birth to, as Zion travailed and brought forth, not hours counted.
+- **Consecration, the first key** — Consecration is keeping yourself within the boundary where God has kept you, not religious self-approval; Moses' children cannot teach it.
+- **Samson and loneliness** — Samson's consecration separated and isolated him; touching the dead lion's carcass was not what killed him, but rejection and loneliness drove him to pour out his secret to Delilah.
+- **Men are not meant to understand you** — Your problem is wanting men to understand you; what God calls you — the righteousness of God in Christ, a chosen generation, incorruptible seed — matters more than people's opinion.
+- **Do not abandon your mandate** — Betrayal by a trusted friend must not make you abandon friendship or your mandate; see people with love and do not condemn those God has not condemned.
+- **Sanctification is God's finished work** — God has already delivered us from the power of darkness and translated us into the kingdom of His dear Son; sanctification is past-tense and God's work, not human effort.
+- **Light against darkness** — Christ is the true Light that lighteth every man; night pictures darkness under Satan and day pictures redemption in Christ.
+- **Two rests** — Coming to Christ and offloading the load is the given rest of salvation; learning of Him in the next verse is the believer's generated rest, which is consecration.
+- **The real gospel does not condemn** — God did not send His Son into the world to condemn the world; stop preaching condemnation to saints and equip them with confidence instead.
+- **Greater is He that is in you** — Know your rights in Christ: the indwelling He is greater than he that is in the world, so fake claims over the believer fail.
+- **Consecration follows ordination** — Consecration is a function of ordination and devotion to Christ's lordship, looking unto Jesus the author and finisher of our faith as the only option.
+- **Process and the Golf 3 years** — His village upbringing, forest church site, Golf 3 and the cars he has given away illustrate that consecration embraces process rather than demanding instant arrival.
+- **Hide what will hide you** — God hides revelation inside light and sometimes covers light with darkness, bringing light out of darkness; we must hide what will preserve us.
+- **Films pollute dreams** — Faith comes by hearing — and, he adds, by seeing; watching films and African Magic pollutes dreams and memory, while stored revelation keeps the prophetic consecration clean.
+- **Marriage and culture** — Consecration reaches marriage and culture, including how men treat their wives and whether wives are allowed to be educated and to rise.
+- **God helps through men** — God sends help through men, as He would have sent help to John the Baptist; do not reject the human channel of God's answer or envy another man's relationship with men.
+- **Return to the basics** — A righteous man falls seven times and rises again; return to morning cry, evangelism and brotherly love instead of accepting failure.
+- **Believers' consecration begins with purity** — The first of five levels is believers' consecration, and its first aspect is purity: depart from iniquity and purge yourself to become a vessel unto honour.
+- **Guest-minister ethics** — A guest minister must not collect phone numbers or pack another man's members; the Lord adds to the church daily, and God-touched people last while packed crowds give headache.
+- **Purge envy and unforgiveness** — Witchcraft begins as a work of the flesh — envy and criticism give the spirit a landing site — so purge envy, unforgiveness and character flaws.
+- **Generosity and humility** — School cement, school fees and neighbourhood giving illustrate using small positions to help people humbly rather than displaying position.
+- **Learned to abase and abound** — From washing plates at NNPC in 1999 and a University of Nigeria admission he could not afford, he learned both to be abased and to abound.
+- **The table as initiation** — Communion is an initiation into wealth and health: eating the flesh and drinking the blood brings the very life of God into the body, and no sickness can stay.
+- **The secret place** — He that dwelleth in the secret place of the Almighty: as occult blood is hidden yet real, the believer belongs to God's secret place, not to a secret cult.
+- **Mount up with wings** — They that wait upon the Lord mount up with wings as eagles; mounting is soaring on the air, not struggle, and believers flew with Christ before witches were invented.
+- **Supper, not a special service** — Jesus never held a communion service; it was supper, and making it over-special brings religion into it. The phrase holy communion is not in the Bible.
+- **Discerning the Lord's body** — Discerning means having light and revelation of what the body and blood can do; with revelation, sickness disappears and the mortal body is quickened.
+- **Consecration includes the body** — Do medical checkups, control eating, exercise, drink water, rest and enjoy your money; God is not the author of confusion, so mortify the body rather than breaking health rules and speaking in tongues over them.
+- **Body broken, blood for remission** — This is my body broken for you, and this is my blood shed for the remission of sins; every affliction is broken and every circumstance bows.
+- **Lend and not borrow** — You shall lend and not borrow: if God gives money for a debt, pay it and free yourself, and do not ever run into debt.
+
+## Scripture references
+- Romans 8:19 — manifestation of the sons of God (quoted in substance)
+- Genesis 49:8 — Judah praised by his brethren (in substance)
+- Genesis 49:10 — the sceptre shall not depart from Judah (in substance)
+- 1 Samuel 10:10-11 — Saul among the prophets (in substance)
+- 1 Peter 2:9 — a chosen generation, a royal priesthood (named/quoted)
+- Colossians 2:9 — all the fulness of the Godhead bodily (in substance)
+- 1 Kings 2:35 — Zadok put in the room of Abiathar (in substance)
+- Ezekiel 44:15-16 — the sons of Zadok kept the charge (in substance)
+- Isaiah 66:8 — as soon as Zion travailed (in substance)
+- Colossians 1:13 — delivered from the power of darkness (named/quoted)
+- Judges 14:8-9 — honey in the carcase of the lion (in substance)
+- Judges 16:17 — Samson told Delilah all his heart (in substance)
+- 2 Corinthians 5:21 — the righteousness of God in him (in substance)
+- 1 Peter 1:23 — incorruptible seed (in substance)
+- John 1:9 — the true Light (named/quoted in substance)
+- Matthew 11:28-29 — come unto me and learn of me (named/quoted in substance)
+- John 3:16-17 — God so loved the world, and sent not His Son to condemn (named/quoted)
+- 1 John 4:4 — greater is he that is in you (in substance)
+- Hebrews 12:2 — author and finisher of our faith (in substance)
+- 2 Corinthians 4:6 — light to shine out of darkness (in substance)
+- Romans 10:17 — faith cometh by hearing (quoted in substance, extended with seeing)
+- Proverbs 24:16 — a just man falleth seven times (in substance)
+- 2 Timothy 2:19-21 — depart from iniquity; vessel unto honour (named/quoted)
+- Genesis 13:7 — strife between the herdmen (alluded to)
+- Acts 2:47 — the Lord added to the church daily (in substance)
+- 1 Samuel 10:26 — men whose hearts God had touched (in substance)
+- Galatians 5:20 — witchcraft among the works of the flesh (named/quoted in substance)
+- Philippians 4:12 — learned to abase and abound (in substance)
+- John 6:53-56 — eat the flesh and drink the blood (in substance)
+- Psalm 91:1 — the secret place of the most High (quoted)
+- Isaiah 40:31 — mount up with wings as eagles (in substance)
+- Matthew 26:26-28 — this is my body; this is my blood (in substance)
+- 1 Corinthians 11:29 — not discerning the Lord's body (in substance)
+- Romans 8:11 — quicken your mortal bodies (in substance)
+- 1 Corinthians 14:33 — God is not the author of confusion (in substance)
+- Romans 8:13 — mortify the deeds of the body (in substance)
+- 1 Corinthians 11:24 — my body, which is broken for you (quoted in substance)
+- Deuteronomy 28:12 — thou shalt lend and not borrow (in substance)
+
+## Key quotes
+- "In the kingdom, we do not receive, and we do not manifest, at the same frequency."
+- "Men are not meant to understand you."
+- "Your problem is that you want men to understand you."
+- "Sanctification is God's finished work; consecration is the believer keeping the boundary where God has kept him."
+- "God did not send His Son into the world to condemn the world, so stop preaching condemnation to the saints."
+- "Consecration is keeping yourself where God has kept you."
+- "Witchcraft begins as a work of the flesh before it becomes a spirit that lands."
+- "People God adds will stay; people who merely join will unjoin."
+- "Hide what will hide you."
+- "Jesus never had a communion service; it was supper."
+- "Discerning the Lord's body means having light of what the body and the blood can do."
+- "If God gives you money for a debt, pay it and free yourself; do not ever run into debt."

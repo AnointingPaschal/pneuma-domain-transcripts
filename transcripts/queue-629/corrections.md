@@ -1,0 +1,50 @@
+# Corrections / uncertain decodes — Queue 629
+Caption quality: fair in the teaching passages, poor in fast, shouted and sung passages and in names and figures. Nigerian English and Pidgin are misheard throughout ("carnal man" as "can man/cameraman", "carnally" as "cannonly", "tripartite" as "trap", "Pneuma Domain" as "human domain", "fibroid" as "five broad" in the skipped ministration). Every sentence was decoded by sense; the significant uncertain decodes are listed below. [unclear] count in the body: 24, concentrated in the 43:00–45:30 lists and anecdote, the cocoa-farm illustration and the Peter illustration. Nothing below was silently guessed: bracketed words are supplied by clear context, and wholly unintelligible fragments were either marked [unclear] or dropped where they carried no recoverable meaning.
+
+- 35:24 caption "our mother pastor Emma Clement" — almost certainly Pastor Rhema Clement misheard as "Emma"; in skipped acknowledgements, not in the body. Flagged for audio check.
+- 36:02 "what make around you is just consciousness" — decoded "what makes things work around you is just consciousness", confirmed by the immediate repeat at 36:08.
+- 36:30 "Many of us are in a bit We want to do more. We enter religion" — decoded "Many of us, in a bid to do more, we enter religion"; connective wording uncertain, sense clear.
+- 37:08 connective before the man of God's statement is uncertain; rendered "if you make it that way — a man of God said something".
+- 38:46 "there is no way I'm going to down and pray" — "kneel down" supplied, supported by 39:29.
+- 39:26 "God is this way just to build consciousness" — decoded "God did this just to build consciousness"; exact verb uncertain.
+- 41:00 earlier message title/source garbled — marked [unclear].
+- 43:06–43:15 prayer woman's items ("some and oil… sand") — partly [unclear].
+- 43:30 and 44:08–44:28 deceivers and alligator-pepper mixture list — partly [unclear]; the named items (alligator pepper, palm oil, egg) are clear.
+- 44:41–45:25 sacrifice-around-the-house anecdote — the lady's words and "we are the one eating it" partly [unclear]; the sense (sacrifice dropped near a house sensing light) is kept.
+- 49:33 "to take root in se…" incomplete — marked [unclear] and the sentence closed at "take root downward".
+- 49:42 "trap nature" decoded "tripartite nature"; "can man/canor/cameraman" decoded "carnal man" throughout; "cannonly/cannon" decoded "carnally/carnal".
+- 50:39 "man of rocks" — marked [unclear] (possibly "man of the flesh/earth").
+- 52:26 the speaker cites "John chapter 4" but quotes Matthew 4:4; the true reference is kept and the discrepancy noted.
+- 53:22 "kettle" decoded "keto".
+- 57:42–57:57 "me too I shall not die" passage — partly [unclear]; the "me too" sense is clear and is developed fully later.
+- 58:46 caption "you are the root" corrected by the speaker himself to "branches" at 58:55.
+- 01:02:26 who told them about 150-foot roots — name [unclear]; the figure is as captioned.
+- 01:02:44–01:04:11 grandfather, cocoa and plantain farm illustration — several [unclear] joins; "co" decoded "cocoa"; the banana-tree shading point is clear.
+- 01:04:40 "b will come" decoded "wind will come, storm will come".
+- 01:04:55–01:06:11 Peter quotation and Peter under pressure — reconstructed minimally with brackets, one gap marked [unclear].
+- 01:06:36 "on your home not when you see on your bed" — partly [unclear]; the scorpion and anointing illustration is retained as heard.
+- 01:07:44, 01:07:59 and 01:08:22 the 1930 apostle's name is garbled in the captions — decoded as Joseph Ayo Babalola from the 1930 move, the west and demons coming out of trees, and bracketed in the body. Flagged for verification; no other name fits the context.
+- 01:08:56–01:09:08 discerning the move of God — partly [unclear]; "ceremony and religion" is clear.
+- 01:10:55 the speaker said "Isaiah 31 verse 32"; the quoted words are Isaiah 37:31-32, and the true reference is kept.
+- 01:13:23 fragment after "the root will be tested" omitted as unintelligible; 01:13:53 "It's not a bad song" decoded "It is not a bad thing".
+- 01:14:52 leftover-food joke rendered as a rhetorical question; exact wording uncertain.
+- 01:19:38 "it's just a concussion" unintelligible and omitted; 01:20:14–01:20:29 decoded to "ordinary small things move them", the aside he declined to say omitted.
+- 01:22:04 "Give me 9 verse 11" during led prayer — book unintelligible, not used anywhere.
+- 01:23:50 place or event after "When we came back from…" unintelligible; kept as "When we came back".
+- 01:24:56 "Don't tell me how" decoded "do not ask me how"; 01:28:58 a name before "the man of God crossed his leg" is unintelligible and omitted.
+- 01:32:36 "give me body" possibly "burden"; only "Lord, sensitize my spirit" kept. 01:32:50 "spirit to be done" decoded "spirit to be dull".
+- 01:35:01 Matthew 13 was first mis-said as "Matthew 3 verse 1-23" and corrected by the speaker; verses 11, 12 in part, then 17, 18 and 19 were read and the sower paraphrased.
+- 01:40:03 tail after "palm tree" unintelligible and omitted; 01:40:29 "that beed" decoded "be rooted".
+- 01:41:22 "I am a victim. I lie for you" decoded "I was a victim; I will not lie to you".
+- 01:42:06 Galatians 3:13 is captioned "3:33"; the context and the words "Christ has redeemed us" identify the verse. The garbled Greek-word explanation is rendered by its clear sense, "to set free by paying a price", without inventing the Greek term.
+- 01:46:29 and 01:46:36 "remain in the office this year" — the word is unclear (possibly a state or level); rendered "remain like that this year".
+- 01:47:43 fragment omitted; the waking-and-responding-to-the-word point is kept.
+- 01:48:24–01:49:41 books, tapes, fellowship and corn passage heavily garbled — rendered only by its intelligible sense (get books and tapes until working knowledge; fast-growing corn against rooted growth that feeds a generation; sit with the Bible and fellowship, not the surface). Flagged as the weakest passage in this span.
+- 01:50:20 "Because they have somebody say it" decoded "Because somebody said it"; 01:50:34–01:51:18 the woman and unnamed man of God anecdote rendered for sense, the "Me too" refrain clear.
+- 01:52:48 "allow this to give me eye tension" decoded "this thing will give me hypertension"; 01:53:34–01:53:46 match goal sequence partly garbled, rendered as knowing the score in advance, exact goal order uncertain.
+- 01:53:59 "gave us the murder" decoded "gave us the medal", consistent with the medal and token of victory at 01:54:21.
+- 01:54:35 a second name after Pastor Tony is unintelligible and omitted; 01:54:59–01:55:21 nightmare aftermath decoded as telling himself he is born again and not entering that car because he has the medal — low confidence on exact wording.
+- 02:07:45 headlight analogy opening garbled; rendered as going somewhere at night with a bad headlight but a sound car, attribution "He said" retained.
+- 02:09:04 "a man that is treated" decoded "a man that is cut down" from the Job 14 context; 02:09:19 Jeremiah 17:7-8 is captioned "Jeremiah 17 17-18" and decoded from the tree-planted-by-waters context, cited by reference only and not read aloud.
+- 02:09:42 "this better, fresher with new skin" rendered "better, fresher, with new skin"; 02:10:02 "began to do baby runs again" decoded "began to have children again".
+- 02:10:46 "Will you survive ash weather?" decoded "you will survive harsh weather"; 02:12:24 garbled numbers before John 15:16 omitted.

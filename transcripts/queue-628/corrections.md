@@ -1,0 +1,34 @@
+# Corrections / uncertain decodes — Queue 628
+Caption quality is very poor in singing, shouted and fast passages and in names and figures; the teaching is mostly recoverable sentence by sentence. Significant decodes are listed below; uncertain items are flagged, never silently guessed.
+
+- 36:14 — "PD" decoded PDM (skipped prayer).
+- 38:04–38:09 — "Pastor M. Clemens" for the spiritual mother is uncertain and is not printed as a name; the speaker's own name is never stated.
+- 39:39 — "SMS" kept as spoken, expanded by her as sudden mighty supply.
+- 40:28 — one unintelligible word before the January declaration rendered by sense as the first day he declared the month; a possible programme name is not guessed.
+- 40:34, 57:20 — "uncover" decoded anchor verse, confirmed when she returns to Isaiah 40:31.
+- 42:58–43:02 — "on this dream / in the end we shall have tribulations" rendered on this earth / in the world we shall have tribulations (John 16:33).
+- 43:56–44:11 — she says "Elisha" running from "Jerel"; rendered Elijah fleeing Jezebel, as the 1 Kings 19 account requires. Flagged: the spoken name appears to be Elisha.
+- 46:38 — "result of that debt on the cross" decoded death on the cross.
+- 52:21–52:31 — blame passage about a woman who married an unbeliever decoded by sense; detail uncertain.
+- 58:35 — eagle-renewal period captioned "150 years"; figure omitted rather than rendered years or days.
+- 01:00:31–01:00:36 — carrying a need to a fellow believer who also has a need, rendered by sense; uncertain.
+- 01:03:42 — "arms of flesh" rendered arm of flesh (2 Chronicles 32:8 in substance).
+- 01:04:54 — earthly-father saying identified as Matthew 7:11 in substance; Luke 11:13 is also possible.
+- 01:07:43 — strength not merely put on outwardly, rendered by sense; uncertain.
+- 01:08:13 — place travelled to unintelligible; [unclear] left.
+- 01:09:22–01:09:40 — about 18 seconds with no captioned words; [unclear] left, then the recoverable sense kept.
+- 01:13:08 — she says "take my burden upon you, for my burden is light" where Matthew 11:29-30 reads yoke; standard wording restored and flagged.
+- 01:14:56 — "he will reroot" rendered he will return; word uncertain, sense clear.
+- 01:23:27 — boarding-house phrase partly unintelligible; [unclear] left.
+- 01:29:25 — "break that circle in your family" rendered break that cycle by sense.
+- 01:31:51, 01:32:08 — caption gives only "W"; decoded WAEC from the re-enrolment context. Flagged.
+- 01:32:14 — "don't spare anything" rendered "Don't pay anything" by sense (free enrolment offer).
+- 01:32:31 — school name unintelligible; "[unclear] International College" left.
+- 01:33:10–01:33:18 — sales-girl follow-up garbled; rendered minimally, institution left [unclear].
+- 01:34:17 — "The Bible calls it [unclear]" left as captioned sense.
+- 01:37:14 — "foreigner" decoded forerunner.
+- 01:37:20 — verb in the Mary/Elizabeth meeting unintelligible; [unclear] left.
+- 01:37:49–01:38:12 — marriage anecdote partly garbled; rendered by sense, reply left [unclear].
+- 01:45:30 — "house strength" rendered house rent by sense in a list of burdens.
+- 01:45:37 — closing exhortation wording uncertain; [unclear] left.
+- Scripture quotations completed to standard wording where captions garbled them, including Isaiah 40:28-31, Ephesians 6:10, 2 Timothy 1:12 and Psalm 127:2; modern-translation readings she requested are kept as she read them.

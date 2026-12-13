@@ -1,0 +1,105 @@
+# Notable Points — How to Change Your Season
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 8 January 2026 · Preaching 00:31:14 – 02:00:58
+
+## Points
+- **A man helped of God** — The minister opens by declaring, "I am a man helped of God," and charges everyone to say it for themselves, because receiving from God is intentional and never assumed.
+- **Come, let us reason together** — Even the God who lives in us said, "Come now, and let us reason together" (Isaiah 1:18), so a season of mighty supply will not fall on a man who only waits; he must come to the word and reason with God about his situation.
+- **Asking and imagining are ours** — God is able to do exceeding abundantly above all we ask or imagine (Ephesians 3:20), but He cannot imagine for us; according to your faith be it unto you (Matthew 9:29), so imagination is the level of a man's faith and he is the one holding his season.
+- **First, find the written word** — The first way to change your season is to study to show yourself approved (2 Timothy 2:15) and find what God has already written about you, your academics, marriage, business and destiny; if you have no word, you cannot run with it, and God need not speak again until you consume what He has said.
+- **The word is a person** — The word of God is quick, powerful and sharper than any two-edged sword, and all things are naked and open before it (Hebrews 4:12–13); it knows the issue with your marriage and your academics, and when you find the written word, the Person behind it can speak to you.
+- **One simple word is enough** — "You shall be the head and not the tail" (Deuteronomy 28:13) and "you shall lend to nations and not borrow" (Deuteronomy 15:6) are enough for a season; do not chase many graphic rhemas, because the simpler the word, the better, and money in hand can open nations presently closed to the gospel.
+- **By thee I have run through a troop** — By the word of God a man runs through a troop and leaps over a wall (2 Samuel 22:30); what natural ability cannot do, the word enables, and meditating on it fine-tunes the mind until difficult subjects open up.
+- **Everything is God's** — The cattle on a thousand hills, the silver and the gold, and the earth and its fullness are the Lord's (Psalm 50:10; Haggai 2:8; Psalm 24:1), so no believer should see himself as small or fear the size of what he is asking for.
+- **Touch with faith mixed in** — Many touched Jesus, but the woman with the issue of blood touched the hem of His garment with faith mixed in, and He stopped and asked who touched Him (Matthew 9:20–22); grab the word and make it work instead of assuming it will fall on you.
+- **Words are spirit and life** — The words Jesus speaks are spirit and life (John 6:63), living spirits even when spoken quietly or spoken in imperfect English; demons hear the sound code behind the voice, and in His name they must go (Mark 16:17), because the believer acts as Christ's representative.
+- **See yourself as the dangerous one** — The Lord is with you as a mighty terrible one (Jeremiah 20:11), and the demons some believers fear themselves believe and tremble (James 2:19); your own trembling is what has defeated you.
+- **Second, believe the word** — After finding the word, believe it: blessed is she that believed, for there shall be a performance of those things told her from the Lord (Luke 1:45); your belief is your reality, and belief brings manifestation.
+- **Imagination cannot be stopped** — With God all things are possible (Matthew 19:26), and at Babel God Himself said nothing would be restrained from men in what they imagined to do (Genesis 11:6); colour your mind with the word — head not tail, path shining brighter and brighter (Proverbs 4:18), lending and not borrowing — instead of seeing yourself in hospital at one cough.
+- **All things are possible to him that believeth** — Belief is personal (Mark 9:23): a man who truly believes can live for years with what science calls terminal, while another hears the same news and collapses, because what a man believes colours his reality.
+- **Third, speak the word** — The spirit of faith believes and therefore speaks (2 Corinthians 4:13); imagine it, then talk it, because speaking is creation and establishment, as Adam was made last so that the creatures he would dominate heard God declare his dominion (Genesis 1:26).
+- **There must be a saying** — David could not keep quiet before Goliath but declared, "I come to thee in the name of the LORD of hosts" (1 Samuel 17:45–46); God does not prove Himself, we prove God, and He moves when you speak.
+- **Christ in you is still a hope until you speak** — Do not assume "Christ in me, the hope of glory" (Colossians 1:27); it remains a hope until you make it happen by speaking, for a closed mouth is a closed destiny.
+- **Words paint pictures** — Jezebel's message was only a text, yet Elijah saw the picture and fled (1 Kings 19:2); let the weak say, "I am strong" (Joel 3:10), and like Elijah before Ahab, declare, "There shall not be rain but according to my word" (1 Kings 17:1).
+- **Keep saying it until the clouds are full** — Keep saying "I am rich" though nothing shows yet, because when the clouds are full of rain they empty themselves on the earth (Ecclesiastes 11:3); manifestation has a season and then does not stop.
+- **Fourth, obey the word** — To obey is better than sacrifice (1 Samuel 15:22); fasting and praying to qualify yourself before obeying — for example before laying hands on the sick, who shall recover (Mark 16:18) — is a sacrifice God does not need, because He is after obedience, not your show.
+- **Do the measure God gave you** — Do exactly the measure God gave you, whether ten minutes of praise and prayer, rather than copying another man's six hours or three-month dry fast and destroying yourself; in His name is the only condition (Mark 16:17–18).
+- **Fifth, sow a seed** — Isaac wanted venison so that his soul would be glad and bless (Genesis 27:19); the one who brought the required seed, though he was not the one told to bring it, received the blessing, because seed stirs something in a man and your giving can make way for you.
+- **Do not leave spoken words dormant** — The prophecy said the elder shall serve the younger (Genesis 25:23), yet Esau, who walked angrily with the word that he would break the yoke from his neck (Genesis 27:40), had more manifestation than Jacob who had the blessing; run with, speak, pray, imagine and see the words spoken over you.
+- **A gift makes room** — A man's gift makes room for him and brings him before great men (Proverbs 18:16); even a simple bottle of wine or thank-you card can open a way, and that is what your seed can do for your season.
+- **God's will is not always easy** — That a thing is God's will does not mean it will be painless: Jesus in Gethsemane asked if the cup could pass (Matthew 26:39), and Herod tried to kill Him at birth (Matthew 2:16); opposition in a God-ordained home is the devil trying to dim the light, not proof you are outside God's will.
+- **Stand still and see** — Trapped between Pharaoh and the Red Sea, Israel was told to stand still and see the salvation of the Lord (Exodus 14:13), and a wind divided the waters (Exodus 14:21); challenges do not mean you are outside God's will, and science cannot explain God.
+- **The Spirit who raised Jesus lives in you** — If the Spirit who raised Jesus from the dead dwells in you, He quickens your mortal body (Romans 8:11); the verse is conditional, so decide that He is resident, believe it and speak it, and sickness cannot stay.
+- **Greater is He that is in you** — God is with His children as a mighty terrible one (Jeremiah 20:11) who feeds their oppressors with their own flesh (Isaiah 49:26), and greater is He that is in you than he that is in the world (1 John 4:4); do not superimpose science over God's word until you get only scientific results.
+- **A seed can overturn a situation** — A prophesied victory in Second Kings was overturned by a seed, and even God turned things around by sowing the seed of His Son; seeds change situations and seasons.
+- **Sixth, the ministry of prophets** — By a prophet the Lord brought Israel out of Egypt and by a prophet He preserved them (Hosea 12:13), and the elders prospered through the prophesying of Haggai and Zechariah (Ezra 6:14); your season can change by a prophet.
+- **Receive a prophet's reward** — He that receives a prophet receives a prophet's reward (Matthew 10:41), and that reward is the utterances prophets give; one "God bless you," held on to, can turn a life around.
+- **Establishment with God, prosperity with prophets** — Believe in the Lord your God and be established; believe His prophets and prosper (2 Chronicles 20:20); establishment as an engineer, doctor, lawyer or businessman is in the hand of the Lord, but prosperity is in the hand of the prophets.
+
+## Scripture references
+- Isaiah 1:18 — "Come now, and let us reason together" (quoted in substance, not named; used twice)
+- Ephesians 3:20 — exceeding abundantly above all we ask or imagine (quoted in substance, not named)
+- Matthew 9:29 — "According to your faith be it unto you" (quoted in substance, not named)
+- 2 Timothy 2:15 — study to show thyself approved (named and quoted)
+- Hebrews 4:12–13 — the word quick and powerful; all things naked and open (named and quoted, including "the next verse")
+- Deuteronomy 28:13 — the head and not the tail (quoted in substance, not named; confessed again later)
+- Deuteronomy 15:6 — lend to many nations and not borrow (quoted in substance, not named)
+- 2 Samuel 22:30 — "By thee I have run through a troop" (named and read aloud)
+- Psalm 50:10 — the cattle upon a thousand hills (quoted in substance, not named)
+- Haggai 2:8 — the silver and the gold are mine (quoted in substance, not named)
+- Psalm 24:1 — the earth is the Lord's and the fullness thereof (quoted in substance, not named)
+- Matthew 9:20–22 — the woman touching the hem of His garment (narrative retold, not named)
+- John 6:63 — the words I speak are spirit and life (named and read aloud; used again in substance)
+- Mark 16:17–18 — in my name cast out devils, lay hands on the sick, drink any deadly thing (quoted in substance, not named, several times)
+- Jeremiah 20:11 — the Lord with me as a mighty terrible one (quoted in substance, not named; used twice)
+- James 2:19 — the devils also believe and tremble (quoted in substance, not named)
+- Matthew 19:26 — with God all things are possible (quoted in substance, not named)
+- Genesis 11:6 — nothing restrained from them which they imagined to do, at Babel (quoted in substance, not named)
+- Proverbs 4:18 — the path shining brighter and brighter (confessed in substance, not named)
+- Luke 1:45 — blessed is she that believed; there shall be a performance (named and read aloud)
+- Mark 9:23 — all things are possible to him that believeth (named and read aloud)
+- 2 Corinthians 4:13 — I believed, and therefore have I spoken (named and read aloud)
+- Genesis 1:26 — let them have dominion (quoted in substance, not named)
+- Genesis 1:3 — God created by speaking, "Let there be light" (creation by words, in substance)
+- 1 Samuel 17:41–46 — David and Goliath; "I come to thee in the name of the LORD of hosts" (named from verse 41 and read)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted in substance, not named)
+- 1 Kings 19:2 — Jezebel's message to Elijah (narrative retold, not named)
+- Joel 3:10 — let the weak say, I am strong (quoted in substance, not named)
+- 1 Kings 17:1 — no rain but according to my word (quoted in substance, not named)
+- Ecclesiastes 11:3 — if the clouds be full of rain (quoted in substance, not named)
+- 1 Samuel 15:19–22 — to obey is better than sacrifice (named and read; verse 22 repeated)
+- Genesis 27:19 — Jacob brings venison so Isaac's soul may bless him (requested from verse 19 and read)
+- Genesis 25:23 — the elder shall serve the younger (quoted in substance, not named)
+- Genesis 27:40 — break his yoke from off thy neck (quoted in substance, not named)
+- Proverbs 18:16 — a man's gift makes room for him (named and quoted)
+- Matthew 26:39 — Gethsemane, "not as I will, but as thou wilt" (quoted in substance, not named)
+- Matthew 2:16 — Herod slaying the children in Bethlehem (narrative retold, not named)
+- Exodus 14:13 — stand still and see the salvation of the Lord (quoted in substance, not named)
+- Exodus 14:21 — the wind dividing the sea (narrative retold, not named)
+- Romans 8:11 — the Spirit who raised Jesus quickens your mortal body (in substance, then named and quoted)
+- Isaiah 49:26 — feed oppressors with their own flesh (quoted in substance, not named)
+- 1 John 4:4 — greater is He that is in you (quoted, not named)
+- Hosea 12:13 — by a prophet brought out and preserved (named and quoted)
+- Ezra 6:14 — prospered through the prophesying of Haggai and Zechariah (named and quoted)
+- Matthew 10:41 — receive a prophet, receive a prophet's reward (quoted in substance, not named)
+- 2 Chronicles 20:20 — believe God and be established, believe His prophets and prosper (named and quoted)
+
+## Key quotes
+- "Receiving from God is an intentional act; you do not assume it."
+- "Your imagination is your faith level."
+- "If you have no word, you cannot run with it."
+- "The word of God is a person talking to you."
+- "One simple word is enough for your season."
+- "Grab the word and make it work; do not assume it will fall on you."
+- "Your belief is your reality."
+- "When you believe, there will be a performance."
+- "God cannot stop your imagination."
+- "Before a man can say a thing, he must believe it."
+- "Speaking is creation and establishment."
+- "There must be a saying; your saying is what causes the change."
+- "A closed mouth is a closed destiny."
+- "Obedience is always better than sacrifice."
+- "God is after obedience, not your show."
+- "Your seed can change your season."
+- "Challenges do not mean you are outside God's will."
+- "Science cannot explain God."
+- "Your establishment is in the hand of the Lord; your prosperity is in the hand of the prophets."

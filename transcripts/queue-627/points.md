@@ -1,0 +1,122 @@
+# Notable Points — Living for Him That Died for You
+Speaker: Pastor Ezekiel · Uploaded 11 January 2026 · Preaching 55:58 – 02:25:24
+
+## Points
+- **Mighty supply is spiritual first** — God is a Spirit and His blessings are spiritual, yet spiritual blessings command physical things to manifest on earth; lay hold on the spiritual, which never runs dry.
+- **Personalise the seasonal word** — God gives a word for a season to fight by prophecy until it becomes proof; the word became flesh and can become anything it talks about, and God's word is the only evidence that cannot fail.
+- **The anchor text, 2 Corinthians 5:15** — Christ died for all so that those who live should not live for themselves but for Him who died and rose again; this is consecration, a return to first love, and the way to say thank you with one's life.
+- **No condemnation** — In Christ there is no condemnation and the believer has become the righteousness of God, a gift of grace by which he reigns in life; salvation is in a person, Jesus, not in works.
+- **God the unchanging guarantee** — Everything a man chases can disappoint him, but God, Alpha and Omega, does not change; He upholds all things by the word of His power and is committed to an expected end.
+- **Have what you say** — Goodness and mercy follow daily, God preserves going out and coming in, and a believer shall have what he says; maximising the year is not by power nor might but by His Spirit.
+- **Christ the Rock and the seed** — Water from the rock, Christ in you the hope of glory, and new birth by the incorruptible word show one source of supply; faith comes by hearing the word, and optimism without the word is not faith.
+- **Idols in the heart** — Idols are things exalted in the heart against the knowledge of God; guard your heart, for peace and joy come from the heart, not from vehicles, houses or money.
+- **Purchased kings and priests** — Revelation 5:9-10: purchased by blood from every tribe and nation and made kings and priests to reign on earth; you are not your own, so struggle ends when a man knows he is His own.
+- **The mystery of the blood** — God manifest in the flesh could die and shed blood unstained by Adamic sin; without shedding of blood there is no remission, and no other foundation or tribal limitation can stand against the purchased man.
+- **Thanksgiving is faith** — Jesus called the returning leper's thanksgiving "your faith"; giving thanks for deliverance already accomplished demonstrates faith and makes the finished promise real.
+- **Authority and a known voice** — All authority given to Jesus belongs to the believer, and speaking God's word establishes a voice the spirit realm recognises, as Paul's was known.
+- **Dominion and revelation** — The dominion mandate belongs to every man, and whoever has more revelation of his kingdom rules; revelation of Jesus makes a man live as if there were no devil.
+- **Body as temple, new nature** — The cure for immorality is revelation, not threat: the body is the temple of the Holy Ghost, bought with a price, and the new creature lives from a new nature fed by the word hid in the heart.
+- **Mortify by the Spirit** — Through the Spirit the deeds of the body are mortified; God works in believers to will and to do, and those who stay with Him have strength renewed like a shock absorber.
+- **Family, mercy and grace** — Now are we sons of God; come boldly to the throne of grace for mercy over mistakes and grace to help, for God is rich in mercy and every good gift comes from Him.
+- **Commitment to the word** — Acts 20:32: the word of His grace builds up and gives an inheritance; submitting to the lordship of the word is submission to God, and absence of peace warns against steps outside His plan.
+- **The Shepherd who feeds** — The Lord is my shepherd to feed, guide and shield, so I shall not lack; He gives pastors after His heart to feed His people with knowledge and understanding.
+- **No evil near your dwelling** — God is shield, buckler and refuge, and no evil means no evil; poverty, sickness and confusion are far from the man who speaks heaven's verdict.
+- **Guard the heart, refuse offence** — Great peace have they which love God's law and nothing shall offend them; let the word of Christ dwell richly and think on what is good, right and true.
+- **Serve acceptably** — Man lives by God's word, God looks at hearts and rewards diligent seekers, and those who serve Him have bread and water blessed and days fulfilled; serve with reverence and godly fear.
+- **Blessed to be a blessing** — Adam kept the garden and found help on the path of calling; God blesses Abraham to make him a blessing, so give what you have and supply flows through that channel.
+- **Under a higher sacrifice** — Christ gave Himself to rescue believers from this present evil age; they are exempt from what destroys others, under a higher sacrifice that must be provoked.
+
+## Scripture references
+- John 4:24 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Hebrews 11:3 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Genesis 1:3 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 1 Timothy 1:18 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- John 1:14 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Isaiah 54:17 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 2 Corinthians 5:15 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Romans 8:1 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 2 Corinthians 5:21 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Romans 5:17 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Acts 4:12 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Matthew 1:21 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Malachi 3:6 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Revelation 1:8 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Genesis 1:1 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Jeremiah 29:11 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Hebrews 1:3 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Lamentations 3:37 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Psalm 23:6 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Luke 1:38 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Psalm 121:8 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Mark 11:23 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Zechariah 4:6 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Isaiah 48:21 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 1 Corinthians 10:4 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Colossians 1:27 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Colossians 3:4 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Acts 17:28 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Proverbs 18:10 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 1 Peter 1:23 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Romans 10:17 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Isaiah 65:24 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 2 Corinthians 10:5 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Proverbs 4:23 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Revelation 5:9-10 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 1 Corinthians 6:18-20 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Genesis 15:1 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 1 Timothy 3:16 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Hebrews 9:22 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Ephesians 2:12 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- John 3:16 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 1 Corinthians 3:11 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 1 Peter 2:5 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Luke 17:19 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Colossians 1:12-13 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Matthew 28:18 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Acts 19:15 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Genesis 1:26-28 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Ezekiel 36:26-27 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 2 Corinthians 5:17 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Psalm 119:11 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Romans 12:1 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Romans 8:13 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Philippians 2:13 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Isaiah 40:30-31 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 1 John 3:2 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Jude 1:24 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Hebrews 4:16 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Ephesians 2:4 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- James 1:17 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Acts 20:32 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- John 1:1 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Psalm 23:1 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Jeremiah 3:15 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Psalm 91:10 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Psalm 18:2 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- John 14:27 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Psalm 119:165 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Colossians 3:16 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Philippians 4:8 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Matthew 4:4 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- 1 Samuel 16:7 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Hebrews 11:6 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Exodus 23:25-26 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Hebrews 12:28 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Genesis 2:15 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Genesis 2:18 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Genesis 12:2 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Isaiah 66:2 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+- Galatians 1:4 — used in the teaching as explained in the message (named, quoted or quoted in substance)
+
+## Key quotes
+- "God is a Spirit, and His blessings are spiritual, but the spiritual blessings can command things on earth for you."
+- "There is nothing except God's word that has the capacity not to fail."
+- "Nothing gives you one hundred percent guarantee outside God."
+- "The life of consecration is not living for yourself, your career, your job, selfish ambitions and desires."
+- "Anyone who has revelation of his kingdom more than another person will rule over that person."
+- "Consecration is not by power, not by might; it is by knowing who I am."
+- "God does not pay you; God rewards you."
+- "God wants to feed you with knowledge."
+- "No evil means no evil."
+- "The reward system of God is far beyond what any man can pay you."
+- "You are under a higher sacrifice; we have to provoke it."

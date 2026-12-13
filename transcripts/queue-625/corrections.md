@@ -1,0 +1,41 @@
+# Corrections / uncertain decodes — Queue 625
+
+Caption quality is comparatively good in the teaching blocks and poor in worship, tongues and Pidgin asides. The teaching was decoded sentence by sentence; scripture quotations were completed to standard wording with the reference added where identifiable. Significant decodes, rendered by sense unless stated, are flagged below and never silently guessed.
+
+- 22:08 "Pastor Emma Clement" and 50:34 "Pastor Emma" — names as captioned in a skipped greeting and an illustration; possibly a mishearing of Pastor Rhema Clement. Flagged, not asserted.
+- 31:33 "when we were going home this morning, that was yesterday" — kept as spoken (his self-correction).
+- 32:38 "Are you waiting for mighty to fall on you?" — rendered "mighty supply" by sense from 32:31–32:35.
+- 33:49 "you're not calling your fellow fashion designers" — rendered "you are now calling" by sense.
+- 36:50–37:01 the five-minus-seven illustration is garbled; rendered by sense: at one stage it cannot be done, at another stage it can be written because of knowledge the younger ones did not have.
+- 38:48 "plenty remas / graphic remas" — rendered "rhemas."
+- 39:40 "Reverend Omar" — name as captioned, unverified; kept as heard.
+- 42:00 "Go to GS" — kept as spoken; likely a General Studies course with subjective essay marking.
+- 45:05–45:28 sore-throat illustration: "experiencing saw truth" decoded as a sore throat; cough medicine of two kinds rendered by sense; "will not go by mercy" decoded as "will not go by medicine." Sense clear, wording uncertain.
+- 47:41 "ebo Bibles" — decoded as Igbo Bibles, alongside Greek and Spanish Bibles.
+- 50:00 "generational causes" — decoded as generational curses.
+- 51:38 "The harist on the street should see you and crossroad" — noun unintelligible, possibly "herbalist"; kept as [unclear].
+- 54:57 "bet Niger… won a bet 49 million" — decoded as BetNaija, forty-nine million.
+- 59:06 "money devotion" — decoded as morning devotion.
+- 60:23 "oa see you" — decoded as Pidgin "Oya, see you."
+- 63:55 and 01:49:38 "Papa Heagen" — decoded as Papa Hagin (Kenneth Hagin).
+- 64:25 a doctor's name is uncertain; rendered "where is the doctor's number?"
+- 66:54 "Grace Anatomy" — decoded as Grey's Anatomy.
+- 68:36 "Everywhere go first blood" — decoded as "Everywhere will first blur," of eyesight before glasses.
+- 01:10:08 a place/name ("in Surer") is unintelligible; rendered without the place.
+- 01:11:07 "dry gene" — decoded confidently as dry gin, throughout.
+- 01:11:43 an unintelligible Pidgin clause in the pepper-soup aside was omitted; the surrounding sentences are kept.
+- 01:15:28 "prayer is pring out" — decoded as "prayer is bringing out what you have on the inside"; exact verb uncertain.
+- 01:19:04 an opponent's name is unintelligible; rendered "fight with somebody."
+- 01:24:48 "Pastor Jimmy Odoya" — surname spelling uncertain; only "Pastor Jimmy" is used.
+- 01:34:42 "they will put on in their mouth" — rendered "put something in their mouth"; the object is unintelligible.
+- 01:39:43 a clause about "the city of Esau" is uncertain; only the clear sense, "Esau was already a city; he was not just a man," is kept.
+- 01:41:20 "John Abazini" — rendered John Avanzini by sense, unverified. The house-sowing story at 01:41:45–01:42:01 is garbled ("buttercot" rendered Port Harcourt, "Sooto" rendered Sokoto) and its outcome is not stated in the captions; no outcome was invented.
+- 01:44:24 "let us deem it" — rendered "let us dim it," of the light.
+- 01:48:48 teaching resumes mid-sentence after worship; the text begins at the first complete sentence.
+- 01:50:37 "CJ is around" — name uncertain; the sense is rendered without the name.
+- 01:51:58 "Bridi is there" — name unintelligible; kept as [unclear].
+- 01:52:48 "God know they smile" — rendered Pidgin sense, "God does not smile."
+- 01:56:41 "brought healed" — rendered "brought a harvest" by sense of the seed illustration; could be "brought healing." Flagged.
+- 01:58:55 "son of Edido" — son of Iddo, as in Ezra 6:14.
+- 02:00:05 lawyer fees "10,000, 125, 30,000" — rendered ten thousand, twelve thousand five hundred, thirty thousand; the middle figure is uncertain. 02:00:25 "clear check" is clear a cheque; "see our mouse" rendered "see the amount."
+- Figures kept as spoken include China two trillion dollars, ages ninety and one hundred, fifteen headache definitions, ten minutes of praise and prayer, six hours, seven hours of tongues, a three-month dry fast, and one hundred and fifty million for a lawyer's case.
