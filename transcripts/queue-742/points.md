@@ -1,0 +1,117 @@
+# Notable Points — The Operation of Eternal Life
+Speaker: Apostle Borngreat Clement · Uploaded 28 June 2026 · Preaching 01:21:06 – 03:53:07
+
+## Points
+- **The devil attaches** — In the garden the serpent stayed after Adam hid, because the devil likes to move with whoever is present; that is why believers walk on prophetic instruction and cultivate sensitivity and atmosphere, not showmanship.
+- **Humility, forgiveness, belief** — Through the governor and his son he taught humility, the need to forgive, and belief: the gap between you and your next level is a belief, and the Word cannot be received with intellectualism.
+- **Faith is a substance** — Faith is not physical but spiritual; before God said "Let there be light" He was already aware of it, and thought is God's original language, for He knew Jeremiah before he was formed and His thoughts toward a man are many.
+- **Follow a father's operation** — There is a level you follow a man to where his operation enters your operation; the office of a prophet differs from the gift of prophecy, and the last end-time move will come from the least expected places, the streets.
+- **Worship focuses on God** — "We sing our need; we call it worship. That is not worship." Worship focuses on God, not on need and proposals.
+- **The operation of eternal life** — Eternal life is not a life you will have when you die; the day you got born again, you have that life. John 3:16 says God so loved, past tense, and 1 John 5 says God hath given eternal life; the question is whether it is operational.
+- **Mindset and idolatry** — A sin-and-Satan-focused mindset and prayer movements that steal a man's prayer life hinder the operation; he warned against idolising preachers, including himself: "I am not your idol; I am your pastor. Do not idolise me; idolise Jesus." Look unto Jesus instead.
+- **Grow into the office** — Every office without portfolio is a disaster; he recounted his evangelistic, teaching and prophetic phases and the Colossians series as foundational teaching that produces maturity.
+- **Already given, in His Son** — God has given this life already, and it is inside Jesus as the tablet is inside the swallow and then the stomach; the earnest, arrabon, is why believers will hear the trumpet.
+- **Soldiers, not civilians** — Poverty, sickness and demonic situations are civilian affairs; the believer is a trained soldier of Christ, already seated in heavenly places and carrying rivers, so he must not beg to be lifted or filled.
+- **Lay hold on eternal life** — Lay hold means walk in the consciousness that zoe is superior to bios; you cannot hold tightly to what you are not holding, so it is a reality now, and there is good news of eternal life before bad news from a medical report.
+- **Passed from death to life** — John 5:24: hearing and believing, you hath eternal life, shall not come into condemnation, and have passed from death to life; death re-enters only through ignorance, negative confession, partnership with Satan's system, or giving up.
+- **Life in Himself** — As the Father hath life in Himself, so He gave the Son to have life in Himself, and the fullness of the Godhead dwells in the believer bodily, in every fibre.
+- **Eternal life is knowing** — John 17:3 defines eternal life as knowing the only true God and Jesus Christ; zoe aionios is the very life of God, distinct from psuche and bios, and the believer is Christ's express image and a new creation with no past.
+- **Fear God, not government** — He warned men of God against chasing government and money and giving microphones to occultic men, and against fighting an apostolic man; be humble and be in the knowing.
+- **Fatherhood and error** — There is no apostolic ministry without error, but errors are minimised by remaining in touch with the council of the fatherhood system; reporting your father all around instead of to him is witchcraft, and you hide sin until you have been hidden by sin.
+- **Become a principality** — There is a level you get to where you become a principality in your family; Colossians 1:16 shows thrones and dominions on God's side, Satan copied only principalities and powers, and a man created in the Creator's image must not fear a creature.
+- **Arrogance suffers** — When you are arrogant, you will suffer in ministry for a long time; an honorarium cheque is not the same as a blessing, and the audacity of faith must be joined to humility.
+- **The strongest apologises** — In the school of progress the strongest is meant to apologise first; honour and apology accomplish what long fasting cannot, and if you cannot say sorry you are weak, not strong.
+- **Principalities are corporate** — Ephesians 6:12 and 2 Corinthians 4:4: principalities operate in the air and are not demons, so they are fought as a corporate body, as Daniel prayed with his three friends, not by an individual binding them.
+- **No church candidate** — The church has no candidate; vote as you wish, and do not make any politician the church's saint.
+- **Carrier of eternal life** — Angels are real, and the carrier of eternal life cannot be demoted; through the Cameroon mission illustration he taught that eternal life is a consciousness that protects and sends a man.
+- **Distributor of eternal life** — The preaching of Jesus is the distribution of eternal life; the church must not stop at redemption, morality is not the gospel, and while we were yet sinners Christ died.
+- **The two sons and asking** — Jesus never called the younger son prodigal; he knew his father would not die and would not reject him, while the elder brother never asked and never received even a kid. God is alive in you, so ask; do not use scripture to cover up poverty.
+- **Goat or Lamb** — Goat transactions in Scripture signal immorality in his reading, but the Lamb of God takes away the sin of the world; hold the people God gave you, bury pride, for it is not everybody you can lose and recover.
+- **Knowing, not doing** — John wrote that you may know you have eternal life, not that you may do to earn it; Jesus came that you might have life more abundantly, and as a partaker of the divine nature you must take responsibility and apply it.
+- **Heal, do not only pray** — God never asked you to pray for the sick; He said heal the sick, and by His stripes the sick were already healed. Words are powerful in the spirit realm, and every believer must create his atmosphere of healing and teaching.
+- **Light of life** — The first operation is the light of life: in Him was life and the life was the light of men, the true Light lights every man, and you are the light of the world; every page of Scripture contains this life, and this life can be converted to light.
+- **Light converted to life** — God dwelt in unapproachable light, but Christ brought life and immortality to light through the gospel; the Word was made flesh, undergoing process, unlike the first Adam who crashed in a day. Affliction is light and only for a while.
+- **Maturity and responsibility** — Buried talents block progress, Elisha was known by pouring water on Elijah's hands, and you are the determinant of your progress; appreciation, a child's heart, running to His presence and patience in marriage all belong to maturity.
+- **Rivers and tree previewed** — The second operation is rivers of life, from Revelation 22 and Ezekiel 47 through Siloam and Bethesda to John 7: out of your belly shall flow rivers, flowing to nations. The third is the tree of life and righteousness that no devil can cut down, to be shown tomorrow.
+
+## Scripture references
+- Genesis 3:8 — Adam hid, the serpent stayed (quoted in substance)
+- Genesis 1:3 — "Let there be light" (quoted in substance)
+- Jeremiah 1:5 — known before formed in the womb (quoted in substance)
+- Jeremiah 29:11 — "For I know the thoughts" (quoted in substance)
+- John 3:16 — God so loved, past tense (quoted in substance)
+- Hebrews 12:2 — looking unto Jesus (quoted in substance)
+- Colossians 1:1 — saints at Colosse; foundational series (quoted in substance)
+- 1 John 5:11-13 — God hath given eternal life; that ye may know (quoted in substance)
+- Ephesians 1:14 — the earnest, arrabon (cited by him as Ephesians 1:11)
+- 2 Timothy 2:3-4 — soldier and civilian affairs (quoted in substance)
+- Ephesians 2:6 — seated in heavenly places (quoted in substance)
+- John 7:37-38 — rivers out of the belly (quoted in substance)
+- Proverbs 22:28 — ancient landmark as beacon (quoted in substance)
+- 1 Timothy 6:12 — lay hold on eternal life (quoted in substance)
+- John 5:24 — hath eternal life, passed from death to life (quoted in substance)
+- John 6:39 — He loses none (quoted in substance)
+- John 5:26 — life in Himself (quoted in substance)
+- Colossians 2:9 — fullness dwelleth bodily (quoted in substance, applied to the believer)
+- John 17:1-3 — this is life eternal, that they might know thee (quoted in substance; verse 3 once introduced as First John 5)
+- Hebrews 1:3 — express image (quoted in substance)
+- 2 Corinthians 5:17 — new creature, kainos (quoted in substance)
+- Colossians 1:16 — thrones, dominions, principalities, powers (quoted in substance)
+- Colossians 2:10 — head of principality and power (quoted in substance, reference imprecise as spoken)
+- Ephesians 6:12 — we wrestle not against flesh and blood (quoted in substance)
+- 2 Corinthians 4:4 — god of this world (quoted in substance)
+- Daniel 2:17-19 — Daniel prayed with his friends (retold in substance)
+- 2 Timothy 1:10 — life and immortality brought to light (quoted in substance)
+- John 14:6 — no man cometh unto the Father but by me (quoted in substance)
+- Romans 10:9 — confess the Lord Jesus (quoted in substance)
+- Romans 5:8 — while we were yet sinners (quoted in substance)
+- Luke 15:11-32 — the two sons (retold in substance)
+- Matthew 7:7 — ask, and it shall be given (quoted in substance)
+- James 4:2 — ye have not, because ye ask not (quoted in substance, attributed in speech to Jesus/the disciples)
+- Genesis 38:17 — Judah's goat (quoted in substance)
+- Judges 15:1 — Samson's kid (quoted in substance)
+- John 1:29 — Lamb of God (quoted in substance)
+- John 10:10 — life more abundantly
+- 2 Peter 1:4 — partakers of the divine nature (quoted in substance)
+- Isaiah 53:5 — by His stripes healed (quoted in substance)
+- John 1:4 — life was the light of men (quoted in substance)
+- John 1:9 — true Light lighteth every man (quoted in substance)
+- Matthew 5:14 — ye are the light of the world (quoted in substance)
+- 1 Timothy 6:16 — light no man can approach (quoted in substance)
+- John 1:11-14 — the Word was made flesh (quoted in substance)
+- 1 Corinthians 15:45 — first and last Adam (quoted in substance)
+- 2 Corinthians 4:17 — light affliction, only for a while (quoted in substance)
+- Matthew 25:14-30 — parable of the talents (retold in substance)
+- 2 Kings 3:11 — Elisha poured water on Elijah's hands (quoted in substance)
+- 1 Corinthians 14:33 — not author of confusion (quoted in substance)
+- Revelation 22:1-2 — river of water of life (quoted in substance, previewed)
+- Ezekiel 47:3-5 — river depths (quoted in substance, previewed)
+- John 9:7 — pool of Siloam (quoted in substance)
+- John 5:8-9 — Bethesda healing (quoted in substance)
+- Isaiah 61:3 — trees of righteousness (quoted in substance)
+
+## Key quotes
+- "The gap between you and your next level is a belief."
+- "Faith is not a physical thing; it is a spiritual thing."
+- "The original language of God is thought."
+- "We sing our need; we call it worship. That is not worship. Worship will focus on God."
+- "Eternal life is not a life you are going to have when you die. The day you got born again, you have that life."
+- "I am not your idol; I am your pastor. Do not idolise me; idolise Jesus."
+- "Every office without portfolio is a disaster."
+- "Poverty is a civilian's affair. Sickness is a civilian's affair. Demonic situations are civilian affairs. I am a trained soldier."
+- "Lay hold means walk in a consciousness that this very life you have is superior to the life of men."
+- "There is the good news of eternal life before the bad news from the medical report."
+- "One of the peaks of the operation of eternal life is a knowing."
+- "There is no apostolic ministry without error, but you can minimise those errors as long as you remain in touch with the council of the fatherhood system."
+- "You hide sin until you have been hidden by sin."
+- "Why should you, created in the image of the Creator, fear a creature?"
+- "When you are arrogant, you will suffer in ministry for a long time."
+- "In the school of progress, the strongest is meant to apologise."
+- "Eternal life is a consciousness."
+- "The preaching of Jesus is the distribution of eternal life."
+- "Morality is not the gospel. The gospel is the message of the finished work of Christ."
+- "God is not going to die for you to inherit what He promised you. He is alive in you."
+- "John said, I am writing for your knowing, not your doing. You do not need to do anything to earn it. I just want you to know that it is already there."
+- "Every page of Scripture contains this life, and this life can be converted to light."
+- "You are the determinant of your progress. When you ought to have been matured, you are still there."
+- "Run to His presence. Do not run away."

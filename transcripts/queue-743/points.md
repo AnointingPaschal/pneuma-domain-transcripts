@@ -1,0 +1,123 @@
+# Notable Points — The Operation of Eternal Life
+Speaker: Apostle Borngreat Clement · Uploaded 29 June 2026 · Preaching 00:00 – 02:19:02
+
+## Points
+- **In the beginning is a realm, not a date** — The recording opens mid-teaching on Genesis 1:1: “in the beginning” is the eternal, timeless realm, and back-dating your problem by January, February or thirty-four years produces depression. Jeremiah 29:11 shows eternal ideas working on the economy of God's thoughts, and Jesus told John, “I am the beginning and the end.”
+- **God first faced heartbreak** — God created a perfect heaven and earth, then something struck between Genesis 1:1 and 1:2: Satan fell as lightning into that gap. Trust the Holy Spirit to join the books rather than scholars' arrangement; Job, as old as the earth, should follow Genesis.
+- **Bring your mind down** — Mission mothers with two grains of corn dance passionately for God, while others preach and worship thinking of bankers, houses and what the pastor has. Divide-and-rule problems, loans and houses not yet built must not annoy a man whom God has given children.
+- **The operation of eternal life** — Continuing the previous day's series, he teaches that eternal life is not what you get when you die. Access to heaven is not good works, though works are rewarded there; John 14:6 makes Jesus Himself the way to the Father.
+- **Confess Jesus, not sins** — Romans 10:9-10: you got born again by confessing Jesus Himself as Lord and believing in your heart, not by confessing sins. Jesus was made sin without committing sin, and the believer was made righteous without doing anything.
+- **Created inside God, formed on earth** — Genesis 1:26 was the proposal in heaven and 1:27 God created man in the spirit, inside God; Psalm 90:1-2 shows man dwelling in God from everlasting with no earthly address. Genesis 2:7 is the later forming from dust, when the Lord God breathed into his nostrils.
+- **You believe as much as you extract** — A verse such as Mark 16:18, extracted, processed and settled inside, becomes spirit and works. Isaiah 53:4-5 means He took infirmities and the chastisement of our peace, so by double jeopardy you cannot take what He took — the basis of seventeen years without injection.
+- **Cherubim, seraphim and Lucifer's proposal** — The devil is the anointed cherub that covereth, not a seraph or heaven's choir leader; seraphim have six wings and have never come to earth. Lucifer wrote his “I will exalt my throne” proposal in the second heaven and never entered the third, where Ephesians 2:6 now seats believers — hence his hatred.
+- **Seeing the Father** — Moses asked to see God and was told no man could see Him and live; Philip said, “Show us the Father,” and Jesus answered that seeing Him is seeing the Father. Know who you are in Christ, do not confuse anointing with light, and let knowledge defend you.
+- **The Lord God is Jesus dealing with man** — Genesis 1:26 says “God,” but Genesis 2 says “the Lord God,” because man is coming to earth and Jesus, the Lord, must appear. Psalm 23:1, Saul's “Who art thou, Lord?” in Acts 9, and Abraham's “the Lord will provide” with the wood on Isaac all show Jesus in the old covenant, far before the cross.
+- **Thoughts call circumstances** — Proverbs 23:7: as a man thinks in his heart, so is he, and most of what people pass through is brought by thought. Answer fear with Deuteronomy 28:13, “head and not the tail,” and Hebrews 13:5, “I will never leave thee.”
+- **Life hid, tree of life given** — Colossians 3:3 hides the believer's life with Christ in God where witches cannot reach it. The tree of life blocked in Genesis 3 is now given by Jesus in John 10:10, who came that men might have life and does not take life.
+- **Passed from death to life** — John 5:24: whoever hears and believes has everlasting life and has passed from death to life, applied to premature death and death in lineage, business, career and marriage. John 5:26 shows the Father giving the Son life in Himself to give to us; Philippians 3:10, “that I may know him,” replaces ritual religion.
+- **God does not call people home** — Job 1:21, “the Lord gave, and the Lord hath taken away,” must not be used over a dead boy; God does not kill people. The harvest is plenteous and the labourers few, Jesus loses none the Father gave Him, and “because I live, ye shall live also” is the confession: I live because He is living.
+- **The breath that gives organs** — Genesis 2:7: when God breathed into man's nostrils, kidney, liver and everything came. Because Christ lives in you, imparting life to a dying person means breathing that life into them; it is the amount of light in you that activates the life.
+- **Beginning means the Word** — John 1:1-2: in the beginning was the Word, and the Word was God; beginning is a Person, not a calendar. Ananias was sent as the vessel to open Saul's eyes, because nothing happens on earth without a vessel carrying God, and you are that vessel.
+- **Immortal, unapproachable light** — 1 Timothy 6:14-16: God only has immortality, dwelling in light no man can approach; the Lord God is a sun, and even a fragment of that glory blinded Paul. Hebrews 1:3 makes Jesus the brightness of His glory, upholding all things by the word of His power — now the word of your mouth.
+- **Ye are the light of the world** — Isaiah 60:1, Matthew 5:14 and John 1:9: light comes out of glory, and the light powering eternal life is you first. In His light we see light; unstirred light denies a generation a tanker load of results.
+- **Life in the blood, life in the Spirit** — Leviticus 17:11 puts animal life in the blood, but God's life is in the Spirit. John 1:11-14 shows the Word made flesh, changing shape and location into Mary's womb, and John 1:4 interweaves life and light: in heaven life came as light, on earth light produces life.
+- **The light of life is the fuel** — John 8:12 promises the light of life to whoever follows Him, verse by verse, out of darkness, fear and confusion. Galatians 2:20 is the exchange — Christ lives in me — Hebrews 4:16 invites bold coming to a Father, and 2 Timothy 2:15 requires study, as a gifted car needs the owner's fuel.
+- **Rivers of living water** — Ezekiel 47's river from the temple is now inside the believer, and John 7:38-39 speaks of the Holy Ghost flowing out. Stir the river by prayer, meditation and confession and few words carry substance; unstirred preaching only shouts and sweats.
+- **Poverty mindset versus giving** — Mary's alabaster oil in Matthew 26:11 was called waste by a poverty mindset; the poor will always be there, but you choose riches. Stinginess is unbelief that God can give back, pastors who ask for seed must sow, and generosity starting at your own level will spread — do not blame the government.
+- **The record is past tense** — 1 John 5:8-13: three bear witness in earth, God's witness is greater than men's, and the record is that God has given — not will give — eternal life in His Son. These things are written that you may know you have it now on earth; stop singing for eternal life as a future desire.
+- **Treasure in earthen vessels** — 2 Corinthians 4:7 and Romans 8:11: the Spirit who raised Jesus quickens your mortal body and keeps it fresh. Paul, bitten by the viper in Acts 28, activated eternal-life consciousness without magic or chanting.
+- **Care for the body, lay hold on life** — Medical anecdotes turn practical: drink enough water, stop breaking health rules with food, and do not call carelessness faith. Eternal life can be extended to another person, as John G. Lake demonstrated, and 1 Timothy 6:12 commands laying hold — grabbing — the eternal life already available: Jesus brought that life into you and lives in you.
+- **Take God seriously** — Brief resumed teaching amid ministration returns to Paul's snake bite and to knowing eternal life early as a corper, planting churches and learning the things of the Spirit. Please take God seriously.
+
+## Scripture references
+- Genesis 1:1 — “in the beginning” is the eternal realm (quoted in substance)
+- Jeremiah 29:11 — God's thoughts, the economy of thoughts (quoted in substance)
+- Revelation 1:8 — “I am the beginning and the end” (quoted in substance)
+- Luke 10:18 — Satan falling as lightning, spoken as “Revelation 2” (quoted in substance)
+- John 14:6 — “I am the way, the truth, and the life” (quoted in substance)
+- Romans 10:9-10 — confess the Lord Jesus and believe (quoted in substance)
+- 2 Corinthians 5:21 — made sin, made righteousness (quoted in substance)
+- Genesis 1:26-27 — created in God's image inside God (quoted in substance)
+- Psalm 90:1-2 — our dwelling place from everlasting, first said as Psalm 19 (quoted in substance)
+- Mark 16:18 — deadly thing shall not hurt them (quoted in substance)
+- Isaiah 53:4-5 — took our infirmities, chastisement of our peace (quoted in substance)
+- Ezekiel 28:14 — the anointed cherub that covereth (quoted in substance)
+- Isaiah 6:2 — seraphim with six wings (quoted in substance)
+- Exodus 33:18-20 — Moses asks to see God (quoted in substance)
+- John 14:8-9 — “show us the Father” (quoted in substance)
+- Isaiah 14:13-14 — “I will exalt my throne” (quoted in substance)
+- Ephesians 2:6 — seated in heavenly places (quoted in substance)
+- Genesis 2:7 — formed of dust, breathed into his nostrils (quoted in substance)
+- Matthew 28:19 — make disciples of all nations (quoted in substance)
+- Psalm 23:1 — “the Lord” is Jesus (quoted in substance)
+- Acts 9:5 — “Who art thou, Lord?” (quoted in substance)
+- Genesis 22:6-8 — wood on Isaac, the Lord will provide (quoted in substance)
+- Proverbs 23:7 — as a man thinketh in his heart (quoted in substance)
+- Genesis 3:11 — “Who told thee that thou wast naked?” (quoted in substance)
+- Genesis 3:22-24 — tree of life blocked by cherubim (quoted in substance)
+- Deuteronomy 28:13 — head and not the tail (quoted in substance)
+- Hebrews 13:5 — never leave thee nor forsake thee (quoted in substance)
+- Colossians 3:3 — life hid with Christ in God (quoted in substance)
+- John 10:10 — thief steals, Jesus gives life (quoted in substance)
+- John 5:24 — has everlasting life, passed from death to life (quoted and completed)
+- John 5:26 — life in Himself given to the Son (quoted in substance)
+- Philippians 3:10 — “that I may know him” (quoted in substance)
+- Psalm 27:1 — the Lord my shield and salvation, as spoken (quoted in substance)
+- Matthew 9:37 — harvest plenteous, labourers few (quoted in substance)
+- Job 1:21 — “the Lord gave, and the Lord hath taken away,” critiqued (quoted in substance)
+- John 6:39 — of all given Him He loses none (quoted in substance)
+- John 14:19 — “because I live, ye shall live also” (quoted in substance)
+- John 1:1-2 — in the beginning was the Word (quoted and completed)
+- Acts 9:17 — Ananias sent as the vessel to Saul (quoted in substance)
+- 1 Timothy 6:14-16 — who only hath immortality, unapproachable light (quoted in part)
+- Psalm 84:11 — the Lord God is a sun (quoted in substance)
+- Hebrews 1:3 — brightness of His glory, said as “Hebrew 13” (quoted and completed)
+- Isaiah 60:1 — arise, shine, thy light is come (quoted in substance)
+- Psalm 121:6 — the sun shall not smite thee (quoted in substance)
+- Matthew 5:14 — ye are the light of the world (quoted and completed)
+- John 1:9 — the true Light which lighteth every man (quoted and completed)
+- Psalm 36:9 — in thy light shall we see light (quoted in substance)
+- Leviticus 17:11 — the life of the flesh is in the blood (quoted and completed)
+- John 1:11-14 — received Him, power to become sons, Word made flesh (quoted in substance)
+- John 1:4 — in Him was life, the life was the light of men (quoted and completed)
+- John 9:5 — as long as I am in the world, I am the light (quoted in substance)
+- John 8:12 — light of the world, light of life (quoted and completed)
+- Galatians 2:20 — crucified with Christ, Christ liveth in me (quoted and completed)
+- Hebrews 4:16 — come boldly to obtain mercy (quoted in substance)
+- Luke 10:41-42 — Mary and Martha (quoted in substance)
+- 2 Timothy 2:15 — study to show thyself approved (quoted in substance)
+- 2 Timothy 1:10 — life and immortality brought to light, said as 1 Timothy (quoted in substance)
+- Ezekiel 47:9 — the river from the temple, chapter referenced (quoted in substance)
+- John 7:38-39 — rivers of living water, the Holy Ghost (quoted in substance)
+- Matthew 26:11 — the poor always with you, with John 12:8 (quoted in substance)
+- Hebrews 6:1-2 — foundational doctrines (referenced in substance)
+- Romans 5:8 — while we were yet sinners, Christ died for us (quoted in substance)
+- Romans 8:32 — spared not His own Son, freely give all things (quoted in substance)
+- 1 John 5:8-13 — witness, record, God has given eternal life (read and explained)
+- 1 Samuel 5:3-4 — Dagon fallen before the ark (alluded to in substance)
+- 2 Corinthians 4:7 — treasure in earthen vessels (quoted in substance)
+- Romans 8:11 — Spirit quickens your mortal bodies (quoted in substance)
+- Acts 28:3-6 — Paul and the viper (narrated in substance)
+- 1 Timothy 6:12 — lay hold on eternal life (quoted in substance)
+
+## Key quotes
+- "Eternal life is not what you are going to get when you die."
+- "The access to heaven is not your good work, but in heaven your good work will be rewarded."
+- "You did not get born again by confessing sins; you got born again by confessing Jesus Himself."
+- "If you are not informed, you will be deformed."
+- "You believe as much as you extract."
+- "He took it, so I cannot take what He took."
+- "Do not confuse anointing with light; they are two different things."
+- "Jesus was made sin without committing any sin; the day I got born again, I was made righteous without doing anything."
+- "In the realm of God, knowledge is your defence."
+- "God does not kill people. He does not call people home."
+- "It is the amount of light in you that can activate the life."
+- "Nothing happens on earth without a vessel that carries God, and you are that vessel."
+- "A dead man cannot produce life for a living man."
+- "You need light to see light."
+- "Christianity is an exchange."
+- "You service the life of God in you by the light of God's Word."
+- "What is talking to you now is the poverty spirit and the poverty mindset. That one is worse than absence of money."
+- "Don't desire it; you have it."
+- "Jesus brought that life into you. He lives in you."
+- "Please take God seriously."

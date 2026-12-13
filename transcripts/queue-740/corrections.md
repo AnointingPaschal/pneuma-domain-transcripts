@@ -1,0 +1,31 @@
+# Corrections / uncertain decodes — Queue 740
+Caption quality: worship and prayer captions (00:00–52:25, skipped) are fragmentary lyric lines and were not decoded. Teaching captions (53:21–02:14:38) are mostly intelligible Nigerian English, decoded sentence by sentence; names, places and fast anecdotes garble most. [unclear] appears 24 times in the body, 20 of them in the first teaching span. Significant decodes and uncertainties below; routine grammar, punctuation and repetition-collapsing are not listed.
+
+- 53:21 "No is a mindset" decoded "It is a mindset" (opening word unclear; sense from context).
+- 55:11 place name unintelligible, rendered [unclear]; 55:42–55:50 "borrowed tools" kept as heard, final phrase before Psalm 103:7 dropped as unclear.
+- 56:09, 57:29, 01:01:03 "EOS" decoded "Igbos" (context: Abia, Akwa Ibom, "Igbo spirit" 01:05:24, Yorubas 01:05:29). Ethnic-mindset remarks retained as spoken.
+- 56:13 "Reverend Dr. Mukquai" — name unintelligible, [unclear]. 56:32 "Aqua" decoded Akwa Ibom; 56:35 "Abby" decoded Abia.
+- 56:52–57:26 imprisoned "brother" story: person unnamed in audio, one phrase [unclear]; kept without identifying anyone.
+- 58:24, 01:02:06, 01:05:41, 01:05:51, 01:06:29, 01:08:09, 01:09:52, 01:14:16, 01:17:04–01:17:17, 01:18:50, 01:19:07 — single words/phrases unintelligible, rendered [unclear].
+- 01:00:02 Psalm 103:7 "heart" corrected to "acts", confirmed by his own following explanation.
+- 01:01:08 "Kaduna Stroke Josh" decoded "Kaduna, in Jos". 01:03:18 "bombs and pothole" decoded "bumps and potholes". 01:03:43 "who know the art of the lord" decoded "who knew the act of the Lord".
+- 01:05:02 onwards "handsmen/hencemen" decoded "herdsmen" throughout (Genesis 13).
+- 01:08:26 "prophet sim" decoded "a prophetess" (she/her pronouns follow; later called "Prof", kept as heard). 01:08:52 hotel name [unclear]. 01:10:55 "connected to wife pal" decoded "connected to Wi-Fi".
+- 01:12:24–01:12:44 airport greeting partly garbled; parish answer [unclear], "Do not touch me. God bless you" sense uncertain.
+- 01:15:24 "first born of peran" decoded "firstborn of Terah" (Genesis 11). 01:15:09 "learning Yahoo" kept as heard. 01:16:17 "The women are goddess. I piss them" decoded "The women are goddesses. I appease them."
+- 01:18:05 "jurution" decoded "jurisdiction". 01:19:12–01:19:30 Bartimaeus etymology normalised to Bartimaeus, son of Timaeus. Chunk join at 01:19:59/01:20:12: trailing fragment "I said tonight —" dropped so the sentence completes.
+- 01:20:40 rendered "What you call mercy in the old covenant is what they heard as grace in the new testament" (caption garbled; sense from context).
+- 01:21:47 "Jerry" kept as spoken, identity not expanded. 01:22:24–01:22:47 bishop rendered "that general, Bishop" (later "Bishop David", 01:31:25). 01:22:40 denomination sentence sense uncertain.
+- 01:24:17 "bears, meat with feathers" decoded quails (Numbers 11). 01:24:43 helpers/degrees sentence uncertain. 01:24:54 "village hot" decoded village hut; 01:24:59 "do place" decoded due place. 01:25:18 "talk asleep" decoded talk as a slave (uncertain).
+- 01:31:27 "ebo attitude" decoded Igbo attitude. 01:32:19 "arrogant check anointing" decoded arrogant, cheap anointing (uncertain).
+- 01:35:20 sanctuary song line reconstructed from the song he is correcting. 01:37:24 "type CH 2K" kept as spoken (phone-message joke, sense unclear).
+- 01:38:54 "they are not my color. My color is in heaven" decoded "they are not my caller. My caller is in heaven."
+- 01:40:44 "From multitude there is five hundred" kept as spoken (apostolic-order narrowing). 01:41:08 feast name dropped; sentence rendered from the clear "feast of the Jews" wording.
+- 01:41:56–01:42:02 knight illustration partly uncertain. 01:42:16 "brain is too olorized" decoded too colonised. 01:44:04 "anmon tree" decoded almond tree.
+- 01:47:19 "venables and all the private" decoded venerables and prelates (uncertain). 01:47:28 "coming to church drunk" kept with [unclear]; referent not intelligible.
+- 01:48:38 first clause unintelligible, only "You are the son of God" rendered. 01:48:44 "John 11 and 12" corrected to John 1:11-12 (content matches sons-of-God wording); noted in points and scriptures.
+- 01:50:22 "seated by the d—" decoded "seated by the desk". 01:51:06 lions/Daniel line decoded from garbled caption. 01:53:21 "advancer" decoded "adviser". 01:54:18 coffee/election aside kept as spoken, sense uncertain.
+- 01:55:09 "Inub" and 02:05:24 "Anubu" decoded Enugu. 01:56:14 "wearing doom" unintelligible, [unclear]. 01:56:58 and 01:58:10 sentences decoded from context.
+- 02:02:27 "I have bought two of them" decoded "I have brothers — two of them". 02:02:38 "hide their sermon j" decoded "hide their sermon jottings". 02:03:47 "Modesta" and 02:04:02 "Clara" kept as heard.
+- 02:07:55 "Mr. Bright" kept as heard. 02:09:58 "We abandoned" and 02:10:04 "there is tearing" unintelligible, [unclear].
+- 02:10:25 "Is it Baker?" decoded "Is it in the Bible?" 02:10:29 "first sermon from chapter 10… company of bam…" decoded 1 Samuel 10, Saul, company of prophets. 02:11:21 "Number eight" kept as spoken (his list numbering from earlier in the message).

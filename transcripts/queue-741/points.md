@@ -1,0 +1,94 @@
+# Notable Points — God Is God by Himself
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 28 June 2026 · Preaching 49:26 – 01:49:50
+
+## Points
+- **Mighty supply** — The declaration is not mere motivation: that is the way it is, and the way we say it is the way we manifest it.
+- **God is God by Himself** — From the worship came the message: God established His deity, status and class as God from the beginning, and every time He manifested Himself in the Bible He appeared as God.
+- **In the beginning** — Genesis 1:1–2: “in the beginning” means before every other beginning began, and the devil has never contested that God created the heaven and the earth.
+- **Faith and knowledge** — It is difficult to manifest faith without knowing its foundation and understanding your position and status in Christ; you exercise faith because you operate from a realm of knowledge.
+- **Creation did not deter challenges** — God never promised a life without confrontation or activities of darkness; He promised victory when His principles are applied, and not even God Himself was exempted from challenges.
+- **As He is, so are we** — 1 John 4:17: a son of God should not expect experiences different from the Father's unless he wants to remain a baby in Christianity.
+- **Darkness on God's own world** — The earth God created was without form and void, with darkness on the face of the deep: chaos and anarchy that seemed to contradict who God is in His own creation.
+- **Let there be light** — Genesis 1:3: light signifies solution, peace and victory — solution in confusion, victory amid attacks and battles, peace in the midst of bad dreams.
+- **God did not resign to fate** — God did not fold His hands; knowing who He is and that He Himself is light, He called forth light from within Himself and superimposed it on existence, returning disorder to order.
+- **Do not beg the enemy** — The believer facing challenges does precisely what God does: he pronounces light instead of begging the devil, running to sacrifices at road junctions, or crying like those without hope.
+- **The victory is already in you** — The victory, answers and solution you seek are part of what God equipped you with, so prayer, praise and worship call forth what is real rather than begging a distant God.
+- **Declaring things that be not** — Romans 4:17: to naysayers those things do not exist, but to the believer declaring them in Christ they actually exist, and the works were finished from the foundation of the world.
+- **A kingdom of language** — God's first instrument for creating and rearranging things into order was His word; this kingdom values words, and spoken words carry power whether or not you mean them.
+- **Month of access** — Access to dreams, prophecies, vision and the word inspired in you comes quickest by speaking it, as Timothy was charged to war by the prophecies spoken over him.
+- **One knows who he is** — The difference between the believer living in victory amid trials and the one complaining about ancestors, witches and wizards is knowledge of who he is and how to talk his way to victory.
+- **Study who you are** — Pastor gives the church access to daily Bible studies; a member who does not study cannot declare what he does not know, and will voice language contradicting who he is.
+- **Scripture, the manual** — There is no institutional, family or personal problem without a solution in the word of God; the scripture is the manual for healthy, victorious living.
+- **Prophecy needs fertile ground** — Prophecies are seeds, and words need a fertile environment to germinate; that environment is knowledge of the scriptures, lived daily and even in private.
+- **Ensnared by your own words** — Proverbs 6:2: the tissues of your body respond to the word in your mouth, so choose never to say or amplify anything that contradicts your expectation in Christ.
+- **God saw the light, that it was good** — Genesis 1:3–4: God inspected what He declared and approved it; had it not been good to His taste He would have rejected it.
+- **The Word was God** — John 1:1 and 1:14: the word you say over your life becomes and reflects your God, and the word God spoke was God Himself, made flesh and dwelling among men — never accident or trial and error.
+- **Access is by your word** — If your heart is not enlarged and fertile enough to appropriate the word, success and breakthrough stay hard to access; prayer pulls from within the answer God already supplied.
+- **They that know their God** — Daniel 11:32: exploits depend not on body size or education but on knowledge of who you are in God.
+- **David killed Goliath first with his mouth** — David had faith and the word of his mouth; while Saul and Israel were anxious, Goliath was already a dead man in David's realm before the sling was released.
+- **God values His word** — Psalm 138:2: supernatural force accompanies every positive, scripture-backed declaration, for if it failed God would have failed, and there is no failure in Him.
+- **Now are we the sons of God** — 1 John 3:2 with 1 John 4:17 and 1 Timothy 6:16: you do not speak like a foreigner; God dwells in unapproachable light, and you are the light, the answer and the solution.
+- **Shadrach, Meshach and Abednego** — They confronted state powers because they knew who they were and lived in a different reality, subject to God's word and supernatural power.
+- **Switch to the language of the kingdom** — When natural words and grammar are exhausted, speak in tongues: that is where transactions are negotiated, situations are changed and evils are arrested.
+- **A god over Pharaoh** — Exodus 7:1: Pharaoh was then the strongest force on earth, yet God made Moses, seen as a slave and refugee, a god over him — and that word has not changed.
+- **In the god class** — Over situations, work, promotion and family, and even as an obedient student taking instructions, your status as a god does not change; like God, you use your mouth to declare.
+- **A god seven days a week** — You cannot be a Christian on Sunday and something else on Tuesday and still live victoriously; born into Christ, you are born into victory and born a god.
+- **Rearrange it in your realm** — When the lecturer promises nobody will pass, frame an A in your mind and declare, “I'm an A candidate”; the stories of the world are transformed in your ears into what they ought to be.
+- **Light of the world, salt of the earth** — Matthew 5:13–14 was not motivation or flattery but knowledge of who God made you to be; if you are it, live it and reflect it until even doubters exempt you from their attempts.
+- **The burden on our pastor reduces** — When this becomes daily living, prayer points change and there is time to win unbelievers instead of remaining a burden and liability on the peace of the assembly.
+- **Manifestation is for this world** — Romans 8:19: the power and capability of God in you will not be manifested in heaven; the whole creation, this world, awaits the manifestation of the sons of God here.
+- **Casual words, real impact** — In school days he told his mocking cousin Dennis, “The principal's cane must touch you today,” and that same evening Dennis was in fellowship; how casual the words, how real the impact.
+- **The word is no respecter of age** — Adapting Acts 10:34: as a JS2 student with a dictionary and healing books, he prayed for a mother confirmed dead and later heard she was alive in the compound; the word respects those who know and appropriate it.
+- **Daily capsules** — Challenges give no notice, and when pastor or Brother Kevin is not there you negotiate your way out with the words already in you; take the word daily like medicine, internalise it as a lifestyle, not occasionally.
+- **God the legislator** — “Let there be” was God making policy by declaration; the believer likewise makes policies, changes narratives and legislates his way out of anything negating God's prophecies over his life.
+- **Mighty supply is legislation** — Saying “mighty supply” is not to please pastor or look like a sect; it is a legislation each hearer appropriates for what he knows he needs supplied mightily.
+- **Glorious things spoken of you** — Psalm 87:3: being born again is an enviable, glorious status, and mighty, beautiful, victorious things should be spoken of you.
+- **Made in the components of God** — Genesis 1:27: being made in God's image is more real spiritually than physically — made in His components, capabilities and abilities, hence the God-class life.
+- **Such as I have** — Acts 3:6: Peter's miracle was pulled from his realm of knowledge — such as I have, such as I know, such as I am aware of — so declare abundance of material blessings, health, preservation and mighty supply.
+- **Christ in you, the hope of glory** — Colossians 1:27: you are not alone but full of God, victories and joy, so external things must not regulate your mood; do not live a life you will regret.
+- **Ten times better** — Daniel 1:20 with Daniel 3: their God never takes defeat for an answer, and these realities are not fairy tales: as He is, so you have become.
+
+## Scripture references
+- Genesis 1:1–4
+- 1 John 1:5
+- 1 John 4:17
+- Romans 4:17
+- Hebrews 4:3
+- 1 Timothy 1:18
+- Proverbs 6:2
+- John 1:1
+- John 1:14
+- Daniel 11:32
+- 1 Samuel 17:45–47
+- Psalm 138:2
+- 1 John 3:2
+- 1 Timothy 6:16
+- Daniel 3:17–18
+- Exodus 7:1
+- John 17:16
+- Matthew 5:13–14
+- Romans 8:19
+- Acts 10:34
+- Psalm 87:3
+- Genesis 1:27
+- Acts 3:6
+- Colossians 1:27
+- Daniel 1:20
+
+## Key quotes
+- "God is God by Himself."
+- "That creation did not deter challenges."
+- "Not even God Himself was exempted from challenges."
+- "Let there be light in the midst of darkness. Let there be solution in the midst of confusion."
+- "God Himself did not fold His hands and resign to fate."
+- "You have faith; you exercise faith because you operate from a realm of knowledge."
+- "It is a kingdom of language. It's a kingdom that values language, a kingdom that values words."
+- "The difference between believer A and believer B is because one knows who he is."
+- "Words are seeds, and definitely they need a fertile environment to grow, and the environment the words need to grow in you is knowledge."
+- "David killed Goliath first with his mouth."
+- "If it is scriptural, it will surely manifest."
+- "I am in the god class over my situations, in my place of work."
+- "You have to be a god seven days a week, 24 hours a day, 12 months a year, all through your life."
+- "The word of God is no respecter of age. It is only a respecter of them that know it and them that choose to appropriate it."
+- "He is a legislator. He makes policies by his declarations."
+- "As He is, so you have become."

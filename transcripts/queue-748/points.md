@@ -1,0 +1,162 @@
+# Notable Points — The Hope Laid Up for You in Heaven
+Speaker: Apostle Borngreat Clement · Uploaded 9 July 2026 · Preaching 00:30 – 02:18:41
+
+## Points
+- **Saints are alive and faithful** — Paul writes to the saints and faithful brethren at Colossae; saints are the born-again who are alive, called faithful because saved by faith, not dead people later canonised.
+- **Celebrate people while alive** — A culture exalts the dead above the living and spends savings on befitting burials; whatever you do to the dead is rubbish compared with honouring people while they live.
+- **No relating with the dead** — Saul chased the witches out, disobeyed, lost the kingdom and secretly sought a witch; God does not permit relating with the dead, and the rich man and Lazarus show no repentance or crossing after death.
+- **Kings and priests** — A chosen generation, a royal priesthood, a holy nation: kingship and priesthood save you from witchcraft, and holy nation means you as a person, not a country.
+- **Holy because He lives in you** — The mountain became holy because God stood there with Moses and did nothing itself; the believer is holy because Christ, the holy God, lives in him, not by doing holy things.
+- **Sainthood is a calling** — Called to be saints, bought with a price, crucified with Christ and made God's righteousness; say I am righteous and holy, a saint, and defend the faith you believe.
+- **Epaphras and division at Colossae** — Epaphras heard Paul, planted the church, and Jews and philosophers brought division; Paul wrote to caution them, as churches today still do not know they are saints.
+- **Purgatory and money doctrines** — The doctrine of purgatory arose to fund St Peter's Basilica; a strategy for money must not become doctrine, for the word is not in the Bible.
+- **Expository study** — Verse-by-verse study of Colossians, after Ephesians, will broaden understanding of the epistles; topics that only shout limit people.
+- **Sonship and the Father** — God is God to Jesus and Father to Him, and likewise to the believer; adoption is the Spirit birthing and maturing people into sonship, partakers of the divine nature, sons with the same life as the elder brother.
+- **Carrier, not follower** — A follower can follow without knowing; the believer is Christ's carrier, the temple of the Holy Spirit, born of the Spirit, light of the world, with no breakage of fellowship.
+- **Thanksgiving as lifestyle** — We give thanks: Paul's prayers are full of thanksgiving, an attitude of gratitude in all situations, not only a thanksgiving service for a baby, car or job.
+- **Beloved, be loved** — Learn kingdom vocabulary and communicate your faith; beloved is be plus loved, a consciousness that ends brotherly competition.
+- **A soft heart** — The Holy Spirit softens the heart, as with the little girl on the muddy road, Pastor Chris, and the lady apologised to for dust; guard your heart and never lose your good heart because people hurt you.
+- **Souls are around you** — The souls to win are in your office, street, taxi and bus daily; be Christ-conscious and soul-winning conscious.
+- **Fatherhood of Jesus** — My Father in heaven is God the Father generally; My Father in Me is the Holy Spirit who conceived Him, claimed Him at Jordan, led Him to the wilderness, and in three and a half years He turned the world upside down.
+- **Birth the deposited gift** — In twenty-one days of watches, consistent repetitive prayer births what God deposited before the foundation of the world; there is no magic in the kingdom.
+- **Faith in Christ** — Since we heard of your faith in Christ: faith in Christ means born again, believing the story of His death though not present, and the same faith obtains car, child and job.
+- **As you received, so walk** — Received by grace through faith, continue by grace through faith; do not bring converts from a crusade back into legalism and Jewish instruction never given to Gentiles.
+- **Christ the centre of Colossians** — The law was nailed to the cross; Colossians 2:6-8 hammers philosophers and 2:11-15 addresses Jews, centralising Christ's headship and preeminence against modern man-made doctrines.
+- **Amazing grace checked** — Jesus died for bad people who did not want Him; check songs, for wretch and sinner are no longer the believer's status.
+- **Gnosticism and real sin** — Gnostics taught matter contains sin and denied sin; John handled and saw Jesus, and if we say we have no sin we deceive ourselves, for the Lamb came to take away sin.
+- **Love to all the saints** — Love was shed abroad in the spirit, not the mind; the mind cannot love but the spirit can, so hatred, eros and a hostile upbringing do not rule the born-again spirit.
+- **Spirit perfected, soul renewed** — The born-again spirit is perfected and sealed; carnality is the flesh pressing buttons in an unrenewed soul, like a nepios baby, and growth is the percentage of mind renewal.
+- **Two conformities** — Paul taught conformity to the Son's image in Romans 8 and not conforming to this world in Romans 12; conformity itself was not banned.
+- **Preaching and teaching** — Paul first heals and settles the Colossians in chapter 1 before correcting in chapter 2; instruction in righteousness is instruction in Christ, rightly dividing the word in context.
+- **Hope is elpis** — The hope laid up in heaven is joyful, confident expectation of eternal salvation: the future redemption and immortality of the body at the rapture.
+- **Three layers of salvation** — Saved, being saved, shall be saved: spirit, soul and body; as He is so are we, and when He appears we shall be like Him in an immortal body.
+- **Reasonable service** — Present your bodies a living sacrifice: daily Christ-consciousness that Another died your death, as Isaac lived a living dead man after the ram was offered; the Lamb was examined without blemish.
+- **No spiritual growth of the spirit** — Your spirit does not grow and cannot be renewed; what is called spiritual growth is transformation as light renews the mind and the soul awakes to what the spirit already is.
+- **Sealed with the earnest** — The earnest, arrabon, seals the spirit until the redemption of the purchased possession; let the word of Christ dwell richly and learn Christ, not sin and offerings only.
+- **None of these things move me** — Agabus prophesied Paul's bonds, yet Paul, intoxicated with the new creation, was unmoved; hear the Pastor's voice, not a stranger's.
+- **Christ in you, hope of glory** — The hope's subject is this body and its glorification, when it can no longer be infected; consistent repetitive prayer deposits foretastes of immortality now.
+- **Imagination and vision** — Imagination is in your power; vision is seeing and keeping seeing your tomorrow, not village people after you from home videos.
+- **Manifestation is the glorified body** — Romans 8:18-22: the unveiling of the sons of God is the glorified body, not healing ministry, for old-covenant prophets already raised the dead and floated an axe-head; creation groans for deliverance from corruption.
+- **Redemption of the body** — Already seated in heavenly places, we groan waiting for the adoption, the redemption of our body, saved by hope that is not seen.
+- **Depth over time limits** — Five weeks on Colossians 1:5 against forty-five-minute big-topic meetings; the Calabar all-night meeting shows depth, power and students under power, not a slot.
+- **Saved by hope, groaning not prayer** — Romans 8:24-26: the groaning is not prayer-groaning but the redeemed spirit straining in this body for the celestial house, mortality swallowed up by life.
+- **Nothing separates us** — Predestined, called, justified, glorified; Christ does not condemn but intercedes, and nothing can separate us from the love of God in Christ.
+- **Earthly tabernacle, house from heaven** — 2 Corinthians 5:1-5 is what the hope means: not unclothed but clothed upon, with the earnest of the Spirit as down payment, as Judah left a pledge and meant I will be back.
+- **Conviction, not force** — The end-time move will come through street people; feed their souls until robust and let the Holy Spirit's conviction, not force or condemnation, cut off the old life.
+- **Do not pull people from the kingdom** — Better a millstone than to be the reason others do not serve God; use your platform to promote the kingdom beyond your church.
+- **The hope proper next week** — 2 Corinthians 5:6-10's context is the body; the hope is laid up in heaven, not manifestation of things on earth, and he will enter the hope proper next week.
+
+## Scripture references
+- Colossians 1:1-2
+- 1 Samuel 28:3
+- 1 Samuel 15:28
+- 1 Peter 2:9
+- Revelation 1:6
+- Exodus 19:12-13
+- Colossians 1:27
+- Luke 16:19-31
+- 2 Corinthians 5:21
+- 1 Corinthians 6:20
+- Romans 10:17
+- Psalm 119:130
+- Galatians 2:20
+- 2 Corinthians 2:14
+- Colossians 4:18
+- Romans 1:7
+- Genesis 12:2
+- Colossians 1:3
+- Romans 1:8
+- Romans 8:15
+- 2 Peter 1:4
+- John 1:12
+- 2 Peter 1:3
+- 1 Timothy 6:16
+- Matthew 5:14
+- John 4:24
+- John 3:6
+- Luke 10:19
+- 1 Corinthians 6:19
+- Philippians 2:13
+- Philippians 4:13
+- Ephesians 3:14-17
+- 1 Thessalonians 5:18
+- Philemon 1:6
+- Proverbs 4:23
+- Matthew 1:18
+- Matthew 3:17
+- Colossians 1:4
+- 1 Corinthians 1:27
+- Colossians 2:6
+- Ephesians 2:8
+- Colossians 2:14-15
+- Colossians 3:16
+- Colossians 2:8
+- Colossians 1:16-18
+- Colossians 2:11-13
+- Romans 5:7
+- Colossians 2:7
+- 1 John 1:1-3
+- 1 John 1:8-10
+- John 1:29
+- Romans 8:3
+- Romans 5:5
+- Colossians 1:5
+- 1 Corinthians 13:13
+- 2 Timothy 3:16
+- 1 Corinthians 1:30
+- 2 Timothy 2:15
+- 1 John 4:17
+- 1 John 3:2
+- Romans 8:16-17
+- Romans 12:1-2
+- Genesis 22:9-13
+- Isaiah 53:5
+- Ecclesiastes 12:6
+- Exodus 12:5-6
+- John 18:38
+- Ephesians 1:13-14
+- Ephesians 4:20
+- Acts 21:11
+- Acts 20:23-24
+- Romans 8:38-39
+- Matthew 17:3
+- John 10:5
+- Genesis 11:6
+- Romans 8:18-22
+- 2 Kings 6:6
+- Ephesians 2:6
+- Romans 8:23
+- Romans 8:24-25
+- Romans 6:6
+- John 1:17
+- Genesis 2:7
+- Romans 8:26
+- Romans 8:27-28
+- Romans 8:29
+- Romans 8:30-33
+- Romans 8:34
+- Romans 8:1
+- Romans 8:35-37
+- 2 Corinthians 5:1-5
+- Genesis 38:17-18
+- Hebrews 13:5
+- Acts 3:6-8
+- Matthew 18:6
+- 2 Corinthians 5:6-10
+- Philippians 2:12
+
+## Key quotes
+- "You are holy, first, not because you can do holy things; you are holy based on who is living in you."
+- "My sainthood is my calling. I am called unto holiness."
+- "I'm not his follower; I'm his carrier. I'm the temple of the Holy Spirit."
+- "As ye received Him, walk ye in Him: received by grace through faith, continue by the same grace."
+- "The mind cannot love, but the spirit can."
+- "What we interpret in the physical as spiritual growth is the percentage of the renewal of the mind."
+- "Your spirit does not grow; you were already born a spirit."
+- "Hope is joyful, confident expectation of eternal salvation."
+- "Instruction in righteousness is instruction in Christ, not a manual for becoming righteous."
+- "The manifestation of the sons of God is the glorified body, not healing ministry."
+- "We are saved by hope, but hope that is seen is not hope."
+- "The groaning is not prayer; it is the redeemed spirit eager to be clothed with the house from heaven."
+- "Nothing can separate us from the love of God which is in Christ Jesus."
+- "A preacher's job is to bring men under the Holy Spirit's conviction, not to force them."

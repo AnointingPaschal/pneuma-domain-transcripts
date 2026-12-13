@@ -1,0 +1,104 @@
+# Notable Points — The Light of Life
+Speaker: Apostle Borngreat Clement · Uploaded 6 July 2026 · Preaching 25:05 – 02:23:40
+
+## Points
+- **Light is God's original format** — Resuming the threefold dimension of eternal life, he taught from 1 Timothy 6 that God dwells in unapproachable light and only has immortality; His form as a man was because He came to the earth realm.
+- **Zoe already received** — The life Jesus came to give in John 10 is Zoe, the very life of God, received the day a person is born again, not a life postponed until after death; knowing it changes the answer to a diagnosis such as diabetes.
+- **Shadow or reality** — Religion worships the shadow while the reality stands here: Jesus has come, but Moses remains the focus, and salvation-only teaching never introduces believers to God in His word.
+- **The viper had no right** — Paul shook off the snake in Acts 28 and did not die, because the undying realm was already inside before the venom entered; awareness of eternal life creates an environment demons cannot enter, while fear of being killed invites it.
+- **Bios, psuche, Zoe** — The life in view is not plant and animal life, nor soul-life, but Zoe; Jesus lights every man so the light services and powers the eternal life inside into results, making the new creation self-sufficient.
+- **The gospel is Christocentric** — Check what Christ finished on the cross, not baby-Jesus devotion; yet even the manger teaches, for the Shepherd was deliberately born among sheep, and disappointment at an entrance is no reason to worry.
+- **True light and fake lights** — John 1's true light implies fake lights: microscope, X-ray and sun; scan yourself with the word instead — by His stripes I am healed — and do not let a faulty laboratory result pronounce your verdict.
+- **Love-powered intercession** — Moses bargained with God for Israel and God changed His mind; if a man not born again could do that, how much more the new creation, and intercessors keep people alive.
+- **God is not monitoring sin** — Your sins and iniquities I remember no more; the angry God keeping a short account is a lie, and believers must not live under it.
+- **In him was life — now in you** — John 1 is past tense because the life is now in the believer; as He is, so are we in this world, sons of God and complete in the Head over principalities and powers.
+- **Revival is already here** — The Holy Ghost checked in at Acts 2 and lives in you, so revival is not coming from anywhere; empty hospitals, win souls and punish poverty. Revival and backsliding are old-covenant language; believers are the new creation after the last Adam.
+- **Enter other men's labour** — Illustrations from LoveWorld and Bishop Benson Idahosa taught humility, refusing greed and pride, and not showing off, for pride reduces manifestation and money can cost what money cannot buy.
+- **The same Spirit vitalises** — If Elisha's bones could raise the dead, how much more God's life in you; Romans 8:11's Spirit rejuvenates the mortal body organ by organ, and the incorruptible seed carries God's DNA so sickness runs.
+- **Jesus is the way** — He does not merely show the way, He is the way, from heaven to earth, to the grave, to the sky and into the believer; John the Baptist showed the way, Jesus is it.
+- **Do not idolise Mary** — Read Jeremiah 44 on the queen of heaven; Jesus grew in wisdom and stature, Peter was married, and Mary had other children, so look unto Jesus, the author and finisher.
+- **Supernatural through the natural** — The widow's oil filled borrowed vessels: a super being steps on and touches the natural, and results follow.
+- **Programme your atmosphere** — The earth is given to the sons of men, and occultic sons programme it against believers; wake up, programme your atmosphere, and let church unity carry power and authority.
+- **Delivered from darkness itself** — Colossians 1:13: delivered, past tense, from the power, singular, of darkness, singular — Satan himself — and translated into the kingdom of His dear Son, so no lesser power can torment the delivered.
+- **Declared identity** — Chosen generation, royal priesthood, holy nation, peculiar people: already declared, called out of darkness into marvellous light, which explains a different preaching and calling.
+- **Nothing means nothing** — Power to tread on serpents and scorpions, and nothing shall hurt you; believers may mount up with wings, and flying with closed eyes is scriptural, not witchcraft.
+- **Faith is a communication** — Philemon's faith became effectual by communication; worldly language blocks the light, while every generation must answer God's question to Adam: who told you?
+- **Turn the other cheek rightly** — The back-hand slap was the highest Jewish insult, and turning the cheek counters it; study the culture behind the saying instead of repeating a misinterpretation.
+- **Meeting Jesus opens doors** — The Samaritan woman, met by a prophetic word, brought her whole town; do not speak against men of God whose sacrifice you do not understand.
+- **Eye single, heart connected** — If your eye be single your body is full of light: focus and loyal connection to one father, for Gehazi's rod carried no life because his heart was not connected and the valve was not opened.
+- **Seek Him, not products** — That I may know Him: meditation charges eternal life, rebuke the wind that produces the storm rather than only the storm, and stop seeking products.
+- **Life becomes a river** — Ezekiel 47's rivers are interconnected and heal what they touch; convert the oil to rivers, channel the water deliberately, and a handkerchief can carry life from the body under the river dimension.
+- **Custodians of life** — You are the light of the world, and that light powers the life of God; nothing dies around a carrier of life, and eternal life is activated by declaring it, not earned as a reward after a good life.
+- **Channel the river wisely** — Teaching healing heals and teaching prosperity prospers, while teaching demons increases the enemy; not every meeting is for demons, and most meetings should be teaching meetings.
+- **Rejoicing pumps the river** — The prophetic needs a receiving-heart environment, the gift is stirred by teaching, and rejoicing pulls the river out; ministering on screen and in dreams multiplies influence.
+- **The hand that opens a land** — Acts 28 again: forces sent the viper for the hand that would heal Publius's father and open ministry doors; if they cannot eject you, you become the land's help.
+- **Prophetic confusion** — Impressions do not come in the form of words but as breath, and discernment compresses them into voice; handle names and impressions carefully so people are not confused.
+
+## Scripture references
+- 1 Timothy 6:16 — God dwelling in unapproachable light, who only has immortality (cited as chapter 6, quoted in substance)
+- John 10:10 — "I came that I may give life", Zoe, the very life of God (quoted in substance)
+- Acts 28:3–6, 8 — Paul, the viper and Publius's father (retold in substance; later cited as Acts 28)
+- John 1:9 — the true Light lighting every man (cited by reference, quoted in substance)
+- Luke 2:7 — no room in the inn, the animal room (alluded to in substance)
+- John 10:27 — "My sheep hear my voice" (quoted in substance)
+- John 1:1–5 — the Word, and in him was life, the light of men (quoted and expounded)
+- Psalm 121:6 — sun and moon shall not smite (quoted in substance)
+- Isaiah 53:5 — by His stripes we are healed (quoted in substance; cf. 1 Peter 2:24)
+- Exodus 32:11–14 — Moses intercedes and God relents (retold in substance)
+- Hebrews 10:17 — sins and iniquities remembered no more (quoted in substance)
+- 1 John 4:17 — as He is, so are we in this world (cited and quoted in substance)
+- John 1:12 — power to become sons of God (quoted in substance)
+- Colossians 2:10 — complete in Him, head over principalities and powers (quoted in substance)
+- Acts 2:4 — the Holy Ghost given at Pentecost (referenced as Acts 2)
+- Galatians 3:1 — "O foolish Galatians" (alluded to in substance)
+- Luke 13:32 — "go and tell that fox" (quoted in substance)
+- Jeremiah 3:14 — return, backsliding Israel (quoted in substance)
+- 1 Corinthians 15:45–47 — the last Adam (alluded to in substance)
+- 2 Kings 13:21 — Elisha's bones raise a dead man (retold in substance)
+- Romans 8:11 — the Spirit quickens mortal bodies (quoted in substance)
+- 1 Peter 1:23 — born again of incorruptible seed (quoted in substance)
+- John 1:14 — the Word was made flesh (cited and quoted in substance)
+- John 14:6 — "I am the way" (cited as John 14, quoted in substance)
+- Luke 2:52 — Jesus grew in wisdom and stature (quoted in substance)
+- Jeremiah 44:17–19 — the queen of heaven (chapter assigned for reading)
+- Matthew 9:17 — new wine in old wineskins (quoted in substance)
+- Matthew 8:14 — Peter's wife's mother; Peter was married (alluded to in substance; cf. 1 Corinthians 9:5)
+- Matthew 13:55–56 — Jesus' brothers and sisters (alluded to in substance)
+- Hebrews 12:2 — looking unto Jesus, author and finisher (quoted in substance)
+- 2 Kings 4:1–7 — the widow's cruse of oil (retold in substance)
+- Ecclesiastes 9:8 — let your garment always be white (quoted in substance)
+- Exodus 3:5 — holy ground, remove your shoe (quoted in substance)
+- Psalm 115:16 — the earth given to the sons of men (quoted in substance; said as 105:16)
+- Colossians 1:13 — delivered from the power of darkness (cited and quoted repeatedly)
+- 1 Peter 2:9–10 — chosen generation, royal priesthood (cited and expounded)
+- Isaiah 40:31 — mount up with wings (quoted in substance)
+- Luke 10:19 — power over serpents and scorpions, nothing shall hurt you (quoted in substance)
+- Philemon 1:6 — communication of faith made effectual (quoted in substance)
+- Genesis 3:11 — "who told you?" (quoted in substance)
+- Matthew 5:39 — turn the other cheek (quoted in substance)
+- John 4:18 — the Samaritan woman's five husbands (retold in substance)
+- Matthew 3:5 — multitudes to John the Baptist (quoted in substance)
+- Psalm 36:9 — in thy light shall we see light (quoted in substance)
+- Matthew 6:22 — if your eye be single (quoted in substance)
+- 2 Kings 4:29–31 — Gehazi and Elisha's rod (retold in substance)
+- Philippians 3:10 — that I may know Him (quoted in substance)
+- Ezekiel 47:9 — the river that heals (quoted in substance from Ezekiel 47)
+- Matthew 5:14 — you are the light of the world (cited as Matthew chapter 5, quoted in substance)
+
+## Key quotes
+- "The Zoe life is not what is coming; you already have it."
+- "Eternal life is not a life you are going to have after death; you received it the day you got born again."
+- "The gospel is Christocentric."
+- "Scan yourself with the word."
+- "Revival is not coming from anywhere; we have been revived."
+- "In him was life — because now in you is life."
+- "Jesus does not show the way; he is the way."
+- "If you are free from Satan now, you are free from everything."
+- "We can start from here, but we cannot end here."
+- "The storm is not your enemy; search out the wind that produces the storm."
+- "Stop seeking products; seek Him."
+- "Do not look down on the river inside you; connect it to a source, and it will network you around the whole world."
+- "You activate it by declaring it: I have the Zoe life."
+- "Be careful where you channel your water."
+- "Not every meeting is for demons."
+- "You do not pick the prophetic in the form of words; it comes in the form of breath, so your discernment compresses it to voice it."

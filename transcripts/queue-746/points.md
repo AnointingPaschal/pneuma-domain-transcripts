@@ -1,0 +1,93 @@
+# Notable Points — The Operation of Eternal Life
+Speaker: Apostle Borngreat Clement · Uploaded 5 July 2026 · Preaching 00:49:01 – 02:31:58
+
+## Points
+- **God sends men** — After you pray to God, it is men He sends your way, for good measure, pressed down, shaken together and running over, shall men give into your bosom. God does not build your character, so your relationship with men must be intact.
+- **Study individuals** — Do not meet ten men of God and think they are the same; two people are never the same. Study individuals and relate with them as they are, and you will be blessed.
+- **Sex is a by-product of the fall** — Adam knew his wife after the fall, so sex was not in the original glory agenda; it has a time limit and must not dictate to believers or shatter matrimony. Let spiritual things occupy the mind first, thinking on whatsoever is true, just and pure.
+- **The operation of eternal life** — Continuing the previous week's teaching, eternal life is what the believer already has, not what he is trying to get. When that consciousness dawns, fear of witches and of the enemy falls away.
+- **Track record, not overnight titles** — Pastor John first gave him a microphone on 1 June 2007, and what is called apostolic is not a title but something you grow into gradually. Young ministers were warned against overnight titles and packaging without depth.
+- **Separate yourself day one** — Jacob's family could not mingle in Egypt, where the Egyptians worshipped the cow they sacrificed to the living God. When you come into a new environment, separate yourself day one, or you will struggle with your soul.
+- **Carriers and distributors of life** — Jesus came to give His own life, Zoe, the very life of God, and imparted it at the new birth. Believers are therefore carriers, custodians and distributors of eternal life, and evangelism is life donation.
+- **Venom cannot challenge Zoe** — Paul gathered sticks on Malta, a viper fastened on his hand, and the barbarians watched for him to swell or fall down dead. He shook it off without panic, because there is something inside the believer that venom cannot challenge.
+- **Dominion consciousness** — Awareness of eternal life at work must be trained, so that the believer lives conscious of the greater One within rather than losing balance and talking negatively when problems come.
+- **One viper among the sticks** — There was one viper among Paul's sticks, as there was one Judas among the twelve. Do not fear mistakes or organisational heartbreak; have peace, then rejoice.
+- **Fighting from victory** — The Bible is full of setbacks and renovations, and Christianity is a good fight. Believers fight from victory, not for victory, because Jesus achieved it and gave it.
+- **The devil attacks the instrument** — The viper bit Paul's hand because that hand was about to touch and heal Publius's father and meet his helper. Attacks often target the instrument of upcoming ministry and favour.
+- **Wisdom is higher than anointing** — Some envelopes cost young ministers their destiny. It takes wisdom to honour men and to know what to receive and what to refuse.
+- **Fight spirits, not flesh** — We wrestle not against flesh and blood, so do not fight the people Satan uses to attack you flesh to flesh. Deal with the spirit instigating them at the altar of prayer, and the root is dealt with.
+- **Preach grace, not sin** — People are already sinning, so preaching sin does not cure sin; it is the goodness of God that brings men to salvation. Preach what Jesus did to sin, and do not condemn the least, the last and the lost whom Jesus came for.
+- **Light of life and breath of life** — God breathed the breath of life into the formed man, and that breath, a product of the light of life, powers and energises the soul. The created man was made in God's image; the formed man was made from dust, and the two were joined when God breathed into his nostrils.
+- **Dust has become rock** — The serpent eats dust, so the unborn-again can be licked by Satan. But the born-again are no longer dust; they have become rock, which a snake can crawl around but cannot eat.
+- **The problem is identity** — That which is born of the flesh is flesh, and that which is born of the Spirit is spirit; he that is joined to the Lord is one spirit. The believer is a spirit who has a soul and dwells in a body, and knowing who he is defeats demonic intimidation.
+- **Guard your words and your hearing** — Negative utterances are recorded and used by Satan the accuser, so if you know how words appear in the spirit you will never talk negatively. Faith comes by hearing, so guard what you keep hearing, for it can produce symptoms and an inner voice.
+- **Yield to the Spirit** — To whom you yield your members, you are a slave to that thing; the fallen soul sits on the fence between flesh and spirit. Engage in the activity of the Spirit rather than feeding the flesh.
+- **Rivers, not a cup** — Jesus promised that out of the believer's belly shall flow rivers of living water. Many Christians use God's life only for themselves; eternal life at the level of light within must become rivers outflowing to others.
+- **Giving and the next generation** — Stinginess can be environmental and programmed, and it is passed to children. Disciple the next generation into generosity and a right conscience, for children learn by example and learn very fast.
+- **Keep their faith** — Let a daughter's first phone and major outings come from her parents, not from her boyfriend, or the parents lose dominion over her. Protect children's confidence and teach them to endure on campus to the end.
+- **The anointing is contagious** — Paul's handkerchiefs and aprons healed the sick while he was elsewhere, and Elisha's bones raised the dead long after. Eternal life become rivers soaks into matter, and anything, animate or inanimate, can become a carrier.
+- **Life wherever the river flows** — In Ezekiel's river and in Revelation's crystal river, everything the water touches lives, and the leaves of the trees heal the nations. When a man becomes rivers, nations look for him, and you cannot block the way of water.
+- **Do not abuse relationships** — The man at Bethesda answered Jesus with complaints, and complainers repel helpers and friends. Do not abuse relationships with constant begging; take it gradually.
+- **Create your world** — If you want to show class, create your world rather than merely displaying what others built. Life in the river turns desert into beauty.
+- **Do not forget your roots** — His NYSC season turned his destiny; he sowed, served as a Sunday school teacher in a far parish from 5 a.m., and trekked without complaint before the cars came. Serve and sow without complaint.
+- **Until you come down** — As a corper he farmed with his landlord's wife, wore boots and carried loads for old women coming from the farm. Until you come down, you cannot reach them, and some are too proud to be reached by God.
+- **Walk and see the details** — His mentor taught him not to take pride in miracles: if you go by bike, a pin on the ground passes unseen, but if you go on foot you reach the same destination and see details somebody on a bike or in a car will not see.
+
+## Scripture references
+- Luke 6:38
+- Genesis 4:1
+- Philippians 4:8
+- Genesis 46:34
+- John 10:10
+- 1 John 5:16
+- Acts 28:3-6
+- Acts 28:7-8
+- 1 Timothy 6:12
+- 1 John 4:4
+- Ephesians 6:12
+- Romans 2:4
+- Luke 5:8-10
+- Genesis 2:7
+- Genesis 1:26-27
+- Genesis 3:14
+- Micah 7:17
+- Matthew 20:9-10
+- John 3:6
+- 1 Corinthians 6:17
+- Romans 5:19
+- 2 Kings 5:26
+- Romans 10:17
+- Romans 6:16
+- John 7:37-38
+- Acts 19:11-12
+- 2 Kings 13:21
+- 2 Kings 5:10-14
+- John 5:6-7
+- Ezekiel 47:9-10
+- Revelation 22:1-2
+
+## Key quotes
+- "One of the advantages God will give you is men. Some of you remain poor because after you pray to God, it is men He will send your way."
+- "Do not meet ten men of God and think we are the same. Study individuals and relate with them like that, and you will be blessed."
+- "This thing you call sex is a by-product of the fall."
+- "What you call apostolic is not a title; you grow into it."
+- "When you come into a new environment, separate yourself day one."
+- "Evangelism is life donation. You are a custodian of life, a distributor of eternal life."
+- "There is something inside us that venom cannot challenge."
+- "We are fighting from victory, not for victory."
+- "Wisdom is higher than anointing. It takes wisdom to honour men."
+- "You cannot fight poverty with poverty. You cannot fight malaria with malaria; fight it with chloroquine. So you cannot use law to bring people out of the law. Preach grace."
+- "People are already sinning, so preaching sin does not cure sin. Preach what Jesus did to sin."
+- "The problem of Christianity is identity."
+- "If you know how words appear in the spirit, you will never talk negatively."
+- "Faith comes by hearing. He did not say reading."
+- "Children learn by example, and they learn very fast. Keep their faith."
+- "Your eternal life that is with you is there at the level of light, but when it becomes rivers, it can outflow from you to others."
+- "The anointing is contagious; it can soak into matter. Anything can become a carrier, either animate or inanimate things."
+- "How can you talk of a cup when God has already said rivers of living water?"
+- "Don't abuse relationships; take it gradually."
+- "When it becomes rivers, nations look for you. No limit to the flow."
+- "You can't block the way of water."
+- "If you want to show class, create your world."
+- "Until you come down, you cannot reach them."
+- "Some of you are too proud to be reached by God. Just humble yourself."

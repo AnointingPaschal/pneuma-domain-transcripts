@@ -1,0 +1,122 @@
+# Corrections / uncertain decodes — Queue 742
+
+Caption quality is poor in places: Nigerian English, Pidgin, names and places are frequently misheard, and rapid asides collapse. Every sentence was decoded for meaning, scripture quotations were completed, and [unclear] (125 in the body) marks only what could not be recovered with confidence. Significant decodes and uncertainties by span:
+
+## Span 01:20:00–01:59:58
+- 01:21:09 “whoever is holding in the garden” — decoded “holding [the atmosphere]”; uncertain.
+- 01:22:34–01:23:12 sons/president/hotel passage — largely unintelligible; omitted except recoverable humble-son line.
+- 01:24:17 “there is a bing to forgive” — decoded “[need] to forgive.”
+- 01:25:35–01:25:48 place like China/billions; minister of “Sans Sanche” — name/ministry [unclear], omitted name.
+- 01:26:33 “your brother just got disappointed” — decoded “got [an] appointment” from context; uncertain.
+- 01:27:04 “from the technology” — kept as technology of testimony/angels; uncertain wording.
+- 01:28:39 “one of Jind”; 01:28:46 “stepping into a nuke” — [unclear] in draft.
+- 01:29:16 “reach all luchi” — decoded “reach [a person].”
+- 01:31:52 “you will clam… ruben” — decoded clap/Reuben; name uncertain.
+- 01:34:16 “evangelistic punch” — individual prophecy, skipped.
+- 01:42:42 “shop” — decoded “[song].”
+- 01:43:12 “FedN was preaching” — name [unclear].
+- 01:46:05 “no dismantling negative mindset” — partly [unclear].
+- 01:49:10 “Satan problementric” — [unclear]; sense problem-centred.
+- 01:52:38 “I was an 80 people” — [unclear].
+- 01:52:47–01:52:54 “in J… on a…” — decoded Jos [unclear]/on the road.
+- 01:53:29 “Rukubar in Jawas” — decoded Rukuba [unclear] in Jos [unclear]; 01:53:33 officer’s wife description [unclear].
+- 01:54:05 “posted to MED from Med to Lagos” — decoded Maiduguri [unclear]; 01:54:12 “Abdu” — Abdul [unclear].
+- 01:54:23 “Delta Gro… Jirro died 2,000” — names/verb [unclear], sense from ATM context.
+- 01:55:22 “go in a stranger” — [unclear] kept bracketed.
+- 01:58:58 “we don’t give assets” — [unclear].
+
+## Span 02:00:00–02:39:59
+- 02:00:50 snakebite man's action after venom entered ("he made his way life") — [unclear] in draft.
+- 02:02:15-02:02:22, 02:05:51-02:06:13 Igbo proverb wording / "anal" — partly [unclear]; sense retained.
+- 02:08:01 mother Pidgin "now you b me I be me b you" — decoded "now you born me, or me born you?"
+- 02:10:35 "even in Jehosa this one in America he hit the white" — [unclear]; hymn "Fill my cup" retained.
+- 02:14:54-02:15:08 son's other name(s) — unintelligible, omitted.
+- 02:15:30, 02:15:42-02:16:08 names (Akuna / ug...) — [unclear].
+- 02:19:23 "best spter in Nigeria" — [unclear] award.
+- 02:25:18 "DONG LAKE IN SOUTH AFRICA" — decoded John G. Lake from 02:26:36 context.
+- 02:27:36 "scripturized / stakeholder of scripture" — retained as heard.
+- 02:29:34 "kos / s one" — decoded kainos from context.
+- 02:31:07 "suk" — decoded psuche; 02:30:48 "Zoe Ionius" — zoe aionios.
+- 02:32:29-02:33:34 watermelon farmer details (places, "healers", mop, empty/ND?) — several [unclear].
+- 02:34:04 "father all the kidnappers" — [unclear].
+- 02:36:31-02:38:11 Nsukka demon/VC/market names ("a gig", "over command", "MALIMA AREA", agenda name) — partly [unclear].
+- 02:39:03 "APOSTLE DENIM" — decoded Apostle Borngreat from context.
+- 02:39:58 end cut mid-sentence.
+
+## Span 02:40:00–03:19:59
+- 02:40:15 "E and W men" → rendered "Men of God" (contextual decode).
+- 02:40:49–02:41:13 governor anecdote: names/wording unclear ("Apostle BRY," "tie that road for me"); rendered generically without inventing a name.
+- 02:41:18 "Look over may you be knowing" → "Be in the knowing, and be humble."
+- 02:41:21–02:41:28 "idiots that carry count/account… carry your phone" — sense uncertain; kept close to captions.
+- 02:44:34–02:45:03 fatherhood-correction passage partly garbled ("you m around all the people first," "don't no longer give you"); rendered by sense.
+- 02:46:01–02:46:09 mother's reply and "bury out that week" unclear; marked [unclear] in draft.
+- 02:46:49 "marry wife no her dead body" unclear; marked [unclear].
+- 02:48:39–02:48:42 "You know I'm in verse two" — Colossians reference imprecise; see scripture flag above.
+- 02:50:31 "God is off" and 02:49:13 "his own inefficiencies" unclear; not pressed.
+- 02:51:36–02:52:23 throne/principality figure not named in captions; Benson/Mama Margaret/Church of God Mission appear at 02:52:27–02:53:41 ("church of god nation" → Church of God Mission is a decode, flag for audio check). "Technical wband" unclear.
+- 02:53:38–02:53:56 "Ben was my pastor… civil servant… that bishop" — pronouns unclear.
+- 02:55:19–02:55:24 "since you want to be aar" unclear; marked [unclear].
+- 02:57:41 "end up with awesome" → "end up with ulcer" (contextual decode, flag).
+- 02:57:54 "God will still annoy you" → "God will still honour you" (contextual decode).
+- 02:58:44–02:58:52 "blah blah which I can't… masquist" → rulers of darkness/masquerades by sense.
+- 03:00:12–03:00:23 "PB/OB" → Peter Obi/Obi (contextual decode); "is not a scent" → "is not a saint."
+- 03:04:52–03:05:02 "CAN'T ENTER THIS FOREST. THEY not burn you well" unclear; kept with [unclear].
+- 03:05:26–03:05:42 "custom not today… delaying your be fame… K Bafar" unclear; partly marked [unclear].
+- 03:05:46–03:06:12 "Ambaz/Amazon Amber boys," "Benda" → Amba boys, Bamenda (contextual decodes); driver/charm details by sense.
+- 03:06:36–03:06:50 "Medugri… Hong… Mika Magadali" → Maiduguri, Hong, Michika, Madagali (contextual decodes).
+- 03:07:28–03:07:35 "Ecom ais to enter Cameroonian" unclear; marked [unclear].
+- 03:08:22–03:08:29 "charging… I sent one" unclear; marked [unclear].
+- 03:11:00–03:11:05 "big mosure… joy" — neighbour aside, omitted as non-teaching.
+- 03:12:01 "pieces of Johnny sold them. He say give them life" unclear; rendered only the clear "give them life" point.
+- 03:13:25–03:13:36 local deity arresting women — place/name unclear ("the no here"); marked [unclear].
+- 03:15:08 "met him in Odenu" unclear; marked [unclear]. 03:15:52 "screen life" unclear; marked [unclear].
+- 03:16:33–03:16:43 Prince Charles/Queen/Wales illustration as heard ("whale" → Wales).
+- 03:18:23–03:18:45 goat/Tony/"aggregian" → agrarian; he-goat detail partly unclear.
+
+## Span 03:20:00–03:53:07
+- 03:20:00-03:20:10 opening fragment cut in mid-point; "motivational see" and "don't try" unclear — kept minimal with [unclear].
+- 03:21:51-03:21:56 "you have loose clothes" unclear; rendered [unclear].
+- 03:22:37-03:22:42 "what sales practical people" unclear.
+- 03:24:31-03:24:35 "Pastor Chris Ailomi" decoded as Pastor Chris Oyakhilome; "his internal life" decoded as eternal life (context). Verify name spelling before publish.
+- 03:25:09-03:25:11 "zender flash" decoded as Xender flash.
+- 03:25:30-03:25:39 travelling companion/police checkpoint names and "hit my..." unclear; "bad market" kept.
+- 03:26:49-03:26:56 "Sir on the key" unclear.
+- 03:27:08-03:27:29 "put your meat / buy Santos / suit your hair / to our nails carry eternal life" partly unclear (possibly a story about a place/person); kept close to captions with [unclear].
+- 03:27:48-03:28:03 song wording unclear.
+- 03:29:03 "LEGOS SAT IS IN YOUR HAND" unintelligible; rendered [unclear] is in your hand.
+- 03:30:21 "God have to mind" unclear.
+- 03:31:24-03:31:31 "law of the internal juration" unclear; rendered law of the [unclear].
+- 03:32:48-03:32:57 "first time I come out, we don't seek here" partly unclear.
+- 03:33:12-03:33:17 "go and husband and live" unclear.
+- 03:33:29-03:33:36 place "Nemo" unclear (possibly a town name); rendered [unclear].
+- 03:34:06-03:34:10 "went on ka twice" and 03:34:38-03:34:42 "drop the ka again the guy banks" unclear (medical episode wording).
+- 03:35:10-03:35:13 "RECIFYING" unclear.
+- 03:35:22-03:35:27 second car name unclear.
+- 03:35:42-03:35:45 "you use less it you're killing" unclear.
+- 03:35:53-03:35:58 "car and the screen / any other car the rapture" partly unclear.
+- 03:36:51-03:36:55 first-service people wording unclear.
+- 03:37:17-03:37:19 "I was in I encounter" unclear.
+- 03:38:04-03:38:12 "of sw and hide you want to sw everybody" unclear.
+- 03:38:41-03:38:49 gift "rose her soul / how much more" partly unclear.
+- 03:39:00-03:39:10 baby name "Faithful" and milk wording partly unclear.
+- 03:40:21-03:40:24 children's names (Cheesy etc.) unclear; rendered [unclear].
+- 03:40:29-03:40:33 "be making me for you" unclear.
+- 03:41:23-03:41:29 widow appreciation wording partly unclear.
+- 03:41:37-03:41:48 "child's house / scold and be..." partly unclear; decoded as child's heart.
+- 03:41:49-03:42:03 son/beating wording ("waking my beating", "first jar") partly unclear.
+- 03:42:08-03:42:14 "when there's code" unclear.
+- 03:42:33-03:42:36 "make you sub to in God's hand" decoded as submissive.
+- 03:43:12-03:43:24 childhood fostering wording ("do way be", "go kuna", "carry baby for causing") unclear.
+- 03:43:57-03:44:01 "I be snap" unclear.
+- 03:46:10-03:46:18 "genu money / abusing with the love" partly unclear.
+- 03:46:28-03:46:30 "why I'm just dead" unclear.
+- 03:47:02-03:47:05 river "transmit paraya" unclear.
+- 03:47:07-03:47:31 trance/village deliverance details partly unclear, incl. "man worship my demon" (kept with [unclear] flag).
+- 03:48:59-03:49:10 swimming-pool name ("un swimming pool") unclear.
+- 03:49:22-03:49:30 village swimming place name unclear.
+- 03:50:19-03:50:32 "death is foul / very..." unclear.
+- 03:50:57-03:51:03 grandmother/holiday wording partly unclear.
+- 03:51:18-03:51:22 "waterylum in asylum" decoded as water of Siloam / Siloam.
+- 03:51:24-03:51:28 "pool of beside" decoded as pool of Bethesda.
+- 03:52:10-03:52:31 river/place names (jelly/opanda/ona/Bessa, Salem City) unclear except River Niger and Atlantic Ocean; rendered with [unclear].
+- 03:58:21 "I'm seeing you in man" (skipped prophecy) unclear.
