@@ -149,15 +149,32 @@ def main():
         assert e["_points"], f"no points for queue {e['queue_no']}"
         assert len(e["_paras"]) > 5, f"transcript too short for queue {e['queue_no']}"
 
-    # ---- hero thumbnails: probe which YouTube size actually exists.
-    # A missing size returns HTTP 404 WITH a grey placeholder image body, which
-    # browsers happily render, so the size must be verified, never guessed. ----
+    # ---- unique thumbnails: a frame from inside each message's own video.
+    # User instruction 2026-12-13: "Use different images from the videos for
+    # the thumbnails. Let no post have the same image." Neighbouring uploads
+    # often share one YouTube thumbnail, so thumbs/queue-NNN.jpg (extracted by
+    # site/make_thumbs.py from inside the teaching) is used everywhere a
+    # thumbnail is shown; the YouTube thumbnail is only the fallback when no
+    # local frame exists yet. ----
+    for e in messages:
+        e["_yt_thumbnail"] = e["thumbnail"]
+        if os.path.exists(os.path.join(BASE, "thumbs", f"queue-{e['queue_no']:03d}.jpg")):
+            e["thumbnail"] = f"/assets/thumbs/queue-{e['queue_no']:03d}.jpg"
+    abs_thumb = lambda e: (T.SITE_URL + e["thumbnail"]) if e["thumbnail"].startswith("/") else e["thumbnail"]
+
+    # ---- hero thumbnails: local frame when present; otherwise probe which
+    # YouTube size actually exists. A missing size returns HTTP 404 WITH a
+    # grey placeholder image body, which browsers happily render, so the
+    # size must be verified, never guessed. ----
     cache_path = os.path.join(BASE, "thumb-cache.json")
     try:
         thumb_cache = json.load(open(cache_path, encoding="utf-8"))
     except Exception:
         thumb_cache = {}
     for e in messages[-8:]:
+        if e["thumbnail"].startswith("/assets/thumbs/"):
+            e["_hires"] = e["thumbnail"]
+            continue
         vid = e["video_id"]
         if vid not in thumb_cache:
             chosen = e["thumbnail"]
@@ -186,7 +203,16 @@ def main():
     assets = os.path.join(DIST, "assets")
     shutil.rmtree(assets, ignore_errors=True)
     shutil.copytree(STATIC, assets)
-    v = hashlib.md5(b"".join(open(os.path.join(assets, n), "rb").read() for n in sorted(os.listdir(assets)))).hexdigest()[:8]
+    # unique per-message thumbnail frames (see above); only manifest queues ship
+    thumbs_out = os.path.join(assets, "thumbs")
+    os.makedirs(thumbs_out, exist_ok=True)
+    for e in messages:
+        src = os.path.join(BASE, "thumbs", f"queue-{e['queue_no']:03d}.jpg")
+        if os.path.exists(src):
+            shutil.copyfile(src, os.path.join(thumbs_out, f"queue-{e['queue_no']:03d}.jpg"))
+    v = hashlib.md5(b"".join(open(os.path.join(assets, n), "rb").read()
+                              for n in sorted(os.listdir(assets))
+                              if os.path.isfile(os.path.join(assets, n)))).hexdigest()[:8]
     tag = lambda n: f'<script src="/assets/{n}?v={v}" defer></script>'
 
     # ---- messages.json: transcribed only ----
@@ -233,7 +259,7 @@ def main():
         if len(quotes) >= 8:
             break
     cats = sorted({e["category"] for e in messages})
-    og_image = messages[-1]["thumbnail"] if messages else None
+    og_image = abs_thumb(messages[-1]) if messages else None
     write(os.path.join(DIST, "index.html"), T.shell(
         "", T.index_page(messages, data_inline, quotes, cats),
         assets_v=v, scripts=tag("index.js"), current="home", og_image=og_image,
@@ -385,7 +411,7 @@ def main():
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "VideoObject", "name": e["display_title"],
              "description": (e["excerpt"] or e["display_title"])[:300],
-             "thumbnailUrl": [e["thumbnail"]], "uploadDate": e["upload_date"],
+             "thumbnailUrl": [abs_thumb(e)], "uploadDate": e["upload_date"],
              "duration": iso_dur, "embedUrl": f"https://www.youtube.com/embed/{e['video_id']}",
              "contentUrl": e["youtube_url"], "url": page_url, "inLanguage": "en-NG",
              "author": {"@type": "Person", "name": e["speaker"]},
@@ -395,7 +421,7 @@ def main():
                 {"@type": "ListItem", "position": 2, "name": e["display_title"], "item": page_url}]}]}
         write(os.path.join(DIST, e["_file"]), T.shell(
             e["display_title"], body, assets_v=v, scripts=tag("reader.js"),
-            description=e["excerpt"], path="/" + e["_file"], og_image=e["thumbnail"], json_ld=ld))
+            description=e["excerpt"], path="/" + e["_file"], og_image=abs_thumb(e), json_ld=ld))
 
     # ---- robots + sitemap ----
     write(os.path.join(DIST, "_headers"),

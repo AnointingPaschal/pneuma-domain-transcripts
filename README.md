@@ -62,6 +62,17 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   2026-12-12); message pages keep only the plain reference list.
 - Each message page shows, in order: the embedded YouTube video first, then
   Notable Points, then the Full Transcription.
+- Thumbnails (user instruction 2026-12-13): every message has a UNIQUE
+  thumbnail — a frame taken from inside its own video, during the teaching —
+  so no two posts share the same image. Neighbouring uploads often share one
+  YouTube thumbnail (e.g. the whole "MIGHTY SUPPLY 2026" run); never use it
+  when a local frame exists. Frames live in `thumbs/queue-NNN.jpg`, extracted
+  by `python3 site/make_thumbs.py` (resumable, md5-uniqueness checked,
+  failures logged to `thumbs/failures.json`); `site/build.py` copies them to
+  `dist/assets/thumbs/` and uses them on cards, hero, rails, series tiles,
+  detail-page og_image and JSON-LD (absolute URL). The YouTube thumbnail is
+  only the fallback for a message whose frame could not be extracted yet
+  (e.g. YouTube bot-block) — re-run `site/make_thumbs.py` later to fill it.
 
 ## How it is built
 
@@ -132,7 +143,9 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
 1. Transcribe the next 10 queued messages (preaching only).
 2. Add their entries to `transcribed.json` and their files under
    `transcripts/queue-NNN/`.
-3. Run `python3 site/build.py`.
+3. Run `python3 site/make_thumbs.py` so every new message gets its unique
+   thumbnail frame from inside its video (see Thumbnails rule above), then
+   run `python3 site/build.py`.
 4. Push to GitHub first. The Cloudflare Pages project is linked to this
    repo — a push to `main` auto-deploys `dist/` to
    https://pneuma-domain-transcripts.pages.dev/ (linked 2026-12-10).
