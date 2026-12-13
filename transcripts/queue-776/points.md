@@ -1,0 +1,145 @@
+# Notable Points — Christ in You, the Hope of Glory: Hope in God and Rooted in Christ
+
+Apostle Borngreat Clement · Uploaded 20 August 2026 · Preaching 00:00 – 01:56:57
+
+## Points
+
+- **Paul's hope targets resurrection** — When Paul writes about hope, his major target is the aftermath of resurrection: the same Spirit that raised Christ will vitalize your mortal body, and the celestial body awaits.
+- **Sealed and called to glory** — The Holy Spirit is the seal and earnest, the down payment awaiting the trumpet, so the believer cannot miss the rapture; we are already called to glory and are being brought as many sons to glory, from glory to glory.
+- **Expository Colossians, Christ the mystery** — In the seventh or eighth meeting on Colossians chapter 1, he teaches slowly, a little here and a little there: the mystery hidden from ages is now unveiled, Christ in you, the hope of glory, and Christ is no longer a mystery.
+- **Never leave nor forsake** — Jesus left physically yet kept His promise by giving the Holy Spirit at Pentecost, who has not returned to heaven; tarry until endued with power, for ye shall receive power after the Holy Ghost is come.
+- **Riches of grace and glory** — Paul's epistles were meant for generations and wide circulation; the Ephesus revival produced Epaphras and the Colossian church. The riches of His grace and the riches of His glory are already accessed through redemption.
+- **Hope is substance, not wishes** — Faith is the substance of things hoped for: hope rooted in God's promises becomes substance and pushes into faith, while mere wishes are a mirage. God spoke light that already existed into manifestation; healing and provision already exist before faith lays hold.
+- **Hope in the LORD strengthens the heart** — Be of good courage, all ye that hope in the LORD: hoping in the Lord means trusting His written word, and a man who hopes in God is saying goodbye to weaknesses. God's word is not a respecter of man; use it as you told others to use it.
+- **Stop the blame game** — Nobody pulled you out of the faith; accept responsibility, allow God to rebuke you, and run to God, not from God. Abraham dropped his wishes and believed in hope against hope, based on God's word.
+- **Complete in Christ, loyal to the house** — Your life is hid in Christ, you are complete in Him, and the neutral point of every believer is Christ the head. Do not abandon your local church for online prayer movements; entitlement should be channelled to God, for the inheritance of the saints in the light.
+- **Hope births joy and cures depression** — Faith, hope and love abide forever, yet hope is little taught. Happiness depends on happenings; joy is of the recreated spirit, powered by hope, and when God is your source of hope depression has no place.
+- **Confession proved under pressure** — Shadrach, Meshach and Abednego hooked their hope to God even if He did not deliver, and Habakkuk rejoiced though the fig tree did not bloom: your confession when all is normal is not genuine until there is a problem.
+- **Wishes, testimonies and programming the soul** — A counselling illustration exposes wishes as a spirit behind misbehaviour; men are not your problem. David instructed his soul to hope in God, programming it back into alignment, for hope in God is the antidote to depression.
+- **How to make God the source of hope** — Draw conclusions from God's word, not circumstances; rejoice in hope ahead of the miracle. Living hope based on God's word gets a person out of any dead situation.
+- **Present every man perfect in Christ** — Paul preached Christ, warning and teaching every man in all wisdom, not eschatology disputes or prosperity labels; perfection is realising the perfect atmosphere already in Christ. Honour mentors and elders, give honour to whom honour is due, and let love cover offences.
+- **Labouring according to His working** — Paul's labour was not fighting Satan but engaging God's working that worketh in him mightily; the message is Christ, and if you get Christ every other thing is in place. Do not fight online; teach, and correct in love.
+- **Entering Colossians chapter 2** — Paul's great conflict was for Colossae and Laodicea, who had not seen his face, against Gnostic philosophy that matter contains sin. Jesus came in the flesh as the Lamb of God who takes away sin; John wrote what was heard, seen and handled of the Word.
+- **Lucifer is not promoted here** — Thrones and dominions are ranks in heaven; Lucifer was only a cherub, and the church has promoted him by devil-consciousness. Our root is Christ, and if you get Christ, deliverance becomes easy.
+- **Rooted, built up, beware philosophy** — As ye received Christ Jesus the Lord, so walk in Him, rooted and built up in Him and abounding with thanksgiving, not in ancestors, religion or ceremonies. Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men; near-success syndrome is not in the Bible.
+- **Pray through; all things work together** — Things work together for the believer who prays through rather than stopping halfway; the Spirit helps our infirmities, and angels have charge over you. The church has learned steps and demon names but has not so learned Christ.
+- **Let the word of Christ dwell richly** — All, not some: when Christ enters, wisdom circulates for managing gift, anointing and wealth. In Him dwelleth all the fulness of the Godhead bodily, and ye are complete in Him, the head of all principality and power, principalities in the realm of light not all being negative.
+- **Structure in the spirit realm** — All things visible and invisible were created by Christ, and the physical mirrors a prior spiritual structure: Daniel's prince of Persia, rulers gathered against Christ, Abraham's four hundred years and Pharaoh who knew not Joseph all executed what was decided in the Spirit.
+- **Circumcised, buried, risen, quickened** — Circumcised without hands, buried with Him in baptism and risen through the operation of God, quickened together with Him and sealed with the Holy Spirit of promise; you cannot lose what you did not originate, and eternal life is possessed now.
+- **Called to fellowship, knowing by revelation** — The Lamb was slain before the foundation, so God cured the solution before creating Adam; secret things belong to God, revealed things to us, and knowing God is by revelation and fellowship, not merely theology.
+- **The true Light; He is the Way** — Called out of darkness into His marvellous light and the kingdom of His dear Son, believers lighten every environment. John was sent to prepare a way; Jesus is not a way maker, He is the Way, the shadow has given place to the reality, and He knocks at the door: very good news, this is the gospel.
+
+## Scripture references
+
+- Romans 8:11
+- 2 Corinthians 5:1
+- Ephesians 1:13-14
+- Colossians 1:26-27
+- 2 Peter 1:3
+- Hebrews 2:10
+- Isaiah 28:10
+- 2 Timothy 2:15
+- 2 Corinthians 3:18
+- Hebrews 13:5
+- Luke 24:49
+- Acts 1:8
+- Acts 2:1-4
+- Colossians 4:16
+- Acts 19:20
+- Ephesians 1:7
+- Romans 1:16-17
+- Ephesians 1:18
+- Isaiah 32:15-16
+- Proverbs 4:18
+- Hebrews 11:1
+- Genesis 1:3
+- Psalm 31:24
+- 1 Corinthians 10:13
+- Exodus 7:1
+- Romans 2:11
+- Romans 4:18
+- Colossians 3:3
+- Colossians 2:9-10
+- Colossians 1:12
+- 1 Corinthians 13:13
+- Psalm 38:15
+- Daniel 3:17-18
+- Habakkuk 3:17-18
+- Psalm 42:5
+- Psalm 42:11
+- Colossians 1:28
+- John 3:16
+- Romans 13:7
+- 1 Peter 4:8
+- Hebrews 10:14
+- Colossians 1:29
+- Colossians 2:1
+- John 1:29
+- 1 John 1:1-3
+- 1 John 1:8-10
+- Colossians 1:16
+- Colossians 2:2
+- Colossians 2:3
+- Colossians 2:4
+- Colossians 2:5
+- Colossians 2:6
+- Colossians 2:7
+- Colossians 2:8
+- Romans 8:28
+- Romans 8:26
+- Psalm 91:11
+- Ephesians 4:20
+- Colossians 3:16
+- Colossians 2:11
+- Hebrews 9:23
+- Ephesians 2:2
+- Daniel 10:13
+- Acts 4:26-27
+- Genesis 15:13
+- Exodus 1:8
+- Ephesians 6:12
+- Colossians 2:12
+- Colossians 2:13
+- 1 John 5:13
+- Revelation 13:8
+- Deuteronomy 29:29
+- 1 Corinthians 1:9
+- 1 Peter 2:9
+- Colossians 1:13
+- John 1:9
+- John 1:4
+- John 1:5
+- John 1:6
+- Isaiah 40:3
+- John 14:6
+- Matthew 6:22
+- Colossians 2:17
+- Matthew 11:28
+- Revelation 3:20
+
+## Key quotes
+
+- "The word of God is not what you rush."
+- "There is a glory we have come into, and there is a glory that is ahead of us."
+- "The moment you receive the Holy Spirit, you cannot miss rapture."
+- "Do not fight online. Do not fight; teach."
+- "There is no other message than Christ."
+- "Christ is no longer a mystery."
+- "If what you are hoping for is rooted in God's word, it becomes a substance."
+- "A man who chooses to hope in God is a man who is simply saying goodbye to weaknesses."
+- "Allow God to rebuke you, and run to God; do not run from God."
+- "The neutral point of every believer is Christ."
+- "Happiness is a function of an external happening. But joy is of the recreated human spirit, powered by hope."
+- "When God is your source of hope, depression has no place in your heart."
+- "Your confession when all things are normal is not genuine until there is a problem."
+- "Hope in God is the antidote, the cure, to any form of depression."
+- "David instructed his soul to hope in God. He had to call himself back to hope in God."
+- "Living hope will get you out of a dead situation, anytime, any day."
+- "Draw your hope from God's word, and not from the things you see around you."
+- "The message is Christ, and if you get Christ, every other thing is in place."
+- "Our root is Christ."
+- "If you get Christ, deliverance becomes easy."
+- "All principalities are not negative."
+- "How can you lose what you did not start? It is not your effort in the first place."
+- "Knowing God is by revelation. Knowing about God is a study."
+- "Jesus is not a way maker; He is the Way."

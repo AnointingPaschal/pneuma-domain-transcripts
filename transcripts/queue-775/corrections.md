@@ -1,0 +1,16 @@
+# Corrections / uncertain decodes — Queue 775
+
+Caption quality: intelligible for the teaching argument, with frequent garbling of names, places, pidgin illustrations and wordplay. Every sentence was decoded for meaning, scripture quotations were completed, and 35 [unclear] markers remain where wording could not be recovered confidently. Significant decodes and uncertainties by timestamp:
+
+- 00:00 opening is fragmentary and mid-sentence; "mechanically" dropped. 00:35-00:53 young-priest passage garbled, rendered to nearest meaningful sense. 04:12-04:34 music and whiskey passage partly sung and garbled, best effort.
+- 04:50-06:12 Adeleke and governors passage: name inferred from "Adel and APC" plus Osun State; figures and phrases uncertain. 08:25-10:00 fraud story names, places and money direction uncertain, several [unclear].
+- 11:15-13:40 Zoe and cell details, song lyric and John 10:10 wording partly [unclear]. 16:09-16:45 love and Satan-presenting lines smoothed, uncertain. 21:34-22:16 pastor's-wife illustration and 25:01-25:50 burial anecdote names and places garbled.
+- 27:44-33:55 John, condemnation, Paul's awareness and "Wordoscope" decodes; attribution of the obedience-to-Christ line uncertain. 35:53 and 38:44-39:20 phrases kept with [unclear] markers.
+- 40:08 "Pastor John" kept as captioned, identity uncertain. 45:41-46:45 Roman corpse-punishment details best effort; the historical claim is the preacher's, unverified. 47:59 Abel Damina decoded from "keys" context, name not spelled in captions.
+- 50:41-59:49 Port Harcourt, rice and destiny, mother, hometown prophet and midnight-prayer passages smoothed from pidgin and garbling. 01:00:35-01:02:34 Passover and pidgin lines decoded from context.
+- 01:04:30-01:11:52 mission, Port Harcourt money figures (arithmetic as spoken does not fully reconcile), showmanship, secret place and signage passages partly [unclear]. 01:13:18-01:14:25 Charles and Frances Hunter and dead-raising young man garbled, names uncertain.
+- 01:15:57-01:19:38 translation readings and woman, priesthood and coronation analogy kept faithful in substance, wording uncertain in places.
+- 01:20:51-01:29:47 fire and word things, burden-sharing, Abraham pidgin retelling ("big coolers" weak), Moses dramatisation decoded from intelligible fragments, Saul name decode weak, wicked-names list partly unintelligible.
+- 01:30:34 Hebrews 7:12 completed from the verse; 01:32:09 clergy and laity confident; 01:33:14 friend anecdote fragments with [unclear]; 01:37:24 Greek word omitted, definition kept; 01:38:55 "ransom" weak; 01:40:35 rhema obesity, doctor's name dropped; 01:44:26 tribe "Gad" weak; 01:49:33 Queen and Prince Charles illustration kept as heard though historically muddled.
+- 01:50:03 "partial fight" kept as captioned, sense odd. 01:51:34 "disobedience" corrected to obedience from Philippians 2 and his argument. 01:52:19-01:52:27 Exodus blood and mark sentence is the weakest main-teaching decode, from context.
+- 01:54:10 washed wording, 01:54:20 boast and 01:54:33 bamboozle are contextual decodes. 01:57:08 unintelligible fragment omitted. 02:01:59-02:02:14 personal money illustration omitted as garbled and personal; 02:04:16-02:06:55 coat, eyes, widows and building decodes best effort; 02:09:17 pidgin line carries the final [unclear].

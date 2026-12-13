@@ -1,0 +1,125 @@
+# Notable Points — Speak as the Oracle of God: Soaking in the Word Until His Voice Is Heard in Yours
+
+Apostle Borngreat Clement · Uploaded 11 August 2026 · Preaching 00:00 – 01:44:41
+
+## Points
+
+- **Delayed judgment and familiarity** — The recording opens mid-teaching with Uzzah, who treated the ark with childish familiarity until judgment fell on the road. The judgment of God may delay for ten or twenty years, so be careful.
+- **Speak as the oracle of God** — 1 Peter 4:11: a speaking gift must speak as though God were speaking His words through you, and serving must be by God's strength for God's glory. Do not copy another man's sermon; open your spirit and generate your own from Him, for we go for Him, not things, and when you get Him things submit.
+- **Sent ones** — Luke 10:16 and John 20:21: whoever hears or rejects the sent one hears or rejects Jesus and the Father. See yourself as a sent one on assignment, not an earth-dweller holding bitterness, unforgiveness and materialism; the church today majors in digging up people's weakness, which is why it cannot forgive.
+- **Fullness and completeness** — Jesus was sent with the Spirit without measure, the fullness of Christ dwells in the believer bodily, and of His fullness we have all received. You are complete in Him.
+- **Unity of the faith** — John 17 and Psalm 133: unity is Christ's heartbeat, oneness in Christ rather than a regulating association. Till we all come in the unity of the faith we see the same Christ from different perspectives; we are united by Christ and separated by light.
+- **Study to know God** — 2 Timothy 2:15: studying is intentional, not a gift. Study to know God first, not merely to prepare sermons; the goal of God is to get you first before you get the members, and intimacy must not be risked for the anointing.
+- **Joseph in prison** — Genesis 40: Joseph's destiny as prime minister was incubated in prison, where interpretation was added in affliction. God supervises a destiny through betrayal and accusation.
+- **The true vine and the propped branch** — John 15:1-2: God lifts and props up the fruitless branch like a yam stem on a stick and prunes the fruitful for more fruit; He does not cut off. Fruit singular is oneness with the Holy Spirit, as Galatians 5:22 shows, and legalistic preaching must not use this verse to torment the church.
+- **Never leave, never forsake** — Hebrews 13:5 and Job 14:7: the God who promised never to leave will not cut you off. When you offend, run to Him, not from Him; there is hope for a tree cut down.
+- **Clean through the word, born into Christ** — John 15:3-4 and Psalm 119:9: cleansing is through the word. Abide was spoken to those not yet born again; the new creation is born into Christ, seated permanently, fallen into Him like a rat submerged in cooling red oil, too deep to crawl out. Of those the Father gave Him, He loses none.
+- **Called to koinonia** — 1 Corinthians 1:9: called first to fellowship with His Son, not to church, title or denomination. Fellowship in the word daily until the word becomes you and you become the word; then your speech is God's oracle. Pastors, package intimacy before voice training.
+- **Glory that cannot be faked** — Exodus 33–34 and Acts 4:13: Moses veiled, and men who had been with Jesus. Eating the word forms hand, eye and ear in the spirit; word level cannot be hidden or imitated by shouting and quoting.
+- **A word fitly spoken** — Proverbs 25:11 and Exodus 4: a fitly released word lands like apples of gold in pictures of silver. Even stammering Moses, meeting Aaron, produced results, because the oracle is about the word carried.
+- **The deposited voice** — Genesis 3:8 and Psalm 29:3: a voice can walk, and a spoken voice remains deposited in a place, penetrating waters, earth, buildings and homes. God's word does not return void; Abraham's spot and Jacob's stone carried the deposit until eyes opened.
+- **As soon as they hear of me** — Psalm 18:44-45, the central text: enemies, strangers and situations hear God in the believer's voice, obey, submit, fade away and flee from their close places. You can eat God's word to a level where they hear of you and run, in degrees, business and prayer alike.
+- **A true voice attracts attack** — Matthew 3:17 and Matthew 4: the Father's voice attracted Satan, and Jesus was led into wilderness incubation first. Soak and root downward before public voice, or head knowledge will be choked.
+- **In the spirit means in the word** — John 6:63 and 2 Timothy 3:16: His words are spirit and life, and all Scripture is God-breathed. To be in the spirit is to reason, think, talk and function from the word.
+- **Demons, territory and faked sickness** — Mark 5: disembodied spirits begged not to leave their territory. Some labels mask demonic activity, and faking sickness for money is dangerous because Satan keeps records and makes faked things real.
+- **A mouth and wisdom** — Luke 21:15 and 1 Corinthians 1:24: God gives a mouth and wisdom, and Christ is the wisdom of God. Use the technology of the mouth.
+- **Soak in John 1** — The Word with God, life and light of men, a man sent from God, the true Light, power to become sons, the Word made flesh. Bring it in by meditation, not mere quotation; one verse for days, serviced daily like charging a phone.
+- **Vision, hearing and transportation** — Ezekiel 1 read with intention opens vision, as with the mentee transported in trance to Port Harcourt; faith comes by hearing, so listen to anointed men and play back your own recorded voice; Philip was transported bodily to Azotus. Koinonia is communion, communication and transportation.
+- **The prophetic in business** — Jeremiah 20:9: the word burning in the bones pushed an urgent land signing hours before the owner died. The prophetic applies to everything, not only church; we are businessmen with the power of the anointing and do not waste our economic hours.
+- **Corresponding action and continual confession** — Do not throw away the inhaler on motivational preaching in incomplete manifestation; keep saying it as you keep confessing it. In Ephesus the word grew mightily and prevailed because men cultivated it intentionally, in the spirit rather than the scholastic realm.
+- **As He is, so are we** — 1 John 4:17: the enemy that could not despise Him will not despise us. God is light and we are light; He is Son and we are sons; Father of glory, Father of spirits — every name they call Jesus is who we are.
+- **Ambassadors and oracles** — Mark 16:15, 2 Corinthians 5:20 and 1 Peter 4:11: sent in the capacity the Father sent the Son, as a governor's representative speaks for the governor. I am standing here on behalf of heaven; the qualification for the oracle is consciousness.
+- **How to sharpen your voice** — Study as for a degree, love the word for loving it and not only to preach, meditate and brood on it until vision comes, win souls wisely instead of hiding the church, and practise a speaking session daily: I will speak from today as an oracle.
+- **The voice at the gate** — Psalm 29:3, 1 Kings 19:19 and Psalm 127:3-5: God's voice entered Elijah's mantle and spoke to Elisha; word spoken long enough and messages played in a home penetrate walls and meet the enemy at the gate. Part two was promised.
+
+## Scripture references
+
+- 2 Samuel 6:6-7
+- 1 Peter 4:11
+- Luke 10:16
+- John 20:21
+- John 3:34
+- Colossians 2:9-10
+- John 1:16
+- John 17:21-22
+- Psalm 133:1
+- Ephesians 4:13
+- 2 Timothy 2:15
+- Genesis 40:8
+- John 15:1
+- John 15:2
+- Galatians 5:22
+- Psalm 104:9
+- Hebrews 13:5
+- Job 14:7
+- John 15:3
+- Psalm 119:9
+- John 15:4
+- Ephesians 2:6
+- 2 Corinthians 5:17
+- John 6:39
+- 1 Corinthians 1:9
+- Exodus 33:18-23
+- Exodus 34:29-35
+- Acts 4:13
+- Proverbs 25:11
+- Exodus 4:10-16
+- Genesis 3:8
+- Psalm 29:3
+- Isaiah 55:11
+- Genesis 12:7
+- Genesis 28:11-17
+- Psalm 18:44-45
+- Matthew 3:17
+- Matthew 4:1
+- John 6:63
+- 2 Timothy 3:16
+- Mark 5:10-13
+- Luke 21:15
+- 1 Corinthians 1:24
+- John 1:1
+- John 1:3-5
+- John 1:6
+- John 1:9
+- John 1:11-14
+- Ezekiel 1:1
+- Genesis 15:12
+- Romans 10:17
+- Acts 8:39-40
+- Jeremiah 20:9
+- Acts 19:20
+- 1 John 4:17
+- 1 John 1:5
+- Matthew 5:14
+- Ephesians 1:17
+- Hebrews 12:9
+- John 3:6
+- Mark 16:15
+- 2 Corinthians 5:20
+- Matthew 15:24
+- Ephesians 4:14
+- Proverbs 11:30
+- 1 Kings 19:19
+- Psalm 127:3-5
+
+## Key quotes
+
+- "We are united by Christ and separated by light, because the light of your revelation is a separation point."
+- "Studying is not a gift; it is intentional."
+- "The goal of God is to get you first before you get the members."
+- "If you know that you are an oracle of God, you do not talk anyhow."
+- "God does not cut off the fruitless branch; He lifts it and props it up."
+- "Any time you commit anything that you feel is bad, run to God; do not run from Him."
+- "The new creation is born into Christ; that is where your journey starts from."
+- "We were not called to a title. We were not called to some denomination. First of all, we were called to koinonia, to fellowship first."
+- "Pastors, do not go and package your voice first; package intimacy."
+- "You can eat God's word to a level where they hear of you and run."
+- "To be in the spirit means to be in line with God's word."
+- "You do not need voluminous reading. Just one verse. Let one verse be in your mind for days."
+- "The prophetic is applicable to everything. I do not need to stand in church."
+- "Keep saying it. Do not stop talking it. Keep saying it."
+- "The enemy that cannot despise Him will not despise us, because as He is, so are we in this world."
+- "Every name they call Jesus is who we are."
+- "The qualification for the oracle is consciousness."
+- "Love the word of God, not because you are going to preach, but just love it for loving it, and before long God will promote you."
+- "If you speak God's word long enough and play messages in your home, they will penetrate the wall."

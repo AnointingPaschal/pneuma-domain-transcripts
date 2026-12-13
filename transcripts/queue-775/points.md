@@ -1,0 +1,134 @@
+# Notable Points — Made Kings and Priests: The Temple, Sacrifice, Law and Priesthood Have Changed
+
+Apostle Borngreat Clement · Uploaded 17 August 2026 · Preaching 00:00 – 02:09:25
+
+## Points
+
+- **The veil torn from the top** — The moment Jesus died the veil was cut from the top, where priests could not hold it shut; today priest-people quench rising fire, but help comes from above, beyond men's reach.
+- **Your body is the temple** — The Holy Ghost is joined to your spirit and lives in you; you are not your own, for you were bought with the price of His blood, whose value is Zoe life, so use your body to give God back the glory.
+- **Faith, hope and love abide** — Car, house and certificate stay behind; only faith, hope and love go into eternity. Human hope is wish; biblical hope is hoping based on God's word, guided by love.
+- **The sacrifice has changed** — Christ our Passover is sacrificed for us, not goat or lamb any longer. Jesus, the Lamb of God, came not to start church but to take away the sin nature between God and man, and He already took it.
+- **Life and immortality brought to light** — Preaching the gospel activates immortality; preaching Moses' law produces death. The law could not do what God did in sending His Son, who condemned sin in the flesh, so the believer is dead to sin's tendencies.
+- **Slave of Christ, created to worship** — Paul called himself a slave of Christ who owns nothing apart from God. Jesus and Satan are not mates: man, crowned with glory and honour, was created to worship God.
+- **The body of this death** — Romans 7:24 pictures, in his teaching, the condemned criminal chained to a rotting corpse, not the believer's own body; the body of sin has been destroyed, so you cannot serve sin again.
+- **Made sin, made righteous** — God made Jesus sin, who knew no sin, so that in exact balance the believer was made righteous without knowing righteousness; that awareness removes sin-consciousness and builds confidence.
+- **Peter, John and the temple** — God raised the lame man outside while priests burned incense inside, from a previous deposit, not that day's prayer; the authorities investigated the move, not years of unhealed sickness.
+- **Honour, mockery and hometown** — Mockery is how you know your greatness; a prophet is without honour at home, so do not carry the mantle home to prove it. Love covers a multitude of sins, and all he owes his mother till the rapture is honour.
+- **One redemption for the whole world** — At Passover the blood on the lintel decided, Jew or non-Jew; one Lamb and one redemption are enough for the whole world. Suspicion has replaced discernment, but teaching makes people thick.
+- **Heal the sick; the law changed** — Healing the sick is not praying for the sick: lay hands and power flows. The priesthood being changed, the law changed of necessity, from carnal ordinances to the law of the Spirit and of love.
+- **The Lamb slain before the foundation** — What took place on the cross was settled before heaven and earth were created; names are in the Lamb's book of life from that foundation, and receiving Jesus retains your name. God shares His burdens with people, as with Samuel, Abraham and Moses.
+- **Christ is the end of the law** — Righteousness is by faith, not by achieving it under law: fail in one point and you are guilty of all. You are righteous because of what He has done, and righteousness is a gift to be received and reigned with.
+- **Temple, sacrifice and law all changed** — The ordinances contrary to us were nailed to His cross; the temple is now the born-again believer, clergy and laity have expired, and the law of Christ is love. Balance word and prayer; do not stay in one lane.
+- **Blood qualifies kings** — Every priest before the throne is bought by blood; blood qualifies us to enter the throne and become kings. David was priest, king and prophet in one, and the everlasting sceptre came through his lineage.
+- **Judah kings, Levi priests, one mediator** — Priesthood was reserved to Levi and kingship to Judah, until John the Levite baptized Jesus of Judah and, in his reading, transferred priesthood into Him, making a royal priesthood of believers, with one mediator between God and man.
+- **Prince of the kings of the earth** — Our King can never die, so He stepped down and became a prince to deal prince-to-prince with the prince of the power of the air, and to upgrade us. A dead man cannot die twice.
+- **At the name, not at the mention** — Because of His obedience and humility God exalted Him and gave Him a name above every name; consciousness of the name, and the invisible mark of Christ, keep evil away, as the Passover blood did.
+- **He already loved us** — God is not still deciding to love you; He first loved us and washed us from our sins in His own blood, not a leader's blood. No general overseer died on the cross for you; hope is in Christ alone.
+- **Kings legislate, priests intercede** — Hath made us kings and priests is past tense; the blood instituted the coronation, and no seminary is needed. The priest prays and intercedes, the king promulgates, litigates and legislates, for where the word of a king is, there is power.
+- **Know your call and have vision** — In resumed teaching after ministration: know your call, keep every gift in use like a coat of many colours, check where you are sent in the spirit, and have vision for the kingdom, as the early church solved problems so none lacked.
+- **Do not pray over what you can solve** — Any problem you can solve for people, do not pray 'it is well'; give the money he is looking for, for God will use a man, and then God will find you as a partner on earth.
+
+## Scripture references
+
+- Matthew 27:51
+- 1 Corinthians 6:17
+- Matthew 26:41
+- Romans 10:17
+- 1 Corinthians 6:19
+- 1 Corinthians 6:20
+- John 10:10
+- 2 Corinthians 6:16
+- 1 Corinthians 13:13
+- Colossians 1:27
+- 3 John 1:2
+- 1 Corinthians 5:7
+- John 1:29
+- 2 Corinthians 5:16
+- Matthew 9:37
+- 1 Timothy 6:16
+- 2 Timothy 1:10
+- 2 Corinthians 3:7
+- Romans 8:3
+- John 3:6
+- Acts 28:3-5
+- Matthew 6:22
+- 2 Corinthians 10:5
+- Romans 1:1
+- Genesis 1:27
+- Psalm 8:4-5
+- Revelation 4:10-11
+- 1 Corinthians 7:1
+- Romans 7:24
+- 1 Corinthians 15:31
+- 2 Corinthians 5:21
+- Isaiah 52:14
+- Romans 6:6
+- Acts 3:1-8
+- 1 Peter 4:8
+- Matthew 13:57
+- Exodus 12:3-13
+- Exodus 8:22
+- Mark 16:18
+- Matthew 10:8
+- Hebrews 7:12
+- Romans 8:2
+- Revelation 1:5-6
+- Matthew 22:39
+- Matthew 25:14-30
+- Leviticus 17:11
+- Revelation 13:8
+- 1 Samuel 3:11-18
+- Genesis 18:1-8
+- Genesis 15:9-17
+- Genesis 18:23-32
+- Exodus 32:10
+- Acts 9:4-5
+- 2 Timothy 2:15
+- Romans 10:4
+- James 2:10
+- John 1:12
+- Exodus 20:3
+- Colossians 2:14
+- Numbers 21:6-9
+- Romans 5:17-19
+- Psalm 45:6
+- Mark 10:47
+- 1 Samuel 21:6
+- Genesis 49:10
+- Luke 1:5
+- 1 Timothy 2:5
+- 1 Peter 2:9
+- Galatians 2:20
+- Ephesians 2:2
+- Philippians 2:8-10
+- Galatians 6:17
+- 1 John 4:19
+- Ecclesiastes 8:4
+- Genesis 37:3
+- Acts 4:34-35
+
+## Key quotes
+
+- "Your help shall not come from below, because men will stop it."
+- "The life I received as salvation is the Zoe life, the very life that made God God."
+- "Before the rapture I am His house; after the rapture He becomes my home."
+- "Human hope is what we call wish; biblical hope is hoping based on God's word."
+- "Christ became our Passover, not goat any longer, not lamb."
+- "You cannot withstand a full-time devil with your part-time Christianity."
+- "The mission of Jesus on earth is not for church; it is for sin."
+- "Jesus and Satan are not mates."
+- "Suspicion has replaced discernment."
+- "One redemption is enough for the whole world."
+- "He was made sin so that God can also make me righteous."
+- "Healing the sick is not praying for the sick."
+- "There is no throne without blood being shed."
+- "The Lamb was slain even before the foundation of the world, so what took place on the cross was already settled before He even created heaven and earth."
+- "You are righteous, not because of what you can do by yourself, but because of what He has done."
+- "Righteousness is a gift, not works; the work of righteousness becomes easy when you accept the gift."
+- "Blood qualifies us to enter that throne; we do not just become kings like that."
+- "A dead man cannot die twice."
+- "He stepped down so that He could upgrade us."
+- "God is not loving me; He already loved me."
+- "No general overseer died on the cross for you."
+- "You do not need seminary to be a priest, because that system has expired."
+- "We do not pray over what you can solve."

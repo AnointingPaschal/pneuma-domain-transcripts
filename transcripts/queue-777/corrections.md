@@ -1,0 +1,14 @@
+# Corrections / uncertain decodes — Queue 777
+
+Caption quality: generally intelligible for the teaching argument, with garbling of names, fashion and hair terms, pidgin asides and some illustrations. Every sentence was decoded for meaning, scripture quotations were completed, and 5 [unclear] markers remain where the wording could not be recovered confidently. Significant decodes and uncertainties by timestamp:
+
+- 01:14:31–01:16:33 caption gap: timestamps jump, and the reading of 1 John 5:4-6 evidently happened there; at 01:16:33 she is explaining verse 6 and says "let's start from four again". Not reconstructed beyond what she repeats.
+- ~01:17:26 "the Jew world" garbled, rendered by sense within her list of what "the world" means; ~01:17:36 "the cosmos is nature" wording slightly uncertain; ~01:19:54 pidgin aside rendered in standard English by sense.
+- 01:20:39 and following "air" decoded "earth" in the Genesis 1:28 context, while "principality of the air" is kept as air; 01:21:51 native doctor "started from sewing" decoded "started from somewhere"; 01:23:38 Mommy Faith saying garbled, decoded as a joke, sense uncertain.
+- 01:27:26 place name [unclear]; 01:29:34 ankara, tailor and "two heads" decoded, the last uncertain; 01:29:59–01:30:27 fashion-trend name [unclear] twice; 01:30:52 Pastor Chris quote decoded "things that are reigning" and "reigning with Christ".
+- 01:31:49 prophet number in the Micaiah illustration omitted as misheard; 01:32:07 "lion spirit" decoded "lying spirit"; 01:39:54 faith-book instruction subject decoded "Dad told us", uncertain; 01:41:52 "lambo" decoded lambano.
+- 01:47:59 raffle illustration pidgin term uncertain; 01:50:03–01:50:24 Mary passage partly garbled, decoded conservatively; 01:52:44 John the Baptist cousins clause [unclear]; 01:55:24 bachelors slang [unclear]; 01:56:50 "it's morning" decoded "it's money".
+- 02:00:21 "RAP study" decoded Rhapsody, uncertain; 02:02:15 Anthony Fauci decoded from garbled spelling, her vaccine claims rendered as she stated them; 02:03:10 Mark 16:18 extended by her to "by vein".
+- 02:06:41 "pudge" decoded "purge"; 02:07:45 pharm/farm pun kept; 02:09:04 "put tail" decoded "put potash", uncertain; 02:09:56 "Napa" decoded NAFDAC, uncertain; 02:10:27 Eva water, sachet water and borehole decoded; 02:11:14 API kept as active pharmaceutical ingredient.
+- 02:12:04 "ZE LIFE" decoded Zoe life; 02:12:52 "we are the ones ruling" uncertain; 02:21:14 place name decoded Benin, uncertain; 02:21:52 "human domain" decoded Pneuma Domain; 02:21:57 Cutex and mammy water decoded; 02:23:54 hair-product brand unintelligible, rendered generically with sense complete.
+- 02:24:33 "demon from that man's standard" uncertain; 02:24:56 "Andrew wag" decoded Andrew Wommack; 02:25:07 "tie aquatch" decoded "tie headties", uncertain; 02:25:48 recording ends mid-sentence, body ends at the last complete sentence.

@@ -1,0 +1,144 @@
+# Notable Points — What Redemption Altered: Temple, Sacrifice, Law and Priesthood Changed
+
+Apostle Borngreat Clement · Uploaded 16 August 2026 · Preaching 01:29:54 – 04:46:26
+
+## Points
+
+- **That culture must die** — The teaching opens at 01:29:54 rebuking VIP, encounter-less church culture in the East: people come as VIPs, grade the church by online pastors, and listen to other voices more than the voice God planted them under. He cannot watch them die spiritually and physically when they ought to be further than they are.
+- **The Passover blood was for everybody** — The earlier plagues did not touch Israel's terrain, but the final plague was general: even a Jew who did not apply the blood would lose his firstborn. That last plague pictures Jesus the sacrificed Lamb, whose effect is for everybody, so what a person chooses around Christ determines what happens to them.
+- **Bitterness is not the Holy Ghost** — Bitterness, manipulation and unforgiveness are being called the Holy Ghost by some. There is a general assembly in the realm of the spirit, and light, not mere church unity, separates believers; tampered consecration, titles and pretence must give way to a genuine clean heart of repentance.
+- **People of the Way, not a label** — He is not Roman Catholic, Anglican, Methodist or Pentecostal but a believer: the apostles called believers people of the Way, and Pentecost simply means fiftieth. Interest must be in the person of the Holy Spirit, not the name, and speaking in tongues while unable to say sorry is a contradiction.
+- **Kingdom principles and the good soil** — Kingdom principles include faith and a good heart, the good soil that cannot nurture bitterness, manipulation, unforgiveness and pride, rather than the psychology of power books. Jesus in the Synoptic Gospels was humble and accessible, yet His sacrifice still speaks worldwide; philosophy not in obedience to Christ should be dumped.
+- **Flesh is the unrenewed mind** — Flesh is not muscle: the muscle aspect is one percent, and ninety-nine percent of the operation of the flesh is in the soul. Sin is conceived in the heart first and the hand only executes it, so church is where the mind is renewed and where you die daily, not a social place.
+- **Come with expectation and encounter** — Under his liberation mandate, worshippers with open hearts receive direction from God while worshipping; that is encounter. Pretence, familiarity and starting what you cannot continue destroy consecration, and accountability deepens the longer a person walks under a man's oil, because to whom much is given much is required.
+- **Offence or encounter** — People can come to church testing the preacher's view, as the Pharisees brought the woman caught in adultery to test Jesus against Moses, instead of coming to be blessed. It takes revelation to follow a man of God; boundaries, loyalty and intercession keep a person from crossing into offence.
+- **What redemption altered** — The formal teaching from 02:11:15 asks what redemption altered in the New Testament. Some things in the Bible have expired and are no longer current with what Jesus paid for; Hebrews was written to Jewish brethren mixing law and grace.
+- **Shadow and reality** — Hebrews 8 presents Christ our high priest, minister of the sanctuary and of the true tabernacle which the Lord pitched and not man. Moses' demarcated tabernacle was shadow, David's undemarcated tabernacle pointed to being in Christ with no partition, and the old covenant is shadow while the New Testament is reality; who you are is your reality and your fake life is shadow.
+- **Different levels of light** — Genesis 1:16's greater and lesser lights show different levels of light: Old Testament figures are a lower light now that Christ is reality. Staying with Bethel, Deborah or Elijah patterns when Christ has come is remaining under a lesser light.
+- **A better covenant on better promises** — Hebrews 8:6 speaks of a more excellent ministry and a better covenant established on better promises, and verse 7 shows the first covenant was not faultless or no place would have been sought for the second. New wine must be hosted by a new wineskin, and Ezekiel's new heart and new spirit are the prophecy of the new creation.
+- **God's house of rest is the believer** — Isaiah 66:1 asks where the house of God's rest is, since heaven is His throne and earth His footstool; Solomon's building could not contain even His foot. Abraham looked for a city whose builder and maker is God, and that city is believers, the temple of the Holy Spirit: we did not just carry Him, we became His building.
+- **One testament, because the Testator died** — Hebrews 9:16 says where a testament is, the death of the testator is necessary. There are many covenants, each with a sign, but only one testament, because under the old animals died while under the new God Himself died: God killed God so that God could bring man back to the realm of God.
+- **He died as us, not only for us** — Christ who knew no sin was made sin, taking the first Adam's nature and dying as us, which is higher than dying for us. Believers are partakers of the divine nature, and as He is, so are we in this world; every rejection is a direction, and if you do not know who you are, the devil will tell you who you are not.
+- **Marine in Christ and sensitivity** — Rivers of living water flow from the believer, who is spirit in charge of that water, hence marine in Christ and not a marine demon; there is an angel of the waters and angels are given charge over the believer. Pray without ceasing means sensitivity at work and in daily life, a brief nudge in tongues averting harm.
+- **Redemption is repurchase** — Redemption simply means repurchasing a stolen good with equivalent sacrifice. Animal sacrifice was not good enough, so by one offering Christ has perfected for ever them that are sanctified, and the new creation knocks off forefathers', shrine and masquerade covenants: old things are passed away and all things are become new.
+- **The temple changed: you are now the temple** — From 03:20 the sermon continues on what changed: the temple changed from the physical temple to the believer. First Corinthians 6 begins with knowing identity, not prohibition: your body is the temple of the Holy Ghost, your bodies are members of Christ, and when you know who you are you will not use your body to do what you are not.
+- **Joined to the Lord, one spirit** — He that is joined to the Lord is one spirit: God's nature, life, love and light entered the believer at new birth. Church does not go to church; you are the church, and church goes for fellowship. A shrine does not go to a shrine; a shrine can only go for fellowship.
+- **Kings and priests in the temple** — Washed in His blood, believers are made kings and priests, called into fellowship with Christ who is in them, and the offices of Ephesians 4 exist to edify and equip the saints. The believer is holy not because he can do holy things but because the holy God lives inside him, as Sinai became holy because God stood there.
+- **Bought with a price** — You are bought with a price, the blood of God and not of a goat, so glorify God in your body and in your spirit. What agreement has the temple of God with idols? God dwells and walks in His people, He came to His own and they rejected Him, and as many as received Him entered, for a person is born again by confessing what somebody did, not by doing.
+- **The sacrifice changed** — From 04:04, if the temple has changed, the sacrifice must also change: Christ our Passover is sacrificed for us, the Lamb of God who takes away the sin of the world, not of the church only. The Passover instruction was generalised to anyone who obeyed, and the law, being a shadow of good things to come, could only cover sin yearly and never perfect the worshipper.
+- **Sanctified once for all** — Hebrews 10 shows the blood of bulls and goats cannot take away sins, God had no pleasure in burnt offerings, and a body was prepared for Jesus, who came to do God's will. By that will believers are sanctified once for all through the offering of the body of Jesus Christ: that sanctification is once and for all, and I did not do holiness, I was made.
+- **From Lamb to Lion** — John called Jesus the Lamb of God, but the Lamb already came and died; the person coming is the Lion of the tribe of Judah, coming for a lionic, dominating, roaring church and not a fearful one. Believers therefore pray as kings and priests who litigate and legislate, watchmen, gatekeepers and intercessors, for where the word of a king is, there is power.
+- **Stop pleasing God** — Only Jesus pleases God: this is my beloved Son, in whom I am well pleased, and in Christ the believer is inside the One who pleased God, as Jacob was accepted in Esau's clothing and Israel was safe inside the blood on the lintel. Stop pleasing God; you cannot meet up, and Paul lived by the faith of the Son of God, not his own faith.
+- **Law, priesthood and high priest changed** — Temple changed, sacrifice changed, the law changed, the priesthood changed, and the high priest changed. The ordinances against us were nailed to the cross, the law of the Spirit of life replaced the law of sin and death, every believer is of a royal priesthood, and Christ stripped Satan naked and paraded him, triumphing over him.
+- **Worship changed, and stop lying for money** — In the brief resumed teaching at 04:45, worship has changed from Jerusalem to worship in the Spirit, as Jesus told the Samaritan woman. Prophets demanding blood sacrifice are warned: tell us you are hungry, stop deceiving people, tell them what the blood of Jesus did, and they will still love you and give you money.
+
+## Scripture references
+
+- Exodus 12:13
+- Numbers 22:28
+- Hebrews 12:23
+- Acts 24:14
+- Matthew 13:23
+- Exodus 15:26
+- Proverbs 23:7
+- Luke 12:48
+- John 8:7
+- Hebrews 12:2
+- Genesis 1:16
+- Hebrews 8:7
+- Hebrews 8:1
+- Hebrews 8:2
+- Psalm 145:13
+- 2 Corinthians 5:17
+- Ephesians 2:14
+- Mark 10:47
+- Hebrews 9:12
+- Hebrews 8:4
+- Hebrews 8:5
+- Matthew 6:16
+- Hebrews 8:6
+- Ephesians 4:11
+- Isaiah 66:1
+- Hebrews 11:10
+- Matthew 5:14
+- Ephesians 2:6
+- Matthew 9:17
+- Ezekiel 36:26-27
+- Hebrews 9:16
+- Genesis 9:13
+- 2 Samuel 6:11
+- 2 Corinthians 5:21
+- Matthew 15:24
+- 2 Peter 1:4
+- 1 John 4:17
+- John 7:38
+- John 3:6
+- Genesis 1:2
+- Revelation 16:5
+- Psalm 91:11
+- 1 Thessalonians 5:17
+- Hebrews 10:14
+- 1 Corinthians 6:19
+- 1 Corinthians 6:15
+- 1 Corinthians 6:16
+- Hosea 6:3
+- 1 Samuel 5:4
+- Judges 6:25
+- Isaiah 56:7
+- Revelation 5:10
+- 1 Corinthians 1:9
+- 1 Corinthians 6:20
+- 2 Corinthians 6:16
+- John 1:11-12
+- Romans 10:9-10
+- Acts 17:28
+- 1 Corinthians 5:7
+- John 1:29
+- Leviticus 4:3
+- Hebrews 10:1-4
+- Hebrews 10:5-7
+- Hebrews 10:10
+- Romans 8:32
+- Romans 5:8
+- Revelation 5:5
+- Hebrews 4:16
+- Ecclesiastes 8:4
+- Matthew 3:17
+- Genesis 27:22
+- Galatians 2:20
+- Colossians 2:14-15
+- Romans 8:2
+- 1 Peter 2:9
+- Exodus 20:26
+- Genesis 3:7
+- John 4:23-24
+
+## Key quotes
+
+- "The body of Christ must wake up out of religion."
+- "What you choose around Him is what will happen to you."
+- "You say you speak in tongues, but to say sorry to people is a problem. Which Holy Ghost is that?"
+- "Jesus was accessible, but yet His sacrifice is still speaking all over the whole world."
+- "Church is not a social place. It is a place where you die daily."
+- "Flesh is not muscle. The muscle aspect of the flesh is one percent; ninety-nine percent of the operation of the flesh is in the soul."
+- "It takes revelation to follow a man of God, because if you do not have any revelation of who he is, you cannot receive what he has."
+- "There are some things that have expired, yet you are still holding on to them because they are in the Bible, but they are no longer current with what Jesus paid a price for."
+- "The old covenant is a shadow; the New Testament is a reality."
+- "Who you are is your reality. Your fake life is shadow."
+- "We did not just carry him, we became his building. We are now the temple of the Holy Spirit."
+- "The days of impressing men are over. The days of doing things to show off are over."
+- "Every rejection is a direction."
+- "God killed God so that God could bring man back to the realm of God."
+- "If you do not know who you are, the devil will tell you who you are not."
+- "Redemption simply means repurchasing of a stolen good with equivalent sacrifice."
+- "When you know who you are, you will not use your body to do what you are not."
+- "Church does not go to church; you are the church. Church goes for fellowship."
+- "I am holy not because I can do holy things; I am holy because the holy God lives inside me."
+- "You got born again not by doing; you got born again by confessing what somebody did."
+- "If the temple has changed, the sacrifice must also change."
+- "That sanctification is once and for all."
+- "I did not do holiness. I did not do anything. I was made."
+- "The Lamb already came and He has died. The person coming is the Lion of the tribe of Judah."
+- "Stop pleasing God. You cannot meet up. The only person that can please God is Jesus."
+- "Temple changed, sacrifice changed, the law changed, the priesthood changed, and the high priest changed."
+- "Tell us you are hungry. Stop deceiving people. Tell them what the blood of Jesus did."

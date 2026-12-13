@@ -1,0 +1,81 @@
+# Notable Points — Making Great Impact as You Experience Divine Intervention
+Pastor Maina Gazama (name as heard in the video), with closing exhortation by Apostle Borngreat Clement · Uploaded 23 August 2026 · Preaching 37:58 – 01:52:41
+
+## Points
+- **Two sides of the topic** — Making great impact as you experience divine intervention involves you and God: making impact is all about you, and divine intervention is from God.
+- **Born to make impact** — It is God's desire and expectation that every believer in Christ should make impact; we are born again to make impact, as Jesus went about doing good and healing.
+- **Know what you carry** — Until you know what you carry, you will still be the way you are; press on to know the Lord, know Him and the power of His resurrection, for those who know their God do exploits.
+- **Such as I have, I give** — People who give make impact, and you cannot give what you do not have; your generation is looking for what you have, so offer what you have, it is enough.
+- **Impact defined** — To make impact is to influence, to make a difference, to deposit something into someone's life, to leave a footprint and a legacy that still speaks when you are not alive, as Papa Idahosa's works still speak.
+- **The Spirit does the impact** — Rivers of living water flow from the believer, speaking of the Holy Ghost; not by might nor by power, but by His Spirit, who does the mighty works through you.
+- **Divine intervention as mediation** — One God and one mediator, the man Christ Jesus: God stepping in to resolve issues, crisis and conflict, as He sent His word and it healed and delivered them.
+- **Sovereign interposition** — God saw Israel's affliction and came down to deliver them, choosing to step directly into a human situation, yet working through a person, as through Moses and through somebody around you.
+- **Supernatural deliverance** — God resolving issues beyond human imagination, as with David before Goliath and the man born blind, whose neighbours asked, "How?"; deliverance is a rescue human effort cannot explain.
+- **When Jesus appears** — Peter the expert fisherman toiled all night, caught nothing and was washing his nets with no hope left, but when Jesus appears, something will disappear in your life.
+- **Manifestation of the sons** — The earnest expectation of the creature waits for the manifestation of the sons of God; something must happen in you until you have more than enough to give out.
+- **You cannot serve God in vain** — You cannot serve this God and still remain the way you are; when God enters a life, everything about the man becomes a mystery, and some adversities introduce you to your next level.
+- **Respect the grace ahead of you** — God connects you to someone for your next level and intervenes through someone; do not love somebody because of what the person has, and what you do not value, you do not deserve.
+- **Your duty and God's duty** — It is our duty to make impact and God's duty to intervene; you cannot abandon your duty and expect God to do His own, and impact can be made in your own little way.
+- **Planted and fruitful** — God has endowed, blessed and planted us in the right place to flourish like the palm tree; to make impact is to be fruitful and change lives.
+- **Affliction and multiplication** — The more they afflicted Israel, the more they multiplied; opposition does not determine the growth of the ministry, and scattering under persecution spread the gospel.
+- **Created for impact** — I am created for impact, moulded for impact, positioned in this ministry for impact; know your part, know your ministry, and do it.
+- **The fourth man in the fire** — Daniel's three friends walked unhurt in the fire with no smell of smoke on them; unbelievers see God's glory in your trial, so do not lose focus.
+- **Mission field, not rivalry** — Apostle Borngreat Clement's closing exhortation: pastors should go to the mission field rather than poach members in town, as on his Bamenda, Cameroon mission where trial and persecution awaited.
+- **Humility, love and a good heart** — Equip people around you, serve God with clarity, love people, relate with people and do not lose your good heart; people watch you and will see God in you.
+- **Fourth dimension and training** — The fourth man is the fourth dimension, the corridor of faith where no mountain can stand; do not miss your training period, for capacity is Christ-given strength, not jack of all trades.
+- **Maturity before open eyes** — God will not rush to open your eyes; He will calibrate your heart first, so influence people by love, let your light shine, sacrifice, and stay humble in greatness.
+
+## Scripture references
+- Acts 10:38
+- Hosea 6:3
+- Philippians 3:10
+- Daniel 11:32
+- Acts 3:6–7
+- John 7:38
+- Zechariah 4:6
+- 1 Timothy 2:5
+- Psalm 107:20
+- Exodus 3:7–8
+- 1 Samuel 17:50–51
+- Exodus 12:29
+- John 9:8–9
+- Luke 5:2
+- Luke 5:5
+- Romans 8:19
+- Genesis 17:1
+- Psalm 92:12–13
+- Exodus 1:12
+- Genesis 1:28
+- Acts 8:1
+- Acts 8:4
+- Daniel 3:25
+- Psalm 23:4
+- Daniel 3:27
+- Daniel 3:24
+- Acts 20:23
+- Philippians 4:13
+- Matthew 5:16
+
+## Key quotes
+- "Making impact is all about you. Divine intervention is from God."
+- "We are born to make impact. The reason why we are born again is to make impact."
+- "Until you know what you carry, you will still be the way you are."
+- "Those who know their God make impact."
+- "People who give make impact, and you cannot give what you do not have."
+- "Your generation is not looking for what you do not have; they are looking for what you have."
+- "Until you are different, you cannot make a difference."
+- "Impact is a lasting influence. It is something that, even though you are not alive, will still be speaking."
+- "Divine intervention means divine mediation: God stepping in to resolve issues, crisis and conflict."
+- "When God chooses to step into your matter, it will make others ask, 'How?'"
+- "Deliverance is a rescue that cannot be explained by human effort."
+- "When Jesus appears, something will disappear in your life."
+- "You cannot serve this God in vain. You cannot serve this God and still remain the way you are."
+- "There are some adversities that are meant to introduce you to your next level."
+- "Respect the grace, and the grace will work for you. What you do not value, you do not deserve."
+- "It is our duty to make impact, and it is the duty of God to intervene."
+- "Opposition does not determine the growth of the ministry."
+- "Your trial and your opposition will serve as a means of revealing God's tangible presence in your life."
+- "While you know God, relate with people, and make sure you have a good heart."
+- "Do not miss your training period."
+- "He will not rush to open your eyes like that; He will calibrate your heart first."
+- "Do not allow the devil to waste your calling. Love people, serve people, be humble."
