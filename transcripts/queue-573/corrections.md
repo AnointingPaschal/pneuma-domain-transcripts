@@ -1,0 +1,51 @@
+# Corrections / uncertain decodes — Queue 573
+Caption quality: the first 52 minutes are prayer in tongues, led prayer points and singing, captioned mostly as fragments and "foreign speech"; no teaching sentence is recoverable there and none is claimed. Teaching captions from 53:34 are Nigerian English with frequent mishearings ("sunship" for sonship, "servantthood" for servanthood, "haggard" for Hagar, "human domain" for Pneuma Domain, "judication" for jurisdiction) decoded by sense. Scripture quotations are completed to standard wording. [unclear] is used only where a word or name could not be recovered; 55 in the body.
+
+- 00:11–11:38 — tongues over music; fragments only, skipped as prayer. The isolated fragment at 07:54 is not teaching.
+- 12:13 — "milk and lonely in heart" decoded "meek and lowly in heart" (Matthew 11:29, prayer reading).
+- 13:02 / 13:34 — "BM members" / "PD members" decoded "PDM members".
+- 13:58 — "Psalm 103:201" decoded Psalm 103:20.
+- 30:49–52:04 — prayer readings decoded to standard wording: "sons of Lamelia" = son of Remaliah, "son of Tabia" = son of Tabeal (Isaiah 7:5-7); "filling our house" = filling our hearts (Acts 14:17); "Philippians 19" = Philippians 1:19; "kingdom" = girdle (1 Samuel 18:4).
+- 53:34 — opening phrase before the John 15 citation unintelligible; dropped so the teaching opens on the complete sentence.
+- 54:43–54:50 — partly garbled; one [unclear] kept, the clothing-of-humility sentence retained.
+- 55:04–55:13 — embassy sentence: the denied item is not stated in the captions, so [unclear] is kept rather than inventing "visa".
+- 55:22–55:35 — "jealous over chief" and "kill your life in him" uncertain; rendered with [unclear]. A possible Colossians 3:3 echo is too garbled to claim.
+- 56:17–56:28 — third-template sentence garbled; decoded as dying to things in the flesh so the life of God comes; exact wording uncertain.
+- 57:06 — "in an person" decoded "in earthen vessels" (2 Corinthians 4:7).
+- 57:23 — "I slept for 48 hours" decoded in context as "I have not slept for 48 hours"; the negation is not in the caption — flag for audio check.
+- 57:36–57:38 — incomplete sentence kept with [unclear].
+- 58:20–58:22 and 59:23–59:25 — "waste will start paying you" decoded "your waist will start paining you"; confident Nigerian English decode.
+- 58:30 — "98 did not hear" decoded "Ninety-eight percent of you did not hear"; the percent is supplied.
+- 58:41–59:07 — largely unintelligible stretch about the visiting Bishop's pattern; rendered with [unclear] placeholders, keeping "there they serve it hot" and "You have got to learn".
+- 59:13–59:16 — guest name "Bishop [unclear] Santiago"; do not publish a guessed name without audio check.
+- 59:38–59:57 — "the code is much" decoded "the cold is much"; "Pray is going to be convenient" decoded "Prayer is not going to be convenient", negation supplied from sense — flag for audio check.
+- 01:02:11 — place word after "great, great apostles in" unintelligible, [unclear].
+- 01:04:11–01:04:15 — second Hagar departure wording partly unclear.
+- 01:04:34 — "spiritual modernness" phrase uncertain, kept with [unclear]; not guessed.
+- 01:05:14 — "Aa Allen and RW Shamba" decoded A. A. Allen and R. W. Schambach; confident.
+- 01:05:52–01:06:55 — several partly unintelligible sentences (crashing in for a blessing; ministry that cannot bless; the America sentence cut off) kept with [unclear].
+- 01:08:31–01:08:47 — teaching-hospital name unclear twice, [unclear]; "46 cops" decoded "forty-six corpses"; "baller" decoded Ebola.
+- 01:09:42 — crafty-ministers sentence trails off, [unclear].
+- 01:10:08–01:10:10 — "Jerry" kept without surname; "every day we do fall" uncertain, [unclear].
+- 01:11:16–01:13:45 — "current testimony", the object of "all manner of", a prayer slogan, and the recent-exit/manual passage partly unclear, marked [unclear].
+- 01:14:19–01:15:27 — driving destination, street name and song-recognition aside unclear, marked [unclear]; the minister is left unnamed.
+- 01:16:07–01:17:30 — names of men met through his father and some season wording unclear, marked [unclear]; "fifteen years" clear.
+- 01:18:58–01:19:03 — car anecdote closing words partly unclear.
+- 01:19:40–01:20:21 — headache anecdote wording and the Shadrach paraphrase ("we will not stay", likely "we will not bow") kept close to the captions with [unclear].
+- 01:21:05–01:21:50 — "Maybe thirteen" and the four-points wording partly unclear; "gamaline 20" decoded Gammalin 20.
+- 01:23:25–01:23:43 — house location, a compound word and the neighbour exchange partly unclear.
+- 01:26:30–01:27:31 — "addent" decoded adherent; "Bong", "Mumba" and "Reverend D." kept as heard; Mumba sentence partly unclear.
+- 01:28:11–01:29:36 — "walk to fight" and the village property word unintelligible, [unclear]; "President Tinu" decoded President Tinubu; constitution wording partly unclear.
+- 01:30:42 / 01:35:52 — "judication" / "juredition" decoded jurisdiction; confident.
+- 01:31:19 — "under the pollution of claiming" rendered "under the claim"; exact word uncertain.
+- 01:31:33 — "YOU HAVE NO SOUL LEARN CHRIST" decoded "Ye have not so learned Christ" (Ephesians 4:20).
+- 01:31:46–01:31:47 — "God of Noah, God of [unclear]"; second name unintelligible.
+- 01:32:04 — "christologologist" rendered "Christologist", his own coinage kept.
+- 01:33:31–01:33:35 — village food illustration rendered generally; poison detail as captioned in sense.
+- 01:35:22 — "market of forest" in a skipped declaration, likely forex; not in the body.
+- 01:35:26 — "the forest master, the cryptos are mine" rendered "the forest is mine, and the cryptos are mine"; "forest master" uncertain.
+- 01:36:01 — "beyond your be" rendered "beyond your boundary"; probable.
+- 01:38:42 — "human domain" decoded Pneuma Domain; confident in context.
+- 01:40:24 — building letters uncertain (GMD/GMB); GMD used in notes, the passage itself skipped as offering exhortation.
+- 01:41:12–01:42:05 — prayer-chapel talk largely unintelligible; skipped as general talk.
+- 01:44:57 — "You are cla wisdom" rendered "claiming wisdom"; probable.

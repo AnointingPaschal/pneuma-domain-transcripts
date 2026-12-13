@@ -1,0 +1,101 @@
+# Notable Points — Healing at the Touch of the Water
+Speaker: Apostle Borngreat Clement · Uploaded 20 November 2025 · Preaching 22:34 – 02:47:28
+
+## Points
+- **Leaders struggle without revelation** — Pastors and leaders literally struggle in the things of the Spirit because no light backs what they do. Obeying a prophetic instruction, as the host prophet summoned them on the 7th, 14th, 21st and 40th day, puts the devil in trouble that season, for God works within His atmosphere and discipline and obedience in His presence matter.
+- **The atmosphere of God is the atmosphere of freedom** — No hand needs to be laid on you for something to take place in the spirit realm, as the woman with the issue of blood shows. Sickness remains where it was legally welcomed, and when your eyes open to what is written and you act on it, that is your freedom.
+- **Stay under word energy until the word prevails** — So mightily grew the word of God and prevailed, through consistent, repetitive staying, not hearing a little, taking off, practising unbelief and coming back. Staying with the word brings a glimmering light inside until the day star arises in you, the light that ended his fear of Igala witchcraft.
+- **Labour in the word, not religion** — Going deeper into one verse, a thousand cubits at a time through study and meditation, brings light upon light for this time. Soaking in religion and hymn books instead of tearing into the word personally first leaves a man poor and afraid, while he declared he would never be poor till the rapture.
+- **Original prophets do not glory in names and numbers** — Fake prophets call names and numbers, as herbalists can, prophesying healing and solutions and negative things coming to a family. A true prophet can refuse to rejoice over a state appointment because he sees the federal level, for the spirit realm is deceptive and takes discernment upon discernment.
+- **Expect the teaching, not ordinances** — People gathered around Jesus and He taught the Beatitudes, and tonight's gathering is the same, the same Spirit bringing revelation of the word. The church bewitched into ordinances, handkerchiefs and oil, more than the utterance that guides a meeting has lost the person for the gift, for the Word became flesh.
+- **The only new thing is the new creation** — There is no new year to celebrate; the believer's new-creation nature is the new thing. Colossians warns against celebrating events, ceremonies and new moon days, and man is too quick to celebrate himself and lose focus, reading only the Psalm that addresses his enemy.
+- **What you attend to is what you reflect** — The man hid in Christ and Christ in God is not recognised by those holding a physical picture, and understanding tuned to that identity reflects in the natural. Peter meditated on dwelling in the secret place of the most High until even his shadow healed, while enemy-conscious people reflect enmity.
+- **Healing at the touch of the water** — His announced theme, from Ezekiel 47: waters issue from under the threshold, but they had no definition until a man with the measuring line appeared, for there is always a man in God's agenda. Measurement brought definition and atmosphere.
+- **Ankle, knee, loins: the same thousand again** — Ankle level is noise, the upper-room stage of exaggerated testimonies and materialism, a man waking at four a.m. to check his first car. Again he measured a thousand, not two thousand, the same standard transacted again, and the water rose to the knees on day 14 and to the loins on day 21, where the flesh can no longer control it and the river's current determines movement.
+- **Way, truth, life; thirty, sixty, hundredfold** — Jesus explained the same realms: way is ankle, truth is knee, life is loins and glory. The hundredfold is the realm of glory where men do not struggle and things align as they think and talk, and the church must stop making noise in the upper room.
+- **Graduate from anointing to glory** — Acts progresses from the upper room through the lame man healed, Stephen stoned, Philip in Samaria and the fire in Cornelius's house, until by Acts 28 the whole book is demonstration of glory. Religion must leave the believer alone so he operates in glory, not only anointing.
+- **Born again is initiation, and signs follow believers** — Transfer from the kingdom of darkness into the kingdom of His dear Son is a higher life and consciousness, not mere religion. These signs shall follow them that believe, not only pastors and bishops, though hierarchy is respected.
+- **Rejected lepers execute prophecy** — Elisha's "by this time tomorrow" was executed by the lepers kept at the gate under Moses' law, who went into the Aramean camp and brought victory. Rejected ones are available while others are locked up by fear, and ancestral rejection does not have the last word.
+- **The river grows to waters to swim in** — Four measurements bring the water of life to a river that cannot be passed over or controlled, its route set by where it is going. John 7 is its New Testament typology: out of your belly, your loins, your spirit, shall flow rivers, and a moving river cannot be stopped.
+- **At the brink you watch the glory** — "Son of man, have you seen this?" and he returned to the brink of the river, where atmosphere is generated and witnessed. A minister in glory watches the anointing heal and deliver without interrupting God, as Elisha received by seeing Elijah rise.
+- **Dry bones, a new heart, then a river** — Ezekiel 36 gives a heart of flesh for the heart of stone, chapter 37 raises the dry bones to a mighty army, and chapter 47 gives that stranded army a river for the next move. The Bible was not written in chapters and verses, and the church must move online to meet the youth where they are.
+- **Trees, desert and sea** — At the bank of the river were very many trees, and the tree is you, for every river system targets human life. The waters go down into the desert and into the sea, the level of economy and global influence, rising from the threshold to the nation and beyond.
+- **Whatsoever the river comes to shall live** — Everything that lives and moves lives where the river comes, and the waters are healed, as the forest he came to nine-plus years ago became a city. Custodians of grace carry life and appreciation wherever they reach, and process and hidden seasons come before manifestation: do not give up on your dream.
+- **Joseph: anointing beyond technology** — Joseph came from prison and said, "God shall give Pharaoh an answer of peace," and stored grain seven years beyond the pest-control technology of the time. It was the anointing of the Holy Ghost, not technology, and revival is quenched when tribalism takes over, as in the CMS movement and from Nigeria to Uganda.
+- **Not merely Christian, but Christ** — Pagans at Antioch called them Christians; God did not. The believer is a partaker of the divine nature, and as He is, so are we, so stop trying to become who you already are.
+- **The throne is carried in the believer** — Revelation 22's pure river proceeds from the throne of God and of the Lamb, with the tree of life bearing fruit every month and leaves for the healing of the nations. Christ in you is the hope of glory, the Father and the Son make their abode in you, and you are now the house of God, no longer a building but a personality.
+- **Monthly fruit, not seasonal scarcity** — Twelve manner of fruits yielded every month rebukes seasonal, end-of-month-alert living under the curse of the law. The blessed man of Psalm 1 is already seated with Christ in heavenly places, so he cannot stand in the way of sinners or sit with the scornful.
+- **Delight and meditation, not economy and fear** — His delight is in the law of the Lord, not in the Nigerian economy, family, fear, anxiety or enemies, and in His law he meditates day and night. By His stripes I am healed and no weapon formed against you shall prosper are held against symptoms.
+- **Fruit singular: love contains the rest** — The tree by the rivers brings forth his fruit, singular, in his season, and by Revelation that season is monthly. The fruit of the Spirit begins with love, the grandmother and wrapping sheet inside which joy, peace, longsuffering, gentleness, goodness and faith are found, for the love of God is shed abroad in our hearts by the Holy Ghost.
+- **Prosperity comes from meditation, balanced with work** — His leaf shall not wither and whatsoever he doeth shall prosper, but the prosperity of Psalm 1:3 comes from the meditation of verse 2, as Joshua 1:8 also teaches. Isaac meditating in the field received a wife without labour and Joshua meditating at Jericho received the captain of the Lord's host, yet prayer must be balanced with doing something.
+- **Pray in the Holy Ghost and refuse sickness** — Faith cometh by hearing, and lecturers describing symptoms made students believe they had the sickness, but he refused that set of rules in medical school. Jesus loosed Lazarus by telling those who bound him to loose him: God cannot take from you what He did not put there, so command the sickness to leave.
+- **Touch God in fellowship** — The woman with the issue of blood did not wait for Jesus to touch her; she touched Him by faith. Do not wait for God or papa to touch you one more time, for He lives inside you and in fellowship you touch Him anytime and anywhere.
+- **An eternal excellency, shining every season** — Isaiah 60:15, read in three translations: forsaken, despised and unvisited, yet made an eternal excellency, a joy of many generations, beautiful and grand forever. The path of the just shineth more and more unto the perfect day, brighter in all seasons until the rapture, and your mindset should be calibrated by what is written, not by the experiences of men.
+- **Fellowship, not a season of the year** — In a brief resumed exhortation he taught fasting and praying into the new year rather than waiting for January, following Jesus who crossed to the mountain before daybreak. The day you come out of religion your life will begin to rise: "I live in fellowship with God. I do not have to keep some certain time of the year."
+
+## Scripture references
+- Mark 5:25-34 — the woman with the issue of blood touched Jesus by faith (quoted in substance, twice).
+- Acts 19:20 — so mightily grew the word of God and prevailed (quoted).
+- 2 Peter 1:19 — until the day star arises in you (quoted in substance).
+- Matthew 5:3-12 — Blessed are these, blessed are that (quoted in substance).
+- John 1:14 — the Word became flesh and dwelt among us (quoted).
+- 2 Corinthians 5:17 — the new-creation nature (quoted in substance).
+- Colossians 2:16-17 — stop celebrating events, ceremonies, new moon days (quoted in substance).
+- Colossians 3:3 — hid in Christ and Christ in God (quoted in substance).
+- Acts 5:15 — the shadow of Peter healing the sick (quoted in substance).
+- Psalm 91:1 — he that dwelleth in the secret place of the most High (quoted).
+- Ezekiel 47:1-5 — waters from under the threshold; ankle, knee, loins, waters to swim in (named and quoted; main text).
+- John 14:6 — I am the way, the truth and the life (quoted in part).
+- Matthew 13:23 — thirtyfold, sixtyfold, hundredfold (quoted in substance).
+- Acts 2, 3, 4, 5, 7, 8, 10, 11, 28 — the progression from upper room to demonstration of glory (chapters named).
+- Colossians 1:13 — translated into the kingdom of His dear Son (named and quoted in substance).
+- Mark 16:17 — these signs shall follow them that believe (quoted in substance).
+- 2 Kings 7:1 — by this time tomorrow; the lepers at the gate (chapter named, quoted in substance).
+- John 7:37-38 — if any man thirst, let him come and drink; rivers from the belly (named and quoted in substance).
+- Proverbs 4:18 — the path of the just shineth more and more (quoted in substance, twice).
+- Ezekiel 47:6 — Son of man, have you seen this; the brink of the river (read and quoted).
+- 2 Kings 2:9-10 — if you see me go (quoted in substance).
+- 1 Samuel 17:45 — I come to you in the name of the Lord God (quoted in substance).
+- Ezekiel 36:26 — a heart of flesh for the heart of stone (quoted in substance).
+- Ezekiel 37 — dry bones become a mighty army (chapter named).
+- Ezekiel 47:7 — very many trees at the bank of the river (read and quoted).
+- Ezekiel 47:8 — waters to the desert and into the sea (read and quoted).
+- Ezekiel 47:9 — whatsoever the river shall come to shall live (read and quoted in substance).
+- Ezekiel 47:10 — a very great multitude of fish (quoted in substance).
+- Genesis 41:16 — God shall give Pharaoh an answer of peace (quoted).
+- Genesis 41:47-49 — Joseph stored grain seven years (quoted in substance).
+- Revelation 22:1-2 — pure river of water of life; tree of life, fruit every month (read and quoted).
+- Acts 11:26 — called Christians first in Antioch (named and quoted in substance).
+- 2 Peter 1:4 — partakers of His divine nature (quoted in substance).
+- 1 John 4:17 — as He is, so are we (quoted in substance).
+- John 14:23 — we will come and make our abode with him (quoted in substance).
+- Colossians 1:26-27 — Christ in you, the hope of glory (quoted in substance).
+- 1 Corinthians 6:19 — ye are the temple of the Holy Ghost (quoted in substance).
+- Genesis 2:24 — the two become one flesh (quoted in substance).
+- Acts 26:24 — much learning hath made thee mad (quoted in substance).
+- Psalm 1:1 — blessed is the man that walketh not in the counsel of the ungodly (quoted).
+- Ephesians 2:6 — seated together in heavenly places in Christ Jesus (quoted in substance).
+- Psalm 1:2 — his delight is in the law of the Lord; meditate day and night (quoted).
+- Isaiah 53:5 — by His stripes we are healed (quoted in substance; 1 Peter 2:24 also).
+- Isaiah 54:17 — no weapon formed against thee shall prosper (quoted in substance).
+- Psalm 1:3 — like a tree planted by the rivers of water (quoted).
+- Galatians 5:22-23 — the fruit of the Spirit, beginning with love (named and quoted in substance).
+- Romans 5:5 — the love of God is shed abroad in our hearts (named and quoted).
+- Joshua 1:8 — meditate therein day and night; make thy way prosperous (named and quoted).
+- Genesis 24:63 — Isaac went out to meditate in the field (quoted in substance).
+- Joshua 5:13-15 — the captain of the Lord's host at Jericho (quoted in substance).
+- Romans 10:17 — faith cometh by hearing (quoted in substance).
+- John 11:43-44 — Lazarus, come forth; loose him and let him go (quoted in substance).
+- Isaiah 60:15 — an eternal excellency, a joy of many generations (read in three translations; captions render the reference as Isaiah 16:15).
+
+## Key quotes
+- "You see, the atmosphere of God is the atmosphere of your freedom."
+- "When your eyes open to what is written and you act on it, that is your freedom."
+- "We, the original prophets, do not glory in calling names and numbers."
+- "I tell you, the spirit realm is very deceptive, so it takes discernment upon discernment to know who is who."
+- "How long are we going to be making noise in the upper room?"
+- "Whatsoever the river shall come to shall live."
+- "Christ in you, the hope of glory."
+- "Your mindset should be calibrated by what is written, and not by the experiences of men."
+- "The day you come out of religion, your life will begin to rise."
+- "I live in fellowship with God. I do not have to keep some certain time of the year."

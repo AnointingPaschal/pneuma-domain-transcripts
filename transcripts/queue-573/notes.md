@@ -1,0 +1,52 @@
+# Notes — All Things Are Yours (Queue 573)
+- Video bOqAi426VeY, uploaded 14 November 2025, duration 01:45:26, title "DAY 14 OF 40 DAYS GYMTONGUING PRAYER MEETING WITH APOSTLE BORNGREAT CLEMENT", category 40 Days Gymtonguing Prayers. Display title is derived from the teaching's central text and refrain, "all things are yours" (1 Corinthians 3:21-23), since the video title is service boilerplate with no topic.
+- Speaker: Apostle Borngreat Clement. Evidence: the prayer leader before 52:05 prays for him in the third person ("Praying for our father"; "I pray for Apostle Borngreat, that he meets his destiny partners in this season", 49:41–49:48), so that leader is not him. From 52:05 the speaker says "He put me here on your behalf", "You don't meet me with your sonship… You can't control me", "I'm talking from the apostolic office", "This is an apostolic centre… my mandate is to energise you to stand. That's my calling", speaks as host of the visiting Bishop, refers to people who cannot submit "under me nor my wife", to "my mentoring class", to following "my father" for fifteen years, and later to people fighting "Pneuma Domain" and seven years of purity of the altar in this house. No guest teacher is introduced.
+- Teaching start 53:34: "You know what Jesus said in John 15. He said, 'I no longer call you servants, but friends.'" The preceding 52:05–53:33 exhortation to stand and pray in the Holy Ghost is treated as pre-teaching led-prayer instruction and skipped; its obedience-and-lifting theme is then developed as teaching from 53:34. The teaching runs continuously, with internal skipped segments, through the 1 Corinthians 3 exposition to the close.
+- Teaching end 01:45:20: "Change your mentality from today. Stay with the One you belong to." A led confession prayer at 01:45:03–01:45:10 sits inside the closing minutes and is skipped; dismissal and handover follow at 01:45:23 with no resumed teaching.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality: the first 52 minutes are tongues, led prayer and singing and are largely fragments; teaching captions are Nigerian English with frequent mishearings of names and phrases decoded by sense. [unclear] count: 55.
+
+## Skipped segments (not transcribed)
+- 00:00–11:38 — Opening prayer in tongues over music; captions almost entirely fragments and "foreign speech" markers.
+- 11:38–13:50 — Led prayer that PDM members find rest in this season, introduced by reading Matthew 11:28-29.
+- 13:51–16:23 — Led prayer for angelic assistance all through this season, introduced by reading Psalm 103:20.
+- 16:23–19:00 — Singing and worship.
+- 19:00–20:52 — Led prayer that God's hand be strong and mighty in all endeavours this season; no scripture cited.
+- 20:53–21:58 — Singing and worship.
+- 21:58–24:17 — Led prayer for the body of Christ to express the wisdom of God in soul winning and kingdom propagation, introduced by reading Mark 16:15.
+- 24:17–25:02 — Music and singing.
+- 25:03–27:15 — Led prayer for sensitivity to the moves of the Holy Spirit; no scripture cited.
+- 27:17–30:48 — Led prayer declaring the strength of the Spirit over every aspect of the body of Christ, introduced by reading Psalm 23:3, then singing.
+- 30:49–33:23 — Led prayer for Nigeria to fulfil her prophetic destiny, introduced by reading Jeremiah 29:11.
+- 33:28–34:02 — Singing interlude.
+- 34:03–36:19 — Led prayer for God's help over the land and people of Nigeria, introduced by reading Psalm 20:2.
+- 36:20–37:02 — Singing.
+- 37:03–39:47 — Led prayer to shatter every evil system working against Nigeria, introduced by reading Isaiah 7:5-7.
+- 40:00–41:58 — Prayer close and singing.
+- 41:59–44:56 — Led intercession for the Apostle for durable riches and fruitful seasons, introduced by reading Proverbs 8:18 and Acts 14:17.
+- 44:56–47:27 — Led prayer for the supply of the Spirit of Jesus Christ to the man of God, introduced by reading Philippians 1:19.
+- 47:28–49:03 — Singing and worship.
+- 49:04–52:04 — Led prayer that Apostle Borngreat meets his destiny partners in this season, introduced by reading 1 Samuel 18:1,4.
+- 52:05–53:33 — The Apostle's exhortation to stand and pray in the Holy Ghost; pre-teaching led-prayer instruction.
+- 01:13:12–01:13:21 — Mentoring-class announcement details.
+- 01:22:07–01:22:49 — Service instructions: Friday watches, children, phone-call discipline.
+- 01:24:00–01:24:43 — Led shake-five-people action and obedience-in-action correction.
+- 01:24:43–01:25:43 — Generator anecdote; the "not all Jews are Jews" aside inside it (cf. Romans 2:28-29) was not retained as a developed teaching point.
+- 01:30:06–01:30:20 — Declaration over individuals concerning the GMD building.
+- 01:33:10–01:33:19, 01:33:43–01:34:01, 01:35:22–01:35:37 — Decrees and led declarations over the Christmas village visit, over Friday, and shouted declarations; surrounding teaching principles kept.
+- 01:34:09–01:35:14 — Guest celebration anecdote and general talk.
+- 01:36:21–01:37:02 — Singing, then personal talk and a school-fees promise to an individual.
+- 01:37:18–01:37:36 — Personal remarks about a pointed-out drummer; the general principle kept.
+- 01:39:17–01:40:03 — Personal testimony of the June trip to Jos and a gift of 75 million.
+- 01:40:19–01:41:11 — Offering and seed exhortation with chant-like repetition.
+- 01:41:12–01:42:05 — Prayer-chapel talk and announcements, largely unclear.
+- 01:42:42–01:43:08, 01:43:30–01:43:45, 01:44:22–01:44:49 — Personal talk, travel and finance details, and a coaster announcement; the surrounding principles kept.
+- 01:45:03–01:45:10 — Led confession prayer.
+- 01:45:23–01:45:25 — Dismissal and handover.
+- Audience responses throughout (amen, "yes sir", echoes, applause, laughter, screaming) removed everywhere.
+
+## Gaps and uncertainties
+- The prayer scriptures before 53:34 (Matthew 11:28-29, Psalm 103:20, Mark 16:15, Psalm 23:3, Jeremiah 29:11, Psalm 20:2, Isaiah 7:5-7, Proverbs 8:18, Acts 14:17, Philippians 1:19, 1 Samuel 18:1,4) were read only to introduce led prayer points and were not expounded, so they are not teaching scriptures and do not appear on the scriptures page.
+- Colossians 2:10 is kept as he stated it, "we are the head of principalities and powers"; the verse itself says Christ is the head of all principality and power and believers are complete in Him. The discrepancy is noted rather than silently corrected.
+- Names kept as heard without assumed surnames: Jerry, Sean, Bong, Reverend D., Mumba, Pastor Dennis, and the visiting "Bishop [unclear] Santiago". A. A. Allen and R. W. Schambach are confident decodes.
+- Figures kept as spoken include 48 hours without sleep (negation supplied from context, flagged in corrections), ninety-eight percent not understanding the Bishop, forty-six corpses in the salt-drinking account, fifteen years following his father, seven years of purity of the altar, and the 75 million gift in the skipped testimony.
+- This is a prayer-meeting recording: about the first 52 minutes contain no teaching at all, and the teaching that follows is exhortatory and heavily interleaved with declarations and personal talk that have been trimmed to their teaching substance.
