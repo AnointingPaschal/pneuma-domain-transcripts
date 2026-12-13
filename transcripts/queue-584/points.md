@@ -1,0 +1,144 @@
+# Notable Points — The Simplicity of the Gospel
+Speaker: Apostle Borngreat Clement · Uploaded 24 November 2025 · Preaching 36:25 – 02:41:34
+
+## Points
+- **A generation that will not receive** — He cries for his generation: stubbornness is thick, speaking in tongues no way, worship no way, and the mind wanders to food, children, cars and phones while the word is coming. The entrance of the word gives light, and he that speaketh in an unknown tongue edifieth himself, stirring his own spirit so the word hits the womb of the spirit.
+- **Full-time devil, part-time Christian** — People come casually to see whatever God will do, while earlier generations knew a lot and saw results everywhere. Corporate anointing and an open ear in five minutes come from getting excited and connected, not from treating church as an option.
+- **The topic resumed** — Yesterday they started the simplicity of the gospel but he could not touch the sermon; tonight he continues it, announcing Romans chapter 6 from verse 3. After salvation, if you do not understand the gospel, you will suffer, whatever Bible school you attend, because the devil does not rate you by church, attendance without faith, or books read.
+- **Study widely, but light is the rating** — Study to shew thyself approved does not say Bible alone; he reads widely, even an English Quran, and a caterer should read catering books. Yet his light and the word settled in heaven stand above other people's dreams and visions, and laziness, not lack of anointing, closes doors.
+- **Butter before oil** — Job washed his steps with butter and the rock poured out rivers of oil: butter is the word, oil is the anointing. This generation wants oil without butter, but butter melts under fire into usable oil; pursue the word first and gifting, business and life will excel and last through persecution.
+- **Anointing alone cannot fight Satan** — Satan was the anointed cherub that covereth and his anointing was not taken away; a man in honour who understandeth not is like the beasts that perish. Honey and oil come out of the rock, and the rock is Christ, so excellence must flow from Him.
+- **The entrance gives light to the simple** — Psalm 119:130 is not about preaching going on but about the word penetrating. Once it enters, you do not teach it what to do; the simple heart receives understanding.
+- **Nearly too good to be true** — Euangelion, the gospel, is news nearly too good to be true: the believer is now the righteousness of God in Christ. Religious pride cannot believe it and keeps attaching sin to itself, calling itself a sinner saved by grace.
+- **Falling from grace redefined** — Falling from grace is not a minister committing fornication, theft or murder. It is leaving grace and the finished work and returning to legalism, self-effort, complexity and nineteen steps, which reopens condemnation in prayer.
+- **Read verses in context** — With 2 Corinthians 4:4 he teaches method from the pronoun whom: go back to verse 1 and read forward. Religious teachers quote Romans 3:23, all have sinned, and skip verse 22 and verse 24; the semicolon means the statement continues into being justified freely by grace, with God just and the justifier of him which believeth in Jesus.
+- **John 3:17 is the gospel** — The gospel is not only in John 3:16 but in verse 17, which religious teachers cannot quote. Galatians began in the Spirit and lost originality to celebrity; Satan seeks popular people to fulfil his agenda through their connection.
+- **Justification: declared not guilty** — Romans 5:1, being justified by faith, not by works or excellent performance. In the law court there is an advocate, and Father, Advocate and Judge are the One who died for you, so condemnation is a family matter and the devil must be kicked out.
+- **Already blessed, already given** — Ephesians 1:3, hath blessed us with all spiritual blessings in Christ, is past tense, and 2 Peter 1:3, hath given unto us all things that pertain unto life and godliness, is past tense through the knowledge of Jesus. God calleth those things which be not as though they were, as Abram was renamed Abraham before Isaac.
+- **Glory topped up** — All have sinned and come short of the glory, but Adam retained a deposit, hearing the voice of the Lord walking in the garden. Jesus came bringing many sons unto glory; if the law that kills had glory, how much more grace, and the prophets of old ministered not to themselves but to us. What the generation lacks is knowledge of the glory.
+- **Sin entered the world, not the church** — By one man sin entered into the world and death by sin; the last Adam transferred righteousness without righteous works. Law, sin and death are one company; Christ, life and the Holy Ghost are another, and now is the accepted time.
+- **Food ready, or cook your own** — Deuteronomy's conditional blessing was the Old Testament; God fulfilled the law once for all. The gospel says come to the table, the food is ready; religion says go to the kitchen and cook your own all over again.
+- **Nicodemus at night** — A ruler and rabbi came to Jesus by night, like pastors who sneak in to learn without bringing members. Miracles brought him, and thou doest means miracles are worked by us; Emmanuel, God with us, was his confession.
+- **I say unto thee** — Jesus did not say thus saith the Lord but verily, verily, I say unto thee: God Himself in Jesus, now Christ in the believer. Seek ye first the kingdom and I am not sent but unto the lost sheep of Israel were not spoken to the new creation or to Gentiles under law; the common factor now is Christ, and learning Christ ends denominational fighting.
+- **Born of the Spirit, unpredictable** — That which is born of the flesh is flesh and that which is born of the Spirit is spirit. The wind bloweth where it listeth: witches cannot predict the Spirit-born, they only hear the sound and news of progress, so monitoring-spirit prayers contradict the verse and fear gives the devil a signal.
+- **No man had ascended** — No man hath ascended up to heaven but He that came down; Enoch, Elijah and Moses were kept in paradise, Abraham's bosom, across a thin line from the rich man in torment. At the resurrection graves opened, the gospel was preached to the dead, and authority was handed over to the new creation.
+- **Seated in heavenly places** — Raised together and seated in heavenly places in Christ, far above principality and power, crucified with Christ nevertheless I live. Some problems addressed as demons are poverty and bad equipment; a good microphone and generator, not a microphone spirit, is the answer.
+- **Sperma: birthing the word** — Born again of incorruptible seed, sperma, the word of God: men also get pregnant, fertilising the womb with the word, nurturing it and voicing it out as delivery. Daniel prayed upward and was blocked because he was not born again; the new creation is seated where prayer goes and prays from heaven to earth, unhindered.
+- **Eternal life now** — Whosoever believeth should not perish but have eternal life on the spot; God so loved is past tense, while we were yet sinners Christ died, and He that spared not His own Son will freely give us all things. He that hath the Son hath the life, written that ye may know ye have eternal life; convert, do not condemn.
+- **The Father's business** — John 3:16 as a business proposal: market the world, product His Son, customer whosoever believes, profit everlasting life. Jesus must be about His Father's business, and taking the accusation as an insult is being cheated.
+- **Corrupted from simplicity** — As the serpent beguiled Eve through his subtilty, minds are corrupted from the simplicity that is in Christ into complexity and nineteen steps. The serpent has grown to a dragon; his weapon is subtilty through the communication gate, caring late-night messages that open a spouse or a man of God to defilement, so shield your gate.
+- **Another Jesus** — A Jesus who acts only after giving, seed-sowing or twenty-one days of midnight dry fasting is another Jesus, another spirit, another gospel. Paul was not a whit behind the chiefest apostles, rude in speech yet not in knowledge; a kingdom divided against itself cannot stand, and Satan does not cast out Satan.
+- **Hearing God is simple** — Elijah's wind, earthquake, fire and still small voice are not a required process; Saul heard instantly on the Damascus road with no steps. My sheep hear My voice and a stranger will they not follow; hearing the devil's voice signals another gospel.
+- **Dead, and hid with Christ** — Ye are dead and your life is hid with Christ in God, wrapped like a meat pie inside Himself, so the devil must defeat God and Christ to reach you. Born of incorruptible seed and begotten by the word of truth, come to Mount Zion and the heavenly Jerusalem, you are never stranded.
+- **Bloodline broken** — David's sons repeated sexual sin patterns, but Romans 6 baptism into Christ's death breaks the bloodline: washed in His blood and made kings and priests, parents cannot eat a sour grape and the children's teeth suffer. Christ was made a curse, obtained eternal redemption, and made us the righteousness of God in Him.
+- **Hold the answer, leave the symptom** — A demon tore the person and then came out, so worsening symptoms can be the exit. Call unto Me and I will answer thee: call, believe God has answered, hold the answer, rejoice, and the symptoms will die off.
+- **Why corruption is easy** — Teachers now want to be prophets and pastors want to be prophets too, chasing what is reigning to keep members and diving into realms to see more. That is how they enter error; give Jesus a break.
+
+## Scripture references
+- Psalm 119:130 — Quoted in part at the opening and later named and quoted in full.
+- 1 Corinthians 14:4 — Quoted in substance.
+- Romans 6:3-5 — Named as the announced text at the start and again near the close, though not read aloud in full.
+- Genesis 37:2 — Quoted in substance.
+- 2 Timothy 2:15 — Quoted in substance.
+- Psalm 119:89 — Quoted in substance.
+- Job 29:6 — Named and read in several translations.
+- Psalm 37:23 — Quoted in substance.
+- Deuteronomy 32:13 — Quoted in substance.
+- Ezekiel 28:14 — Quoted in substance.
+- Psalm 49:20 — Quoted in substance.
+- 2 Corinthians 5:21 — Quoted in substance, and used again near the close.
+- Galatians 5:4 — Quoted in substance.
+- 2 Corinthians 4:4 — Named, with its first words quoted, and its exposition deferred.
+- Romans 3:22-26 — Named by verse and read aloud.
+- John 3:16-17 — Named, quoted, and returned to several times.
+- Galatians 3:3 — Quoted in substance.
+- Romans 5:1 — Named and quoted.
+- 1 John 2:1 — Quoted in substance.
+- Genesis 27:22 — Quoted in substance.
+- Ephesians 1:3 — Named and quoted, and alluded to again near the close.
+- 2 Corinthians 5:17 — Quoted in substance, and used again near the close.
+- Romans 4:17 — Quoted in substance.
+- Genesis 17:5 — Quoted in substance alongside Romans 4:17.
+- Genesis 3:8 — Quoted in substance.
+- Hebrews 2:10 — Named and quoted.
+- 2 Corinthians 3:7-11 — Quoted in substance.
+- 1 Peter 1:10-12 — Quoted in substance.
+- Habakkuk 2:14 — Quoted in substance.
+- 2 Peter 1:3 — Named and quoted phrase by phrase.
+- Romans 5:12 — Named and quoted.
+- Romans 8:2 — Quoted in substance.
+- Matthew 8:29 — Quoted in substance.
+- 2 Corinthians 6:2 — Quoted in substance.
+- 1 Corinthians 15:45 — Quoted in substance.
+- Deuteronomy 28:1-2 — Quoted in substance.
+- John 3:14 — Named alongside John 3:16.
+- John 3:1 — Read and quoted.
+- John 3:2 — Read and quoted.
+- 1 Corinthians 12:9-10 — Quoted in substance.
+- Matthew 1:23 — Quoted in substance.
+- John 3:3 — Read and quoted.
+- Matthew 6:33 — Quoted in substance.
+- Matthew 15:24 — Quoted in substance.
+- John 1:11-12 — Quoted in substance; the Apostle said John chapter 11, but the words quoted are John 1.
+- Ephesians 4:20 — Quoted in substance.
+- Colossians 3:16 — Quoted in substance.
+- John 3:5-7 — Read and quoted, and returned to in the next section.
+- John 7:50-51 — Quoted in substance; the Apostle said John 17 or thereabout, but the council scene is John 7.
+- John 19:38-42 — Quoted in substance; the Apostle said Simon of Arimathea, but the text names Joseph of Arimathea.
+- John 21:15-17 — Quoted in substance.
+- John 3:8 — Quoted in several translations.
+- John 3:9 — Quoted.
+- John 3:10 — Quoted.
+- John 3:11 — Quoted.
+- John 3:12 — Quoted.
+- 2 Corinthians 12:2-4 — Quoted in substance.
+- John 3:13 — Quoted.
+- Genesis 5:24 — Quoted in substance.
+- 2 Kings 2:11 — Quoted in substance.
+- Deuteronomy 34:5-6 — Quoted in substance.
+- Luke 16:23 — Quoted in substance.
+- Luke 10:19 — Quoted in substance.
+- Matthew 27:52-53 — Quoted in substance.
+- 1 Peter 3:19 — Quoted in substance.
+- 1 Peter 4:6 — Quoted in substance alongside 1 Peter 3:19.
+- Ephesians 2:5-6 — Quoted in substance.
+- Galatians 2:20 — Quoted, and used again near the close.
+- Ephesians 1:20-21 — Quoted in substance.
+- 1 Peter 1:23 — Quoted in substance, and used again near the close.
+- Daniel 10:13 — Quoted in substance.
+- Matthew 6:8 — Quoted in substance.
+- John 3:15 — Quoted.
+- Romans 5:8 — Named and quoted in substance, and alluded to again near the close.
+- Romans 8:32 — Quoted in substance, and alluded to again near the close.
+- 1 John 5:11-13 — Named and quoted in substance.
+- Luke 2:49 — Quoted in substance.
+- 2 Corinthians 11:3 — Named and quoted, and the frame for the closing section.
+- 2 Corinthians 11:4 — Quoted in full.
+- 2 Corinthians 11:5 — Quoted in substance.
+- 2 Corinthians 11:6 — Quoted in substance.
+- Matthew 12:25-26 — Quoted in substance.
+- 1 Kings 19:11-13 — Quoted in substance.
+- Acts 9:3-6 — Quoted in substance, with Saul's later blindness and Ananias' vision also mentioned.
+- John 10:27 — Quoted in substance, with the stranger's voice of verse 5.
+- Colossians 3:1-3 — Quoted in substance; the Apostle cited it as Colossians 1 to 3, but the seated and hidden-life words are chapter 3.
+- James 1:18 — Quoted in substance.
+- Hebrews 12:22-23 — Quoted in substance.
+- John 12:24 — Quoted in substance.
+- 2 Samuel 16:22 — Quoted in substance, with David's sin with Uriah's wife and Amnon's sin also alluded to.
+- Revelation 1:5-6 — Quoted in substance.
+- Jeremiah 31:29 — Quoted in substance and reversed as the Apostle spoke it: parents cannot eat a sour grape and the children's teeth suffer for it.
+- Galatians 3:13 — Quoted in substance.
+- Hebrews 9:12 — Quoted in substance.
+- Mark 9:26 — Quoted in substance.
+- Jeremiah 33:3 — Quoted in substance.
+
+## Key quotes
+- "After your salvation, if you do not understand the gospel, you will suffer."
+- "It means taking your eyes off God and looking up to yourself; that is called falling from grace."
+- "Justification means to be declared not guilty."
+- "The gospel is simply saying, 'Come to the table, the food is ready.'"
+- "When you understand the simplicity of the gospel, you will be at rest."
+- "Witches cannot predict me, because the Word says so."
+- "My prayer is unhindered."
+- "No man loves like Jesus."
+- "Your mind can be corrupted from the simplicity that is in Christ."

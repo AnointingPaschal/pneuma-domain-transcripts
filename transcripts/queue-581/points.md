@@ -1,0 +1,98 @@
+# Notable Points — The Simplicity of the Gospel
+Speaker: Apostle Borngreat Clement · Uploaded 23 November 2025 · Preaching 00:00 – 02:21:50
+
+## Points
+- **The inner eye** — The recording opens mid-teaching: physical blindness is not the issue; eyes that cannot see possibilities are. Every scripture services the inner eye, the eyes of your understanding, which you received the day you were born again and which bitterness, worry, envy, anxiety and fear block.
+- **Write the vision** — From the church-land dream and purchase, he teaches believers to write visions and encounters down immediately, jotters everywhere, because carelessness about writing is why God cannot repeat encounters and why destiny helpers are fought and forgotten.
+- **Consciousness, not devil-consciousness** — As St Francis practised Christ before, behind and within him, the believer should walk conscious that as He is, so am I, instead of reacting to every little thing with "Holy Ghost fire." Hagar's well was always there; worry blinded her.
+- **Anointing, consecration, impartation** — Do not ask for anointing anyhow; ask for the consecration that guides what God has given you. Impartation does not make you exactly like another man: like water in bottle and cup, the anointing takes the shape of your own character, and the anointing itself is the teacher who knows its target.
+- **Knowing, not faith-striving** — Paul's post-resurrection emphasis is knowing an already-accomplished reality: baptised into Christ is baptised into His death. Faith has come and is available; eternal life is known, not hoped for; greater is He that is in you.
+- **Christ in you, you in Christ** — The mystery hidden from ages is Christ in you, the hope of glory; Moses in the cleft of the rock typifies being in Him. Believers are already brought to glory, come to Mount Zion, raised and seated in heavenly places, complete in Christ — hymns asking to be lifted higher contradict their position.
+- **One testament, many covenants** — A testament requires the death of the testator, and our testator is God Himself, who died on the cross; the old covenant's surety was an animal. Eternal redemption was obtained once and for all, so repeated altar calls and repeated deliverance insult redemption.
+- **The elders got a good report, not the promise** — By faith the elders obtained a good report and received not the promise; Abraham looked for a city whose builder is God, and believers are that city, God's temple, the promised land itself, carriers of the fullness of the Godhead.
+- **I am crucified with Christ** — The "I am" is the I AM THAT I AM identifying Himself; the Lamb was slain and the works finished before the foundation of the world, and God declared the end from the beginning. Nevertheless I live, yet not I, but Christ liveth in me.
+- **You are dead** — Paul addressed the Colossians by their original status: you are dead, and your life is hid with Christ in God, so no weapon and no enchantment can reach you, as no witch can put a headache on a corpse in a mortuary. That is the simplicity of the gospel.
+- **Dead to family patterns** — Born again not of corruptible seed, a chosen generation and royal priesthood, the believer is dead to diabetes, high blood pressure and inherited patterns, raised by the glory of the Father to walk in newness of life.
+- **Light, not demonology** — The sons of Sceva knew demon names without light and fled naked; clothe yourself with the light of knowledge. Jesus, not water baptism, is the way to the Father, and hearing "arrow, arrow" only produces arrow-faith.
+- **The body of sin** — The old man is crucified with Him, present tense: the Roman punishment of chaining a living criminal to a corpse is Paul's body of sin and wretched man, not the resurrected believer. Reckon yourselves dead indeed unto sin.
+- **Righteousness is a gift and a person** — There are two kinds of righteousness; Israel sought its own, but righteousness is abundance of grace and a gift received. He who knew no sin was made sin that we might become the righteousness of God: "I don't just have righteousness, I am righteousness."
+- **Justified, therefore peace** — Being justified by faith, we have peace with God through our Lord Jesus Christ — declared not guilty, acquitted, never to be punished twice for the same offence. The gospel produces inner peace, not guilt; not for Himself, all He did on the cross was for me.
+
+## Scripture references
+- Ephesians 1:18 — (named/quoted)
+- Acts 14:11-15 — (quoted in substance)
+- Habakkuk 2:2 — (quoted in substance)
+- 1 John 4:17 — (quoted in substance)
+- Genesis 21:19 — (quoted in substance)
+- Acts 3:7 — (quoted in substance)
+- 1 John 2:27 — (quoted in substance)
+- Romans 6:3-5 — (named/quoted)
+- 1 Corinthians 13:13 — (quoted in substance)
+- Galatians 3:23 — (named/quoted)
+- Galatians 3:25 — (named/quoted)
+- Matthew 8:10 — (quoted in substance)
+- 1 John 5:13 — (named/quoted)
+- 1 John 4:4 — (quoted in substance)
+- Romans 6:11 — (quoted in substance)
+- Colossians 1:26-27 — (quoted in substance)
+- Exodus 33:18-23 — (named/quoted)
+- Hebrews 2:10 — (named/quoted)
+- Hebrews 12:22 — (named/quoted)
+- Ephesians 2:5-6 — (quoted in substance)
+- 2 Corinthians 5:17 — (quoted in substance)
+- 1 Peter 1:10-12 — (quoted in substance)
+- Hebrews 9:16-17 — (named/quoted)
+- Hebrews 9:12 — (quoted in substance)
+- Galatians 2:20 — (named/quoted)
+- 1 Kings 17:4-6 — (quoted in substance)
+- 1 Timothy 2:5 — (quoted in substance)
+- Hebrews 11:1 — (named/quoted)
+- Hebrews 11:2 — (named/quoted)
+- Hebrews 11:10 — (quoted in substance)
+- Hebrews 11:39 — (quoted in substance)
+- Isaiah 66:1 — (named/quoted)
+- 1 Corinthians 6:19 — (quoted in substance)
+- Philippians 4:13 — (quoted in substance)
+- Colossians 2:9-10 — (quoted in substance)
+- Exodus 3:14 — (quoted in substance)
+- Matthew 16:13 — (quoted in substance)
+- Matthew 16:16 — (quoted in substance)
+- Revelation 13:8 — (quoted in substance)
+- Hebrews 4:3 — (quoted in substance)
+- Isaiah 46:10 — (quoted in substance)
+- Colossians 3:3 — (named/quoted)
+- Isaiah 54:17 — (quoted in substance)
+- Numbers 23:23 — (quoted in substance)
+- 1 Peter 1:23 — (quoted in substance)
+- 1 Peter 2:9 — (quoted in substance)
+- Genesis 16:9-10 — (quoted in substance)
+- 2 Kings 4:31 — (quoted in substance)
+- Romans 10:17 — (quoted in substance)
+- 2 Corinthians 8:9 — (quoted in substance)
+- 2 Corinthians 11:3 — (named/quoted)
+- Acts 19:13-16 — (quoted in substance)
+- John 14:6 — (quoted in substance)
+- Matthew 3:13-17 — (quoted in substance)
+- Romans 6:6 — (named/quoted)
+- John 6:39 — (quoted in substance)
+- Hebrews 13:5 — (quoted in substance)
+- Romans 7:24 — (quoted in substance)
+- Romans 8:1-2 — (quoted in substance)
+- Romans 10:1-3 — (named/quoted)
+- Romans 5:17 — (named/quoted)
+- 2 Corinthians 5:21 — (named/quoted)
+- Romans 3:22-24 — (named/quoted)
+- Romans 5:1 — (named/quoted)
+- 1 John 2:1 — (named/quoted)
+- Romans 4:5 — (quoted in substance)
+- Romans 8:32 — (quoted in substance)
+- Romans 5:2 — (quoted in substance)
+
+## Key quotes
+- "Every scripture is meant to service your eye, your inner eye."
+- "Religion is a journey of trying to become who you already are."
+- "When you grow, you do not ask for anointing; you will ask for the consecration that guides the one God has given you already."
+- - "You are dead, and your life is hid with Christ in God."
+- "This is the simplicity of the gospel. This is the gospel."
+- "I don't just have righteousness, I am righteousness."
+- "Not for Himself; all He did on the cross was for me."

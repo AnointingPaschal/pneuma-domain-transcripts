@@ -1,0 +1,47 @@
+# Corrections / uncertain decodes — Queue 585
+
+Caption quality is poor to fair. Nigerian English and Pidgin are badly misheard, congregational prayer over music is largely unintelligible, and names, place names and illustration vocabulary are frequently garbled. Teaching sentences were decoded by sense; [unclear] is used only where the words could not be recovered (13 in the teaching text). Nothing below was silently guessed where the sense itself was in doubt.
+
+- 01:16–01:25 — Galatians reference garbled ("3 together 1 2"); identified as Galatians 3:1 from the quoted text. Prayer point only, not in the teaching.
+- 12:54–13:07 — IGC prayer-point wording partly garbled ("the man, the mandate and a crown obedience"); prayer point only.
+- 13:10–13:32 — Matthew 21 verse/reading unintelligible; cannot identify the verse. Prayer point only.
+- 19:19–19:34 — Colossians verse/reading not captured. Prayer point only.
+- 24:26 — "Apostle Blement" decoded as Apostle Borngreat Clement (the set man of PDM; cf. "of PDM" at 25:00). Confident in context.
+- 30:25 — Hosea 6:3 identified from the wording read; caption gives only "6:3". Prayer point only.
+- 33:48 — "tonging and complaining" rendered "tonguing and stop complaining"; the sense requires the negation.
+- 35:44–36:01 — "John 29 verse 6" almost certainly Job 29:6 (quoted at 46:39), but the intervening sentences are lost; the fragment is omitted, not reconstructed.
+- 36:47 — "run church like bar" rendered "run church like an organization" from the next clause; the single word (possibly "business"/"bank") is uncertain.
+- 38:09–38:15 — Unclear name/subject ("Paul and told him"); rendered without the name.
+- 38:28 — "it's one come" rendered "It's one [unclear]"; "my sent is coming" decoded as "my send-off is coming".
+- 39:05 — The PFN-story minister's name ("about Melim") unintelligible, left [unclear]. "BFN Nigeria" (39:08) decoded as PFN Nigeria from context. 39:29 partly unclear, rendered with [unclear].
+- 40:44–40:47 — "because it doesn't involve" completed to "because it doesn't involve them".
+- 42:22–42:26 — "wearing a tall sander and be deep and say we are in…" unclear (possibly a sandal/garment image); rendered with [unclear] placeholders, sense preserved.
+- 44:17 — "defeated with aura" kept as heard; possibly "defeated with fear".
+- 44:04 — He says Goliath bluffed "for three days or more"; kept as spoken.
+- 45:27 — "The only is when money enter your account" rendered "The only [unclear] is when money enters your account".
+- 45:40–45:54 — Religious-song lyrics partly garbled; rendered as sung, in quotation marks.
+- 46:05 — "Abu" kept as a name as heard. "get marine" decoded as "get margarine"; "cut port" as "cut a part".
+- 48:55–48:59 — Acts 3–4 passage garbled ("chapter 4 action betting churches all over"); rendered with [unclear], sense preserved.
+- 49:03 — "habalists" decoded as "herbalists" (confirmed at 49:24–49:30).
+- 50:35 — "Pastor EA Ado" decoded as Pastor E. A. Adeboye (Redemption Camp/Open Heavens context makes this near-certain).
+- 51:27 — "notobo prophet" adjective unintelligible; rendered "those prophets who confuse you daily".
+- 51:50 — "holy ghostic strategy" rendered "Holy Ghost strategy".
+- 52:28 — Negation inferred from sense: "Do not let greeting interrupt you… you return back to praying, for you are just charged and on."
+- 53:32–54:03 — Mother illustration Pidgin rendered from sense; approximate.
+- 54:56 — "My mother bet that skill in me" rendered "beat that skill into me" (discipline). Confident in sense.
+- 55:01–55:44 — Grinding trek: place names ("mante", "amaja") unintelligible, left [unclear]; the selling-window economics rendered from sense. Weak passage.
+- 55:46 — "we inculcated with one man" rendered "we were inculcated with something"; weak.
+- 56:15–56:42 — "mo" decoded as moi-moi; "wash the goni" unresolved, left [unclear]; routine rendered from sense.
+- 57:03–57:15 — Lazy-wife passage Pidgin rendered from sense; approximate.
+- 57:25 — Young man's name ("David Mark") uncertain; rendered without the name.
+- 57:45 — "odoges" unresolved; rendered "the real ones are not online".
+- 57:51–57:53 — Ending unintelligible; kept with [unclear]. Weak.
+- 58:14–58:53 — Auntie passage weak: the wife-check wording and outcome partly [unclear]; his wife's name heard only as "faithful" (58:48) and is not published — rendered "my wife".
+- 59:54 — "Pastor Denn" and "auction" (for unction) in skipped banter; name uncertain.
+- 1:00:25 — "oil from the sound" rendered "oil from the sand" (contrast with the rock); could be another word.
+- 1:01:10–1:01:20 — "leaking of honey from three… cosmos construct one around the tree" rendered "licking honey from a tree. Bees construct a comb around the tree." Weak; "IGC" unresolved and dropped.
+- 1:03:04 — "Give me job 2017" decoded as Job 20:17, confirmed by the quotation at 1:04:14.
+- 1:04:05–1:04:12 — Fragment unintelligible; rendered only "Everything is seven services. How can you grow?"
+- 1:04:29–1:05:15 — Wild-honey hunting details and bush-baby passage rendered from sense; leaf/fire details omitted as unclear.
+- 1:06:14 — "very brave teaching" kept as heard; possibly "very brief teaching".
+- 1:07:00–1:07:07 — "yam tubas" decoded as yam tubers; confident in sense.
