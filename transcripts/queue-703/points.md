@@ -1,0 +1,94 @@
+# Notable Points — Lordship in the Realm of the Spirit
+Speaker: Apostle Borngreat Clement · Uploaded 3 May 2026 · Preaching 47:08 – 02:21:45
+
+## Points
+- **Amen is a person** — saying amen is not a church slogan; it enforces the reality of what was heard and puts Jesus' signature upon the hearer.
+- **The kingdom has its own structure** — thrones, dominions, principalities and powers in Colossians 1 are God's kingdom order; thrones are systems and custodians of God's wisdom, not mere seats, and dominions are rulership of territory.
+- **Christ in you versus the crisis** — the mystery hidden from ages is Christ in the believer, so sickness cannot co-reside with Christ; resurrection life is daily, not an Easter ceremony.
+- **The Bible is full of problems** — from darkness in Genesis 1 through Cain, Lamech and Noah, yet men in each dispensation walked with God as if the problems did not exist, because believers are equipped to be more than conquerors.
+- **Lordship in the realm of the spirit** — there are various lord systems; Caesar was lord of his territory and expected no other lord, while Jesus was Lord from the eternal past, the Lamb slain before the foundation of the world.
+- **God raises silent helpers** — Pilate, Nicodemus and Joseph of Arimathea wanted Jesus freed or buried him when the twelve had run; even when trusted people are gone, God raises people who speak one word.
+- **Authority works by submission** — no authority functions without connection to another authority; consecration and surrender to the Holy Spirit come before people come under you, in the home as in the church.
+- **Competing lordships** — alcohol, money, career and other things lord it over a man when he submits to them; there is only one lordship a life should bend under, because that lordship created all things.
+- **Visible and invisible** — Colossians 1:16 crosses heaven/invisible and earth/visible; knowledge and awareness connect the believer to the invisible realm, and the spirit lording over the soul enables holy living.
+- **We have received the Spirit of God** — not the spirit of the world, so nothing connects the submitted believer to other spirits; neglecting the lordship realm is what lets a negative spirit in.
+- **Knowing is awareness** — to know the things freely given is eido, awareness of what already exists; eternal life, righteousness, holiness and divine health are freely given, not laboured for, and awareness of holiness produces holy living.
+- **Righteousness is a gift** — not knowing this makes believers strive, compare and judge one another; legalism and bewitchment pull people from the simplicity of the gospel.
+- **All things created by Him and for Him** — all means all, including the devil created as Lucifer and the believer's past, present and future; what was made for Him is for those in Him on earth, so there is no fear.
+- **The centurion's authority** — he stopped Jesus from coming and trusted the word alone, because he understood command under authority; faith and unbelief are the two things that make heaven marvel.
+- **Submission and priority at home** — wives submit and husbands love; lordship works with priority, and putting husband and family above customers and money lifts the marriage.
+- **Angels and inheritance** — angels are ministering spirits for the heirs of salvation, and the inheritance of the saints in light is carried into villages and environments until darkness disappears.
+- **A sheep under the Shepherd** — sheep have no sense, no opinion and no option of their own; staying under the Lord as Shepherd opens provision, and the believer lives inside the Planner rather than by a five-year plan.
+- **Breakthrough into a favour system** — a breakthrough held and eaten must be broken through again, but sown and looped it becomes a favour system where money meets money.
+- **Building men** — the pastor comes down to people's level and lets others manage even his offering envelope, refusing the lordship of money; raising the next generation is buying the future.
+- **You are a spirit** — born of the Spirit is spirit; spirit cannot be fat, short or locked up, so appearance insults do not define the believer, and sonship is handed over through teaching, not mere childhood.
+- **Like the wind** — people hear only the sound and results of the one born of the Spirit; his source cannot be traced or blocked, and no enchantment or weapon prospers against the new creation.
+- **Before all things, head of the body** — Jesus is before all things and by Him all things consist; He is head of the church with preeminence, and in Him all fullness dwells, so the believer in Christ is inside fullness.
+- **Already reconciled** — reconciliation is past tense and eternal, nothing to do with natural doing; preaching that makes believers feel they still offend God is error, and even finances are reconciled — the quarrel is settled.
+- **Every teaching announces God's mind** — a topic from a prophet-teacher shows what God is doing now; whatever lorded over a life negatively gives way to the lordship of the Holy Spirit and of Jesus.
+
+## Scripture references
+- Revelation 3:14 — "these things saith the Amen" (named/quoted in substance)
+- Colossians 1:16 — all things created by Him and for Him, thrones, dominions, principalities, powers (named/quoted; read repeatedly)
+- Ephesians 6:12 — we wrestle not against flesh and blood (chapter named, quoted in substance)
+- Revelation 4:4 — twenty-four elders round about the throne (in substance)
+- Revelation 5:2-5 — who is worthy to open the book; the Lamb has prevailed (chapter named; he said verse 10, content is verses 2–5)
+- Colossians 1:25-27 — the mystery hid from ages, Christ in you (named verses 25–26, quoted in substance; "Christ in you" is verse 27)
+- Romans 8:37 — more than conquerors (in substance)
+- Genesis 1:2 — darkness upon the face of the deep (in substance)
+- Matthew 7:13-14 — the narrow way (in substance)
+- Revelation 13:8 — the Lamb slain from the foundation of the world (in substance)
+- 1 Corinthians 2:7-8 — hidden wisdom; had they known, they would not have crucified the Lord of glory (in substance)
+- John 3:3 — except a man be born again (chapter named in passing, in substance)
+- John 10:10 — I am come that they might have life (in substance)
+- Matthew 8:8-10 — the centurion, a man under authority (retold/quoted in substance)
+- Ephesians 5:22-25 — wives submit, husband head as Christ is head of the church, husbands love (in substance)
+- Romans 10:9 — confess with thy mouth the Lord Jesus (in substance)
+- Psalm 23:1 — the Lord is my shepherd (named/quoted)
+- 1 Corinthians 2:12 — not the spirit of the world, but the Spirit which is of God (named/quoted)
+- Philippians 3:10 — that I may know Him and the power of His resurrection (quoted in part)
+- 2 Corinthians 5:21 — made the righteousness of God in Him (in substance)
+- 1 John 4:17 — as He is, so are we in this world (in substance)
+- Psalm 82:6 — ye are gods (quoted in part)
+- Mark 6:6 — He marvelled because of their unbelief (in substance)
+- Galatians 3:1 — O foolish Galatians, who hath bewitched you (quoted)
+- Hebrews 1:14 — ministering spirits for the heirs of salvation (named, quoted in substance)
+- Colossians 1:12 — inheritance of the saints in light (in substance)
+- Isaiah 45:4-5 — Cyrus called though he had not known God (in substance)
+- 2 Corinthians 5:17 — if any man be in Christ (fragment, in substance)
+- Genesis 2:7 — God breathed into man and he became a living soul (in substance)
+- John 3:6 — that which is born of the Spirit is spirit (named/quoted)
+- John 3:8 — the wind bloweth where it listeth (quoted)
+- Isaiah 9:6 — unto us a child is born, unto us a son is given (in substance)
+- Numbers 23:23 — no enchantment against Jacob, no divination against Israel (in substance)
+- Isaiah 54:17 — no weapon formed against thee shall prosper (in substance)
+- Colossians 1:17 — He is before all things, and by Him all things consist (quoted)
+- Colossians 1:18 — head of the body, the church, preeminence in all things (quoted)
+- Colossians 1:19 — in Him should all fullness dwell (quoted)
+- Colossians 2:9 — in Him dwelleth all the fullness of the Godhead bodily (in substance, paraphrased to believers)
+- Colossians 1:20 — peace through the blood of His cross, reconciling all things (quoted)
+- Colossians 1:21 — sometime alienated, yet now hath He reconciled (quoted)
+
+## Key quotes
+- "Amen is not a church slogan. Amen is a personality."
+- "Christ cannot be inside you and sickness be inside you."
+- "God put Christ in you so that the crisis out there cannot challenge the Christ in you. It is Christ versus the crisis."
+- "That many are not preaching it does not mean it is not the truth."
+- "No authority functions without being connected to another one."
+- "The shepherd system of God cannot function on the earth without lordship."
+- "Knowledge is what connects you to the realm."
+- "As long as I submit under the lordship of the Holy Spirit in my life, I can never experience another spirit."
+- "What brings the influence of a negative spirit into our lives is that we neglect the lordship realm."
+- "The spirit you submit under actually takes over you."
+- "Until you know you are holy, you cannot live a holy life."
+- "Righteousness is a gift."
+- "What makes authority work is submission under authority."
+- "I do not have any plan; I am inside the Planner."
+- "That first one that comes is called breakthrough, and that breakthrough can be converted to a favour system."
+- "In building men, you come down to their level."
+- "Believe what God says and not what you feel you are."
+- "Spirit cannot be fat, spirit cannot be short, spirit cannot be locked up."
+- "Sonship is handed over through teaching and a process of growth."
+- "If you do not know where the money is coming from, you cannot stop it."
+- "We have been reconciled. This reconciliation is an eternal thing in the eternal realm; it has nothing to do with my doing in the natural."
+- "Every teaching brings direction, and every teaching announces the mind of God in the spirit."

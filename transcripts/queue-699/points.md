@@ -1,0 +1,82 @@
+# Notable Points — How You Can Change Your Season: Belief, Prayer, the Word, Mercy, Seed and the Ministry of the Prophets
+Speaker: Pastor CJ · Uploaded 26 April 2026 · Preaching 19:47 – 01:28:01
+
+## Points
+- **Calm down and receive His love** — Many are trying to love God, but He has already loved us; Jesus remained on the cross out of love, not lack of power, released abundant life and said, "It is finished," yet privileges in Christ must be known and appropriated or a believer still lives defeated.
+- **Belief is your reality** — As a man thinks in his heart, so is he; belief creates possibility, so if you believe you are kidnappable or bulletable, stay in your house, while those who believe otherwise have their reality shaped by that belief.
+- **Choose whose report to believe** — Mixed-up HIV test results made the negative man who believed the positive report start manifesting it, while the positive man who believed nothing was wrong was bubbling; a doctor's cancer report is answered with Dr Jesus' report.
+- **He Himself took it** — Jesus sent no angel and no apostle; He Himself took our infirmities and bore our sicknesses, so He can defend the believer in court before the Father, the Judge, and the Spirit who raised Christ vitalizes the mortal body of the one He dwells in.
+- **All things are possible to him that believeth** — The key words are "believe" and "him," and Jesus said "all things," not "some things"; what you have not found in the word you cannot believe, so search the scriptures and study the word.
+- **Give attention to prayer** — The effectual fervent prayer of a righteous man availeth much; Elijah spoke before the king and then prayed earnestly until heaven locked, and prayed again until rain came, so pray from victory, not for victory, and do not let a word spoken over you lie idle.
+- **Not praying is pride** — "Shall humble themselves" means the man who will not pray thinks he can handle it himself; prayer has no formula of hours and tongues, but is a consciousness of God's presence in everything, down to what to wear, for even the hairs on our head are numbered.
+- **Prayer changes the sentence** — Hezekiah turned his face to the wall and prayed, and God added fifteen years; women received their dead raised to life again by prayer, and nothing is too hard for the Lord, the God of all flesh.
+- **Engage the quick word** — The word of God is quick and powerful, sharper than any two-edged sword, and nothing created is concealed before His eyes, so the secrets of creation, further mathematics, physics inventions and business decisions can be revealed from the word.
+- **Listen to "something told me"** — That something is the voice of the Spirit preventing danger, and the same voice can tell you what to invest in and what to do; notes taken when pastor called out cryptos benefited those who took them and obeyed the time frame.
+- **Everything was made by the word** — All things were made by the Word, so engage the spoken, written and rhema word; the unspoken written word has no power, but spoken words are spirit and life and follow a person, a family and generations, for blessing or for curse.
+- **Keep speaking until the clouds are full** — There is no formula except to keep speaking, "I am rich, I can never be stranded," on posters, in the corridor and in the office, because the earth, spirits and angels work with what they hear, and when the clouds are full of rain it shall surely fall.
+- **Choose your words over your children** — A curse spoken hundreds of years ago still functions because words are spirits, so bless your children to the tenth generation and never speak negative words over them even in discipline, as Pastor Jimmy Odukoya's parents prophesied while flogging.
+- **Engage the mercy of God** — Mercy comes in three dimensions, intervention, restoration and preservation; it gave Joseph favour in prison, led Israel out of Egypt, and turned Jabez from a pauper into a big man.
+- **God is love and cannot withhold** — God functions according to your belief and knowledge of Him as healer, provider and love; He who gave His own Son to be killed cannot withhold anything else, and in Jesus and the Holy Spirit He gave everything and Himself.
+- **Seed and sacrifice move emotion** — Jacob's porridge-for-birthright seed made the later blessing possible, and Isaac needed venison to eat and be glad before blessing; God rates you by what you have to give, so sweeping, washing a toilet, service, time, talent and joyful praise are seeds, not money alone.
+- **A generous gift gains entrance** — Do not go empty-handed to a high-ranking person, even when going to receive; two T-shirts given to his managers at UBA spoke for Pastor CJ and saved his life, because giving without expecting return is loving your neighbour as yourself.
+- **Engage the ministry of the prophets** — By a prophet Israel was brought out of Egypt and preserved, and he who receives a prophet receives a prophet's reward, his words and utterance, which God honours.
+- **Establishment and prosperity** — Believing the Lord establishes the engineer, lawyer and doctor, but believing His prophets prospers them into their own company, a SAN and medical breakthroughs; if nothing has been spoken over you, become your own prophet from the sure word of prophecy.
+- **A prophet raises the dead** — Elijah's and Elisha's dead children revived by a prophet's ministry, a prophet demanded his partner daughter's life back and she revived, and a blind prophet released a woman who had aborted and been barren eleven years to return in nine months with her baby.
+- **Contact with God imparts grace** — A stolen bike reported where a town crier's announcement carried a consequence shows something always follows a contact; likewise an offering on the altar, a word spoken over you and even "Thank you, Jesus" impart a grace, so you cannot meet God and remain normal.
+
+## Scripture references
+- John 10:10 — life more abundantly (quoted in substance, reference not named)
+- John 19:30 — "It is finished" (quoted in substance, reference not named)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (named and read)
+- Isaiah 53:1 — whose report have you believed (quoted in substance, reference not named)
+- Matthew 8:17 — Himself took our infirmities and bare our sicknesses (quoted in substance, reference not named; Isaiah 53:4 wording)
+- Romans 8:11 — the Spirit that raised Christ shall vitalize your mortal body (named and quoted in substance)
+- Mark 9:23 — all things are possible to him that believeth (named and read, repeated in substance)
+- John 5:39 — search the scriptures (quoted in substance, reference not named)
+- James 5:16-18 — effectual fervent prayer; Elias prayed earnestly; heaven gave rain (named and read)
+- 1 Kings 17:1 — Elijah's word locking heaven (quoted in substance, reference not named)
+- 2 Chronicles 7:14 — humble themselves and pray; heal their land (named and read)
+- Matthew 10:30 — hairs of your head are numbered (quoted in substance, reference not named; Luke 12:7 parallel)
+- Proverbs 3:6 — in everything acknowledge God (quoted in substance, reference not named)
+- 2 Kings 20:5-6 — Hezekiah's prayer and fifteen years added (retold in substance, reference not named; Isaiah 38 parallel)
+- Hebrews 11:35 — women received their dead raised to life again (named and read, repeated in substance)
+- Jeremiah 32:27 — is there anything too hard for me (quoted, attributed to Jeremiah)
+- Hebrews 4:12-13 — the word of God is quick and powerful; nothing created is concealed (named and read, with a paraphrase translation)
+- John 1:1-3 — in the beginning was the Word; all things were made by him (named and read)
+- John 6:63 — the words that I speak are spirit and life (quoted, later named)
+- Ecclesiastes 11:3 — clouds full of rain shall fall (quoted in substance, reference not named)
+- Acts 10:38 — God anointed Jesus of Nazareth with the Holy Ghost and with power (quoted in substance, reference not named; Luke 4 alluded)
+- Romans 8:28 — all things work together for my good (quoted in substance, reference not named)
+- Genesis 39:21 — the Lord was with Joseph and shewed him mercy (named and read)
+- Exodus 15:13 — in thy mercy thou hast led forth the people (named and read)
+- Matthew 19:26 — with God all things are possible (quoted in substance, reference not named)
+- 1 John 4:8 — God is love (quoted in substance, reference not named)
+- Romans 8:32 — He that spared not His own Son (quoted in substance, reference not named)
+- 1 Chronicles 4:9-10 — Jabez prayed and was enlarged (retold in substance, reference not named)
+- Genesis 25:33 — birthright exchanged for porridge (retold in substance, reference not named)
+- Genesis 27:3-4 — venison, that my soul may bless thee (named, retold in substance)
+- Psalm 100:1 — make a joyful noise unto the Lord (quoted in substance, reference not named)
+- Proverbs 18:16 — a generous gift gains entrance (named, read in the Passion Translation)
+- Matthew 22:39 — love your neighbour as yourself (quoted in substance, reference not named)
+- Hosea 12:13 — by a prophet the Lord brought Israel out of Egypt (named and read)
+- Matthew 10:41 — receiveth a prophet shall receive a prophet's reward (quoted in substance, reference not named)
+- 2 Chronicles 20:20 — believe in the Lord, so shall ye be established; believe his prophets, so shall ye prosper (named and read)
+- Deuteronomy 28:12 — lend to nations and not borrow (quoted in substance, reference not named)
+- 2 Peter 1:19 — the sure word of prophecy (quoted in substance, reference not named)
+- 1 Kings 17:22 — the soul of the child came into him again (named and read)
+- 2 Kings 4:35 — the child sneezed seven times and opened his eyes (named and read)
+- Job 1:21 — the Lord giveth and the Lord taketh away (quoted in substance and rejected, reference not named)
+
+## Key quotes
+- "Calm down and receive His love; do not stress yourself trying to love Him, because He has already loved us."
+- "What you believe in your heart is your reality."
+- "If you do not know a thing, you cannot believe a thing, and if you do not believe a thing, it cannot work for you."
+- "You are not praying for victory; you are praying from victory."
+- "Prayer is a consciousness of God and His presence in everything you do."
+- "The written word has no power until you voice it over your life."
+- "Words are spirits, so a blessing spoken today can follow your children for generations."
+- "God rates you according to what you have to give, not according to what you gave."
+- "A generous gift can save your life."
+- "Believing the Lord establishes you, but believing His prophets prospers you."
+- "If nothing has been spoken over you, become your own prophet."
+- "You cannot meet with God and remain normal."

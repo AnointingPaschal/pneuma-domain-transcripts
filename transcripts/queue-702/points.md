@@ -1,0 +1,115 @@
+# Notable Points — The Ischus Dimension: Power, Efficiency and the New Creation
+Speaker: Apostle Borngreat Clement · Uploaded 30 April 2026 · Preaching 00:01 – 01:59:38
+
+## Points
+- **Write it down** — the Holy Spirit talks to a man who is ready with writing material; the brain is too small to contain what God speaks per time, but a man who writes can be trusted with generational information.
+- **Kratos is invisible power** — it brings immunity and invisibility, as with Daniel among the lions and Jesus walking on the water; stay on the altar until dunamis rises and forms kratos, or attack will finish a gift-only ministry.
+- **Dunamis and exousia** — dunamis is inherent power received at the new birth; exousia is delegated authority, and dunamis finds higher expression through the authority a man submits to, as the centurion under authority understood.
+- **Episkiazo overshadows** — the overshadowing power can sit on circumstances, so that a man's word carries weight and attackers are absorbed, as in the armed-robber illustration.
+- **Hearing God by imagination** — Jehovah Shammah is already at your destination; the Word is paint, the Holy Ghost is the painter, and you supply the picture of your future for Him to stamp.
+- **Who sent you** — results are a function of who sent you; Moses asked which god had sent him, Jesus was sent with the Spirit without measure, and the believer is complete in Christ, waiting only for revelation in the mind.
+- **The ischus dimension** — in Ephesians 1:19 the working is kratos and the mighty is ischus; the dimensions are interwoven, so prayer and fasting are sustained until everything is stirred at the same time.
+- **Do not build ministry on gifts** — make sure there is a calling and the backing of heaven, stir the inherent power to clear your environment, and do not gather rebels and call it a church.
+- **Demons seek accommodation** — a cast-out demon returns with seven others; greater is He that is in you, and anagkazo compels people into church and customers into business without signboards.
+- **The resident anointing** — 1 John 2:20 and 27 give a resident anointing, not a visiting consultant; agree you have it, stop looking elsewhere, and let it teach you to study and pray.
+- **Ischus is efficiency** — the lack of efficiency causes failure that men then blame on God; ischus walks with the character of the personality you call, and consistency is where it works.
+- **Angel-conscious, not demon-conscious** — God gave His angels charge over you; what you host in your mind is what you meet, so visualise the good end of the journey.
+- **Announcement attracts both kingdoms** — consistency draws heaven and Satan; occultic approaches and marketing offers at the point of announcement, as with Jesus at Jordan, must be refused.
+- **It is written, it is said** — Satan fears the spoken rhema, not letters alone; fasting requires available food refused, and every good gift comes from above, for Satan only manages God's gifts.
+- **Melchizedek before Sodom** — communion before the negotiation gave Abraham his answer to "give me the souls"; the tenth is one-and-zero multiplication, and Abraham believed God as a Gentile.
+- **Do not back up** — Terah settled where the yam was big and died; Lot was necessary for redemption, and Jesus chose a lineage with Tamar, Rahab, Ruth and Bathsheba so background is no excuse.
+- **Calling versus morality** — Jacob was chosen though Esau was blessed; Rachel stole Laban's gods and her line was cut off, while the slave girls' children were counted in the house.
+- **The new creation ends pride** — neither circumcision nor uncircumcision avails anything; new wine cannot go into old wineskins, and law and grace cannot stay in the same house.
+- **Threefold salvation** — the spirit is saved and merged with the Holy Ghost, the soul is renewed daily by learning, and the body will put on immortality; flesh is the unrenewed mind.
+- **Arrabon, the down payment** — the Holy Spirit is the earnest of the inheritance; know the truth and it will make you free, balanced with practical care, food and exercise.
+- **Develop skill** — be strong (dunamoo) in the strength of His ischus: efficiency in engineering, singing, business, prophesying and teaching, like a sharpened cutlass felling a tree in one strike.
+- **Consistency over posters** — God's announcement in five seconds outweighs years of poster competition; stay where God put you, watch your motive, surrender, and leave religion alone.
+- **Grace is not a licence** — grace is not a licence to sin, and the prophetic is a means to an end, so that a person believes God is with His servant and knows him.
+
+## Scripture references
+- 2 Timothy 4:13 — send me my parchment and especially my books (quoted in substance)
+- Daniel 6:22 — God sent His angel and shut the lions' mouths (in substance)
+- Acts 9:8 — Paul opened his eyes and saw no man (in substance)
+- Matthew 14:25-27 — Jesus walking on the water (in substance)
+- Luke 10:19 — I give unto you power, exousia (quoted in substance)
+- Mark 16:18 — lay hands on the sick (quoted in substance)
+- Matthew 8:9 — a man under authority, with Luke 7:8 (quoted in substance)
+- Ezekiel 48:35 — Jehovah Shammah, the LORD is there (name explained)
+- Proverbs 23:7 — as a man thinketh in his heart (quoted in substance, used twice)
+- Jeremiah 29:11 — I know the thoughts that I think (quoted in substance)
+- 1 Corinthians 2:16 — we have the mind of Christ (quoted in substance)
+- Mark 16:15 — go into the whole world (quoted in substance)
+- Exodus 3:13-14 — who shall I say sent me (in substance)
+- John 20:21 — as my Father has sent me, so have I sent you (quoted in substance)
+- John 3:34 — the Spirit without measure (quoted in substance)
+- Colossians 2:9-10 — the fullness of God, complete in Christ (book named, quoted in substance)
+- Ephesians 1:19 — the exceeding greatness of his power, kratos and ischus (named and read)
+- Matthew 12:45 — the demon returns with seven others, with Luke 11:26 (quoted in substance)
+- 1 John 4:4 — greater is he that is in you (quoted in substance)
+- Luke 14:23 — compel them to come in, anagkazo (quoted in substance)
+- 1 John 2:20 — an unction from the Holy One (named, quoted in substance)
+- 1 John 2:27 — the anointing abideth in you (named, quoted in substance)
+- Psalm 91:11 — He gave His angels charge over me (quoted in substance)
+- Matthew 3:17 — this is my beloved Son (quoted in substance)
+- Matthew 4:3 — turn this stone to bread (quoted in substance)
+- John 6:35 — I am the bread of life (alluded to in substance)
+- Matthew 4:1 — led by the Spirit into the wilderness (in substance)
+- Matthew 4:2 — when he had fasted, he was hungry (quoted in substance)
+- Matthew 4:4 — it is written, with Deuteronomy 8:3 (quoted in substance)
+- Matthew 4:7 — it is written again, with Deuteronomy 6:16 (quoted in substance)
+- Matthew 4:10 — worship the Lord thy God only, with Deuteronomy 6:13 (quoted in substance; his "it is said" claim noted)
+- James 1:17 — every good and perfect gift from above (quoted in substance)
+- Genesis 14:14-16 — Abraham defeats Chedorlaomer and recovers Lot (in substance)
+- Genesis 14:21 — give me the souls (quoted in substance)
+- Genesis 14:18-20 — Melchizedek's bread, wine, blessing and the tenth (quoted in substance)
+- Hebrews 7:1-3 — Melchizedek, king of Salem, king of peace (in substance)
+- 1 Corinthians 12:8-10 — nine gifts of the Holy Ghost (in substance)
+- Galatians 5:22-23 — nine fruit of the Spirit (in substance)
+- Genesis 15:5 — look toward heaven and tell the stars (in substance)
+- Genesis 11:31-32 — Terah settles in Haran, with Genesis 12:1 (in substance; Terah-first reading kept as spoken)
+- Genesis 11:28 — Haran, Lot's father, dies (in substance)
+- Genesis 12:4-5 — Abraham takes Lot with him (in substance)
+- Genesis 19:5-8 — Sodom's demand and Lot's daughters (in substance)
+- Matthew 25:1-2 — ten virgins, five wise and five foolish (in substance)
+- Genesis 19:30-38 — Lot's daughters in the cave (in substance)
+- Genesis 9:20-23 — Noah's drunkenness (in substance)
+- Matthew 1:3-6 — Tamar, Rahab, Ruth and Bathsheba in the genealogy (in substance)
+- Genesis 38:27-30 — Perez and Zerah born to Tamar (in substance)
+- Malachi 1:2-3 — Jacob I loved, Esau I hated, with Romans 9:13 (quoted in substance)
+- Genesis 27:38-40 — Esau's cry and the breaking yoke (quoted in substance)
+- Genesis 33:8-11 — Esau already blessed (in substance)
+- Genesis 31:19 — Rachel steals Laban's gods (in substance)
+- Genesis 31:34-35 — the gods hidden, her menses pleaded (in substance)
+- Genesis 30:3-13 — Bilhah and Zilpah bear children (in substance; his lineage claim kept as spoken)
+- Genesis 15:6 — Abraham believed God (quoted in substance)
+- Galatians 6:15 — neither circumcision nor uncircumcision, a new creature (quoted in substance)
+- Matthew 9:17 — new wine in old wineskins (quoted in substance)
+- Galatians 4:30 — cast out the child of the bondwoman (quoted in substance)
+- Genesis 25:22-23 — Jacob and Esau struggle in the womb (in substance)
+- Genesis 32:28 — Jacob named Israel, with Genesis 33:4 (in substance)
+- Galatians 5:16 — walk in the Spirit (quoted in substance)
+- 1 Corinthians 6:17 — joined to the Lord, one spirit (quoted in substance)
+- Romans 12:2 — transformed by the renewing of the mind (quoted in substance)
+- 1 Corinthians 15:53 — this mortal must put on immortality (in substance)
+- Matthew 11:28 — come unto me and I will give you rest (quoted)
+- Romans 5:8 — while we were yet sinners (quoted in substance)
+- Ephesians 2:9 — not of works, lest any man boast (quoted in substance)
+- Matthew 11:29 — learn of me, rest unto your souls (quoted in substance)
+- Ephesians 1:13-14 — arrabon, the earnest of the inheritance (named)
+- John 8:32 — the truth shall make you free (quoted in substance)
+- Ephesians 6:10 — be strong in the Lord, dunamoo and ischus (quoted)
+- 2 Thessalonians 1:9 — everlasting destruction from the glory of his power, ischus (read aloud and repeated)
+- Romans 6:1-2 — grace is not a licence to sin (in substance, brief aside)
+
+## Key quotes
+- "Your hand and pen are more dangerous than your brain."
+- "But your brain is too small to contain what God can speak per time."
+- "Make sure there is a calling and the backing of heaven."
+- "The lack of efficiency causes us to fail many times, and then we oppose God afterwards and say God disappointed us."
+- "So ischus is the power of efficiency."
+- "That means ischus supplies efficiency to dunamis."
+- "Satan does not give anybody a gift; he has no gift he can give."
+- "Flesh is your unrenewed mind."
+- "When ischus is not in a place, what do you have? Chaos; that is hell."
+- "So grace is not a licence to sin."
+- "Leave religion alone."

@@ -1,0 +1,101 @@
+# Notable Points — The Realm of the Spirit: Thrones, Dominions, Principalities and Taking Territory
+Speaker: Apostle Borngreat Clement · Uploaded 27 April 2026 · Preaching 28:22 – 03:11:34
+
+## Points
+- **A perverted generation loves darkness** — messages focused on the devil and people's problems trend and make ministry popular, but the series stays on the realm of the spirit and the light.
+- **Jesus came to give life** — inside that life is a template and programming placing the believer in a perimeter of results, not in suffering and fighting one another.
+- **Announcement brings battle** — the Father's beloved-Son announcement at the baptism drew the tempter; being announced as an apostle brings fresh battle, and manifestation follows Jesus' template, not posters.
+- **Satan manipulates seed** — since Genesis 3:15 he has watched for the seed that would bruise his head; a prophetic word must be protected and sacrificed for to reach peak manifestation.
+- **Giants then and now** — fallen angels polluted the earth with giants in Genesis 6, the lineage of Goliath; today's giants are intellectual and systemic, in population, fuel-price and government systems that impoverish people.
+- **Preach the finished work** — Jesus has died and resurrected and must be preached in that form; our kingdom is more real than the kingdom of darkness.
+- **Do not build ministry on gift** — trending, short videos and a new favourite preacher every season are a wrong foundation; young ministers must be raised on the Word, dead to trend.
+- **Matthew 1:18 and the higher power** — Mary, pledged but not yet come together with Joseph, was pregnant by the Holy Ghost, Jesus' Father; the overshadowing is a higher class of power than the dunamis commonly known.
+- **Religion versus Christ** — the word knows its target, and the anointing that heals leaves an abiding deposit; there is no need to keep asking for more anointing.
+- **Light is the kingdom's capital** — in Him was life and the life was the light of men; believers are light personalities, and light hosted in the mind of the soul forms a perimeter against doubt.
+- **Three corridors** — faith, anointing and glory are corridors of the realm, entered by knowing Him, not merely having Jesus as one has a phone or car without knowing its functions.
+- **Fatherhood, not only godhood** — God is God of all flesh but Father only to the born again, who can now call Him Abba Father with access.
+- **The Father's house is in Christ** — John 14's house and many mansions are not physical buildings; the prepared place was received at Pentecost, and believers worldwide are in one house called Christ.
+- **Two kingdoms** — Ephesians 6:12 describes the darkness structure beginning at principalities, while Colossians 1 describes our kingdom of thrones, dominions, principalities and powers created by and for Christ.
+- **Image of the invisible God** — to see how God looks, look at Jesus; whoever has seen the believer has seen Christ, the express image.
+- **No longer the only Son** — after the resurrection Jesus is not the only Son; teaching and songs that keep Him so should expire as believers grow, or a man is dumped in religion.
+- **Approval brings attack** — every approval draws persecution; yielding in prayer and obedience can alter the timing of a programmed accident.
+- **The word does not return void** — demons mimic Isaiah 55: a projected death does not go back, so believers must be strong and obedient.
+- **Wilderness suspension is not fasting** — Jesus and Moses were suspended in an atmosphere with no restaurant; fasting proper is abstinence, and gossiping through a food fast is wasting, not fasting.
+- **Melchizedek before the king of Sodom** — Abraham was strengthened before Satan's bargain of money for souls; do not spend gathered strength fighting others before your own announcement battle.
+- **Channel everything through Him** — believers cannot please God by themselves; enter inside the One who pleases Him, through whom all things can be done.
+- **Love the person, hate wrong teaching** — God so loved the world; following fathers without insulting them keeps a ministry alive, for a fighting mouth stops it.
+- **A creature cannot dictate to a creator** — Jesus created Lucifer and the lower angels now demons, and the Father created trees, mountains and seas, so shrine and marine partnerships cannot harm one who knows who he is.
+- **Thrones are a structure** — the twenty-four elders and the Lamb in the midst of the throne show a department and ranking of heaven; elders are custodians of secrets met in secret prayer, study and fasting.
+- **Faith attracts faithfulness** — your trust in God is faith, and God's response to that trust is faithfulness; thanksgiving and gratitude for little things keep a man going far.
+- **Already come to Mount Zion** — Hebrews 12 places the believer already in heaven, in the church of the firstborn, with angels the least; meditating on this lets a preacher see where people are.
+- **Time is compressed in the eternal realm** — hours of teaching can be received in seconds, and Philip's being caught away shows the spiritual method for what cannot be done naturally.
+- **Miracles are practised in secret** — Cana followed secret practice at home; do not import guest ministers prematurely or retire early from presence in business and ministry.
+- **Dominion is territorial** — every territory has a prince of the power of the air, as Persia had; interacting with God's dominion tabernacles heaven's glory over work and business.
+- **Consistency and focus** — a consistent, repetitive approach to the things of the Spirit, hand on the plough without looking back, keeps a man fit for the kingdom and registered with dominion.
+- **Sensitivity and atmosphere** — as with Father Mbaka's Sanctus music, atmosphere and sensitivity govern what a territory receives.
+- **Landlord jurisdiction** — owning landed property gives jurisdiction; the earth is given to the children of men to represent heaven on it.
+- **Principalities harvest territory** — princes and dominions win territories and hand over, then principalities harvest resources, including human resources, exploiting lineage weaknesses.
+- **The pull-him-down mindset** — territorial princes regulate a place's mindset and economy, as in Nsukka, funding burials but not marriages or businesses; if they get the territory, they get men.
+- **Marriage and hometown legalities** — traditional-wedding libation, dowry wisdom and house-warming legalities are ordinances to handle wisely, because Satan works on legalities.
+- **General, governor, executors** — a principality is a general fighting for territory, dominion is the governor, and powers execute; in God's realm angels fight, engaged on the altar of intercession.
+- **Members' businesses take territory** — bread, stores, a hospital, restaurant, school, poultry and pure water are presented as territory-taking when bet on prayer.
+- **Three territory keys** — prayer in the Word, landed property, and affiliation to a fatherhood ground that has succeeded.
+- **Firstfruits and the wedding gift** — first income must not be eaten; tithing the whole wedding gift and sowing the rest was given as the ordinance behind a prosperous marriage.
+- **Next teachings promised** — seven dimensions of lordship next Sunday, then the hierarchy of angels and how powers work with them, released on the altar of prayer.
+
+## Scripture references
+- Colossians 1:16 — by Him all things created, thrones, dominions, principalities, powers (named and quoted)
+- John 10:10 — He came to give life (quoted in substance)
+- Matthew 3:17 — This is my beloved Son, in whom I am well pleased (quoted)
+- Matthew 4:1-3 — led of the Spirit into the wilderness; If thou be the Son of God (quoted)
+- Genesis 3:15 — seed of the woman bruising Satan's head (quoted in substance)
+- Genesis 6:1-4 — fallen angels, daughters of men, giants (quoted in substance; chapter numbers missaid as spoken)
+- Matthew 1:18 — espoused, pregnant by the Holy Ghost (quoted in King James, Passion and NIV wordings)
+- 1 John 2:27 — the anointing abideth (quoted in substance)
+- John 1:4 — in Him was life, and the life was the light of men (quoted)
+- Matthew 5:14 — ye are the light of the world (quoted in substance)
+- Psalm 36:9 — in thy light shall we see light (quoted)
+- Philippians 3:10 — that I may know Him (quoted in substance)
+- Jeremiah 32:27 — God of all flesh (quoted in substance)
+- Romans 8:15 — Abba Father (quoted in substance)
+- John 14:1-2 — Father's house, many mansions, I go to prepare a place (quoted)
+- John 14:10 — the Father in Me (quoted in substance)
+- Luke 24:49 — tarry until endued with power from on high (quoted in substance)
+- Acts 1:8 — ye shall receive power when the Holy Ghost is come (quoted)
+- Acts 2:1 — day of Pentecost fully come (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, a new creation (quoted)
+- Ephesians 6:12 — principalities, powers, rulers of darkness (quoted)
+- Colossians 1:15 — image of the invisible God, firstborn of every creature (quoted)
+- John 14:8-9 — he that hath seen Me hath seen the Father (quoted)
+- John 3:16 — only begotten Son; God so loved the world (quoted in substance)
+- Isaiah 55:10-11 — the word shall not return void (quoted in substance)
+- Genesis 14:18-21 — Melchizedek's bread and wine; king of Sodom's bargain (quoted in substance)
+- Philippians 4:13 — I can do all things through Christ (quoted in substance)
+- John 8:12 — light of the world (quoted in substance)
+- Genesis 1:26 — image and likeness (quoted in substance)
+- Revelation 4:4 — twenty-four elders around the throne (quoted in substance)
+- Revelation 7:17 — the Lamb in the midst of the throne (quoted)
+- Hebrews 12:22-23 — Mount Zion, church of the firstborn, spirits of just men made perfect (quoted)
+- Matthew 26:13 — the alabaster box remembered (quoted in substance)
+- John 18:10 — Peter's knife and the ear (quoted in substance)
+- Revelation 5:5 — the Lamb worthy to open the book (quoted in substance)
+- Psalm 23:6 — goodness and mercy shall follow me (quoted in substance)
+- Acts 8:39-40 — Philip caught away (quoted in substance)
+- John 2:4 — My time has not come (quoted in substance)
+- Acts 9:4 — Why persecutest thou Me? (quoted)
+- Ephesians 2:2 — prince of the power of the air (quoted in substance)
+- Daniel 10:13 — prince of Persia (quoted in substance)
+- Luke 9:62 — hand to the plough, looking back (quoted)
+- Psalm 115:16 — earth given to the children of men (quoted)
+- Proverbs 24:16 — a just man falleth seven times (quoted)
+- 1 Timothy 6:12 — fight the good fight of faith (quoted in substance)
+
+## Key quotes
+- "People love darkness more than light."
+- "You do not build ministry on gift and anointing."
+- "A creature cannot dictate to a creator."
+- "Your trust in God is called faith. When God responds to your trust, it is called faithfulness."
+- "Your own problem is that you do not appreciate little things, and that is why you cannot go far."
+- "If they get the territory, they will get men."
+- "Satan works on legalities."
+- "Fight your good fight of faith."

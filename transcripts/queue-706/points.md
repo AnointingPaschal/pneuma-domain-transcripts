@@ -1,0 +1,120 @@
+# Notable Points — How to Enjoy the Lordship of the Lord: Truth, Time, Creation and the Shepherd's Sheep
+Speaker: Apostle Borngreat Clement · Uploaded 4 May 2026 · Preaching 18:12 – 03:11:55
+
+## Points
+- **Sense the atmosphere** — a Christian who cannot sense the environment will struggle with the presence; do not force ministry, for God is an easy God and ministry is not packaging.
+- **Awareness, not absence** — Jacob's problem at Bethel was that he did not know the Lord was in the place; the spirit realm is the believer's heritage, birthright and environment.
+- **Quietness and discipline to receive** — communication and constant talking leak the energy of the Spirit; discipline generates anything of the spirit, and training is for reigning.
+- **Christ-consciousness over demon-consciousness** — know thrones, dominions, principalities and powers in our own realm rather than majoring on Satan's hierarchy in Ephesians 6.
+- **Head and not the tail** — be more conscious of what God said about you than of men's opinions; Jacob, come to Egypt for food, blessed Pharaoh from the presence he carried.
+- **The lordship of the truth** — John 8:32, truth exercising dominion in a territory; render to Caesar and to God, stop faking it, and submit and surrender, for submission without surrender is easier.
+- **The Word is final authority** — against a doctor's six-month sentence, eternal life; the three Hebrew men would rather die than bow; faith is not manipulation in ministry finance, tithing and sowing secure the work, and the finished work of Christ stands.
+- **The lordship of creation** — command rain and the elements, and even tell God no by revelation; Joshua commanded the sun, Moses the ground over Korah, and Paul stopped the viper's venom by switching consciousness.
+- **Receive the prophet himself** — love for container and content must balance; the spirit of a prophet is subject to the prophet, and intimacy, that I may know Him, comes before wanting what God has.
+- **Honour fathers and elders** — ordinances and hierarchy are not eye-service; a season of access to fathers is entered by honour, seed and becoming protocol, as in the Enenche and Dunamis illustrations.
+- **The lordship of time** — God steps out of eternity and lords it over time: Sarah bore Isaac past menopause, triplets came after about four years of waiting, travel time is compressed, and Philip was caught away by the same Spirit that raised Jesus.
+- **Environment matters** — conception, encounters and angelic visitation extend to the household; check the environment, keep the Gym-Tonguing altar, and men ought always to pray.
+- **The lordship of the Church** — Colossians 1:16, all things created by Jesus and for Him and for the Church; the same Lord over all is rich to all that call on Him, with dominion over sickness, poverty and evil.
+- **Born again by lordship, not by confessing sin** — Romans 10:9, confess the Lord Jesus; the centurion recognised lordship and miracles followed, while sin-consciousness under law increases sin and grace disables it.
+- **One-man representation** — Colossians 2, the handwriting nailed to the cross; David won and Israel won; by one man's disobedience sin entered and by one man's obedience many are made righteous.
+- **Himself took our infirmities** — Isaiah 53:4; taking what Jesus took is arrogance and ignorance, so look daily at the cross and be transformed; sixteen years without an injection.
+- **Grafted in by grace** — Jesus came to the lost sheep of Israel, His own received Him not, and Gentiles, the wild olive tree, were given power to become sons; accepted in the Beloved, with no guilt and no condemnation.
+- **Already come to Mount Zion** — Hebrews 12:22, you are there now, not marching to Zion; redemption brought you there and effort cannot, and the labourers in the vineyard show the gospel is not steps.
+- **Psalm 22 before the cross, Psalm 23 after** — Isaiah 53 before, Isaiah 54 after; the Lord is my shepherd is for the resurrected new-creation people, and sheep are designed only to hear the shepherd's voice.
+- **He maketh, He leadeth, He restoreth** — paths plural, righteousness singular, a personality and a place, not a doing; He leads for His name's sake, not yours, and will not drag His name in the mud.
+- **Rod and staff** — the rod becomes a staff through encounter, as Jacob leaned on his staff; a verse meditated into rhema is leaned on, angels have charge over you, and whatever concerns you concerns Him.
+- **Lamb to Lion** — Christ is no longer Lamb on the throne but Lord and Lion, coming for a lion church; genuine apostleship makes men see dimensions in popular verses.
+- **Battle of place** — Michael fought until no place was found for the devil, so give no place to the devil and know your place in the secret place and in Zion.
+- **Three characteristics of sheep** — no sense of their own, for God turns wise men backward and uses foolish things; no opinion, for my sheep hear my voice and will not follow a stranger; and no weapon, for they cannot defend themselves and depend wholly on the shepherd.
+- **Swift obedience** — consistent prayer makes the spirit sharp and malleable in God's hand, so when God says move you do not drag until evil catches you; dull flesh will grow where prayer is neglected.
+
+## Scripture references
+- Genesis 28:12 — angels ascending and descending (named as Genesis 28, quoted in substance)
+- Genesis 28:16 — the Lord is in this place, and I knew it not (quoted in substance)
+- Psalm 82:5 — they know not, neither will they understand (named as Psalm 82, quoted in substance)
+- Colossians 1:16 — thrones, dominions, principalities, powers created by Him and for Him (named and quoted in substance)
+- Ephesians 6:12 — principalities and powers of the satanic kingdom (named as Ephesians 6, referred to)
+- Deuteronomy 28:13 — the head, and not the tail (quoted in substance)
+- Genesis 47:7 — Jacob blessed Pharaoh (quoted in substance)
+- John 8:32 — ye shall know the truth, and the truth shall make you free (named and quoted)
+- Matthew 22:21 — render to Caesar and to God (quoted in substance)
+- Daniel 3:16-18 — Shadrach, Meshach and Abednego refuse to bow (in substance)
+- Daniel 6:10 — Daniel praying toward Jerusalem (in substance)
+- 1 Kings 18:21 — if the Lord be God, follow him (quoted in substance)
+- John 3:16 — named only as an example, not expounded
+- 1 Corinthians 14:32 — the spirit of the prophets is subject to the prophets (quoted in substance)
+- Matthew 10:41 — he that receiveth a prophet (quoted in substance)
+- Philippians 3:10 — that I may know him (quoted in substance)
+- Joshua 10:12-14 — sun, stand thou still (announced as 10:14, words read are 10:12)
+- Numbers 16:31-33 — the ground swallowed Korah (in substance)
+- Acts 28:3-6 — Paul and the viper (in substance; preacher said Patmos, true place Malta)
+- Genesis 21:1-2 — Sarah bore Isaac in her old age (in substance)
+- Acts 9:3-7 — light shone on Paul and his companions (in substance)
+- Luke 18:1 — men ought always to pray (quoted in substance)
+- Acts 8:39-40 — Philip caught away (in substance)
+- Romans 8:11 — the Spirit that raised Jesus dwelleth in you (named, quoted in substance)
+- Romans 10:12 — the same Lord over all is rich unto all that call upon him (named and quoted)
+- Matthew 8:7-10 — the centurion, Lord, speak the word only (named and quoted)
+- Romans 10:9 — confess with thy mouth the Lord Jesus (named and quoted)
+- Colossians 2:14-15 — handwriting of ordinances nailed to the cross (named and quoted in substance)
+- 2 Corinthians 5:21 — he hath made him to be sin for us (quoted in substance)
+- 1 Samuel 17:8-10 — Goliath's one-man challenge (in substance)
+- Romans 5:12 — by one man sin entered into the world (named, quoted in substance)
+- Romans 5:19 — by the obedience of one shall many be made righteous (quoted in substance)
+- Isaiah 53:4 — himself took our infirmities (named and quoted)
+- Mark 6:6 — he marvelled because of their unbelief (quoted in substance)
+- Romans 11:17 — the wild olive tree grafted in (in substance)
+- Matthew 15:24 — sent to the lost sheep of the house of Israel (quoted in substance)
+- Matthew 22:1-14 — the wedding feast parable (retold in substance)
+- John 1:11-12 — as many as received him, power to become the sons of God (quoted in substance)
+- Ephesians 1:6-7 — accepted in the beloved, redemption (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ (quoted in substance)
+- Matthew 20:1-16 — labourers in the vineyard (retold in substance)
+- Revelation 7:9 — a great multitude of all nations (in substance)
+- Romans 8:32 — he that spared not his own Son (quoted in substance)
+- Hebrews 12:22 — ye are come unto mount Sion (quoted in substance)
+- Psalm 23:1 — the LORD is my shepherd; I shall not want (quoted)
+- Psalm 22:1-2 — my God, my God, why hast thou forsaken me (quoted in substance)
+- Luke 15:4-7 — the lost sheep and the ninety-nine (in substance)
+- Hebrews 5:12 — when ye ought to be teachers (quoted in substance)
+- Psalm 23:2 — he maketh me to lie down in green pastures (quoted)
+- Psalm 23:3 — he leadeth me in the paths of righteousness for his name's sake (quoted)
+- Psalm 23:4 — thy rod and thy staff they comfort me (quoted)
+- Isaiah 64:6 — all our righteousnesses are as filthy rags (quoted in substance)
+- Galatians 3:28 — neither Jew nor Greek (in substance)
+- Colossians 3:11 — neither barbarian, Scythian (in substance)
+- Genesis 3:6 — she gave also unto her husband with her (named, quoted in substance)
+- Hebrews 11:21 — leaning upon the top of his staff (in substance)
+- Psalm 91:11 — he shall give his angels charge over thee (quoted in substance)
+- Psalm 138:8 — the LORD will perfect that which concerneth me (quoted in substance)
+- Revelation 5:5-6 — the Lion and the Lamb (preacher said Revelation 4)
+- Ephesians 3:9 — to make all men see (quoted in substance)
+- Psalm 23:5 — thou preparest a table before me (quoted)
+- Psalm 23:6 — surely goodness and mercy shall follow me (quoted)
+- Revelation 12:7-9 — Michael fought the dragon, no place found (in substance)
+- Ephesians 4:27 — neither give place to the devil (quoted in substance)
+- Psalm 91:1 — he that dwelleth in the secret place (quoted in substance)
+- Isaiah 44:25 — frustrateth the tokens of the liars (self-corrected to 44:25)
+- 1 Corinthians 1:27 — God hath chosen the foolish things of the world (quoted in substance)
+- John 10:5 — a stranger will they not follow (quoted in substance)
+- John 15:16 — ye have not chosen me, but I have chosen you (quoted in substance)
+- John 10:27 — my sheep hear my voice (quoted)
+- Luke 2:49 — I must be about my Father's business (quoted in substance)
+
+## Key quotes
+- "Do not ever be a Christian who is not environment-sensitive."
+- "God is an easy God. That is why I flow with Him."
+- "If ministry is by packaging, count me out of it."
+- "You can submit without surrendering. Submission is easier."
+- "Be more conscious of God than men."
+- "Grace does not mean relax."
+- "Environment matters."
+- "Satan was created for you."
+- "No one is born again by confessing sin."
+- "Any sickness in your body now is a lot of ignorance and arrogance."
+- "I am a son; this is the gospel."
+- "You are there now. You are not marching to Zion."
+- "Righteousness is not a doing; it is a place, a right standing that we have with God now."
+- "He leads for His own name's sake, not yours."
+- "My sheep hear my voice, and I know them, and they follow me."
+- "Consistent prayer makes you malleable in God's hand. It makes your spirit sharp."

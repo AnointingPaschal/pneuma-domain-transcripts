@@ -1,0 +1,106 @@
+# Notable Points — The Lordship Realm: Truth, Creation, Time, Death and the Church
+Speaker: Apostle Borngreat Clement · Uploaded 3 May 2026 · Preaching 01:08:51 – 03:29:50
+
+## Points
+- **Life is full of choices** — the centurion told Jesus not to come to his house and rejected a visit from Jesus Himself; suffering in ministry as a chosen "wilderness" is a choice, and it is what you see in the Bible that works for you.
+- **Genuine men are quiet** — a man who occupies an office in the spirit realm and whose word God honours disguises himself and walks quietly; mighty titles and mighty looks make mighty things stop working.
+- **The prophetic solves problems** — the prophetic is for solving problems, and it goes with wisdom; one anointing can solve many problems, and anointing is not measured by physical falling.
+- **You can say no to heaven** — Pastor Chris told God he needed the television lady back on earth after she died, and she returned; you can finish with God in prayer without talking about the devil.
+- **Celebrate another man's prophecy** — being quiet and uncelebrating when God speaks to another person, wanting only information, limits the prophetic; a VIP attitude and laziness hinder lordship.
+- **A dangerous season** — Abraham's utterance created the lamb he needed; provision was already there before the need was voiced, as with the biro and jotter, and the atmosphere answered at Imo.
+- **Two structures** — Colossians 1:16 shows thrones, dominions, principalities and powers created by Christ and for Him; the realm of light has its own hierarchy, and believers wrongly know only the devil's structure of Ephesians 6:12.
+- **Rising and rising** — the path of the just shines brighter and brighter until the perfect day, the rapture; in our kingdom there is no rising and falling.
+- **Eyes of understanding** — imagination is the entrance point God gave you; you see Jesus as you have pictured Him, and faith comes by hearing in the fourth dimension, looking at things not seen.
+- **Lordship of truth** — fact is not truth: a diagnosis, sickness or inability to bear children is a finding, while "the truth" of John 8:32 makes free by daily application, distinct from being set free in redemption.
+- **Behold the new creature** — "behold" is your assignment; daily picture the new life in Christ, cast down imaginations and strongholds of past experience, and let what is written be your final decision.
+- **False lordships** — bishop, law court and landlord are counter-examples; spirits know jurisdiction, and prayer on your own land cannot be opposed.
+- **Truth stocked before attack** — study to show yourself approved so truth is loaded before trouble; by His stripes we were healed answers the cancer report, and the head-not-tail, rising-again and fig-tree truths reactivate hope.
+- **Agreement melts mountains** — two agreeing in prayer is powerful, which is why Satan sows division and pride, even between husband and wife.
+- **Lordship of creation** — the Creator is your Father, you are His son and heir in light, created in His image before you were formed; created things, elements, tumours and doctors' news must not torment you.
+- **In God before creation** — Psalm 90 shows we were in God from everlasting, ageless and not under the Gregorian calendar, senior in God to Lucifer.
+- **Class of God** — ye are gods, children of the Most High; born of the Spirit is spirit class, and as He is, so are we in this world, so healing begins from awareness.
+- **Elements obey** — Joshua stopped the sun under the old covenant; how much more the new creation under a better covenant speaking better things. Observe to do, go into all the world, for the Holy Ghost already lives in you.
+- **Mobile atmosphere** — spiritual environment and awareness, not sickness information, govern the body; Paul's viper could not harm him, and Christ-consciousness, as with St Francis, changes what creation does to you.
+- **Set your mind on Christ** — like an air-conditioner set to 16 in a 25-degree room, the mind gradually comes into line with Christ as you keep eating Christ and the word dwells richly.
+- **Covet, do not compete** — covet earnestly the best gifts and desire to prophesy; competition with another man's gift, in cars or ministry, corrupts consecration, as the hotel and beer-parlour illustrations warn.
+- **Creator man says** — God rested and left the stage; Mark 11:23-24 is the creator man's charter to say to the mountain, and greater is He that is in you answers family facts and malaria.
+- **Lordship of time** — Issachar understood seasons; do not be attached to the Gregorian calendar but to the Holy Ghost, for the set time to favour Zion is a continuous present and in God's realm the time is now.
+- **Lordship of death** — death is swallowed up in victory; Paul's ship broke up yet no life was lost because a prophet was in their midst.
+- **Sheep under the Shepherd** — the LORD is my shepherd is a lordship dimension; a sheep has no sense of its own, no opinion and no weapon, and knows only the shepherd's voice, not a stranger's.
+- **Lordship of the church** — the same Lord over all is rich to all who call on Him, so controlling fellow believers is witchcraft, not ministry; train men to hear God themselves.
+- **Truth leads to Jesus** — any truth that does not take you to hearing from Jesus is a lie; check every report against what is written, for by His stripes we were healed and none of these diseases shall be in their midst.
+- **Do not call fire** — the disciples wanted fire on those who rejected them and Jesus rebuked them; hear both sides, release love, correct in love or intercede, and do not join family or office fights.
+- **Authority from submission** — it is not how much authority you have but whose authority you are under; the centurion boasted of the authority over him.
+- **Intercede for the fallen** — brethren who emptied a hotel of harlots later lost their marriages, and a consecrated brother who made restitution over a forged WAEC result fell into women; take heed lest you fall, and pray for restoration instead of condemning.
+
+## Scripture references
+- Matthew 8:8 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Genesis 22:5 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Genesis 22:8 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Colossians 1:16 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Ephesians 6:12 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Proverbs 4:18 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Ephesians 1:18 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 1 Corinthians 1:27 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 2 Corinthians 4:18 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Romans 10:17 — used in the teaching (see Scriptures page for the verse and his explanation)
+- John 8:32 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 2 Corinthians 5:17 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 2 Corinthians 10:5 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Colossians 1:13 — used in the teaching (see Scriptures page for the verse and his explanation)
+- John 1:1 — used in the teaching (see Scriptures page for the verse and his explanation)
+- John 1:14 — used in the teaching (see Scriptures page for the verse and his explanation)
+- John 14:6 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Isaiah 53:5 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 2 Timothy 2:15 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Romans 8:37 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Deuteronomy 28:13 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Proverbs 24:16 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Habakkuk 3:17-18 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Matthew 18:19 — used in the teaching (see Scriptures page for the verse and his explanation)
+- John 1:12 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Colossians 1:12 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Genesis 1:26-27 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Matthew 5:14 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Psalm 90:1-2 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Genesis 2:7 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Mark 4:39 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Psalm 82:6 — used in the teaching (see Scriptures page for the verse and his explanation)
+- John 3:6 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 1 John 4:17 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Joshua 10:12-13 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Hebrews 8:6 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Hebrews 12:24 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Joshua 1:8 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Mark 16:15-18 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 1 Corinthians 6:19 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 1 John 5:13 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Acts 28:3-6 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Colossians 3:2 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Colossians 3:16 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 1 Corinthians 12:31 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 1 Corinthians 14:1 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Mark 11:23-24 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Genesis 2:2 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 1 John 4:4 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 1 Chronicles 12:32 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Psalm 102:13 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Hebrews 13:6 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 1 Corinthians 15:54 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Acts 27:22 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Psalm 23:1-2 — used in the teaching (see Scriptures page for the verse and his explanation)
+- John 10:5 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Romans 10:12 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Exodus 15:26 — used in the teaching (see Scriptures page for the verse and his explanation)
+- Luke 9:54-56 — used in the teaching (see Scriptures page for the verse and his explanation)
+- 1 Corinthians 10:12 — used in the teaching (see Scriptures page for the verse and his explanation)
+
+## Key quotes
+- "The prophetic is for solving problems, and it goes with wisdom."
+- "Genuine men are quiet."
+- "You can finish with God and finish everything there without talking about the devil."
+- "Fact is not truth."
+- "You must make truth your final bus stop."
+- "In our kingdom there is rising and rising until the perfect day."
+- "Control is witchcraft; it is not ministry."
+- "Any truth that does not take us to hearing from Jesus is a lie."

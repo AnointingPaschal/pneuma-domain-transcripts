@@ -1,0 +1,37 @@
+# Corrections / uncertain decodes — Queue 699
+Caption quality: fair for the teaching, poor for song lyrics, names and Nigerian English/Pidgin. Every sentence was decoded by sense; scripture quotations were completed to standard wording. Six [unclear] markers remain. Significant decodes below; uncertain items are flagged, never silently guessed.
+
+- 12:52 "Apostle Bre Clement" decoded Apostle Borngreat Clement (father of the house). High confidence.
+- 22:28, 22:34 coinages "kidnappable" and "bulletable" kept as spoken.
+- 23:02–23:05 names in the HIV illustration unintelligible ("Frank Lane Emanuel / Frank in Melbourne" in captions); rendered "Frank [unclear]" and "Frank in Melbourne", keeping the clear point that both results were labelled "Frank E." Weak spot.
+- 24:56 "'CJ, how far?' 'It is done, sir'" decoded from garbled dialogue. Medium confidence; CJ is also how he is addressed at 01:11:05.
+- 25:05 "stories that touch" kept as spoken (Nigerian idiom).
+- 26:02 "vitalize your mortal body" kept as his wording for Romans 8:11 ("quicken" in the King James Version).
+- 28:22 2018 youth conference name unintelligible; marked [unclear]. Weak spot.
+- 29:26 "habalist" decoded herbalist; 29:37 "harmonies" decoded herbalists (parallel structure). High confidence.
+- 36:34 uniform/picture line completed by sense from context.
+- 41:57 "urgent 2K" kept (Nigerian slang for urgent 2,000 naira); 43:47 "father math" decoded further mathematics; 45:39 "world" decoded word twice; 47:14 "remma" decoded rhema.
+- 49:31 "write things on your word" decoded "on your wall" from the pharmacy-room illustration. Moderately confident.
+- 50:03–50:06 drug cycles and "jack" (cram, campus slang) kept close to the captions.
+- 52:10, 53:14 "as Jesus studies" decoded "as Jesus tarries". Confident idiom. 53:41 "chop breakfast" (suffer heartbreak) kept as spoken.
+- 54:11 Pastor Jimmy Odukoya, name as heard. 54:27 "See your head, e papa… see your K-leg" — exact insult wording uncertain; sense (negative parental words) clear.
+- 57:35 "Messy" decoded mercy throughout.
+- 59:56 "not for husband, for you to kill" — fragment garbled; sense is the Son given to be killed. Weak spot, kept close to captions.
+- 01:00:58 "Jabz… from a papa" decoded Jabez… from a pauper.
+- 01:02:06 porridge exchange; "trade his birthright for yam" kept as the preacher's joke.
+- 01:04:17 "by the vending of God" decoded "by the rating of God" (next sentence: God rates you); could be "by the verdict of God". Moderately confident.
+- 01:06:45 "habalist/harlist" decoded herbalist; 01:09:07 "chisters" decoded choristers; "sew a seed" decoded sow a seed throughout.
+- 01:10:49–01:10:56 T-shirt lines rendered by sense ("those shirts were speaking for me").
+- 01:11:05 "pressure manager" decoded operations manager. 01:11:11 "robber man" decoded "Warri man" (joking about something put in the shirt) — uncertain, flagged weak.
+- 01:11:22–01:11:46 management messages/memos passage rendered by sense; one Pidgin phrase unintelligible. Flagged weak.
+- 01:12:40 "sow a seed meshed with that word" decoded "matched with that word".
+- 01:18:13, 01:18:53 "current certified / certified by Corinth" decoded COREN-certified / certified by COREN. Confident by context. 01:19:00 "become a son" decoded become a SAN (Senior Advocate of Nigeria). Confident by context.
+- 01:19:52 "make sure that rain is always falling" kept as heard; metaphor unclear (possibly "reign"). Flagged weak.
+- 01:21:52 "Prophet Olalende [unclear]" and 01:23:18 "Prophet Obadare [unclear]" — spellings not certain; do not publish as certain.
+- 01:22:03 "addent partner" decoded ardent partner; 01:22:58 "the girl jacked up" kept as his expression for reviving.
+- 01:24:51 "she turned and held his leg" and 01:25:31 "she had met different pastors… a matter of relationship" rendered by sense.
+- 01:26:08 "he did not pray according to us" decoded "according to our pattern".
+- 01:26:32, 01:27:12 place the stolen bike was reported unintelligible; marked [unclear] both times. The town-crier announcement's consequence is partly lost and rendered by sense.
+- Hebrews 4:13 paraphrase translation (42:49–43:43) unidentified: NIV/GNT were requested, but the wording read is not standard NIV/GNT; kept as read.
+- Figures kept as spoken: three weeks, three years, fifteen years, urgent 2K, 2,000 and 100,000/10,000 naira, T-shirt under five thousand, ten million/seven million/three million, eleven years barren, nine months, 300 and 500 years, tenth generation.
+- Reference notes: Matthew 8:17 wording follows Isaiah 53:4; hairs numbered follows Matthew 10:30/Luke 12:7; Hezekiah account follows 2 Kings 20:5-6/Isaiah 38; "God is love" follows 1 John 4:8/16; Paul's "Know ye not?" (21:20) has no specific reference named and is not listed as a scripture entry.
