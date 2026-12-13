@@ -1,0 +1,134 @@
+# Notable Points — God's System of an Inheritance in the New Creation
+Speaker: Apostle Borngreat Clement · Uploaded 4 December 2025 · Preaching 41:15 – 02:44:24
+
+## Points
+- **A new creation, a soul to educate** — If any man be in Christ he is a new creature (2 Corinthians 5:17); God restores people into a new realm at the confession of Jesus' lordship, but the soulish mind must be educated daily to know what happened to the spirit. Growth is measured not by years since being born again but by how much of Christ has entered the soul.
+- **Fullness already inside** — The totality of God dwells bodily in the believer's spirit (Colossians 2:9; John 1:16); the God who was external to Elijah sending fire is now inside the believer. Let the word of Christ, not news or insecurities, dwell richly in the soul (Colossians 3:16).
+- **Joined to the Lord, hidden in Christ** — He that is joined unto the Lord is one spirit (1 Corinthians 6:17), a partnership not renegotiated daily; your life is hid with Christ in God (Colossians 3:3), locked and sealed beyond death's reach. Fearing a human can kill you insults God.
+- **Faith by your own voice** — Faith comes by hearing what you voice to your own hearing (Romans 10:17); sound carries a vibration of the Spirit, as Adam heard the sound of God walking (Genesis 3:8). Sing and confess the word aloud; meditation creates the image and God stamps it, stretching even a small amount beheld.
+- **God is able to provide** — Solomon's daily provision (1 Kings 4:22–23) and the promise of exceedingly abundantly (Ephesians 3:20) show God feeds the new creation under a greater covenant. Adapt songs and vocabulary to your current state in Christ; you are now His sanctuary.
+- **Know no man after the flesh** — Henceforth know we no man after the flesh (2 Corinthians 5:16): not Christ as Mary's baby, not a man of God as the boy once helped, not a spouse merely as husband or wife. Anointing and inheritance are transmitted by honour, not sexually or by living in a pastor's house. Jesus is the way you pass through into a place called Christ (John 14:6).
+- **Holy craft, not witchcraft** — Witchcraft is first a work of the flesh (Galatians 5:19–20); bitterness gives it a landing place. Believers labour in God's word (Philippians 2:12), impose "by His stripes I am healed" (Isaiah 53:5), and angels hearken to the voice of His word in their mouths (Psalm 103:20).
+- **What God missed in the first Adam** — Man was made in God's image for fellowship, but likeness is a process of becoming, not automatic (Genesis 1:26–27); beholding changes us into the same image (2 Corinthians 3:18; James 1:25). God so loved the world and sent His Son not to condemn it (John 3:16–17; Romans 5:8); nakedness, covering up and lying began with the first Adam (Genesis 3:11).
+- **Achieved in Abraham: the seed system** — God introduced the seed in the garden (Genesis 3:15); corrupted Adam could not carry it, so He pulled Abraham out (Genesis 12:1) and promised the heir from his own bowels, seed singular though the stars were many (Genesis 15:1–5). Believers are born of incorruptible seed (1 Peter 1:23), sons of God (John 1:12), come to Mount Zion and the church of the firstborn (Hebrews 12:22–23).
+- **Handed to believers as inheritance** — The blessing of Abraham, singular, comes on the Gentiles through Jesus Christ, that we might receive the promise of the Spirit through faith (Galatians 3:14, 16). There is one mediator, the man Christ Jesus (1 Timothy 2:5); Gentiles are wild olive branches grafted in (Romans 11:17), branches of the true vine (John 15:1–5).
+- **The life of God now** — Christ took our infirmities (Isaiah 53:4; Matthew 8:17), as the bitten looked at the brazen serpent and lived (Numbers 21:8–9). Zoe, the very life of God, is given now, not later (John 10:10), killing sickness, poverty and generational curses; believers are heirs of God and joint heirs with Christ (Romans 8:17).
+- **Focus and originality** — God works on earth through a man, and in this kingdom what makes us succeed is focus. Listening to other voices must not change your originality; they were voices, not echoes, and imitating them turns a three-year ministry into thirty years. Nine years without a signboard, three Sunday services, no poster, no stress.
+- **Abraham's blessing in practice** — Abraham defeated bandits with 318 men and recovered Lot (Genesis 14:14–16); God protected him over Sarah and named him a prophet (Genesis 20:7), for original prophets do not call names. Lot's cheating ended in ashes and a pillar of salt (Genesis 19:26); Satan spared Job's wife to use her against him (Job 2:9), so keep peace at home.
+- **A confirmed covenant** — Even a man's confirmed covenant cannot be annulled or added to (Galatians 3:15); the light shines in darkness (John 1:5). God spared not His own Son (Romans 8:32; John 3:16), so God's blood outweighs any shrine blood; the New Testament church begins from where Jesus finished.
+- **Joy and long life** — Live a joyful, childlike life, do foolish things deliberately and ignore some gossip intentionally, and blood pressure and the body will be normal. Force yourself to be joyful and you will live long.
+- **The last Adam, our representative** — The promise was to Abraham and his one Seed, Christ (Galatians 3:16), the second and last Adam (1 Corinthians 15:45) whom Satan could not bring down; by one man's obedience righteousness came (Romans 5:19). If Jesus cannot be delivered, the firstborn in Christ needs no deliverance.
+- **Grace before law** — The law, coming 430 years after the covenant, cannot annul the promise (Galatians 3:17); Abraham operated under grace before law, captivity or Isaac. All scripture is given by inspiration (2 Timothy 3:16), breath put in like air in a balloon, and the indwelling Spirit lets the believer stir himself up.
+- **Born a king** — Born of the Lion of the tribe of Judah (Revelation 5:5), the believer does not know hunger even in a besieged economy, as there is food in the king's palace (2 Kings 6). The window is the realm of revelation and the door the realm of opportunity (2 Kings 7:1–2, 6–8).
+- **Commended to the word of His grace** — Lay hands on the sick, for Jesus has no hand or mouth now but yours (Mark 16:18); a daughter of Abraham bound by Satan must be loosed (Luke 13:16). Paul commends us to God and to the word of His grace, able to build us up and give us an inheritance among the saints in light (Acts 20:32; Colossians 1:12) — not law, religion or iron-breaking. You become who you fellowship with.
+
+## Scripture references
+- 2 Corinthians 5:17 — Therefore if any man be in Christ, he is a new creature: old things are passed away;… (named/quoted)
+- Colossians 2:9 — For in him dwelleth all the fulness of the Godhead bodily. (quoted in substance)
+- John 1:16 — And of his fulness have all we received, and grace for grace. (quoted in substance)
+- Philippians 3:10 — That I may know him, and the power of his resurrection, and the fellowship of his… (quoted in substance)
+- Colossians 3:16 — Let the word of Christ dwell in you richly in all wisdom; teaching and admonishing one… (named/quoted)
+- 1 Corinthians 6:17 — But he that is joined unto the Lord is one spirit. (named/quoted)
+- Colossians 3:3 — For ye are dead, and your life is hid with Christ in God. (named/quoted)
+- Romans 10:17 — So then faith cometh by hearing, and hearing by the word of God. (quoted in substance)
+- Genesis 3:8 — And they heard the voice of the LORD God walking in the garden in the cool of the day: and… (quoted in substance)
+- 1 Kings 4:22-23 — And Solomon’s provision for one day was thirty measures of fine flour, and threescore… (quoted in substance)
+- Ephesians 3:20 — Now unto him that is able to do exceeding abundantly above all that we ask or think,… (quoted in substance)
+- 2 Corinthians 5:14 — For the love of Christ constraineth us; because we thus judge, that if one died for all,… (named/quoted)
+- 2 Corinthians 5:16 — Wherefore henceforth know we no man after the flesh: yea, though we have known Christ after… (named/quoted)
+- John 14:6 — Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father,… (quoted in substance)
+- Galatians 5:19-20 — Now the works of the flesh are manifest, which are these; Adultery, fornication,… (named/quoted)
+- Philippians 2:12 — Wherefore, my beloved, as ye have always obeyed, not as in my presence only, but now much… (quoted in substance)
+- Isaiah 53:5 — But he was wounded for our transgressions, he was bruised for our iniquities: the… (quoted in substance)
+- Psalm 103:20 — Bless the LORD, ye his angels, that excel in strength, that do his commandments, hearkening… (quoted in substance)
+- Genesis 1:26 — And God said, Let us make man in our image, after our likeness: and let them have dominion… (named/quoted)
+- 2 Corinthians 3:18 — But we all, with open face beholding as in a glass the glory of the Lord, are changed into… (quoted in substance)
+- James 1:25 — But whoso looketh into the perfect law of liberty, and continueth therein, he being not a… (quoted in substance)
+- Genesis 1:27 — So God created man in his own image, in the image of God created he him; male and female… (named/quoted)
+- John 3:16 — For God so loved the world, that he gave his only begotten Son, that whosoever believeth in… (named/quoted)
+- John 3:17 — For God sent not his Son into the world to condemn the world; but that the world through… (named/quoted)
+- Romans 3:23 — For all have sinned, and come short of the glory of God; (quoted in substance)
+- Romans 5:8 — But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us. (quoted in substance)
+- Deuteronomy 6:5 — And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with… (quoted in substance)
+- Genesis 3:11 — And he said, Who told thee that thou wast naked? Hast thou eaten of the tree, whereof I… (quoted in substance)
+- John 21:15-17 — So when they had dined, Jesus saith to Simon Peter, Simon, son of Jonas, lovest thou me… (quoted in substance)
+- Hosea 1:2-3 — The beginning of the word of the LORD by Hosea. And the LORD said to Hosea, Go, take unto… (quoted in substance)
+- Habakkuk 2:14 — For the earth shall be filled with the knowledge of the glory of the LORD, as the waters… (quoted in substance)
+- Romans 12:2 — And be not conformed to this world: but be ye transformed by the renewing of your mind,… (quoted in substance)
+- Genesis 3:15 — And I will put enmity between thee and the woman, and between thy seed and her seed; it… (named/quoted)
+- Genesis 4:1 — And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man… (quoted in substance)
+- Romans 9:1 — I say the truth in Christ, I lie not, my conscience also bearing me witness in the Holy Ghost, (named/quoted)
+- 2 Corinthians 7:2 — Receive us; we have wronged no man, we have corrupted no man, we have defrauded no man. (quoted in substance)
+- Genesis 12:1 — Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and… (quoted in substance)
+- 1 Peter 1:23 — Being born again, not of corruptible seed, but of incorruptible, by the word of God, which… (quoted in substance)
+- John 1:12 — But as many as received him, to them gave he power to become the sons of God, even to them… (quoted in substance)
+- Hebrews 12:22-23 — But ye are come unto mount Sion, and unto the city of the living God, the heavenly… (quoted in substance)
+- James 1:18 — Of his own will begat he us with the word of truth, that we should be a kind of firstfruits… (quoted in substance)
+- Genesis 15:1-5 — After these things the word of the LORD came unto Abram in a vision, saying, Fear not,… (named/quoted)
+- Galatians 3:16 — Now to Abraham and his seed were the promises made. He saith not, And to seeds, as of many;… (named/quoted)
+- Galatians 3:14 — That the blessing of Abraham might come on the Gentiles through Jesus Christ; that we might… (named/quoted)
+- 1 Timothy 2:5 — For there is one God, and one mediator between God and men, the man Christ Jesus; (named/quoted)
+- Genesis 12:3 — And I will bless them that bless thee, and curse him that curseth thee: and in thee shall… (quoted in substance)
+- Romans 11:17 — And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed… (quoted in substance)
+- John 15:1-5 — I am the true vine, and my Father is the husbandman. (named/quoted)
+- Isaiah 53:4 — Surely he hath borne our griefs, and carried our sorrows: yet we did esteem him stricken,… (quoted in substance)
+- Matthew 8:17 — That it might be fulfilled which was spoken by Esaias the prophet, saying, Himself took our… (quoted in substance)
+- Numbers 21:8-9 — And the LORD said unto Moses, Make thee a fiery serpent, and set it upon a pole: and it… (quoted in substance)
+- Isaiah 51:1-2 — Hearken to me, ye that follow after righteousness, ye that seek the LORD: look unto the… (quoted in substance)
+- 2 Corinthians 5:21 — For he hath made him to be sin for us, who knew no sin; that we might be made the… (quoted in substance)
+- John 10:10 — The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they… (quoted in substance)
+- Romans 8:17 — And if children, then heirs; heirs of God, and joint-heirs with Christ; if so be that we… (quoted in substance)
+- Genesis 14:14-16 — And when Abram heard that his brother was taken captive, he armed his trained servants,… (quoted in substance)
+- Genesis 20:7 — Now therefore restore the man his wife; for he is a prophet, and he shall pray for thee,… (quoted in substance)
+- Genesis 19:26 — But his wife looked back from behind him, and she became a pillar of salt. (quoted in substance)
+- Job 2:9 — Then said his wife unto him, Dost thou still retain thine integrity? curse God, and die. (quoted in substance)
+- Galatians 3:15 — Brethren, I speak after the manner of men; Though it be but a man’s covenant, yet if it be… (named/quoted)
+- John 1:5 — And the light shineth in darkness; and the darkness comprehended it not. (quoted in substance)
+- Romans 8:32 — He that spared not his own Son, but delivered him up for us all, how shall he not with him… (quoted in substance)
+- Matthew 4:1-11 — Then was Jesus led up of the Spirit into the wilderness to be tempted of the devil. (quoted in substance)
+- 1 Corinthians 15:45 — And so it is written, The first man Adam was made a living soul; the last Adam was made a… (quoted in substance)
+- Romans 5:19 — For as by one man’s disobedience many were made sinners, so by the obedience of one shall… (quoted in substance)
+- Galatians 3:17 — And this I say, that the covenant, that was confirmed before of God in Christ, the law,… (named/quoted)
+- 2 Timothy 3:16 — All scripture is given by inspiration of God, and is profitable for doctrine, for reproof,… (named/quoted)
+- 2 Peter 1:21 — For the prophecy came not in old time by the will of man: but holy men of God spake as they… (quoted in substance)
+- Revelation 5:5 — And one of the elders saith unto me, Weep not: behold, the Lion of the tribe of Juda, the… (quoted in substance)
+- 2 Kings 6:28-29 — And the king said unto her, What aileth thee? And she answered, This woman said unto me,… (quoted in substance)
+- 2 Kings 7:1-2 — Then Elisha said, Hear ye the word of the LORD; Thus saith the LORD, To morrow about this… (quoted in substance)
+- 2 Kings 7:6-8 — For the Lord had made the host of the Syrians to hear a noise of chariots, and a noise of… (quoted in substance)
+- Acts 20:32 — And now, brethren, I commend you to God, and to the word of his grace, which is able to… (named/quoted)
+- Colossians 1:12 — Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance… (quoted in substance)
+- Mark 16:18 — They shall take up serpents; and if they drink any deadly thing, it shall not hurt them;… (quoted in substance)
+- Luke 13:16 — And ought not this woman, being a daughter of Abraham, whom Satan hath bound, lo, these… (quoted in substance)
+
+## Key quotes
+- "The parameter of measurement of our growth should be how much of Christ dwells in our human soul."
+- "The God who was with Elijah is now inside you."
+- "If it is faith, it must be what is written."
+- "When we talk about faith coming by hearing, it is not the hearing of the preaching of others; it is what you voice to your own hearing."
+- "If you can be intentional about your growth, in three months you can reach a realm that thirty years of waiting upon the Lord cannot give."
+- "Anointing is not a physical inheritance."
+- "Jesus is the way; you do not live inside the way, you pass through that way to enter a place called Christ."
+- "Christ is not His surname; it is a dimension."
+- "God does not live in your past; God lives in your now and your future."
+- "Witchcraft does not begin as witchcraft. Witchcraft begins as a work of the flesh."
+- "We labour in God's word; we do not labour fighting the devil."
+- "Likeness is a process. It is not automatic; it is a process of becoming."
+- "If God does not condemn the world, why should you preach to condemn those who are already in the church?"
+- "The first Adam, made in one day, crashed in one day."
+- "There is nothing God will do on earth without a man."
+- "In this kingdom, what makes us succeed is focus."
+- "If their voice is going to change your originality, stop, until you can hold firm to your originality."
+- "The highest system of receiving in the kingdom is through faith, not by works."
+- "If He took it, I cannot take it."
+- "This life that I have now, not later, is the life of God."
+- "What God meant in the first Adam, He achieved it in Abraham, and now I have it as an inheritance."
+- "Original prophets do not call names."
+- "Your thinking and your starting should be from where Jesus finished."
+- "One thing that is giving you fear is lack of light."
+- "I did not meet religion. I met reality."
+- "If you cannot deliver Him, then I do not need deliverance. I have been set free."
+- "It takes the author of a book to reveal it. The author is the Holy Spirit."
+- "No matter the economy of the forest, a lion does not eat grass."
+- "The window is the realm of revelation; the door is the realm of opportunity."
+- "You become who you fellowship with."
+- "Jesus has no hand again; He has no leg; He has no mouth. You have become His mouth. You have become His hand."

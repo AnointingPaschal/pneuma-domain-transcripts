@@ -1,0 +1,86 @@
+# Notable Points — Purpose Alignment
+Speaker: Apostle Borngreat Clement · Uploaded 30 November 2025 · Preaching 01:00:06 – 03:04:54
+
+## Points
+- **Doing good is a lifestyle** — Jesus went about doing good, healing the sick and all oppressed of the devil (Acts 10:38), so when the church gathers it should do the good; healing is part of the gospel, not a special programme, and these signs follow them that believe (Mark 16:17).
+- **Equip the believers** — New Testament ministry is not for one pastor alone; ministers equip believers to do the work of ministry (Ephesians 4:11–12). Lay hands on people and command sickness to go, because Christ in you is the healer.
+- **Stir the spirit** — If you do not stir the anointing in tongues, the message meant for you cannot be received; he that prays in an unknown tongue edifies himself (1 Corinthians 14:4). Read the Bible with the spirit on fire, not like a textbook.
+- **Anointing within and upon** — The old covenant operated under the anointing upon; New Testament believers have the anointing within and upon, two in one, and the prophets of old looked forward to these days (1 Peter 1:10–12). You do not need Elijah's fire; you are the fire.
+- **Sensitivity and timing** — God works with time and the devil works with time (Ecclesiastes 9:11); sensitivity to the Holy Spirit can make a person miss the appointed time of an attack.
+- **Serve your generation** — David served his own generation by the will of God before he fell on sleep (Acts 13:36); the question is whether you are fulfilling purpose in your career and ministry, not merely succeeding.
+- **Born of incorruptible seed** — Believers are born again of incorruptible seed by the word of God (1 Peter 1:23; James 1:18), placed in an incorruptibility zone so eternal life rubs on health, business, ideas, ministry and career.
+- **Eternal life preserves others** — Paul's presence preserved everyone on the wrecking ship (Acts 27:22–24); Cornelius and his household were saved through Peter (Acts 11:14), and the jailer and his household through Paul (Acts 16:31). As poor, yet making many rich (2 Corinthians 6:10); the viper could not harm Paul (Acts 28:3–5).
+- **Eternal life now** — Whosoever believeth should not perish but have eternal life (John 3:15); Jesus came to give life more abundantly (John 10:10), received at the new birth. His sheep hear His voice and will not hear a stranger (John 10:27; John 10:5).
+- **Workmanship for good works** — We are His workmanship, created in Christ Jesus for good works (Ephesians 2:10); doing good is philanthropy in full — healing, deliverance, winning souls, and feeding people. Defining success by size, cars and buildings makes a man most miserable (1 Corinthians 15:19).
+- **Purpose is God's imprint** — Your purpose is the deep-seated, unique imprint of God on your soul; your soul is disturbed when you are not fulfilling it. Activate it early, or you will meet the man you were meant to be and lament.
+- **Corrupted purpose fights originality** — People who fight pastors and the church often carry an undeveloped calling; the corrupted version fights the originality it sees in another. Rejoicing with those who rejoice (Romans 12:15) shows the imprint is not yet corrupted.
+- **Attach to the manufacturer** — You are His masterpiece (Ephesians 2:10); the Holy Spirit is your manufacturer, so ask Him what His purpose was before He made you, and develop intimacy with Him first.
+- **Encounter and identity** — Simeon would not see death until he carried the Messiah (Luke 2:26); Jeremiah was known and sanctified from the womb (Jeremiah 1:5); you are a chosen generation (1 Peter 2:9), not a failure from the womb.
+- **Platform sponsors purpose** — Joseph's platform was prime minister in Egypt; his purpose was to preserve his generation from hunger (Genesis 45:5–7), fulfilling what God told Abraham (Genesis 15:13). Do not destroy the platform when purpose comes, and do not look down on it.
+- **Unique journey** — Abraham, Isaac and Jacob each had their own Egypt experience (Genesis 20:2; Genesis 26:6–11); everybody has a unique journey of purpose, so comparison is trouble. Moses-type and Joseph-type imprints desire different spheres.
+- **Do not cut corners** — Follow the pattern of God; the journey of purpose may be rough, but that is the road. Joseph was put in a pit, sold to the Ishmaelites and falsely accused in Potiphar's house (Genesis 37:24; Genesis 39:17–20), where only God knew the truth.
+- **Ingratitude and little training** — Of ten lepers healed, one returned to thank Jesus (Luke 17:11–19); do not let ingratitude tamper with your soul. David's training with the bear and lion prepared him for Goliath (1 Samuel 17:34–37); do not despise your little training.
+- **Stop regretting your journey** — God was aware of your formation in the womb, fearfully and wonderfully made (Psalm 139:13–15). We are predestinated according to His purpose, and He works all things after the counsel of His will (Ephesians 1:11). Take a little here and a little there from other men of God (Isaiah 28:10) without copying another man's uniqueness; there cannot be another Borngreat on earth.
+- **Restlessness and identity** — Esau's remaining blessing was conditional on restlessness, and he worked it out until Jacob bowed seven times before him (Genesis 27:34–40; Genesis 33:3). Identity is template number one: Moses refused to be called Pharaoh's daughter's son (Hebrews 11:24–25), and Jacob became Israel before meeting Esau (Genesis 32:24–30).
+- **War a good warfare** — Prophecy is not enough; do not fold your hands around destiny (1 Timothy 1:18). Open your arms to ideas and your heart to the Holy Ghost, the manufacturer of the purpose.
+- **Corporate prayer and original purpose** — Elisha spoke "by this time tomorrow" as custodian of the nation (2 Kings 7:1); the church has corporate prayer power it does not use. Go to school, but get your original purpose; a platform you were brought through is not necessarily your purpose.
+
+## Scripture references
+- Acts 10:38 — Jesus went about doing good, healing all oppressed (quoted in substance, later named/quoted)
+- Mark 16:17 — these signs shall follow them that believe (quoted in substance)
+- Ephesians 4:11–12 — equip the saints for the work of ministry (quoted in substance)
+- 1 Corinthians 14:4 — praying in a tongue edifies himself (quoted in substance)
+- 1 Peter 1:10–12 — prophets looked forward to these days (quoted in substance)
+- Ecclesiastes 9:11 — time and chance (quoted in substance)
+- Acts 13:36 — David served his generation (named/quoted)
+- 1 Peter 1:23 — born again of incorruptible seed (quoted in substance, then quoted)
+- James 1:18 — of His own will begat He us (named/part-quoted; merged with 1 Peter 1:23 wording)
+- Acts 27:22–24 — Paul and the ship, none lose life (quoted in substance)
+- Acts 11:14 — Cornelius and his household saved (quoted in substance)
+- Acts 16:31 — jailer and his household saved (quoted in substance)
+- 2 Corinthians 6:10 — as poor, yet making many rich (quoted in substance)
+- Acts 28:3–5 — the viper on Paul's hand (quoted in substance)
+- John 3:15 — whosoever believeth hath eternal life (named/quoted)
+- John 10:10 — life more abundantly (named/part-quoted)
+- John 10:27 — My sheep hear My voice (quoted in substance)
+- John 10:5 — voice of a stranger they will not hear (quoted in substance)
+- Psalm 16:10 — Thou wilt not leave my soul in hell, nor suffer corruption (quoted in substance)
+- Ephesians 2:10 — His workmanship, created for good works (named/part-quoted, later in substance)
+- 1 Corinthians 15:19 — of all men most miserable (quoted in substance)
+- Romans 12:15 — rejoice with them that do rejoice (quoted in substance; attributed to Jesus)
+- Luke 2:26 — Simeon would not see death before seeing Christ (quoted in substance)
+- Jeremiah 1:5 — before I formed thee I knew thee (quoted in substance)
+- 1 Peter 2:9 — a chosen generation (quoted in substance)
+- Genesis 45:5–7 — God sent Joseph to preserve life (quoted in substance)
+- Genesis 15:13 — captivity in Egypt four hundred years (quoted in substance)
+- Genesis 20:2 — Abraham, Sarah and Abimelech (quoted in substance)
+- Genesis 26:6–11 — Isaac, Rebekah and Abimelech (quoted in substance)
+- Colossians 1:27 — Christ in you (quoted in substance)
+- Genesis 37:24 — Joseph cast into the pit (quoted in substance)
+- Genesis 39:17–20 — false accusation in Potiphar's house (quoted in substance)
+- Luke 17:11–19 — ten lepers, one returned (quoted in substance)
+- 1 Samuel 17:34–37 — David, the bear and the lion (quoted in substance)
+- Psalm 139:13–15 — fearfully and wonderfully made (named as 13–16, verses 13–15 quoted)
+- Ephesians 1:11 — predestinated according to His purpose (named/quoted)
+- Isaiah 28:10 — a little here, a little there (quoted in substance)
+- Genesis 27:34–40 — Esau's blessing and restlessness (quoted in substance)
+- Hebrews 11:24–25 — Moses refused Pharaoh's house (named as Hebrews 11, quoted in substance)
+- Genesis 33:3 — Jacob bowed seven times (quoted in substance)
+- Genesis 32:24–30 — Jacob wrestled and became Israel (quoted in substance)
+- 1 Timothy 1:18 — war a good warfare (quoted in substance)
+- 2 Kings 7:1 — by this time tomorrow (quoted in substance; cited as chapter 6)
+
+## Key quotes
+- "Healing is not for a special programme; it is a lifestyle."
+- "You are not the healer; there is a Christ in you that is the healer."
+- "You do not need to call fire down. You are the fire."
+- "We are called to fulfil ministry, not to succeed."
+- "Your purpose is that deep-seated, unique imprint of God on your soul."
+- "Platform sponsors purpose."
+- "Everybody has a unique journey of purpose, so comparison is trouble."
+- "Follow the pattern of God. There is a purpose, and there is a journey of purpose."
+- "Do not despise your little training."
+- "Stop regretting your journey of purpose."
+- "There cannot be another Borngreat on earth."
+- "Prophecy is not enough; do not fold your hands around destiny."
+- "Please go to school, but get your original purpose."

@@ -1,0 +1,51 @@
+# Notes — Purpose Alignment (Queue 593)
+- Video JAcxrdJjNMk, uploaded 1 December 2025, duration 02:43:01, title "MONDAY HEALING AND PROPHETIC MEETING WITH APOSTLE BORNGREAT CLEMENT", category Healing & Prophetic. The display title is the teaching topic as announced at 51:20 ("Yesterday we talked about purpose alignment, and I am continuing tonight").
+- Speaker: Apostle Borngreat Clement. Evidence: he speaks as the house pastor ("I deliberately stopped prophesying. That's why you see our population on Mondays", 43:08), names himself in the third person ("Father, make me like Apostle Borngreat", 01:16:05; "this Borngreat was very stubborn: he put a church in the forest", 01:23:20; among young apostles, 01:58:52), and gives first-person history consistent with the title — father died when he was eleven, converted in 300 level, hospital career, church planted in the forest nine years earlier, wife Pastor Rhema. Opening worship leaders are unidentified and skipped.
+- Teaching start 30:46: "Listen, the day you will know that I don't have a church, your life will change." This is general teaching inside the ministration, after a prophecy to an individual; further general teaching follows at 32:03 and sustained teaching from 43:08, before the main message opens at 51:20 with Ephesians 2:10.
+- Teaching end 02:28:14: "…take it by faith, it will still work. Punish religion, big time." The main message ends at 02:24:08 ("we will continue from here… the devil will not come and tell you there is delay in your life"); teaching then resumes inside communion at 02:25:58–02:28:14 and is included. No teaching after 02:28:14.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality: singing, tongues and congregational praying are fragmentary or gibberish; the teaching is mostly recoverable, with names, Pidgin and some figures misheard. [unclear] count: 3.
+
+## Skipped segments (not transcribed)
+- 00:01–02:03 — Opening prayer in tongues (Psalm 107:8 quoted there, in a skipped segment).
+- 02:07–28:30 — Worship singing with worship exhortations (Acts 17:28 in substance at 22:31, in worship).
+- 28:33–29:30 — Led thanksgiving prayer ("engrafted word", cf. James 1:21, in prayer).
+- 29:34–30:42 — Prophecy/healing ministration to an individual afraid of cancer symptoms. Skipped entirely.
+- 31:31–32:03 — Declarations over the house (no cancer, no tumor, no poverty).
+- 32:50–37:27 — Worship singing.
+- 37:30–38:21 — Prophecy to an individual about a dream world and bondage. Skipped entirely.
+- 38:29–39:48 — Worship, then a prophecy fragment about a son's name and the letter A. Skipped entirely.
+- 40:02–43:06 — Song leading, declarations (Psalm 107:20 allusion at 41:28, in a declaration), led prayer and ministration logistics.
+- 45:18–45:31 — Prophecy concerning an individual and her sister on the 18th. Skipped entirely; general teaching on intervention resumes 45:31.
+- 48:07–48:25 — Healing/deliverance ministration and declaration.
+- 49:16–51:20 — Led confession, closing declaration, ministration/music and choir singing before the main message.
+- 59:57–01:00:32 — Congregational singing. Teaching resumes 01:00:33.
+- 01:02:11–01:05:03 — Prophetic declarations breaking yokes and opening mouths, spirits and destinies, with brief teaching sentences between them kept.
+- 01:06:06–01:06:20 — Prophecy to an individual lady about an uncle controlling marital destinies. Skipped entirely.
+- 01:09:03–01:11:17 — Prophetic announcement: coaster buses, "year of mighty supply", welcome to 2026, houses and land. Declaration/announcement, not teaching.
+- 01:14:34–01:15:00 — Singing and a summary declaration about homes after communion.
+- 01:20:26–01:20:56 — Sung morning-devotion lines and jokes about the song's wording.
+- 01:22:25–01:23:07 — Declaration/announcement of 2026 "sudden mighty supply" and sticker wording.
+- 01:25:42–01:25:54 — Led congregational prayer; his teaching prompts around it kept.
+- 01:31:47–01:31:51 — Sung line; teaching resumes 01:31:51.
+- 01:32:28–01:32:44, 01:44:14–01:44:22, 01:46:38–01:46:59, 01:49:11–01:50:25, 01:53:33–01:53:55, 01:55:39–01:56:22, 01:56:56–01:57:52, 02:00:45–02:01:30 — Prophetic declarations and impartation over the congregation, with music and audience responses. Teaching resumes after each and is included. The "peace be still" material (cf. Mark 4:39) at 01:57:10 fell inside a skipped declaration.
+- 01:39:09–01:39:22 and 02:04:13–02:04:31 — Led prayer and led congregational response; surrounding teaching kept.
+- 02:06:37–02:06:49 — Sung "I know my God" with music.
+- 02:09:54–02:09:59 — Declaration/instruction after the Number Three heading, which is kept.
+- 02:11:30–02:12:08 — Led repeat and singing; teaching point before it kept.
+- 02:13:35–02:14:15 — Language banter, praise of singer and song snippet; teaching on learning languages kept from 02:14:24.
+- 02:14:51–02:16:00, 02:16:26–02:17:06 — Sung snippets in local languages and garbled general talk inside the Calabar illustration; lyrics omitted, illustration kept.
+- 02:18:00–02:18:21 — Declaration breaking a "localization spirit" yoke.
+- 02:24:08–02:25:56 — Led affirmations, healing ministration to eyes and ears, worship, led communion prayer and prophecy (John 2:10 allusion there, in a skipped segment).
+- 02:26:18–02:26:31 — Led repeat "divine SMS / sudden mighty supply".
+- 02:27:16–02:27:40 — Joking about the size of his communion bread portion.
+- 02:28:18–02:30:24 — Communion administration (Matthew 26 / 1 Corinthians 11 words there, in ministration), healing declarations, IGC announcements and prophecy to 97 and 32 people.
+- 02:30:24–02:38:56 — Extended worship, dancing and praise exhortations.
+- 02:38:57–02:42:12 — Handkerchief-on-head prophetic declarations over purpose, abundance and infirmity. Skipped entirely.
+- 02:42:13–02:42:58 — Closing IGC announcements; captions end mid-sentence.
+- Audience responses throughout (amen, yes sir, applause, screaming, congregation repeats) removed everywhere.
+
+## Gaps and uncertainties
+- The teaching is intermittent before 51:20: general teaching asides inside ministration at 30:46–31:25 and 32:03–32:38, then sustained teaching from 43:08. All general teaching is included; individual prophecy between it is skipped.
+- The communion instruction at 02:25:58–02:28:14 is doctrinal teaching resumed after the main message and is included; the communion administration around it is skipped.
+- Several narrative scriptures (Jacob, Joseph, Moses, David, Jonah) are retold in substance without chapter named; scriptures.md entries are narrowed to the verses carrying the point he made.
+- Uncertain names and figures are flagged in corrections.md and not guessed: the son's name at 43:56, Joyce Meyer details, land and investment figures, Chidera's spelling, and the bishop's name at 01:39:25 ([unclear]).
