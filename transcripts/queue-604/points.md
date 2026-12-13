@@ -1,0 +1,88 @@
+# Notable Points — The System of Advantage Called Help
+Speaker: Evangelist Solomon Salami · Uploaded 9 December 2025 · Preaching 00:00 – 01:13:53
+
+## Points
+- **A system of advantage guarantees supply** — God creates systems of advantage so that He does not keep working all the time, and the system that propels the announced mighty supply is called help. The valley would be filled with water though no wind or rain was seen (2 Kings 3:17), unlike Elijah's rain (1 Kings 18:41) and Noah's flood (Genesis 7:12), where the medium was visible; Mary's "How shall this be?" was answered by the Holy Ghost overshadowing her (Luke 1:31–35).
+- **A new season imposes a knowing responsibility** — Every announcement of a new season invites God's people to a school, and the responsibility is not labour but knowing. Truth is not claimed, it is known, and no man can be a man of freedom until he is a man of truth (John 8:32). Spirituality does not frown at mental skillfulness; it frowns at mental slothfulness.
+- **Laws and principles have limitations** — Peter had expertise, a boat, a net, the sea and the understanding of night fishing, yet he caught nothing (Luke 5:5–6). Every law can be correct except that no spirit is assisting you, for in the school of men no man is neutral and every rising man is aided by a spirit. Difficulty does not prove a thing was not God's will; it proves a man was not assisted, and religion sometimes excuses defeat by calling it God's will.
+- **Who likes you matters** — In life, who likes you matters, even with all your tongues; a man can help you fail in God's agenda or make you fulfil it. The difference between men is not where they schooled but the quality of help received from men.
+- **Three ways God expresses help** — Help, God's system of advantage, is expressed by His mercy, by men and by nature, and by the Holy Spirit the Helper. A man to whom God shows mercy becomes a candidate of His help (Deuteronomy 4:13).
+- **The sure mercies of David** — God's mercy was so tangible on David that Scripture speaks of the sure mercies of David (Isaiah 55:3; Acts 13:34), and 1 Chronicles 17:1–13 was assigned as home reading. God promised David that his seed's throne would be established and that, though chastened with the rod of men for iniquity, His mercy would not depart from him as it was taken from Saul (2 Samuel 7:12–15); Saul's problem was not failure but mercy leaving him. Failure, toiling and pain make a man confess sins that do not exist.
+- **Mercy produces men who help** — Day by day men came to David to help him until his army was ranked like the host of heaven (1 Chronicles 12:22), and Eleazar son of Dodo stood and fought until his hand clave to the sword (2 Samuel 23:9–10), not by military expertise but because mercy found David and help located him. Saul tried many times to kill David, but David was unkillable, and every attempt against a man who has tasted God's mercy will set the attacker up.
+- **Mercy is what men need, and humility accesses it** — Ahab did evil like no man in Israel, stirred by Jezebel, yet when he humbled himself God would not bring the evil in his days (1 Kings 21:25–29). Mercy is not what sinners need; mercy is what men need, and it is not an excuse for laziness but the ticket that gives a man access to a spirit's assistance, as the bank manager who studied physics and the recharge-card seller who was lifted both showed.
+- **Learn to call** — God is plenteous in mercy to all them that call upon Him (Psalm 86:5), not to preachers or churchgoers as such. The thief who admitted his guilt and said "Remember me in your kingdom" received mercy that day (Luke 23:39–43), and blind Bartimaeus called until Jesus stood still (Mark 10:46–49); God has no point to prove in a man's life, so a man must learn to call rather than dial men first.
+- **Help by men: early arrival is help supplied** — All blessings come from God, to men, through men, and phone numbers are not contacts. Reuel's daughters came home early the day Moses helped them and watered their flock (Exodus 2:17–19), while the man ill thirty-eight years stayed because he had no man (John 5:5–7). Fathers failed not for lack of schooling or village origin but because they were not helped, and a man stays longer than necessary when the right people are not around him.
+- **Paul named his helpers** — Paul devoted Romans 16 to naming his human helpers, greeting Priscilla and Aquila as his helpers in Christ (Romans 16:3), because not everything God wants to do for a man will He do by Himself. Epaphroditus ministered to Paul's wants, knowing them by listening, and God had mercy on him and on Paul lest Paul have sorrow upon sorrow (Philippians 2:24–28); there are people around a man who are not supposed to die.
+- **Help by nature** — The earth helped the woman (Revelation 12:16), Jeremiah addressed the earth and wrote a man childless (Jeremiah 22:29–30), a man can be in league with the stones of the field (Job 5:23), and land can cry against a man (Job 31:38). Trees, herbs and stones can help a man, and if men help you while the land where you are cries against you, you are in trouble.
+- **Help by the Holy Spirit, the Helper** — Finally God expresses help by the Holy Spirit the Helper (John 14:16–17), and a man wastes his time in church and cannot fulfil his potential without knowing His person. The Spirit of adoption is the Father's signature authenticating His child (Romans 8:15), no document is formal without a signature, and the answer to "How shall this thing be?" is not by might nor by power but by His Spirit (Zechariah 4:6), even when a correct result is rejected by rebel spirits demanding compromise.
+- **The Spirit quickens the mortal body** — Jesus' birth, growth, baptism, temptation, faith, death and resurrection were all by the Spirit, and the same Spirit will quicken the mortal bodies of those in whom He dwells (Romans 8:11). The Spirit does not only quicken a man's spirit; He quickens the container, so the gun and the poison that would kill a man have not been manufactured and do not exist.
+- **I am not ordinary** — Pity someone in church without the Holy Ghost more than somebody outside the church. The believer is full of power by the Spirit of the LORD (Micah 3:8), the Holy Ghost who brooded over the deep says "Let there be" in his life (Genesis 1:2–3), and God's power at work inside him, not in heaven, does above all he asks or thinks (Ephesians 3:20). He treads on snakes and scorpions (Luke 10:19), deadly things do not harm him (Mark 16:18), and there is no condemnation for those in Christ Jesus (Romans 8:1), so it is spirit to spirit against the occultic colleague, and the father's-house foundation is not his problem.
+- **The Father's only gift is the Holy Ghost** — Evil fathers give good gifts, bread and not a stone, fish and not a snake, but the Father's good gift is not favour, marriage or admission; the only gift with the Father is the Holy Ghost, the promise of the Father (Luke 11:11–13; Luke 24:49). A man does not need to be firstborn to come first.
+- **Four administrations of the Holy Ghost** — Guidance gives a man the map of his life, so that like the wind whose coming and going nobody knows (John 3:8), people may not understand his ways but he cannot be confused. Direction is the step-by-step channel to arrive at the map, which may mean leaving the bank to sell shoes or leaving teaching to fry akara. Revelation is the unction by which a man knows all things (1 John 2:20), the engine for light being inside him. Empowerment completes the four, and the day a man knows he is carrying a Deity, he carries Him well.
+- **The Helper helps our infirmity** — God helps men by mercy, by the ministry of men and nature, and by the Helper Himself. We know not what we should pray and how we should pray, but the Holy Ghost helps our infirmity (Romans 8:26).
+
+## Scripture references
+- 2 Kings 3:17 — "Ye shall not see wind, neither shall ye see rain; yet that valley shall be filled with water" (quoted, reference not named)
+- 1 Kings 18:41 — Elijah hears a sound of abundance of rain (quoted in substance)
+- Genesis 7:12 — rain upon the earth in Noah's days (in substance)
+- Luke 1:31–35 — Mary conceives; "How shall this be?"; the Holy Ghost overshadows her (quoted in substance, returned to throughout)
+- John 8:32 — "Ye shall know the truth, and the truth shall make you free" (quoted)
+- Luke 5:5–6 — Peter's night of fishing and the breaking net (in substance)
+- Deuteronomy 4:13 — the covenant declared, ten commandments on two tables of stone (named and quoted)
+- Isaiah 55:3 — the everlasting covenant, the sure mercies of David (named and quoted)
+- Acts 13:34 — "I will give you the sure mercies of David" (named and quoted)
+- 1 Chronicles 17:1–13 — David and his seed (named only, assigned as home reading)
+- 2 Samuel 7:12–15 — David's seed, chastening with the rod of men, mercy not departing as from Saul (named and quoted verse by verse)
+- 1 Chronicles 12:22 — day by day men came to David to help him (quoted in substance, later named)
+- 2 Samuel 23:9–10 — Eleazar son of Dodo, his hand clave to the sword (in substance)
+- 1 Kings 21:25–29 — Ahab's evil and his humbling himself before God (named and quoted, verse 25 in substance)
+- Psalm 86:5 — plenteous in mercy to all them that call upon thee (named and quoted)
+- Luke 23:39–43 — the two thieves and "remember me in your kingdom" (in substance)
+- Mark 10:46–49 — blind Bartimaeus calls for mercy and Jesus stands still (in substance)
+- Exodus 2:17–19 — Moses helps Reuel's daughters and waters their flock (named and quoted)
+- John 5:5–7 — the man ill thirty-eight years: "I have no man" (in substance)
+- Romans 16:3 — Priscilla and Aquila, Paul's helpers in Christ, in the chapter naming his helpers (chapter named, verse quoted in substance)
+- Philippians 2:24–28 — Epaphroditus ministered to Paul's wants; mercy lest sorrow upon sorrow (named and quoted verse by verse)
+- Revelation 12:16 — "And the earth helped the woman" (named and quoted)
+- Jeremiah 22:29–30 — "O earth, earth, earth, hear the word of the Lord"; write this man childless (named and quoted in substance)
+- Job 5:23 — in league with the stones of the field (named and quoted)
+- Job 31:38 — "If my land cry against me" (named and quoted)
+- John 14:16–17 — the Holy Spirit the Helper or Comforter (in substance)
+- Romans 8:15 — the Spirit of adoption, "Abba, Father" (in substance)
+- Zechariah 4:6 — "Not by might, nor by power, but by my spirit" (named and quoted, personalised to Solomon Salami as read)
+- Romans 8:11 — the Spirit who raised Jesus quickens mortal bodies (quoted in substance)
+- Micah 3:8 — "But truly I am full of power by the Spirit of the LORD" (named and quoted)
+- Genesis 1:2–3 — darkness on the deep, the Spirit brooding, "Let there be light" (in substance)
+- Ephesians 3:20 — able to do above all we ask or think, by the power at work in us (in substance)
+- Luke 10:19 — treading on snakes and scorpions and over all the power of the enemy (in substance)
+- Mark 16:18 — deadly things shall not hurt them (in substance)
+- Romans 8:1 — no condemnation to them which are in Christ Jesus (in substance)
+- Luke 11:11–13 — bread and stone, fish and snake; the Father gives the Holy Ghost to them that ask (quoted in substance)
+- Luke 24:49 — the promise of the Father (in substance)
+- John 3:8 — the wind bloweth where it listeth; so is everyone born of the Spirit (in substance)
+- 1 John 2:20 — "Ye have an unction from the Holy One, and ye know all things" (named and quoted)
+- Romans 8:26 — we know not what we should pray for; the Spirit helps our infirmities (in substance)
+
+## Key quotes
+- "Every announcement of a new season puts a responsibility on us, and the responsibility is not a labour responsibility. The responsibility is a knowing responsibility."
+- "Truth is not claimed; truth is known."
+- "Spirituality does not frown at mental skillfulness. Spirituality frowns at mental slothfulness."
+- "In the school of men, no man is neutral. Every man you see that is rising is aided by a spirit."
+- "Every time something you attempted was difficult, it was not because it was not His will. It was because you were not assisted."
+- "In life, who likes you matters."
+- "When a man finds God's mercy, he enters into a system of advantage called the help of God."
+- "Failure, toiling and pain have a way of making a man confess sins that do not exist."
+- "Mercy is not what sinners need; mercy is what men need."
+- "Mercy is not an excuse to come to a point where you are lazy. Mercy is the ticket that a man gets that gives a man access to a spirit's assistance."
+- "Where you are now is a reflection of mercy received or mercy missed."
+- "The day you realise that God has no point to prove in your life, the better for you."
+- "All blessings come from God, to men, through men."
+- "Every early arrival is a product of help supplied."
+- "You will stay longer than necessary when the right people are not around you."
+- "There are people around you who are not supposed to die."
+- "Pity someone in church without the Holy Ghost more than somebody who is outside the church."
+- "You don't need to be firstborn to come first."
+- "God is able to do above all that you think, above all that you ask — not according to His power in heaven, but according to His power that is at work in your inside."
+- "The only gift with the Father is the Holy Ghost."
+- "Guidance is the ability of the Holy Ghost to give you the map of your life. A man with the Holy Ghost cannot be confused."
+- "The day you know you are carrying a Deity, you carry Him well."

@@ -1,0 +1,134 @@
+# Notable Points — Effortless Supply
+Speaker: Apostle Borngreat Clement · Uploaded 9 December 2025 · Preaching 01:37:32 – 03:48:46
+
+## Points
+- **Covenant system** — God may speak of nine streams or three, but a covenant system works for every man and begins to work immediately; the brother had shared on the covenant system of help, and the Apostle went into a dimension of covenant.
+- **Heavenly songs** — sounds and songs supplied from heaven must be processed, or money spent in the studio will not be realised; something must be strong behind the song.
+- **Apostolic training** — his calling is to train people to do more than he is doing, not to watch him as a superstar; signs follow them that believe, and a man can read his Bible and believe.
+- **Make up your mind** — many meetings to attend can be why the miracle has not taken place; one day a man makes up his mind and that day becomes his day.
+- **Sleep is a gift** — the Lord gives His beloved sleep, so worry-driven sleeplessness is an anti-sleep circumstance from the devil; whatever gives no peace is not from God.
+- **Covenant healing** — Jesus called the bound woman a daughter of Abraham, placing a demand on Abraham's covenant; healing was supplied by covenant, not by her prayer or faith.
+- **Raising the dead by mercy** — Lazarus could not believe or observe rules of faith; resurrection came by the faith of Mary and Martha, the demand of Jesus and wholly by mercy.
+- **Jacob's stone** — Jacob rested unknowingly where Abraham had been, saw heaven opened, and received an effortless encounter he had not prayed for.
+- **Effortless supply announced** — the topic is effortless supply, taken from John chapter 6 after John chapter 5 was set aside.
+- **Jesus the puller of multitudes** — a great multitude followed because they saw His miracles on the diseased; disease is life not at ease, bodily, soulish, spiritual or financial, and multitude comes by identifying with Him.
+- **Mountain and disciples** — Jesus' focus was not the multitude but the mountain and the twelve, to download a supply system that would outlive Him; prayer is the preservative system for impartation, gifts and anointing.
+- **Joseph's preserved grain** — by Joseph's wisdom grain was preserved seven years without chemicals or weevils, a picture of a system that preserves supply.
+- **Heaven's resources are men** — answers come through men's system; help only comes to those who render help, and we help to be helped.
+- **Selfishness blocks supply** — his unplanned clothing supply at the conference showed the pattern, while selfishness, over-publicity and protocol block the flow; humility keeps it open.
+- **Image and Christ within** — man is made in God's image and Christ in you is the hope of glory, so worth is rated by the God inside, not physical look.
+- **God rewards diligent seeking** — God is not the author of confusion; even pastors who preach giving must give and keep record, diligently and not carelessly.
+- **He knew what He would do** — Jesus proved Philip because He Himself knew what He would do; studying the word enlarges capacity to ask according to heaven's size.
+- **Philip the discourager** — Philip counted two hundred pennyworth and saw insufficiency; discouragers must be pinned down so their vocabulary does not spread.
+- **Andrew the encourager** — Andrew said, there is a lad here; Andrews open doors and also offend, so repair their Simon until Peter, Saul until Paul and Jacob until Israel, and do not chase them away.
+- **Something little and good** — God preserved the lad's five barley loaves and two small fishes as a point of contact; effortless supply needs something little and good in a man, in attitude, character or virtue, for God to depend on.
+- **Acknowledge the good in you** — faith becomes effectual by acknowledging every good thing in you in Christ Jesus, instead of complaining that God created you wrongly; something good can come out of Nazareth.
+- **The two Philips** — Philip the apostle discouraged, while Philip the evangelist took Samaria under persecution and would not settle where he did exploits; his four daughters prophesied and Paul's team lodged in his house.
+- **Jacob and Laban** — cheated by Laban, Jacob set coloured rods before the animals and heaven stamped an earthly practice; what heaven will do, earth must showcase.
+- **Heaven and earth merged** — Adam was formed from earth and God breathed heaven into him; the fall separated heaven and earth, and Christ has merged them again in the new creation.
+- **Esau the real cheat** — Esau sold his birthright for one meal and thought he could retrieve it; do not bargain for one transaction, and read every document before signing.
+- **Ear gate and consciousness** — the serpent entered through Eve's ear and information opened her eyes; enlightened eyes of understanding govern what a man sees and receives.
+- **Royal priesthood** — the new creation is a royal priesthood and ambassador of heaven, born of the Lion of the tribe of Judah, with no fear, lack or death ruling over him.
+- **Make them sit down** — this supply is not taken standing and striving but seated in rest; much grass was already in the place, picturing businesses, opportunities and contracts already provided.
+- **Treasure in earthen vessels** — the super of Christ breathed in, joined to the natural, makes the supernatural; the lad's food did not spoil so something physical remained to be stamped.
+- **Head and body** — Jesus is the head fused to the church His body; He is the vine-stem and believers the branches, with the same life flowing through both.
+- **Sons, not servants** — as many as received Him became sons of God, now and not later; graduation runs from servant to friend to brethren, and inheritance belongs to sons.
+- **Light of the world** — God is the Father of lights and believers are the light of the world, lords in their sphere over sickness and poverty; born of the Spirit, a man is born in the spirit.
+- **Joseph before Pharaoh** — God made the king need an interpreter and supply came to Joseph through that need, by effortless interpretation.
+- **Marriage recognition** — Adam knew Eve without introduction and Isaac knew Rebekah when the veil was removed; it is a mirror system, not a committee process.
+- **Fasting as abstinence** — in his words Moses did not fast and Jesus did not fast, because fasting is abstinence from something available, whether food, phone, television or comfort.
+- **Early church care** — the early church had everything in common and none lacked because they cared; care leaving the church is why lack remains.
+- **Apostolic seeing** — Paul's grace was to make all men see the mystery; an apostle opens a common verse and shows what was never seen in it.
+- **Thanksgiving, not binding** — Jesus took the loaves and gave thanks without binding, and distributed through the disciples to the seated companies; apostolic order is the condition for multiplication.
+- **Personal style, not doctrine** — Paul had his gospel and another minister has his style; do not imitate another man's manner or exercise the soul, which is spiritism, but renew the mind.
+- **Gather the fragments** — Jesus the accountant commanded that nothing be lost; accountability over money, food, talent and gifting, illustrated by his notebooked construction account, keeps supply coming.
+- **Talents and wastage** — the careless servant lost what he had to another; if a man wastes the first supply, God will not simply keep supplying him.
+- **Twelve baskets** — twelve baskets of fragments speak of the apostolic system that can go again; gather back every remnant and unused gift, including through the food-bank and bale-sharing work.
+- **Five systems of effortless supply** — God has a plan and knows what to do; stay in the right company; sit down expectant; multiplication happens in your hand, not in Jesus' hand; and there must be no wastage.
+- **Word in the hearer's hand** — the word sent into Jacob lighted upon Israel; the word multiplies in the hearer's hand just as bread multiplied in the disciples' hands.
+- **Covenant seed** — Hagar did not know God, but the angel sent her back because of the covenant seed in her womb; supply comes by covenant relationship, the next day's teaching on placing a demand on the covenant.
+
+## Scripture references
+- Mark 16:17 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Psalm 127:2 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Luke 13:16 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 11:40 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Genesis 28:12-16 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 21:25 — used in the teaching (see Scriptures page for complete text and his explanation)
+- 2 Timothy 3:5 — used in the teaching (see Scriptures page for complete text and his explanation)
+- 2 Kings 4:10 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 6:1-2 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 6:3-5 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Luke 6:38 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Genesis 1:27 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Colossians 1:27 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Hebrews 11:6 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 6:6 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 21:3 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 6:7 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 6:8 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 6:9 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Philemon 1:6 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 1:46 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Acts 6:5 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Acts 8:5 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Acts 21:8-9 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Genesis 30:37-43 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Genesis 2:7 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Genesis 27:22 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Genesis 25:29-34 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Genesis 25:23 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Genesis 3:6 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Ephesians 1:18 — used in the teaching (see Scriptures page for complete text and his explanation)
+- 1 Peter 2:9 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Revelation 5:5 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 6:10 — used in the teaching (see Scriptures page for complete text and his explanation)
+- 2 Corinthians 4:7 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Mark 16:18 — used in the teaching (see Scriptures page for complete text and his explanation)
+- 2 Timothy 1:10 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Colossians 1:18 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 15:5 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 5:26 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 1:11-14 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Hebrews 2:10 — used in the teaching (see Scriptures page for complete text and his explanation)
+- 1 John 3:2 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 15:15 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 20:17 — used in the teaching (see Scriptures page for complete text and his explanation)
+- James 1:17 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Matthew 5:14 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 3:6 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Genesis 41:16 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Genesis 2:23 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Genesis 24:67 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Matthew 4:2 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Exodus 34:29 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Acts 4:32-34 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 3:16 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Ephesians 3:9 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 6:11 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Romans 2:16 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Romans 8:26 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Romans 12:2 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Luke 9:14 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 6:12 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Nahum 1:9 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Matthew 25:29 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 6:13 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 6:14 — used in the teaching (see Scriptures page for complete text and his explanation)
+- John 6:26-27 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Isaiah 9:8 — used in the teaching (see Scriptures page for complete text and his explanation)
+- Genesis 16:9 — used in the teaching (see Scriptures page for complete text and his explanation)
+
+## Key quotes
+- "There is a covenant system that works for every man."
+- "Sleep is a gift from God."
+- "Whatever does not give you peace is from the devil."
+- "Healing was supplied based on covenant, not on the prayer of the woman and not on the faith of the woman."
+- "There is a lad here."
+- "Repair their Simon until they become Peter. Repair their Saul until they become Paul. Manage their Jacob until they become Israel."
+- "Heaven and earth have merged in the new creation."
+- "Now are we the sons of God."
+- "This supply is not taken standing; make them sit down."
+- "Gather up the fragments that remain, that nothing be lost."
+- "Multiplication happens in your own hand, not in the hand of Jesus."
+- "Supply will come because you are a covenant child of God."

@@ -1,0 +1,21 @@
+# Corrections / uncertain decodes — Queue 603
+
+Caption quality: serviceable for the teaching, but names, Pidgin, place names and humorous asides are misheard; singing, tongues and congregational praying are fragmentary or gibberish throughout. Fourteen [unclear] markers stand in the teaching text. Significant decodes below; items inside skipped segments are recorded for the record.
+
+## In the teaching (25:11–01:00:57)
+- "DMG building" (25:17) and "MG building" (28:24) kept as heard; exact building name or initials uncertain. "Kindred oil" (29:21, repeated 29:49) kept as his term. The two names in "expecting from Pastor [unclear], or I am expecting from [unclear]" (29:40–29:44) are unintelligible and not guessed.
+- About 26:29–26:39 the campus brethren, bank, "armed-robber salary" and oil-company passage is decoded by sense; exact wording uncertain. About 26:52 "the race is not to the sweet" decoded to the Ecclesiastes 9:11 wording. About 27:44 the man-pressure phrasing is decoded by sense.
+- About 31:35 the subject of "[unclear] will not sleep at home; she and the husband, they will be here twenty-four hours" is unintelligible. About 32:07 "coming to meet [unclear]" is unintelligible. "Suka" (36:07) decoded as Nsukka from the New Anglican Road and forest-becoming-city context; confident but caption-only.
+- About 41:40 the source the palm oil will be ordered from is [unclear]. Ages and figures kept as spoken: nine years of morning prayer, called 4 June 2004, fifty years old in about four and a half years, a nine-year-old girl, fifty-naira offerings, a future one-billion-dollar giver.
+- About 45:18 the place people go to change money is [unclear]; about 45:41 "You are doing [unclear]" is unintelligible. About 46:48–46:55 the ground the woman sat on and what the baby would do are [unclear]. About 47:41 the place where he bought Coke is [unclear] (possibly a kiosk). "Na me lay hand on the child" kept as spoken Pidgin.
+- About 50:45–51:41 the picture-to-Hallelujah-Challenge exhortation is decoded by sense; "odogu" is not retained, and the "plenty of pictures in your mind" line is kept close to the captions with its sense uncertain. "IGC" kept as heard.
+- About 55:54 he himself is unsure whether it is Benin Republic; his uncertainty is kept. About 56:57 the house-offer visitor's identity is unclear, and about 57:05 the tail of "I won't chase you [unclear]" is unintelligible. About 57:21 the graduating-students arithmetic and about 57:36 "One vessel, and I trust God" are decoded by sense, exact phrasing uncertain.
+- About 58:00 the firstborn descriptor is [unclear]; the Joseph last-born point is clear. About 59:09–59:20 the grandmother's evening is partly unintelligible and carries an [unclear]; whether she died that evening is not stated clearly and is not asserted. About 59:29 his father's exact title is [unclear] (local-government nurse context clear); her age "over seventy-eight" (59:44) is as heard and could be another number.
+- About 01:00:07 "If they want to go on strike" is decoded by sense; the striking body is not named in the captions and is not named in the text. About 01:00:32 "you don't need beer to prophesy" decoded as "you don't need a beard to prophesy".
+- Minor supplied completions where captions dropped a word are rendered as plain text (for example "the way God gave it to me", "when you begin to shine, they push you out").
+
+## In skipped segments (for the record)
+- The Apostle's name is misheard in skipped prayer ("Apostle Bong Clement"); it is Apostle Borngreat Clement. "Church inuka" (02:04) is likely "church in Enugu"; "fresh body" is fresh burden; "steer" is stir; "our set" is our set man.
+- Ephesians 4:11, Matthew 6:33, 1 Corinthians 9:16, Hebrews 4:12, Philippians 1:19, Ephesians 4:11–12 and 2 Chronicles 20:20 occur in the skipped opening prayer points; Genesis 1:28, John 14:13–14 and 2 Kings 6–7 occur in the skipped fruitfulness ministration. None is a teaching scripture, and John 15:16 there is a repeat of the teaching text.
+- Guest Pastor Sam's place or ministry (42:00), the named woman at 50:09, and the DMG/MG building and "CCM watch" announcement names (01:01:03–01:01:17) are uncertain from the captions and were not relied on.
+- Song lyrics and tongues throughout are heavily garbled and left undecoded in skipped worship and prayer.

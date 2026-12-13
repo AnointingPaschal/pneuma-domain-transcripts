@@ -1,0 +1,47 @@
+# Corrections / uncertain decodes — Queue 610
+
+Caption quality is uneven: clear in much of the sermon, poor for Nigerian names, places, Pidgin and fast illustrative asides, with two caption gaps (about 01:29:01–01:29:19 and 02:19:08–02:20:17) and captions ending at 04:02:41, before the 04:21:41 recording ends. Significant decodes are listed by timestamp; uncertain items are flagged, never silently guessed. 26 [unclear] markers remain in the teaching text.
+
+- 01:15:04 "I flew in from Abuja" — caption "I flew in for my bua"; Abuja is the natural decode.
+- 01:15:11 "the prompting of the Spirit must be loud" — caption truncated ("must be l"); "loud" decoded from the following line about not waiting for dreams.
+- 01:15:21 Driver's name "Fine" — caption consistently "fine"; treated as a name, possibly a nickname.
+- 01:15:22 "Cold Stone ice cream" — caption "ghost stone"; confident decode. 01:15:41 the flavour/which-one wording to Pastor Rhema is uncertain.
+- 01:16:03 The missed-timing sentence is garbled in captions; rendered to its clear sense (they missed the kidnappers' timing).
+- 01:17:01 Chronos "from the Hebrew word" transcribed as spoken; chronos and kairos are Greek terms, so this may be a misstatement or a caption error for "Greek". Flagged, not corrected.
+- 01:17:44 "He is not asking for a house that He has not built for you" — sense inferred from context; weak spot.
+- 01:18:08–01:18:26 Siren/checkpoint anecdote: "remote of the siren" (caption "remote of the shine") and Pidgin "Na me" decoded from context and laughter.
+- 01:19:51 "there is always a sting to explain" — possibly "an urge"; retained as his idiom, uncertain.
+- 01:20–01:24 Confident decodes by context: Port Harcourt, Enugu and Umuahia; Jairus; Bartimaeus (caption "Blanbius/Lambert/batimos"); Pneuma Domain; NSPPD and Jerry Eze; Billy Graham; Bishop Oyedepo (caption "bishop the pope"); Johnson Suleman; kairos/chronos; white Hilux.
+- 01:26:21 "IGC" venue abbreviation kept as heard; expansion uncertain.
+- 01:29:01–01:29:19 Caption gap of about eighteen seconds; the sentence was completed minimally.
+- 01:30:28 Hostel/place name unclear; place omitted, sense kept. 01:31:51 Chime Avenue, New Haven, Enugu, number as captioned.
+- 01:32:14 Dominion City founder and student-cars anecdote unclear in detail; kept generic, no name invented.
+- 01:33:51–01:34:16 Hostel friend's Pidgin partly unclear.
+- 01:36:11 "creator man just suspended the great creator God" — verb unclear, marked [unclear].
+- 01:37:54 "Enoch walked God" Hebrew claim is the preacher's, transcribed as spoken and unverified.
+- 01:38:33–01:38:54 Evangelist example name garbled; kept generic.
+- 01:40:20 One phrase unclear ("turn heaven to jam…").
+- 01:44:43 Bishop Oyedepo decode confident from his saying "every man's ignorance is his mountain".
+- 01:48:09 The four lepers spoken of as "second Kings chapter six"; the account is 2 Kings 7, and the true reference is kept with the discrepancy noted.
+- 01:48:42–01:48:52 Pidgin slogan reconstructed ("all die na die, hunger na die").
+- 01:55:03 Real-food contrast word unclear. 01:55:47–01:56:14 NYSC and wife-food aside partly garbled.
+- 01:59:26–01:59:56 Closing goat and shrine Pidgin partly unclear; sense retained and marked.
+- 02:05:50–02:10:10 NYSC story: state, towns, villages and personal names heavily garbled; rendered generically or [unclear], not guessed. "NYSC" and "corper" decoded from "NYC" and "copper".
+- 02:11:16 Company or organisation name in the NYSC posting illustration left [unclear].
+- 02:13:43 Name of who taught him mercy unclear. 02:14:35–02:14:58 Laboratory name and related aside unclear; the recounted liver-biopsy word is retained as a teaching illustration.
+- 02:16:48 Gate-technology terms in a humorous illustration unclear.
+- 02:18:29 Crusade place name ("Obimo" as captioned) unverified; 02:19:08–02:20:17 is a caption gap with no text supplied.
+- 02:20:56–02:21:09 Ethnic and place names in a thanksgiving-greeting example unclear; no ethnicity guessed.
+- 02:23:10–02:25:06 "Tony" and "Mummy" names and food items partly unclear; Tony retained as heard.
+- 02:28:13, 02:31:25–02:32:18 Several phrases truncated or unclear; sense kept only where clear.
+- 02:34:19–02:39:59 "Dr B", a degree sequence, several names and the closing catechism phrase unclear; smoothed to generic wording.
+- 02:41:44–02:44:46 Wife's story details and a "pattern/steps" line garbled; sense only.
+- 02:46:15–02:47:19 The second senior minister quoted (Kenyon and Osborn story) is not named in captions; identity not asserted.
+- 02:52:40 Caption "Isaiah 57:3" before "expressions of words" is uncertain — Isaiah 57:19, "create the fruit of the lips", would fit, but the reference is not asserted in the text or the scriptures list.
+- 02:52:46–02:53:44 Mike Murdock visiting Bishop Oyedepo, returning to Ota through Lagos traffic, "Oshodi" decoded from garbled captions; plausible, flagged.
+- 03:00:11 Professor's name retained with [unclear]; 03:00:50 "VC" decoded, Awka decoded from "oka".
+- 03:05:04–03:05:18 Microphone and inaugural incident very garbled; best sense rendered, weak.
+- 03:07:21–03:08:54 Names and place names unclear or omitted; sense only.
+- 03:10:20–03:13:55 Herbalist and altar story, osu/freeborn terms and shrine-offering items partly garbled; one item dropped as unintelligible.
+- 03:14:40 Pawpaw decoded from context; the orange note line is weak.
+- Names in skipped sections (glory reports, welcome, family thanksgiving) are as captioned and unverified; none affects the teaching text.

@@ -1,0 +1,115 @@
+# Notable Points — Where Are the Nine?
+Speaker: Apostle Borngreat Clement · Uploaded 14 December 2025 · Preaching 01:14:02 – 03:16:18
+
+## Points
+- **Thanksgiving is an attitude** — Thanksgiving is a posture of the heart, not a reaction to material things. The Apostle thanked God for the Enugu road he travels every two weeks and for missing the kidnappers' programmed timing when a prompting sent him to buy ice cream he did not need.
+- **Time and chance; chronos and kairos** — Every evil works in time and every blessing is locked up in time (Ecclesiastes 9:11). Chronos, clock time, is constant, but kairos, the opportune time, is not always there, so a man must be sensitive to the Holy Spirit and not wait to sleep before God speaks.
+- **Most people cannot thank Him** — People attach their lives to physicality and so cannot thank God for breath, preservation and a changed story. The checkpoint men who once tormented him now sit up at his siren: that is what it is for a story to change.
+- **Miracles on the way** — Jesus was going to Jerusalem and met the ten lepers on the way (Luke 17:11–12); the destination was Jerusalem, not the village. Jairus's twelve-year-old daughter and the woman with twelve years of bleeding show the same pattern: a believer can jump in on a miracle on its way to somebody else.
+- **Presence is not location-sensitive** — The presence of God is not a respecter of persons or places. Bartimaeus positioned himself on the road, heard, and refused to be silenced; there is a road in the spirit realm where a man stands in the Word and gets the Father's attention.
+- **Examine yourself, stop binding spirits** — If after three years a man is still binding familiar spirits, he has become the familiar spirit. Study to show yourself approved (2 Timothy 2:15); the gospel is simple — Christ in you (Colossians 1:27), John 3:16, greater works (John 14:12) — and either a verse becomes real to you or you become real to that verse.
+- **Touch God** — The hundred and twenty were the last people who had to wait. From today, if God does not touch you, touch Him in prayer, meditation, study, giving and thanksgiving; stop faking anointing, and do not measure yourself by grammar or by other men's platforms.
+- **You can create your kairos** — In his hostel days he spoke cars into being, calling those things that be not as though they were (Romans 4:17). A man who knows what he does not have, and speaks, creates his opportune moment.
+- **Dominion and the form of godliness** — Man was created in God's image to resemble Him (Genesis 1:26–27), but many keep a form of godliness while denying the power (2 Timothy 3:5) through unbelief. Real transformation is metamorphosis (Romans 12:2), and Enoch walked with God and was taken (Genesis 5:24); believers are now taken in prosperity, prayer and the prophetic.
+- **Condemnation versus the love of God** — God remembers sins no more (Hebrews 8:12), forgave men while they were yet sinners (Romans 5:8) and did not spare His own Son (Romans 8:32). The church is weak because it is presented a God who majors in condemnation more than He majors in love; hell is preached as love's warning, not as a threat to the saved.
+- **Editing your video in heaven** — Do not conclude on yourself or on others; Daddy is working on you and they are editing your video in heaven. There is no wilderness experience apart from ignorance: every man's ignorance is his mountain, so read books and learn.
+- **Lepers on the way, and the lepers of Samaria** — The ten lepers stood afar off under the Levitical system (Leviticus 13:45–46), yet Jesus touched a leper and cleansed him (Matthew 8:3). The four lepers who refused to sit and die (2 Kings 7:3–7, spoken of as chapter six) feasted on the enemy's food; amplified thanksgiving leads to mighty supply.
+- **Christ is not a surname** — Jesus earned the office of Christ through suffering; you are a product of what you eat, so feed on Christ. Deliverance on Mount Zion (Obadiah 1:17) is not the end: saviours, plural, shall come up on Mount Zion (Obadiah 1:21), many sons are brought to glory (Hebrews 2:10), and believers, crucified with Christ (Galatians 2:20) and seated with Him far above principalities (Ephesians 2:6; 1:21), become financial, healing, teaching and deliverance saviours who judge poverty and sickness at their household gate.
+- **Knowledge and exploits** — The people who know their God shall be strong and do exploits (Daniel 11:32); no man does exploits without knowledge. Genuine intercessors like Simeon and Anna (Luke 2:25–28, 36–38) are not online; God needs human licence and cooperation on earth, and men who keep cities alive are hidden.
+- **He who knew no sin** — Jesus, who knew no sin, was made sin (2 Corinthians 5:21), so afternoon turned to night at His death, while night turned to day at the birth of the Light of the world (John 8:12). Jesus refused to defeat the devil as God; He defeated the devil as a man.
+- **Mercy is a system** — "Jesus, Master, have mercy on us" (Luke 17:13): mercy is not just for sinners, it invokes the help of God. Their healing was attached to instruction — "Go shew yourselves unto the priests" (Luke 17:14) — and Jesus heals by varied methods, without touch here.
+- **One of ten returns** — Only one turned back, glorified God and fell at His feet giving thanks (Luke 17:15–16). Do not stop doing good because others turn bad; it is thanksgiving, not thanks-receiving, and we are here to thank Him, not man. The church is His — "I will build my church" (Matthew 16:18) — and living men cannot carry the glory; you die to carry glory.
+- **Where are the nine?** — The title was announced from Luke 17:17 after long exposition: the nine are the group that does not appreciate good things, themselves, or God's creation. A man made in God's image (Genesis 1:27) must not despise his size, colour or shape; the approval and opinion of men cannot change God's plan, and a fake life attracts fake people.
+- **Negligence drains thanksgiving** — The screen point, repeated: "Negligence drains men of ability to thank God." Ungrateful people despise the little given them, with entitlement everywhere; none returned to give glory except the stranger (Luke 17:18).
+- **Whole, not only healed** — "Arise, go thy way: thy faith hath made thee whole" (Luke 17:19). Being whole is different from being healed: the healed can fall sick again, but wholeness keeps sickness off, and the ministry's goal is that nobody goes out sick.
+- **Men are a system of advantage** — Men shall give into your bosom (Luke 6:38); nobody is self-made. Balance not begging with openness to helpers, bury pride and shame, and use the talent rather than burying it (Matthew 25:24–30), because there is a price to pay for purpose.
+- **Children taught of the Lord** — Greater is He that is in the believer (1 John 4:4), the seed of the righteous shall be mighty (Psalm 112:2), and all thy children shall be taught of the Lord (Isaiah 54:13) — invoke that over children sent to boarding school, not fear. Stop telling children lies; tell them reality, befriend them, and keep them in the love of God.
+- **Grace fixes a bad past** — Lot's daughters and the cave (Genesis 19:30–38) produced Moab, yet Ruth the Moabitess stands in Jesus' lineage (Matthew 1:5). It does not matter your past; if you do not give up on God, His mercy system is on auto-run. Mighty supply of wisdom and direction is a function of the attention given to God's word.
+- **Thanksgiving as a lifestyle** — Jesus fed the five thousand by giving thanks, and raised Lazarus by thanksgiving, not by binding death (John 11:41–44): provision comes from thanksgiving. Its benefits include dependence on God, appreciation, perfection and fellowship with His Son (1 Corinthians 1:9).
+- **How to thank God: words** — Thanksgiving is expressed first by spoken words of appreciation, as Bishop Oyedepo's repeated "thank You, Jesus" taught Mike Murdock, who concluded, "You complain too much." Love for men of God connects their grace by love, not by fasting to carry it; every anointing is a connection to an existing anointing.
+- **Walk in love; life is spiritual** — Love those who hate you (Matthew 5:44); love is superior to the flesh. The professor's inaugural illustrations taught him to stay calm like Paul in the ship (Acts 27:25), because life is spiritual and malice takes a man out of the realm of glory.
+- **Dance, giving and the shrine** — The Psalms are full of dance, singing and clapping as thanksgiving. Old things are passed away (2 Corinthians 5:17), so former altar connections are not to be feared; the believer is God's temple and shrine (1 Corinthians 6:19), and his thanksgiving offering belongs to God, who is not bribable like demons.
+- **Seed, souls and requests** — A man reaps what he sows, and more (Galatians 6:7); sow money for finance. Because God so loved the world (John 3:16), gratitude for salvation is expressed by saving others. Finally, thank God in the request moment (Philippians 4:6), thanking Him in present-tense reality for what is not yet seen, because thanksgiving hastens manifestation.
+
+## Scripture references
+- Ecclesiastes 9:11 — time and chance happeneth to them all (quoted in substance, unnamed)
+- Luke 17:11–19 — the ten lepers; one returns; "where are the nine?"; made whole (named and read in stages)
+- Luke 8:41–48 — Jairus's daughter and the woman with the issue of blood, both twelve years (quoted in substance)
+- Mark 10:46–52 — blind Bartimaeus on the road (quoted in substance)
+- 2 Timothy 2:15 — study to show thyself approved (quoted in substance)
+- Colossians 1:27 — Christ in you (quoted in substance)
+- John 3:16 — God so loved the world (named)
+- John 14:12 — greater works than these (named, quoted in substance)
+- Acts 2:1–4 — the hundred and twenty and the Holy Ghost (quoted in substance)
+- John 15:16 — ye have not chosen me, but I have chosen you (quoted in substance)
+- Romans 4:17 — calling those things which be not as though they were (quoted in substance)
+- Genesis 1:26–27 — created in God's image and likeness (quoted in substance)
+- 2 Timothy 3:5 — a form of godliness, denying the power (quoted)
+- Romans 12:2 — be ye transformed (named, quoted in substance)
+- Genesis 5:24 — Enoch walked with God (quoted in substance)
+- Hebrews 8:12 — sins and iniquities remembered no more (quoted in substance)
+- Romans 5:8 — while we were yet sinners (quoted in substance)
+- Romans 8:32 — spared not His own Son (quoted in substance)
+- Leviticus 13:45–46 — the leper shall dwell alone (quoted in substance)
+- Matthew 8:3 — Jesus touched the leper and cleansed him (quoted in substance)
+- 2 Kings 7:3–7 — the four lepers who would not sit and die (quoted in substance; spoken of as chapter six)
+- John 14:6 — I am the way (quoted in substance)
+- Luke 24:15–16 — Jesus joins the Emmaus disciples on the way (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, old things are passed away (quoted in substance)
+- Obadiah 1:17 — upon Mount Zion shall be deliverance (named and quoted)
+- Obadiah 1:21 — saviours shall come up on Mount Zion (named, quoted in substance)
+- John 1:11–12 — power to become the sons of God (named, quoted in substance)
+- Hebrews 2:10 — bringing many sons unto glory (named, quoted in substance)
+- Galatians 2:20 — I am crucified with Christ (quoted)
+- Ephesians 2:6 — seated with Christ in heavenly places (named, quoted in substance)
+- Ephesians 1:21 — far above all principality and power (quoted in substance)
+- Daniel 11:32 — the people that do know their God shall do exploits (quoted in substance)
+- Luke 2:25–28 — Simeon waiting for the consolation of Israel (quoted in substance)
+- Luke 2:36–38 — Anna the prophetess (quoted in substance)
+- 2 Corinthians 5:21 — He who knew no sin made sin (named, quoted in part)
+- John 8:12 — I am the light of the world (quoted in substance)
+- John 6:9–11 — the boy's loaves and fishes; Jesus gave thanks (quoted in substance)
+- Genesis 24:64–67 — Rebekah comes down from the camel to Isaac (quoted in substance)
+- Matthew 16:18 — I will build my church (quoted in substance)
+- Luke 6:38 — shall men give into your bosom (quoted in substance)
+- Matthew 25:24–30 — the buried talent (quoted in substance)
+- 1 John 4:4 — greater is He that is in you (quoted in substance)
+- Psalm 112:2 — the seed of the righteous shall be mighty (quoted in substance)
+- Isaiah 54:13 — all thy children shall be taught of the Lord (quoted in substance)
+- Genesis 19:30–38 — Lot's daughters in the cave; Moab and Ammon (quoted in substance)
+- Matthew 1:5 — Ruth in the lineage of Jesus (quoted in substance)
+- John 11:41–44 — Father, I thank thee; Lazarus, come forth (quoted in substance)
+- 1 Corinthians 1:9 — called unto the fellowship of His Son (named and quoted)
+- Matthew 5:44 — love your enemies (quoted in substance)
+- Acts 27:25 — Paul calm in the storm (alluded to, quoted in substance)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (quoted in substance)
+- Galatians 6:7 — whatsoever a man soweth, that shall he also reap (quoted in substance)
+- Philippians 4:6 — by prayer and supplication with thanksgiving (named and quoted)
+
+## Key quotes
+- "Thanksgiving, like I tell people, is an attitude. It is a posture of the heart."
+- "Every evil works in time, and every blessing is locked up in time."
+- "The presence of God is not location-sensitive. The presence of God is not a respecter of persons."
+- "If after three years you are still binding familiar spirits, it shows that you are now the familiar spirit."
+- "Either a verse becomes real to you, or you become real to that verse."
+- "From today, if God doesn't touch you, you should touch Him."
+- "You can create your kairos moment."
+- "The church is weak because you are presented a God who majors in condemnation more than He majors in love."
+- "Daddy is working on you. Don't conclude yet. They are editing your video in heaven."
+- "There is a road in the spirit realm where you can stand and get the attention of the Father."
+- "Christ is not His surname; Christ is an office conferred on Him."
+- "You can't just do exploits without knowledge."
+- "Genuine intercessors are not online."
+- "Mercy is not just for sinners; we use it to invoke the help of God."
+- "We say thanksgiving, not thanks-receiving. We are here today not to thank you; we are here to thank Him."
+- "Living men cannot carry the glory; you die to carry glory."
+- "Negligence drains men of ability to thank God."
+- "Being whole is different from being healed."
+- "Men are a system of advantage; you need the help of men."
+- "Stop telling your children lies. Tell them reality."
+- "If you do not give up on God, His mercy system is on auto-run."
+- "Thanksgiving should be a lifestyle of a believer in Christ."
+- "Provision comes from thanksgiving."
+- "Every anointing is a connection to the existing anointing. No anointing is new on earth."
+- "Walk in love. Love is superior to flesh."
+- "Thanksgiving hastens the manifestation of that which you are telling God."

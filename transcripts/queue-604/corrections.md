@@ -1,0 +1,51 @@
+# Corrections / uncertain decodes — Queue 604
+
+Caption quality: the teaching is mostly recoverable sentence by sentence, but Nigerian English and Pidgin, personal names, dialect illustrations and passages under congregational shouting are frequently misheard. Singing, tongues and the closing led prayer are fragmentary or gibberish and were skipped. One [unclear] is retained in the body; other uncertain spots were decoded to clear sense, kept as spoken, or omitted as vocatives and fragments, and are flagged below rather than silently guessed.
+
+## Significant decodes and uncertainties
+- 00:00 — Recording begins mid-sentence ("a thing together"); the body begins at the first complete sentence and the missing clause is not invented.
+- 00:54 — "Okay, I've missed my media" treated as a media aside and omitted.
+- 09:31, 11:47, 15:43–16:01 — Recurring vocative rendered "salami / sa" in the captions. This is the speaker's name, Evangelist Solomon Salami, addressed in role-play; omitted as vocative where it carries no teaching content, kept where he role-plays the questioner (01:00:40, 01:07:39). 15:46–16:07 decoded as "in life, who likes you matters... with all your tongues, who likes you matters"; confident in sense.
+- 09:38–09:44 — "It does not that your is not bowing to your spirit does not make him vulner." Decoded: "That he is not bowing to your God does not make him vulnerable." Sense clear; exact wording uncertain.
+- 12:10–12:56 — Village-dialect joke: the dialect words are lost in the captions. Decoded to the clear sense: no money for a car, a man blames the heat; with money for a car he discovers air conditioning. The dialect wording itself is not recoverable.
+- 14:43 — "the fire it gets" decoded "the farther it gets" (help seems farther the more it is sought).
+- 16:30 — "Forget what Ghana be, Ghana be" decoded as Pidgin "whatever will be will be" (wetin go be go be).
+- 17:32–18:00 — Deuteronomy 4:13 named and quoted; the captions also render a stray "Deuteronomy 4:3" at 17:35, but the words quoted are verse 13. 17:54 "even to the temple" decoded "even ten commandments".
+- 19:54 — "shown the sixes of David" decoded "sure mercies of David" (congregational repeat, omitted).
+- 20:46–22:27 — 2 Samuel 7:12–15 named, though the captions twice garble it as "2 Samuel 12–15"; 21:34 "proceed out of thy bones" corrected to the KJV "bowels"; 22:16 "let's read like masquire" likely "like mass choir" (read together), omitted as stage direction.
+- 23:02–23:33 — Pidgin passage decoded: some confessed sins are caused by hunger; hunger makes a man remember his father's deeds and blame inherited curses. Sense confident, exact Pidgin wording smoothed.
+- 24:36–24:53 — "son of Dodu... took the son... saw a cliff to his hand" decoded from 2 Samuel 23:9–10: Eleazar son of Dodo took the sword and his hand clave to it.
+- 25:12 — "help loc him" decoded "help located him".
+- 26:31 — "I'm not teaching me tonight but..." is a fragment and was omitted; the following sentence is complete without it.
+- 29:11 — "gives a man lances of a spirit assistant" decoded "gives a man access to a spirit's assistance" (possibly "licence"); sense confident.
+- 29:59 — Place name rendered "Canon" (possibly Kano) in the bank illustration; the name is not kept in the body rather than guessed.
+- 30:51 — "sells re research card" decoded "selling recharge cards", from the illustration's sense.
+- 32:29–32:35 — "one day the Elijah came say that is my boy" rendered "the man who had helped him came and said, 'That is my boy. If anybody touches him, that is my boy.'" "Elijah" may be a name or nickname for the helper or a mishearing; the "touches him" clause is reconstructed from a fragment.
+- 34:17 — God addressing Elijah about Ahab rendered in his colloquial voice; wording approximate.
+- 36:01 — Pidgin "me and you now thief we be" rendered "You and I are thieves."
+- 37:01–37:18 — A gesture-based contrast between making a phone call and making the call of prayer is not recoverable in text; "dial the pastor's number" decoded from "die pastor's number".
+- 39:46–40:10 — Contacts illustration figures (1,000 / 2,000 / 2,500) and the phone-full detail are partly reconstructed; the closing Pidgin line is rendered "The phone numbers you have are not contacts."
+- 47:33–47:55 — Romans 16 name-calling mimicry is garbled (a name like "Chinu" may be present); rendered generically as greeting his helpers by name. The name was omitted rather than guessed.
+- 48:06–48:10 — Pidgin rendered "It is not everything that God wants to do for you that He will do for you by Himself." Sense inferred from context; wording uncertain.
+- 49:37–50:00 — Stockfish illustration garbled in the captions; rendered as a coherent illustration of a helper anticipating a want. The brother's name and the exact exchange are uncertain.
+- 50:05–50:11 — "every time I'm talking he's speaking my words to know if there are..." rendered as listening to his words to know if there are needs.
+- 51:14 — "This is our Apollo" rendered "This was our Epaphroditus" from context; it could be "our Apollos".
+- 52:43–52:54 — The Jeremiah explanation (four wives plus another's wife making five, died childless) is kept as preached; it is his claim, not the biblical text, and is flagged in notes.md.
+- 53:25–53:30 — Pidgin on charms rendered "It is not everybody who uses charms that it works for; it works for some because nature helped them." Uncertain.
+- 53:47–53:58 — Pidgin stone illustration rendered "it is not everybody you can carry a stone to kill... the stone will say, 'No, no, no, leave her.'" Partly reconstructed.
+- 56:01–56:16 — "Other spirits held a meeting and called him Holy Ghost / Father of all spirits" kept as preached; the ordering of the "spirit of your father is after you" line is reconstructed.
+- 57:51–58:00 — Zechariah 4:6 read personalised, "This is the word of the Lord unto Solomon Salami", in place of Zerubbabel; kept as spoken, as it is also the speaker-identification evidence.
+- 58:08–58:28 — The correct-result / rebel-spirits / compromise illustration is rendered coherently; some wording is reconstructed.
+- 01:00:05 — "the same that can summon you" decoded "the Satan that can summon you to appear on the mirror" (occult mirror-summoning context; medium confidence).
+- 01:00:47 — "So daddy just announced there's going to be a mighty supply" kept as spoken; "Daddy" is Apostle Borngreat Clement, which identifies the speaker as a guest minister.
+- 01:01:00 — "first come" decoded "come first" ("You don't need to be firstborn to come first").
+- 01:03:18 — "proving" decoded "brooding" (Genesis 1:2); 01:03:24 "let there be in your..." completed as "in your life", cut off by music.
+- 01:04:11 — "it shall know about me" decoded "it shall not harm me" (Mark 16:18 sense; low-to-medium confidence).
+- 01:04:25 — "your guy is an oultic man" decoded "your guy is an occultic man" ("guy" could be boss or colleague).
+- 01:05:16–01:05:21 — "That is my father. Something was not working again" decoded "That was my father; something was not working in him" (medium confidence).
+- 01:05:36–01:05:44 — The foundation sentence is partly unintelligible; the single [unclear] in the body is retained here.
+- 01:05:46 — "contamination" decoded "condemnation" (Romans 8:1).
+- 01:06:43–01:06:51 — Bread/stone and fish/snake pairings reordered to the standard Luke 11 wording.
+- 01:07:47 — "the vote of heaven" decoded "the vault of heaven".
+- 01:11:08–01:11:11 — "go and fry a salami" decoded "go and fry akara" (direction illustration: leave the teaching job to fry akara; medium confidence — the final word may again be his name addressed by a questioner).
+- 01:12:04 — "third John 2 verse 20" corrected to 1 John 2:20, per his own confirmation at 01:13:01.

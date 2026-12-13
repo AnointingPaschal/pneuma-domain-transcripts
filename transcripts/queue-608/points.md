@@ -1,0 +1,91 @@
+# Notable Points — Effortless Supply: Placing a Demand on the Covenant
+Speaker: Apostle Borngreat Clement · Uploaded 10 December 2025 · Preaching 00:33:36 – 03:50:34
+
+## Points
+- **God is not a magician** — God is a God of ordinances and principles, and it is when you activate them that you get it done. Do not deceive yourself with timing slogans such as "My time has not come" or "I am in the wilderness," and do not quote God's word to intimidate Him without appropriating the principle.
+- **Expectation on the last day** — IGC is God's vision, in about its ninth year, and the last day is for receiving ideas and instructions for the coming year and penning them down. Hear God personally: the September 23 rapture prediction failed, while the word given here in August was that 2026 is a year of mighty supply, and personal intimacy with God protects a man from fake prophets.
+- **Effortless supply recapped** — Yesterday's teaching from John 6 was that Jesus fed the five thousand effortlessly, not because of their prayer. God already knows what to do in your situation (John 6:6), so the coming year is exemption from lack and walking into what God is saying.
+- **Prepare for the new year in the old year** — A forty-day fast and soldier-like training prepare a man before the season arrives, and the return of youths from shrine and root religion in the east is a wake-up call and a sign of harvest, as Jordan overflowed its banks (Joshua 3:15).
+- **Right company** — Philip discouraged, and Andrew, though he found the lad, copied Philip's language: "What are they among so many?" (John 6:7–9). The company you keep matters; meet more Andrews than Philips, sit down in companies, and discern who qualifies for your company, even among siblings.
+- **Availability and multiplication in your hands** — The lad kept his lunch and became the source of the miracle, because God needs something natural available. The bread multiplied in the disciples' hands as they distributed it, not in Jesus' hand, and the much grass (John 6:10) meant supply and opportunity were already ready.
+- **Guard your vocabulary** — Watch supply multiply with an eye of possibilities, not pessimism. The inhabitant of Zion shall not say, "I am sick" (Isaiah 33:24), and as God hears a man say, so will He do to him (Numbers 14:28).
+- **Prosperity answers to ordinances** — Supply is not by prayer alone but by principle. The supernatural is God's super realm meeting the natural: the widow's meal and oil (1 Kings 17), clay on blind eyes (John 9:6), and Jesus walking on water (Matthew 14:25–27). The lepers at Samaria's gate stepped out and found the enemy's food (2 Kings 7), so enemies will fund the coming year; He will supply all your need (Philippians 4:19), and valleys will fill without rain (2 Kings 3:17).
+- **No wastage, accountability** — They gathered the fragments into twelve baskets (John 6:12–13), because Jesus is a Jesus of detail and accountability. In the coming year there must be no wastage.
+- **Levels of anointing and the engrafted word** — God has engraved His people on His palms (Isaiah 49:16), and there is a level where Scripture is engrafted and imprinted in the heart (James 1:21), beyond quoting it from the brain. Hard work pays, and God does not call lazy men.
+- **Unity and focus** — Brethren dwelling in unity is God's system of alliance and synergy, like ointment on Aaron's head (Psalm 133:1–2), and the devil scatters churches and families to prevent it. Focus on one thing until it becomes big, maintain your focus with no competition, and do not copy another man's platform.
+- **One verse can turn a life** — "Greater works than these shall he do" (John 14:12) was Wigglesworth's covenant platform, and John 3:16 was Billy Graham's verse, hosted until light was squeezed out of it. One revelation revolutionises a person; other verses are then gathered for training others.
+- **Covenant is for the seed** — God established His covenant with Noah and his seed after him (Genesis 9:9), and David honoured Mephibosheth for Jonathan's sake (2 Samuel 9:1–7). Covenant outlives a generation, every covenant has a token such as the rainbow (Genesis 9:11–13), and the name of Jesus is a covenant token (Philippians 2:9–10).
+- **Place a demand on the covenant relationship** — This is the second point of effortless supply. Place a demand on the better covenant (Hebrews 8:6), whose blood speaks better things (Hebrews 12:24), rest in "The Lord is my shepherd; I shall not want" (Psalm 23:1–4), and know that you are seated with Christ in heavenly places (Ephesians 2:6), moving in God's own strength.
+- **The everlasting covenant and Christ the Seed** — God established an everlasting covenant with Abraham and his seed (Genesis 17:7), visited his house before Isaac came (Genesis 18:10–14), and made the promises to the one Seed, which is Christ (Galatians 3:14–16). The Lamb was slain from the foundation of the world (Revelation 13:8), so this covenant is eternal, not recent.
+- **A new creation beholds, he does not strive** — If any man be in Christ, he is a new creature (2 Corinthians 5:17); a baby cannot enter covenant, and the believer's assignment is to behold himself in the Word (2 Corinthians 3:18; James 1:25) until he graduates to what the Word shows. They which receive abundance of grace shall reign in life (Romans 5:17), and a man must know his own wiring instead of copying another preacher.
+- **Abraham activated the covenant** — In Genesis 24 Abraham remembered the covenant, sent his servant under oath, and God sent His angel before him, so Isaac received a wife effortlessly without his own labour. The servant placed a demand on his master Abraham's covenant at the well (Genesis 24:12), and it happened as he said; placing a demand on another man's covenant and grace is scriptural, not pride.
+- **Bitterness hinders mighty supply** — Hagar ran from Sarai, but the angel told her to return and submit, and promised to multiply her seed (Genesis 16:8–11); even after she was sent away, God heard the lad because of the covenant (Genesis 21:10–14). Bitterness, unforgiveness and stinginess are hindrances to mighty supply, and a year of supply is also a year of giving.
+- **Act by faith, and do not stay in one spot** — The Lion FM word of knowledge, the baby who survived, and the curtain and chairs that followed illustrated covenant activation. A greater than Solomon is here (Matthew 12:42), and Solomon's daily provision of flour, meal, oxen, sheep and uncounted game (1 Kings 4:22–24) shows covenant abundance; believers under the newer and better covenant should see abundance in their own store.
+- **Keep hearing God at every point** — Pastor Mathias was first told not to use posters or handbills, as the Apostle began without signboard or posters and let God invite people through prayer; now the season has changed and he is free to make posters, even a big billboard. God told Abraham to sacrifice his son and later told him to stop (Genesis 22), and He is not the author of confusion (1 Corinthians 14:33) nor bound to a method.
+- **Go back to school** — In a brief closing exhortation, the guest elder minister challenged hearers that whatever they call themselves, engineer, lawyer, accountant or missionary, they must actually know something about it. If he is still in school at his age, they are too young not to go back to school.
+
+## Scripture references
+- John 6:5–13 — Jesus knew what to do; Philip, Andrew and the lad; much grass; multiplication in the disciples' hands; twelve baskets, no wastage (named/quoted)
+- Joshua 3:15 — Jordan overflowed its banks (quoted in substance)
+- John 4:31–34 — my food is to do the will of Him that sent me (quoted in substance)
+- John 21:9–13 — the risen Jesus roasting fish for the disciples (quoted in substance)
+- Isaiah 33:24 — the inhabitant shall not say, I am sick (quoted in substance)
+- Numbers 14:28 — as I hear them say, so will I do (named as Numbers 14, quoted in substance)
+- 1 Kings 17:9–16 — the widow of Zarephath, meal and oil that did not fail (quoted in substance)
+- John 9:6 — clay made with spittle on the blind man's eyes (quoted in substance)
+- Matthew 14:25–27 — Jesus walking on the water (quoted in substance)
+- 2 Kings 7:3–8 — leprous men at Samaria's gate finding the enemy's spoil (quoted in substance)
+- Philippians 4:19 — He will supply all your need according to His riches in glory (quoted)
+- 2 Kings 3:17 — no wind or rain, yet valleys filled with water (quoted in substance)
+- Isaiah 49:16 — engraved on the palms of His hands (quoted in substance)
+- James 1:21 — the engrafted word (quoted in substance)
+- Psalm 133:1–2 — brethren in unity, ointment on Aaron's head (named/quoted)
+- John 14:12 — greater works than these shall he do (quoted in substance)
+- John 3:16 — God so loved the world (named, quoted in substance)
+- Genesis 9:9 — covenant with Noah and his seed after him (quoted)
+- 2 Samuel 9:1–7 — David, Mephibosheth and Lo-debar (quoted in substance)
+- Genesis 9:11–13 — no more flood, the rainbow token (announced as 9:12, verses 11–13 quoted)
+- Hebrews 8:6 — mediator of a better covenant (quoted in substance)
+- Hebrews 12:24 — blood that speaketh better things (quoted in substance)
+- Philippians 2:9–10 — at the name of Jesus every knee should bow (quoted in substance)
+- Psalm 23:1–4 — the Lord is my shepherd, I shall not want (named/quoted)
+- Ephesians 2:6 — seated together in heavenly places (quoted in substance)
+- Genesis 12:1–2 — come out, I will make you a great nation (quoted in substance)
+- Genesis 15:18 — unto thy seed have I given this land (quoted)
+- Genesis 17:7 — everlasting covenant with Abraham and his seed (named/quoted)
+- Genesis 18:10–14 — I will return, and Sarah shall have a son (quoted in substance)
+- Galatians 3:14–16 — blessing of Abraham on the Gentiles; seed, not seeds, which is Christ (quoted)
+- 2 Corinthians 5:17 — if any man be in Christ, a new creature (quoted in substance)
+- Revelation 13:8 — the Lamb slain from the foundation of the world (quoted in substance)
+- Psalm 90:1–2 — our dwelling place before the mountains were formed (quoted in substance)
+- John 1:29 — behold the Lamb of God (quoted in substance)
+- Ephesians 3:20 — exceeding abundantly above all we ask or think (quoted in substance)
+- Isaiah 65:24 — before they call, I will answer (quoted in substance)
+- 2 Corinthians 3:18 — beholding as in a glass (quoted in substance)
+- James 1:25 — the perfect law of liberty (quoted in substance, reference not named)
+- Luke 16:19–31 — Lazarus and the rich man (quoted in substance)
+- Romans 5:17 — receive abundance of grace and reign in life (quoted in substance)
+- Habakkuk 2:20 — the Lord is in His holy temple (quoted in substance, reference not named)
+- Genesis 24:1–14 — Abraham's servant, the oath, the angel, the demand at the well (quoted)
+- John 15:16 — ye have not chosen me, but I have chosen you (quoted in substance)
+- Genesis 16:8–11 — Hagar, return and submit, seed multiplied (quoted)
+- Genesis 21:10–14 — cast out the bondwoman; God heard the lad (quoted in substance)
+- Matthew 12:42 — a greater than Solomon is here (quoted in substance)
+- 1 Kings 4:22–24 — Solomon's provision for one day (read and expounded; earlier spoken of as "second king")
+- Genesis 22:2–12 — Abraham told to sacrifice his son, then told to stop (allusion, reference not named)
+- 1 Corinthians 14:33 — God is not the author of confusion (allusion, reference not named)
+
+## Key quotes
+- "God is not a magician; God is a God of ordinances and principles, and it is when you activate them that you get it done."
+- "The company you keep matters, because Andrew began to speak Philip's language."
+- "All God needs is your availability, and what you make available becomes the source of the miracle."
+- "Prosperity does not answer to prayer alone; it answers to principle and ordinances."
+- "There is no grain in heaven, so God will make your enemies fund your supply."
+- "In the coming year, no wastage; be accountable."
+- "One verse received as revelation can turn a life forever."
+- "Covenant does not end with you, because the real beneficiaries are the seed."
+- "Place a demand on the covenant relationship, and supply will follow."
+- "A new creation does not strive to enter covenant; his assignment is to behold what he already is in Christ."
+- "Bitterness knows where it comes from, but it does not know where it is going."
+- "Keep hearing God at every point, because the God who says 'do' may later say 'do not.'"
+- "Whatever you call yourself, you must actually know something about it, so go back to school."

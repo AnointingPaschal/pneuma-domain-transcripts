@@ -1,0 +1,89 @@
+# Notable Points — Your Supply Is Sure: Mighty Supply in 2026
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 12 December 2025 · Preaching 00:00 – 01:03:58
+
+## Points
+- **Your supply is sure** — The recording opens mid-teaching on Isaiah 33:16: bread shall be given and waters shall be sure, food supplied and water in abundance. Food and water mean whatever sustains life spiritually and physically; the Supplier has no problem, and the problem is with those who will receive.
+- **The situation may not reflect the word** — Elisha's "by this time tomorrow" in famine (2 Kings 7:1) is like a bag of rice at about sixty thousand naira falling to five naira overnight; the economics-minded officer doubted even if God opened the windows of heaven (2 Kings 7:2). Situations and the country cast a shadow that limits trust in what God can do.
+- **Prophecy waits for corresponding action** — The four lepers had not heard the prophet, yet their spirits responded and they moved, and God amplified their footsteps into the sound of abundance (2 Kings 7:3–6). It is better to die making progress than to sit and die.
+- **Respond in faith** — The vision is for an appointed time and the just shall live by his faith (Habakkuk 2:3–4). Prayer increases capacity and enlightens the eyes of understanding (Ephesians 1:18) so the heart can receive and respond.
+- **God repeats the word until the spirit hooks it** — Sarah laughed in unbelief and the angel repeated the promise (Genesis 18:10–14); blessed is she that believed, for there shall be a performance (Luke 1:45). The father cried, "Lord, I believe; help thou mine unbelief" (Mark 9:24), Paul had fears on every side (2 Corinthians 7:5), and the church doubted Peter at the door after praying for him (Acts 12:13–16), yet God does not give up on men.
+- **Confess from revelation, not bank balance** — Checking the account before talking is no longer faith; brothers test a "too much money" confession by asking for five thousand. Believers look at things not seen, for the unseen realm controls the seen (2 Corinthians 4:18), and talk as Simeon did from what was revealed (Luke 2:26), with Abraham blessed in all things as the template (Genesis 24:1).
+- **Supply-conscious, not need-conscious** — 2026 is revealed as a year of mighty supply, and God shall supply all needs according to His riches in glory (Philippians 4:19), independent of any government agenda. Citizens of heaven (Philippians 3:20), like dollar-paid NGO workers untouched by naira depreciation, live by another economy, while need-conscious prayer only connects people for enemies and husbands.
+- **Impossible for a spirit to fail** — Between two immutable things it was not possible for him to fail an exam (cf. Hebrews 6:18); a lecturer is a man whose breath is in his nostrils (Isaiah 2:22), God in heaven reveals secrets (Daniel 2:28), and the king's heart is in the hand of the Lord (Proverbs 21:1). He got an A where B was said to be the highest, though he skipped lectures to hustle and teach.
+- **Never stranded, and young men must marry** — God told Paul He had many people in the city (Acts 18:9–10), so anywhere on earth God can raise help, and when there is no man angels will come. Acting in faith means young men marrying: pour oil on the brothers, not only pray for sisters, that their eyes of understanding be opened.
+- **Move before you see it** — Abraham's servant was led while he was in the way (Genesis 24:27), and the wedding servants served water that turned to wine in the process of obeying Mary's "Whatsoever he saith unto you, do it" (John 2:5). Jeremiah was deceived and yielded (Jeremiah 20:7); intact self-reliant reasoning cannot follow God.
+- **It shall be even as it was told me** — Paul believed God though the ship broke (Acts 27:24–25, named aloud as 27:2), and only with his eyes shall the believer see the reward of the wicked (Psalm 91:7–8), danger passing before he arrives or after he has gone.
+- **Respond in joy** — Though fig tree, vine, olive, fields, flock and herd all fail, yet will he rejoice in the Lord (Habakkuk 3:17–18). Receiving the word with gladness is one level; the real, eureka joy comes from the word fermented, processed and digested in the spirit, as Paul and Silas sang in chains (Acts 16:25).
+- **The supply of the Spirit covers every expense** — Behind Philippians 1:19 stands the Greek choregus, who funded a chorus's full expenses from rehearsal to performance and deposited far more than the estimate. God covers all expenses beginning to end, so sadness and anxiety have no ground.
+- **Engraved on His palms, apple of His eye** — God meticulously cares for birds and sparrows (Matthew 6:26; Matthew 10:29–31), and has engraved the believer on the palms of His hands (Isaiah 49:16), tattooed in His body, the apple of His eye (Zechariah 2:8).
+- **No sudden death** — The meeting's end is the journey's beginning, and how a man responds to the promise decides whether he is a shadow of the prophecy. Enoch walked with God (Genesis 5:24) and Moses climbed the mountain to die (Deuteronomy 32:49–50); life follows God's calendar and timetable.
+- **A higher blood speaks** — Paul would bear witness before Gentiles, Jews and kings (Acts 9:15; Acts 23:11) though forty men swore neither to eat nor drink until they killed him (Acts 23:12–13). No human sacrifice matches God's sacrifice of the sinless Lamb, and a higher blood speaks (Hebrews 12:24).
+- **Witches and wizards are not factors** — Born of the Lion of the tribe of Judah (Revelation 5:5), the believer need not make witches his prayer point, as a lion sleeps well among monkeys. Daniel headed Babylon's department of witches and wizards, consulting God while they consulted mediums (Daniel 2:48), because a higher Spirit outranks lesser spirits and only what God does is permanent.
+- **Carry the consciousness into daily life** — The word is tested not in church shouting but in the market, when a charm is said to block customers; phoning the Apostle over a small witch shows the consciousness has not set. A problem reveals the size of a man's God, as Aaron's calf did (Exodus 32:1–4), while the believer is a mobile shrine hosting God on earth (1 Corinthians 6:19).
+- **Every supply is for a purpose** — The gold collected from the Egyptians was for the tabernacle, not waste, yet Aaron built a calf with part of it (Exodus 12:35–36). There is nothing God will ask that He has not first given, for the Lord will provide for Himself (Genesis 22:14); when men are unavailable angels are available, and God can use an enemy to surprise His own.
+- **Prayer, faith, joy** — The promise is answered first in prayer, warring with the word (1 Timothy 1:18), then in faith, seeing the invisible as Moses did (Hebrews 11:27), then in joy, for whatever tampers with joy tampers with supply. Like children who carry the lunch box first and never think what they will eat, the believer lets the Father worry over the lunch box each day of 2026; the recording ends mid-teaching on that application.
+
+## Scripture references
+- Isaiah 33:16 — bread given, waters sure; food supplied, water in abundance (named/quoted, KJV and NLT)
+- 2 Kings 7:1–6 — by this time tomorrow; windows of heaven; four lepers act (quoted in substance)
+- Habakkuk 2:3–4 — vision for an appointed time; the just shall live by faith (named/quoted)
+- Ephesians 1:18 — eyes of understanding enlightened (quoted in substance, twice)
+- Hebrews 11:6 — without faith it is impossible to please God (quoted in substance)
+- Genesis 18:10–14 — Sarah laughs; the word repeated (quoted in substance)
+- Luke 1:45 — blessed is she that believed; performance (quoted)
+- Mark 9:24 — Lord, I believe; help thou mine unbelief (quoted in substance)
+- 2 Corinthians 7:5 — fears on every side (quoted in substance)
+- Acts 12:13–16 — Peter at the door, the church astonished (quoted in substance)
+- 2 Corinthians 4:18 — look not at things seen (quoted in substance)
+- Luke 2:26 — Simeon would not see death (quoted in substance)
+- Genesis 24:1 — Abraham blessed in all things (quoted)
+- Philippians 4:19 — my God shall supply all my needs (quoted in substance)
+- Philippians 3:20 — citizen of heaven (quoted in substance)
+- Hebrews 6:18 — between two immutable things (possible allusion, quoted in substance)
+- Isaiah 2:22 — man whose breath is in his nostrils (quoted in substance)
+- Daniel 2:28 — God in heaven reveals secrets (quoted in substance)
+- Proverbs 21:1 — the king's heart in the hand of the Lord (quoted)
+- Acts 18:9–10 — I have many people in this city (quoted in substance)
+- Genesis 24:27 — I being in the way, the LORD led me (quoted)
+- John 2:5 — whatsoever he saith unto you, do it (quoted)
+- Jeremiah 20:7 — thou hast deceived me, and I was deceived (quoted)
+- Acts 27:24–25 — it shall be even as it was told me (named as 27:2, quoted verse 25)
+- Psalm 91:7–8 — only with thine eyes shalt thou behold (quoted in substance)
+- Habakkuk 3:17–18 — yet I will rejoice in the LORD (named/quoted)
+- Acts 16:25 — Paul and Silas sang praises in chains (quoted in substance)
+- Philippians 1:19 — the supply of the Spirit of Jesus Christ (named/quoted in substance)
+- Matthew 6:26 — birds of the air, your heavenly Father feeds them (quoted in substance)
+- Matthew 10:29–31 — of more value than many sparrows (quoted in substance)
+- Isaiah 49:16 — engraved upon the palms of my hands (quoted in substance)
+- Zechariah 2:8 — apple of his eye (quoted in substance)
+- Genesis 5:24 — Enoch walked with God (quoted in substance)
+- Deuteronomy 32:49–50 — Moses climbs the mountain and dies (quoted in substance)
+- Acts 9:15 — bear my name before Gentiles, kings and Israel (quoted in substance)
+- Acts 23:11 — bear witness also at Rome (quoted in substance)
+- Acts 23:12–13 — forty men bound by oath (quoted in substance)
+- Hebrews 12:24 — a higher blood speaks (quoted in substance)
+- Revelation 5:5 — Lion of the tribe of Judah (quoted in substance)
+- Daniel 2:48 — Daniel made ruler over the wise men of Babylon (quoted in substance)
+- Exodus 32:1–4 — Aaron makes the golden calf (quoted in substance)
+- 1 Corinthians 6:19 — God lives inside the believer, a mobile shrine (quoted in substance)
+- Exodus 12:35–36 — gold from the Egyptians for the tabernacle (quoted in substance)
+- Genesis 22:14 — the Lord will provide for Himself (quoted in substance)
+- 1 Timothy 1:18 — war with the word in prayer (quoted in substance)
+- Hebrews 11:27 — Moses seeing the invisible (quoted in substance)
+
+## Key quotes
+- "Your supply is sure; it is certain."
+- "The Supplier has no problem. The problem is with those who will receive."
+- "Prophecy is hanging in the air, waiting for anyone who will act."
+- "God will keep bringing back 'mighty supply, mighty supply,' until your spirit can hook to it."
+- "If you want to see something before you talk, you are no longer acting in faith."
+- "Many people are need-conscious; they are not supply-conscious."
+- "I will never be stranded in my life."
+- "You will not see a supply until you take a move."
+- "If God cannot deceive you, if God cannot brainwash you, if your brain is intact, you cannot follow God."
+- "Happiness is the human response to goodness around them, but joy is the response of your spirit."
+- "Witches and wizards are not factors."
+- "It is only what God does that is permanent."
+- "Every supply is for a purpose."
+- "There is nothing God will ask you that He has not first given you."
+- "If anything can tamper with your joy, it tampers with your supply."
