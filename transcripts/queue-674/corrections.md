@@ -1,0 +1,31 @@
+# Corrections / uncertain decodes — Queue 674
+Caption quality: poor to fair. Nigerian English and the Greek power terms are badly misheard ("tunamies/tuner" for dunamis, "excuser" for exousia, "Katos/Gratus" for kratos, "isos" for ischus, "Jun" for dunamis, "bungry Clement" for Borngreat Clement). Two stretches, about 46:00–47:36 and much of 01:00:01–01:07:18, are unrecoverable noise; only coherent complete sentences from them are published, the rest omitted rather than printed as fragments. Five [unclear] markers remain.
+
+- 33:37 "place of the world" rendered "place of the Word" by sense.
+- 34:30, 37:57–38:15 Greek terms for authority and the airport power decoded as exousia and dunamis from the definitions he gives and their later clear use.
+- 38:49–39:07 "east dimension... angelic presence" rendered ischus dimension by sense; moderately uncertain.
+- 40:24 "knowing assist a dimension of utterance" rendered "that knowing... releases a dimension of utterance from you".
+- 44:12–44:33 United States sending illustration decoded by sense.
+- 45:21 "apostolic teachings of nineteen steps" kept as heard.
+- 50:09 "This is the new..." completed as "new covenant" from the old/new contrast immediately before.
+- 51:30 "The tuner means his residence" rendered "Dunamis is His residence in you as a proof of His indwelling".
+- 51:46 "violent shall take it by faith" corrected to standard Matthew 11:12 wording, "by force".
+- 52:10 "We are the chairman of heaven" — noun unrecoverable, left [unclear].
+- 52:44 "-centric" captions rendered man-centred, your-effort-centred, His-effort-centred by sense.
+- 55:40 "excuser of dunamis" rendered "exousia, authority, alongside dunamis".
+- 01:11:13 "Reverend Dr. Mukai" name as heard, spelling uncertain.
+- 01:12:32 "pray for the missing" rendered "pray for the sick" from context.
+- 01:23:07 "isos crus and the epiciso" rendered ischus, kratos and the other dimensions; third term not recoverable.
+- 01:24:14 angel's greeting and 01:26:02, 01:27:19, 01:30:50, 01:33:52, 01:37:04 garbled asides: sense kept, stray unrecoverable tails dropped.
+- 01:30:50 seven-years personal history badly garbled; the recognition sense kept with one [unclear].
+- 01:35:04 "anchor chief" rendered handkerchief; a name at 01:35:55 omitted as unrecoverable.
+- 01:41:11 he says Genesis chapter 1 for man made from earth; true reference Genesis 2:7 noted.
+- 01:47:55 "look for ro" left [unclear].
+- 01:49:34 reader's "working of his mercy" corrected to "mighty power" per Ephesians 1:19.
+- 01:50:12 Greek list decoded as dunamis, energeia, ischus, kratos from Ephesians 1:19; "five classes... He released four here" kept as spoken.
+- 01:51:39 "the cats/crack is on" rendered "the kratos is on".
+- 01:54:04 and 01:55:09 unintelligible phrases; one dropped, "season of the [unclear]" kept marked.
+- 01:55:52 "dow glosses" rendered diagnosis, moderately uncertain.
+- 02:09:46 emotion doing the prophetic ninety-nine per cent decoded by sense.
+- 02:33:45 "exousia at work with cto" rendered exousia at work with kratos.
+- 02:36:43 list "iscostos epiciso and an anacazo" rendered ischus, kratos, one term [unclear], and anankazo.

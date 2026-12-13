@@ -1,0 +1,107 @@
+# Notable Points — How God Sees You: Who Am I in the Sight of God?
+Speaker: Apostle Borngreat Clement · Uploaded 23 March 2026 · Preaching 33:55 – 03:06:54
+
+## Points
+- **The sight of God** — There is a sight of man and a sight of God, and tonight he shares how God sees you: who am I in the sight of God, and what is His opinion of me?
+- **God is a Spirit** — John 4:24, introduced as "John chapter one," and the Father of spirits, Hebrews 12:9, ground the teaching: God is not a physical or solid God.
+- **Same format** — John 3:6, born of the Spirit is spirit: being born again brought us into the same format with God, and He sees us as part of Him.
+- **Celestial body already** — The celestial body is released and hanging in the spirit realm, following the born-again believer, who does not enter it until the time; in prayer and meditation a man can feel an aspect of him coming out into another dimension.
+- **Loaded by choice** — You can be loaded with God's word; it is your choice, for no gift of God removes your choice, and an intentional appointment with Him does not go with a phone.
+- **Tent and God-built home** — 2 Corinthians 5:1 in The Passion Translation: these bodies are folded up at death like a tent, yet we will still have a God-built home, so do not be materialistic about property, houses and fame.
+- **Abraham's building is a person** — Hebrews 11:10, the city whose builder and maker is God, is not a physical building but this dispensation: we are now the temple of the Holy Spirit, the shrine of the Almighty, 1 Corinthians 6:19.
+- **Host Him now** — We host and house Christ inside us now, and at the rapture He becomes our host; if you cannot host Him now, you cannot host Him then, and if you do not know you are already in heaven you can never go to any heaven.
+- **One spirit** — 1 Corinthians 6:17, joined to the Lord is one spirit, while the skin insulates the human spirit; stirring yourself in prayer into visitations and encounters can leave the body vibrating for days or weeks.
+- **Transportation of the spirit** — Transfiguration and teleporting, a salon visitation, and appearing at a man of God's birthday in another state to give a birthday gift he then wired physically: there are men of God you are to meet in that realm and not physically.
+- **Too available in the natural** — Until you know about that world you cannot crave it and have an encounter; you think you are a human being, that is why you are struggling, for the new birth is a higher appointment, a call into the realm of God.
+- **Caption gap** — No captions were supplied for about 50:36–01:11:29, so that span is missing from this record and nothing has been invented for it.
+- **Not sinner, not enemy, but son** — Ephesians 2:14-16, the middle wall broken and enmity settled: after being born again God does not see you as a sinner or an enemy; number one, in God's sight we are sons.
+- **But as many** — John 1:11-12: "his own," the biological Jews, received Him not, for He came for the lost sheep of Israel, Matthew 15:24, and then "but as many" threw the invitation open to the Gentiles, the wild olive tree, Romans 11:17, as in the feast parable, Matthew 22:9-10.
+- **Exousia, not dunamis** — The power to become sons is exousia, the right of position, bringing us into brotherhood with Jesus as elder Brother; I am a son, not a bastard, not a servant, not a slave.
+- **Servant, friend, son** — John 15:15, henceforth not servants but friends, for a servant does not know what his lord does; faith comes by hearing, Romans 10:17, and in stewardship we serve but against the devil we come with sonship identity.
+- **Seeing and inheritance** — 2 Kings 2:9-10 and Colossians 1:12: if your spirit can see your man of God in his realm you have what he has, for the inheritance of the saints is in the light.
+- **Brethren, witnesses, power** — Luke 24:5-6 and the promise of Luke 24:49 with Acts 1:8 and Acts 2:1: the shift is friends to brethren, disciple to witness, and what came at Pentecost was the Holy Ghost, not the feast.
+- **Now are we the sons** — 1 John 3:2, now and not later or conditional: beloved means be loved, programmed to be loved, for hate is not in the vocabulary of the kingdom.
+- **Redeemed** — Luke 1:68 and Galatians 3:13: Christ has redeemed us without our effort, the gospel nearly too good to be true, while religion is man's ego helping God with seeds and purgatory.
+- **Glorified** — Romans 8:30, predestinated, called, justified, glorified, all past tense, with Hebrews 11:6, 2 Peter 1:3 and Matthew 9:37: called to glory and virtue and to labour in a plenteous harvest, not called by death to fetch water in heaven.
+- **Chosen** — John 15:16 and Ephesians 1:3-4: ye have not chosen me, but I have chosen you; every born-again person is chosen for victory, blessed with all spiritual blessings and chosen before the foundation of the world.
+- **Not merely Christian** — Acts 11:26, disciples were called Christians first at Antioch by unbelievers, while God calls them believers and people of the way, John 14:6, whose life is Christ Himself, Colossians 3:4.
+- **Make men see** — Ephesians 3:9, the apostolic mandate to make men see new light from popular verses, is the burden of asking who I am in God's sight.
+- **No condemnation** — Romans 8:1: condemnation is one of the ministries of Satan after sin, and a church that abandons a fallen brother to shame can kill him, while Paul, Jesus to Herod and Jesus to Peter all used strong language, Galatians 3:1, Luke 13:32 and Matthew 16:23.
+- **Peace, not doctrine** — Jeans, food and a big tummy are not the issue; peace of mind is, and condemnation eating a man up is Satan's work, so settle offences with God and ask forgiveness without waiting for the offended person's approval.
+- **Elected by heaven** — Chosen, glorified, justified, redeemed, son and elected by divine election, not political election, illustrated by a Mountain of Fire pastor before the Ogun State governor and inspectors at Covenant University.
+- **Accepted in the Beloved** — Ephesians 1:5-6, predestinated to adoption and accepted in the Beloved, justified as declared not guilty though actually guilty: if God has accepted you, no human being can reject you in an interview or a contract.
+- **Chosen generation** — 1 Peter 2:9 closes the main teaching: a royal priesthood called out of darkness into marvellous light, a son and not a slave.
+- **The prophetic explained** — In brief teaching inside the later ministration: the prophetic is simple and starts from your seat; God is not a God of coincidence but chooses to be anonymous; He is not the author of confusion, 1 Corinthians 14:33, and every thought brought to obedience to Christ, 2 Corinthians 10:5, tunes the heart to prophesy.
+- **Love the gift** — Watching one who prophesies brings impartation over time, for what you do not love you cannot attract and a criticised gift cannot be used through fear and pride; what God does for one He does for all, and God still talks today.
+
+## Scripture references
+- John 4:24 — God is a Spirit, worship in spirit and in truth (quoted; introduced as "John chapter one")
+- Hebrews 12:9 — Father of spirits (in substance)
+- John 3:6 — born of the flesh is flesh, born of the Spirit is spirit (named and quoted)
+- 2 Corinthians 5:1 — bodies folded like a tent, God-built home (named, read in The Passion Translation)
+- Hebrews 11:10 — city whose builder and maker is God (in substance)
+- 1 Corinthians 6:19 — temple of the Holy Spirit (in substance)
+- 1 Corinthians 6:17 — joined unto the Lord is one spirit (named and quoted)
+- Ephesians 2:14-16 — middle wall broken, enmity settled, reconciled (in substance)
+- John 1:11-12 — his own received him not, but as many received him (named and quoted)
+- Matthew 15:24 — lost sheep of the house of Israel (in substance; he said Mark or Luke)
+- Matthew 22:9-10 — feast guests called from the streets (in substance)
+- Romans 11:17 — wild olive tree grafted in (in substance)
+- Romans 10:17 — faith cometh by hearing (in substance)
+- John 15:15 — henceforth not servants, but friends (named and quoted)
+- Luke 22:50-51 — Peter cuts off Malchus' ear, Jesus restores it (in substance)
+- 2 Kings 2:9-10 — Elisha seeing Elijah taken (in substance)
+- Colossians 1:12 — inheritance of the saints in light (in substance)
+- Luke 24:5-6 — why seek ye the living among the dead (in substance)
+- Luke 24:49 — tarry until endued with power from on high (in substance)
+- Acts 1:8 — ye shall be witnesses (in substance)
+- Acts 2:1 — day of Pentecost fully come (in substance)
+- 1 John 3:2 — now are we the sons of God (named and quoted)
+- Luke 1:68 — visited and redeemed his people (named and quoted)
+- Galatians 3:13 — Christ hath redeemed us (named and quoted in part)
+- Hebrews 11:6 — without faith impossible to please God (in substance)
+- Romans 8:30 — predestinated, called, justified, glorified (named and quoted)
+- 2 Peter 1:3 — called us to glory and virtue (in substance)
+- Matthew 9:37 — harvest plenteous, labourers few (in substance)
+- John 15:16 — ye have not chosen me, but I have chosen you (named and quoted)
+- Ephesians 1:3-4 — blessed with all spiritual blessings, chosen in him (read; he first said 1:8)
+- Acts 11:26 — disciples called Christians first at Antioch (named and quoted)
+- John 14:6 — I am the way, the truth, and the life (in substance)
+- Colossians 3:4 — Christ, who is our life, shall appear (in substance)
+- Ephesians 3:9 — to make men see (named)
+- Romans 8:1 — no condemnation to them in Christ Jesus (named and quoted)
+- Galatians 3:1 — O foolish Galatians (in substance)
+- Luke 13:32 — go and tell that fox (in substance)
+- Matthew 16:23 — Satan, get thee behind me (in substance)
+- Ephesians 1:5-6 — predestinated unto adoption, accepted in the beloved (named and quoted)
+- 1 Peter 2:9 — chosen generation, royal priesthood (named and quoted)
+- 1 Corinthians 14:33 — God is not the author of confusion (in substance)
+- 2 Corinthians 10:5 — bringing every thought to obedience of Christ (in substance)
+
+## Key quotes
+- "There is a sight of man, and there is a sight of God."
+- "Being born again brought us into the same format with God."
+- "You can be loaded with God's word. It is your choice."
+- "There must be an intentional and deliberate attempt to have an appointment with Him. Such an appointment does not go with a phone."
+- "You have a celestial body already. When you get born again, that body is following you."
+- "If you cannot host Him now, you cannot host Him then."
+- "Until you know about it, you cannot crave it and have an encounter."
+- "You are too available in the natural; that is why everybody in your yard worries you."
+- "In the sight of God I am a son. I am not a bastard. I am not a servant. I am not a slave."
+- "The power here is not dunamis; it is exousia, the right of position."
+- "Now are we the sons of God — He did not say later."
+- "His death, burial and resurrection qualified you without your effort; that is what we call the grace of God."
+- "What the blood of Jesus cannot do is not that seed they are telling you to sow."
+- "Born again is a call unto the life of glorification."
+- "A glory life is a life that cannot be bewitched."
+- "Every born-again person is chosen."
+- "Justified means to be declared not guilty."
+- "One of the ministries of Satan is condemnation."
+- "If you are waiting for the approval that they have fully forgiven you, you will die before that person."
+- "I am here by divine election, not by political election."
+- "If God has accepted me, forget who is rejecting you."
+- "You were actually guilty, but the death of Jesus says you are not guilty."
+- "The prophetic is simple. From where you are seated, you can start from there."
+- "God is not a God of coincidence. If He is quiet over an issue, He chooses to be anonymous."
+- "What you do not love, you cannot attract."
+- "The Spirit of God is real, and He speaks. God still talks today."

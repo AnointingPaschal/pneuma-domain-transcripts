@@ -1,0 +1,43 @@
+# Corrections / uncertain decodes — Queue 673
+
+Caption quality: poor to fair. Nigerian English and Pidgin are frequently misheard, names and figures are garbled, and the 55:13-59:43 stretch (a repeat of earlier illustrations mixed with directed business declarations) is largely unrecoverable; only complete general-teaching sentences were kept from it. No [unclear] markers remain in the final text; the items below were decoded by sense or omitted where unrecoverable.
+
+- 04:10 "discernment for preparation" rendered "preservation", as clearly stated at 08:54 and 21:35.
+- 04:23 "pedestra of sound" decoded "pedestal of sound"; 05:40 "holy holistic system" decoded "Holy Spirit's system".
+- 06:25 "thirty-seven days on the mountain" — number as captioned, unverified.
+- 07:28 "vow for that sound" decoded "vouch for that sound".
+- 10:34-10:52 Baal-system passage garbled; decoded as Baal's spiritual system/principality and satanic priesthood.
+- 11:07-11:15 exact warning wording uncertain; rendered "may God help you".
+- 12:34 "anorium" decoded "honorarium"; 12:55 envelope "$3,500" (consistent with giving $100 and carrying $3,400); 13:49 daughter's name unrecoverable, omitted; 14:06 "dang 10" decoded "a Dangote".
+- 14:51-15:25 father's birthday wire and December Jos gift ("Josh" decoded Jos); the kept-money idiom is approximate.
+- 16:44-17:12 car-lifting passage garbled; decoded as refusing lifts, remaining with one car, little fuel.
+- 17:43 "40,000 foil" decoded 40,000 naira of fuel.
+- 18:05-18:49 little Borngreat/flight passage interleaved with caption bleed from 1 Kings 18; bleed not treated as quotation.
+- 19:29-20:35 small boy errand: item bought is "so-and-so" in captions and kept generic; "porn at the gate" decoded "parked at the gate".
+- 22:03-22:14 "wash people face… giving you this cancer" decoded face-washing prayer houses and "counsel".
+- 22:51 "prophetic engineer" decoded "prophetic anchor" — uncertain.
+- 24:54-25:09 Shadrach, Meshach and Abednego names garbled; "not to steal" decoded "not to bow to your idol" from Daniel 3.
+- 26:08-26:43 "Onicha" decoded Onitsha, six flats; "Nyote" decoded Naioth; Saul's distance "miles away" as captioned, unverified.
+- 27:31 "ROA" decoded Rhoda (Acts 12, confirmed at 53:47).
+- 28:25-29:48 unity/oil flow partly garbled; "pay your diary" decoded "pay your dowry"; "cancer can kill you" rendered "a disease can kill you".
+- 34:44-35:22 family story pronouns flip in captions; younger relative rendered "he/him", relationship uncertain.
+- 35:44-35:59 traditional headship title names unrecoverable; rendered generically as headship versus political appointment.
+- 38:05-38:15 street/place names unrecoverable; omitted, general shop teaching kept.
+- 39:20 "Manchester" boutique place as captioned, could be a mishearing; 39:32 items list (boots, laptop, messages) approximate; 40:06 "Bubbert Angel Jr." decoded Uebert Angel Jr.
+- 42:24 item the house boy was sent to bring unrecoverable; rendered "bring it".
+- 43:00 healing ministers' names partly garbled; Benny Hinn and Pastor Chris kept, middle name omitted.
+- 44:40 "work is pleasurious" decoded "harvest is plenteous" (Matthew 9:37).
+- 46:41-47:45 Elijah stretch heavily garbled; only complete decoded sentences kept.
+- 48:58-49:09 names Andrew/Sophie uncertain; omitted with personal honouring.
+- 54:29-55:12 Joseph/social-media stretch partly garbled; core teaching kept, fragments omitted.
+- 55:13-59:43 least intelligible stretch: old actors/Atlanta '96 footballer (name not recovered, "super ego" probably Super Eagles), short-let/perfume competition, forest/woman/shop sequence, buy-hotels/hospitals declarations, Yahoo-boys hotel fragment. Directed declarations and fragments omitted; general teaching kept.
+- 01:00:19-01:01:12 school/fair-woman illustration garbled; recoverable sense kept, exact story uncertain; "Bonaza" dropped as unintelligible.
+- 01:02:24 person addressed by name/nickname unrecoverable; rendered "Where is he?"
+- 01:03:00-01:03:38 land story threats kept as his illustration, grammar only softened; "match you" rendered "march you out".
+- 01:04:00-01:04:40 "mop and bullet pro" rendered arms and bulletproof vests — low confidence; whether men of God should or should not be protected is ambiguous in captions and kept as spoken.
+- 01:05:52 Jesus "misbehaved" in the temple rendered "showed Himself" — uncertain.
+- 01:10:24-01:10:36 "beautiful flag" kept as spoken; Exodus 2:3-5 places the ark among the flags (reeds) by the river.
+- 01:11:32 "take off in custody" rendered "take off in the spirit" — uncertain.
+- 01:13:18-01:13:24 lion's-den/fasting/witchcraft lines kept close to captions; connection between clauses is loose.
+- 01:19:32 "I think is a magic on" rendered "I think it is not magic" — low confidence.
+- 01:19:53 "guaranteed and ruled by atmosphere" rendered "governed and ruled by atmosphere" as the meaningful reading.

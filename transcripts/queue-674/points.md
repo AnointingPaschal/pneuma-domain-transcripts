@@ -1,0 +1,84 @@
+# Notable Points — Dunamis: The Inherent Power
+Speaker: Apostle Borngreat Clement · Uploaded 19 March 2026 · Preaching 33:31 – 02:37:15
+
+## Points
+- **A system of supply** — There is a system of supply of God, and the place of the Word is the place of equipment; the series looks at the five classes of power of God, of which the church knows the first two.
+- **Exousia, authority** — The church knows exousia, translated authority, the delegated right to make disciples of all nations, heal the sick and raise the dead, but there are other dimensions of power beyond it.
+- **Dunamis, the inherent power** — Acts 1:8 power is dunamis, inherent to every believer at the new birth, miraculous and violent power like an airport that creates a landing for every other supernatural activity and hosts the other classes.
+- **Feeling versus faith** — "I feel the anointing" is a level, not a shame; you operate the power through faith, knowing He will never leave nor forsake you, whether you feel the Holy Ghost in the morning or not.
+- **Pentecost already come** — When the day of Pentecost was fully come the Holy Ghost came, so anywhere, any time, without prayer or song, you can activate that power by consciousness.
+- **Equipped to go** — Jesus upbraided unbelief, then said go into all the world; God does not send people empty, He equipped and trusted us with power so we can raise the dead without calling the preacher or calling heaven.
+- **Go means go** — You are not Moses, who needed the pillar of cloud and fire because he was not born again; that God now indwells you as the Holy Spirit, so listen to the inner voice.
+- **Light of the world** — Believers must teach new things to those they led to Christ, even in the office, because every problem in society has a scriptural dimension that addresses it.
+- **Christ in you** — God left heaven to live inside you with the totality of His power; dunamis is His residence in you, the violent take it by force, and the new creation is result-packed, looking for where to channel results.
+- **The word dwelling richly** — You are in Christ; open your spirit and let the word of Christ dwell in you richly, pumping you like a balloon, instead of religious negative confession that surrenders to sickness.
+- **Calling things that be not** — The faith confession, superior to cold after the rain, calls those things which be not as though they were, conscious of the inherent power, with exousia given alongside dunamis.
+- **Going on your knees** — Go means every territory; on your knees you are already going over nations you cannot reach physically, and those who tarry by the stuff share alike with those who go to battle, so the corporate church must work in unity.
+- **Sent to a territory** — Make sure you are sent before you make a move; God gives the prophetic and apostolic calling a territory, and whatever is done on top of disobedience, hatred and unforgiveness weakens the church.
+- **Signs follow believers** — Mark 16 signs follow because believers already have the first class of power; cast out devils, not in, and replace movie-fed imagination of demons entering the minister with the picture of demons running as you approach.
+- **Serpents and deadly things** — Taking up serpents is prophetic language from Numbers, not carrying snakes to test power; the serpent pictures troubles you take up and solve, and deliberate or unknowing poison cannot harm the knowing believer.
+- **Lay hands, do not just talk** — He said lay hands on the sick, not merely pray; the power is saturated like voltage in a naked wire, which needs no shouting of "shock" for the power to flow.
+- **Heaven as atmosphere** — Received up into heaven raises the question, which heaven; heaven means atmosphere, so generate your own environment to minister from or another person's heaven will manipulate you, for you are already seated with Christ.
+- **Tarry until endued** — Luke 24:49: Jesus did not send them empty; tarry until endued, enveloped, with dunamis from on high, for Christ in you means He equipped you with Himself.
+- **Do not fear their faces** — Jeremiah was known, sanctified and ordained before the womb; resistance is proof of calling, and looking up to God lightens the face, removes shame, orders the steps and keeps the foot from the stone.
+- **Angels and women** — Angels are not winged pictures and there are no female angels; woman is womb-man, taken from the side to walk side by side, never to be trampled, and is to be respected at all cost.
+- **The promise, singular** — "The promise of my Father" is the Holy Spirit Himself, from the promise to Abraham; promises in the plural are the verses and covenants, but the singular promise is a Person.
+- **From multitude to apostles** — Acts 1:8 was spoken to disciples who had graduated multitude, servants, friends, brothers, disciples, witnesses, then apostles; titles without processing leave people ungrounded.
+- **Witness means proof** — "These signs shall follow" means this is how you identify those that believe, by casting out demons and healing the sick; signs are not trailing behind you, your proof is the work.
+- **Stir it daily** — The sound of Acts 2 is inside you and is activated afresh in tongues; stir the power daily and discipline the phone and data that have seized individual devotion.
+- **Elements and rivers** — Every element of the earth is in your body, the fulness of the Godhead dwells in you bodily, you are born of the Spirit and rivers of living water flow from your belly, so no external spirit can programme you.
+- **Dunamis needs collaboration** — Dunamis is the inherent starting point, but it cannot walk alone; other dimensions must collaborate for it to flow out and water nations, which is why many speak in tongues yet cannot heal the sick.
+- **Inheritance inside the saint** — Ephesians 1:18-19 packs about four classes of power in one verse; your inheritance is not your father's land or building but the deposit of God inside you, harvested by meditation in the light.
+- **One spirit with God** — Father and Son make their abode in you and you are joined to the Lord as one spirit, so whoever touches you touches God; touch not mine anointed, even with lips, mind and thoughts.
+- **Kratos, the glorious power** — In Ephesians 1:19 mighty is ischus, power is kratos and working is energeia; dunamis is the generator, kratos is the shining bulb whose light attracts angels, and fellowship generates these dimensions.
+- **God in darkness and light** — God clothed Himself with darkness as a blanket and called light out of it; mature men unravel the darkness in worship until power breaks in, for God is bigger than the project, house, sickness, diagnosis and fear.
+- **Teaching asides in ministration** — The prophetic is under dunamis; change the verdict with Scripture like a hammer; emotion must not do the prophesying; God's environment is deliverance; and it is rare to find a prophet who can both prophesy and teach.
+- **Kings and priests** — The Bible did not say kings and queens but kings and priests, for everybody is male in the spirit and the believer is a kingly priest.
+- **Dunamis alone is not enough** — In the closing recap, ischus and kratos drive the inherent dunamis into the miraculous, exousia the delegated right must be coupled with it as strength needs the right to slap, and some who think they need deliverance only need revelation and more light.
+
+## Scripture references
+- Acts 1:8 — "ye shall receive power, after that the Holy Ghost is come upon you" (quoted; dunamis, inherent power, witness as proof)
+- Hebrews 13:5 — "I will never leave thee, nor forsake thee" (quoted)
+- Acts 2:1-2 — day of Pentecost fully come, sound from heaven (quoted)
+- Mark 16:14-19 — upbraided unbelief, go ye, signs follow, serpents, deadly thing, lay hands, received up into heaven (quoted in sequence)
+- Matthew 5:14 — "Ye are the light of the world" (quoted in substance)
+- Exodus 13:21 — pillar of cloud by day and fire by night (in substance)
+- Colossians 1:27 — "Christ in you, the hope of glory" (quoted)
+- Matthew 11:12 — "the violent take it by force" (quoted in substance)
+- Colossians 3:16 — "Let the word of Christ dwell in you richly" (named and quoted)
+- Romans 4:17 — calling those things which be not as though they were (in substance)
+- 1 Samuel 30:24 — those who tarry by the stuff share alike (in substance)
+- Numbers 21:8-9 — Moses lifted up the serpent for healing (in substance)
+- Ephesians 2:6 — seated together in heavenly places in Christ (in substance)
+- Luke 24:49 — "tarry ye... until ye be endued with power from on high" (named and quoted)
+- Jeremiah 1:8 — "Be not afraid of their faces" (named and quoted)
+- Jeremiah 1:5 — known, sanctified and ordained before the womb (named and quoted)
+- Psalm 34:5 — they looked unto him and were lightened (named and quoted)
+- Psalm 91:12 — lest thou dash thy foot against a stone (named and quoted)
+- Psalm 37:23 — steps of a good man ordered by the Lord (named and quoted)
+- Psalm 119:105 — "Thy word is a lamp unto my feet" (named and quoted)
+- Genesis 15:5 — the promise of a seed to Abraham (chapter named; verse narrowed to the seed promise)
+- Genesis 2:7 — man formed of the dust of the ground (in substance; he said Genesis chapter 1, the forming from earth is Genesis 2:7)
+- Colossians 2:9 — "in him dwelleth all the fulness of the Godhead bodily" (named and quoted)
+- John 3:6 — born of the Spirit is spirit (named and quoted)
+- John 7:38-39 — rivers of living water from the belly (named and quoted)
+- Ephesians 1:18-19 — eyes enlightened, inheritance in the saints, exceeding greatness of his power (named and quoted; dunamis, energeia, ischus, kratos)
+- John 14:23 — "we will come unto him, and make our abode with him" (named and quoted)
+- 1 Corinthians 6:17 — "he that is joined unto the Lord is one spirit" (named and quoted)
+- Psalm 105:15 — "Touch not mine anointed" (named and quoted)
+- Psalm 18:11 — God made darkness his secret place (paraphrased as clothed himself with darkness)
+- Genesis 1:3 — "Let there be light" (quoted)
+- Revelation 1:6 — made us kings and priests unto God (quoted in substance)
+- Luke 10:19 — "I give unto you power" (quoted in substance; exousia)
+
+## Key quotes
+- "Dunamis alone is not enough. It is an inherent power. It needs other realms to make it very strong."
+- "God didn't just send us, and then on the job we are now asking for power. He equipped us and trusted us with something."
+- "A new creation is not looking for results; a new creation is looking for where he can channel the results."
+- "Your inheritance is not with your father. Your inheritance is inside you as a saint."
+- "If you are at a certain level of power, you may think you need deliverance; you only need revelation."
+- "Some Christians persecute those demonstrating the power of God because they do not know beyond dunamis."
+- "Heaven simply means atmosphere. If you don't generate your own, you move into the day and somebody else's heaven manipulates you."
+- "The resistances are normal. They are genuine proof of your calling."
+- "You do not release a lion from the cage and be telling him how to roar."
+- "It is very rare to see a prophet that can prophesy and teach."

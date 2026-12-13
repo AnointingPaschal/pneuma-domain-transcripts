@@ -1,0 +1,35 @@
+# Corrections / uncertain decodes — Queue 671
+Caption quality poor to fair. Nigerian English and Pidgin were badly misheard, worship sections have long caption gaps, and chunk 17 (from 02:50) is extremely fragmentary. Every sentence was decoded by sense; unrecoverable fragments were omitted and flagged here rather than published as fragments or guessed. Published body contains no [unclear] markers for that reason.
+
+- 01:01:58–01:02:55 instruction/world-system/Africa-propaganda opening garbled; rendered by sense (poverty confronting this nation and Africa despite resources).
+- 01:03:29–01:04:08 video/preacher joke about troubling heaven; preacher unnamed in captions, name omitted.
+- 01:04:40 list of five things that control a man (woman, alcohol, money, power, control) — order as heard, wording uncertain.
+- 01:06:15–01:06:20 joke word unintelligible; omitted.
+- 01:07:20–01:07:45 poverty-as-disease/compromise wording reconstructed by sense.
+- 01:08:49–01:09:09 manna/daily-provision phrasing garbled; rendered by sense.
+- 01:10:56–01:12:40 travel meeting/restaurant/hot-dog anecdote very garbled; omitted entirely, teaching sentence "money is good" retained in context.
+- 01:13:13–01:14:28 monarch-system and measures/bushels calculation garbled; NLT figures (150/300 bushels) were clear and kept.
+- 01:15:25–01:17:40 grandma/mother/auntie story has many gaps; kept only clear facts (father died, mother left after three months' mourning, forgiven, healing takes time).
+- 01:17:40–01:18:14 governmental-system/dream wording partly uncertain; number in captions omitted.
+- 01:19:06–01:20:28 auntie's leg and overnight-swallow details partly garbled; clear menu/no-choice sense kept.
+- 01:20:28–01:23:44 angel/kitchen aside very garbled; only clear angel-touch/spiritual-realm teaching kept.
+- 01:23:44–01:24:52 Solomon's game list and territory peoples garbled; KJV list used for the quoted provision.
+- 01:25:29–01:27:44 lawyers/certificate and cyber-security passages partly garbled; sense kept.
+- 01:27:52–01:30:03 pride/offering transition unrecoverable and boundary unclear; omitted.
+- 01:30:17–01:30:46 grandmother/malaria/rice illustration heavily garbled; decoded conservatively.
+- 01:31:45–01:32:25 hospital supply contract figures unintelligible; omitted.
+- 01:34:12 "those in the north" (drug sellers) plausible but uncertain; 01:34:29 five-million amount as heard, uncertain.
+- 01:35:44 second nutrition field unintelligible; omitted.
+- 01:36:29–01:37:18 Abuja airport amounts and immigration-pay comparison largely unintelligible; clear giving-is-my-hobby sense kept.
+- 01:38:06–01:39:19 school/box/biscuits/stinginess anecdote sequence unclear; omitted.
+- 01:40:01, 01:40:50 technicians/eyes objects unintelligible; rendered by sense.
+- 01:42:28–01:42:40 machine field/object unintelligible; kept only two-hours-versus-two-days point.
+- 01:43:38–01:44:44 laundry son's name and pitch/pricing fragments unintelligible; clear house-to-house point kept.
+- 01:45:31, 01:46:05, 01:48:12 hotel/place/verb fragments unclear; omitted or rendered by sense.
+- 01:58:33 "laws of God work faster than any other…" object unintelligible; rendered "any other law".
+- 02:10:06–02:14:01 angel/glory-cloud illustration partly garbled; clear sentences kept.
+- 02:35:01–02:35:44, 02:38:51–02:39:59 value/diligence passages partly garbled; guest-minister names at 02:38:15–02:38:28 as heard (Gabriel Prosper, Salami, Ibrahim), one name unintelligible and omitted.
+- 02:45:23–02:48:27 story largely unintelligible; not reconstructed. Psalm 133:1 at 02:47:35 retained as quoted, context uncertain.
+- 02:48:39 savings/land figures as heard (one million, five hundred thousand, 350–400 thousand), uncertain.
+- 02:50:01–02:57:16 first-fruit/receipt/stewardship tail extremely fragmentary; only clear teaching sentences kept. "Affliction shall not rise the second time" (02:53:46) resembles Nahum 1:9 but subject missing in captions; kept as spoken, no scripture entry made.
+- Scripture quotations completed to standard KJV wording where identifiable; Ephesians 1:18 was captioned "Ephesians 11:18" and identified by its words.

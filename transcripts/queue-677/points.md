@@ -1,0 +1,102 @@
+# Notable Points — Abiding in Rest
+Speaker: Apostle Borngreat Clement · Uploaded 23 March 2026 · Preaching 00:00 – 01:31:56
+
+## Points
+- **My level was my problem** — The siren and escort illustration opens the message already in progress: Nigerian police were not the problem, level was, and in this country make sure you make it, be focused on your business, and when you get there they will bow; that is the rest he is talking about.
+- **God has His own calendar** — Genesis 2:2 rests on the seventh day, which is not Saturday from the Roman-Greek calendar of Saturn; calendars differ, God's mercies are new every morning, so make today your day and do not wait for a month to be healed or prosper.
+- **His rest, entered by believing** — Hebrews 4:1-4 leaves a promise of entering His rest; Israel heard the word in the wilderness but did not mix it with faith, while we which have believed do enter into rest, and Hebrews 4:10 has already ceased from his own works as God did from His.
+- **Rest is peace within** — Rest is not a Sabbath-day sign but peace of mind within, in finances and health, where no storm can move you; gratitude, remembering God's goodness and never forgetting anybody's goodness, as in roofing the friend's house who once squatted him, belongs to entering rest.
+- **Worship in spirit and truth** — John 4:20-23 gives the Samaritan woman a new syllabus beyond mountain and Jerusalem; the hour cometh and now is, every day, for true worshippers, answering the Saturday argument from his NYSC rugged evangelism days.
+- **Ye are gods** — Psalm 82:6 and John 10:34-35, the Scripture cannot be broken: the believer is a child of the Most High, temple of the Holy Ghost, come to Mount Zion, an associate of the God-kind.
+- **Full of power** — Micah 3:8, an Old Covenant prophet under the blood of goats and cows, was full of power by the Spirit of the Lord, and of judgment, and of might; how much more the believer carrying the fullness of the Godhead, in whom sickness cannot stay, for faith cometh by hearing.
+- **Five classes of power** — Kratos, dunamis, exousia, ischus and anagkazo, with a fifth term unclear in the captions, and a glorious power, for in bringing many sons to glory we were born into glory, and Isaiah 60:1-2 glory is risen, not sleeping, amid darkness.
+- **Abiding in rest** — Named at 33:53 from Isaiah 30:15 and Colossians 2:16: do not stay in the shadow when Jesus brought the reality; Adam died spiritually first, Jesus was made sin and rejected so we are accepted in the Beloved, and the last Adam converted man back to God, a government over territory.
+- **Given rest and found rest** — Matthew 11:28 rest is given freely in salvation, but Matthew 11:29 rest for the soul is found by taking His yoke and learning of Him; John 3:17 shows the Son was sent to save, not condemn, and light in the soul stops ignorance nullifying what the spirit agrees, as in 2 Corinthians 8:9 riches.
+- **Anagkazo compels** — The compelling force of Luke 14:23 compels promised money to be released and carries people to church, illustrated by the commissioner and REC appointment story and the Lagos comedian-evangelist; prophetic prayer compels, it does not merely petition.
+- **Rest in the finished work** — 2 Corinthians 5:17 in Christ is in rest, in the folder called Christ; God's Sabbath is the Christ realm, the seventh dimension of wisdom, through dimensions of sight, faith that looks at unseen things, love that faith works by, and life and immortality.
+- **Detect calling early** — Children's calling and career must be detected early, from his own 300-level programming and NIIT days and his children's gifts, for God had a plan in what looked like a detour from the medical field.
+- **Sabbath is a person** — Hebrews 4:9-11 and Genesis 2:2-3: God's Sabbath is invested in Christ, rest is a person and a realm, and John 19:30 it is finished, so do not suffer again what Jesus paid for; Matthew 8:17 took our infirmities, and to carry them again is double jeopardy.
+- **Fight to abide** — 1 Timothy 6:12 fight the good fight of faith is abiding within the boundary of Scripture, confession increasing as symptoms increase, the joy of the Lord as strength, calling things that be not, and Jeremiah 33:3 God showing the idea and detail first.
+- **Utterance and confidence** — The plane seed story, a plane recalled, and a stolen laptop and television returned show utterance and confidence at work; his own name and word do not fail, and believers must cook their word the same way.
+- **Heal the sick yourselves** — Acts 14:8-10 Paul saw faith to be healed, John 14:13-14 healing is in Jesus' name, Mark 16:17-18 lay hands on the sick, and Matthew 10:8 heal the sick and raise the dead are commands to believers, not only to ministers; believe in yourself and package ministers rather than fight them.
+- **Awake to righteousness** — 1 Corinthians 15:34 recaps abiding in rest: Sabbath is a person, stay in the boundary of Christ, and do not accept from the devil what Scripture has taken care of.
+- **Psalm 64 prayer manual** — Psalm 64:1-6, first misnamed Isaiah 64 and corrected: preserve my life from fear of the enemy, hide me from secret counsel, bitter words whetted like a sword, mothers cursing children, shooting in secret and suddenly, encouraging themselves in an evil matter, and searching out iniquities like bloggers digging past records.
+- **Be busy and drop pride** — Do not join those who search out iniquities; learn handwork, aluminium or shoe-making, drop the B.Sc. pride, and begging will cease, for the receiver is lesser than the giver and begging gives the giver control.
+- **Unexpected for unexpected** — Psalm 64:7 closes the teaching: God shall shoot at them with an arrow, suddenly shall they be wounded, even where a sudden Moniepoint loan shot a business; check the spirit realm and hear from God before collecting a loan, for God's fiery arrows strike hidden enemies suddenly.
+
+## Scripture references
+- Genesis 2:2-3 — God rested the seventh day and sanctified it (quoted)
+- Lamentations 3:22-23 — His mercies new every morning (in substance)
+- Hebrews 4:1 — promise left of entering His rest (quoted in substance)
+- Hebrews 4:2 — word not mixed with faith (quoted in substance)
+- Hebrews 4:3 — we which have believed do enter into rest (quoted)
+- Hebrews 4:4 — God rested the seventh day (quoted in substance)
+- Hebrews 4:10 — ceased from his own works (quoted)
+- John 4:20-23 — worship in spirit and in truth (quoted)
+- 2 Timothy 2:15 — study to show thyself approved (in substance)
+- Psalm 82:6 — ye are gods (quoted in substance)
+- John 10:34-35 — the Scripture cannot be broken (quoted)
+- 1 Corinthians 6:19 — temple of the Holy Ghost (in substance)
+- Hebrews 12:22 — come unto Mount Zion (in substance)
+- Micah 3:8 — full of power by the Spirit of the Lord (quoted)
+- Colossians 2:9 — fullness of the Godhead bodily (in substance)
+- Romans 10:17 — faith cometh by hearing (quoted)
+- Hebrews 2:10 — bringing many sons to glory (in substance)
+- Isaiah 60:1-2 — arise, shine, glory is risen (quoted)
+- Isaiah 30:15 — returning and rest (named)
+- Colossians 2:16-17 — shadow of things to come (named, in substance)
+- Genesis 2:17 — in the day thou eatest thou shalt die (in substance)
+- Genesis 5:5 — Adam lived nine hundred and thirty years (in substance)
+- 2 Corinthians 5:21 — made sin, righteousness of God (quoted in substance)
+- Habakkuk 1:13 — eyes cannot behold iniquity (in substance)
+- Ephesians 1:6 — accepted in the Beloved (in substance)
+- 1 Corinthians 15:45 — first Adam and last Adam (in substance)
+- Exodus 7:1 — made thee a god to Pharaoh (quoted in substance)
+- Matthew 11:28 — I will give you rest (quoted)
+- John 3:16-17 — sent not to condemn, but to save (quoted in substance)
+- Matthew 11:29 — find rest unto your souls (quoted)
+- 2 Corinthians 8:9 — made poor, that ye might be rich (in substance)
+- Luke 14:23 — compel them to come in (in substance)
+- 2 Corinthians 5:17 — in Christ, a new creature (quoted in substance)
+- 1 Corinthians 1:30 — Christ made unto us wisdom (in substance)
+- 2 Corinthians 4:18 — look at things not seen (in substance)
+- Daniel 3:16-18 — we will not bow (in substance)
+- Galatians 5:6 — faith which worketh by love (in substance)
+- 2 Timothy 1:10 — life and immortality brought to light (in substance)
+- Hebrews 4:9 — remaineth a rest to the people of God (in substance)
+- Hebrews 4:11 — labour to enter into that rest (in substance)
+- John 19:30 — it is finished (quoted)
+- Matthew 8:17 — himself took our infirmities (quoted)
+- Isaiah 53:4 — borne our griefs, carried our sorrows (in substance)
+- 1 Timothy 6:12 — fight the good fight of faith (quoted)
+- Nehemiah 8:10 — joy of the Lord is your strength (in substance)
+- Romans 4:17 — calling things that be not (in substance)
+- Jeremiah 33:3 — call unto me, great and mighty things (quoted)
+- Acts 14:8-10 — Paul saw faith to be healed (in substance)
+- John 14:13-14 — ask the Father in my name (in substance)
+- Mark 16:17-18 — lay hands on the sick (in substance)
+- Exodus 3:6 — God of Abraham, Isaac and Jacob (in substance)
+- Matthew 10:8 — heal the sick, raise the dead (in substance)
+- 1 Corinthians 15:34 — awake to righteousness (quoted)
+- Psalm 64:1 — preserve my life from fear of the enemy (quoted)
+- Psalm 64:2 — hide me from secret counsel (quoted)
+- Psalm 64:3 — tongue like a sword, bitter words (quoted)
+- Psalm 64:4 — shoot in secret, suddenly (quoted)
+- Psalm 64:5 — encourage themselves in an evil matter (quoted)
+- Psalm 64:6 — search out iniquities (quoted)
+- Hebrews 7:7 — the less is blessed of the better (in substance)
+- Psalm 64:7 — God shall shoot at them with an arrow (quoted)
+
+## Key quotes
+- "My level was my problem."
+- "In this country, make sure you make it; do not fight with your village people, be focused on your business."
+- "I am serving a God who has His own calendar."
+- "Rest is the peace of mind from within, where no storm of life can move you."
+- "Do not ever forget anybody's goodness in your life."
+- "The Scripture cannot be broken."
+- "When we were born again, we were born into glory."
+- "Do not suffer again what Jesus already paid for."
+- "When the symptom increases, let your confession increase."
+- "Stay within the boundary of Scripture; do not accept from the devil what Scripture has taken care of."
+- "Anybody that you beg, and he is giving you money, has control over you."
+- "Unexpected for unexpected."
