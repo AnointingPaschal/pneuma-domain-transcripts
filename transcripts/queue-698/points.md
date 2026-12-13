@@ -1,0 +1,98 @@
+# Notable Points — Platform Before Purpose: The Spirit Realm, Prayer and the Wiles of the Devil
+Speaker: Apostle Borngreat Clement · Uploaded 26 April 2026 · Preaching 00:01 – 03:24:55
+
+## Points
+- **Prayer is more than talking** — teaching, preaching, meditation and singing are all under prayer; proseuche brings what is inside you out, and prayer that is only formulas will miss God much of the time.
+- **Partakers of the divine nature** — believers resemble the Father by birth, as a son resembles his father; extract the scripture and talk it back to God the Judge to establish it.
+- **The invisible realm is real** — things seen are temporal and things not seen eternal; the invisible can transfer sickness or blessing into the visible, so do not operate only in the natural.
+- **Thrones, dominions, principalities, powers** — all were created by Christ and for Him; the believer's environment is the light realm in Christ, while the devil could not copy thrones and dominions and began at principalities, two steps below.
+- **Pray always, without ceasing** — not one hour only but constant consciousness, thanking God through the day and charging the spirit like a phone, so dreams become encounters rehearsed ahead.
+- **The kingdom is about awareness** — being in Christ will not function without knowledge; Moses refused Pharaoh's house because he knew his identity.
+- **Believe to see** — the New Covenant believes first and then sees; new wine cannot go into an old wineskin.
+- **The wiles of the devil** — Satan has no power, only methodeia, tricks worked through culture, tradition and dreams to gain legal ground; be strong in the Lord and put on the whole armour.
+- **We wrestle not against flesh and blood** — the relative in a dream is not the enemy; the spirit behind him is, so honour people outwardly and fight in the spirit.
+- **Fight the good fight of faith** — speak health in advance to saturate the atmosphere before sickness comes; confessing only when sick is too late.
+- **Check a suitor in the physical first** — deliberate questions, consistency and a man's word reveal his nature before fasting is needed; a sincere man without a house can marry by faith, as Isaac did.
+- **Platform before purpose** — Esther's queenship, Joseph's pit, slavery, accusation and prison, and Christ's cross were platforms; teaching purpose without platform leaves people with dreams they cannot manifest.
+- **Do not insult a man on his platform** — the young man who collapsed before his examinations, was raised, served and lived in church shows that purpose pulls out from the platform of service.
+- **Your life is hid with Christ in God** — the resurrection gives audacity against the devil; this is the gospel.
+- **Others have laboured** — enter into their labour and harvest without stress; Jesus came from another kingdom, so village principalities could not stop him.
+- **Give God what costs you** — David would not offer what cost him nothing; practise the Bible every second.
+- **Weapons mighty through God** — through Scripture quoted for the situation, pull down strongholds of ideology, unbelief and fear in the mind, casting down imaginations so faith rises.
+- **Execute the judgment written** — Psalm 149 gives God pleasure in judgment executed by His people; do not leave enemies for a merciful God to judge.
+- **Hear him** — baptism was announcement, transfiguration was entering destiny; look unto Jesus, not Moses, Elijah, Deborah or Esther, for these are your own days.
+- **Speak, do not strike** — God promoted Moses from striking the rock to speaking to it; the rod from Jesse and the rock struck are the same Jesus.
+- **Pray by what is written** — fruitful and multiply, none shall lack their mate, God chose you for the work: reason with God by strong scriptural reasons, study to show yourself approved, and do not despise the gathering.
+- **Declare the end from the beginning** — under the altar of prayer do not talk your problem; talk what you want to see and picture the arrival.
+- **God adds men** — the Lord added to the church daily; those who merely join leave easily.
+- **The supernatural is beyond the church** — prayer over a paediatric ward stopped babies dying; time and chance is not luck, prayer creates events.
+- **Hack the spirit realm** — Joshua stopped the sun and moon to finish the war; believe God's witness above men's, and work the gift of working of miracles practically.
+- **Bitterness crumbles the atmosphere** — unforgiveness and quarrelling destroy what prayer built; without the atmosphere Satan cannot get you.
+- **Do not join people to fight people** — that is witchcraft; be a one-man ranger, trace problems to the root and dig them out rather than cutting what will grow again.
+- **Covenant, not offerings** — a man of God must have a covenant with God as his source, not only what people bring; do not copy what God did not tell you, but celebrate with people.
+- **Focus is fitness for the kingdom** — his son died despite many praying, yet he would not drop the work; he who puts his hand to the plough and looks back is not fit for the kingdom.
+- **Preparation meets opportunity** — keep preparing; God lives in the now and the future, while Satan stayed at the back, so let your thought go to the timing God is giving you.
+- **Hold your prophecy** — songs are powerful; replay what was spoken over you and let it activate.
+- **The finished work of Christ** — go back to what Jesus suffered, keep yourself in God's word, win souls where your neighbour is, and use your phone and status daily for the gospel.
+
+## Scripture references
+- 2 Peter 1:4 — partakers of the divine nature (named as Peter, quoted in substance)
+- Matthew 26:53 — twelve legions of angels (quoted in substance)
+- 2 Corinthians 4:18 — things seen are temporal (quoted in substance)
+- Colossians 1:16 — visible and invisible, thrones, dominions, principalities, powers (named and quoted)
+- Luke 18:1 — men ought always to pray (named, quoted in substance)
+- 1 Thessalonians 5:17 — pray without ceasing (named by the preacher as 2 Thessalonians 5:17; true reference given)
+- 2 Corinthians 5:17 — if any man be in Christ (quoted in substance)
+- Hebrews 11:24 — Moses refused to be called the son of Pharaoh's daughter (quoted in substance, with Exodus 2)
+- John 20:29 — blessed are they that have not seen, and yet have believed (quoted in substance)
+- Matthew 9:17 — new wine in old bottles (quoted in substance)
+- Ephesians 6:10-12 — be strong in the Lord, the whole armour, the wiles of the devil, we wrestle not against flesh and blood (named and quoted)
+- 1 Timothy 6:12 — fight the good fight of faith (quoted in substance)
+- Genesis 24:67 — Isaac brought Rebekah into his mother Sarah's tent (in substance)
+- Genesis 29:20 — Jacob served seven years for Rachel (in substance, fourteen years in all)
+- Esther 4:16 — Esther's fast for the Jews (in substance)
+- Genesis 41:41 — Joseph set over all the land of Egypt (in substance)
+- Colossians 3:3 — your life is hid with Christ in God (quoted in substance)
+- John 4:38 — others have laboured, and ye are entered into their labours (quoted in substance)
+- John 18:36 — my kingdom is not of this world (quoted in substance)
+- 2 Samuel 24:24 — neither will I offer burnt offerings of that which doth cost me nothing (quoted in substance)
+- Luke 15:17 — the prodigal son came to himself (quoted in substance)
+- 2 Corinthians 10:2-5 — we do not war after the flesh; weapons mighty through God; casting down imaginations (named as verses 1-4, verses 2-5 expounded)
+- 2 Corinthians 4:7 — treasure in earthen vessels (quoted in substance)
+- Psalm 149:9 — to execute upon them the judgment written (chapter named, quoted in substance)
+- Matthew 3:17 — this is my beloved Son (quoted in substance)
+- Matthew 17:5 — hear ye him (quoted in substance)
+- Hebrews 12:2 — looking unto Jesus (quoted in substance)
+- Numbers 20:8 — speak ye unto the rock (quoted in substance)
+- Isaiah 11:1 — a rod out of the stem of Jesse (chapter named, quoted in substance)
+- Genesis 1:28 — be fruitful, and multiply (quoted in substance)
+- Isaiah 34:16 — none shall want her mate (named, quoted in substance)
+- John 15:16 — ye have not chosen me, but I have chosen you (quoted in substance)
+- Isaiah 1:18 — come now, and let us reason together (quoted in substance)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (quoted in substance)
+- Hebrews 10:25 — not forsaking the assembling of ourselves together (quoted in substance)
+- Isaiah 46:10 — declaring the end from the beginning (quoted in substance)
+- Acts 2:47 — the Lord added to the church daily (quoted in substance)
+- Ecclesiastes 9:11 — time and chance happeneth to them all (quoted in substance)
+- Joshua 10:12-13 — sun, stand thou still upon Gibeon (chapter named)
+- 1 John 5:9 — the witness of God is greater (chapter named, quoted in substance)
+- 1 Corinthians 12:10 — the working of miracles (quoted in substance)
+- Luke 4:23 — physician, heal thyself (quoted in substance)
+- Luke 9:62 — no man, having put his hand to the plough, and looking back, is fit for the kingdom of God (named, quoted in substance)
+
+## Key quotes
+- "If what you call prayer is only when you are now talking, using those your formulas, you will miss God a lot of the time."
+- "That is praying without ceasing."
+- "You believe to see. You do not see to believe."
+- "We wrestle not against flesh and blood."
+- "He is a con man. He can con you."
+- "Don't teach purpose without understanding platform; there will be a problem."
+- "Every purpose needs a platform."
+- "If you see a man serving a platform, don't insult them."
+- "Under the altar of prayer I don't talk my problem; I talk what I want to see."
+- "Strongholds are not demons."
+- "Do not join people to fight people; that is witchcraft."
+- "Your fitness, your strength for the kingdom, is focus."
+- "God lives in the now and in the future; it is Satan that stayed at the back."
+- "Bitterness and unforgiveness crumble it."
+- "That reality is where the gospel is."

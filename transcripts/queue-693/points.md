@@ -1,0 +1,134 @@
+# Notable Points — Kratos and Episkiazo: Immunity, Invisibility and the Overshadowing Power
+Speaker: Apostle Borngreat Clement · Uploaded 16 April 2026 · Preaching 08:26 – 02:10:40
+
+## Points
+- **Five or six classes of power** — There are about five or six classes of God's power released onto believers in Christ, but the church has only succeeded in enjoying dunamis, because people read the Bible with just the English language and miss what the translated words for power carry.
+- **Kratos defined** — Kratos is the dimension of God's power that shields a believer, giving immunity and invisibility: Jesus passed through the midst of the synagogue crowd that meant to cast Him down headlong, and Daniel was invisible to the lions, with an immunity that shut their system down.
+- **Custodians of territory** — A man carrying kratos becomes a custodian of his territory, illustrated by the Douala trip and the fifty UNN students released the day he returned, and by the Abuja–Shoprite–Ugwuogo kidnappers who could not hold their captives while he was passing through.
+- **Powers inherent, activated by teaching** — These powers are already inherent in the believer; teaching activates them and knowledge increases their workability, so a man who has severally passed through the valley of the shadow of death discovers the preserving power was at work unrecognised.
+- **Immunity or invisibility** — God's target is the level where poison is eaten and nothing happens, but if a believer's growth has not reached immunity, God instead makes him invisible in that meeting, so the enemy cannot find him.
+- **Faith by hearing** — What people repeatedly watch and hear forms their consciousness and their future; films showing pastors defeated produce an expectation of attack, while hearing this teaching produces the opposite, for who or what you listen to is the prophecy of your future.
+- **The church killing its own** — The pastors and believers killed through persecution, gossip and fights are more than the ones witches can kill; unlike the military, which recovers its wounded, the church often finishes off a scandal-hit minister instead of rescuing him.
+- **Anointing contacted by honour** — The anointing of a man of God is not sexually transmitted; it is contacted through honour, and a person who separates a husband from the man of God cuts herself off from that contact.
+- **Duty post and calling** — A believer must value his calling and stay at his duty post, as a soldier on holiday duty does not abandon his post, because the territory is covered by the man God stationed there.
+- **Kratos does not sink** — Jesus, stranded with no boat, walked on the sea as kratos rose within Him and the water congealed under His feet; in the same way kratos keeps a believer and his business from sinking in the affairs of life.
+- **Exousia and angelic assistance** — Peter and James both had dunamis, yet James was killed and Peter arrested; prayer brought in exousia, angels entered the prison, chains fell off and locked doors were walked through, so the higher dimensions must be sought beyond dunamis.
+- **Activated by word and prayer** — Kratos is activated on the altar of the word of God and prayers, building the atmosphere of the home and the church, as in the Gym-Tonguing watch in the early hours.
+- **Marriage compatibility** — No marriage compatibility is more than fifteen percent; the remaining eighty-five percent is worked out by giving all your life and forgiving in advance, knowing issues must come.
+- **Kratos in the home** — A man complains too much about his wife or husband because kratos has not entered his eyes; kratos gives invisibility to complaints and covering in the home, illustrated by twelve years of marriage and a wife who changes her mind about the very thing she insisted on.
+- **Armed robbers cannot consume him** — Kratos immunity is illustrated by Pastor Tunde Bakare, Papa Idahosa and the speaker's own Kaduna-road story, where armed robbers, bullets, wood and tyres could not finish the man carrying the covering.
+- **Episkiazo introduced** — The third class is episkiazo, the overshadowing power of the Highest in Luke 1:35, distinct from the Holy Ghost coming upon a person, which is dunamis; there are two different networks in that one verse.
+- **Enoch walked God** — Enoch did not merely walk with God as companions walk; he walked God, walking in God's dimension in the episkiazo realm, until the energy of God in him became too much and he was taken and could not be found.
+- **Assignment holds a man here** — Paul approached the episkiazo zone and sensed he might be taken, but stayed because Ephesians and Colossians still had to be written and for Timothy's and the church's sake.
+- **Strangeness is a mark** — Jesus operated episkiazo to such a strange degree that critics called Him Beelzebub, king of demons; men raised in this realm will likewise be criticised and told the power is not of God.
+- **False teacher, false prophet** — A false teacher is more dangerous than a false prophet, because a false prophet deceives the little group who believe in him while a false teacher deceives the body of Christ.
+- **Faith is response** — Faith is the response of the human spirit to the Word of God; if you do not respond, the Word is treated as a lecture and nothing happens, and quiet, intellectual hearing is why miracles have not happened for some.
+- **Mary and the overshadowing** — The Holy Ghost coming is dunamis first, then episkiazo is added and natural things are suspended; the Bible did not say Mary was ovulating, yet this power brought the incarnate birth of Jesus, and episkiazo is God's aura gushing out to cause change even in inanimate things.
+- **Moses' face, Jesus' garment** — Moses climbed the mountain and his face shone, but his raiment did not shine, so Moses stopped at a little kratos; Jesus' face shone and His garment also shone, showing kratos has layers and graduates into episkiazo at its peak.
+- **Seeing in the spirit** — If you see what the man of God sees, you are there; God told Moses "See, I have made you a god unto Pharaoh," told Joshua to see the land given, and the new creation's "behold" means see, so generational curses cannot meet a man who sees all things new.
+- **Eyes enlightened** — Paul's prayer for the Ephesian church emphasises the eye, and Papa Hagin's highest prayer was for eyes that see continuously and ears that hear, because if your eye can see, the money will come.
+- **Kratos at its peak** — When kratos reaches its boiling point it graduates into episkiazo; Elijah and Enoch touched the very top of kratos, stepped into heaven in their physical bodies and were lost in the glory, unable to live among mortals any longer.
+- **Build faith around your man of God** — Talking to a man of God is not the problem; people do not build faith around their man of God, and if you follow people to ground God does not ordain for you, you will not benefit, illustrated by the Oyedepo, Adeboye and Pastor Chris stories.
+- **A level where you cannot marry** — There is a level of power at which a man cannot sustain ordinary marriage and family life, as Moses left his wife and children with Jethro; singles fulfilling purpose should not feel bad or be judged, for there is no marriage in heaven.
+- **Lonely, not alone** — Believers have come to Mount Zion and the innumerable company of angels, so you can be lonely in the room but you are not alone in the room.
+- **The place shook** — Pastor Adeboye praying in a hotel abroad made the building vibrate as in Acts 4, and technicians suspected an earthquake and found only a man praying, a man romancing episkiazo intermittently.
+- **David acted abnormal** — David repeatedly entered Philistine territory unseen under covering; when finally caught, God told him not to fight like Samson but to act abnormal until they left him, for wisdom brings a man out of trouble and foolishness puts him in more trouble.
+- **Luke 9 expounded** — Jesus took Peter, John and James up the mountain to pray, and as prayer and the Word engaged, the fashion of His countenance was altered and His raiment became white and glistening; Moses and Elijah appeared in glory speaking of His decease to be accomplished at Jerusalem.
+- **Forty days in common** — Moses fasted forty days, Elijah fasted forty days and Jesus also had it; Moses was taken with no known grave and Elijah was taken, while Jesus still had to experience resurrection, so the three discussed how the resurrection would look.
+- **Where forefathers stopped** — Moses, who died on the way to the promised land, nevertheless entered Jerusalem in glory on that mountain, so where enemies stopped the forefathers, the born-again man, born into glory, will get there, walking in the glory realm supervised by love.
+- **Heavy with sleep, then seeing** — Peter and those with him were heavy with sleep and, waking, saw His glory; their natural senses were suspended as the kratos realm drew them in, introducing the prophetic realms where angels communicate with and can even feed a man, as with Isaiah Balogun.
+- **Prayer lineage and consecration** — The Isaiah Balogun and Apostle Joshua anecdotes teach kindred oil, prayer lineage and consecration: ministry is not an anyhow thing, calling names is not what the prophetic is about, and a man must understand the templates of an anointing.
+- **Three tabernacles** — Peter's proposal to build three tabernacles was spoken from a suspended-brain, realm-of-not-knowing state; it would have created denomination on the spot, Moses people, Elijah people and Jesus people, the law-versus-grace division still in the church today.
+- **Fear in the cloud** — The disciples were comfortable watching the kratos discussion, but when the overshadowing cloud came, fear and trembling came; John, Paul and Ezekiel fell like dead men in that realm, and camera-conscious worship and manipulation are not the realm of the Spirit.
+- **Isaiah's two halves** — Isaiah 1–39 typifies the thirty-nine Old Testament books and the old covenant of woe, the coal of chapter 6 ended the woe-preaching, and Isaiah 40–66, like the twenty-seven New Testament books, preaches grace: comfort, double for shame, arise and shine.
+- **Honour the living** — Honour and sow to ministers and relatives while they are alive; sleeping on graves, heavy aso-ebi spending for the dead and dream-visits from dead relatives are necromancy and familiar spirits, however correct the message sounds.
+- **Hear ye him** — The voice from the cloud answered Peter: no three tents, no more hearing Moses or the God of Elijah; the Son alone is now the message, for God who spoke by the prophets now speaks by His Son, Jesus crucified and glorified.
+- **Grace most attacked** — The gospel of grace is the most attacked message, yet nobody is licensing sin; law-preaching cannot cure immorality and leaves its preachers depressed and without assurance of salvation, like drivers loading passengers while unsure of their own destination.
+- **Assurance of salvation** — He will never leave nor forsake; Jesus loses none of those given Him; the believer's life is hid in Christ, kept by God and sealed with the earnest of the Spirit until the redemption of the purchased possession, so salvation, God's concept, cannot be lost by man.
+- **Aionios zoe and sonship** — The Son carries the aionios zoe, the eternal life that made God God; stirring dunamis, enveloping oneself with kratos and touching episkiazo makes the impossible possible, and sons of God manifesting shut down hell's activity, for as He is, so are we in this world.
+- **Overshadowing territory** — Episkiazo overshadows territory like a jet whose presence shuts down every gadget; a man carrying it can enter a nation and liberate men, changing the password of people's destiny, and this class of power is activated on the altar of the word and prayer, not by gift alone.
+- **No enemy can touch you** — At kratos level there is immunity: the young lady in a rapist's office is untouchable because what she carries shuts his mind down, and Daniel helped the lions scratch while they touched him with their tails; with the kratos, we sit on nations.
+
+## Scripture references
+- Luke 4:28-31 — synagogue wrath, thrust out to the brow of the hill, He passed through their midst (named and read aloud)
+- Daniel 6:22 — God shut the lions' mouths (in substance)
+- Psalm 23:4 — though I walk through the valley of the shadow of death (in substance)
+- Romans 10:17 — faith cometh by hearing (in substance)
+- Mark 16:18 — drink any deadly thing, it shall not hurt them (probable allusion, in substance; reference not named)
+- Matthew 14:23-25 — mountain prayer, ship tossed, Jesus walking on the sea (named and read aloud; walking on water later attributed to Luke, discrepancy noted)
+- Acts 12:1-11 — James killed, Peter arrested, angel, chains fell, doors opened (in substance)
+- Luke 1:34-35 — the Holy Ghost shall come upon thee, the power of the Highest shall overshadow thee (named and read aloud)
+- Genesis 5:24 — Enoch walked with God and was not (in substance)
+- Philippians 1:23-25 — Paul staying for the churches' sake (in substance; reference not named, closest wording)
+- Matthew 12:24 — Jesus called Beelzebub (in substance)
+- Exodus 34:29-35 — Moses' face shone, the veil (in substance)
+- Matthew 17:2 — His face shone, His raiment white as light (in substance)
+- 2 Kings 2:10 — if thou see me when I am taken (in substance)
+- Exodus 7:1 — see, I have made thee a god to Pharaoh (in substance)
+- Joshua 6:2 — see, I have given into thine hand Jericho (named)
+- 2 Corinthians 5:17 — behold, all things are become new (named)
+- Ephesians 1:18 — the eyes of your understanding being enlightened (quoted)
+- 2 Kings 2:11 — Elijah went up by a whirlwind into heaven (in substance)
+- Exodus 18:2-5 — Jethro brings Moses' wife and sons (in substance)
+- Exodus 4:24-26 — the Lord met Moses and sought to kill him (in substance)
+- Matthew 22:30 — in the resurrection they neither marry nor are given in marriage (in substance)
+- Hebrews 12:22 — ye are come unto mount Sion (quoted)
+- Acts 4:31 — the place was shaken where they were assembled (named as Acts chapter 4, in substance)
+- Luke 9:28-35 — the transfiguration, Moses and Elijah, the cloud, hear him (named and read aloud)
+- 1 Samuel 21:10-15 — David feigned madness before Achish (in substance)
+- Exodus 34:28 — Moses forty days and forty nights (in substance)
+- 1 Kings 19:8 — Elijah forty days and forty nights (in substance)
+- Matthew 4:2 — Jesus fasted forty days and forty nights (in substance)
+- Deuteronomy 34:5-6 — Moses died, no man knoweth of his sepulchre (in substance)
+- Revelation 1:17 — John fell at His feet as dead (cited by him as Revelation chapter 4, discrepancy noted)
+- Acts 9:3-4 — Paul fell to the earth at the voice (in substance)
+- Ezekiel 1:28 — Ezekiel fell upon his face (in substance)
+- Isaiah 6:5-7 — woe is me, the live coal touched his mouth (woe assigned by him to Isaiah chapter 1, discrepancy noted)
+- Isaiah 40:1-2 — comfort ye, her warfare is accomplished (quoted in substance)
+- Isaiah 61:7 — for your shame ye shall have double (quoted)
+- Isaiah 60:1 — arise, shine (quoted)
+- Ecclesiastes 9:5-6 — the dead know not anything (in substance; exact reference uncertain)
+- Matthew 3:17 — this is my beloved Son, in whom I am well pleased (in substance)
+- Hebrews 12:2 — author and finisher of our faith (in substance)
+- Hebrews 1:1-2 — God spoke by the prophets, now by His Son (quoted in substance)
+- 1 Corinthians 2:2 — Jesus Christ, and Him crucified (in substance)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (in substance)
+- John 6:39 — of all which He hath given me I should lose nothing (in substance)
+- Colossians 3:3 — your life is hid with Christ in God (in substance)
+- 2 Timothy 1:12 — He is able to keep that which I have committed (in substance)
+- Jude 1:24 — able to keep you from falling (quoted)
+- Ephesians 1:13-14 — sealed with the Holy Spirit, the earnest of our inheritance (quoted in substance)
+- John 3:16 — God so loved the world, that He gave His only begotten Son (in substance)
+- John 10:10 — I am come that they might have life (in substance)
+- Romans 8:19 — the manifestation of the sons of God (in substance)
+- 1 John 3:2 — when He shall appear, we shall be like Him (quoted in substance)
+- 1 John 4:17 — as He is, so are we in this world (quoted)
+
+## Key quotes
+- "There are about five or six classes of this power that are released onto believers in Christ, but it is very unfortunate that the church has only succeeded in enjoying the dunamis."
+- "Kratos is that dimension of God's power that shields you; it gives you immunity and invisibility."
+- "If your level of growth has not reached immunity, God will make you invisible."
+- "Who you listen to, or what you listen to, is the prophecy of your future."
+- "The pastors and believers killed through persecution, gossip and fights are more than the ones witches can kill."
+- "The anointing of a man of God is not sexually transmitted; you contact it through honour."
+- "Kratos keeps you from sinking in the affairs of life, so your business cannot sink."
+- "Kratos is activated on the altar of the word of God and prayers."
+- "No marriage compatibility is more than fifteen percent."
+- "You complain too much about your wife or your husband because kratos has not entered your eyes."
+- "A false prophet can only deceive the little group of people who believe in him, but a false teacher deceives the body of Christ."
+- "Faith is the response of the human spirit to the Word of God."
+- "How you carry yourself is how you see yourself."
+- "If your eye can see, the money will come."
+- "When kratos reaches its peak, it graduates into episkiazo."
+- "There is a level of power you attain where you cannot marry."
+- "You can be lonely in the room, but you are not alone in the room."
+- "Wisdom can bring you out of trouble, and foolishness can put you in more trouble."
+- "What activates kratos? Prayer and the Word."
+- "Calling names is not what the prophetic is all about."
+- "He was trying to create denomination on the spot."
+- "Stop manipulation; just stop. The realm of the Spirit is tangible."
+- "Who do you want to impress, the dead or the living?"
+- "The most attacked message is the gospel of grace, and meanwhile this is the gospel."
+- "I cannot lose my salvation, because it is not my own; you can only lose what is your own."
+- "As he is now, so are we in this world, walking in dominion twenty-four hours."
+- "No enemy can touch you. We pass them with kratos and power. With the kratos, we sit on nations."

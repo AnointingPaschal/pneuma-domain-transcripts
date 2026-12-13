@@ -1,0 +1,102 @@
+# Notable Points — Born Into the Spirit Realm: The Lordship Encounter of Saul and Ananias
+Speaker: Apostle Borngreat Clement · Uploaded 19 April 2026 · Preaching 32:35 – 02:08:09
+
+## Points
+- **Share the word** — God is the God of all flesh, ready to bless everyone in this generation; what we receive from God is meant to be distributed to others, and these are days of good news that must get to people.
+- **Born into the spirit realm** — We have lived too long in the flesh side; that which is born of the Spirit is spirit, and the believer must navigate and explore the realm he was born into.
+- **Preaching is not lecturing** — A sermon prepared for a month is not the point; the inspiration and cloud processed from the Holy Spirit are. Ability must be channelled through Christ, or preaching, singing and witnessing merely move emotions.
+- **Demonic intelligence and thought** — Demons are intelligent and enter the faculty of a man's thought; every attitude negating the kingdom of light comes from demonic entities, while a man can tune to the frequency of the Holy Spirit in his thought.
+- **The soulish realm is dangerous** — Mind, thoughts and the five senses assessing the mind make the soulish man dangerous; exercise the spirit unto godliness daily and fill the mind with the light of the gospel.
+- **Sin and iniquity** — Sin is hamartia, missing the mark, tangible; iniquity is the spiritual pattern behind it, such as jealousy and malice working in a man.
+- **The law nailed to the cross** — Jesus first dealt with the law; with the handwriting of ordinances removed, there is no law to break, no sin to commit, and death cannot stand. Sin-consciousness must give way to Christ-consciousness.
+- **Answer fearful thoughts with scripture** — Poison thoughts constructed in the spirit realm must be countered with the word worn like a jacket, or the thought makes even food poison to you.
+- **Words, atmosphere and consecration** — Words possess things and charge atmospheres and dreams; his illustrations of rain stopping, a grandmother's burial rainmaker, a Namibia prophet and a lost handbag show men carrying unction that affects elements around them.
+- **Intervention, restoration, preservation** — His ministry template: God intervenes, restores, and then teaching and prophetic utterance preserve the blessing, for the blessing of the Lord adds no sorrow.
+- **The lordship realm opens at Acts 9** — When the Lord's lordship is known in the spirit realm it brings a natural encounter after which a man can never be the same; your prayerlessness affects elements around you, not only you.
+- **A charged territory** — Yahoo boys inflating Nsukka rents show an atmosphere polluted by the nature of people in it; Ananias had charged Damascus so that Paul came under his anointed sphere — Ananias trafficked Jesus down.
+- **Prophecy can be hijacked** — Even Christ's coming needed Simeon and Anna fasting and praying for decades; war a good warfare over the prophecy and assignment of your life with a consistent altar, not January-only religion.
+- **Consistency and giving** — Gradual, consistent giving and a daily altar, not occasional religion, keep a territory charged; be known for grace and do not copy other ministries.
+- **Simon bewitching Samaria** — The negative parallel: a witch can take over a territory until air, elements and trees respect him; it takes a man of the spirit to counter him, so do not leave your atmosphere dormant.
+- **Train kingdom agents** — Extend the anointing to others and answer for your talent; the first Adam lost the spirit realm and the last Adam rebirthed believers back into it.
+- **Saul called Him Lord unintroduced** — Saul who hated Jesus needed no introduction: the brain asked who He was, the spirit added Lord. A genuine encounter needs nobody to tell you it was Jesus.
+- **Confess the Lord Jesus** — Romans 10:8-10 is not confessing sin or asking for a name in the book of life; mercy and grace, not sin, brought Saul in, and following Scripture produces biblical results.
+- **White garments are not holiness** — Satan disguises himself; scripture must be your reasoning and discernment.
+- **Lord, what wilt thou have me to do** — Saul abandoned Satan's errand; talents Satan mined are reclaimed for kingdom use, and mercy is ninety-nine per cent for believers, not only for sinners. A dead man raised has no amen and no faith of his own; it is mercy.
+- **Arise, go into the city** — Arise in the spirit realm; a charged territory brings even witches to encounters and change. End-time selfishness, unpaid instrumentalists and denomination are rebuked, and his own driving and preaching schedule illustrates spirit-realm commitment.
+- **Fresh commitment** — A visionary does not retire; it is too early to pack up. The righteous falls seven times and rises, the fig tree may not blossom, and the good fight of faith cannot be lost unless a man gives up too soon.
+- **Service the altar daily** — Giving, debt and character illustrations: a man must service his altar daily and not let owing and bad attitude destroy what the spirit realm is building.
+- **Blinded by the light** — Acts 9:8: a real encounter knocks a man down; growth in the word lets him host God's presence intact, for God is light and revelation sustains him.
+- **Graduate from dreams to faith** — A is for apple is the nursery chart; maturity stops needing dreams and visions to show the way and operates from what is written, scripture bubbling, path shining. Without faith it is impossible to operate in His realm.
+- **Faith pushes the gift out** — Prophecy, business and ministry all require faith to push what is seen in the spirit into manifestation; read men God has graced in each area, reference those who blessed you, and do not compete with your father.
+- **Jesus knows His boundary** — Jesus appeared to Saul but handed the human part to Ananias; greater works are done by men on earth. Saul and Ananias both answered Lord instantly; nobody argues with Him in that realm.
+- **Behold, he prayeth** — No nineteen steps to hearing God and no levels of consecration made Paul pray; it is mercy in a higher dose. Paul's message had to be grace because he was not taught by men.
+- **Ananias prosecuting Paul** — Ananias carried Saul's past record and gossiped it to Jesus; churches pray for revival then fight the carrier, and bad attitude chases away God-sent helpers. Open doors are men; character retains them.
+- **A chosen vessel** — Do not condemn him: Jesus knew Paul's calling while Paul knew nothing, and angels negotiate connections unseen. Ananias obeyed, called him Brother Saul, and laid hands on him because filling with the Holy Ghost was no longer Jesus' jurisdiction.
+- **Straightway he preached Christ** — Scales fell, he was baptized, strengthened among the disciples, and preached Christ as Son of God without Bible school. Only those who have met the Lord preach Christ; others know only the activities of the church.
+
+## Scripture references
+- Jeremiah 32:27 — God of all flesh (quoted in substance)
+- 1 Corinthians 4:7 — what hast thou that thou didst not receive (quoted)
+- 2 Kings 7:9 — day of good tidings, the four lepers (narrated)
+- John 3:6 — born of the flesh / born of the Spirit (named and quoted)
+- Philippians 4:13 — I can do all things through Christ (named)
+- 1 Timothy 4:7 — exercise thyself unto godliness (quoted in substance)
+- 2 Corinthians 5:21 — made him to be sin for us (quoted in substance)
+- Colossians 2:14 — handwriting of ordinances nailed to the cross (chapter named, quoted in substance)
+- Mark 16:18 — drink any deadly thing (quoted in substance)
+- Proverbs 10:22 — blessing of the Lord addeth no sorrow (quoted in substance)
+- Acts 9:3 — near Damascus, light from heaven (named and quoted)
+- Luke 2:25 — Simeon waiting for the consolation of Israel (narrated)
+- Luke 2:36-38 — Anna serving with fastings and prayers (narrated)
+- 1 Timothy 1:18 — war a good warfare (quoted)
+- Acts 8:9-11 — Simon bewitching Samaria (narrated)
+- 1 Timothy 6:12 — fight the good fight of faith (quoted in substance)
+- Matthew 25:14-30 — parable of the talents (quoted in substance)
+- 1 Corinthians 15:45-47 — first Adam and last Adam (quoted in substance)
+- Acts 9:4 — Saul, Saul, why persecutest thou me (quoted)
+- Acts 9:5 — Who art thou, Lord (quoted)
+- Romans 10:8-10 — confess with thy mouth the Lord Jesus (named and quoted)
+- 2 Corinthians 11:14 — Satan transformed into an angel of light (quoted in substance)
+- Acts 9:6 — Lord, what wilt thou have me to do; arise, go into the city (quoted)
+- Proverbs 24:16 — righteous man falleth seven times (quoted in substance)
+- Habakkuk 3:17 — fig tree shall not blossom (quoted in substance)
+- Acts 9:8 — Saul arose, eyes opened, saw no man (quoted)
+- 1 John 1:5 — God is light (quoted in substance)
+- Proverbs 4:18 — path of the just as the shining light (quoted in substance)
+- Hebrews 11:6 — without faith it is impossible (quoted in substance)
+- Acts 9:10 — a certain disciple at Damascus, named Ananias (quoted)
+- John 14:12 — greater works than these shall ye do (quoted in substance)
+- Revelation 1:17 — fell at his feet as dead (narrated; captions name Revelation 4)
+- Revelation 4:1 — come up hither (quoted in substance)
+- Acts 9:11 — behold, he prayeth (quoted)
+- Galatians 1:11-12 — not taught by men (quoted in substance)
+- Acts 9:12 — vision of Ananias coming in (quoted)
+- Acts 9:13 — how much evil he hath done to thy saints (quoted)
+- Acts 9:14 — authority to bind all that call on thy name (quoted)
+- Acts 9:15 — a chosen vessel unto me (quoted)
+- Acts 9:16 — great things he must suffer (quoted)
+- Acts 9:17 — Brother Saul, filled with the Holy Ghost (quoted)
+- Acts 9:18 — scales fell from his eyes (quoted)
+- Acts 9:19 — received meat, strengthened, days with the disciples (quoted)
+- Acts 9:20 — straightway he preached Christ (quoted)
+
+## Key quotes
+- "You do not receive the things of the Spirit for yourself alone; we share them with one another."
+- "What we receive from God is meant to be distributed to others."
+- "These are days of good news, and good news must get to people."
+- "That which is born of the flesh is flesh, and that which is born of the Spirit is spirit."
+- "Preaching is not lecturing; it is all about the inspiration, the cloud that you process from the Holy Spirit."
+- "Your prayerlessness is not only affecting you; it is affecting elements around you."
+- "Every prophecy can be hijacked by an atmosphere."
+- "War a good warfare over the prophecy of your life, because that prophecy is your divine assignment."
+- "The brain asked, who are you; the spirit added, Lord."
+- "It was not sin that brought Saul in; it was mercy and grace."
+- "White clothing is not holiness, because Satan can disguise himself."
+- "The mercy of God is not for sinners alone; ninety-nine per cent of it is believers that need mercy."
+- "The good fight of faith is called good because we cannot lose; losing means giving up too soon."
+- "Maturity is operating from what is written, not from what is showing."
+- "Without faith it is impossible to operate in His realm."
+- "Jesus knows His boundary."
+- "There are no nineteen steps to hearing God; it is mercy in another, higher dose."
+- "The open doors are not doors; the open doors are men, and when men come, your character will retain them."
+- "Many have not preached the truth of Christ because they have not met Him; they only know the activities of the church."

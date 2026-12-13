@@ -1,0 +1,24 @@
+# Corrections / uncertain decodes — Queue 689
+Caption quality moderate: teaching sentences mostly recoverable sentence by sentence, but heavy call-and-response interleaving, repeated "Hallelujah / Praise God", and Nigerian-English mishears (chosen/choosing, hoe/hole, legal/leg, distributing/disrupting, match = step on). Scripture references were named clearly except Ephesians 2:6. No [unclear] markers were needed in the body; the items below are rendered by sense or flagged, never silently guessed.
+
+- 14:42 "Apostle Ben Clement" decoded Apostle Borngreat Clement; 15:04 "Pastor Clemens" as Pastor Clement, first name not spoken and not supplied. 15:23 "Mighty supply to you" season greeting, exact house phrase uncertain (skipped).
+- 20:20–20:28 "I'm a holy nation, a beg" decoded "a peculiar people" from the 1 Peter 2:9 sequence. 20:32 "a choosing Jew" uncertain; only the certain part rendered.
+- 20:48–21:08 "the women have to make sacrifices for themselves" decoded "they [the priests] had to make sacrifices for themselves first" by sense; "women" judged a mishear. 21:19 "We are around the temple" decoded "We are the temple".
+- 25:16 "A hole has his purpose" decoded "a hoe has its purpose" (paired with cutlass). 27:24 "the red what Jesus accomplished" decoded "in redemption, what Jesus accomplished".
+- 28:02 "Ephesians 26" decoded Ephesians 2:6 from the quoted content; "far above principalities" treated as Ephesians 1:21 in substance.
+- 29:19 "aura of God" kept as spoken. 32:35 "unclo us / drobe me" decoded "unclothe us / disrobe me".
+- 34:41 "a new persona Santa" — "Santa" unintelligible; rendered "a new person" and the fragment omitted rather than guessed.
+- 37:46 "disrupting it for him" decoded "distributing them for him" (manufacturer/distributor image). 37:49 "Don't just realize and say" decoded "Don't just resign yourself and say" — verb uncertain. 38:08 "no longer a bondage" decoded "no longer in bondage".
+- 39:09 "leg part" decoded "legal part" (paired with "vital part"). 39:25–39:34 "on this ed until your reality and experience mash" decoded "here on earth… match". 39:01 "richly blessed here" decoded "taught richly here" — uncertain.
+- 40:21 "see oursel the world" rendered "see ourselves in the word". 43:40 "call somebody's hand" rendered "cut somebody's hand". 43:57 negation restored by sense: "they would not kill him".
+- 44:47 unintelligible interjection ("chicken") omitted; no [unclear] left.
+- 45:49–46:06 "other realm" illustration partly garbled, rendered by sense — weak spot. 47:56 "came nearly to you" rendered "came newly to church". 48:00/48:28 Pidgin "match" rendered "stepped on" (a planted charm). 48:19 "other place" unclear, phrase rendered without it. 49:25 "your show" rendered "your shop". 50:45 "even the devil, the chief" kept as spoken.
+- 52:16 her gloss "in that same location called Christ" kept after the standard Ephesians 1:3 wording. 54:43 Balaam/Balak names restored from context. 57:36 "Thy first born is son" = "thy firstborn Esau". 58:03 "Abraham's blessings are mine" kept as her exclamation. 59:07 "the wars, the blessings" rendered "the words, the blessings".
+- 01:00:21 "that cause is existing" rendered "that curse is existing". 01:00:27 "age realm" rendered "earth realm". 01:00:54 "superimpose it on the entry" rendered "on the earth" — uncertain.
+- 01:01:41 "TP says" rendered "The Passion Translation says"; 59:46 Good News Translation. Both Genesis 27:33 readings rendered to sense, not verified word-for-word. 01:01:52 "ultrance" = "utterance"; 01:02:12 "haunted white game" = "hunted wild game".
+- 01:08:47 "why am I thirst" = "why am I thus"; 01:09:00 "separated from thy burrows" = "separated from thy bowels"; 01:09:43–01:09:57 Genesis 25:25–26 restored to standard wording ("Esau's heel"; "Jacob" completed at the chunk join).
+- 01:12:22 "superimpose it on the earth, friends" — vocative possibly "brethren", rendered without it. 01:13:30 "Glory is anything you do prospers" decoded "Anything you do prospers; that is the blessing" — opening word uncertain.
+- 01:13:39 "whatsoever we lay our hands to do shall prosper" listed as Deuteronomy 28:8 in substance; she named no reference.
+- 01:14:30 "It was rose" decoded "It was words". 01:14:39 decoded "'Be lord over thy brethren' has confirmed the prophecy". 01:15:13 "did not come back to see" decoded "did not come back the same". 01:15:25 "CLES" decoded "cattle" in Jacob's return list; exact list order uncertain.
+- 01:16:39 "maybe your walls are not thick" decoded "maybe your words are not yet thick" — most uncertain line in the closing teaching; literal caption reads "walls".
+- Skipped segments: 01:28:23 "my father bos clement" decoded Borngreat Clement; 01:29:00 "Pastor Emma Clement" probably Pastor Rhema Clement misheard — flagged, not asserted. Tongues and garbled ministration fragments were not guessed.

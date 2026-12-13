@@ -1,0 +1,96 @@
+# Notable Points — Living in the Spirit Realm: Atmosphere, Light, Thrones and Consciousness
+Speaker: Apostle Borngreat Clement · Uploaded 19 April 2026 · Preaching 01:08:16 – 04:12:59
+
+## Points
+- **Covering and authority** — His generation looks down on covering and being under authority, yet he enjoys grace under it; God is an organized God who blesses some people by bringing them around atmospheres still in touch with Him.
+- **Positioning around mercy** — A man can position himself around men God has shown mercy and enter their encounters; there is no international ministry in the spirit realm, and honouring a covering for fifteen years, even kneeling in a car during a mentor's call, is the pattern.
+- **Location is not the problem** — Nsukka and the forest are not the problem; hooking heaven is, and he is not a friend of local things.
+- **Helpers of destiny and attitude** — One man carries an anointing for a territory, and helpers must be received with a right heart; the deaf lady given a lift may have been an angel entertained unawares, Hebrews 13:2.
+- **Perception and disloyalty** — Jacob loved and Esau hated, Romans 9:13, exposes the bad heart: disloyalty and self-exaltation set a unit of his anointing against a person unknowingly.
+- **Every man has an atmosphere** — The anointing has an atmosphere and a man's atmosphere can work beyond him; Acts 9 shows the realm over Ananias, Saul and Jesus, and lordship is recognised on encounter.
+- **Departments of the realm** — Revelation 4:1-3 and Revelation 1:10: John was shifted into the revelation department; believers are born in the spirit and live there by consciousness, not by visiting.
+- **Spirit subject to the prophet** — 1 Corinthians 14:32: the Holy Spirit needs cooperation, and a minister can choose to teach or prophesy; Elisha's spirit went with Gehazi, 2 Kings 5:26, because a cultivated realm follows a man beyond his body.
+- **Born into the fourth realm** — John 3:6 and 2 Corinthians 4:18: born of the Spirit is born into the unseen realm of faith, with many channels and departments.
+- **Light and darkness** — 1 John 1:5: God is light with no darkness; darkness is absence of light and levels of ignorance, and levels of light govern what a man can host.
+- **John 1 is Genesis 1** — John 1:1-2 and Genesis 1:1-2 are equivalent accounts; the Beginning is a Person, Christ the Creator, Revelation 22:13, and Hebrews 1:1-2 shows the Son through whom the worlds were made now in the believer.
+- **As He is, so are we** — 1 John 4:17 is present reality, not only the days of Elijah; belief powers the realm and leadership begins with the heart.
+- **Sin, iniquity and the law** — Sin is hamartia, missing the mark of the law; Moses striking the rock, Numbers 20, shows no one succeeds by law, and the law-sin-death chain is broken at its source.
+- **Law nailed to the cross** — Colossians 2:14: the handwriting of ordinances was nailed to the cross, closing the primary school of law; John 14:6 gives access through truth to life, and 2 Corinthians 5:21 shows sin placed on Him and left behind at resurrection.
+- **Seated far above** — Ephesians 2:6 and 1:21: the believer is seated in heavenly places, far above principality and power.
+- **Parenting and appreciation** — Children must be trained to appreciate teachers and parents rather than grow with entitlement; honouring women's work, for no table can contain what a woman brings, and the Indomie illustration make the point at home.
+- **Living in the spirit by consciousness** — Revelation 4 again: counselling, logic gates, archives and technologies of the realm, meditation on Scripture, ranking, Babalola's long prayer raising the dead by atmosphere, and supernatural intelligence above artificial intelligence.
+- **Classes of power** — Dunamis and kratos, with a further frequency Enoch, Elijah and Paul touched; the church stays in dunamis while kratos is accessed through prayer and the Word.
+- **Light hosts light** — Matthew 5:14: consume the Word and listen to men at that frequency; the Oyedepo cassette mortuary illustration shows a prophet's voice beyond the physical and into the dream world.
+- **Submission and encounters** — Pastors, stubborn flocks, humility under a spiritual father, Paul taught by the Spirit not men, Galatians 1:11-12, Prophet Isaiah's mosque encounter, the Jos prayer watch and booking six months to see a mentor.
+- **Honour enters another's realm** — The Dr O honour visit and the spirit of revelation that night: honour enters another man's frequency, and training Andrew shows prayer points bouncing back as a sign of closeness.
+- **Thrones and dominions** — Colossians 1:16-18: thrones, dominions, principalities and powers are created classes of invisible beings; Satan pirated principalities and powers but could not pirate thrones and dominions, and consciousness of identity must be carried beyond church walls.
+- **Sustaining the environment** — Psalm 91:11 and Luke 1:26-27: imagining angels and meditating on Scripture create the angelic environment; Brother Mati's stove, television and glory-cloud car stories illustrate a sustained realm.
+- **Life produces light** — John 1:4: life is the light of men in a solar-like system; quarrels drain light, territory can absorb a man, and energy must be distinguished from light, as an electric car is charged.
+- **Eternal redemption** — 1 Timothy 6:16 and Hebrews 9:12: beings connected to God in unapproachable light, now approachable by the blood, and redemption obtained once and for all is eternal.
+- **Ananias and Paul in full** — Acts 9:5 and 9:7-15 read verse by verse: the religious mind gossips about a man's past while Jesus calls him a chosen vessel; nobody taught Saul prayer steps, and the custodian of a territory is the nearest boat for its miracle.
+- **Mind of Christ** — 1 Corinthians 2:16: thought-to-thought angelic communication is the higher frequency, and constant prayer and meditation perforate and sustain the atmosphere.
+- **Fatherhood and uniqueness** — Chosen unto Him, not a religious standard; accept God's fatherhood, refuse comparison, keep consecration without a signboard, and stop selling ice cream to please everybody.
+- **Joseph encoding dreams** — Genesis 40:8 and 41:40, cited by him as Genesis 39: Joseph sent out and encoded a problem, interpreted it and recommended himself; a man is broke because he does not know how to send out a problem he can solve.
+- **Altars, vows and consistency** — Herbalists activate altars through vows and returning testimony, while church people say God understands; inconsistency in prayer is the real problem.
+- **Money corrupting prophets** — VIP treatment in Igboland against the Akwa Ibom contrast, money corrupting prophets, and his sending to the East to heal the priesthood foundation; what you appreciate, you enter.
+- **Adam the light being** — Genesis 2:7 and Ephesians 2:2: Adam became a living soul reflecting light, darkness cut him off, and Jesus reconnected the spirit to light, John 1:4.
+- **Preserve what preserves you** — The same anointing is a defence; the enemy makes a man devalue what he carries, and his three assignments are prophetic intervention, restoration and preservation.
+- **Prophetic method and honouring teachers** — John 4:16, the Samaritan woman, as prophetic method; Psalm 84:11, the Lord God is a sun dissipating energy, as teachers lose energy and must be honoured.
+- **Prophetic training** — Grace and impartation, faith and boldness, prophesying first in the near environment, not going straight with a letter or detail, 1 Corinthians 14:33 God is not the author of confusion, and 1 Corinthians 14:1 desire gifts without criticising the gift you lack.
+- **Hosea and presentation** — Hosea 1:2: God shows a prophet his own environment first; Matthew 25:40, 1 Corinthians 12:27 and James 5:16 govern atmosphere, love and praying for one another in kingdom territory, and the problem is not what we receive but how we present it, with prophetic confusion and inherited anointing explained.
+
+## Scripture references
+- Hebrews 13:2 — entertained angels unawares (quoted in substance)
+- Romans 9:13 — Jacob have I loved, but Esau have I hated (quoted in substance; also Malachi 1:2-3)
+- Acts 9:3 — light from heaven round Saul (named and used)
+- Revelation 4:1-3 — door opened, immediately in the spirit, throne set (quoted)
+- Revelation 1:10 — in the Spirit on the Lord's day (quoted in substance)
+- 1 Corinthians 14:32 — spirits of the prophets subject to the prophets (quoted in substance)
+- 2 Kings 5:26 — went not mine heart with thee (quoted in substance)
+- John 3:6 — born of the Spirit is spirit (quoted in substance)
+- 2 Corinthians 4:18 — things not seen are eternal (quoted in substance)
+- 1 John 1:5 — God is light, no darkness (quoted)
+- John 1:1-2 — in the beginning was the Word (quoted)
+- Genesis 1:1-2 — in the beginning God created (quoted in substance)
+- 1 John 4:17 — as He is, so are we in this world (quoted)
+- Revelation 22:13 — Alpha and Omega, beginning and end (quoted in substance)
+- Hebrews 1:1-2 — spoken by His Son, made the worlds (quoted)
+- Numbers 20:8-11 — Moses struck the rock (alluded to)
+- Colossians 2:14 — handwriting of ordinances nailed to the cross (quoted)
+- John 14:6 — the way, the truth and the life (quoted in substance)
+- 2 Corinthians 5:21 — made Him to be sin for us (quoted in substance)
+- Ephesians 2:6 — seated together in heavenly places (quoted in substance)
+- Ephesians 1:21 — far above all principality and power (quoted in substance)
+- Revelation 1:17 — fell at His feet as dead (alluded to)
+- Matthew 5:14 — ye are the light of the world (quoted)
+- Galatians 1:11-12 — not taught by man (alluded to)
+- Colossians 1:16-18 — thrones, dominions, principalities, powers; head of the body (quoted; 1:15 named)
+- Ephesians 6:12 — principalities, powers, wickedness in high places (quoted in substance)
+- Psalm 91:11 — angels charge over thee (quoted in substance)
+- Luke 1:26-27 — Gabriel sent to Mary (quoted; Elizabeth named by him in error)
+- John 1:4 — life was the light of men (quoted)
+- 1 Timothy 6:16 — dwelling in light no man can approach (quoted in substance)
+- Hebrews 9:12 — eternal redemption (alluded to)
+- Acts 9:5 — who art thou, Lord (quoted)
+- Acts 9:7-15 — Ananias and the chosen vessel (read verse by verse)
+- 1 Corinthians 2:16 — we have the mind of Christ (quoted)
+- Genesis 40:8 — interpretations belong to God (quoted in substance; cited by him as Genesis 39)
+- Genesis 41:40 — only in the throne greater (quoted in substance)
+- Genesis 2:7 — breathed, became a living soul (quoted in substance)
+- Ephesians 2:2 — spirit working in children of disobedience (quoted in substance)
+- John 4:16 — go, call thy husband (quoted in substance)
+- Psalm 84:11 — the Lord God is a sun (quoted in substance)
+- 1 Corinthians 14:33 — not author of confusion (quoted in substance)
+- 1 Corinthians 14:1 — desire spiritual gifts (quoted in substance)
+- Hosea 1:2 — take a wife of whoredoms (narrated in substance)
+- Matthew 25:40 — least of these my brethren (quoted in substance)
+- 1 Corinthians 12:27 — body of Christ (alluded to)
+- James 5:16 — pray one for another (quoted in substance)
+
+## Key quotes
+- "God is an organized God."
+- "Every man has an atmosphere."
+- "It takes light to host light in the realm of the spirit, because you are the light of the world."
+- "You are broke because you do not know how to send a problem out that you have."
+- "Do not criticise the gift you do not have, because one day you may have need of it, and because you over-taught and preached against it, you will be hindered."
+- "The problem is not what we receive; it is how we present it."

@@ -1,0 +1,109 @@
+# Notable Points — The Spirit Realm: Participation, Light and the Elders Who Keep God's Secrets
+Speaker: Apostle Borngreat Clement · Uploaded 20 April 2026 · Preaching 54:57 – 03:07:25
+
+## Points
+- **Influence through the phone** — Most fear, doubt and unbelief are products of what a man reads and sees on his Android phone; negative influence enters unknowingly and later thinks through him.
+- **Participation** — 2 Peter 1:4: believers are partakers of the divine nature, brought in to participate through worship, the Bible and the things of the Spirit, not merely to register their names.
+- **Gift without sustenance** — Romans 11:29: the gift and calling are without repentance, but the gift alone cannot sustain a man; he must press into God's realm by prayer, worship, purity and consecration.
+- **Revelation 4 and the spirit realm** — Continuing the series, John saw one dimension of a realm the church expects from but does not study; the spiritual realm controls the natural.
+- **Born of the Spirit** — John 3:6: believers are spiritual beings who must function daily from God's realm, not below it.
+- **Paul's four structures** — Colossians 1:16: thrones, dominions, principalities and powers belong first to the kingdom of light; the devil copied the structure.
+- **Faith pulls** — Matthew 9:29 in illustration: the minister may be tired, but what God put in him cannot be tired; faith and response pull the blessing.
+- **Two realms** — Colossians 1:13: translated from darkness into the kingdom of God's dear Son, so learn the divine realm instead of demonic jargon.
+- **Elders are beings** — Revelation 4:3, 4:10 and 4:8: the twenty-four elders are not dead saints but beings of that realm who worship and cast their crowns; John heard "Holy, holy, holy" before singers composed it.
+- **Purpose keeps a man alive** — John refused to die because his book had not come out; know yourself and your assignment rather than studying your enemies.
+- **Enemy-conscious pulpits** — Elijah, 1 Kings 17:1 and James 5:17-18, spoke from consciousness of standing before God; vigils and religion that only bind enemies miss Christ-consciousness.
+- **Giving to the rich** — Jesse sent David to Saul with bread and wine, 1 Samuel 16:20; giving upward makes a seat for a man, while entitlement only takes.
+- **Absorb light** — John 1:4-5: heaven's creatures absorb light from God, the light is the word, and believers must absorb it to rule and sustain the earth.
+- **Study, do not wait for a gift** — 2 Timothy 2:15, John 5:39, Daniel 9:2 and 11:32: knowledge is acquired, Daniel understood by books, and they that know their God do exploits.
+- **Adam powered and cut off** — Genesis 3:8 and 2:7: Adam absorbed from God in the garden and became a light being, a reflector like the moon and a solar panel charging a battery, until he was cut off.
+- **Thought realm** — Jeremiah 29:11 and 1 Corinthians 2:16: spirit beings communicate by thought, and the mind of Christ must replace a defeated mind, illustrated by his examination stories.
+- **Consecration protects charge** — Exodus 34:29-35: Moses' face shone from absorbed glory and he veiled it; retreat keeps people from draining what a man generated.
+- **Second Adam** — John 8:12: Jesus, the light of the world, restored what the first Adam lost when darkness began to reign.
+- **Renewed soul, charged battery** — Romans 12:2 and 1 Corinthians 6:17: the merged spirit manifests weakly until Scripture renews and charges the soul to agree; Jesus withdrew before daybreak, Mark 1:35.
+- **Hunger over gift** — Do not fight teachers you have not read; hunger, priority and study, illustrated by the wedding-weekend assignment, are what God relates with.
+- **God remembers no more** — Hebrews 8:12 and 2 Corinthians 5:17: God has amnesia about the believer's past and calls him a new creation, while law preaching manufactures condemnation.
+- **Mercy economy** — Acts 9, Mark 10 and Hebrews 4:16: do not gossip a man's past like Ananias; Bartimaeus' cry arrested Jesus, and mercy is obtained daily at the throne of grace.
+- **Prodigal and elder brother** — Luke 15: the father refused the prodigal's proposal and kissed him, while the elder brother's jealousy pictures the body fighting another man's rising.
+- **Darkness cannot seize** — John 1:5: katalambano means to seize like a robber snatching a phone, and darkness cannot seize the believer's growth, money, health or progress.
+- **Force of faith** — Matthew 11:12: the violence that takes the kingdom is the force of faith, not noise in prayer.
+- **Meditation roots** — Joshua 1:8 and Psalm 92:12: meditation, like a palm tree's fibrous roots and the xylem and phloem, roots a man so storms cannot fell him; cramming only grows branches.
+- **Follow on to know** — Hosea 6:3 and Matthew 6:21: stop knowing and you will fight your helpers; the invested heart will not drag the ministry down.
+- **Rest for spirit and soul** — Matthew 11:28-29 with Romans 12:2: salvation rests the spirit by grace, while learning of Christ rests and transforms the soul.
+- **Three dimensions of salvation** — Philippians 2:12 and Ephesians 1:13-14: saved in spirit, being saved in soul, yet to be saved in body, the spirit sealed until the rapture.
+- **Peter restored** — Genesis 3:9 and John 21 with Romans 5:5: God asks where a man is, not only what he did; Jesus restored Peter from phileo to agape, which only the Holy Ghost sheds abroad.
+- **Thrones are a system** — Ephesians 1:21, Colossians 1:16 and Revelation 7:17: the Lamb in the midst of the throne proves a throne is a system of beings, the elders custodians of God's secrets.
+- **Secrets and the nations** — Men who interact with heaven's elders learn secrets ahead of nations, illustrated by Pastor Chris Oyakhilome and COVID, IMF debt and the Antichrist agenda of impoverishment.
+- **Faithfulness qualifies** — Faith moves things, but faithfulness, consecration and eldership qualify a man as a throne; authority differs from raw power.
+- **Innumerable angels** — Revelation 5:11-12, 2 Kings 19:35, Hebrews 1:14 and 12:22: one angel struck 186,000, yet believers have come to an innumerable company, so fear of witches is misplaced.
+- **Angels are messengers, elders are custodians** — Luke 9:54 and Matthew 26:53: Jesus could call legions, but elders are not sent like angels; they keep secrets and intimacy with God.
+- **Dominion preview** — Daniel 10:13: dominion means princes over territory, and believers are to rule territory as the prince of Persia ruled in the negative.
+
+## Scripture references
+- 2 Peter 1:4 — partakers of the divine nature (in substance)
+- Romans 11:29 — gift and calling without repentance (named as Romans 11:28-29)
+- Revelation 4:1 — a door opened in heaven, come up hither (named chapter, quoted)
+- John 3:6 — born of the Spirit is spirit (in substance)
+- Colossians 1:16 — thrones, dominions, principalities, powers (named)
+- Matthew 9:29 — according to your faith (in substance)
+- Colossians 1:13 — translated into the kingdom of his dear Son (named, in substance)
+- Revelation 4:3 — like a jasper (quoted in part)
+- 1 John 4:4 — greater is he that is in you (in substance)
+- Revelation 4:10 — elders fall down and cast their crowns (quoted)
+- Revelation 4:8 — holy, holy, holy, Lord God Almighty (in substance)
+- 1 Kings 17:1 — God before whom I stand (in substance)
+- James 5:17-18 — Elijah prayed and it rained not (named as James 5:16; discrepancy noted)
+- 1 Samuel 16:20 — Jesse sends David with bread and wine (in substance)
+- John 1:4-5 — life was the light of men, darkness comprehended it not (quoted)
+- 2 Timothy 2:15 — study to shew thyself approved (in substance)
+- John 5:39 — search the scriptures (in substance)
+- Daniel 9:2 — Daniel understood by books (in substance)
+- Daniel 11:32 — they that know their God shall do exploits (in substance)
+- Genesis 3:8 — God walking in the cool of the day (in substance)
+- Jeremiah 29:11 — thoughts that I think toward you (in substance)
+- 1 Corinthians 2:16 — we have the mind of Christ (named and quoted)
+- Hebrews 13:8 — Jesus Christ the same yesterday, today and for ever (in substance)
+- Exodus 34:29-35 — Moses' shining, veiled face (in substance)
+- Genesis 2:7 — God breathed into Adam (in substance)
+- John 8:12 — I am the light of the world (in substance)
+- Romans 12:2 — transformed by the renewing of your mind (named and quoted)
+- 1 Corinthians 6:17 — joined to the Lord, one spirit (named and quoted)
+- Mark 1:35 — Jesus departed before day to pray (in substance)
+- Hebrews 8:12 — sins and iniquities remembered no more (in substance)
+- 2 Corinthians 5:17 — new creature in Christ (in substance)
+- Acts 9:10-17 — Ananias sent to Saul (in substance)
+- Mark 10:46-52 — Bartimaeus cries for mercy (in substance)
+- Hebrews 4:16 — throne of grace, obtain mercy (in substance)
+- Luke 15:11-32 — the prodigal son and elder brother (in substance)
+- Matthew 11:12 — kingdom suffereth violence (in substance)
+- Joshua 1:8 — meditate therein day and night (quoted)
+- Psalm 92:12 — righteous flourish like the palm tree (in substance)
+- Hosea 6:3 — follow on to know the Lord (in substance; chapter named only)
+- Matthew 6:21 — where your treasure is, there is your heart (in substance)
+- Matthew 11:28-29 — rest, take my yoke and learn of me (named and quoted)
+- Philippians 2:12 — work out your own salvation (quoted)
+- Ephesians 1:13-14 — sealed with the Holy Spirit of promise (in substance)
+- Genesis 3:9 — where art thou (in substance)
+- John 21:15-17 — lovest thou me, feed my lambs (chapter named, in substance)
+- Romans 5:5 — love of God shed abroad by the Holy Ghost (named)
+- Ephesians 1:21 — far above principality, power, might and dominion (in substance)
+- Revelation 7:17 — Lamb in the midst of the throne (named and quoted)
+- Revelation 5:11 — innumerable angels, beasts and elders (named and quoted)
+- Revelation 5:12 — worthy is the Lamb (named, in substance, blended with Revelation 5:2-5)
+- 2 Kings 19:35 — one angel smites 186,000 (in substance; also Isaiah 37:36)
+- Hebrews 1:14 — ministering spirits for heirs of salvation (in substance)
+- Hebrews 12:22 — Mount Zion, innumerable company of angels (chapter named)
+- Luke 9:54 — disciples would call down fire (in substance)
+- Matthew 26:53 — more than twelve legions of angels (in substance)
+- Luke 22:36 — buy a sword (in substance)
+- Daniel 10:13 — prince of Persia (in substance)
+
+## Key quotes
+- "God brought us there to participate; it is not just to register your name."
+- "The gift and calling of God are without repentance, as Romans 11:28–29 says."
+- "Your point of contact is to know about yourself, not about your enemies."
+- "What keeps you alive is your purpose, the reason why you should still be here."
+- "Mercy arrested Jesus."
+- "It is not a single throne, as if it were just God alone; it is a system of heaven."
+- "They have secrets and intimacy with God."
+- "Another name for dominion is what we call princes over territory."

@@ -1,0 +1,125 @@
+# Notable Points — The Spirit Realm: Angels Who Hearken to the Word and the Lordship of Jesus
+Speaker: Apostle Borngreat Clement · Uploaded 13 April 2026 · Preaching 40:32 – 02:48:31
+
+## Points
+- **Structures of the spirit realm** — Resuming the previous day from Colossians 1:16 and Ephesians 6:12, he teaches the divine and demonic realms, insisting the focus must first be the kingdom of light, whose you are and where you belong, not Satan.
+- **God never questioned the devil** — Genesis 3:9, 11: God asked Adam "Where are you?" and "Who told you that you are naked?", never asked the devil why he tempted them, and punished him on the spot for tampering with His children.
+- **Teaching over the miraculous** — Teaching brings you to where God is; the miraculous helps you with the problem you have. The prophetic makes the minister shine, but teaching gives the hearer growth.
+- **The father's house idol** — Genesis 31 and 35:18: Rachel's stolen idol ruled Jacob as a mobile shrine until she died and Benjamin, son of the right hand, was born; a woman without revelation brings her father's god into her husband's house against the dominion mandate.
+- **Bargaining power with heaven** — Hezekiah changed his death sentence and Moses argued God out of destroying Israel, Exodus 32:10-14; anointings are not on the same level, and consecration is a function of your level with God, as Lot's wife and Abraham looking toward Sodom show.
+- **Focus on the solution** — Fasting and prayer fail when the mind stays on the problem and on who wronged you; Philippians 4:6, be careful for nothing, and keep attention on the answer that is coming.
+- **Gossip and deposits of anointing** — Gossip in offices butchers men of God and cuts off covering; reducing the flesh tunes a man to the spirit realm, and objects like handkerchiefs carry unction and intelligence, Acts 19:12.
+- **Angels are ministering spirits** — Hebrews 1:14: God created angels to assist the heirs of salvation to fulfil their divine assignment; minister means servant, and angels are not to be worshipped.
+- **Angels hearken to the word** — Psalm 103:20: angels excel in strength when the believer supplies that strength by speaking God's word, engaging the angel of the assignment; John 1:12, every son of God is entitled to this ministry.
+- **See only, and see and speak** — Elisha and Gehazi, 2 Kings 5:26: prophetic discernment is knowledge given in the spirit, and eagerness to speak every revelation misses schooling in the spirit realm.
+- **Compounding scripture in prayer** — Psalm 37:25, Matthew 7:7, Psalm 91:11 and Numbers 23:23: thank God, bless the landlord and decree the written word; angels do not know complaining, they only hearken to the word.
+- **Speak the word, with discipline** — Reading the Bible puts scripture in the brain so prayer is not complaint; 1 Corinthians 13:1, tongues are no substitute, and the spirit realm likes discipline and swift obedience.
+- **The prophetic can be taught** — Proverbs 31:1, Lemuel's prophecy was taught him by his mother, and Saul prophesied under Samuel's atmosphere; humility and order keep a man usable.
+- **Where angels come from** — Hebrews 1:1-4 and John 1:1: angels were created by Jesus the Word, who upholds all things by the word of His power; whatever the Word created can be controlled by the same word.
+- **Thick word, not watery word** — Staying in the word with a clean heart makes the voice thick, like Samuel whose words did not fall, 1 Samuel 3:19; identity declarations, Deuteronomy 28:13, 1 Peter 1:23 and Proverbs 4:18, uphold business and life.
+- **The name on three platforms** — By birth, Isaiah 7:14 and 9:6, Emmanuel; by inheritance, Hebrews 1:4; by achievement, Philippians 2:8, obedience unto death. Saying "Jesus" works because of the coronation over that name.
+- **Three dimensions of Jesus** — The anointed Jesus in Christophany, Genesis 18; Jesus of Nazareth the carpenter, rejected thirty years until Matthew 3:17; and the glorified Jesus, forsaken on the cross, Matthew 27:46, so we are accepted, Ephesians 1:7.
+- **Genuine encounters** — John fell as dead, Revelation 1:17-19 (named by him as Revelation 11:17), Abraham passed out in Genesis 15, and Paul fell on the Damascus road, Acts 9:3-5; the first corridor of power is recognising His lordship, James 2:19.
+- **Why persecutest thou me** — Acts 9:4 and 1 Corinthians 6:17: Jesus identifies with imperfect disciples as Himself, for the one joined to the Lord is one spirit; Isaiah 59:2 separation cannot still apply or redemption would be a scam, as the Passover blood, Exodus 12:13, covered a quarrelling house.
+- **No nineteen steps** — 2 Corinthians 5:17, Romans 8:32 and Colossians 1:27: there are no nineteen steps into Christ or to glory; Christ in you is the hope of glory and the Boss is in, with His angels as your security, Psalm 91:11 and Hebrews 12:22.
+- **The donkey and the carrier of glory** — Matthew 21: the donkey carrying Jesus partook of the honour; carrying Him inside makes the believer a carrier of glory, holy because the Holy Ghost lives in him, Exodus 19:12-13 and 1 Corinthians 6:19.
+- **Love, faith and hope abide** — 1 Corinthians 13:13, Romans 5:5 and 12:3: gifts and exploits are left behind, but love, faith and hope cross into eternity, so practise them now.
+- **Identification and ambassador consciousness** — Galatians 2:20, Ephesians 2:6 and 1:21, 1 John 4:17: crucified, buried, raised and seated with Christ far above principalities, saved by grace, Ephesians 2:8-9, while yet sinners, Romans 5:8.
+- **Lamb slain before the foundation** — Revelation 13:8: the cross was the venue where it was acted out; Matthew 25:40, what is done to believers is done to Him, and Romans 8:1, 35-39, no condemnation, no separation.
+- **Confessing lordship** — Romans 10:8-10: born again by confessing the Lord Jesus, not by confessing sin; Acts 26:14, it is hard to kick against the pricks, so enemies cannot kick the believer out of God's ordination.
+- **Job 38 and the morning stars** — Job 38:1-7 read verse by verse: God laid the earth's foundations, measures and cornerstone while morning stars, the angels, sang; Hebrews 1:3, He upholds all things, and Revelation 22:16, Jesus alone is the bright and morning star.
+- **Joy draws the prophetic** — Isaiah 12:3 in substance: God works with your emotion, and joy draws water from the prophetic well, unlike quiet shrines and herbalists who must bind and hypnotise.
+- **Prophecy is public** — 2 Peter 1:20 and 2 Kings 7: no prophecy is of private interpretation; Elisha's "by this time tomorrow" was heard by many, including the doubting officer who was later trampled, and it was written down.
+- **Names for angels** — Morning stars and sons of God in Job 38, watchers in Daniel 4:13 (attributed by him to Isaiah), and hosts of heaven in the Psalms: different writers use different names for angels, who were present singing at earth's foundation.
+
+## Scripture references
+- Colossians 1:16 — structures of the spirit realm (named only)
+- Ephesians 6:12 — the devil's structure (named only)
+- Genesis 3:9 — where art thou (in substance)
+- Genesis 3:11 — who told thee thou wast naked (in substance)
+- Genesis 31:34-35 — Rachel hides the images (in substance)
+- Genesis 35:18 — Ben-oni renamed Benjamin (in substance)
+- 2 Kings 20:1-6 — Hezekiah bargaining (in substance)
+- Exodus 32:10-14 — Moses arguing with God (in substance)
+- Genesis 19:17 — look not behind thee (in substance)
+- Genesis 19:26 — Lot's wife a pillar of salt (in substance)
+- Genesis 19:27-28 — Abraham looked toward Sodom (in substance)
+- John 2:5-7 — fill the waterpots at Cana (in substance)
+- Philippians 4:6 — be careful for nothing (in substance; attributed to Jesus)
+- Acts 19:12 — handkerchiefs and aprons (in substance)
+- Hebrews 1:14 — ministering spirits, heirs of salvation (named and quoted)
+- Psalm 103:20 — angels hearkening to the voice of His word (named and quoted)
+- John 1:12 — power to become sons of God (in substance)
+- 2 Kings 5:26 — Elisha and Gehazi (in substance)
+- Psalm 37:25 — righteous not forsaken (in substance)
+- Matthew 7:7 — ask and it shall be given (in substance)
+- Psalm 91:11 — angels charge over thee (in substance)
+- Numbers 23:23 — no enchantment against Jacob (in substance)
+- 1 Corinthians 13:1 — tongues of men and angels (in substance)
+- Proverbs 31:1 — prophecy his mother taught him (named and read)
+- 1 Samuel 19:23-24 — Saul among the prophets (in substance)
+- Hebrews 1:1-4 — God spoke by His Son, better than angels (named and read)
+- John 1:1 — in the beginning was the Word (quoted)
+- 1 Samuel 3:19 — none of Samuel's words fell (in substance)
+- Deuteronomy 28:13 — head and not the tail (in substance)
+- 1 Peter 1:23 — born of incorruptible seed (in substance)
+- Proverbs 4:18 — shining light brighter and brighter (in substance)
+- Isaiah 7:14 — Emmanuel (in substance, conflated with Isaiah 9:6)
+- Isaiah 9:6 — government upon His shoulder (in substance)
+- Philippians 2:8 — obedient unto death (named, in substance)
+- Genesis 18:10 — by this time next year (in substance)
+- Matthew 13:55 — the carpenter's son (in substance)
+- Matthew 3:17 — my beloved Son (quoted)
+- Matthew 1:18 — with child of the Holy Ghost (named, in substance)
+- Matthew 27:46 — why hast thou forsaken me (in substance)
+- Ephesians 1:7 — redemption through His blood (quoted)
+- Revelation 1:17-19 — fell at His feet as dead (read; named by him as Revelation 11:17)
+- Genesis 15:17 — God passed through the pieces (in substance)
+- John 19:30 — it is finished (quoted)
+- Acts 9:3-5 — Saul, Saul, why persecutest thou me (named and read)
+- James 2:19 — devils believe and tremble (in substance)
+- 1 Corinthians 6:17 — joined to the Lord, one spirit (quoted)
+- Isaiah 59:2 — iniquities have separated (in substance)
+- Exodus 12:13 — blood on the lintel, pass over (in substance)
+- 2 Corinthians 5:17 — if any man be in Christ (in substance)
+- Romans 8:32 — spared not His own Son (in substance)
+- Colossians 1:27 — Christ in you, hope of glory (in substance)
+- Hebrews 12:22 — Mount Zion, innumerable angels (in substance)
+- Matthew 21:7-9 — donkey carrying Jesus (in substance)
+- Exodus 19:12-13 — touch the mount and die (in substance)
+- 1 Corinthians 6:19 — body the temple of the Holy Ghost (in substance)
+- 1 Corinthians 13:13 — faith, hope, charity abide (in substance)
+- Romans 5:5 — love shed abroad in our hearts (in substance)
+- Romans 12:3 — measure of faith (in substance)
+- 1 John 4:17 — as He is, so are we (in substance)
+- Ephesians 2:8-9 — saved by grace through faith (in substance)
+- Galatians 2:20 — crucified with Christ (in substance)
+- Ephesians 2:6 — seated in heavenly places (in substance)
+- Ephesians 1:21 — far above principality and power (in substance)
+- Romans 5:8 — while we were yet sinners (in substance)
+- Revelation 13:8 — Lamb slain from the foundation (in substance)
+- Matthew 25:40 — done to the least of my brethren (in substance)
+- Romans 8:1 — no condemnation (in substance)
+- Romans 8:35-39 — nothing shall separate us (in substance)
+- Romans 10:8-10 — confess the Lord Jesus (named, in substance)
+- Acts 26:14 — kick against the pricks (in substance)
+- Job 38:1-7 — foundations of the earth, morning stars (named and read)
+- Revelation 22:16 — bright and morning star (in substance)
+- Isaiah 12:3 — draw water with joy (in substance, adapted)
+- 2 Peter 1:20 — no prophecy of private interpretation (in substance)
+- Deuteronomy 19:15 — one or two witnesses (in substance, loose)
+- 2 Kings 7:1-2 — by this time tomorrow, windows of heaven (in substance)
+- 2 Kings 7:17-20 — officer trampled in the gate (in substance)
+- Daniel 4:13 — watchers (attributed by him to Isaiah)
+- Psalm 103:21 — hosts of heaven (in substance; exact psalm not named)
+
+## Key quotes
+- "Teaching brings you to where God is; the miraculous is helping you with the problem you have."
+- "God never wants us to focus on darkness."
+- "Angels do not know complaining; they only hearken to the word."
+- "Whatever the word of God created can be managed or controlled by the same word."
+- "There are no nineteen steps to coming into Christ."
+- "Christ in you is the hope of glory, because the God of glory has come to live inside you."
+- "You were not born again by confessing sin; you were born again by confessing lordship."
+- "No prophecy is of any private interpretation, so in the church we prophesy openly."
+- "Different writers have different names for angels."

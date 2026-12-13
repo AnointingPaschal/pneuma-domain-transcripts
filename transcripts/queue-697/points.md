@@ -1,0 +1,103 @@
+# Notable Points — Developing Kratos: Immunity, Overshadowing and the Entrance of the Word
+Speaker: Apostle Borngreat Clement · Uploaded 23 April 2026 · Preaching 14:52 – 02:18:11
+
+## Points
+- **Power of the new creation man** — Teaching brings awareness of what God has already done; believers were born into power and exist in its corridor, yet gross darkness in the mind keeps many from functioning from the realm of light, Isaiah 60:2.
+- **Born of the Spirit** — John 3:6: the believer is a spirit born into the spirit environment to relate with the Father who is Spirit; Genesis 2:7 shows the soul as the product of God's breath in the formed body.
+- **Guard the thought life** — Proverbs 4:23 in substance: sin is conceived in the mind of the soul, and the soul assists the flesh, so what a man thinks about determines the issues of his life.
+- **Classes of power** — From Ephesians 1:19 he recaps dunamis, exousia, kratos, episkiazo and ischus; Acts 1:8 and Acts 10:38 ground dunamis, while Luke 10:19 and Mark 16 show exousia as delegated authority in Jesus' name.
+- **Kratos defined** — Kratos is God's invisible power of immunity: Daniel among lions, Jesus walking on water and the floating axe head in 2 Kings 6 show natural law suspended and a man made untouchable in his environment.
+- **Fullness already in you** — Colossians 2:9 applied to the believer: Christ is fully in you, so the need is knowledge of Him, not songs asking for more of Him.
+- **Take your place as gods** — Psalm 82:5-6: ignorance leaves the foundations out of course; the church must teach men to take their place so that elements and circumstances obey, illustrated by his rain accounts and Matthew 7:7.
+- **Speak and sleep** — The highest honour is to speak by this power and not lie awake worrying; Joshua commanding sun and moon in Joshua 10 shows men who knew God's operation suspending chronological time.
+- **Peak of kratos is episkiazo** — The maximum height or boiling point of kratos gives birth to episkiazo, the overshadowing realm nearest eternity; Enoch and Elijah were taken alive because that energy became constant in them.
+- **Transfiguration eruption** — Matthew 17: Moses and Elijah appearing erupted the atmosphere from kratos to episkiazo; Peter's tabernacle proposal was a religious spirit that would have brought confusion, until the cloud and the voice came.
+- **Encounter, not angels** — John fell as dead before Jesus, Revelation 1:17, and Saul was blinded in Acts 9; a real encounter with Jesus marks a man in a way angelic encounters do not.
+- **Translated by the realm** — Philip in Acts 8 was transported after the eunuch, activating the eternity realm within and subduing natural time; he distinguishes Philip the evangelist of Acts 21 from Philip the apostle.
+- **Negative kratos** — Hebrews 2:14: the power of death works negatively through gossip, rumour and persecution, as Jezebel's threat drove Elijah in 1 Kings 19; reacting buys into it, whose boiling point is flight or suicide.
+- **Same system, new victims** — John the Baptist came in the spirit and power of Elijah, Luke 1:17, and the Ahab-Jezebel system demanded his head; anointings traceable to Elijah are still tracked by that system.
+- **Passing through untouched** — Luke 4:29-30: they led Jesus to the cliff and He passed through their midst; kratos immunity makes a man unseen or untouchable on the spot.
+- **Overshadowing of Mary** — Luke 1:34-35: episkiazo is the shadow of the Almighty, the power from on high that came on Mary to conceive; the Holy Ghost coming upon is the process into that power.
+- **Preservation amid enemies** — Isaiah 54:17 and Numbers 23:23: no weapon and no enchantment prosper; if God makes you visible to the enemy He has immunised you, and living unharmed among enemies is preservation.
+- **Developing kratos** — Announced topic: kratos is directly proportional to the Word in you; kratos equals K times the Word, and the constant K is study, 2 Timothy 2:15 — the more Word, the more kratos controlled.
+- **Soak, meditate, speak** — Pastor K's year of ten hours daily in the Bible, and a charge to start with concentrated minutes daily: speaking the Word aloud, 1 John 4:4, 1 John 5:4 and Romans 6:11, permeates mind and environment.
+- **Word shut up in the bones** — Jeremiah 20:9: the Word must burn in the bones so a man burns when he speaks; a cold pulpit puts the pew to sleep, while a saturated atmosphere makes God use the nearest vessel, as Ananias in Acts 9 and Peter in Acts 10.
+- **Word growing and prevailing** — Acts 19:20 and 2 Corinthians 2:14: when the Word saturates a man and a place, God places demand on him and always causes triumph; awareness of eternal life, 1 John 5:13, brings activation.
+- **Entrance of the Word** — Psalm 119:130 is the key verse for developing kratos: the Word must actually enter, and its entrance gives photizo light from every angle, the light that blinded Saul; John 1:1 was past tense because the Word is now in you.
+- **God in Christ, Christ in you** — 2 Corinthians 5:19 and John 1:4: God was in Christ reconciling the world, and now Christ is in the believer with the same measure of power relinquished for the assignment.
+- **Peter's shadow** — Acts 5:15: Peter soaked in Word-energy until light permeated his flesh and even his shadow healed; overshadow there is episkiazo, the peak of kratos, and Isaiah 54:17 means a body instructed by the Word cannot host witchcraft sickness.
+- **Guard what you watch** — Ecclesiastes 5:3: dreams come from the multitude of daily business and what you watch last, so consecration protects the atmosphere in which kratos develops.
+- **Cloth that healed** — Acts 19:12: handkerchiefs and aprons from Paul healed because the Word had soaked into him; believers carrying the Holy Ghost should wake up and leave religion.
+- **Doctrine before motivation** — 1 Peter 1:23: born of incorruptible seed, Christ in you; doctrinal teaching repeats Christ's doctrine, while motivation alone is not the gospel and leaves fear.
+- **Next: ischus and angels** — He closes promising Luke 1:38, then the ischus dimension of might and strength and commanding angels, Hebrews 12:22 in substance, and ends with a brief charge not to be wicked or manipulate people.
+
+## Scripture references
+- Isaiah 60:2 — darkness shall cover the earth, gross darkness the people (quoted in substance)
+- John 3:6 — that which is born of the Spirit is spirit (named and quoted)
+- Genesis 2:7 — God breathed into man; man became a living soul (in substance)
+- John 10:10 — He came to give life (in substance)
+- Proverbs 4:23 — keep thy heart; out of it are the issues of life (in substance)
+- Acts 1:8 — ye shall receive power after the Holy Ghost is come upon you (quoted)
+- Acts 10:38 — God anointed Jesus with the Holy Ghost and with power (quoted)
+- Ephesians 1:19 — source named for the classes of power (named)
+- Luke 10:19 — I give unto you power to tread on serpents (in substance)
+- Mark 16:15, 17-18 — go into all the world; heal the sick (in substance)
+- Daniel 6:22 — God shut the lions' mouths (in substance)
+- Matthew 14:25-27 — Jesus walking on the sea (in substance)
+- 2 Kings 6:5-7 — the borrowed axe head made to float (in substance)
+- Colossians 2:9 — fullness of the Godhead bodily (in substance, applied to the believer)
+- Matthew 7:7 — ask, and it shall be given you (in substance)
+- Psalm 82:5-6 — they know not; ye are gods (quoted in substance)
+- Joshua 10:12-13 — sun and moon stood still (in substance)
+- Genesis 5:22-24 — Enoch walked with God and was taken (in substance)
+- 2 Kings 2:11 — Elijah taken up by a whirlwind (in substance)
+- Matthew 17:1-6 — the Transfiguration, Moses and Elijah, the cloud (in substance)
+- Revelation 1:17 — John fell at His feet as dead (in substance; he said Revelation 4)
+- Acts 9:3-4, 8 — Saul blinded by the light (in substance)
+- Acts 8:39-40 — Philip caught away to Azotus (in substance)
+- Acts 21:8-9 — Philip the evangelist and his daughters (in substance)
+- John 6:8-9 — Andrew and the boy's loaves (in substance)
+- Hebrews 2:14 — him that had the power of death (quoted in substance)
+- 1 Kings 19:2 — Jezebel's threat against Elijah (in substance)
+- 1 Kings 19:15-18 — anoint Hazael, Jehu and Elisha; seven thousand reserved (in substance)
+- Luke 1:17 — in the spirit and power of Elias (in substance)
+- Matthew 14:10-11 — John beheaded at the ruler's wife's demand (in substance)
+- Luke 4:29-30 — Jesus passing through their midst at the cliff (in substance; he cited Matthew 14:23)
+- Luke 1:34-35 — the Holy Ghost shall overshadow thee (named and quoted in substance)
+- Isaiah 54:17 — no weapon formed against thee shall prosper (quoted in substance)
+- Numbers 23:23 — no enchantment against Jacob (quoted in substance)
+- 2 Timothy 2:15 — study to shew thyself approved (named and quoted in substance)
+- 1 John 4:4 — greater is he that is in you (quoted in substance)
+- 1 John 5:4 — whatsoever is born of God overcometh the world (quoted in substance)
+- Romans 6:11 — alive unto God, dead unto sin (in substance)
+- Jeremiah 20:9 — his word as a burning fire shut up in my bones (named and read)
+- Acts 9:10-17 — Ananias sent to Saul (in substance)
+- Acts 10:3-8 — Cornelius sends to Joppa for Peter (in substance)
+- Acts 19:20 — so mightily grew the word of God and prevailed (in substance)
+- 2 Corinthians 2:14 — thanks be to God, who always causes us to triumph (in substance)
+- 1 John 5:13 — that ye may know that ye have eternal life (in substance)
+- Matthew 9:37 — the harvest is plenteous, the labourers are few (in substance)
+- Psalm 119:130 — the entrance of thy words giveth light (named, read and quoted)
+- John 1:1 — in the beginning was the Word (named and quoted)
+- 2 Corinthians 5:19 — God was in Christ reconciling the world (quoted in substance; he named verse 18)
+- John 1:4 — in him was life, and the life was the light of men (quoted in substance)
+- Acts 5:15 — Peter's shadow overshadowing the sick (named and read)
+- Ecclesiastes 5:3 — a dream cometh through the multitude of business (quoted in substance)
+- Acts 19:12 — handkerchiefs and aprons from Paul healing the sick (quoted in substance)
+- 1 Peter 1:23 — born of incorruptible seed (in substance)
+- Hebrews 12:22 — an innumerable company of angels (in substance)
+- Luke 1:38 — named only as next week's starting point, not read
+
+## Key quotes
+- "I told you kratos simply means an invisible power, an invisible power of immunity."
+- "You can suspend natural laws with kratos when you begin to enter kratos."
+- "The peak, the maximum height of Kratos, is what gives birth to episkiazo."
+- "Kratos is directly proportional to the word."
+- "The amount of God's word in you determines the amount of Kratos power you control."
+- "If God is going to make you visible to your enemy, he has already immunised you against that."
+- "Always talk, or shut up God's Word in your bones."
+- "You must burn when you speak."
+- "When He said, 'The entrance of Thy word giveth light,' that means there is a bombardment of light energy that bombards the mind of your soul."
+- "Christ is in me, reconciling the world."
+- "We are not sent without power."
+- "Don't manipulate people; those things don't last."
