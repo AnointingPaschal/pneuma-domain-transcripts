@@ -1,0 +1,114 @@
+# Notable Points — Handling Spiritual Blindness
+Speaker: Apostle Borngreat Clement · Uploaded 26 October 2025 · Preaching 01:40:44 – 04:29:44
+
+## Points
+- **Spirit, soul and body** — The spirit connects to divinity, the soul to self (emotion, will, reasoning) and the body to the world, so attention must be given to the human spirit to touch God or let God pass through you to a generation.
+- **A spiritual budget** — People budget everything for the flesh and can go two years with no spiritual budget; church is where the human spirit is educated by the Spirit, hence tongues after worship to stir the spirit.
+- **Uniqueness, not competition** — A developed human spirit, not signboards, draws people; there is a uniqueness attached to what God wants to do through each person, unlocked by fighting the good fight of faith instead of competing with spouse, pastor, relatives or grown children.
+- **Raised for a generation** — "I did not call you for theologians; I raised you for a generation"; know the generation and dispensation you are called for, study the current move and the limits that stopped fathers ahead, because revivals are stopped when legalism returns.
+- **The Laodicean diagnosis** — Revelation 3:15 has tormented many through law preaching; God wishes a person hot or cold so He can see where to help, and the real problem is verse 17: saying "I am rich, increased with goods, have need of nothing" while not knowing they are wretched, miserable, poor, blind and naked.
+- **Nakedness and pride** — Nakedness brings fear, as with Adam, and when sponsored by pride it keeps a person from helpers and from sitting under a minister who could raise them.
+- **Buy gold tried in the fire** — The cure for spiritual blindness begins with Revelation 3:18: the gold is not physical gold or money but Jesus and the finished work of Christ, already tried in fire, received by loyalty, consistency and prioritising the kingdom; white raiment is righteousness and the clothing of the anointing, and eyesalve is revelation light anointing the inner eye daily.
+- **Theology and the kingdom** — Theology is commentaries and write-ups; the new-creation believer has the Spirit of God inside and can partner with Him directly, while Jesus taught the kingdom above all — His parables begin and end with the kingdom.
+- **Preach him roasted, not raw** — The finished work, like the Passover lamb roasted whole, releases an aroma that spreads through business, ministry, music and books; past-tense, finished-work wording is the language of the new creation.
+- **Already blessed** — Ephesians 1:3 is past tense: already blessed with all spiritual blessings, and blindness stops access; let Scripture calibrate your understanding, not the experiences of men.
+- **Put on Christ** — Having put on Christ, wear the anointing like a garment into panels and interviews; partial blindness lets carnal Christians receive a revelation and then pursue error, and prayer-house exploiters cash out on the blind.
+- **Marriage timing** — Spiritual blindness makes a woman exalt herself in her productive years and then settle for "lulu-mete", anyhow-anyhow; may your spiritual eye open to pick your husband in God's timing.
+- **The life of the soul is in the blood** — Leviticus 17:11: blood lectures and educates the soul and records day-to-day patterns, as Abel's blood spoke after his death; loss of direction is a spiritual ICU, and Samson shows a man can lose the glory and not know it.
+- **Life in the spirit, not the blood** — The new creation man's life is in the spirit; the mind of the flesh is death and the mind of the spirit is life and peace, transformation comes by renewing the mind, and in the New Testament we believe to see while in the old covenant they saw to believe.
+- **The fight of faith is a mind battle** — Counter the fear-thought immediately with a voiced verse such as "I shall live and not die", rather than shouting at enemies; as a man thinketh in his heart, so is he.
+- **Preach Jesus, not sin** — Satan, the god of this world, has blinded minds from the glorious light of the gospel; you do not cure sin by preaching sin, you cure sin by preaching Jesus, the light and the finished work.
+- **Doers, not hearers only** — James 1:22–24: replay and meditate on the message until your eyes open; not knowing where you really are in the spirit is blindness, and claiming to know what you do not know is its original form.
+- **Position, honour and service** — Do not use spiritual position to torment or control people; invest in people, teach responsibility, cover a pastor's nakedness rather than publicise it, and let honour and unfeigned service carry the anointing.
+- **Endurance** — Endurance is a virtue this generation is lacking; take the problem in your home to the Holy Ghost instead of online coaches with no experiential knowledge, and let greatness be preparation of heart first.
+- **Cause one: not born again** — Anyone not born again and not receiving the Lord Jesus is spiritually blind whatever they claim to see; Christ's judgment is that those who do not see might see and those who see might be made blind, and confessing Jesus as Lord brings a person under His dominion.
+- **Positioned as a labourer** — The harvest is plenteous and the labourers are few; positioning as a harvester provokes God's jealousy and preservation, and mercy provokes God's jealousy over a life.
+- **Cause two: witchcraft** — Witches can cast a spell on a good man and he will start acting badly, hating church, coverage or his boss; leaders must pray and investigate before sacking or judging, because real warfare is activity around the mind that leaves people unable to pray or study.
+- **Simons in the church** — Simon bewitched Samaria by presenting himself as some great one; modern Simons discourage members and bewitch people from seeing the mandate they came to serve, while Philip simply preached Christ and the people believed and were baptised.
+- **Discipleship beyond miracles** — Sit people down to know who they are in Christ; if you stop at miracles, signs and wonders, the church will still remain a baby, with millions looking up to one man to perform.
+- **House of planting** — Flourishing is in the house of your planting (Psalm 87); scattered loyalty and church-jumping prevent growth and delivery of the calling, so keep purity of altar and order in ministry and do not invite preachers merely to be invited back.
+- **Affiliation is not conversion** — Simon believed for affiliation so he could hide and promote his evil; accepting fatherhood does not mean a person is converted, and Jesus never writes people off because of where they are — He comes close because of where He is taking them to.
+- **Cultural and territorial blindness** — Family and cultural covenants, masquerade systems and territorial princes resist progress and love slowness; signs are a must in some nations, as the Aku, Ayangba and Douala crusade illustrations show — you do not carry grammar to some nations.
+- **The five causes recapped** — Not being born again and not receiving the Lord Jesus; witchcraft; the law of Moses; exalting yourself above signs and wonders; and unpersuadableness — with the last three left for the complete dose the next day.
+
+## Scripture references
+- Revelation 3:14 — quoted/named in teaching
+- 1 Timothy 6:12 — quoted in substance
+- Revelation 3:15 — quoted/named in teaching
+- Revelation 3:16 — quoted/named in teaching
+- Revelation 3:17 — quoted/named in teaching
+- Genesis 3:10 — quoted in substance
+- Revelation 3:18 — quoted/named in teaching
+- Matthew 6:33 — quoted in substance
+- Romans 5:8 — quoted in substance
+- Romans 8:32 — quoted in substance
+- Exodus 12:8-10 — quoted in substance
+- Ephesians 1:3 — quoted/named in teaching
+- 2 Corinthians 6:10 — quoted in substance
+- Hebrews 13:5 — quoted/named in teaching
+- Jeremiah 29:11 — quoted in substance
+- Galatians 3:27 — quoted in substance
+- 1 Corinthians 14:33 — quoted in substance
+- Psalm 90:14 — quoted in substance
+- Leviticus 17:11 — quoted/named in teaching
+- Judges 16:19-20 — quoted in substance
+- Genesis 4:10 — quoted in substance
+- Romans 8:2 — quoted in substance
+- Romans 12:2 — quoted in substance
+- Romans 8:6 — quoted in substance
+- John 5:24 — quoted in substance
+- Romans 6:14 — quoted in substance
+- John 3:6 — quoted in substance
+- 1 Corinthians 2:16 — quoted/named in teaching
+- Romans 7:5 — quoted in substance
+- Hebrews 12:22 — quoted in substance
+- Proverbs 23:7 — quoted in substance
+- Proverbs 4:23 — quoted in substance
+- Psalm 118:17 — quoted in substance
+- 2 Corinthians 4:4 — quoted in substance
+- James 1:22-24 — quoted in substance
+- Galatians 6:7 — quoted in substance
+- John 14:6 — quoted/named in teaching
+- John 5:22 — quoted/named in teaching
+- John 9:39 — quoted/named in teaching
+- Acts 9:8-12 — quoted in substance
+- Romans 10:9 — quoted in substance
+- Colossians 1:13 — quoted in substance
+- 2 Corinthians 11:14 — quoted in substance
+- Matthew 9:37-38 — quoted in substance
+- 1 Corinthians 3:4-7 — quoted in substance
+- 1 Corinthians 2:1-4 — quoted in substance
+- Acts 8:5 — quoted in substance
+- Acts 8:9 — quoted/named in teaching
+- Mark 16:17-18 — quoted in substance
+- 2 Timothy 4:5 — quoted in substance
+- Matthew 16:18 — quoted in substance
+- Psalm 87:5-6 — quoted in substance
+- John 1:46 — quoted in substance
+- Acts 8:11 — quoted/named in teaching
+- Acts 8:12 — quoted/named in teaching
+- Acts 8:13 — quoted in substance
+- James 2:19 — quoted in substance
+- Ephesians 6:10 — quoted in substance
+
+## Key quotes
+- "Your spirit is all about God; that is the aspect of you that connects to God."
+- "Any time you want to touch God, or you allow God to pass through you to a generation, give attention to your human spirit."
+- "There is a uniqueness attached to that which God wants to do through you on the earth."
+- "I did not call you for theologians; I raised you for a generation."
+- "You are the one saying you are rich; God did not say you are rich."
+- "You cannot walk with a God you do not know."
+- "Let Scripture calibrate your understanding, and not the experiences of men."
+- "There is no time you read the Bible and your eyes do not open."
+- "In the New Testament we believe to see; in the old covenant we saw to believe."
+- "You do not cure sin by preaching sin; you cure sin by preaching Jesus."
+- "Claiming to know what you do not really know is the original form of blindness."
+- "Not knowing where you really are in the spirit is blindness."
+- "Endurance is a virtue that this generation is lacking."
+- "Greatness is preparation of heart first; if not, you will taste it and go down."
+- "Witches can cast a spell on a good man, and he will start acting badly."
+- "If you stop at miracles, signs and wonders, the church will still remain a baby, because millions will be looking up to one man to perform."
+- "That is the real warfare. It is not any devil holding your hand on the street; it is the activity around your mind."
+- "He never gives up on people. He comes close because of where he is taking them to."
+- "You do not carry grammar to some nations."
+- "When God opens your eyes, you can see the tangibility of the anointing."

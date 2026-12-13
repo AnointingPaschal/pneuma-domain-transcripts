@@ -1,0 +1,118 @@
+# Notable Points — The Law of Liberty: The Law of Free Men
+Speaker: Apostle Borngreat Clement · Uploaded 31 October 2025 · Preaching 36:45 – 04:27:00
+
+## Points
+- **Do not miss God in a meeting like this** — Opening the teaching at the end of the 90-days fast, he warns against media distraction and wrong motives: people can sleep in church, receive laying on of hands, and still miss God. Obedience, not waiting to be performed for, is the way to receive; Pneuma Domain is a unique ground with no signboard, thick forest nine years ago, yet God fills it.
+- **Sensitivity with a prophet** — Relating with a prophet as a wife or a brother requires sensitivity: he may talk in the car from the spirit realm, and familiarity must not answer him carnally. The Hilux that overtook them on Sunday stayed in his mind, and that same Sunday a seventy-five million naira car was bought for him.
+- **Honour, familiarity and ordinances** — Familiarity with meetings and with the man of God robs people of the oil; few manifested the oil of a past minister after he left because they were too familiar. He followed Apostle Danjuma for fourteen to fifteen years and learned honour.
+- **God is the source, not connections** — The cattle upon a thousand hills belong to his Father (Psalm 50:10, in substance); connections and offices do not work, God does.
+- **The topic: the law of liberty, or the law of free men** — Announced from Galatians 5:1: stand fast in the liberty wherewith Christ has made us free, and be not entangled again with the yoke of bondage. Liberty is from culture, tradition and religious bondage in this dispensation; not liberty to sin, but liberty to be armed against sin — free from sin, not free to sin. This is the Magna Carta of Christian liberty.
+- **Read the chapter before the chapter** — The Bible was not originally chaptered; Galatians 5:1 must be read with Galatians 4. Jesus did not hang on the cross for decoration or memorial; He took pain to set men free, so stand on what Jesus did, not on fasting, pendants or religious teaching.
+- **Christ formed in you, not religion formed in you** — Galatians 4:15–19: "Am I therefore become your enemy, because I tell you the truth?" and "My little children, of whom I travail in birth again until Christ be formed in you." Revelational knowledge renews the soul-mind to Christ in the spirit; doctrine and religion form something else. He was commissioned on 4 June 2004 — "Ye have not chosen me, but I have chosen you" (John 15:16) — to raise members of Christ's body, not merely church members.
+- **Circumcision in Genesis 34 was signing into a covenant** — Dinah, Shechem and Hamor: circumcision meant signing into Jacob's God and covenant, a typology of the new birth, and Simeon and Levi's slaughter brought Jacob's curse (Genesis 49), echoed when Moses the Levite struck the rock (Numbers 20). Read the Bible by the civilisation of its era, and meditate by entering the encounters, not by shallow quoting.
+- **Christ reversed the curse** — Galatians 3:13: "Cursed is every one that hangeth on a tree." Jesus on the cross reversed Jacob's curse and every generational curse; the born-again person is liberated in the spirit realm and needs no generational-curse deliverance if he believes.
+- **Two sons, two covenants, two Jerusalems** — Galatians 4:22–26: Abraham's two sons, Ishmael by Hagar the bondwoman after the flesh and Isaac by Sarah the freewoman by promise, are an allegory of the two covenants — Sinai gendering to bondage, and Jerusalem which is above, which is free (Hebrews 12:22). Abraham and Isaac were not under the law, for the law came at Sinai between Egypt and the promised land. Do not cut corners over God's promise, as with Eliezer (Genesis 15); Isaac must come.
+- **The eunuch needed an interpreter, not tourism** — A man can return from the natural Jerusalem with a title called JP and still not know God; the Ethiopian eunuch struggled with Scripture until Philip, no Bible school and not an apostle, explained Christ by the Holy Ghost (Acts 8), while the apostles stayed in Jerusalem with offerings. When Paul presented his teaching, James balanced it from Joel (Acts 15), yet the children of the bondwoman always have something to add to Christ; Christ can never be enough for them.
+- **Labourers are few** — God does not call people home; the harvest is plenteous and the labourers few (Matthew 9:37–38), and becoming a soul-winning labourer is how God keeps a man alive.
+- **Children of promise are persecuted by children of the flesh** — Galatians 4:27–29: rejoice, thou barren; we, as Isaac was, are children of promise; he that was born after the flesh persecuted him that was born after the Spirit, even so it is now — law preachers fight grace preachers and accuse them of licence to sin.
+- **Grace supplies, law demands** — The law was given by Moses, but grace and truth came by Jesus Christ (John 1:16–17); the grace of God that bringeth salvation has appeared to all men and teaches us (Titus 2:11–12). Grace brings and supplies; law demands, suppresses and minuses. "My God shall supply all your need" (Philippians 4:19) — no begging, no donation letters.
+- **Cast out the bondwoman** — Galatians 4:30–31: cast out the bondwoman and her son, for we are not children of the bondwoman, but of the free. Sickness, poverty, fear, doubt, malice, bitterness, unbelief and unforgiveness are the bondwoman's children; pull down the strongholds of mindset (2 Corinthians 10:4–5) so the mind of Christ flows. The believer is the light of the world and the salt of the earth (Matthew 5:13–14), with Christ in him, the hope of glory (Colossians 1:27).
+- **Stand fast, past tense: Christ hath made us free** — Galatians 5:1 in several translations: completely and wonderfully free; cherish this truth and stubbornly refuse the bondage of the past; stay free and do not get tied up again in the chain of slavery to Jewish laws and ceremonies. Stand on freedom before praying and binding.
+- **Fullness, not partial measure** — God worketh in you (Philippians 2:13) and you can do all things through Christ (Philippians 4:13); virtue does not drain out of the minister as in Luke 8:46, for God giveth not the Spirit by measure (John 3:34). Of His fullness have we all received, grace for grace (John 1:16); in Him dwelleth all the fullness of the Godhead bodily, and ye are complete in Him (Colossians 2:9–10) — no missing kidney, no low PCV.
+- **Great grace is hyper grace** — Acts 4:33: great grace was upon them all. By grace are ye saved, not of works (Ephesians 2:8–9); your blood did not complete redemption. Jesus is the way, the truth and the life (John 14:6); religion adds mediators.
+- **"Christian" was a name given by unbelievers** — Surveying Acts 2–11 to Acts 11:26, where disciples were first called Christians at Antioch: the name came from pagans, not from God; believers are not merely like Christ, Christ is in them. Paul determined to know nothing save Jesus Christ crucified (1 Corinthians 2:2); let the word of Christ dwell in you richly (Colossians 3:16), and study will shift your life. If Christ be lifted up, He will draw all men (John 12:32) — in prayer, in business, in laundry, in creation, He draws men, customers and money.
+- **Not just called, taken** — "I was not just called; I was taken." There is a law of free men and free women; he is not born of the bondwoman, not a product of hurry-hurry man-made arrangement. He that began a good work will finish it (Philippians 1:6): start and finish the building, the school, the project.
+- **Covenant, not merit** — Hagar prayed in Genesis 21, but God heard the lad, because he was the seed of the man God was in covenant with in Genesis 15; to reach Lot in Genesis 19, God branched at Abraham's house for intercession. Miracles come not because we fast, pray or merit, but because of a better covenant that speaks better things than the blood of Abel (Hebrews 12:24).
+- **Enlarge your heart** — Isaiah 55:10–11: the rain comes down and does not return void; blessings downloaded in prayer hover if the heart is too small. Jairus's daughter and the woman with the issue of blood (Mark 5; Luke 8) show a word for "someone" reaching many; to him that believeth, all things are possible (Mark 9:23). Old recorded sermons still activate anointing, for the dead preachers are spirits of just men made perfect (Hebrews 12:23).
+- **Selective law-keeping is bondage** — Those who enforce dress rules ignore the law on a woman wearing what belongs to a man (Deuteronomy 22:5), the bird's nest (Deuteronomy 22:6–7), mixed fabric and mixed seed (Leviticus 19:19), the paddle and covering excrement (Deuteronomy 23:12–14), and the isolation of a menstruating woman (Leviticus 15). Keep ninety-nine and break one, and you are guilty of all (James 2:10); Christ is the end of the law to everyone that believeth (Romans 10:4).
+- **The perfect law of liberty** — James 1:25–26: look into the perfect law of liberty and continue therein, an active doer and not a careless listener, blessed in the deed; religion without a bridled tongue is worthless. The believer is the express image of Christ as Christ is of the Father (Hebrews 1:3) — the voice of Jacob with the skin of Esau (Genesis 27:22); Jacob have I loved, Esau have I hated (Romans 9:13), two nations in Rebekah's womb (Genesis 25:22–23).
+- **God has spoken by His Son** — Hebrews 1:1–3: God, who spoke in time past by the prophets, has in these last days spoken by His Son, heir of all things, upholding all things by the word of His power. Prayer establishes the spoken word; know Jesus and study the word to hear God. Ye shall know the truth, and the truth shall make you free (John 8:32) — set free at salvation, made free in an area by a body of truth.
+- **Watch, stand fast, quit you like men, be strong** — 1 Corinthians 16:13 in several renderings: stand fast in the faith, in the finished work, in liberty, with sound doctrine and maturity. Peter ate with Gentiles and withdrew when brethren came from Jerusalem, and Paul rebuked him openly (Galatians 2:11–14); do not change doctrine to please visitors. The same Spirit that raised Jesus dwells in the believer and quickens his mortal body (Romans 8:11); the sick should call the elders — the mature, not merely the grey-haired (James 5:14).
+- **Acts 15: the fight is not new** — Men came down from Judea teaching that unless you are circumcised after the custom of Moses you cannot be saved (Acts 15:1); Paul and Barnabas disputed and were sent to Jerusalem (Acts 15:2), declaring the conversion of the Gentiles with great joy (Acts 15:3–4), while believing Pharisees demanded circumcision (Acts 15:5). The apostles and elders met (Acts 15:6), Peter rose after much debate (Acts 15:7), and at Cornelius's house the Holy Ghost fell while Peter yet spoke (Acts 10:44). False brethren came in privily to spy out our liberty (Galatians 2:4); spies are still sent to return the church to legalistic bondage.
+- **No other foundation** — Other foundation can no man lay than that is laid, which is Jesus Christ (1 Corinthians 3:11); hidden in Christ, not in a father's-house foundation or family deliverance. The name of the Lord is a strong tower; the righteous runneth into it and is safe (Proverbs 18:10) — the name is a place and a person, Christ.
+- **Signs follow believers; freely give** — These signs shall follow them that believe (Mark 16:17): workers and members should do miracles, not leave them for the preacher. Freely ye have received, freely give (Matthew 10:8). Falling from grace (Galatians 5:4, in substance) is going back to law and legalism, not the first sin. "It is finished" (John 19:30): start Christianity from where Jesus stopped.
+- **Head and not the tail; principalities spoiled** — Deuteronomy 28:13, head and not tail; Colossians 2:15, having spoiled principalities and powers — Christ is superior, witches are defeated, do not lose sleep over them. Stand firm in liberty and do not be talked out of it; a city set on a hill cannot be hid (Matthew 5:14). In the last days God has spoken by His Son (Hebrews 1:1–2): Jesus has spoken; stand on what has been spoken. "That is all I came to teach tonight: you are free. Embrace the gospel. The freedom is here."
+- **Tithe from sonship, not threat** — Telling people God will not bless them if they do not tithe is not the gospel; things will not be tight for you if you do not pay tithe. A son who walks in love gives so his Father's house is in order — fuel for the generator, the AC blowing — from maturity, not fear. That is the Magna Carta of Christian liberty.
+- **The operation of a prophet is beyond the natural** — In a brief teaching passage after ministration: a man who died listening to a bishop's tape still heard the preaching in that realm, answered "Amen" to "You shall live and not die" (Psalm 118:17, in substance), and the amen came out in the natural at the mortuary. That is why you dream and see the man of God laying hands on you.
+- **Liberty is the essence of the teaching** — In the closing exhortation: partake in impartation without excuse, for God is not an author of confusion (1 Corinthians 14:33) and gives a little here, a little there (Isaiah 28:10); do not end a long fast without a seed; and since you are not a child of the bondwoman but of the free (Galatians 4:31), be free to serve and worship God and let nobody force you. You are called for a generation, not for a certain set of people.
+
+## Scripture references
+- Psalm 50:10 — the cattle upon a thousand hills (quoted in substance)
+- Galatians 5:1 — stand fast in the liberty wherewith Christ hath made us free (named, read repeatedly, several translations)
+- Galatians 4:15–21 — blessedness, plucked-out eyes, Christ formed in you, desire to be under the law (read)
+- John 15:16 — ye have not chosen me, but I have chosen you (quoted, reference not named)
+- Genesis 34 — Dinah, Shechem, circumcision and the slaughter (retold, chapter not named)
+- Genesis 49:5–7 — Jacob's curse on Simeon and Levi (in substance)
+- Numbers 20:11 — Moses striking the rock (in substance)
+- Galatians 3:13 — cursed is every one that hangeth on a tree (named by chapter, quoted)
+- Acts 15:1–7 — circumcision after the custom of Moses, the Jerusalem council (named, read)
+- Galatians 4:22–31 — two sons, two covenants, two Jerusalems, cast out the bondwoman (read repeatedly)
+- Hebrews 12:22–23 — mount Sion, heavenly Jerusalem, spirits of just men made perfect (named / in substance)
+- Acts 8:30–31 — the Ethiopian eunuch and Philip (retold, quoted in substance)
+- Matthew 9:37–38 — harvest plenteous, labourers few (quoted in substance)
+- John 1:16–17 — of his fullness; law by Moses, grace and truth by Jesus Christ (quoted)
+- Titus 2:11–12 — grace that bringeth salvation, teaching us (named, quoted)
+- Philippians 4:19 — my God shall supply all your need (quoted in substance)
+- 2 Corinthians 10:4–5 — pulling down strongholds (quoted in substance)
+- Matthew 5:13–14 — salt of the earth, light of the world, city on a hill (quoted in substance)
+- John 1:9 — the true Light (quoted in substance)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted in substance)
+- Philippians 2:13 — God worketh in you (quoted in substance)
+- Philippians 4:13 — I can do all things through Christ (quoted in substance)
+- Luke 8:46 — virtue gone out of me (quoted in substance)
+- John 3:34 — God giveth not the Spirit by measure (quoted in substance)
+- Colossians 2:9–10 — fullness of the Godhead bodily, complete in him (quoted)
+- Acts 4:33 — great grace upon them all (named by chapter, quoted)
+- Ephesians 2:8–9 — by grace saved, not of works (quoted in substance)
+- John 14:6 — I am the way, the truth and the life (quoted in substance)
+- Acts 11:26 — disciples first called Christians at Antioch (retold in an Acts 2–11 survey)
+- 1 Corinthians 2:2 — determined to know nothing save Jesus Christ crucified (quoted in substance)
+- Ephesians 4:20 — ye have not so learned Christ (quoted in substance)
+- Colossians 3:16 — let the word of Christ dwell in you richly (quoted in substance)
+- John 12:32 — if I be lifted up, I will draw all men (quoted)
+- Philippians 1:6 — he that began a good work (quoted in substance)
+- Genesis 15, 16, 19, 21 — covenant with Abraham, Hagar and Ishmael, Sodom and Lot (named / retold)
+- Hebrews 12:24 — better covenant, blood of Abel (quoted in substance)
+- Isaiah 55:10–11 — rain that does not return void (named, in substance)
+- Mark 5 / Luke 8 — Jairus's daughter and the woman with the issue of blood (retold)
+- Mark 9:23 — all things possible to him that believeth (quoted in substance)
+- Deuteronomy 22:5 — a woman wearing what belongs to a man (in substance)
+- Deuteronomy 22:6–7 — the bird's nest (in substance)
+- Leviticus 19:19 — mixed fabric, mixed seed (in substance)
+- James 2:10 — guilty of all (named, quoted in substance)
+- Romans 10:4 — Christ the end of the law (quoted in substance)
+- Deuteronomy 23:12–14 — paddle, digging and covering (in substance)
+- Leviticus 15:19–30 — the menstruating woman under the law (in substance)
+- James 1:25–26 — the perfect law of liberty; unbridled tongue (named, read)
+- Hebrews 1:1–3 — God has spoken by His Son, express image, word of His power (read)
+- Genesis 27:22 — voice of Jacob, hands of Esau (in substance)
+- Romans 9:13 — Jacob have I loved, Esau have I hated (quoted in substance)
+- Genesis 25:22–23 — two nations in Rebekah's womb (retold)
+- John 8:32 — the truth shall make you free (named, read)
+- 1 Corinthians 16:13 — watch, stand fast, quit you like men, be strong (named, read)
+- Galatians 2:11–14 — Peter withdrawing from the Gentiles, Paul's rebuke (retold)
+- John 3 — Nicodemus by night (in substance)
+- Romans 8:11 — the Spirit that raised Jesus quickens your mortal body (quoted in substance)
+- James 5:14 — call for the elders of the church (in substance)
+- Acts 10:44 — the Holy Ghost fell on Cornelius's house (named by chapter, retold)
+- Galatians 2:4 — false brethren spying out liberty (quoted in substance)
+- 1 Corinthians 3:11 — no other foundation than Jesus Christ (quoted in substance)
+- Proverbs 18:10 — the name of the Lord is a strong tower (quoted)
+- Mark 16:17 — these signs shall follow them that believe (quoted in substance)
+- Matthew 10:8 — freely ye have received, freely give (quoted in substance)
+- Galatians 5:4 — falling from grace (in substance)
+- John 19:30 — it is finished (quoted)
+- Deuteronomy 28:13 — head and not the tail (quoted in substance)
+- Colossians 2:15 — spoiled principalities and powers (quoted in substance)
+- Psalm 118:17 — I shall not die, but live (quoted in substance)
+- 1 Corinthians 14:33 — God is not the author of confusion (quoted, reference not named)
+- Isaiah 28:10 — here a little, and there a little (quoted in substance)
+
+## Key quotes
+- "You are not free to sin; you are free from sin."
+- "Law demands, grace supplies."
+- "We must always cherish this truth and stubbornly refuse to go back into the bondage of our past."
+- "When you are born again, you are released from the bondage of Satan, and that is all I came to teach tonight: you are free."
+- "Things will not be tight for you if you don't pay your tithe. But if you become a son and you walk in love, you will give that tithe to see that your Father's house is in order."
+- "The operation of a prophet is beyond the natural."
+- "You are called for a generation, not for a certain set of people."

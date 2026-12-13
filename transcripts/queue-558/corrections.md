@@ -1,0 +1,32 @@
+# Corrections / uncertain decodes — Queue 558
+Caption quality: typical YouTube auto-caption errors on Nigerian English and Pidgin, names, places and figures; teaching sense recoverable throughout except the spots below. [unclear] count: 4 (04:45, 43:00, 01:08:27, 01:10:45).
+
+- 00:00 opening word fragment "...ation" — prior point cut off; text begins at first complete sense.
+- 03:01–03:21 Igbo/local firstborn terms unintelligible; rendered by clear sense, terms not guessed.
+- 04:45–04:50 badly garbled passage — rendered cautiously with [unclear]. Weak spot.
+- 07:36–07:42, 08:18–08:31 place and car terms uncertain; rendered generically ("small car"), not guessed.
+- 09:56 "Tinable" = Tinubu; 11:29 "Sheim" = Shimei; 11:49 "Oriah's wife" = Uriah's wife; 14:27 "meph" = Mephibosheth; 14:56 "human domain" = Pneuma Domain.
+- 14:01 name "Ada" uncertain; rendered "for them and the family" to avoid guessing.
+- 15:29–15:34 ministry-year figures partly unclear; kept as captioned in sense, fragment dropped. Weak spot.
+- 17:39–17:51 Revelation 8 named, silence said to last "one and a half hour" against the text's about half an hour; body renders "for a while", discrepancy flagged in scriptures.md.
+- 21:14 caption wording contradicts context; rendered "stop fighting" by sense. 21:39 "16 factors why Saul could not last" — count not asserted in body, only three factors given in span.
+- 23:40–23:48 school and place names uncertain; rendered generically, names not guessed.
+- 27:42 Ezekiel named verse 26, words quoted are verse 27; true range kept in scriptures.md.
+- 31:05 "certive agent" rendered "custodial agent"; 31:30 animal kept as "rat" as captioned; 32:26 unclear word rendered "problem" by sense.
+- 33:58–34:07 "brother Simeon" and desert-prayer detail uncertain; kept close to captions.
+- 38:22 "bobo" rendered "souvenirs"; 39:08 "Darlington", 41:48 "Oni", 50:56 "Mathias" names as captioned, unverified.
+- 39:15 "400 and something thousand as 2014", seed 100,000 against ram 80,000, extra 1 million on the Coaster, 13 years shouting "Holy Ghost fire", 23 years with Mathias, fasting figures — all kept as spoken, unverified.
+- 42:12 "stop doing calo" rendered "stop borrowing about" (uncertain). 43:00 unintelligible word rendered [unclear]. 44:02 "did I sober you" kept close to caption; sense is did I burden or levy you. Weak.
+- 46:22–46:42 fragment omitted as unintelligible; 46:42 hunchback line kept as spoken, connection unclear.
+- 47:22 "check your jar" rendered "check your jotter" by sense. Weak. 49:49 "grace is a profession" rendered "grace is a professor".
+- 54:47 John 1 law/grace contrast said as verse 16, true reference verse 17, noted in scriptures.md.
+- 55:38, 55:44, 59:33 unclear heart phrases rendered "hard heart" / "stony heart" by Ezekiel 36 context. Weak. The 55:44 declaration to women was cut entirely.
+- 56:59 "Habakkuk chapter 6" is Hosea 6:3; true reference kept and discrepancy noted. 57:48 sun-going-down saying attributed by him to Jesus; reference is Ephesians 4:26.
+- 01:01:49 "daddy the phrase" rendered "Daddy Freeze"; sense confident, exact wording uncertain.
+- 01:04:15 Barnabas/Justus conflation kept as spoken sense, flagged, not silently corrected.
+- 01:08:27 second house name unintelligible, [unclear]; 01:10:45 place name unintelligible, [unclear].
+- 01:12:37 possible Demas garble; only clear sense rendered. 01:13:41 "one naira" kept as captioned; could be a negation — check audio before quoting.
+- 01:14:30–01:14:46 Queen of Sheba Pidgin passage partly garbled; rendered by sense, do not quote verbatim.
+- 01:15:04 caption "PAUL" is "poor" by context. 01:17:39 hour figure garbled and omitted. 01:18:47 Warri/Port Harcourt/Eket place decode plausible, flagged.
+- 01:19:28 translation reading kept as spoken; source translation not attributed precisely.
+- Chronology conflations as preached (Saul/Absalom/Shimei; Arabia/fourteen years) retained in sense and flagged, not silently corrected.

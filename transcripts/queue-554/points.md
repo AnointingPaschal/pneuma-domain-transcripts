@@ -1,0 +1,108 @@
+# Notable Points — The Anointing 2: Missions of the Anointing
+Speaker: Apostle Borngreat Clement · Uploaded 23 October 2025 · Preaching 46:12 – 02:24:08
+
+## Points
+- **God is not just with you; God is in you** — From Acts 10:38, God anointed Jesus of Nazareth with the Holy Ghost and with power, and the believer can boldly say Christ is in him. The anointing is beyond manifestations and jamboree, and it is so misrepresented in this generation that it must be taught carefully in this series.
+- **Many are called, few are chosen** — Every believer has a calling, which is purpose, called career in the secular world, but few chosen are jealously guided by God to pioneer a work. This generation wants to be general overseers without ushering for seven or fourteen years, and every called person is tagging himself as chosen; the called are meant to walk with the chosen.
+- **Sanctification, then consecration** — God calls and separates a man, which is sanctification, and the man must then consecrate himself to the assignment, where discipline, growth and knowledge come in. Laying hold of the specific thing God wants you to do by knowledge is the character of the anointing.
+- **God came to Samuel about Eli's house, not about a calling** — Samuel's mother detected something and he stayed in the temple, where kingdom service stirred the anointing. God, who made man in His image and seeks a man on earth to talk with, found Samuel available when Eli and his sons were misbehaving.
+- **Higher Apostolic Network is a place to learn** — Thursday is for the word, not for healing and prophecy, though God heals in the meeting; Sunday crowds come for miracles. Those who come to know, in the hall and online, have their future guaranteed, for God will be found by those who seek Him.
+- **1 Samuel 3 read verse by verse** — The word of the LORD was precious and there was no open vision; Eli's eyes waxed dim; the LORD called Samuel, who ran to Eli because God took his master's voice. Samuel did not yet know the LORD, Eli perceived the call, and taught him to say, "Speak, LORD; for thy servant heareth."
+- **A voice system builds hearing capacity** — "My sheep hear my voice." A believer who is general overseer of himself, meeting any preacher on YouTube, has no voice he acclimatises to; God builds hearing through a pastor believed in, and no grammar or modernisation can alter God's ordinances.
+- **Moses turned to the burning bush** — If Moses had turned his face and walked away, he would have cut off the calling; as he turned to look, the voice came out. Many have had an encounter and cannot say what God told them beyond raising the dead and healing the sick, which every believer is mandated to do.
+- **Know the purpose of your anointing** — It will calm you down, keep you within your jurisdiction, prevent competition and imitation, and show what God invested in you that makes you unique. Copying another man's style for two weeks and seeing nothing work proves only that you are not destined to copy him and succeed; study the pattern of your own anointing.
+- **No posters, no signboard, yet the Holy Ghost brings them** — He will never be on roundabout posters competing with the dead till rapture, and the church is in the forest without a signboard, yet people come and thousands watch online. You can copy the screen and microphone but not the operation of the Spirit; impartation is released under permission when you come to consciousness that you need what another carries.
+- **God reported Eli to a witness before striking** — His goal was not to hit Eli but to make it known to Samuel, so Eli could repent if he cared to know. Eli's arrogant "It is the LORD: let him do what seemeth him good" is why he and his two sons died the same day.
+- **The atmosphere of God's coming packages a calling** — God never told Samuel he would anoint Saul and David; He said, "Behold, I will do a thing in Israel, at which both the ears of every one that heareth it shall tingle." The moment God can stand around you and speak, that atmosphere can package itself into you and become a calling.
+- **Elijah, the chariot of Israel, chased by a witch's threat** — Witchcraft manipulation made a first-class prophet forget slaughtering Baal's prophets and run to drop his resignation. Professors caught in disgrace online may be under a colleague's spell; do not blame such men quickly, for charms and voodoo are real in Africa.
+- **Know the tenacity and rules of the anointing** — The same anointing that brings you to limelight will destroy you if you do not know its modus operandi. Humility is the key: no matter how big you are going, do not forget where you are coming from or how it began with God, and do not follow men's talking about a Corolla when you should have a Prado, for the same men will later claim they warned you.
+- **Elijah waited for the still small voice** — Wind, earthquake and fire came, and the LORD was not in them; Elijah knew how God speaks to him. Moses was satisfied with fire and voice from the bush. You cannot use the formula of how somebody else hears, or you will lose God.
+- **The Jesus that I know is enough for me** — If Jesus becomes enough for you, you are done; worry and crying mean He is not yet enough. There is no vaseline service, no koboko service, no perfume service here; the Jesus we know is enough.
+- **The anointing brings beauty, and takes the shape of your character** — A song he baptises stays with you even in your dream. "Freely ye have received, freely give": he shows his outline on screen, while preachers who covered their scripts in school hide their sermon notebooks, because natural character blends into the anointing. A polygamous-home fear or a liberated family's fearlessness likewise shapes it, even to eating anyhow under Mark 16:18.
+- **The cloak recorded God's voice** — On the mountain everything Elijah wore became soaked with the voice that said anoint Hazael, Jehu and Elisha, like a cassette, CD or flash drive. He threw the cloak on Elisha ploughing with twelve yoke of oxen and walked away without speaking; the cloak spoke, Elisha killed the oxen, dashed the meat out, and followed, with the summary of his partnership and suffering inside the cloak.
+- **Material becomes supernaturally intelligent** — Handkerchiefs and aprons from Paul's body healed the sick long before artificial intelligence; His presence had been creating special intelligence in material things. The sons of the prophets at Gilgal, Bethel and Jericho saw only the whirlwind, but Elisha saw the chariot of fire and cried, "My father, my father, the chariot of Israel, and the horsemen thereof." Men talk based on what they see.
+- **The missions of the anointing** — Next week he will return to the anointing within and the anointing upon; tonight, the missions. You do not need to shake to know you are anointed. From Psalm 89, God anointed David so the enemy shall not exact upon him, and Christos means the Anointed One and His anointing, so to be in Christ is to be in the anointing.
+- **Mission one: the anointing consecrates and preserves** — Consecration is setting yourself apart for the purpose you have come to know, within a perimeter like the rules given a king at coronation in native priesthood. Ministers who are everywhere, even uninvited, do not understand that there are things their consecration is not meant to hear; he is called to unveil the power of Christ and closes his ear to legalism and devil-promotion.
+- **"The anointing in your life is your preservation"** — His spiritual father, Apostle Daniel Musa Gaksu, laughed when he feared he would die in the east and told him the anointing could never allow them to penetrate him. The devil's goal is that people do not know what they carry, or that pride at men's worship of the anointing makes them talk outside it and end like Herod, alive yet eaten by worms.
+- **The jealousy of God defends the carrier** — Exodus 28:41: anoint, consecrate and sanctify them, that they may minister in the priest's office. In sanctification God separates you to Himself; in consecration you yield yourself to that separation and stay within the boundary. God will not stop you from fornication or lying; it is your decision to stop, and then the power breaks forth.
+- **Know the character of your own anointing** — Because of his consecration he is not a public person, and five minutes on Facebook would interrupt his prophetic vision and sleep, while another man cannot sleep until he watches a war film. The holy oil did not touch just anybody anyhow; it brought men into an office and kept them within its jurisdiction, and men die prematurely because they stepped out of their boundary.
+- **Faking an office invites arrows you cannot stand** — An evangelist with small words of knowledge who changes his title to prophet in three months will be hit as a prophet and cannot stand it. John the Baptist finished baptising Jesus, then acted as a pastor counselling Herod about Herodias in the palace; her daughter danced, half the kingdom was promised, and his head was demanded in a basket, because the devil wanted that generation's voice cut off.
+- **John did not study Elijah's pattern** — He came in the passion and likeness of Elijah, whose voice Jezebel the first lady cut off in the spirit; Herodias was the same kind of first lady, and John should have run from the palace. Fathers warn sons to marry and act fast because they have seen trouble coming.
+- **Study your anointing; visions cannot help your consecration** — Research who carried a similar grace, how they began, peaked and went; read God's generals and the challenges of your kind of ministry. The gift of seeing visions is the anointing upon, for others' problems; it does not show the details of your consecration. Insulting fathers on Facebook leaves you unable to study their errors, and you become the next victim.
+- **Dimensions and ordinances of ministry** — You cannot be at the fourth dimension fighting a father in the eighth; it takes a man at the ninth to correct one at the seventh. Papa taught him he has no right to speak against a man whose results he has not beaten. Breaking a ministry to start your own, or running from your master in rebellion, sows a seed your own sons will reap; big men's hands cannot reverse those ordinances.
+- **Mission two: the anointing enthrones, but not immediately** — There is kingly anointing and throne anointing; most have the kingly but have not attained the throne, which may be vacant or occupied, requiring warfare at the kingly phase. David was anointed king while Saul was still seated, and servants do not sit on the throne. AI can picture you in a private jet while you cannot afford the new Enugu bus; reality must catch up with the picture.
+- **Pronouncement brings sonship** — Apostle Daniel pronounced the apostolic office over him with no oil, returned two years later to consecrate him, after seven years of pastoral ordination; he follows the order of his calling and carries no title without ordination. David's honour for the oil on Saul, refusing to touch the Lord's anointed or take the throne by blood, earned Saul's "My son," and that utterance made Saul lose his seat.
+- **Servanthood on another man's throne** — David's strings drove the demon from Saul so the king on David's throne could sleep; when Saul threw the javelin, David dodged and returned next day to play, without insult or flight. Bowing to fathers with "yes sir" is not weakness but the ancient pattern, while young men who should usher for seven years pose as general overseers.
+- **Heart posture first** — David blessed the men of Jabeshgilead who buried Saul instead of rejoicing, and dealt with the man who brought news of Saul's death. Despite many mistakes, heaven's verdict was a man after God's heart. This generation talks about the anointed even after death, especially in Africa, not allowing his soul to rest.
+- **You serve to the head** — "You are the head" is not reached in one day, nor by dethroning, killing or talking men down, but by honour and respect. For over a year God has said it is time to honour fathers: he met fathers one on one, broke coconut, brought envelopes and seeds, did a father's ministry training online, and received blessing, because something is about to shift.
+- **The anointing is a teacher; fatherhood is a calling** — First John chapter two: the anointing received teaches you, giving wisdom in a season through knowledge, wisdom, graces and vessels. Not every pastor is a father; do not run after a father for a big ministry but for depth that clicks what is inside you. When John and Jesus met in the womb the baby shook and something transferred, like Xender and flash share; Moses' shining face was a forty-day Bluetooth download. Beware fake life; fake life is shortening manifestation.
+- **David's sequence, and kings without thrones** — From 2 Samuel 5:3: family-level anointing from the farm, anointing over Judah while Saul sat over Israel, then king over Israel at Hebron; he did not get there in one day. Many kings have no thrones, crowned kings have no sceptres, and men quarrel over titles and announcements because they have not been enthroned; when you are enthroned, your name alone does not need to be announced.
+- **Wear the anointing by consciousness** — He has a mandate to teach briefly and stop; none of his teaching passes one hour, except mentoring class. Mission one recap: He consecrates and preserves, so he does not pray for protection but stays conscious of consecration. Say "I am anointed" in the morning mirror after dressing and perfume; in the natural we wear clothes with our hands, in the spirit we wear anointing with our mouths, for Paul said we have put on Christ. Number two, the anointing and the throne, is named for continuation.
+- **Licensing into office, and preservation** — Graces in many will float, mocked even by the devil, until God consecrates them into office; do not talk against the anointed out of seniority, for ranking matters. Tonight, the anointing inside you is your preservation; an anointed man does not die anyhow, and your knowing it is your preservation.
+
+## Scripture references
+- Acts 10:38 — "How God anointed Jesus of Nazareth with the Holy Ghost and with power" (named and quoted).
+- Matthew 22:14 — many are called, few are chosen (quoted in substance).
+- Genesis 1:26-27 — created in His image and likeness (quoted in substance).
+- Jeremiah 29:13 — "I will be found by those who seek me" (quoted in substance).
+- 1 Samuel 3:1-11 — Samuel ministered before Eli; the LORD called Samuel (read verse by verse; he asked for chapter one, the text read is chapter three).
+- John 10:27 — "My sheep hear my voice" (quoted in substance).
+- Exodus 3:2-6 — Moses and the burning bush (quoted in substance).
+- Matthew 10:8 — raise the dead, heal the sick; freely ye have received, freely give (quoted in substance, then quoted).
+- 1 Samuel 3:18 — "It is the LORD: let him do what seemeth him good" (quoted in substance).
+- 1 Samuel 4:11 — Eli's two sons slain, Eli and sons dying the same day (quoted in substance).
+- 1 Kings 18:40 — Elijah slaughtering the prophets of Baal (quoted in substance).
+- 1 Kings 19:2-4 — Jezebel's threat and Elijah's flight (quoted in substance).
+- 2 Kings 2:3-12 — sons of the prophets, chariot of fire, "My father, my father, the chariot of Israel" (quoted in substance, verse 12 quoted).
+- 1 Kings 19:11-13 — wind, earthquake, fire, still small voice (quoted in substance).
+- 1 Kings 19:15-21 — anoint Hazael, Jehu and Elisha; the cloak cast on Elisha with twelve yoke of oxen (quoted in substance).
+- Mark 16:18 — take up serpents; drink any deadly thing and it shall not hurt them (quoted in substance).
+- Acts 19:12 — handkerchiefs and aprons from Paul's body healing the sick (quoted in substance).
+- Psalm 89:20-22 — "I have found David my servant; with my holy oil have I anointed him"; the enemy shall not exact upon him (chapter named, verse 20 quoted, verse 22 in substance).
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted in substance).
+- Acts 12:23 — Herod eaten of worms (quoted in substance).
+- Exodus 28:41 — anoint, consecrate and sanctify them for the priest's office (named and read aloud).
+- Mark 6:17-28 — John, Herod, Herodias, the daughter's dance, half the kingdom, the head in a charger (quoted in substance).
+- Luke 1:17 — John in the spirit and power of Elias (quoted in substance).
+- 1 Samuel 16:11-13 — David fetched from the sheep and anointed among his brethren (quoted in substance).
+- 1 Samuel 24:6 — "The LORD forbid that I should do this thing unto my master, the LORD's anointed" (quoted in substance).
+- 1 Samuel 24:16 — Saul: "Is this thy voice, my son David?" (quoted in substance).
+- 1 Samuel 16:23 — David's harp refreshing Saul, the evil spirit departing (quoted in substance).
+- 1 Samuel 18:10-11 — Saul's javelin cast at David as he played (quoted in substance).
+- 2 Samuel 2:4-5 — David anointed over Judah; blessing the men of Jabeshgilead (read aloud, reference not named).
+- 1 Samuel 13:14 — a man after God's own heart (quoted in substance).
+- Acts 13:22 — David, a man after mine own heart (quoted in substance).
+- 2 Samuel 1:14-16 — David dealing with the man who claimed to have slain the LORD's anointed (quoted in substance).
+- Deuteronomy 28:13 — "you are the head" (quoted in substance).
+- 1 John 2:27 — the anointing received teaches you (chapter named, quoted in substance).
+- Luke 1:41-44 — the babe leaped in the womb; Elisabeth filled with the Holy Ghost (quoted in substance).
+- Exodus 34:29-30 — Moses' face shining coming down from the mount (quoted in substance).
+- 2 Samuel 5:3 — elders anointing David king over Israel at Hebron (named and quoted).
+- Galatians 3:27 — "put on Christ" (quoted in substance; cf. Romans 13:14).
+
+## Key quotes
+- "The anointing is so misrepresented in our generation that if we do not take our time to teach it in the way we are going about it in this series, you may be off page and off track, thinking you have got it all."
+- "Every believer has a calling, an assignment you have to do on the earth, but among the called, there are also chosen, which are few."
+- "There must be a system of a voice you acclimatize yourself to, and from that system God can build your hearing capacity to him."
+- "You are not destined to copy me and succeed. There is an anointing in your life that you need to study the pattern of, and how it flows, and then you walk with it."
+- "The same anointing that brings you to limelight, if you do not know the rules, the modus operandi, the anointing also will destroy you."
+- "No matter how big you are going, do not forget where you are coming from. Do not forget how it all began with God."
+- "The anointing takes the shape of your character."
+- "Before artificial intelligence came, his presence had been creating special intelligence in material things."
+- "Men talk based on what they see."
+- "Number one, the anointing consecrates and preserves."
+- "In sanctification, God separates you to Himself. In consecration, you yield yourself to the separation that God did for you."
+- "The jealousy of God defends the carrier of the anointing."
+- "When you stay within the boundary of your anointing, nothing on earth can kill you."
+- "The gift of the Spirit, your ability to see visions, cannot help your consecration. You have to study."
+- "To carry God in a generation is your heart posture first. It is not your outward anointing."
+- "You do not get to the head by dethroning men with your flesh, killing men, or talking men down. You get there by a pattern and by principles of honour and respect."
+- "It is a season of honouring fathers, not insulting fathers, because something is about to shift."
+- "The anointing is a teacher."
+- "Not every pastor is a father. Fatherhood is a calling."
+- "You can have kingly anointing without a throne. We have many kings without thrones in our generation."
+- "Fake life is shortening manifestation."
+- "In the natural, we wear clothes with our hands. In the spirit, we wear anointing with our mouths."
+- "Once I am conscious of the anointing, that is the protection."
+- "When you are enthroned, your name alone does not need to be announced."
+- "Tonight, the anointing inside you is your preservation. An anointed man does not die anyhow. Your knowing it is your preservation."

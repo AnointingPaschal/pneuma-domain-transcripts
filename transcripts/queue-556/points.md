@@ -1,0 +1,92 @@
+# Notable Points — Advancing with the Holy Ghost
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 26 October 2025 · Preaching 26:42 – 01:37:52
+
+## Points
+- **A dangerous time requires sensitivity to God's voice** — To be under a man who does not hear from God is a disaster; the house is where it is because of sensitivity and synchronisation with God, in a month of advancement.
+- **The Holy Ghost manifests what the Father is doing** — In Genesis 1 the Spirit hovered waiting for the Father's command, and "Let there be light" manifested instantly. Tap into the wealth and treasures given in His person.
+- **Advancing with the Holy Ghost** — The announced topic, anchored on Exodus 14:15. God's programme cannot be stopped, the gates of hell shall not prevail, and the path of the just shines more and more unto a perfect day; study reveals God's blueprint of advancement for your own life.
+- **Do not assume; ask and react** — Your heavenly Father knows you have need of these things, yet He says ask. Do not stay comfortable with Satan's manifestations or anything short of God's advancement agenda.
+- **Go forward** — Stagnation is never God's blueprint. With the Red Sea ahead and Pharaoh behind, "go forward" seemed impossible, but the only real limit is what you accommodate in your mind; what God shows you, like Jeremiah's almond tree, takes you to the next level, for there is nothing too hard for Him.
+- **God deals with what pursues you** — The cloud moved behind Israel and engaged Pharaoh's army. If God be for you, who can be against you? The only person who can stop you is yourself, for without your mind God cannot do anything; take the prophetic agenda personally and ask what He has for your shop and your life.
+- **Get agitated like blind Bartimaeus** — Others were on that highway, but Bartimaeus alone is recorded because he said enough is enough, refused to be silenced before his solution, and shouted the more. When God sees your eagerness to move forward, He appears.
+- **God gives a rod: an instruction** — "Stretch out your rod over that sea and divide it." The sea saw them and fled because of the One leading them; what looks insurmountable can be surmounted, for you and God are a great thing.
+- **Wind is a typology of the Holy Ghost** — A strong east wind blew all night and dried the sea bed, as at Pentecost there came a sound as of a rushing mighty wind. He was present and at work at the Red Sea.
+- **Instructions look foolish; do not confer with men** — The blind man was told to go and wash; Paul conferred with no man, though Peter, James and John were pillars, and went up by revelation. A brother heard "You are the salt of the earth" as an instruction to sell salt and became a billionaire.
+- **Know His voice in the secret place** — "I know whom I have believed." Intimacy acquaints you with God's voice without doubt, illustrated by a sister whose obedience in marriage ended in a miraculous healing at the exchange of rings.
+- **Choose friends wisely; keep quiet while God incubates** — The heart of men is desperately wicked; do not share God's dealings with jealous friends. Wisdom is profitable to direct: let results announce you, reject despising a man with nothing, and ask for eyes that see potential — he himself proposed with nothing, no form of comeliness.
+- **The angel assigned is the Holy Ghost** — The angel of God removed from before the camp; God mandated him to bring Israel to the promised land, and Numbers 20:16 testifies He sent an angel and brought them out of Egypt. He searches out a place for you, so His leading removes sweat and struggling; keep asking the prayer of inquiry, for God's instruction never aligns with men's opinion.
+- **Cloud by day, fire by night** — The pillar of cloud was a canopy so the sun did not smite them; the land was given little by little lest wild beasts multiply, and the fire warmed them and drove beasts away. God made His people comfortable under His leading.
+- **It is not in man to direct his steps** — Jeremiah 10:23, a verse our father used to quote. Man lost the capacity to lead himself at the fall and needs God's spiritual GPS; a primary ministry of the Holy Ghost is guidance, applied even in marriage, where His secret of keeping quiet ended a couple's recurring arguments.
+- **Follow God's prescription; no case is closed** — Follow His prescription exactly as a doctor's Cipro for typhoid. As long as you have breath, no case is closed unless you close it yourself by throwing in the towel.
+- **Israel's mistake was requesting spies** — God did not tell Moses to send spies; the people asked, though God wanted them to follow by faith. The evil report made them grasshoppers in their own eyes, but God says you are more than a conqueror, and the greater One now lives inside you, not merely with you. Rebellion turned forty days into forty years.
+- **Led from within** — The Urim and Thummim on the Aaronic breastplate signalled a generation led from within; Joshua accessed direction through the priests and lost only at Ai, where Achan had taken of the accursed thing. Any defeat means something has gone wrong: ask God, and He always answers; do not be covetous, for nothing is hidden before Him.
+- **Our father's prayer of inquiry** — He heard of his grandfather's exploits, thirteen wives and a name everywhere in the Igala kingdom, and his prayer of inquiry separated him from his brethren. Inquire, and God answers.
+- **David inquired of the Lord** — Again and again, 1 Samuel 23; "The Lord is my shepherd, I shall not want" is what he practised, for Lord means owner and only brokenness lets Him lead. God is a master strategist — once "Go", another time "fetch a compass behind them" — and in the famine of 2 Samuel 21:1 inquiry exposed Saul's killing of the Gibeonites. Persistent wrong things are a call to inquire, not to be comfortable.
+- **Jesus Himself was led** — Led of the Spirit into the wilderness, doing only what He saw the Father do, hearing and then doing. He promised not to leave us comfortless, and the Holy Ghost guides into all truth — anything you desire to know, He will show you.
+- **Liberty, and a gospel that advanced by leading** — Delivered from our enemies to serve without fear; where the Spirit of the Lord is, there is liberty. Peter was led to Cornelius's house and the gospel advanced to the Gentiles; at Acts 13 the Holy Ghost separated Saul and Barnabas, and we have not recovered from that ministry. God works in you to will and to do of His good pleasure: He never leads into trouble, always into advancement. "I see us rising in the mighty name of Jesus."
+
+## Scripture references
+- Genesis 1:1-3 — in the beginning; the Spirit moved upon the waters; let there be light (named and quoted).
+- Exodus 14:15 — speak unto the children of Israel, that they go forward (named as the month's anchor and quoted).
+- Matthew 16:18 — the gates of hell shall not prevail against the church (quoted in substance).
+- Proverbs 4:18 — the path of the just shineth more and more unto the perfect day (named and quoted).
+- Matthew 6:32 — your heavenly Father knoweth that ye have need of all these things (quoted in substance).
+- Jeremiah 1:11-12 — the almond tree; I will hasten my word to perform it (narrated and quoted).
+- Jeremiah 32:27 — I am the Lord, the God of all flesh; is there anything too hard for me? (quoted).
+- Exodus 14:19-20 — the angel and the pillar of cloud removed and went behind Israel (quoted in substance; verse 19 later named and quoted).
+- Romans 8:31 — if God be for us, who can be against us? (quoted in substance).
+- Philemon 1:14 — without thy mind would I do nothing (quoted in substance).
+- Mark 10:46-52 — blind Bartimaeus cries, Jesus, thou Son of David, have mercy on me (narrated and quoted).
+- Exodus 14:16 — lift up thy rod, stretch out thine hand over the sea and divide it (quoted in substance).
+- Psalm 114:3 — the sea saw it, and fled (quoted in substance).
+- Exodus 14:21 — the Lord caused the sea to go back by a strong east wind all that night (named as verse 21 and quoted).
+- Acts 2:2 — a sound from heaven as of a rushing mighty wind at Pentecost (quoted in substance).
+- John 9:6-7 — the blind man sent to wash in the pool of Siloam (quoted in substance).
+- Galatians 1:16-17 — I conferred not with flesh and blood (quoted in substance).
+- Galatians 2:9 — James, Cephas and John, who seemed to be pillars (quoted in substance).
+- Galatians 2:2 — I went up by revelation (quoted in substance).
+- Matthew 5:13 — ye are the salt of the earth (quoted).
+- 2 Timothy 1:12 — I know whom I have believed (quoted in substance).
+- Jeremiah 17:9 — the heart is deceitful above all things, and desperately wicked (quoted in substance).
+- Ecclesiastes 10:10 — wisdom is profitable to direct (quoted in substance).
+- Isaiah 53:2 — no form nor comeliness that we should desire him (quoted in substance, applied to himself).
+- Exodus 23:20-21 — I send an Angel before thee; beware of him, and obey his voice (quoted in substance).
+- Numbers 20:16 — he sent an angel, and hath brought us forth out of Egypt (named and quoted).
+- Deuteronomy 1:33 — who went in the way before you, to search you out a place (named and quoted).
+- Psalm 121:6 — the sun shall not smite thee by day (quoted in substance).
+- Exodus 23:29-30 — by little and little I will drive them out, lest the beasts multiply (quoted in substance).
+- Jeremiah 10:23 — the way of man is not in himself; it is not in man that walketh to direct his steps (named and quoted).
+- Deuteronomy 1:22 — the people ask to send men to search out the land (quoted in substance).
+- Numbers 13:33 — we were in our own sight as grasshoppers (quoted in substance).
+- Romans 8:37 — we are more than conquerors (quoted in substance).
+- 1 John 4:4 — greater is he that is in you (quoted in substance).
+- Exodus 28:30 — the Urim and the Thummim upon Aaron's heart (quoted in substance).
+- Joshua 6:18 — keep yourselves from the accursed thing (quoted in substance, with Joshua 7, Achan and Ai, narrated).
+- 1 Samuel 23:2-4 — and David inquired of the Lord (named and quoted).
+- Psalm 23:1 — the Lord is my shepherd; I shall not want (named and quoted).
+- 2 Samuel 5:23 — fetch a compass behind them (quoted in substance).
+- 2 Samuel 21:1 — famine in the days of David; Saul slew the Gibeonites (named and quoted).
+- Matthew 4:1 — Jesus was led up of the Spirit into the wilderness (named and quoted in substance).
+- John 5:19 — what he seeth the Father do, that doeth the Son likewise (named and quoted).
+- John 5:30 — I can of mine own self do nothing; as I hear, I judge (named and quoted).
+- John 14:18 — I will not leave you comfortless (quoted in substance).
+- John 16:13 — he will guide you into all truth (named and quoted).
+- Luke 1:74-75 — delivered out of the hand of our enemies, to serve him without fear (identified as Zechariah's prayer and quoted).
+- 2 Corinthians 3:17 — where the Spirit of the Lord is, there is liberty (quoted in substance).
+- Acts 11:12 — the Spirit bade me go with them, to Cornelius's house (quoted in substance).
+- Acts 13:2 — separate me Barnabas and Saul (named as Acts 13 and quoted; captions hear "Saul and Silas" — see corrections).
+- Philippians 2:13 — God worketh in you both to will and to do of his good pleasure (quoted in substance).
+
+## Key quotes
+- "We are living in a dangerous time that requires great sensitivity to the voice of the Most High."
+- "Stagnation is never God's blueprint for His people."
+- "If God be for you, who can be against you? The only person that can stop you is you yourself."
+- "When God sees your eagerness to move forward, He appears."
+- "Once you turn to God and ask Him a question concerning advancement, He will give you a rod that will advance you in life, in the form of an instruction."
+- "That thing that looks so insurmountable can be surmounted."
+- "Wisdom is profitable to direct."
+- "It is not in man that walketh to direct his steps."
+- "No case is closed in our lives unless we close it ourselves."
+- "God says that you are more than a conqueror."
+- "I see us rising in the mighty name of Jesus."
+- "The Holy Ghost can never lead us into trouble; He is always leading us into advancement."

@@ -1,0 +1,87 @@
+# Notable Points — Handling Spiritual Blindness Part Two
+Speaker: Apostle Borngreat Clement · Uploaded 27 October 2025 · Preaching 42:11 – 02:41:21
+
+## Points
+- **Lateness is a form of blindness** — Resuming yesterday's topic, the Apostle taught promptness as a discipline by which a man progresses in the midst of witches, uncles and so-called enemies, who are no barrier to a focused man in the midst of battles and opposition.
+- **Find rest for your soul** — From Matthew 11:29 (named as Mark 11:29), the believer is responsible to find rest for his own soul; God did not make the soul automatically knowledgeable. Soul-rest gives peace in storms and understanding in war, which is why he teaches rather than only doing prophetic healing and deliverance.
+- **Cause one: an unregenerated spirit** — From 2 Corinthians 4:4, the god of this world, the world system, has blinded the minds of them which believe not. The unborn-again are blind to the kingdom of light but open to darkness, superstition, culture and demons, and even the born-again can remain blind to the fullness of the finished work.
+- **Born of the Spirit is spirit** — John 3:6: a spirit cannot be sick or hold a hospital card; this light is why he has had no injection or drip in sixteen years. Hearing repeatedly charges the spirit and the home, as God speaks once and we hear twice.
+- **The gospel is the finished work** — He who knew no sin was made sin so we walk away righteous (2 Corinthians 5:21); the work of God is only to believe (John 6:28-29). There is nothing to add and nothing to earn.
+- **Lying vanities forsake mercy** — Jonah 2:8: dwelling on the enemy's ability, your own effort, medical science, tradition or wrong handling of the New Testament makes a man forsake his own mercy. Counter a terminal report with "I shall live, and not die" and "greater is he that is in me."
+- **Know who Jesus is talking to** — Seek first the kingdom and ask, seek, knock were spoken before the cross to people not yet in Christ; the born-again is already in Him, joined to the Lord as one spirit, never left nor forsaken, and must walk as he received Christ, by grace through faith, not turning back from the plough.
+- **Identity, not rededication** — Moses realised Pharaoh's daughter was not his mother; God rejected his stick-method for His own style, not by power. A renewed mind and realised identity free the struggling believer, and burden at others' suffering reveals calling.
+- **Giving answers prayer** — In Acts the church had all things in common and none lacked; a pledge made in faith is often solved before the money is even gathered. While you pray, give, and prepare many vessels like the widow who borrowed vessels, enlarging your coast.
+- **Rest, prosperity and the renewed mind** — There remaineth a rest (Hebrews 4), and God wishes us to prosper and be in health even as the soul prospereth (3 John 1:2). Work out the soul's salvation by renewing the mind (Philippians 2:12; Romans 12:2), study to show yourself approved, and preach Christ, not experience or grammar (2 Corinthians 4:5).
+- **Cause two: witchcraft** — Galatians 3:1: "O foolish Galatians, who hath bewitched you?" A spell makes people act foolishly, especially at harvest, through manipulation, parents forcing a course, confusion, criticism, complaint, explaining oneself, and asking what people will say. A nation, church or individual can be bewitched, as Samaria was, and Jacob laboured fourteen years under Laban.
+- **Incubation and expired ceremonies** — Although the fig tree does not blossom, stand; silence in heaven pictures incubation, where a man keeps peace and stays rooted. God remembers sins no more, Christ ended the law and its touch-not ceremonies, and He has made us priests, so titles must not intimidate.
+- **Education must enhance purpose** — Bewitchment leaves an educated man ashamed to work with his hands yet begging for urgent token, while an uneducated tailor builds houses. Kings come to the brightness of your rising; your education comes to enhance your business and calling.
+- **Simon the sorcerer, Acts 8** — Simon bewitched Samaria; believing the kingdom preaching broke it, but his attachment was power-seeking. Apostolic authority exposed him when he offered money for the power to give the Holy Ghost: his heart was not right, in the gall of bitterness. Anyone demanding money before praying for you is Simon; bitterness is the landing place of witchcraft. Convert fake prophets rather than only condemning them, as Saul became Paul.
+- **Talk victory** — As a man thinketh in his heart, so is he, and out of the abundance of the heart the mouth speaketh. Jesus builds His church and the Father gives the kingdom; no prophet is the only voice in town, for God reserved seven thousand.
+- **Cause three: the law** — 2 Corinthians 3:6-14: the letter killeth, the spirit giveth life; the ministration of death had a fading glory and a veil over blinded minds, removed only by believing in Christ. Law-preaching produces more sin, witchcraft, ceremony and fundraising, and no love; believers behold the Lord's glory unveiled.
+- **Cause four: wonders without insight** — 2 Peter 1:1-2: signs and wonders without deeper insight or character blind a man. Grace and peace are multiplied through knowledge, so teaching must back up power.
+- **Bewitchment in the home** — A bewitchment from a woman, a mother or a wife can remote a married man so his wife has no voice in his own house. Jacob's wives manipulated him over the mandrake and he named none of his thirteen children until Rachel died and the spell broke, and he named Benjamin, son of my right hand.
+
+## Scripture references
+- Matthew 11:29 — "Take my yoke upon you, and learn of me... ye shall find rest unto your souls" (named as Mark 11:29, quoted).
+- 2 Corinthians 4:4 — the god of this world hath blinded the minds of them which believe not (named and quoted, repeated).
+- John 3:6 — that which is born of the Spirit is spirit (named and quoted).
+- Psalms 62:11 — God hath spoken once; twice have I heard this (quoted in substance).
+- 2 Corinthians 5:21 — He who knew no sin was made sin, that we might be made the righteousness of God (quoted in substance).
+- John 6:28-29 — the work of God is to believe on Him whom He hath sent (quoted in substance).
+- Jonah 2:8 — they that observe lying vanities forsake their own mercy (named and quoted).
+- Psalms 118:17 — I shall not die, but live (quoted in substance).
+- 1 John 4:4 — greater is he that is in you (quoted in substance).
+- Matthew 6:33 — seek ye first the kingdom of God (quoted in substance).
+- Matthew 7:7 — ask, seek, knock (named and quoted).
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (quoted in substance).
+- 1 Corinthians 6:17 — he that is joined unto the Lord is one spirit (quoted in substance).
+- Colossians 2:6 — as ye have received Christ Jesus the Lord, so walk ye in him (quoted).
+- Luke 9:62 — no man putting his hand to the plough and looking back is fit (named, first as 9:22, quoted in substance).
+- Hebrews 11:24 — Moses refused to be called the son of Pharaoh's daughter (quoted in substance with Exodus).
+- Zechariah 4:6 — not by might, nor by power (quoted in substance).
+- Acts 4:32-34 — all things common, none lacked (quoted in substance).
+- Hebrews 4:3 — we which have believed do enter into rest (quoted in substance).
+- Hebrews 4:9-10 — there remaineth therefore a rest to the people of God (quoted).
+- 3 John 1:2 — prosper and be in health, even as thy soul prospereth (quoted).
+- Philippians 2:12 — work out your own salvation with fear and trembling (quoted in substance).
+- Romans 12:2 — transformed by the renewing of your mind (quoted).
+- 2 Timothy 2:15 — study to shew thyself approved unto God (quoted in substance).
+- 2 Corinthians 4:5 — we preach not ourselves, but Christ Jesus the Lord (quoted).
+- Isaiah 54:2 — enlarge the place of thy tent (quoted in substance).
+- 2 Kings 4:3 — borrow vessels, not a few (quoted in substance).
+- Galatians 3:1 — O foolish Galatians, who hath bewitched you (named and quoted, repeated).
+- Acts 8:9-25 — Simon the sorcerer bewitched Samaria; Peter's rebuke (read and taught verse by verse).
+- Genesis 29:18-20 — Jacob served seven years for Rachel, and seven more (quoted in substance).
+- Habakkuk 3:17-18 — although the fig tree shall not blossom, yet I will rejoice (quoted in substance).
+- Revelation 8:1 — silence in heaven about half an hour (quoted in substance).
+- Hebrews 8:12 — their sins and iniquities will I remember no more (quoted in substance).
+- Galatians 5:1 — stand fast in the liberty wherewith Christ hath made us free (quoted in substance, with 4:9).
+- Romans 10:4 — Christ is the end of the law for righteousness (quoted in substance).
+- Revelation 1:6 — hath made us kings and priests unto God (quoted in substance).
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted in substance).
+- Isaiah 60:3 — kings to the brightness of thy rising (quoted in substance).
+- 1 Kings 19:18 — I have left me seven thousand in Israel (quoted in substance).
+- Matthew 16:18 — I will build my church (quoted in substance).
+- Luke 12:32 — your Father's good pleasure to give you the kingdom (quoted in substance).
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted in substance).
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (quoted; captions render reference as 12:6).
+- Acts 13:10-11 — Paul blinds Elymas the sorcerer for a season (quoted in substance).
+- Matthew 10:14 — shake off the dust of your feet (quoted in substance).
+- Romans 6:14 — not under the law, but under grace (quoted in substance).
+- 2 Corinthians 3:6-14 — the letter killeth, the spirit giveth life; the veil over blinded minds (read and taught).
+- 2 Corinthians 3:18 — beholding the glory of the Lord with open face (quoted in substance).
+- 2 Peter 1:1-2 — grace and peace multiplied through knowledge (read, Amplified).
+- Genesis 30:14-16 — the mandrake bargain between Rachel and Leah (quoted in substance).
+- Genesis 35:16-18 — Ben-oni renamed Benjamin (quoted in substance).
+
+## Key quotes
+- "Lateness itself is a form of blindness."
+- "You are responsible to find rest unto your soul."
+- "They that observe lying vanities forsake their own mercy."
+- "If you can believe, you have entered."
+- "Who has bewitched this generation, that you are not ashamed to beg for urgent token?"
+- "If anybody asks you to bring money before he prays for you, that is witchcraft. That is Simon."
+- "That gall of bitterness was the landing sign. That was how the spirit of witchcraft entered Simon."
+- "Anytime they preach Moses to you — \"thou shalt not\" — they are killing you in the spirit."
+- "Your education comes to enhance your business."
+- "A bewitchment from a woman is more dangerous than bewitchment from a man."

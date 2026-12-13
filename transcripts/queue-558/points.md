@@ -1,0 +1,91 @@
+# Notable Points — The Anointing
+Speaker: Apostle Borngreat Clement · Uploaded 31 October 2025 · Preaching 00:00 – 01:21:49
+
+## Points
+- **No "more anointing"** — wishing a man more anointing has no basis; "more grace" is close to revelation, for grace and peace are multiplied through the knowledge of Jesus.
+- **Elisha's double portion** — he was not asking for doubled quantity, nor thirty-two miracles against sixteen; he was asking for the firstborn's position and office under the law of the double portion.
+- **Chariot of the family** — Elijah was the chariot and horseman of Israel, not merely a prophet; a believer can become the chariot of his family, determining who goes.
+- **Mission two: enthronement** — the anointing came to enthrone us; a man can be a king by family or kingly anointing yet lack the throne anointing that puts and keeps him on the throne.
+- **David's process** — anointed among his brethren, David only played the harp for Saul while eyeing the throne; rejection, persecution, abandonment and mockery precede enthronement, which came first over Judah and then over all Israel.
+- **The mockery season** — do not waste it and do not make permanent enemies in it; David was quiet under Shimei, clothed himself with mercy, and later showed kindness to Mephibosheth of Saul's house.
+- **Silent seasons are formation** — heaven's silence was not forever; count trials all joy, walk in love, and gather wisdom in the dark season rather than fighting people.
+- **Jar and horn** — Saul was anointed from a fragile jar, a breakable throne; David from a horn, which required an animal's death and points to Jesus' redemption, so his throne was unbreakable.
+- **Raise people** — David gathered and trained unskilled men in the cave, while Saul sought ready-made people; a David ministry trains its own.
+- **Grace is a person** — Jesus did not condemn the woman caught in the act; God called Adam back to fellowship rather than interrogating him; grace has always been there as a person, not a topic.
+- **Mission three: spiritual intelligence** — the anointing teaches and gives discernment and preservation; a man can carry an anointing that works for others without submitting to it himself.
+- **You already have it** — "But you have an unction"; acknowledge that you have the anointing, for asking for what you already have is ignorance.
+- **Christos, the Anointed One** — being in Christ means living inside the Anointing, and Christ in you means the Anointing stepped into you; the Holy Spirit is its custodian.
+- **Knowledge of the glory** — revelational knowledge, not glory alone, covers the earth; with knowledge a man knows how to operate in the glory and in the anointing.
+- **"Have received" is past tense** — the anointing was received at the new birth with the Holy Spirit; later manifestation is not the day it entered you.
+- **No Balaamism** — charging seeds for prayer and prophecy is Balaam's way; the anointing teaches integrity, letting your yes be yes, and freedom from borrowing and manipulation.
+- **Grace the teacher** — the grace that brings salvation teaches men to deny ungodliness and live soberly, righteously and godly; grace is not a licence to sin, and attacking grace while loving the anointing is ignorance.
+- **A new heart and a willing spirit** — God removes the stony heart, gives right desires and a willing spirit, and causes obedience; judgment means discerning the right way of doing things.
+- **Wisdom and love** — the anointing imparts wisdom, as Joshua received it from Moses, and wisdom teaches forgiveness and letting go of bitterness.
+- **Mission four: bless and prosper** — the anointing boosts talent, gifting and productivity, as with Bezaleel and Aholiab, and God's blessing is first spiritual.
+- **What money cannot buy** — the anointing gives loyalty, peace, acceptance and people like Barnabas, son of consolation, who introduced Paul and believed in John Mark when Paul rejected him.
+- **Patience with upcoming ones** — Paul later asked for Mark to be sent to him; do not take offences permanently, for people seemingly useless today may be useful tomorrow.
+- **Horn and lamp** — the horn of David buds and grows and God ordains a lamp for His anointed, a glittering glory of attraction and favour, as the Queen of Sheba saw in Solomon.
+- **Visibility** — some blessing and prosperity by the anointing is hidden because of lack of visibility, and Satan hides people; the lamp of God's word gives acceptance.
+
+## Scripture references
+- 2 Peter 1:2 — grace and peace multiplied through knowledge (quoted in substance)
+- 2 Kings 2:9, 2:10, 2:12, 2:13-15 — Elisha's double portion, hard thing, chariot of Israel, mantle at Jordan (quoted in substance)
+- Deuteronomy 21:17 — the firstborn's double portion (quoted in substance)
+- 1 Samuel 16:1, 16:11-13, 16:23 — horn of oil, David anointed, harp for Saul (quoted in substance)
+- 2 Samuel 2:4; 5:3 — David anointed over Judah, then all Israel (quoted in substance)
+- 2 Samuel 15:13-14; 16:5-13; 11:4 — Absalom, Shimei, Uriah's wife (quoted in substance)
+- Job 2:9 — Job's wife mocking him (quoted in substance)
+- 1 Samuel 17:49-50 — David and Goliath (quoted in substance)
+- 2 Samuel 9:1-7 — kindness to Mephibosheth (quoted in substance)
+- Revelation 8:1 — silence in heaven (named, quoted in substance; duration as spoken differs from text)
+- James 1:2 — count it all joy (quoted in substance)
+- 1 Timothy 6:12 — good fight of faith (quoted in substance)
+- 1 Samuel 10:1 — Saul anointed from a jar (quoted in substance)
+- 1 Samuel 22:1-2 — David gathering men in the cave (quoted in substance)
+- John 8:3-11 — woman caught in the act (quoted in substance)
+- Genesis 3:9 — "Adam, where are you?" (quoted in substance)
+- Ezekiel 36:26-28 — new heart, willing spirit, dwelling in the land (named and quoted)
+- 1 John 2:20, 2:27 — you have an unction; the anointing you have received abides in you (quoted)
+- 2 Corinthians 5:17 — if any man be in Christ (quoted in substance)
+- Acts 10:38 — God anointed Jesus with the Holy Ghost (named, quoted in substance)
+- Colossians 1:27 — Christ in you (quoted in substance)
+- Habakkuk 2:14 — knowledge of the glory covering the earth (quoted in substance)
+- Matthew 5:37 — let your yes be yes (quoted in substance)
+- 1 Kings 18:38 — fire falling for Elijah (quoted in substance)
+- Titus 2:11-12 — grace teaching us to deny ungodliness (named and quoted)
+- John 1:17 — law by Moses, grace and truth by Jesus (quoted in substance; he said verse 16)
+- Hosea 6:3 — follow on to know (quoted in substance; he named it Habakkuk chapter 6)
+- Deuteronomy 34:9 — Joshua full of wisdom (quoted in substance)
+- Ephesians 4:26 — let not the sun go down on wrath (quoted in substance)
+- Matthew 9:17 — new wine in old wineskin (quoted in substance)
+- Exodus 31:1-6 — Bezaleel and Aholiab (quoted in substance)
+- Ephesians 1:3 — blessed with spiritual blessings (named, quoted in part)
+- Acts 4:34-36 — none lacked; Barnabas son of consolation (named and quoted)
+- Psalm 132:17 — horn of David to bud, lamp for the anointed (named and quoted)
+- Acts 9:26-28 — Barnabas brings Saul to the apostles (quoted in substance)
+- Galatians 1:17-18 — Arabia after conversion (quoted in substance; fourteen years compressed)
+- Acts 13:5 — Paul, Barnabas and John Mark on mission (named)
+- Acts 10:13-16 — Peter's vision, kill and eat (quoted in substance)
+- Matthew 18:20 — where two or three are gathered (quoted in substance)
+- Acts 15:36-40 — sharp contention over John Mark (quoted in substance)
+- 2 Timothy 4:11 — send Mark to me (quoted in substance)
+- 1 Kings 10:6-9 — Queen of Sheba and Solomon (quoted in substance)
+- Psalm 92:10 — horn exalted like a unicorn (quoted in substance)
+- Psalm 119:105 — word a lamp to my feet (quoted in substance)
+
+## Key quotes
+- "There is nothing like more anointing."
+- "Elisha was not asking for a doubled quantity of anointing; he was asking for the position and office of the firstborn."
+- "There is a level you get to where you become a chariot of the family, and you determine who goes."
+- "You can have a kingly oil and be looking at your throne from nowhere."
+- "Do not waste your mocking season, and do not make enemies out of your mockery season."
+- "Silent seasons are formation, not God's absence."
+- "A David ministry raises and trains people rather than looking for the ready-made."
+- "Grace is not a topic; grace is a person."
+- "Acknowledge that you have the anointing, because He says you have."
+- "Being in Christ means living inside the Anointing."
+- "The anointing was received the day you were born again; manifestation later is not the day it entered you."
+- "Grace is not a licence to sin."
+- "The anointing can give you what money cannot buy."
+- "Do not take offences permanently, for people seemingly useless today may be useful tomorrow."
+- "Some of your blessing and prosperity by the anointing is hidden because of lack of visibility."

@@ -1,0 +1,86 @@
+# Notable Points — There Is a Way
+Speaker: Apostle Borngreat Clement · Uploaded 20 October 2025 · Preaching 00:00 – 01:37:48
+
+## Points
+- **This generation and the world inside the house** — Children have laptops and big Android phones, and there are night clubs now that nobody goes to physically; online clubs do atrocities while parents sleep, and the atmosphere is hotspotted into the home. Parents who only stop children going out are wasting their time, because the world they want to prevent them from is now inside the house, under the thick blanket.
+- **The way of man is not in himself** — Jeremiah 10:23 and Proverbs 20:24: man's goings are of the Lord, so your steps need God's programming. To step into His steps, follow and hack into His word: read or study it, meditate on it, and act on what you meditate upon, for the steps of the righteous are ordered by the Lord. The topic is announced as "There Is a Way".
+- **Do not write off a child of God** — If you quarrel with anybody in your office or home who is a child of God, do not think that person can go down; there is a system God created before we were born, and the way of another man is not tied to you. Study, not to brag, but so that there can always be a way and you are never stranded.
+- **Mantles are taken by seeing, not by death** — When God chooses a man He puts His ability in that man, and the rule of taking a mantle from fathers is not when they die: "If you see me when I am taken from thee, it shall be so unto thee" (2 Kings 2:9-10). He tracked a father who said nobody would carry his mantle alive, soaking in his messages every night. Do not join those insulting fathers; receive what God invested in them before they go.
+- **Religion and labels lock people up** — The church where you were born and what people will say can keep you bound, and the devil makes believers feel there is no way out for healing, childbearing, a job or the family. Whatever the lock is, there is a way, and God opens doors for those who come with expectation.
+- **Ranks, the person and the anointing** — Many are called but few are chosen (Matthew 22:14), so men of God are not all the same and each must be respected for what is on him. He that receiveth a prophet in the name of a prophet (Matthew 10:41) receives the person and the anointing together; Israel receiving Moses' leadership also had to accept his stammering (Exodus 4:10), and God anointed Jesus of Nazareth (Acts 10:38) without changing the container. Do not rush for content leaving the container, and do not hold the container without the content.
+- **Expectation against familiarity** — Jesus could do no mighty work in Nazareth because of unbelief and familiarity (Mark 6:5-6), while expectation was high in the neighbouring town. It was not a lack of God's ability; what is your expectation tonight?
+- **Ask for the way, not for who is behind the problem** — "Lord, show me the way," not "Show me who is after my problem." God works in you both to will and to do (Philippians 2:13), and as with Abraham and Lot in Genesis 18, God puts words in your mouth to ask; that is the setup of God. There is a way for the shaken marriage and for the family to be united again, and no circumstance exists that God has not created a way out of, so prayer should be channelled to the way out and not to the problem.
+- **Motive, partnership and giving** — Your motive matters, because wanting to prove something at the level of man blocks the way. Make sure you are a partner of God, not just His minister; do not position yourself looking for who will help you, but ask what your effort is in His kingdom. Great men of God are dangerous givers, and he himself was sponsoring a crusade by Evangelist Sunday that same day. Good seed sown creates a way, while working against a neighbour's shop only brings your own shop down.
+- **Your problem can become your ministry** — "Lord, what is the way out?" over a child out of wedlock or failing out of school brings wisdom, a burden for people in that predicament, and a ministry out of your own experience. The condition the enemy brought must not become your begging plate and your yardstick for being a beggar, locking up your original potential.
+- **The widow who reasoned her way out** — A Kaduna widow in Barnawa, today a multi-billionaire, saw a delay in bringing sand, went to Narayi where sand was got, brought a tipper, and from supplying sand site to site gathered money and bought several tippers. The way out was in God making her reason well; a widow's hands are free, and she can work.
+- **Unforgiveness keeps a person in weakness** — You have not recovered from the past if you are still bitter about who broke your heart ten years ago. Nothing brings a person to stay in weakness like unforgiveness and revenge missions; even armed robbers were often made by what was done to their families. The word of God is the way out: it works, it always works, and forever it works.
+- **Example one: Israel and the Red Sea** — "The LORD shall fight for you, and ye shall hold your peace" (Exodus 14:14), then "Wherefore criest thou unto me? speak unto the children of Israel, that they go forward" (Exodus 14:15), though the sea was before them, mountains either side and Egyptians behind, and Israel grumbled about graves in Egypt (Exodus 14:11-12). The way is in a still small voice (1 Kings 19:12) and in a word that makes no natural sense. "Lift thou up thy rod" and stretch out the hand (Exodus 14:16): the rod cannot be lifted until there is a stretching of the hand in support of the kingdom, widows, orphans and dependants, and then the sea divides. Samson's hair grew again (Judges 16:22), because God is a God of a second chance.
+- **Character, mercy and doing good** — Where your curing centre is becomes your war centre until you realise the way out is your character, which you need to work on. People change church when teaching touches them, but the problem follows them. In the eight-hundred-thousand-naira dispute in his office, one error was remembered and millions of good forgotten. "If thou, LORD, shouldest mark iniquities, O Lord, who shall stand?" (Psalm 130:3, stated by him as Lamentations) — whoever received mercy must extend mercy. Mama Jesse fed him in the hostel, and as the alabaster woman is mentioned wherever the gospel is preached (Matthew 26:13), he tells it everywhere. Do good, especially to the household of faith (Galatians 6:10); do not milk helpers, lie to collect money in church, or borrow and never repay.
+- **Example two: Hagar and the stranded Ishmael** — The water was spent in the bottle (Genesis 21:15); she cast the child under a shrub and wept at a distance (Genesis 21:16), but God heard the voice of the lad (Genesis 21:17), because Ishmael was Abraham's covenant seed. "Arise, lift up the lad" (Genesis 21:18): come out of depression, envy, competition and comparison, and come to God as a child needing help, not with degrees or showmanship; do not assume He knows, tell it to Him. God opened her eyes to a well already there (Genesis 21:19), but the container was small, so enlarge your tent (Isaiah 54:2) and stretch capacity in prayer, as in Gym-Tonguing at 6 a.m. Contribute something to somebody's life, even bread, biscuits or a toothpick; the one who only takes from friends will soon expire, and it takes a stingy person to identify another stingy person. You attract who you are, not who you want.
+- **Example three: the woman with the issue of blood** — Twelve years diseased, she came behind Jesus and touched the hem of His garment (Matthew 9:20) and pressed her way through by faith. There is a way of getting virtue without hands being laid on you: you can touch a man of God by faith from Canada, the US, or home, and receive while the teaching is going on. He knows the God of the eleventh-hour miracle; do not give up.
+- **Example four: Rahab** — Rahab the prostitute received the spies and ended a mother and grandmother in the lineage of Jesus: "Salmon begat Booz of Rachab" (Matthew 1:5), through Boaz, Obed, Jesse and David. Jericho was shut up (Joshua 6:1), yet the word came to bring out the woman from the harlot's house (Joshua 6:22): the harlot label could not marry, but the woman in her could. Whatever they know you for, there is a way.
+- **Example five: David and Goliath** — Goliath was padded all round with no opening except his forehead, and David channelled a small stone there (1 Samuel 17:48-50), running from behind the army alone. Stop trying to enter circles that snub you; stand alone, and do not waste your waiting period, because when the door opens there is no time for preparation then. What can you do about your destiny? There is a way.
+- **The widow of Zarephath** — "Arise, get thee to Zarephath" (1 Kings 17:9): Elijah had no food and the widow only her last meal, yet God made each the other's provision and her meal refused to finish (1 Kings 17:14). God ends parasitic associations and brings symbiotic helpers at the right time, place and purpose.
+- **Fire, lions and a virgin** — Shadrach, Meshach and Abednego were thrown into the furnace (Daniel 3:19), but the fourth man was already waiting in the fire (Daniel 3:25). Daniel was written off in the lions' den (Daniel 6:16-20), but God changed the lions' appetite, and those who think your end has come will meet you still standing. Mary asked, "How shall this be, seeing I know not a man?" and the Holy Ghost overshadowed her (Luke 1:34-35): the way is the Holy Ghost. Because you cannot see the way does not mean it is not there; there is a way.
+
+## Scripture references
+- Jeremiah 10:23 — "the way of man is not in himself: it is not in man that walketh to direct his steps" (named and quoted, used again later).
+- Proverbs 20:24 — "Man's goings are of the LORD; how can a man then understand his own way?" (named and quoted).
+- Psalm 37:23 — "the steps of the righteous are ordered by the Lord" (quoted in substance, used again later).
+- 2 Kings 2:9-10 — "if thou see me when I am taken from thee, it shall be so unto thee" (quoted in substance).
+- Matthew 22:14 — many called, few chosen (quoted in substance).
+- Matthew 10:41 — "He that receiveth a prophet in the name of a prophet" (quoted in substance).
+- Exodus 4:10 — Moses the stammerer (quoted in substance).
+- Acts 10:38 — "How God anointed Jesus of Nazareth" (quoted in substance).
+- Mark 6:5-6 — no mighty work in Nazareth because of unbelief (quoted in substance; parallel Matthew 13:54-58).
+- Philippians 2:13 — "For it is God which worketh in you both to will and to do" (named and quoted).
+- Genesis 18:23-33 — Abraham interceding before Lot's rescue from Sodom (chapter named, quoted in substance).
+- Exodus 14:14 — "The LORD shall fight for you, and ye shall hold your peace" (named and quoted).
+- Exodus 14:15 — "Wherefore criest thou unto me? speak unto the children of Israel, that they go forward" (quoted, used again later).
+- Exodus 14:11-12 — "are there no graves in Egypt" (quoted in substance).
+- 1 Kings 19:12 — the still small voice (quoted in substance).
+- Exodus 14:16 — "lift thou up thy rod… stretch out thine hand… divide the sea" (quoted, used repeatedly).
+- Judges 16:22 — Samson's hair beginning to grow again (quoted in substance).
+- Psalm 130:3 — "If thou, LORD, shouldest mark iniquities, O Lord, who shall stand?" (quoted in substance; stated by him as Lamentations 2:22 or 3:22).
+- Matthew 26:13 — the alabaster woman mentioned wherever the gospel is preached (quoted in substance).
+- Galatians 6:10 — do good, especially to the household of faith (quoted in substance).
+- Genesis 21:15 — "the water was spent in the bottle" (quoted in substance).
+- Genesis 21:16 — Hagar sat a bowshot away and wept (quoted in substance).
+- Genesis 21:17 — "And God heard the voice of the lad" (named and quoted).
+- Genesis 21:18 — "Arise, lift up the lad… I will make him a great nation" (quoted).
+- Genesis 21:19 — "And God opened her eyes, and she saw a well of water" (quoted).
+- Isaiah 54:2 — "Enlarge your tent" (quoted in substance).
+- Matthew 9:20 — "a woman, which was diseased with an issue of blood twelve years, came behind him, and touched the hem of his garment" (named and quoted; "Who touched me?" follows Mark 5:30 / Luke 8:45).
+- Matthew 1:5 — "Salmon begat Booz of Rachab" (named and quoted).
+- Joshua 6:1 — Jericho shut up (named).
+- Joshua 6:22 — "Go into the harlot's house, and bring out thence the woman" (quoted in substance).
+- 1 Samuel 17:48-50 — David hasted, ran toward the army, and the stone sank into the Philistine's forehead (named and quoted).
+- 1 Kings 17:9 — "Arise, get thee to Zarephath… I have commanded a widow woman there to sustain thee" (quoted in substance).
+- 1 Kings 17:14 — the barrel of meal shall not waste (quoted in substance).
+- Daniel 3:19 — the furnace heated seven times hotter (named).
+- Daniel 3:25 — the fourth man in the fire (quoted in substance).
+- Daniel 6:16-20 — Daniel cast into the den of lions; "is thy God… able to deliver thee from the lions?" (named, verse 20 quoted in substance).
+- Luke 1:34-35 — "How shall this be, seeing I know not a man?" and "The Holy Ghost shall overshadow thee" (quoted; he named Luke 1:26-30).
+
+## Key quotes
+- "It is not in a man to direct his steps, so your steps need God's programming."
+- "I study, not to know so much and be bragging, but so that there can always be a way; that is why I can never be stranded in my life."
+- "The way of a man is not in himself; therefore the way of another man is not tied to you."
+- "Do not rush for content, leaving the container, and do not hold the container without the content; the two go together."
+- "There is no circumstance around you that God has not created a way out of."
+- "When you are faced with problems, your prayer should be channelled to the way out and not to the problem."
+- "The condition the enemy brought to you has now become an opportunity to be a beggar, and your original potential is already locked up."
+- "The way out was in God making her reason well."
+- "Nothing brings a person to stay in weakness, whatever you call weakness, like unforgiveness."
+- "The word of God is the way out. It works; it always works, and forever it works."
+- "The rod cannot be lifted until there is a stretching of the hand."
+- "If God were to consider your own error, would you even be alive before you go and judge the next person?"
+- "You are looking for a blessing, and those whom God has blessed with that thing, you are jealous of them. How can you get the blessing? You are the barrier to yourself."
+- "Do not assume He knows; He does not work with assumption. Tell it to Him."
+- "Contribute something to somebody's life."
+- "It takes a stingy person to identify another stingy person."
+- "You attract who you are, not who you want."
+- "I know the God of the eleventh-hour miracle."
+- "There is a way of getting virtue without hands being laid on you."
+- "Do not waste your waiting period, because when the door is to open, there is no time for preparation then."
+- "Because you cannot see the way does not mean it is not there. There is a way."

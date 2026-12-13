@@ -1,0 +1,116 @@
+# Notable Points — Our Inheritance in Christ: Blessed with All Spiritual Blessings and Made Holy
+Speaker: Apostle Borngreat Clement · Uploaded 19 October 2025 · Preaching 00:00 – 01:39:52
+
+## Points
+- **Tradition versus inheritance** — The recording begins mid-teaching: marriage-list demands and forefathers' ordinances are man-made things sealed by spirits and supervised by demons, but in our kingdom there is a reason Jesus died on the cross. The series brings believers into acquaintance with the inheritance they have in Christ, so they no longer live by chance or luck; knowledge makes a man wake daily and step into his inheritance.
+- **Divine health already paid for** — Jesus already paid the price for the headache and the diabetes, and Isaiah saw it: by His stripes we were healed. The pitiable thing is people folding their hands calling God to come and heal them; mercy may move Him, but in reality the price is paid.
+- **Alertness and consistency** — Workers must be alert and consistent, because the devil passes through people to disrupt the church, and laziness and negative expectation open doors. Even blessings available to kingdom service are delivered by faith, not by mere church faithfulness.
+- **Blessings are spiritual** — God is Spirit and stored His blessings in the spirit; he that is born of the Spirit is spirit, so the born-again have access to the Father and to spiritual blessings on earth. They are brought into the physical by faith.
+- **Crucified with Christ** — Paul was crucified with Christ and lives by the faith of the Son of God; Romans 6 and 7 show the shift from flesh to spirit. Every believer received the same measure of faith at the new birth, and without faith it is impossible to please God; faith is absolute trust that He exists.
+- **Declaration, prayer and exercising faith** — The office of declaration and destiny-bending consistent prayer programme outcomes, illustrated by his journey. The word of faith, spirit of faith and gift of faith must be exercised like muscles; assumption is an enemy of faith, and faith is not magic or automatic.
+- **The eye of faith looks to the future** — God's screen is in the future, with thoughts of peace and an expected end, while the devil's screen shows the past; sins and iniquities God remembers no more. Answer a death prophecy from scripture — you shall live and not die, Jesus came to give life — and build an archive of revelation by study.
+- **Blessed with all spiritual blessings** — Ephesians 1:3 is the first provision Jesus achieved: God has blessed us, past tense, with all spiritual blessings in heavenly places in Christ. Repeated hearing is the fuel and preservative liquid of the kingdom; low Word-energy shows in signs that hearing cures.
+- **The flesh operates through the soul** — The operation of the flesh is ninety-eight percent in the soul and mind, not muscle; renew the mind with God's word and faith is activated. The life of the flesh is in the blood, and anger begins in the mind before any hand is lifted.
+- **One Spirit, different administrations** — Ministers operate by the same Holy Spirit but administer according to their wiring; the anointing blends with personality, so work on your character and do not lose your identity imitating mentors.
+- **Number two: He has made us holy** — The second provision is positional holiness achieved by Jesus: holy, unblameable and unreproveable before the Father. Dressing and ring rules are error; not accepting what He has done gives Satan room to push you to become who you already are.
+- **The Holy Spirit indwells** — Holy Spirit is a description, not a name; the Comforter was sent in Jesus' name. He gave birth to the church at Pentecost and has not gone back to heaven, so do not invite a presence that already indwells; your body is His temple, and the Father and Son make their abode in you.
+- **Mount Sinai was holy positionally** — Sinai kept no commandments; it was holy because God stood on it, with bounds around it. The believer is holy positionally because God lives in him.
+- **Discipline, mercy and unanswered prayer** — Discipline must come before doors of influence and wealth; some unanswered prayers are not delays but mercy preserving a man from blessings that would lose him. Deal with the flesh quickly, forgive yourself, and refuse yardsticks and legalism.
+- **God died for sinners before they changed** — If God marked iniquity, who could stand; while we were yet sinners, Christ died for us. This gospel produces dominion, and deliverance authority rests on Christ's finished work, not effort or fasting — yet fasting and prayer remain a lifestyle for realm and territorial bondage-breaking.
+- **One offering, blood and water** — By one offering He has perfected for ever them that are sanctified, against the yearly priestly sacrifices. The pierced side with blood and water fulfils the high-priestly pattern; Jesus is no longer bleeding on the cross, so do not sing to be drawn nearer to a bleeding side.
+- **Joined to the Lord, one spirit** — Christ is in you and you are in Him; Jesus' prayer for oneness was fulfilled at Pentecost. Joined to Life itself, the believer need not fear death or witches, and represents God on earth as shrine devotees represent their shrine.
+- **Holy because He made us holy** — Identification is complete: died, buried, resurrected and seated with Christ far above principalities and powers. As He is, so are we; divine power has given all things that pertain to life and godliness, and holiness is a present-tense reality, not a fasting achievement.
+- **Sanctification versus consecration** — God sanctifies and sets apart; the believer consecrates himself and keeps himself apart, as Jesus did for thirty years. Knowledge of your authority makes things work for you.
+- **Reconciled unto God, not men** — The law's many commandments cannot be kept; reconciliation is unto God Himself, and being conscious of men is where many are dying. The best deliverance is to deliver yourself from men.
+- **God is able to keep you from falling** — Jude 1:24: the one who keeps is the one who presents you faultless before His glory. The judge is the one who died for the sin He would judge, we have an advocate if any man sins, and there is no condemnation in Christ; do not judge another man's servant, for God kept Abimelech from sinning by His dunamis ability.
+- **Christ is the end of the law** — The gospel preached this way is not a licence to sin but produces genuine love that will not offend God. No man preaches the law and keeps it; offend in one point and you are guilty of all, while grace preserves to the end.
+- **Corporate prayer and the gathering** — Private prayer is not enough; do not despise the gathering of the brethren, for obedience is a benefit and angels cooperate in the corporate atmosphere. Occult brotherhoods back each other while Christians pull brothers down; the church must wake up.
+- **Work out your salvation: the soul** — Philippians 2:12 is not once-saved-not-forever-saved; the spirit's redemption was given by the blood without effort, but the soul's salvation, renewing the mind, is your effort. Jesus gives rest, and rest for the soul comes through learning; be transformed by the renewing of your mind and study to show yourself approved.
+- **God is at work in you** — Philippians 2:13 is the verse legalism omits: God works in you both to will and to do of His good pleasure. Somebody must stop working so that somebody stronger, better and more perfect can keep working; the teaching closes where it stood — number two, He has made us holy.
+
+## Scripture references
+- Isaiah 53:5 — "with his stripes we are healed" (named chapter, quoted).
+- John 3:6 — born of the Spirit is spirit (named, quoted in substance).
+- Galatians 2:20 — crucified with Christ, living by the faith of the Son of God (named, quoted in substance; used again later).
+- Romans 6 and Romans 7, narrowed to Romans 7:5 — "when we were in the flesh" (chapters named, phrase quoted in substance).
+- Romans 12:3 — God has dealt to every man the measure of faith (named, quoted in substance).
+- Hebrews 11:6 — without faith it is impossible to please Him (quoted, reference not named).
+- Romans 10:17 — faith cometh by hearing (quoted, reference not named; repeated).
+- 2 Corinthians 4:13 — spirit of faith, we believe and therefore speak (named, quoted in substance).
+- Jeremiah 29:11 — thoughts of peace and an expected end (quoted in substance; "Jeremiah" decoded from caption "Jerry").
+- Hebrews 8:12 — sins and iniquities remembered no more (quoted in substance; cf. Jeremiah 31:34).
+- Psalm 118:17 — shall live and not die (quoted in substance).
+- John 10:10 — Jesus came to give life (named, quoted in substance).
+- 2 Timothy 2:15 — study to show yourself approved (quoted in substance; used again at the close).
+- Ephesians 1:3 — blessed with all spiritual blessings in heavenly places in Christ (named, quoted in substance; repeated).
+- Leviticus 17:11 — the life of the flesh is in the blood (named and quoted).
+- 1 Corinthians 12:4-5 — one Spirit, different administrations (quoted in substance).
+- Colossians 1:22 — presented holy, unblameable and unreproveable (quoted in substance; repeated).
+- John 14:26 — the Comforter sent in Jesus' name (chapter named, quoted in part).
+- Acts 2:1-4 — Pentecost, the Holy Ghost fell on the 120 (chapter named, quoted in substance; repeated).
+- 1 Corinthians 6:19 — your body is the temple of the Holy Spirit (quoted in substance).
+- John 14:23 — Father and Son make their abode in you (quoted in substance).
+- Exodus 19:12-13 — bounds around Mount Sinai (quoted in substance).
+- Psalm 130:3 — if God should mark iniquities, who could stand (quoted in substance; cited by the preacher as Lamentations 2:22 — true reference kept).
+- Romans 5:7-8 — while we were yet sinners, Christ died for us (verse 8 named and quoted).
+- Luke 18:1 — men ought always to pray (quoted in substance).
+- Hebrews 10:14 — by one offering perfected for ever them that are sanctified (named and quoted; repeated).
+- John 19:34 — pierced side, blood and water (named, quoted in part; returned to later).
+- 1 Corinthians 6:17 — joined unto the Lord, one spirit (quoted; repeated).
+- John 14:20 — you in Me and I in you (quoted in substance).
+- John 17:21-22 — that they may be one as Father and Son are one (chapter named, quoted in substance).
+- Deuteronomy 28:6 — blessed going out and coming in (quoted in substance).
+- Romans 8:28 — all things work together for good (quoted in substance).
+- 2 Corinthians 5:21 — made sin who knew no sin (quoted in substance; cited by the preacher as Colossians chapter 2 — true reference kept).
+- Matthew 27:46 — "My God, my God, why hast thou forsaken me" (quoted in substance; cf. Mark 15:34).
+- Ephesians 2:6 — seated with Christ in heavenly places (quoted in substance).
+- Ephesians 1:20-21 — far above all principality and power (quoted in substance).
+- 1 John 4:17 — as He is, so are we in this world (quoted in substance).
+- 2 Peter 1:3 — divine power has given all things pertaining to life and godliness (quoted in substance).
+- Luke 2:42-47 — Jesus at twelve in the temple (quoted in substance).
+- Exodus 20:1-17 — the Ten Commandments referenced, with his figure of 630 laws in all kept as spoken (referenced).
+- 2 Corinthians 5:18 — reconciled us unto Himself (quoted in substance).
+- Jude 1:24 — able to keep you from falling and present you faultless (named and read).
+- 1 Corinthians 2:8 — princes of this world would not have crucified the Lord of glory (quoted in substance).
+- 1 John 2:1 — if any man sin, we have an advocate (quoted in substance).
+- Romans 8:1 — no condemnation to them in Christ Jesus (quoted in substance).
+- Romans 14:4 — who art thou that judgest another man's servant (quoted in substance).
+- Genesis 20:6 — God kept Abimelech from sinning against Sarah (quoted in substance).
+- Romans 10:4 — Christ is the end of the law for righteousness (quoted in substance).
+- James 2:10 — offend in one point, guilty of all (named, read in several translations).
+- Hebrews 10:25 — not forsaking the assembling of ourselves together (quoted in substance).
+- Philippians 2:10-11 — every knee bow, every tongue confess Jesus Christ is Lord (read as lead-in).
+- Philippians 2:12 — work out your salvation with fear and trembling (read in a modern rendering and in KJV wording; reread later).
+- Philippians 2:13 — God worketh in you both to will and to do (read in full).
+- Matthew 11:28 — come unto Me and I will give you rest (read/quoted).
+- Matthew 11:29 — learn of Me and find rest for your souls (read/quoted).
+- Romans 12:2 — transformed by the renewing of your mind (named, quoted in substance).
+
+## Key quotes
+- "We are not just entities walking on the street and living by chance; knowledge can make you wake up daily and begin to step into your inheritance."
+- "Jesus already paid the price for that headache that is molesting you now."
+- "Faith is not what you just receive and keep and expect it to work; assumption is an enemy of faith."
+- "God is not trying to bless you; His blessings are already stored in heavenly places in Christ Jesus."
+- "The preservative liquid of the kingdom is the Word of God."
+- "The operation of the flesh is ninety-eight percent in the soul."
+- "The Bible should be the one to teach science things; science is not the one to describe God."
+- "Faith is not magic or automatic."
+- "There is a positional holiness that Jesus achieved for us."
+- "Holiness is a nature and attribute of God."
+- "The Holy Spirit is not a name; it is a description."
+- "Mount Sinai was holy positionally because God was on top of that mountain."
+- "The things you are praying for, for which you have not seen answers, are not delays; it is mercy that is dealing with you."
+- "If it were going to depend on your effort, you could not stand."
+- "He that is joined unto the Lord is one spirit."
+- "If God cannot be defeated, I do not expect defeat."
+- "I am not holy because I can do holy things; I am holy because Jesus has paid a price for it."
+- "Holiness is a present-tense reality; it is not what you are going to fast to achieve."
+- "You cannot sanctify yourself; He sanctified you, but you can consecrate yourself."
+- "The best deliverance is to deliver yourself from men."
+- "God is the one that is able, not you; He is the one that can keep you from falling."
+- "No man preaches the law and keeps the law; the law is not keepable."
+- "The gospel preached this way is not a licence to sin; it produces genuine love that will not offend God."
+- "The salvation he is talking about here is the renewing of your mind. That is your effort; God cannot renew your mind for you."
+- "Whether you renew the mind or not, you will still go to heaven."
+- "Knowledge in your soul is not automatic; you grow into it. It is a process."
+- "Somebody must stop working, so that somebody who is stronger, better and more perfect can keep working."
