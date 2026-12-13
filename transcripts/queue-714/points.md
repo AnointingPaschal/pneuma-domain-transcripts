@@ -1,0 +1,83 @@
+# Notable Points — Redemption: Bought Back Never to Be Sold Again
+Speaker: Apostle Borngreat Clement · Uploaded 17 May 2026 · Preaching 57:53 – 02:35:13
+
+## Points
+- **Become what you hear** — a barrister became a barrister by receiving a body of information; people coming to church year by year should become and practise what they hear, for those to whom God's word came were called gods and became what they had heard.
+- **Learn, unlearn, relearn** — Alvin Toffler's illiterate of the twenty-first century cannot learn, unlearn and relearn; unlearning is hardest because a pattern is formed by what a man has heard, and a lion raised among sheep bleats like a sheep.
+- **Poverty and identity are acquired** — poverty is learned, not born with a man; a child taught poverty, a beggar and a billionaire swapped, and constant labelling all show identity formed by hearing, observation and incidents, until iniquity abounding makes love wax cold.
+- **Redemption defined** — to buy back or rescue a person or thing rightfully one's own from another's possession by legally meeting that claim; believers were bought with a price, and God created man in His image and placed him in the garden enjoying himself.
+- **Satan capitalises on additions** — Adam added 'touch' to God's word to Eve, and the serpent used the addition to claim God had lied and to promise they would be like God, though Adam already was; trying to become who you already are makes you lose who you are.
+- **Already holy, already in heaven** — Christians trying to become holy and righteous, or racing to get to heaven, go further from where they are; believers are citizens of heaven seated with Christ in heavenly places.
+- **Lost location, put in Christ** — God's 'Where art thou?' shows man lost his location; Eden pictured Christ, and God bought man back and put him in a better location, in Christ, as a new creature.
+- **Death is separation** — spiritual death is the spirit separated from God, physical death the spirit separated from the body, eternal death eternal separation; the prodigal was dead while separated, and a sinner has no life to give Christ but must receive God's life.
+- **No man can redeem himself** — the soul that sinneth must die, and no man can pay a ransom for his own soul; Adam obeying Satan became his servant in the slave market, and God buying man out of that market is redemption.
+- **Pictures in the Old Testament** — there is no Pauline revelation that is not in the Old; go to the Old to see how God modelled redemption and its fulfilment in the New, and the knowledge 'I have been bought' is injected.
+- **Agorazo and exagorazo** — agorazo is buying a slave in the market by paying the price; exagorazo is buying him out permanently so he can never be enslaved again, as Israel came out with their enemy buried in the Red Sea; adoption and the schoolmaster explain receiving mature sons.
+- **Apolutrosis and lutroo** — apolutrosis is full final payment securing permanent freedom, so salvation is not saved at the altar and unsaved after it; lutroo is a ransom price of release, and it was illegal to reintroduce a bought slave into the market.
+- **Faith is not foolishness** — denying malaria is not faith; Solomon's two harlots teach viewing the dead baby through the lens of redemption, the word as a two-edged sword brings truth out, and the healed should return for checkups and to the hospital that diagnosed them, as Jesus sent the leper back to the priest.
+- **Fig leaves or blood** — Adam's fig leaves are religion, man covering his own nakedness; God clothed him with an animal skin, for without shedding of blood there is no remission, and Cain's fruit missed the picture.
+- **Israel the firstborn** — God called Israel His firstborn, and if the firstfruit is holy the lump is holy; the Passover lamb was kept and observed whole as Jesus presented Himself in the temple, and the blood on the doorpost, not conduct inside, delivered Israel.
+- **Christ our Passover** — the redeemed came out with none feeble and with silver and gold, because poverty, sickness and confusion are acquired, not how man came.
+- **The two goats** — Leviticus 16's goat for the LORD is propitiation, taking away God's wrath, and the scapegoat is expiation, carrying sin far into the wilderness; Jesus on the cross was both, God laying on Him the iniquity of us all, justifying the sinner for past, present and future.
+- **The donkey redeemed with a lamb** — the unclean donkey must be redeemed with a lamb or die; Jesus loosed and rode the tied donkey as the clean substitute, the Lamb of God who takes away the sin of the world.
+- **Purchased, never to be sold again** — believers were redeemed not with perishable silver and gold but with the precious blood of the Lamb; God slaughtered Deity to buy man out, yet men are deceived and lured back into bondage and warfare they were freed from.
+- **Identity that has entered you** — forgiveness is a legal transaction and double jeopardy cannot try a man twice; when the word has truly entered, a man answers to son of the Most High and heavenly places, not to bloodline and local government: 'What of your spirit line?'
+
+## Scripture references
+- John 10:35 — called them gods, unto whom the word of God came (quoted in substance)
+- Matthew 24:12 — iniquity shall abound, love wax cold (quoted in substance)
+- 1 Corinthians 6:20 — ye are bought with a price (named and quoted)
+- Genesis 1:27 — created man in his own image (quoted in substance)
+- Genesis 2:8 — planted a garden eastward in Eden (named and quoted)
+- Genesis 2:16-17 — freely eat; thou shalt surely die (quoted in substance)
+- Genesis 3:1-5 — serpent dialogue; ye shall be as gods (quoted in substance)
+- Philippians 3:20 — citizens of heaven (quoted in substance)
+- Ephesians 2:6 — seated in heavenly places (quoted in substance)
+- Genesis 3:9 — Where art thou? (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ (quoted in part)
+- Ephesians 2:1-5 — dead in trespasses and sins; quickened (named, verse 1 quoted)
+- Genesis 3:22-24 — driven out of the garden (quoted in substance)
+- Luke 15:24 — this my son was dead, and is alive again (quoted in substance)
+- Romans 6:23 — wages of sin is death (quoted in substance)
+- Galatians 2:20 — crucified with Christ, nevertheless I live (quoted in substance)
+- Ezekiel 18:4 — the soul that sinneth, it shall die (quoted in substance)
+- Psalm 49:7-8 — none can redeem his brother (quoted in substance)
+- Romans 6:16 — servants to whom ye obey (quoted in substance)
+- Galatians 3:24-25 — schoolmaster (quoted in substance)
+- Galatians 4:5 — adoption of sons (quoted in substance)
+- Exodus 14:27-28 — Egyptians drowned in the Red Sea (quoted in substance)
+- Ephesians 1:7 — redemption through his blood (reference garbled in captions, rendered)
+- Romans 3:24 — justified freely by his grace through redemption (reference garbled in captions, rendered)
+- 1 Peter 1:18-19 — not redeemed with silver and gold, but with precious blood (named, quoted in substance)
+- 1 Kings 3:16-28 — Solomon and the two harlots (narrated in substance)
+- Psalm 115:16 — earth hath he given to the children of men (quoted in substance)
+- Isaiah 53:5 — with his stripes we are healed (quoted in substance)
+- Hebrews 4:12 — word of God, two-edged sword (quoted in substance)
+- Deuteronomy 28:13 — head, and not the tail (rendered from garbled caption, uncertain)
+- Matthew 8:2-4 — leper cleansed, sent to the priest (narrated in substance)
+- Genesis 3:7 — fig leaves (quoted in substance)
+- Hebrews 9:22 — without shedding of blood is no remission (quoted in substance)
+- Exodus 4:22 — Israel is my son, my firstborn (quoted in substance)
+- Romans 11:16 — if the firstfruit be holy, the lump is also holy (quoted in substance)
+- Exodus 12:3-6 — Passover lamb kept and observed (quoted in substance)
+- Exodus 12:13 — when I see the blood, I will pass over (quoted in substance)
+- 1 Corinthians 5:7 — Christ our passover is sacrificed for us (quoted in substance)
+- Psalm 105:37 — none feeble; silver and gold (quoted in substance)
+- Leviticus 16:7-10 — two goats, lots, scapegoat (read aloud and expounded)
+- 1 John 2:2 — propitiation for our sins (quoted in substance)
+- Psalm 7:11 — God is angry with the wicked every day (quoted in substance)
+- Psalm 103:12 — as far as east from west (quoted in substance)
+- Isaiah 53:6 — laid on him the iniquity of us all (named, quoted in substance)
+- Exodus 13:13 — firstling of an ass redeemed with a lamb (read aloud and expounded)
+- Matthew 21:2 — loose the tied donkey (quoted in substance)
+- John 1:29 — Behold the Lamb of God (quoted)
+- John 11:11 — Lazarus sleepeth (quoted in substance)
+- John 11:14 — Lazarus is dead (quoted in substance)
+
+## Key quotes
+- "The thing is not in shouting."
+- "In the process of trying to be who you are, you will lose who you are."
+- "Anything you are doing to save yourself, to cover your nakedness, is religion."
+- "The picture of redemption is that there must be a shedding of blood."
+- "Do not go and drop drugs and say you are acting in faith. You are acting in foolishness."
+- "'My bloodline, my bloodline, my bloodline.' What of your spirit line?"

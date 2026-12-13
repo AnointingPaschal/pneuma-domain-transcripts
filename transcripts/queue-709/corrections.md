@@ -1,0 +1,46 @@
+# Corrections / uncertain decodes — Queue 709
+Caption quality: heavily garbled in Nigerian English/Pidgin passages, names and fast illustrations; the main teaching line (Hebrews 11:1, Hebrews 2:12–15, partitioned faith, fear versus faith systems, the measure of faith, faith in rumour) is recoverable sentence by sentence. One [unclear] remains in the body; the items below were rendered by sense, kept as spoken, or omitted where unintelligible, and are flagged rather than silently guessed.
+
+- 01:17:10 "the witches are celebrate them a lot" rendered "I celebrate the witches a lot because they have ordinances"; exact opening words uncertain.
+- 01:17:23–01:17:43 "shir/Shiran/juration" decoded as shrine / adjuration; "adjuration" is a best-sense decode.
+- 01:17:51 "faith in negativism" kept as spoken (his coinage).
+- 01:17:56–01:18:04 join between the faith sentence and the voice aside garbled; "without faith" and "help me with my voice" inferred from context.
+- 01:18:27 and 01:19:35 unintelligible fragments omitted; 01:18:53 dragged object unintelligible, left as the body's single [unclear].
+- 01:19:08 place name unintelligible, rendered generically; "Roban" kept as captioned. "Repark" is a confident decode (repeated as "repack").
+- 01:20:14–01:21:06 hotel cooler/soup and sleep-before-preaching illustration rendered by sense; "slept to the internet" omitted as unintelligible.
+- 01:25:21 "David M" rendered David Mark (confirmed 01:26:04); "Solo" and "Paul" kept as heard, identities uncertain.
+- 01:28:14–01:30:33 "ado/error/aero" idol or idol priest brought against a tenant rendered generically; no deity named without an audio check.
+- 01:30:56 "opera" rendered okpa by context; 01:31:47 "what you zone to them" rendered "what you release to them", uncertain.
+- 01:33:24–01:33:46 grandmother illustration rendered by sense (specialist in children and rashes; paternal grandmother).
+- 01:35:18 "June activity coming right now" unintelligible, omitted. 01:36:35 "mommy yog" rendered "Mummy" only; name not expanded.
+- 01:39:18 Leviticus 17:11 wording garbled/reversed in captions; standard sense given and flagged in scriptures.md.
+- 01:40:55 "ion zoe" kept close to captions; likely aionios zoe (eternal life).
+- 01:42:14 "my father, my father" rendered to standard "My God, my God" (Matthew 27:46); "engineer" rendered "you", uncertain.
+- 01:44:57 Joseph Prince phrase rendered "wrong believing produces wrong living"; decode uncertain.
+- 01:45:22 feared man's name unrecoverable; rendered generically, no name invented.
+- 01:46:35 "rocka in the dream" rendered cockroach in the dream by sense.
+- 01:54:28–01:55:17 mad woman at the junction illustration rendered by sense; details uncertain. "Pine wine" = palm wine throughout; dry gin substitution decoded from the upgrade list.
+- 01:56:44 "follow-come gift" and 01:57:31 "faithometer" kept as his Nigerian English coinages; oat bonanza illustration rendered by sense, place name omitted.
+- 01:59:32 "a Ron's girl" rendered "a runs girl".
+- 02:00:14 "Propagane" omitted; Satan as marketing manager rendered by sense. Ellipsis joins at the chunk boundaries (01:59:58/02:00:02 and 02:39:58) completed into full sentences.
+- 02:03:58 names Anambra, Awka, Chinuo and "KB" rendered Kogi, spellings uncertain.
+- 02:08:06 "Bishop David in the year 2012 2010 122" rendered 2012; surname not supplied, as captions give only Bishop David.
+- 02:09:44 "Helen Jacker" nickname kept as heard; meaning uncertain.
+- 02:12:15 figures 50,000 / 40,000 / 53,000 as captioned; currency not stated.
+- 02:17:01 Ubaga/Udi place names as heard; 02:18:42 Joe and Clara names in the boxing demonstration uncertain.
+- 02:22:42 "club of light" rendered "globe of light", uncertain.
+- 02:29:44 "evangelist that baba in with white hair" rendered Evangelist Babalola — uncertain identification, verify or generalise before quoting.
+- 02:31:21 "Tomoto, I'm from Botswana" healing-school testimony name uncertain.
+- 02:36:32 car CD figures as captioned, uncertain.
+- 02:45:20–02:46:02 "psychologists… we stamp, it is done" interlude ambiguous and skipped as ministration (see notes.md).
+- 02:48:06 "earth spirit in the name of solution… escalating faith" rendered as spoken by sense; "escalating faith" may be a mis-hearing. "Student in Jaws" decoded as Jos.
+- 02:48:48–02:49:26 Ebola/Yoruba joke and unnamed Lagos prophet rendered by sense; exact wording uncertain.
+- 02:50:29 captions' "Roman" decoded throughout as rumour, confirmed by the recaps at 03:04:51 and 03:14:39.
+- 02:51:04 "professor" rendered "a person"; the unnamed rebel woman and her office detail uncertain.
+- 02:53:16–02:53:35 car-giving and sowing closing lines rendered by sense; exact final sentence uncertain.
+- 02:55:51 "Apostle Daniel" as captioned; surname not given.
+- 03:09:55–03:10:02 property-sharing warning fragmentary across a chunk join; rendered by sense.
+- 03:10:53–03:11:48 Union Bank/MTN credit retorts and the repeated "2K chum" borrowing rendered by sense.
+- 03:12:19 "Uncle Richard" in America as captioned, unverified; "pencil-light Camry" kept as the Nigerian car term.
+- 03:13:20–03:13:50 salon/biscuit illustration rendered by sense; the child is not identified in captions.
+- Scripture reference discrepancies kept true and noted: Ezekiel 3 named but Ezekiel 2:2 quoted (twice); Romans 10:17 last phrase misquoted in speech, standard wording given.

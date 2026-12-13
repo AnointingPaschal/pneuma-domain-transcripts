@@ -1,0 +1,85 @@
+# Notable Points — The Role of Faith in the Spirit Realm: Him That Had the Power of Death, the Measure of Faith and Faith in Rumour
+Speaker: Apostle Borngreat Clement · Uploaded 10 May 2026 · Preaching 01:14:28 – 03:14:51
+
+## Points
+- **Hebrews 11:1 is a description, not a definition** — every faith has a substance, and there is a negative dimension of faith: a man can have faith in diabolic things, made tangible by fear of death and loyalty to ordinances and testimonies.
+- **The topic: the role of faith in the spirit realm** — faith is not the physical thing; faith exists in the invisible world of thrones, dominions, principalities and powers, and a believer's faith can be partitioned toward his enemies instead of toward God.
+- **Children partakers of flesh and blood** — after the fall man stepped into the flesh-and-blood layer, and that is how Satan became powerful: dominion was yielded to him, not seized. Man's problem can only be solved by man, so God became man and entered the same environment with uncorrupted blood.
+- **Him that had the power of death** — through death Christ destroyed him that *had* the power of death. "Had" is past tense: Satan had it, and God does not deny he had it, but he no longer has it, so he now only masquerades.
+- **Accepted in the Beloved, no condemnation** — God turned His back on Christ on the cross so believers are now accepted in the Beloved, with no enmity and no condemnation in Christ; the warfare is over and we are reconciled by the blood.
+- **Put "no" before what you fear** — no weapon formed against you shall prosper, and there is no enchantment against Jacob. Men call others powerful because they already have faith in those things; stay in the circle where you hear faith, for faith comes by hearing.
+- **Higher lights** — there are greater and lesser lights; some teaching gives only lower consciousness, a rat race of helping God finish what He started, but there are higher lights to receive.
+- **Delivered from fear-of-death bondage** — people stay in bondage all their lifetime because they believe Satan can kill them. There is a fear system that runs death and a faith system that runs the God realm, and wrong teaching produces fear-driven corruption.
+- **Every man has faith** — God dealt to every man the measure of faith; faith is a follow-come gift received at the new birth, reading zero until it is exercised by hearing and reading the word. Unexercised faith produces negative faith, even calling miracles fake.
+- **The devil gives no gift** — every good and perfect gift comes from the Father. A herbalist who knows everything about you is a would-be prophet whose God-given gift Satan channelled early with conditions, milking the person's own resources and giving them back.
+- **The temptation of Jesus** — Satan offered the kingdoms of this world, which Adam had given him, and wanted Jesus to turn stone to bread: to use Himself while Satan marketed Him. Temptation is a product of you used to invite Satan to destroy you.
+- **True versus truth** — a thing can be true, like a neighbour's charm affecting shop sales, without being truth as reality; you shall know the truth. Do not give up before seven falls, for the just man falls seven times and rises again.
+- **Faith as transport, midwife and driver** — faith is the transport system of the spirit and a midwife in the realm of the spirit; with all your gifting and anointing, faith is required, and the spirit of faith must possess a man by channelling and compressing faith.
+- **Punctured faith must be pumped** — sympathisers puncture faith; like David, encourage yourself in the Lord, patching and pumping faith by quoting Scripture and worshipping instead of waiting for external comfort.
+- **Stinginess is lack of faith** — God did not spare His own Son but gave Him freely; what men call stinginess is lack of faith in the spirit realm that God can return what you give.
+- **Faith must be spoken** — faith is communication; David came against Goliath speaking in the name of the Lord. Faith verbalised is faith that sees results.
+- **Dunamis needs exousia** — inherent power is useless without responding to delegated authority. The centurion, a man under authority, told Jesus to speak the word only, and Jesus marvelled at such faith; faith for the spirit realm does not need physical presence.
+- **Lay hands and let them recover** — your duty is simply to lay hand on the sick; recovering is God's part. Do not calculate shaking or fear demon transfer, for Christ in you flows like voltage.
+- **The spirit entered as he spoke** — in God's speaking a spirit enters the hearer; today the Holy Ghost is already resident, and renewing the mind powers the soul, which is the believer's own responsibility.
+- **Faith is an atmosphere** — faith can be cultivated as an atmosphere around a man; bitterness and unforgiveness from rumour stop the spirit going straight, so forgive first and then return to the altar.
+- **Belief and faith** — before faith came we were kept under the law; faith is a person, Jesus, absolute trust in the Word. Belief trusts the written word, and faith acts on what you believe.
+- **Salt drinking salt** — in the salt-water scare believers drank salt and died, forgetting they are the salt of the earth and the light of the world. Tithe is given, not paid, for God so loved the world that He gave.
+- **Faith in rumour versus faith in the Word** — it takes faith to receive rumour and act on it; channel the same energy to the word of God. Do not rush to believe evil reports, and rush to give rather than only rushing for laying on of hands.
+- **Send the word from one place** — he sent forth His word and healed them. Release faith and deliver from one place, follow fathers, and do not buy into family-deliverance digging; that makes a man a Pentecostal herbalist.
+- **Money lenders and contentment** — money lenders work on the principle of witchcraft, with a deadline spell that keeps the gain running. Be content, hear from God, be yourself, and do not compete; borrowing progresses from small credit to bondage, while God provides even a child's biscuit free of charge.
+- **The church he wants to pastor** — a church where members wire money to those in need without being announced. Stay in the environment of God's word, with His message playing continually.
+
+## Scripture references
+- Hebrews 11:1 — "Now faith is the substance of things hoped for, the evidence of things not seen" (named and quoted)
+- Hebrews 11:2 — "For by it the elders obtained a good report" (named, quoted in part)
+- Matthew 5:13-14 — salt of the earth, light of the world (quoted in substance)
+- Colossians 1:16 — thrones, dominions, principalities, powers, visible and invisible (named, quoted in part)
+- Isaiah 54:17 — no weapon formed against you shall prosper (quoted in substance, later named)
+- Hebrews 2:12 — "I will declare thy name unto my brethren" (named and quoted)
+- Hebrews 2:13 — "I will put my trust in him… Behold I and the children which God hath given me" (quoted)
+- Hebrews 2:14 — children partakers of flesh and blood; him that had the power of death (quoted repeatedly)
+- Genesis 2:7 — man became a living soul (quoted in substance)
+- Leviticus 17:11 — the life of the flesh is in the blood (named, quoted loosely)
+- 1 Peter 1:23 — born again not of corruptible seed (quoted in substance)
+- Luke 8:11 — the seed is the word of God (named and quoted)
+- Ezekiel 2:2 — the spirit entered into me when he spake unto me (quoted; preacher named Ezekiel 3)
+- Matthew 27:46 — "My God, my God, why hast thou forsaken me?" (quoted in substance)
+- Ephesians 1:6 — accepted in the beloved (named, quoted in substance)
+- Romans 8:1 — no condemnation to them which are in Christ Jesus (quoted in substance)
+- Numbers 23:23 — no enchantment against Jacob (chapter named, quoted in substance)
+- Romans 10:17 — faith cometh by hearing, and hearing by the word of God (quoted in substance, later named)
+- Genesis 1:16 — the greater light and the lesser light (named, quoted in substance)
+- Hebrews 2:15 — delivered them who through fear of death were subject to bondage (verse numbered and quoted)
+- 1 Corinthians 1:27 — God chose the foolish things to confound the wise (quoted in substance)
+- Romans 12:3 — God hath dealt to every man the measure of faith (named, quoted in substance)
+- James 1:17 — every good and perfect gift is from above (quoted in substance)
+- Matthew 4:8-9 — the devil shows Jesus the kingdoms of the world (in substance)
+- Matthew 4:3 — command that these stones be made bread (in substance)
+- Matthew 4:7 — thou shalt not tempt the Lord thy God (quoted in part)
+- John 6:35 — "I am the bread of life" (quoted in part)
+- John 8:32 — ye shall know the truth (quoted in part)
+- Proverbs 24:16 — a just man falleth seven times, and riseth up again (quoted in substance)
+- 2 Corinthians 4:13 — the spirit of faith (in substance)
+- 1 Samuel 30:6 — David encouraged himself in the LORD his God (quoted in substance)
+- Romans 8:32 — He that spared not His own Son (quoted in substance)
+- Philemon 1:6 — the communication of thy faith (in substance)
+- 1 Samuel 17:45 — David comes in the name of the LORD of hosts (quoted in substance)
+- Mark 16:15 — go ye into all the world (quoted in part)
+- Luke 10:19 — power to tread on serpents and scorpions (quoted in substance)
+- Matthew 8:8-10 — the centurion: speak the word only (in substance)
+- Mark 16:18 — they shall lay hands on the sick, and they shall recover (quoted in substance)
+- Romans 12:2 — transformed by the renewing of your mind (chapter named, quoted in part)
+- Galatians 3:23-25 — before faith came; after that faith is come (quoted in substance)
+- Matthew 5:23-24 — first be reconciled to thy brother (quoted in substance)
+- John 3:16 — God so loved the world, that He gave (quoted in part)
+- Psalm 107:20 — He sent His word, and healed them (quoted in substance)
+
+## Key quotes
+- "Faith is not the physical thing; faith exists in the invisible world."
+- "Your faith is in your enemy, that they can kill you, and that is why you cannot sleep."
+- "Satan does not give any man a gift; he can only manage your gift and put a condition with your blood, for bringing more blood that will make you popular."
+- "Faith is a transport system of the spirit."
+- "No matter your office and your calling, no matter what God told you, faith is a midwife in the realm of the spirit."
+- "What you call stinginess is lack of faith in the spirit realm."
+- "Faith is Jesus, because faith is absolute trust in the Word."
+- "It takes faith to receive rumour and act on it. The same energy, I channel it to the word of God. I believe the word. Once it is written, I believe it and I act on it."

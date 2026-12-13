@@ -1,0 +1,102 @@
+# Notable Points — Faith as Access to the Spirit Realm: Substance, Confession and Seducing Spirits
+Speaker: Apostle Borngreat Clement · Uploaded 18 May 2026 · Preaching 39:10 – 02:32:48
+
+## Points
+- **Faith is access to the spirit realm** — Hebrews 11:1 is the anchor: the spirit realm is the believer's own realm, for that which is born of the Spirit is spirit, believers are spirit beings in the class of their Father, and God is a Spirit, so flesh cannot relate with Him without conversion; the pap illustration shows a solid thing must first be made liquid before it can receive what is liquid.
+- **Do not manipulate God's order with culture** — God chose Jacob over Esau and came for Abel, the second son, in Adam's house; you need not be number one to take God's place, and first-child-first culture must not cage what God has decided.
+- **Alignment with what God has already done** — faith is not the word of God and the word of God is not faith, but hearing the word produces faith; a man can know Scripture in his brain and have no result, because faith is a spiritual activity in the realm of the spirit.
+- **Doctrine is culture** — doctrine is the usual way a people do things, as at a family dinner table; God separates whom He wills, as He separated Barnabas and Saul and chose Paul despite his record, and the generations of Jacob are headed through Joseph, not Reuben the firstborn.
+- **Death and hell are temporary entities** — Revelation 20:14 shows death and hell cast into the lake of fire; they are temporary folders, like a mobile toilet, while the lake of fire is permanent, so believers must win souls and not let Satan recruit people to his final destination.
+- **Faith is a substance already existing** — faith is not trying to become; faith is establishing what already exists. Faith is now and hope is in the future, and what is hoped for is pulled from the future into now as substance in the invisible realm.
+- **"In the beginning" is inside God** — the Beginning is a personality, God Himself; John entered the same encounter as Moses and wrote "In the beginning was the Word" according to his civilisation, and creation came out of the substance already in God.
+- **Your job, spouse and healing already exist** — by Him were all things created, visible and invisible, thrones, dominions, principalities and powers; the womb and the job existed before manifestation, as a university existed before it employed a woman, so alignment and environment matter and Satan pulls people out of place.
+- **Be careful with your desires** — the desire of the righteous shall be granted, and desires pull substance in the spirit, even coding traits into a child; the spirit of the age in the air, the prince of the power of the air, pulls young people through fashion and identity, so men ought always to pray and keep contact with heaven.
+- **Grace, not a virgin-hunting doctrine** — Boaz would not condemn Ruth the Moabitess, for his own mother was Rahab; others refused her under the law, but God had not rejected him, so marriage must not be governed by a selfish doctrine that condemns whom God has received.
+- **The black man is not disadvantaged** — God's image and likeness is inside you; many of the most intelligent scientists in America are Africans, and if both Adam and Eve were white people, genetics could not produce all these colours.
+- **Enjoy life now** — in the new heaven and new earth there is no more sea and only one river of water of life, so there will be no beach; enjoy beaches and marriage now, for it is not a sin, and do not marry wrongly in the name of the will of God.
+- **The believer is the original water spirit** — out of his belly shall flow rivers of living water; fake water spirits torment only those ignorant of their identity, for the believer is in charge of the river inside him.
+- **None shall want her mate** — who you marry is already a substance and God engineers meetings; affliction shall not rise up the second time where discipline and boundaries are kept, for the problem is often the person, not the phone number given.
+- **Faith without works is dead** — belief must have backing action: call those things which be not as though they were, join the unit, go physically, and speak to the mountain, for the law of faith is speaking.
+- **God said, "Let there be light"** — He was not forming light but announcing light already substance in His realm; God saw the light that it was good before He spoke, and imagination in line with the written Word creates substance for God to stamp, for nothing imagined will be restrained.
+- **Gravity is a substance** — you do not need to see it with your eye for it to exist and act; in the realm of faith you speak from that realm for substance to appear in the natural, announcing "I am rich" because He became poor that through His poverty you might be rich.
+- **Faith cometh by hearing** — pay attention is the price of hearing; what is received in eternity is spent in time, and the faith that got you born again, married or admitted will sustain you, feed you and pay school fees, for the gospel is the power of God unto salvation and righteousness is revealed from faith to faith.
+- **Escorting substance into the body** — by His stripes you were healed; the confession is escorted from the spirit realm into the soul, where it reverberates — once spoken, twice heard — until the body responds, confessing exceeding abundantly above all that we ask, God with me as a mighty terrible one, and the righteous not forsaken nor begging bread.
+- **The centurion caught the substance** — he asked Jesus only to speak the word and not come to his house, and Jesus marvelled at his great faith; check what Scripture says concerning you, for you are the head and not the tail, and pick the written substance, speak and act on it.
+- **The seventy operated by faith** — Luke 10 shows men not yet born again, without the Holy Ghost, casting out demons because Jesus sent them; He saw Satan fall like lightning before He gave them power, and if you see him falling he remains falling in your life, while your name is written in heaven.
+- **Some shall depart from the faith** — 1 Timothy 4:1 does not mean ceasing to be born again or becoming an idol worshipper; a man can still be in church, even a pastor, yet depart from the faith, the substance, giving heed to seducing spirits and doctrines of devils.
+- **Seduction is beyond sex** — seducing-spirit reasoning about one or two bottles, painkillers or betting leads to addiction and penury; seduction is Satan luring you first into another atmosphere from your own atmosphere and then putting the blame on you, and a prophet can be seduced into saying what God did not say.
+- **Competition is a seducing spirit** — leaving your own calling to copy another man's trade because his is flourishing is seduction; a proof of a call is that people keep coming effortlessly, as the whole of Jerusalem went out to John the Baptist, so cry before God, for there is something you can do.
+- **Doctrine of God produces faith** — didaskalia is teaching; hearing God's doings lets a spirit of faith possess you. Read the Bible aloud so a second hearing activates rhema, record books and replay messages, for faith cometh by hearing and not by culture or superstitious belief.
+- **Do not forsake the gathering** — teachings that isolate believers, saying you need no man of God and it is just you and your God, contradict the assemblies of the brethren; isolation removes covering and Satan then strikes, so maintain the church and do not despise the gathering of the brethren.
+- **Phones and advisers in marriage** — phones are killing communication in marriage, and social-media marriage advisers who are themselves unmarried must not govern a home; tell yourself, "I am doing well; I am in the centre of God's will," by faith.
+- **Faith is produced from the logos** — He gave power to make wealth, and it is from the written word that faith is produced in prosperity, for healing, in the prophetic and in deliverance.
+
+## Scripture references
+- Hebrews 11:1 — "Now faith is the substance of things hoped for" (named; anchor text)
+- John 3:6 — that which is born of the Spirit is spirit (quoted)
+- John 4:24 — "God is a Spirit" (named as John chapter 4, quoted)
+- Malachi 1:2-3 — Jacob have I loved, Esau have I hated (paraphrased; cf. Romans 9:13)
+- Genesis 4:4 — God had respect unto Abel (allusion, in substance)
+- Genesis 37:1-2 — "These are the generations of Jacob" (quoted)
+- Acts 13:2 — "Separate me Barnabas and Saul" (quoted in substance)
+- Acts 9:13-15 — Ananias argues against Saul's appointment (allusion, in substance)
+- 1 John 4:4 — greater is he that is in you (allusion, in substance)
+- Revelation 20:14 — death and hell cast into the lake of fire (read aloud)
+- Genesis 1:1 — "In the beginning God created the heaven and the earth" (quoted)
+- Proverbs 10:24 — the desire of the righteous shall be granted (quoted in substance)
+- Ephesians 2:2 — the prince of the power of the air (allusion, in substance)
+- Luke 18:1 — men ought always to pray (quoted in part)
+- Matthew 1:5 — Rahab mother of Boaz, Ruth mother of Obed (allusion, in substance)
+- Revelation 22:13 — "I am the beginning and the end" (quoted in substance)
+- John 1:1 — "In the beginning was the Word" (quoted)
+- Genesis 1:2 — earth without form and void; the Spirit of God moved (quoted in substance)
+- John 1:3 — "All things were made by him" (quoted)
+- Colossians 1:16 — all things created, visible and invisible (quoted)
+- Acts 1:4 — tarry in Jerusalem (quoted in substance)
+- Ephesians 1:18 — eyes of your understanding enlightened (allusion, in substance)
+- John 1:14 — "And the Word was made flesh" (quoted)
+- Revelation 22:1 — pure river of water of life (read; he verbally said Revelation 20:14)
+- Revelation 21:1 — new heaven and new earth; no more sea (quoted in substance)
+- John 7:38 — out of his belly shall flow rivers of living water (quoted in substance)
+- Isaiah 34:16 — none shall want her mate (quoted in substance)
+- Nahum 1:9 — affliction shall not rise up the second time (quoted)
+- James 2:17 — faith without works is dead (quoted)
+- Romans 4:17 — calleth those things which be not as though they were (quoted)
+- John 18:36 — "my kingdom is not of this world" (quoted)
+- Acts 10:38 — Jesus healing all oppressed of the devil (quoted in substance)
+- Mark 11:23 — say unto this mountain (quoted in substance)
+- Genesis 1:3 — "And God said, Let there be light" (quoted)
+- Genesis 11:6 — nothing will be restrained from them which they have imagined (quoted in substance)
+- Genesis 1:4 — God saw the light, that it was good (quoted in substance)
+- Exodus 3:2 — the burning bush (allusion, in substance)
+- 2 Corinthians 8:9 — he became poor, that through his poverty ye might be rich (quoted in substance)
+- Romans 10:6-8 — the righteousness which is of faith speaketh (quoted in substance)
+- Romans 1:16-17 — not ashamed of the gospel; from faith to faith (named, quoted)
+- Romans 10:17 — faith cometh by hearing (named, quoted)
+- Isaiah 53:5 — with his stripes we are healed (quoted in substance)
+- Psalm 62:11 — once spoken, twice heard (quoted in substance)
+- Ephesians 3:20 — exceeding abundantly above all that we ask (quoted in substance)
+- Jeremiah 20:11 — the LORD is with me as a mighty terrible one (quoted in substance)
+- Psalm 37:25 — not seen the righteous forsaken (quoted in substance)
+- Deuteronomy 28:13 — the head, and not the tail (quoted in substance)
+- Matthew 8:8-10 — speak the word only; great faith (allusion, in substance)
+- Romans 10:18 — their sound went into all the earth (read)
+- Luke 10:1 — the Lord appointed other seventy also (named chapter, read)
+- Luke 10:17-20 — devils subject; Satan fall; I give unto you power; names written (quoted)
+- John 19:30 — "It is finished" (quoted)
+- 1 Timothy 4:1 — some shall depart from the faith, seducing spirits (named, quoted)
+- 1 Timothy 5:23 — take a little wine for thy stomach's sake (paraphrased)
+- Matthew 3:5 — all Jerusalem went out to John the Baptist (allusion, in substance)
+- John 3:16 — "For God so loved the world" (quoted as reading example)
+- Hebrews 10:25 — not forsaking the assembling of ourselves together (allusion, in substance)
+- Deuteronomy 8:18 — he giveth thee power to get wealth (allusion, in substance)
+
+## Key quotes
+- "Look up at me: faith is not trying to become; faith is establishing what already exists in a situation."
+- "So faith is not the word of God, and the word of God is not faith, but the hearing of the word can produce faith."
+- "You can have all the Scripture you are quoting, read all the concordance, and yet have no result in your life, because the dimension of the operation of faith is a spiritual activity in the realm of the spirit."
+- "Listen, do not be stupid with God."
+- "That means faith is a substance which is in the invisible realm, in the realm of the Spirit, and God has already created these things."
+- "Men cannot sustain what faith birthed, because faith is a spiritual entity."
+- "It is from the logos, the written word, that faith is produced in prosperity."
+- "Faith is produced for healing. Faith is produced in the prophetic. Faith is produced in deliverance."

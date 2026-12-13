@@ -1,0 +1,132 @@
+# Notable Points — Redemption: The Picture, the Kinsman-Redeemer and the Voice of Faith
+
+Speaker: Guest minister (name not stated in the captions) and Apostle Borngreat Clement · Uploaded 17 May 2026 · Preaching 43:43 – 03:25:26
+
+## Points
+- **An eighteen-hour course on redemption** — the guest minister, who had also taught the first service, resumes the picture of redemption and says he will not repeat what was taught earlier.
+- **Jesus taught complex truth simply** — modern teaching makes simple truth complex until even the most advanced cannot understand; if a man does not understand, he cannot function in it.
+- **Thank the shepherd God gave you** — the guest minister thanks the Apostle who has been feeding the congregation; when God gives a shepherd, thank God.
+- **The Good Samaritan is the picture** — wounded humanity was rescued by Jesus the Samaritan and brought to an innkeeper — the ministry of pastors, through whom the Holy Spirit works; many innkeepers instead wound and confuse those God brings.
+- **Pastors are hunted while politicians are honoured** — pastors are slandered on the internet and in danger, yet people cherish those who impoverish them; the wounded must not go back to insulting the God who heals them.
+- **Redemption defined** — buying back what is rightly God's but presently in another's possession, whose claim must be paid; separation from God is death.
+- **Spirits operate by principle** — the earth and the spirit realm run on principles, not sentiments — anointing oil does not produce a bank alert by itself, and lottery money blows away without principle.
+- **Salvation had to be legal** — an unclean man cannot redeem himself, as the donkey was redeemed with a lamb; every requirement had to be satisfied so God would be just in justifying the sinner.
+- **Blood from Genesis** — God clothed Adam with animal skin, introducing shedding of blood; the two goats of atonement made separated people one and gave the priest legal right to declare a man not guilty.
+- **Death reigned from Adam to Moses** — sin entered by one man and death passed on all; God does not kill — death, empowered as sin's consequence, was killing, and God paid no ransom to Satan.
+- **Blood stopped death's reign** — Moses introduced atonement; when death met the Passover blood it could not enter, and if goat's blood did that, how much more the Lamb's.
+- **Balaam could not curse the blessed** — God saw the blood, not Israel's iniquity, though they were stiff-necked; the camp around the tabernacle formed a cross, with Judah, praise, at the eastern gate.
+- **Not silver and gold** — believers were redeemed with the precious blood of the Lamb, so ancestral-curse preaching that makes a believer suffer for a parent's deed abuses Christ's death.
+- **God blessed man first** — before any witch doctor is hired, God has blessed the believer, and that blessing cannot be reversed.
+- **Acknowledge what you have** — Philemon 1:6 — epignosis, complete knowledge; redemption, deliverance and prosperity are already in the believer, and only what is acknowledged is experienced.
+- **Stop fighting a finished battle** — weapons are not carnal; machete war services and annual curse-breaking lose before they begin, as Adam lost what he had by reaching for what Satan promised.
+- **We have redemption** — Ephesians 1:7 in the present tense; looking for what you already have is an endless journey.
+- **He has broken the gates** — Psalm 107 is past tense — singing 'iron breaker, come and break' keeps people waiting in fear; Peter's iron gate opened of its own accord, and Moses only had to stretch out the rod.
+- **To him that hath** — acknowledging healing and prosperity brings more; thinking poverty brings poverty.
+- **One with God** — atonement removed the separation; iniquity has been paid for, and no one can say it still separates the believer.
+- **Blood at the mercy seat** — neither circumcision blood nor Gethsemane sweat redeemed man; the ark held broken law, despised manna and the rod of striking, covered by the mercy seat where the high priest dropped the blood.
+- **Struck once, now speak** — Christ the Rock was struck once; believers speak to the Rock instead of a ministry of striking with objects.
+- **Seated at the heavenly mercy seat** — Jesus ascended and sat down, His resurrected life covering all disobedience; believers are priests, Christ the high priest lives forever seated.
+- **The camp and the four creatures** — the tribal standards — lion, ox, man, eagle — picture heaven's creatures and the four Gospels; the shadow gives confidence the price was paid.
+- **Wrath satisfied** — religious editors of the hymn still read before the cross; Isaiah 53 then Isaiah 54 — God swore never to be angry again.
+- **Job's daysman** — Job longed for a mediator who could lay a hand on both God and man; the mediator must be both God and man, and Jesus alone qualified, becoming flesh and laying down His will.
+- **Abraham saw His day** — Genesis 22 was God's drama: He would provide Himself a lamb, the lamb would die and rise, and Abraham expected to return with Isaac.
+- **The kinsman-redeemer** — from Ruth: the redeemer must be blood-related, able to pay, and willing; Boaz, son of Rahab, accepted Ruth the Moabite when the law, the nearer kinsman, declined her.
+- **Four roles** — buy back the land, marry the widow and raise offspring under the levirate law, and fourthly avenge the blood — Jesus destroyed him who holds the power of death.
+- **Know it and say it** — settled in heaven, becoming on earth: acknowledge all you have in Christ, and let the redeemed say so — if you don't say it, you can't possess it.
+- **Voice-activated kingdom** — everything in the kingdom is word and voice activated; a closed mouth is a closed destiny, and Romans 10 shows believing and confessing as the way to partake.
+- **Apostle's closing charge: study redemption** — go back and study the message in detail; law preachers produce rules, not reality, and ignorance — not deliverance — is many ministers' problem.
+- **Know the order** — charm-digging and oil-selling ministry will be stopped; members and pastors of Domain must know the order of the Spirit and not copy for money.
+- **Consistency and capacity** — stay consistent, keep one spiritual father, do not rush to become a general overseer; Jesus puts a man in an office with capacity in it.
+- **Consecration and climate** — an entertainer will miss the prophetic; cut men off and God, the lifter of men, promotes you; God turns a man into a climate, not weather.
+- **Working of miracles and partnership** — healing is worked patiently, as in Pastor Chris's healing school; grace that gathers the world should be partnered with, not argued with.
+- **Giving without fear** — lack of faith is equal to stinginess; if you trust God can return it, there is nothing you will not freely give.
+- **Come boldly** — redemption makes us come boldly to the throne; a name can deceive — it is the operation in a place, not its name, that matters.
+- **Grace without struggle** — financial grace makes men do things without struggle; begging in ministry shows a man does not know who called him.
+
+## Scripture references
+- Luke 10:30-35 — wounded man, Samaritan and innkeeper as picture of humanity, Jesus and pastors (quoted in substance)
+- Isaiah 59:1-2 — iniquities have separated you from God (quoted)
+- Exodus 13:13 — donkey redeemed with a lamb (quoted in substance)
+- Genesis 3:21 — coats of skins for Adam and his wife (quoted in substance)
+- Leviticus 16:7-10 — the two goats of the Day of Atonement (quoted in substance)
+- Romans 5:12 — by one man sin entered, and death by sin (quoted)
+- Romans 5:13 — sin was in the world until the law (quoted)
+- Romans 5:14 — death reigned from Adam to Moses (quoted)
+- Romans 6:23 — the wages of sin is death (quoted in substance)
+- Numbers 32:23 — your sin will find you out (quoted in substance)
+- Exodus 12:13 — when I see the blood, I will pass over you (quoted in substance)
+- Numbers 23:20-21 — I have received commandment to bless; He hath not beheld iniquity in Jacob (named and quoted)
+- Numbers 2:2 — every man by his own standard about the tabernacle (quoted in substance)
+- Psalm 100:4 — enter into His gates with thanksgiving (quoted in substance)
+- 1 Peter 1:18-19 — not redeemed with silver and gold, but with the precious blood of Christ (quoted in substance)
+- Genesis 1:28 — God blessed them (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted in substance)
+- Philemon 1:6 — the communication of thy faith effectual by acknowledging (quoted in substance)
+- 2 Corinthians 10:4 — the weapons of our warfare are not carnal (quoted in substance)
+- Genesis 3:5 — ye shall be as gods (quoted in substance)
+- Ephesians 1:7 — in whom we have redemption through His blood (named and quoted)
+- Psalm 107:15-16 — He hath broken the gates of brass (quoted)
+- Acts 12:10 — the iron gate opened of his own accord (quoted in substance)
+- Exodus 14:15-16 — why criest thou unto Me? lift up thy rod (quoted in substance)
+- Matthew 25:29 — unto every one that hath shall be given (quoted in substance)
+- Hebrews 2:11-15 — He took part of flesh and blood, destroying him that had the power of death (named and quoted)
+- Luke 2:21 — eight days were accomplished for the circumcising of the child (quoted in substance)
+- Luke 22:44 — His sweat was as it were great drops of blood (quoted in substance)
+- Hebrews 9:4-5 — the golden pot that had manna, Aaron's rod, the tables of the covenant (quoted in substance)
+- Exodus 17:6 — thou shalt smite the rock, and there shall come water out of it (quoted in substance)
+- 1 Corinthians 10:4 — that Rock was Christ (quoted in substance)
+- John 20:17 — touch Me not; for I am not yet ascended to My Father (quoted in substance)
+- Hebrews 8:5 — who serve unto the example and shadow of heavenly things (quoted in substance)
+- Hebrews 9:14 — through the eternal Spirit offered Himself without spot to God (quoted in substance)
+- Genesis 49:9 — Judah is a lion's whelp (quoted in substance)
+- Revelation 4:7 — the first beast was like a lion, the second like a calf (quoted in substance)
+- Psalm 7:11 — God is angry with the wicked every day (quoted in substance)
+- Proverbs 11:21 — though hand join in hand, the wicked shall not be unpunished (quoted in substance)
+- Isaiah 53:5 — He was wounded for our transgressions (quoted in substance)
+- Isaiah 54:9-10 — I have sworn that I would not be wroth with thee (quoted in substance)
+- Job 9:33-35 — neither is there any daysman between us (named and quoted)
+- Job 10:1-2 — shew me wherefore Thou contendest with me (quoted in substance)
+- John 1:14 — the Word was made flesh, and dwelt among us (quoted in substance)
+- Philippians 2:6-7 — being in the form of God, He took upon Him the form of a servant (quoted in substance)
+- Job 19:25 — I know that my Redeemer liveth (quoted)
+- Genesis 22:5-8 — I and the lad will go yonder and worship; God will provide Himself a lamb (quoted)
+- John 8:56 — your father Abraham rejoiced to see My day (quoted)
+- Hebrews 11:19 — accounting that God was able to raise him up, even from the dead (quoted in substance)
+- 1 Samuel 2:6 — the LORD killeth, and maketh alive (quoted in substance)
+- John 10:34-35 — is it not written in your law, I said, Ye are gods? (quoted in substance)
+- Leviticus 25:25 — if any of his kin come to redeem it, then shall he redeem it (named and quoted)
+- Mark 10:45 — the Son of man came to give His life a ransom for many (quoted in substance)
+- John 10:17-18 — I lay down My life, that I might take it again (quoted in substance)
+- Matthew 26:39 — not as I will, but as Thou wilt (quoted in substance)
+- Deuteronomy 25:5-6 — her husband's brother shall take her to him to wife (quoted in substance)
+- Genesis 38:8-10 — Onan knew that the seed should not be his (quoted in substance)
+- Deuteronomy 23:3 — an Ammonite or Moabite shall not enter into the congregation of the LORD (quoted in substance)
+- Matthew 1:5 — Booz begat Obed of Ruth (quoted in substance)
+- Numbers 35:19 — the revenger of blood himself shall slay the murderer (named and quoted)
+- Psalm 119:89 — for ever, O LORD, Thy word is settled in heaven (quoted)
+- Genesis 17:5 — a father of many nations have I made thee (quoted in substance)
+- Psalm 107:2 — let the redeemed of the LORD say so (named and quoted)
+- Matthew 28:6 — He is risen, as He said (quoted in substance)
+- Romans 10:9 — if thou shalt confess with thy mouth the Lord Jesus (named and quoted)
+- Romans 10:5 — the man which doeth those things shall live by them (named and quoted)
+- Romans 10:6 — say not in thine heart, Who shall ascend into heaven? (named and quoted)
+- Romans 10:7 — who shall descend into the deep? (quoted in substance)
+- Romans 10:8 — the word is nigh thee, even in thy mouth, and in thy heart (named and quoted)
+- 2 Corinthians 5:21 — He hath made Him to be sin for us, who knew no sin (quoted in substance)
+- Psalm 3:3 — Thou, O LORD, art my glory, and the lifter up of mine head (quoted in substance)
+- Hebrews 4:16 — let us therefore come boldly unto the throne of grace (quoted in substance)
+
+## Key quotes
+- "Jesus taught His own complex truth in a simple way, and you are teaching a simple truth in a complex way."
+- "God does not kill. It was death that was killing."
+- "If you cannot acknowledge it, you can never experience it."
+- "you can be redeemed and be enslaved if you don't know."
+- "If you don't say it, you can't possess it."
+- "In the kingdom, everything is word activated."
+- "A closed mouth is a closed destiny."
+- "what you confess becomes your reality."
+- "Climate is not weather."
+- "Lack of faith is equal to stinginess."
+- "A name can deceive us."
+- "Begging people in ministry is a sign that you do not know who called you."
+- "Cut men off, and God will begin to promote you. He is the lifter of men."

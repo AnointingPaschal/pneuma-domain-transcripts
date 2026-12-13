@@ -1,0 +1,51 @@
+# Corrections / uncertain decodes — Queue 712
+
+Caption quality: generally good through the teaching (32:24–02:14:23), with ALL-CAPS emphasis in loud passages; poor in the worship opening (02:32–20:52, skipped), in Pidgin illustrations, and in the closing general talk after 02:15:52 (skipped). A caption gap at about 33:18–35:28 apparently covers the public reading of John 15. 9 [unclear] markers in the body. Decodes below were rendered by sense from context; uncertain names and figures are flagged, never silently guessed.
+
+## Significant decodes by sense
+- Speaker's name: captioned only as "Pastor M" at 02:20:06 in the closing thanks; no fuller name is recoverable from the captions, so she is credited as heard. Verify before renaming.
+- 36:25 "faith vine" rendered "fake vine" (contrast with the true vine); confident by sense.
+- 39:46 "y is like that too" rendered "Yam is like that too" (climbing plant context); uncertain, could be another plant name.
+- 40:15 "THE HEROES" rendered "the huios" (mature sons, immediately glossed as such); fairly confident.
+- 41:47–41:52 "He did not purge occurred an old charming leg" unintelligible; rendered [unclear] before the Bartimaeus sentence. Weak spot.
+- 41:52 "blind Bimios" rendered blind Bartimaeus; confident. The same allusion at 01:59:29 captioned "blind Bimians/bats".
+- 43:52 "Aro / sayro / a hero" rendered the Greek airo; confident.
+- 45:44 and 46:08 "purchased / p you" rendered "purgeth / prune you"; confident.
+- 51:02 "habalist" rendered herbalist; confident.
+- 54:04–54:28 Pidgin illustration (hit leg, driver, "Sophia will say… not be me") partly unintelligible; rendered by sense with [unclear] markers. Weak spot.
+- 56:31–56:36 "that you small small" (gesture phrase) rendered [unclear]. Weak spot.
+- 58:45 "do somebody worker" rendered "wronged somebody" by sense; uncertain wording.
+- 59:58–60:01 join: her sentence breaks off at "now we can say that we are" and resumes with the branch illustration; the incomplete clause was dropped so every sentence is complete.
+- 60:43 "Hebrews 14:10" rendered Hebrews 4:10, named correctly at 60:34.
+- 61:56 "stop walking" rendered "stop working"; 62:15 "see from your works" rendered "cease from your works"; 62:43 "he has B the consequences" rendered "borne the consequences".
+- 63:24 resting line rendered by sense ("some people will never say 'I am resting' and rest forever"); weak, check audio.
+- 64:05–64:28 "Pentecostal importers and exporters… God will because of Jesus": verbs supplied by sense; exact wording weak.
+- 69:41 "Tinibu inok" rendered "Tinubu in Aso Rock" (protection context); plausible, flagged.
+- 70:00 "my life is healed with Christ" rendered "hid with Christ" (Colossians 3:3).
+- 72:35–72:38 "that commun that this is working" rendered "that is the communion that is working"; weak.
+- 73:11 "put you in a cover" rendered "put you in a coffin" (dream context); uncertain, could be "cover".
+- 01:14:23 and 01:15:23 "Pastor Bong/Bongra" rendered Pastor Borngreat; 01:14:35 uncle's name unintelligible, the [unclear] there.
+- 01:15:52 "binding might just give you P" rendered "give you a slap" by sense; weak. 01:16:18 small-person illustration rendered by sense; weak.
+- 01:16:58 "Rama" rendered "Rhema" as an example name; 01:18:50 "dang" rendered Dangote.
+- 01:21:56 "Pipifa's wife" rendered Potiphar's wife; confident.
+- 01:23:42–01:23:53 garbled mindset passage compressed to its clear sense; weakest paragraph in this span, check audio.
+- 01:24:39 "new domain" rendered Pneuma Domain; 01:27:53 "Shedrach, Mishapad" rendered Shadrach, Meshach and Abednego.
+- 01:32:59 "Worms don't come to [unclear]" — a place or event name is unintelligible; [unclear] kept. 01:34:50 "you have not crossed [unclear]" likewise.
+- 01:37:08 a name or title was evidently withheld or garbled ("let me not call the judge bishop loy please"); rendered by sense, name omitted.
+- 01:38:11 groundnut from "granat/granola"; confident. "Our father" delivered from Coke and "Mummy" who likes Coke kept as spoken, identities not named.
+- 01:43:29 "forty-second generation" kept as spoken, though she then argues the last set counts thirteen plus Christ.
+- 01:44:46 "pregnant with Jesus" in the captions is a mishearing of a child's name; rendered "pregnant with [unclear]".
+- 01:47:12 "Faithful" apparently a named hearer; possibly a name, uncertain. 01:47:21 "APOSTLE BOND" rendered Apostle Borngreat; uncertain decode.
+- 01:48:49 "ancestral spirit" from "NO SENSE SPIRIT" and 01:49:13 "Africans pray too much" from "buy too much", both by sense.
+- 01:49:43 "Kenneth" — surname unintelligible and omitted; the fifth-generation story is otherwise clear.
+- 01:51:53 "Jeconiah" from "cona", by sense of the curse and children story (Jeremiah 22:30).
+- Andrew Wommack (01:33:45, captioned "Andrew Wak") and Sophia (01:35:54) are confident decodes. Her coinage "humbility", contrasting false humility, is kept as spoken.
+- 01:59:58–02:00:01 join: "In First Corinthians 3, He…" completed from the next sentence as "In First Corinthians 3, He said, all things are yours", and cited as 1 Corinthians 3:21, not 3:2 as the caption fragment suggested.
+- 02:00:57 "sleeping around two men" rendered "was sleeping around"; the tail is probably caption noise and the illustration's sense is clear.
+- 02:03:48–02:04:11 desires-aligning and filtering-system lines rendered by sense; exact wording uncertain.
+- 02:05:28–02:05:50 cutlass and kitchen-knife Pidgin illustration partly garbled; rendered by sense. Weak spot.
+- 02:09:39 "first Corinthians" for Moses' veil is actually 2 Corinthians 3:13; the true reference is kept in scriptures.md and the discrepancy noted.
+- 02:11:25–02:11:30 unintelligible aside omitted before the re-reading of Romans 5:8.
+- 02:12:55–02:13:05 her John 13 verse numbering conflates verses 3–5; the content is rendered without forcing her verse number.
+- 02:13:58 "it is about us" kept as spoken, though "about Him" may be intended; flagged.
+- Names in the skipped closing talk ("Pastor M", "Matias/Martin", PFN chairman) are garbled in the captions and none of that talk is transcribed; decodes there are indicative only.

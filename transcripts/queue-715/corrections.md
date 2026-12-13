@@ -1,0 +1,47 @@
+# Corrections / uncertain decodes — Queue 715
+
+Caption quality is poor in places: Nigerian English and Pidgin are badly misheard, names and figures are garbled, and there is a one-minute caption gap at about 01:29:49–01:30:50. Scripture quotations were completed to standard wording where the reference was identifiable. Significant decodes, rendered by sense unless stated:
+
+- 43:54 "shout the way to pepper them now" kept as heard; exact playful phrase uncertain.
+- 45:58 "thank Apostle Apostle" — name after "Apostle" not recoverable; rendered "thank Apostle."
+- 49:22 "giving them everybody" rendered "giving them heavy burdens"; 49:38 "already scarlet" rendered "already a skeleton"; both uncertain.
+- 51:09 detox/toxin passage and 52:22 "danger spaceship" (dropped) — sense recovered only roughly.
+- 53:38 barrack "goat" rendered "goat pen"; 54:15 rendered "a God that you have been insulting" / "will not be in vain"; uncertain.
+- 56:58 "spirits don't play calo" rendered "spirits do not play games"; game name unclear.
+- 57:48 anointing-oil/bank-alert illustration decoded by sense; "in 9 Z" dropped as unclear.
+- 59:42 lottery illustration decoded by sense ("that is how the money blows"); exact words uncertain.
+- 61:59 atonement decoded as making separated people one ("at-one-ment"); partly uncertain.
+- 62:58 "if you didn't see this week" rendered "if you did not sin this week"; "hotel" phrase dropped.
+- 63:35 Pidgin two-goats joke decoded by sense; exact words uncertain.
+- 65:19–67:06 volunteer stage business and pastor-size joke omitted; pastor's name unclear.
+- 67:39–68:07 heavily garbled ransom-to-Satan argument; only the recoverable sense kept. A possible Hebrews 2:15 allusion there is unconfirmed and not asserted.
+- 01:10:01 "death did not rain" rendered "death did not reign" (homophone throughout).
+- 01:12:28 "cause/winch/Balam" rendered curse/witch/Balaam; Balak left as "the king".
+- 01:15:31 "Steve naked" rendered "stiff-necked".
+- 01:16:45 "Numbers 1 from 47 all through 42" garbled; camp chapters rendered generally.
+- 01:18:18–01:18:43 tribe list garbled; standard Numbers 2 arrangement followed — verify against audio if exact spoken order matters.
+- 01:20:48 "Genesis 39 say and God bless them" decoded as Genesis 1:28 by wording.
+- 01:23:36 "post service" rendered "first service" from context; flagged.
+- 01:24:26 "FILIMON" rendered Philemon; "epicnosis" rendered epignosis.
+- 01:29:06 Ephesians verse number not captioned; Ephesians 1:7 by wording.
+- 01:30:50 chunk opens mid-sentence after the caption gap; paragraph begun at the first complete sentence.
+- 01:32:29 unintelligible sung fragment omitted.
+- 01:39:34 "blood on the cross cannot save fire" rendered with [unclear]; final word not guessed.
+- 01:43:20 "come with holy boy" rendered "holy water [unclear]" (possibly holy oil).
+- 01:44:24 village picture rendered [unclear] (possibly herbalist/shrine).
+- 01:47:27 "to guide that what I have done" rendered "to guarantee that what he has done will manifest"; uncertain.
+- 01:51:23 hymn "lie" rendered "line"; 01:52:21 offering appeasing anger decoded by sense ("scapegoat" not certain).
+- 01:54:56 "this man" throughout rendered "daysman" (Job 9:33).
+- 02:02:02 eighteen-hour-course fragment omitted as incomplete.
+- 02:09:15 Hebrew word for redeemer inaudible; not supplied as his word.
+- 02:15:18 prayer-house name uncertain and omitted; 02:15:54 hospital illustration decoded by sense.
+- 02:18:59 "liver/liberate marriage" rendered levirate marriage; 02:19:38 "Hona" rendered Onan.
+- 02:31:09, 02:35:39, 02:44:04 "harist/hal ist/habist" rendered herbalist; 02:35:43 "attention" rendered incantation, uncertain.
+- 02:31:45 "things that God forbids that life permits" kept close to captions; exact contrast unclear.
+- 02:37:08 "principle of homology" rendered principle of confession.
+- 02:42:55 and 02:43:31 unintelligible clauses omitted, surrounding complete sentences kept.
+- 02:56:35 spiritual father's name unintelligible, so unnamed; 02:56:41 first conference rendered 2008 or 2009 as captioned.
+- 03:02:37 place/church name unintelligible and omitted; 03:02:51–03:03:48 fragments omitted as unintelligible.
+- 03:08:40 "enter Sus" rendered "enter [unclear]".
+- 03:09:16 account/giving aside partly unintelligible; only the clear sense kept.
+- Figures kept as spoken: hotel fee forty-five thousand; "over three hundred million pastors" for the Global Ministers' Classroom.

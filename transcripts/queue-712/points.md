@@ -1,0 +1,102 @@
+# Notable Points — Abiding: The True Vine, Rest and the Consciousness of Christ in You
+Speaker: Pastor M (name not stated clearly in the captions) · Uploaded 14 May 2026 · Preaching 32:24 – 02:14:23
+
+## Points
+- **Abiding, from John 15** — the study is titled "Abiding"; even "May the Lord bless His word" is religious language, because the word of God is itself the agent of blessing and God does not need to bless His word.
+- **The true vine and the husbandman** — Jesus is the true vine, a climbing plant without a strong stem, not the cedar of Lebanon; the Father is the husbandman who tends, keeps and directs Him, and Jesus' part was to grow and remain, trusting the Father's placement, course and decisions. Jesus' Father is the believer's Father too.
+- **Sons trust the husbandman's direction** — as many as are led by the Spirit are the sons of God, the mature sons who believe the husbandman's decision is best; sons manifest and lay hold of the treasures of the kingdom that the husbandman knows.
+- **The light of the world** — Jesus was the only light shining on earth and every demon saw it, yet none could attack Him and no retaliation followed His healings; believers are now the light of the world, in charge of their territory.
+- **Lifted up, not cut off** — the Greek word rendered "taketh away" in John 15:2 means to raise up, elevate and lift up; a fruitless branch on the ground is lifted and hung where it can bear fruit, because God does not cast away His child, and an attached branch is born again but not yet manifesting as a son.
+- **Purged from guilt** — every branch that bears fruit He purges, pruning and cleansing it from guilt and condemnation so it can bear more fruit; the Holy Spirit helps the fruitful overcome guilt.
+- **Abide means continue to be** — to abide is to remain, to attach and to continue to be, a continuous consciousness of living in Christ and Christ in you, not stepping in during morning prayer and stepping out afterwards; it comes from understanding the word and the finished works.
+- **Guilt is the devil's airport** — God has never left His children; believers seem to leave through guilt when they miss self-set targets, and the devil dwells in condemnation, an airport built through lack of knowledge.
+- **In Christ is a home you cannot leave** — at the new birth you stepped into Christ, and children of God cannot cease to be His children; who you are is not determined by what you do, and believing right comes before acting right. The branch did not beg the vine to take it; the vine gave birth to the branch.
+- **Rest and the finished works** — whoever has entered into God's rest has ceased from his own works as God did from His; you cannot please God, God is already pleased, and you enjoy, achieve and manifest in the kingdom by resting. Labouring to enter proves you have not entered.
+- **Father in Jesus in you** — Jesus lived in the consciousness of John 14:20: I am in my Father, you are in me, and I am in you; when Christ came in He came in with the Father, so this body carries divinity, is not ordinary, and is untouchable where it lives. The Holy Spirit in one person is no bigger than in another; the difference is consciousness, and we activate the realm of the Spirit by consciousness.
+- **Fruit by abiding** — the branch bears fruit only by abiding in the vine; the fruit of the Spirit is one fruit, not money, borne by consciousness rather than mechanical effort, and to destroy a habit people must be taught how to abide. Peace is not the absence of trouble but the ability to keep looking unto Jesus in the face of trouble, as Jesus slept in the storm.
+- **Joseph's consciousness** — Joseph refused Potiphar's wife because he was conscious God was with him, not from law or fear of punishment; right believing gives birth to right actions.
+- **Longsuffering under a hard word** — Shadrach, Meshach and Abednego would not bow whatever the outcome; in October 2019 in Abuja she was told the Lord would take the child they had brought for healing prayer, and authority over her kept her peace, she did not get depressed, and like David she did not stop praying, because prayer changes the one praying even before the answer comes.
+- **Gentleness, meekness and temperance** — humility is accepting and saying what God has said about you, worthy and rich, before it manifests; calling yourself a worm is "humbility," not humility. Temperance is self-control in dressing, feeding, talking, emotions and habits, being in charge of yourself rather than controlled by any addiction.
+- **Jesus knowing** — Jesus knew the Father had given all things into His hands and that He had come from God; the Father has equally given all things to believers, who come from God and not merely from family, and consciousness activates the result, so she sets phone reminders: "I come from God; all things are mine; I am in Christ, Christ is in me."
+- **The fourteenth generation** — Matthew 1 counts fourteen generations three times, but the last set names thirteen; Jesus is the thirteenth and Christ the fourteenth, so stepping into Christ completes the genealogy and whatever is not in Him, diabetes, hypertension or money problems, cannot be found in you. A pattern cannot follow you into Christ, because patterns are not born again.
+- **A new dispensation for your children** — the seed of the righteous is mighty upon the earth; believers start a righteous lineage with no ancestral spirit to bind, only angels, divine direction, peace and prosperity. Jesus' own line included Rahab, womanisers and cursed Jeconiah, yet He broke it, so break the pattern so your children will not have to break it again; a new creation is called to break limits.
+- **Read the Bible as Jesus on earth** — do not picture yourself among the eating crowd at the feeding of the multitude, or as blind Bartimaeus being healed; you are the Jesus in the account, multiplying the bread and healing, because as He is, so are we in this world. All things are yours, and a stewardship mentality reduces begging.
+- **Abiding and answered prayer** — the only condition in John 15:7 is abiding, the consciousness of carrying the Father, in which desires align with His and some prayer points become impossible; if we ask according to His will He hears us, and if He hears us He must answer, for in Christ all the promises are yes and Amen and God has never told any man no.
+- **Abide in His love** — we abide because we are sure we are loved by One who will do us no evil; fear-based messages about sin finding you out made abiding impossible under the law. Moses veiled a fading glory, but ours shines brighter and brighter, and Romans 5:8 is the proof of God's love, so do not cry all night asking Him to prove it.
+- **No "I" in abiding** — Jesus, knowing what the Father had given Him, washed the disciples' feet; a humble person understands what God has given him and does not need to prove himself. The branch cannot boast even of its fruit, because the nutrient comes from the vine; looking unto Jesus, the author and finisher of our faith, we die to ourselves. Abide. Abide.
+
+## Scripture references
+- John 15:1 — "I am the true vine, and my Father is the husbandman" (quoted)
+- Romans 8:14 — as many as are led by the Spirit are the sons of God (quoted in substance)
+- John 8:12 — Jesus the light of the world (quoted in substance)
+- Matthew 5:14 — ye are the light of the world (quoted in substance)
+- Mark 10:46-52 — blind Bartimaeus healed (alluded to, twice)
+- John 15:2 — every branch that beareth not fruit He lifteth up; the fruitful He purgeth (quoted; Greek airo expounded)
+- John 15:3 — now ye are clean through the word (quoted)
+- John 15:4 — abide in me, and I in you (quoted)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (named, quoted in part, twice)
+- John 15:10 — if you love me, obey my commandments (quoted in substance)
+- Hebrews 4:10 — entered into his rest, ceased from his own works (named and read)
+- Hebrews 4:11 — labour therefore to enter into that rest (read)
+- Hebrews 4:12 — the word of God is quick, and powerful (read)
+- John 14:20 — I am in my Father, and ye in me, and I in you (named and read, re-cited twice)
+- Colossians 3:3 — your life is hid with Christ in God (quoted in substance, not named)
+- John 15:5 — I am the vine, ye are the branches (read, referred to again)
+- Galatians 5:22-23 — the fruit of the Spirit (named and read, re-read in part)
+- Genesis 39:9 — how then can I do this great wickedness, and sin against God? (named and read)
+- Daniel 3:17-18 — even if He does not save us, we will not bow (quoted in substance, not named)
+- 2 Samuel 12:14 — the child shall surely die; David kept praying (alluded to)
+- Isaiah 41:14 — "worm" language alluded to and rejected
+- John 13:3 — Jesus knowing the Father had given all things into His hands (quoted in substance, returned to)
+- Matthew 1:17 — fourteen generations, three times (quoted)
+- Matthew 1:16 — Jacob begat Joseph, the husband of Mary, of whom was born Jesus (quoted)
+- Psalms 112:2 — the seed of the righteous mighty upon the earth (quoted in substance)
+- Jeremiah 22:30 — the curse on Jeconiah (alluded to)
+- Matthew 14:19 — the feeding of the multitude (alluded to)
+- 1 John 4:17 — as he is, so are we in this world (quoted)
+- 1 Corinthians 3:21 — all things are yours (quoted in substance)
+- John 15:7 — ask what ye will, and it shall be done unto you (named, read in part)
+- 1 John 5:14-15 — if we ask according to His will, He hears us (named and quoted)
+- 2 Corinthians 1:20 — all the promises of God in Him are yea and Amen (quoted in substance, not named)
+- John 15:9 — as the Father hath loved me, so have I loved you; continue ye in my love (named and quoted, twice)
+- Numbers 32:23 — your sin will find you out (alluded to in substance, not named)
+- Exodus 34:33-35 — Moses veiling his face (alluded to)
+- 2 Corinthians 3:13 — Paul on Moses' veil; she said "first Corinthians" (alluded to, true reference kept)
+- Proverbs 4:18 — shining brighter and brighter (quoted in substance, not named)
+- Romans 5:8 — while we were yet sinners, Christ died for us (named, read three times)
+- Luke 7:38 — Mary wiping His feet with tears (alluded to)
+- John 13:4-5 — Jesus washing the disciples' feet (content taught)
+- Hebrews 12:2 — looking unto Jesus, the author and finisher of our faith (named, quoted in part)
+
+## Key quotes
+- "The word of God is the agent of blessing. God does not need to bless His word; the word brings blessings into your life."
+- "The duty of the plant is to grow; the duty of the husbandman is to tend to it."
+- "If you are not bearing fruit, I will lift you up. I will hang you where you can stay and bear fruit."
+- "God does not cast away His child."
+- "Abiding is not what you do and stop. It is continuous."
+- "The devil loves guilt. He dwells in condemnation. That is his airport."
+- "'In Christ' is a spiritual home that when you step in, you cannot go out again."
+- "Who you are is not determined by what you do. When you step into believing right, you will start acting right."
+- "The branch did not beg the vine to take it. The vine gave birth to the branch."
+- "You cannot please God; God is already pleased. There is nothing you can do that will make Him change His mind."
+- "You enjoy in the kingdom by resting. You achieve results by resting. You manifest by resting."
+- "When Christ came in, He came in with the Father."
+- "The Holy Spirit in one person is no bigger than that in another. The difference is in consciousness."
+- "We activate the realm of the Spirit by consciousness."
+- "To destroy a habit, we must teach people how to abide, how to be conscious."
+- "Peace is not the absence of trouble. Peace is the ability to continue looking unto Jesus in the face of trouble."
+- "Humility is accepting what God has said about you."
+- "Even if you do not get the answer, that prayer will change you."
+- "It is the consciousness that activates the result."
+- "Whatever is not in Him cannot be found in me."
+- "A pattern cannot follow you into Christ."
+- "Break it so that your children will not have to break it again."
+- "When you read the Bible, remember: you are Jesus on earth."
+- "The only condition to answered prayer here is abiding."
+- "God does not tell anybody no."
+- "The first step is: did God hear you? If He hears you, He must answer you."
+- "We abide because we are sure that we are loved, and that the One that loves us is not going to harm us."
+- "Our own is not a fading glory; it is a glory that shines brighter and brighter."
+- "Romans 5:8 is the proof of the love of God."
+- "There is no 'I' in abiding."

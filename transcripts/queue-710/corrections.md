@@ -1,0 +1,39 @@
+# Corrections / uncertain decodes — Queue 710
+Caption quality fair to poor: Nigerian English and Pidgin frequently misheard, sung sections heavily garbled, several names unintelligible. Teaching decoded sentence by sentence by sense; 6 [unclear] markers remain where truly unintelligible. Significant decodes below; flagged, never silently guessed.
+
+- 25:05 "Paul" in "Paul said something in the prayer this morning" — name uncertain, rendered as heard; apparently a person who led prayer that morning.
+- 25:13–25:18 "flex around God's presence… prune yourself to attack the mall" — rendered "You cannot flex around God's presence, because that is when you open yourself to attack."
+- 25:53–25:58 breakthrough/witch-or-wizard wording rendered by sense; exact words uncertain.
+- 27:16–27:22 "combat from Islam" — rendered "converts from Islam, converts from any other religion".
+- 27:52–27:54 words attributed to Jesus about Paul rendered by sense; uncertain.
+- 28:02 "knowledge under Galon" — decoded as Gamaliel (Acts 22:3), confident by sense.
+- 28:20–28:29 "theological jagons… homaleytic" — rendered "theological jargons… homiletics".
+- 30:40 "cosmetic" — rendered "sell cosmetics", confident by sense.
+- 31:44–31:46 final word(s) unintelligible; rendered "will be mocking you in the realm of the spirit" by sense.
+- 32:31 "put the Torah on the screen" — rendered "put the topic on the screen" (cf. 34:30).
+- 33:19–33:23 rendered by sense: people think God loves him and not them; it is the spirit of excellence.
+- 34:49, 51:01 "19 step / five step to faith" — numbers kept as captioned; may be illustrative.
+- 38:53 "that's the worst" dropped as unintelligible in context.
+- 40:54 "Pilon rather verse one six" — Philemon verse 6.
+- 41:55 "fire brigade prayer" kept as spoken (Nigerian idiom for last-minute emergency prayer).
+- 44:25 "ooni man" — rendered "ordinary man" by sense; uncertain.
+- 45:27 unintelligible fragment after the meat-pie illustration dropped.
+- 49:23 "filio" — phileo, standard spelling.
+- 52:31 "believe in rumor" kept as spoken; his point is believing the report of Christ.
+- 54:24–54:36 "my ear now block" — "my ears blocked" (shut out contrary counsel); "kidnap them" pronoun uncertain, kept.
+- 55:41–55:47 Greek claim about "sight" meaning the sense organs kept as his explanation, not verified.
+- 56:19 marriage detail [unclear]; 56:45 "pay my dollar" rendered "pay my dowry" (traditional-marriage context); 56:51 place of origin [unclear]; 57:20 place name "Belago" [unclear]; 57:38 "didn't come there with truth" [unclear], possibly "with troop/entourage"; 58:39 pastor's name [unclear].
+- 57:58 "ebo man" — Igbo man; 58:05 "save journey jail" — "safe journey, jare".
+- 59:17 "faith is a product of world" — "product of the word".
+- 60:08 "before Elijah intervene" — rendered "before Elisha intervened" (2 Kings 4 is Elisha); he may have said Elijah in error.
+- 60:15–60:25 "rodment of faith" — rendered "rudiments of faith" by sense.
+- 61:27–62:05 rain anecdote: "abalish/halist" = herbalist (rainmaker); "after five" kept as spoken; the Reverend Doctor's name [unclear]; "I will kill this herbalist, because I gave him mercy" kept as spoken.
+- 63:22–63:28 "precipitate chemistry" — rendered "precipitates it and brings it into the now"; "chemistry" dropped as likely mishear.
+- 64:10–64:27 "sh and digger" — "shovel and digger"; tail fragment dropped as unintelligible.
+- 66:54 hymn line rendered with standard wording "it is good enough for me" (he may have said "for you").
+- 67:02 "they took as rock" — rendered "they took the world" from the preceding hymn line.
+- 67:17 "you prank for them in the office" — rendered "you sang for them in the office"; uncertain.
+- 68:54–68:57 "renewing ing a geron" — rendered "The '-ing' shows a continuous, present-tense action until the rapture."
+- 69:09 "they become cannon" — rendered "they become carnal".
+- 69:54 "only shepherd name that is raining" — rendered "only the shepherd's name that is reigning" (could be "mentioned/remaining").
+- Figures kept as spoken: 35 minutes (42:14), 50,000 (45:57, currency unstated), 13 years (56:24), 3 hours' wait (56:19), 2 million dowry money (56:45), ten years (59:10).

@@ -1,0 +1,37 @@
+# Corrections / uncertain decodes — Queue 711
+Caption quality: fair for teaching lines, poor during singing, shouting and fast anecdotes; Nigerian English and Pidgin misheard badly in places and decoded sentence by sentence. 18 [unclear] markers remain in the body. Significant decodes below were rendered by sense and flagged, never silently guessed.
+
+- 00:33–00:40 — singer/song behind "a quiet Christian dies quietly" unintelligible; rendered without a name.
+- 01:15–01:42 — "Bonny" / "Boniface" from captions "BONNIE" / "bony face"; choir place "in kona" omitted as unintelligible.
+- 02:10–02:24 — cassette of another "Borngreat International Ministry / Apostle Borngreat" rendered by sense from garbled captions; relationship details uncertain.
+- 05:00–06:38 — travel/food anecdote heavily garbled; rendered by sense ($35 meal, naira produced, then $100); country not named.
+- 06:51 — "fourth dimension" for captions "for damage," consistent with surrounding teaching.
+- 08:47–08:50 — "in Asokoro" for "in a suka," plausible but uncertain; following phrase [unclear].
+- 09:18–10:19 — aluminium glasses/windows and restaurant foods rendered by sense; one dish name omitted.
+- 12:15 — "I brought you to abundance" for "I brought you to a bomb," by sense, uncertain. Car price figures kept as spoken.
+- 14:22–14:46 — "herbalists" / "herbalism" by sense from "halist" / "HABIS MAM."
+- 15:31 — Hebrews 13:5 reading completed to standard wording.
+- 20:18–20:24 — God-of-excess rhetorical question completed from 20:59 after singing cut it off.
+- 22:24–22:29 — eternity/Zoe phrase partly unintelligible; one [unclear] kept.
+- 24:10 — "absence of the original one" for "assets of the other one," by sense.
+- 26:33–27:29 — driving/hymn anecdote heavily garbled; hymn line rendered "the wrath of God was satisfied"; road name and one clause [unclear].
+- 32:29–33:49 — "striving" for "driving"; "tarry / venue" throughout for "t / tuka / venom"; JP/ZP kept as spoken.
+- 34:02 — he names Hebrews 12:23-24; quoted Mount Zion wording is verses 22-23.
+- 36:29, 37:42, 38:20–38:53 — place/personal nouns unintelligible, [unclear] kept; past prophetic-encounter illustration kept as teaching, not live ministration.
+- 40:38 — "For all have sinned — minus Borngreat Clement," his joke insertion, kept as spoken.
+- 42:02 — inner-eye clause ends [unclear]. 42:46 — uncertain name "Gideon" omitted, wire point kept.
+- 44:36–44:51 — hospital-evangelism passage rendered by sense; details uncertain.
+- 49:31 — uncertain name-call omitted. 49:57 — "house of Judas" for captions "house OF JUDAH" (Acts 9:11). 50:42 — "a day-old convert" for "a day old combat."
+- 54:10 — unintelligible aside omitted and flagged; no teaching content recoverable.
+- 55:13 — rendered by sense against literal captions: God sent Paul to the Gentiles; he took himself to the Jews/synagogues.
+- 56:32 — "Festus" for captions "February" (Acts 25), flagged decode.
+- 58:55–59:12 — Rolls-Royce and guava/coconut Pidgin rendered in sense, ending [unclear].
+- 01:00:09 — opening line completed by sense: "not every prophecy you hear should be received."
+- 01:00:27 — "Zechariah the high priest" kept as spoken; the high priest in Zechariah 3:1 is Joshua.
+- 01:04:55 — "fifty-nine evangelists" kept as heard; figure uncertain.
+- 01:05:17–01:05:45 — "Koinonia, Apostle Selman," "Apostle Babs," "straight to Jos" rendered by sense; spellings flagged.
+- 01:06:08, 01:10:44, 01:13:23, 01:15:24, 01:15:33 — [unclear] kept in garbled illustration clauses.
+- 01:07:55–01:09:22 — Pastor Chris / Benin guys / "smoked igbo," moccasin-Timberland and muscle-singlet illustration rendered by sense, humour kept.
+- 01:19:45–01:20:01 — closing screen line joined across the chunk boundary: "the role of faith... the confident assurance of the [unclear] atmosphere in the spirit realm. It delivers and sponsors a spiritual journey without error."
+- 01:20:09–01:20:40 — "fake realms," "spiritual journey" and "what is real" rendered by sense from swallowed words.
+- Skipped-segment decodes not published: Greek power words in the Thursday announcement and "DMG building" left unexpanded in notes only.
