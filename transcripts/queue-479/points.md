@@ -1,0 +1,127 @@
+# Notable Points — The Spirit of Man and the Blood
+Speaker: Apostle Borngreat Clement · Uploaded 14 July 2025 · Preaching 38:42 – 02:50:10
+
+## Points
+- **A priesthood problem in the East** — Many believers love God, are zealous and give, yet miss the blessing because they have not been trained for God's presence, and singing in the flesh, shown by being unable to continue in tongues when the song stops, cannot connect with spirit anointing.
+- **Consistency is the real battle** — The devil is not scared of prayer itself but fights the ability to have results today and tomorrow, because fluctuating joy, quarrels and finances are not the consistent, shining path expected of the just.
+- **Inconsistency exposes a developmental fault** — Stories of what someone did in 1982 raise the question of what is happening now, since God has not changed and the person still attends church, pointing to something wrong in the development of the human spirit.
+- **Selfish ministry is witchcraft** — Experts who appear only to display talent and do not believe in the next generation channel the priesthood into selfishness, whereas living daily unto God shuts the devil out and sustains even business, as Aliko Dangote's sustained growth from cement to sugar to a refinery illustrates consistency.
+- **Stay consciously full of the Spirit** — Believers must remain consistently in the arena of the Spirit, even for one week, until they shift beyond going down again, pursuing growth with the discipline given to money because results rest on discipline and grace.
+- **Consecration conserves energy** — Apostle Selman's results were linked to grace and a disciplined lifestyle in which no energy is given to a wife or children, so locked-up energy comes out in his speech, and sacrifice is life rather than money.
+- **A different priestly order** — The preacher described never asking members for money or a car, even while trekking, and said he is not a priest in an ecclesia or denominational setting but a priest after the order of Melchizedek, patterned after Christ and not Aaron.
+- **Arrive empty and expectant** — Following what Pastor Chris taught him, he comes conscious that a unit of anointing must leave his father, and believers should come up empty and speaking in tongues, disengaging from socialising and business partners because the church is first a place of spiritual consciousness.
+- **Drop entitlement for inheritance** — The blame game over who did not help must be abandoned, because some draw on the anointing for one or two weeks and leave until suffering returns, instead of becoming consistent with God as their source.
+- **The belly is a spiritual archive** — In Proverbs 20:27 the belly is not the tummy but the spiritual archive and dimension of God in the holy of holies, from which rivers of living water flow and things about the future, career and people are withdrawn.
+- **God is within, not in the sky** — God does not speak from the cloud or live in the sky, and the believer's home is inside, because Christ is in the believer and greater is He that is in the believer.
+- **The new creation is not an improvement** — The Lamb slain before the foundation of the world was for the new creation, not the first Adam, and speaking God's word programmes the soul, deprogrammes negative energy from natural lineage and aligns the believer with God.
+- **Created man and formed man differ** — Man was created by God in His image in the realm of God and later formed by the LORD God, identified as Jesus, from the dust, so the created spirit cannot be sick while the formed man is subject to sickness.
+- **Divine health is the direct will of God** — Healing is a provision for a person already in a problem, but divine health is the will of God itself, in which revelation lifts the mortal body toward immortality as the spirit lectures the soul and blood system.
+- **Medicine is plan B, not an enemy** — Blood carries information a doctor can read, a doctor is not a liar for giving a report, and refusing cooperation or delaying a caesarean section in the name of faith can cost lives, because treatment is a provision while the believer grows into divine health.
+- **No ground is cursed against the believer** — The ground cursed after Adam fell was reversed in Genesis 8, so sand rituals are unnecessary and liberation by revelation makes the believer's feet bless any land entered, with no ground programmed and no enchantment standing against a carrier of divine life.
+- **The human spirit came by breath** — When the LORD God breathed into the formed dust, the created person entered the formed person and the living soul emerged as an interface with the natural and spiritual worlds, making the human spirit God's channel to the person.
+- **Build and feed the inner man first** — The life of the flesh is in the blood and the blood receives life and information through the soul, so the unseen human spirit must be exercised and programmed by the word, messages and the audio Bible during meals, at home and in sleep, until it knows and warns in time and pulls a wave that self-promotion cannot.
+- **You determine the demand on your ministry** — God does not place a demand on a person whose human spirit has not studied, so the believer must not merely wait for a season but must build capacity for the revelation and assignment, carrying the consciousness of God's representative on earth into every territory.
+- **Blood carries information** — When Scripture is built into the human spirit, the human spirit teaches the blood, and the blood begins to carry the programming of the word of God rather than fear and negativity.
+- **Abel's blood had a voice** — Genesis 4:10 shows that blood talks, stores information, and records what happened, and the blood in Abel was not different in kind from the blood in every person.
+- **Notes must be revisited until the spirit shifts** — Writing notes is not enough, because the teaching must be gone through repeatedly before the next meeting until the human spirit is charged and begins to draw attention to the word; intellectual reading with the soul is not spiritual feeding.
+- **A charged human spirit can perceive people** — The human spirit can assess a person in its environment, which explains a form of knowing that can operate even without the Holy Spirit, although involving the Holy Spirit through the human spirit is the realm of God, and the prophetic is simple when the spirit is built.
+- **Fatherhood and motherhood are anointings, not ages** — A person can carry a fatherhood or motherhood anointing without being old, because that authority is a spiritual impartation rather than a function of years.
+- **The Passover blood spoke to the angel of death** — The blood on the lintel told the angel, in effect, "Not here," and protected everyone inside the house, which points to the far greater speaking power of the blood of Jesus.
+- **Lineage information is coded in the blood** — Familiar spirits, culture, patterns, and other information from the human spirit can be transferred through the bloodline, which is why a child may keep returning to village patterns despite being raised elsewhere with every advantage.
+- **Speak God's word to instruct the blood** — Believers are to speak God's word constantly to the body and instruct the blood to respond positively only to positive things, because confession picked up by the human spirit is passed as information to the blood.
+- **A causeless curse shall not stand** — Parental curses spoken where no offence was committed are energised by a demon and need not stand, because divine programming through God's word is more real than the curse.
+- **Abraham's transactions were recorded for generations** — Levi paid tithe in Abraham because the blood in Abraham's loins recorded his transaction with Melchizedek, and the blessing spoken over Abraham likewise kept transferring through generations.
+- **Contact can connect a person to a shrine's system** — Fear generated by a summons, letter, or required item can move from the human spirit to the soul and then to the blood, which is why news alone can raise blood pressure or destroy or restore appetite.
+- **The word separates spirit and soul** — Hebrews 4:12 shows God's word dividing spirit and soul, reaching even to the marrow where blood is produced, so that the gates no longer interfere with one another and the Holy Spirit's voice becomes distinct among the many voices in the world.
+- **Consecration protects the prophetic gate** — A sensitive prophetic gate must be guarded from films, fame, public occasions, and other exposures that pollute that season, because each person must know the consecration attached to his calling, and soaking repeatedly in the word with tongues lets it penetrate every fibre.
+- **The anointing does not leave, but the mantle gives it expression** — God does not abandon His people, and the anointing remains as a teacher, while the mantle is the code of conduct through which the anointing is recognised and expressed, so believers must wait for the mantle rather than rush out with the anointing alone.
+- **Value your father's word** — He received his father's word, "Son, the Lord is now your highway," customised it, and testified that the Lord became his highway in the spirit, on earth and in ministration; God keeps a person under the father's system until the appointed time.
+- **Let your blood learn from your human spirit, not culture** — Some believers submit their human spirit to tradition, speaking Christ in church yet obeying tribal marriage customs at home; that mixture gives culture an entry point into the blood and produces things that should not happen in a child of God's house.
+- **Separation begins from day one** — Jacob and Joseph separated in Goshen from their first day in Egypt, telling Pharaoh shepherding was their profession, because Israel's cattle sacrifice would offend the Egyptians; being born again is a separation, and boundaries must be kept.
+- **Four gates of separation** — Natural birth, where the umbilical cord is cut and the feeding system changes permanently; spiritual birth, separation from darkness into light; commissioning into a ministry office; and the level of light a person permits to enter him, which gives one evangelist speed over another.
+- **Fathers are feathers** — Sitting under heavy fathers for hours lets their built-up human spirit become a tool to climb, escaping in ten minutes what ignorance would make you suffer in ministry for ten years; submission is not weakness but revelation and a preserving of strength.
+- **Let the Spirit rule the flesh** — Ruling the flesh is a partnership with the human spirit, which must be trained, tamed and coordinated; fasting pushes and energises it, which is why even a genuine herbalist fasts to communicate with demons.
+- **A genuine fast is eating and not eating** — While abstaining from physical food you must eat spiritual food by reading and meditating on the Bible, otherwise something else activates beneath the surface and appetites such as immorality surface after the fast; God's word cuts the root, and enforced rest should be used to feed the spirit.
+- **Constitution decides what works in your hand** — His first three-day fast and charm from a herbalist failed against his uncle because he was called a prophet from his mother's womb and what he carried was more than that constitution, as the rod did not work in Gehazi's hand.
+- **The coup has been reversed** — With the first Adam, Eve ate, the human spirit went down, the flesh took over and the living soul was corrupted; Jesus has destroyed that coup, so the spirit must take back its territory and reign.
+- **Spirit, soul and body — check the order** — First Thessalonians 5:23 sets the hierarchy, but the church inverted it, starting with the body; the regenerated spirit is educated by God's word, then educates the soul, until blood and body align and obey.
+- **Your human spirit lectures your blood** — The blood carries information, but knowledge from the spirit energises it into obedience; a wrong diagnosis can produce symptoms because the human spirit told the blood, and health bounces back when the truth is reconfirmed, so declare daily, "I have the life of God in me; I will never be sick."
+- **The three-day summary** — You communicate with the spirit through God's word, meditation, prayer, communion, worship and study; the spirit communicates with the blood, and the blood talks to the flesh, until catarrh and plasmodium no longer take hold — a little here and a little there, by faith and patience, not by forcing it in the flesh.
+- **Reverse and re-encode** — Speak to your body and veins to carry divine energy, and command every family failure coded into the blood to be replaced with prosperity, instead of prayer vocabulary built on weapons and violence.
+- **Brood before you speak** — As the Spirit brooded over the deep before "Let there be light," do not jump at family problems from the flesh; first gather and meditate on scriptures for that problem, incubate, then speak, declaring children sound in mind.
+- **Speaking God is beyond speaking God's word** — God is moved by information spoken out, which your human spirit hears first; at the postgraduate level thought synchronises with God's, so you can speak God without talking — in consciousness, in a look, in prophetic action — returning in the power of the Spirit, with affliction not rising again.
+- **Carry fire home; the prophetic solves problems** — Staying far from your village makes it easier for witches to reach you, so carry fire and go home; here the prophetic is used to solve problems, not to frighten people, collect money and impose fasting.
+- **Life is spiritual; gather strength first** — A hospital chief recovered while three ward patients died, having exchanged their souls, and witches shifting his bed in a Taraba hotel were answered by simply pushing it back and sleeping; know God's word until nothing moves you, respond by the leading of the Spirit rather than to dream pursuits, and gather your strength before reacting.
+
+## Scripture references
+- Proverbs 20:27 — the spirit of man is the candle of the LORD, searching all the inward parts of the belly (named as series text, later quoted and expounded)
+- Proverbs 4:18 — the path of the just is as the shining light (quoted in substance)
+- Hebrews 7:17 — thou art a priest for ever after the order of Melchisedec (quoted in substance, reference not named)
+- John 7:37-39 — if any man thirst, let him come unto me and drink; out of his belly shall flow rivers of living water (chapter named, quoted in substance)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted in substance)
+- 1 John 4:4 — greater is he that is in you, than he that is in the world (quoted in substance)
+- Revelation 13:8 — the Lamb slain from the foundation of the world (quoted in substance)
+- Genesis 1:1-3 — the earth was without form, and void; let there be light (quoted in substance, returned to for the brooding of the Spirit)
+- Genesis 2:7 — the LORD God formed man of the dust and breathed into his nostrils (quoted repeatedly)
+- Jeremiah 1:5 — before I formed thee in the belly I knew thee (named and quoted in substance)
+- Genesis 1:26-27 — let us make man in our image; so God created man, male and female (named and quoted)
+- Genesis 4:1 — Adam knew Eve his wife, and she conceived (quoted in substance)
+- Psalm 82:6 — ye are gods, and all of you are children of the most High (quoted in substance, reference not named)
+- Revelation 4:6-7 — the four beasts with faces of a lion, a calf, a man and an eagle (quoted in substance)
+- Isaiah 53:5 — with his stripes we are healed (quoted in substance)
+- Hebrews 12:2 — looking unto Jesus the author and finisher of our faith (quoted in substance)
+- Acts 17:23 — the altar inscribed TO THE UNKNOWN GOD (quoted in substance)
+- Genesis 3:17 — cursed is the ground for thy sake (quoted in substance)
+- Genesis 8:21 — I will not again curse the ground any more for man's sake (quoted in substance)
+- Numbers 23:23 — there is no enchantment against Jacob (quoted in substance, reference not named)
+- 1 Timothy 4:7 — exercise thyself rather unto godliness (quoted in substance)
+- Leviticus 17:11 — the life of the flesh is in the blood (named and quoted)
+- Genesis 24:1 — Abraham was old, and the LORD had blessed Abraham in all things (named only, not expounded)
+- Romans 11:29 — the gifts and calling of God are without repentance (quoted in substance)
+- Isaiah 37:31 — take root downward, and bear fruit upward (quoted in substance)
+- Genesis 4:10 — the voice of thy brother's blood crieth unto me from the ground (named and quoted)
+- Exodus 12:7-13 — the blood on the door posts; when I see the blood, I will pass over you (quoted in substance, reference not named)
+- Hebrews 12:24 — the blood of sprinkling, that speaketh better things than that of Abel (quoted in substance)
+- Proverbs 26:2 — the curse causeless shall not come (quoted in substance)
+- Hebrews 7:9-10 — Levi also paid tithes in Abraham, yet in the loins of his father (quoted in substance)
+- Genesis 12:3 — in thee shall all families of the earth be blessed (quoted in substance)
+- 1 Corinthians 14:10 — there are so many kinds of voices in the world (quoted in substance, attributed to Paul)
+- Matthew 19:6 — what therefore God hath joined together, let not man put asunder (quoted)
+- Hebrews 4:12 — the word of God dividing asunder of soul and spirit, joints and marrow (named and quoted in substance)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (quoted in substance, attributed to Jesus)
+- 1 Kings 19:19-21 — Elijah cast his mantle upon Elisha, who slew his oxen and followed him (quoted in substance)
+- Ephesians 4:20 — ye have not so learned Christ (quoted in substance)
+- Romans 6:16 — to whom ye yield yourselves servants to obey, his servants ye are (quoted in substance)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (quoted in substance)
+- Acts 8:18-19 — Simon offered money for the power to give the Holy Ghost (quoted in substance)
+- Galatians 4:2 — under tutors and governors until the time appointed of the father (quoted in substance)
+- Genesis 46:34 — thy servants' trade hath been about cattle; dwell in the land of Goshen (quoted in substance, reference not named)
+- Job 32:8 — there is a spirit in man (named and quoted)
+- 2 Kings 4:29-31 — Gehazi laid the staff upon the child, but there was neither voice nor hearing (quoted in substance)
+- Genesis 3:6 — she took of the fruit thereof, and did eat, and gave also unto her husband (quoted in substance)
+- 1 Thessalonians 5:23 — your whole spirit and soul and body be preserved blameless (named and quoted in substance)
+- Isaiah 28:10 — precept upon precept, line upon line, here a little, and there a little (quoted in substance)
+- Hebrews 6:12 — through faith and patience inherit the promises (quoted in substance)
+- 2 Timothy 1:7 — God hath not given us the spirit of fear, but of power, and of love, and of a sound mind (quoted in substance)
+- Luke 4:14 — Jesus returned in the power of the Spirit into Galilee (quoted in substance)
+- Nahum 1:9 — affliction shall not rise up the second time (quoted in substance)
+
+## Key quotes
+- "The devil is not interested in your prayer; your prayer does not scare him."
+- "Every result you see at the level where we are today worked on two templates: discipline and grace."
+- "Sacrifice is not money; it is life."
+- "Your home is not upward; your home is on your inside."
+- "You are not an improvement over the first Adam."
+- "Healing is in the will of God, but divine health is the will of God."
+- "No ground can be cursed against me."
+- "As long as your human spirit has not studied, God cannot put a demand on you."
+- "Blood talks; it stores information."
+- "It is what you feed your human spirit that your human spirit will feed into your blood system."
+- "A mantle can be tampered with, but the anointing cannot be tampered with."
+- "Fathers are feathers: you use their feathers to fly while you reserve your wing and your own feathers to grow well for the days ahead."
+- "Submission is not weakness; it is a revelation and a preserving of strength."
+- "If you fast, you must avoid eating, and you must eat, else it is not a good fast."
+- "You speak with the spirit; the spirit communicates with the blood, and the blood talks to the flesh."
+- "Do not jump into talking without incubation."
+- "There is a difference between speaking God and speaking God's word. And you can speak God without talking."
+- "You must know God's word to a point where nothing moves you."

@@ -1,0 +1,32 @@
+# Notes — Building Your Spirit 3 (Queue 475)
+- Video: qFo0svZSYd0, uploaded 2025-07-07, duration 03:16:44 (11804 sec), title "MONDAY MEETING WITH PASTOR BORNGREAT CLEMENT", category Monday Service.
+- Speaker: Apostle Borngreat Clement. Evidence: the title credits Pastor Borngreat Clement; he leads the communion himself (44:10–52:45), announces he wants to teach (1:01:11), and continues his own series, "Building your spirit part three… part two yesterday… part one was on Thursday" (1:02:21–1:02:29); he self-identifies at 01:45:30 ("a gospel according to Borngreat") and 03:04:26 ("Borngreat is not sick… Borngreat is not poor"); first-person evidence fits him throughout (wife, daughter in Lagos, ministry land, Scripture Union opposition, Kaduna roots, eleven years married, preparing the message kabashing 2:00–4:30 a.m.); part four is announced for Thursday (02:59:45, 03:01:54). The opening prayer/worship leaders and the minister who declared the meeting open at 01:33 under the Apostle's grace are not the teacher. No guest teacher speaks.
+- Teaching start: 01:02:18 — "Let us take the word. Genesis chapter 2 verse 7. I have been dealing with the topic, Building Your Spirit, part three…" An earlier communion exhortation (45:31–49:38, on partaking unworthily) was judged communion leading, not the teaching, and skipped.
+- Teaching end: 03:09:55 — "I have the life in the spirit. I am alive in the spirit." After that only music, declarations, individual ministration and dismissal to 03:16:44. Teaching resumed after a giving interlude (02:54:24), after announcements (03:02:13) and after healing ministration (03:08:31); those resumed teaching stretches are included.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality poor in singing and fair to poor in speech (Nigerian English/Pidgin misheard, e.g. human/woman, unction/auction, Borngreat/Bongra); 16 [unclear] markers remain in the body.
+
+## Skipped segments (not transcribed)
+- 00:08–01:51 — Opening prayer, intercessory prayer for Apostle Borngreat as set man (Philippians 1:19 quoted there, not in teaching), and a subordinate minister declaring the meeting open under the Apostle's grace.
+- 01:51–43:17 — Praise and worship singing ("That's why I praise", "Awesome God", "Great are you, Lord", "Glorious God… I bow before your throne", "We lift your name"), still in progress at 40:00.
+- 43:18–44:01 — Led thanksgiving prayer; 44:03–45:17 general talk, expectation exhortation and communion-table logistics.
+- 45:20–52:45 — Communion ministration with exhortation (partaking unworthily, "Jesus never had a communion service"), led declarations, prayer over bread and cup, a prophetic word over children, and partaking instructions. Scripture used only there (1 Corinthians 11:27–29, 1 Corinthians 12:13, Last Supper accounts, Hebrews 12:24, Exodus 12) is excluded from the teaching scripture list.
+- 52:46–58:38 — Congregational singing, "Let the blood of Jesus speak", during communion distribution.
+- 58:39–01:02:17 — Closing communion prayer and declarations over the month, families and businesses (honour as the key of the month), then seating, door-closing instructions and transition talk before the teaching.
+- Within the teaching: audience responses ("yes sir", amen, applause, shouts) and call-and-response throughout; declaration interlude approx. 1:11:37–1:12:05; led three-worlds and resurrection declarations 1:14:15–1:15:20; "That's my boss" chant 1:16:42–1:17:02.
+- 01:25:13–01:25:33 and 01:42:01–01:42:08 — Brief singing fragments; his explanations of the songs kept.
+- 01:28:22–01:29:51 and 01:30:54–01:32:09 — Prophecy/healing ministration to two individual women (leg drawing, stretching, healing prayer and declarations); the general teaching on prayer houses and fake soul-exercise between them kept.
+- 01:35:22–01:36:27 — Latecomers aside and declaration; 01:39:48–01:39:58 personal declaration over the woman in the bank illustration (illustration kept).
+- Declarations at 02:15:51–02:15:59, 02:17:56–02:18:11, 02:25:48–02:26:18 and 02:37:20–02:37:32; singing 02:18:58–02:19:52, 02:21:20–02:23:50 ("My altar is calling you") and 02:26:19–02:28:09; led prayer 02:24:10–02:24:36; music cues, tongues vocal sounds and asides (02:29:35–02:29:53, 02:33:37–02:33:55) — explanations kept, singing and vocal sounds not rendered.
+- 02:52:30–02:54:24 — Giving/general-talk interlude, including "Andrew, give her 5K" transport-money instruction and neighbour banter; teaching resumes 02:54:24.
+- 03:01:52–03:02:13 — Closing questions and Thursday part-four announcements; teaching then resumes. 03:05:43–03:05:57 thank-God prompt and music break.
+- 03:07:23–03:08:31 — Healing ministration and declarations to individuals (diabetes, high blood pressure, laying on of hands); final teaching recap resumes 03:08:31.
+- 03:09:59–03:16:44 — Music, declarations, individual ministration (covering a woman with a cloth, declarations over her family), decrees, communion thanks, dismissal and first-timers/transport instructions. Scripture alluded to only there (John 1:9 at 03:11:03, 2 Corinthians 5:21 in substance at 03:12:39) is excluded from the teaching scripture list.
+
+## Gaps and uncertainties
+- 16 [unclear] markers remain in the body, mostly uncertain names, figures and single garbled words in illustrations (see corrections.md).
+- Genesis 27: in the teaching the figure who asked for food in order to bless was named Jacob; that figure is Isaac blessing Jacob and Esau. Kept as spoken in the body and flagged in scriptures.md.
+- Psalm 42:7 was quoted twice but named Psalm 95:4 (02:18:19) and Psalm 107:24 (02:38:49); the true reference is kept in scriptures.md with the discrepancy noted. Psalm 95:4 was also named and quoted correctly at 02:25:37.
+- His flesh/soul percentages shift as spoken (soul about 90–98%, flesh about 1%) and were not harmonised.
+- The opening rebuke at 02:00:00–02:01:27 is badly misheard, including ethnic-percentage figures; rendered conservatively by sense with unreliable figures flagged in corrections.md.
+- Uncertain names were omitted or generalised rather than guessed (bank-illustration woman, a ministry name at 01:42:20, the faith-definition pastor at 01:58:30, medical names at 02:57:20); "Papa Hagin", "Warri" and "unction" were decoded from caption errors.
+- The Hebrew term for "lives" (plural) at 1:05:44 is garbled; rendered by meaning only without inventing a transliteration.

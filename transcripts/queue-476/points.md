@@ -1,0 +1,137 @@
+# Notable Points — Building Your Spirit, Part Four
+Speaker: Apostle Borngreat Clement · Uploaded 10 July 2025 · Preaching 40:01 – 02:44:36
+
+## Points
+- **The entrance gives light** — Light comes not from preaching or reading God's word but from its entrance into a spirit prepared and stirred by worship, prayer and tongues; unprepared hearing produces neither understanding nor doing (Psalm 119:130).
+- **Stir before you study** — Do not go straight into the Bible or a message; blast in tongues first, even for minutes, so the energy generated absorbs the word with an escort of understanding.
+- **Flash point** — Like fractions in a distillation column, believers ignite and receive at different prayer-energy levels, so a continuous prayer atmosphere must be built; men ought always to pray and not to faint.
+- **Hearing produces doing** — Paul received his doing through Christ the Anointed One, and James's doers of the word are made by the New Testament energy system of the spirit; the word works in you, you do not work the word.
+- **A new creation is the realm** — A new creation does not have a realm, he is the realm, and he does not merely have prosperity, he is the prosperity; realms are moulded by worship and are not far.
+- **Jesus before and after the cross** — There is a Jesus before the cross who healed and raised Lazarus, and a Jesus after the resurrection in whose name the weight of glory and the account are far greater.
+- **The human spirit is God's lamp** — Proverbs 20:27 proves man has a human spirit distinct from the Holy Spirit and the soul; it is God's candle, app and avenue for searching and speaking to a man, with intuition, conscience and communion.
+- **Your future is in your belly** — Who you will marry and the state and city you will live in are in the innermost belly, and sensitivity makes them click into recognition, as with Benin, NYSC posting to Edo, and Moses wired for Egypt.
+- **Soul and spirit are different** — The soul became living at God's breathing, was corrupted at Adam's sin, and is a versatile multiverse that hosted Legion's thousands of demons; the human spirit is designed only to hear God.
+- **Build the spirit like the intellect** — Neglecting the human spirit while building soul and intellect ends in witchcraft and disobedience; the inner man must be renewed daily while the outer man perishes.
+- **Outflow touches the body** — A stirred, built spirit bursts into an outflow of living water that jacks the flesh into an immortality zone of health, while confessing sickness re-programmes the body to accept it.
+- **God's system is man** — Pressed down and shaken together, men give into your bosom: God's system of advantage on earth is man, and even spirits need human partnership and hosts to operate here.
+- **Scripture must be hosted** — Meditation moves a verse from head knowledge into the human spirit, where it solidifies into a reality demons respect; fry and boil every scripture, staying on one verse for weeks or months.
+- **Speaking God, not only His word** — As Eleazar's sword cleaved to his hand, the meditated word becomes the believer, so he speaks God and not merely God's word; you can quote and shout and demons do not fear it.
+- **Elijah's according to my word** — Elijah did not ask God to shut heaven, because mercy would have relented; he spoke from his consciousness of standing before God, though not born again.
+- **Prophecy needs prayer to open** — Jeremiah prophesied the captivity, but Daniel prayed its fulfilment open in Babylon; what prophecy births, prayer opens.
+- **Train the spirit early** — Maturity is training, not years of waiting; a seven-year-old with a trained human spirit can speak realities, while positive confession without root in meditation produces nothing.
+- **What you found draws people** — John the Baptist with no signboard, David finding non-imputation of iniquity, and Abraham seeing something all show that what a man has found in the word draws and keeps people.
+- **Kingly authority** — A wise king scatters the wicked and brings the wheel over them, the word of a king is power, and a king on the throne scatters evil with his eyes; Saul lost that anointing by disobedience and consulted the witch he had expelled.
+- **No-fly zone** — The human spirit responds to words positive or negative, so programme it with God's word until sickness and the enemy cannot land; believers are a royal priesthood seated far above principalities.
+- **Exercise spirit, renew mind** — Only the human spirit is exercised unto godliness; exercising the soul leads to witchcraft and occult voices, while the trained spirit can go with a man as Elisha's went with Gehazi.
+- **Blood speaks** — The life of the flesh is in the blood, so Abel's blood cried, laboratory blood reports, Passover blood spoke to the angel, and Jesus' blood speaks better things over family patterns.
+- **You are the determinant** — Angels hearken to the voice of His word and demons pick up negative energy, and a man is snared by his own words; be quiet in pain, for spirits are word-sensitive and know no sympathy.
+- **Study less, meditate more** — Forty-five minutes of study with over an hour of meditation beats two hours of talking prayer; practise imagination, as he was a cameraman for Jesus and the disciples for years.
+- **Result follows renewal** — Your result is a function of how renewed the mind of your soul is; the unrenewed area activates doubt against what the spirit and Holy Ghost drop.
+- **Train deliberately** — Healing-school drilling, meditation, prayer, word study and taking root downward train the human spirit and teach a man to retain miracles; career training alone leaves the spirit vacant.
+- **Occult houses exercise the soul** — Prayer houses and familiar spirits read information in the atmosphere by exercising the soul, not the spirit; be careful who lays hands on you, for there is ranking in the spirit realm.
+- **Spiritual intelligence above AI** — Artificial intelligence knows scholastic information but cannot pray; the Holy Ghost gives spiritual intelligence to the built human spirit, and partnership deepens ankle, knee and loin deep as in Ezekiel 47.
+- **Store it in song and tongues** — Knowledge and messages are stored by meditating song wording and speaking in tongues, not by singing ordinarily; atmospheres can contaminate or carry that connection.
+- **Wonders are in the deep** — Deep calls to deep, counsel is deep water drawn out by understanding, and the wonders of the Lord are seen in the deep, strange to the soul but normal to the human spirit.
+- **Soul and spirit put asunder** — God will not let man put husband and wife asunder, but He requires soul and spirit to be divided by the quick, powerful word of Hebrews 4:12, sharpening discernment of thoughts and intents.
+- **Stay with the word** — The visionary who left the word for prayer lost his sight and gift; at the scent of water the tree buds again, heaven and earth pass but the word remains settled forever, and prayer without the word goes off balance.
+- **One spirit with the Lord** — He that is joined to the Lord is one spirit, as Peter and the apostles could say it seemed good to the Holy Ghost and to us; the built spirit must be synchronised with the Holy Ghost daily.
+- **Know your calling** — Ministry is not competition: the prophetess's husband fell like the sons of Sceva, grace to prophesy does not make an evangelist a prophet, and apostolic centres balance grace and gifting.
+- **Brokenness is a process** — The works of the flesh are stored in the soul, and the flesh is dealt with by renewing the mind through word, messages and fellowship, not by repeated altar calls and crying.
+- **Staying full of the Spirit** — The closing charge, to be continued on Sunday: remain and do things in your realm, hold onto the joy of the Lord continuously, and pull joy and peace out of the recreated spirit instead of praying for what Jesus already gave.
+
+## Scripture references
+- Psalm 119:130 — the entrance of thy words giveth light (quoted, reference not named; repeated through the teaching)
+- John 3:16 — named only, as an example of a familiar text heard differently by a stirred spirit
+- Hebrews 5:11 — dull of hearing / dull in understanding (quoted in substance, reference not named; identification uncertain)
+- Philippians 4:13 — I can do all things through Christ (quoted, reference not named)
+- James 1:22 — be ye doers of the word (quoted in substance, James named)
+- Luke 18:1 — men ought always to pray, and not to faint (quoted in substance, attributed to Jesus)
+- Proverbs 20:27 — the spirit of man is the candle of the LORD, searching all the inward parts of the belly (main text; named and read in several translations)
+- Genesis 2:7 — the LORD God formed man of the dust of the ground, and breathed into his nostrils (named and quoted in substance)
+- Proverbs 11:30 — he that winneth souls is wise (quoted, reference not named)
+- Mark 5:9 — my name is Legion: for we are many (the madman of Gadara, in substance)
+- John 11:43-44 — Lazarus, come forth (in substance, with Jesus' healing ministry before the cross)
+- Job 32:8 — there is a spirit in man: and the inspiration of the Almighty giveth them understanding (named and quoted)
+- 2 Corinthians 4:16 — though our outward man perish, yet the inward man is renewed day by day (quoted in substance)
+- Genesis 3:19 — dust thou art, and unto dust shalt thou return (in substance)
+- 2 Corinthians 4:18 — while we look not at the things which are seen, but at the things which are not seen (quoted in substance, attributed to Paul)
+- John 7:38 — out of his belly shall flow rivers of living water (quoted, reference not named)
+- Luke 6:38 — pressed down, and shaken together, and running over, shall men give into your bosom (quoted in part)
+- Joshua 1:8 — this book of the law shall not depart out of thy mouth; but thou shalt meditate therein (in substance)
+- 2 Samuel 23:9-10 — Eleazar's hand clave unto the sword (in substance)
+- 1 Kings 17:1 — As the LORD God of Israel liveth, before whom I stand, there shall not be dew nor rain these years, but according to my word (named and quoted)
+- James 5:17 — Elias was a man subject to like passions as we are (in substance)
+- Jeremiah 29:10 — after seventy years be accomplished at Babylon I will visit you (Jeremiah's captivity prophecy, in substance)
+- Daniel 9:2 — Daniel understood by books the number of the years (in substance)
+- Ephesians 3:20 — him that is able to do exceeding abundantly above all that we ask or think (named and quoted in part)
+- Matthew 3:7 — O generation of vipers (John the Baptist, in substance)
+- Psalm 32:1-2 — Blessed is he whose transgression is forgiven; blessed is the man unto whom the LORD imputeth not iniquity (in substance; also Romans 4:7-8)
+- Proverbs 20:26 — A wise king scattereth the wicked, and bringeth the wheel over them (named and quoted)
+- Ecclesiastes 8:4 — Where the word of a king is, there is power (named and quoted)
+- Proverbs 24:5 — named only; requested but not read or quoted
+- Proverbs 25:4 — named only; requested but not read or quoted
+- 1 Peter 2:9 — a chosen generation, a royal priesthood (in substance)
+- 1 Samuel 15:28 — The LORD hath rent the kingdom of Israel from thee this day (Saul's disobedience, in substance)
+- 1 Samuel 28:7 — Seek me a woman that hath a familiar spirit (the witch of Endor, in substance)
+- Proverbs 20:8 — A king that sitteth in the throne of judgment scattereth away all evil with his eyes (named and quoted)
+- 1 Timothy 4:7-8 — exercise thyself rather unto godliness (in substance, rendered exercise your spirit unto godliness)
+- 2 Kings 5:26 — Went not mine heart with thee (Elisha to Gehazi, in substance)
+- 2 Kings 1:10 — If I be a man of God, then let fire come down from heaven (in substance)
+- Exodus 12:13 — when I see the blood, I will pass over you (Passover blood on the lintel, in substance)
+- 2 Corinthians 5:21 — that we might be made the righteousness of God in him (in substance)
+- Ephesians 2:6 — hath raised us up together, and made us sit together in heavenly places in Christ Jesus (in substance; used again later)
+- Ephesians 1:21 — Far above all principality, and power (in substance, with Ephesians 2:6)
+- Leviticus 17:11 — the life of the flesh is in the blood (named and quoted in part)
+- Genesis 4:10 — the voice of thy brother's blood crieth unto me from the ground (in substance)
+- Hebrews 12:24 — the blood of sprinkling, that speaketh better things than that of Abel (in substance)
+- Psalm 103:20 — his angels, that excel in strength, that do his commandments, hearkening unto the voice of his word (named, in substance)
+- Proverbs 6:2 — Thou art snared with the words of thy mouth (in substance)
+- Romans 12:2 — be ye transformed by the renewing of your mind (named as Romans 12; quoted in substance and returned to later)
+- Psalm 42:7 — Deep calleth unto deep (in substance)
+- Proverbs 10:22 — The blessing of the LORD, it maketh rich, and he addeth no sorrow with it (in substance)
+- Ezekiel 47:3-5 — the waters were to the ankles, to the knees, to the loins (chapter named, in substance)
+- Psalm 107:24 — These see the works of the LORD, and his wonders in the deep (named and quoted)
+- Proverbs 20:5 — Counsel in the heart of man is like deep water; but a man of understanding will draw it out (quoted; his spoken reference was heard as Proverbs 25, but the quotation is Proverbs 20:5)
+- Romans 12:1 — present your bodies a living sacrifice (named and quoted in substance, with verse 2)
+- Matthew 19:6 — What therefore God hath joined together, let not man put asunder (in substance)
+- Hebrews 4:12 — the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit (named and quoted in parts)
+- Genesis 48:17-19 — Jacob crossed his hands blessing Joseph's sons, saying I know it, my son, I know it (in substance)
+- Job 14:7-9 — through the scent of water it will bud, and bring forth boughs (in substance)
+- Matthew 24:35 — Heaven and earth shall pass away, but my words shall not pass away (in substance)
+- Psalm 119:89 — For ever, O LORD, thy word is settled in heaven (in substance)
+- 1 Corinthians 6:17 — he that is joined unto the Lord is one spirit (named and quoted)
+- Acts 5:3-4 — why hath Satan filled thine heart to lie to the Holy Ghost (Peter to Ananias, in substance)
+- Acts 15:28 — it seemed good to the Holy Ghost, and to us (quoted in substance; his spoken reference was heard as Acts 17, but the quotation is Acts 15:28)
+- Acts 6:4 — we will give ourselves continually to prayer, and to the ministry of the word (in substance)
+- Acts 19:15-16 — Jesus I know, and Paul I know; but who are ye (the seven sons of Sceva, in substance)
+- Galatians 5:19-21 — the works of the flesh are manifest (partial list as spoken: witchcraft, anger, malice)
+- Galatians 5:22-23 — the fruit of the Spirit is love, joy, peace (joy and peace quoted in substance)
+- John 14:27 — Peace I leave with you, my peace I give unto you (quoted in part)
+
+## Key quotes
+- "God's word is God Himself."
+- "You are not the one trying to work the word."
+- "The energy to hear must be higher than the energy to speak."
+- "There is a Jesus before the cross and there is a Jesus after the cross. The weight of the glory is never the same."
+- "Your human spirit is the app that connects to the Holy Ghost."
+- "A new creation does not have a realm; he is the realm."
+- "You do not have prosperity and you cannot prosper; you are the prosperity."
+- "The system of God to do things on earth is man."
+- "Every scripture is waiting for your hosting."
+- "You can quote it and shout, but demons do not fear it."
+- "For you to speak God, the word has to become you."
+- "What prophecy births, it takes prayer to open it."
+- "Your human spirit is designed to respond to words, either negative or positive."
+- "You are the determinant of what happens to you, not God, not the devil."
+- "Spirits do not know sympathy; they are word-sensitive."
+- "Your result is a function of how renewed the mind of your soul is."
+- "AI cannot pray, but you can pray."
+- "Stop singing songs ordinarily. Meditate; the wording should enter you."
+- "The wonders of God, miracles, are in the deep."
+- "You don't exercise your soul. God only told you to renew it daily."
+- "Ministry is not competition. Know your calling and stay there."
+- "How do you deal with the flesh? You deal with the flesh by renewing your mind."
+- "You cannot use the flesh to stop the flesh."
+- "Joy is a fruit of a recreated human spirit. It is already available in your human spirit. Pull it out."
+- "Peace is not coming to your family. Peace is already there in your recreated spirit."
+- "Why pray for what has been given? Exercise it and use it."

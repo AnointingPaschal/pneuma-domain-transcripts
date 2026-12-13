@@ -1,0 +1,56 @@
+# Notes — The Spirit of Man and the Blood (Queue 479)
+- Video: wqRaGt-GFwM, uploaded 2025-07-14, duration 03:21:36 (12096 sec), title "MONDAY HEALING AND PROPHETIC MEETING WITH APOSTLE BORNGREAT CLEMENT", category Healing & Prophetic.
+- Speaker: Apostle Borngreat Clement. Evidence: the video title credits Apostle Borngreat Clement; at 45:15–45:20 he compares Apostle Selman with "Borngreat", identifying himself; at 52:53–53:06 he says "This is Pneuma Domain" and refers to what he taught yesterday in the continuing series; he names Pastor Chris as his teacher (47:50), says his wife works in UNN, identifies himself as medical personnel (67:39–67:44), and gives personal consecrations and ministry history consistent with him. The line "my father Apostle Borngreat does not struggle; I refuse to struggle if I am under him" is a model confession he puts in the hearers' mouths, not a distinction from himself. A worship leader leads singing before about 35:01; the voice exhorting worship from about 35:33 continues into the teaching. No other teacher speaks.
+- Teaching start: 38:42 — "Proverbs 20:27, as we continue the series where we stopped." Media and seating prompts at 38:47–39:08 are omitted; substantive teaching begins at 39:10, "Let me talk to us about a prophetic ministry in a bit, in line with the priesthood of the East." Earlier, at 36:13–36:16, he says "before we teach", confirming everything before 38:42 is pre-teaching worship and prayer.
+- Teaching end: 02:50:10 — "Some of you react immediately and miss the battle." The altar call begins immediately after at 02:50:11, and no further standalone teaching or recap occurs before the recording ends at 03:21:36. Teaching interrupted by ministration in the final span (about 02:40–02:46) resumes and is included.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality fair to poor in places (Nigerian English/Pidgin misheard, proper names and illustrations garbled); 38 [unclear] markers remain in the body.
+
+## Skipped segments (not transcribed)
+- 00:00–09:23 — Praise singing, with applause and congregation responses.
+- 09:24–09:57 — Worship-leader exhortation leading into worship.
+- 09:57–35:01 — Worship singing, with brief worship exhortations at 22:21–22:29 and 29:34–29:43.
+- 35:01–38:39 — Led worship and prayer, lifting of voices, speaking in tongues and thanksgiving, including "before we teach" at 36:13–36:16.
+- 38:47–38:49 — Media instruction to return to where the series stopped.
+- 38:53–39:08 — Seating, clapping prompts and congregation responses.
+- 41:20–41:36 — General declarations and amen exchange.
+- 46:48–46:57 — Declaration and impartation promise.
+- 50:12–50:15 — Declaration that a heavy anointing was coming on somebody.
+- 56:30–57:02 — Usher, door and latecomer management and praise exchange.
+- 62:19–63:04 — Led speaking in tongues.
+- 66:40–66:52 — Prophecy and declaration concerning escaping sickness and hospital use.
+- 68:52–69:17 and 74:11–74:46 — Congregational repetitions of led confessions; the preacher's lines are kept once.
+- 01:33:33–01:34:26 — Led prayer point that everything the blood carries would function contrary to negative programming.
+- 01:38:38–01:39:27 — Prophetic ministration to an individual woman concerning money between her and her husband, a project, and a burden.
+- 01:41:09–01:42:05 — Continued prophecy and ministration to the couple, including kneeling for money to be released.
+- 01:43:23–01:43:45 — Prophecy to an individual concerning the 29th of the month and digging a foundation in September.
+- 01:45:19–01:45:48 — Prophecy to an individual concerning a new certificate, further study, and a federal job.
+- 01:47:37–01:48:32 — Led confession reversing negative speaking programmed by forefathers.
+- 01:48:32–01:49:21 — Prophecy and ministration to an individual woman concerning pregnancy and fear of death.
+- 01:50:44–01:50:52 — Brief led declaration with congregation repeat; framing teaching retained.
+- 02:12:55–02:13:14 — Congregation repeat-after-me confession lines; the preacher's wording is kept once.
+- 02:18:11–02:18:44 — Prophetic declaration (woman conference, recalibration of wombs, finances of 17 people).
+- 02:28:34–02:29:02 — Singing and led chant with call-and-response.
+- 02:29:48–02:30:23 — Prophetic declaration over the congregation.
+- 02:30:40–02:30:54 — Declaration over a shop, goods and customers.
+- 02:35:57–02:36:32 — Children's names called out in the sound-mind example; individual-directed declarations omitted, teaching point kept.
+- 02:38:04–02:38:14 — Hallelujah exchange and banter.
+- 02:39:03–02:39:06 — Brief declaration and amen.
+- 02:40:06–02:41:56 — Thursday human-life teaching announcement, congregational singing, opening of a prophetic word to an individual about research paperwork.
+- 02:42:14–02:44:05 — Deliverance and prophecy to the PhD candidate (familiar/faculty spirit, supervisor declaration, her personal account since 2016).
+- 02:44:19–02:46:23 — Continued ministration to the same woman; testimony of a former member who saw him on a library computer screen and got admission.
+- 02:46:23–02:46:30 — Call for a banker; unintelligible place names; ministration call.
+- 02:50:11–02:52:33 — Altar call for the not-born-again and those who lost their fire; kneeling, dream declaration, ushers blocking aisles.
+- 02:52:33–02:55:39 — Prophecy about a foreign lady and soul tie, renunciation prayer, restoration, money and favour declarations, led prayer for revival of the human spirit.
+- 02:55:39–03:03:44 — Singing and music; prophecies to individuals; security-team prayer; financial-door, promotion and political asides; healing ministration.
+- 03:03:44–03:09:59 — Signing cheques in the spirit, declarations over hands, contracts and properties, healing declarations, millipede-dream prophecy, pregnant-woman word and daughter's-delivery testimony, spell declarations, birth-month identification.
+- 03:10:01–03:21:36 — Continued ceremony prophecy, local-government exchange, millipede and eye-operation healing ministration, thieves-and-mattress story, family and marriage deliverance, closing declarations, first-timers' altar call, music to end.
+- Audience responses ("yes sir", amen, applause, shouts) omitted throughout; only the preacher's words are kept. Brief music cues (02:09:12, 02:10:54, 02:14:06, 02:18:04, 02:25:43, 02:31:05, 02:31:45) removed; teaching continued over them.
+
+## Gaps and uncertainties
+- 38 [unclear] markers, spread through the illustrations and anecdotes (traditional names, food and application details in the burial illustration, parts of the deal and books illustrations, compound and daughter anecdotes, shrine-letter items, place names in Taraba, biscuit and children's names). This is a high count and the entry should be treated as weak in those stretches.
+- Proper names uncertain: the hill and place names early on, security-table and "Kist" details (48:55–49:30), the tribe name at 02:14:24, the film title at 02:22:29, and the Taraba place name at 02:47:59.
+- The God versus LORD God distinction at 60:40–61:00 is kept as the preacher's stated reading, following his corrected and repeated version at 69:46–70:07; the Hebrew "chay" and plural "lives" claim at 76:02 is his rendering.
+- Hebrews 7:17, Psalm 82:6, Numbers 23:23, Exodus 12:7-13 and Genesis 46:34 are quoted in substance with no reference named; the references are inferred from the wording. Isaiah 53:5 is also carried in 1 Peter 2:24; Isaiah 37:31 parallels 2 Kings 19:30.
+- Genesis 24:1 is named only in the restaurant illustration and is not expounded.
+- Figures kept as heard and uncertain: "escape 46 years" (02:17:06), burial dates 31st and 1st–2nd (01:40:16–01:41:03), football scores and "three goals" (01:54:17–01:54:31).
+- Scripture quotations inside skipped prayer, prophecy and ministration segments are excluded from the scripture list.

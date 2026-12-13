@@ -1,0 +1,116 @@
+# Notable Points — Building Your Spirit 3
+Speaker: Apostle Borngreat Clement · Uploaded 7 July 2025 · Preaching 01:02:18 – 03:09:55
+
+## Points
+- **Part three of the series** — Building Your Spirit is the bedrock and foundation of Christian growth; without it a believer falls victim to messages from the soulish realm that look more real because blood supplies the soul's information.
+- **Blood speaks and preserves** — Blood has ability to speak, to preserve and to keep family histories, as doctors tracing the aetiological history of diseases and recessive or dominant genes show; the life of the flesh is in the blood, and blood is a storage device with its own life.
+- **You have a human spirit** — God breathed into Adam and he became a living soul, the breath meaning lives in the plural; the Spirit bears witness with your spirit, and the spirit of man is the candle of the Lord, so the Holy Spirit speaks to the human spirit and a man hears God directly.
+- **The soul does not hear God directly** — The soul, with intellect, emotions, will and imagination, can be used for witchcraft and soulish messages; ignorance, not the devil, is the believer's problem, and God raises teachers to end it.
+- **Light against fake lights** — God is light, believers are the light of the world, and Jesus is the true Light, which implies fake lights and other light sources such as sun worship.
+- **Abraham reached through his soul** — Abraham the idol-worshipping astrologer had no indwelling Spirit, so God used the star-knowledge in his soul to promise him seed as the stars; imagination, as in Isaiah 26:3, must be animated pictures of God's ability, not a stationary image.
+- **Belief operates in three worlds** — Abraham believed God and was called God's friend; if you can believe, all things are possible, and even the dead and the devil can believe, as Jesus preaching to the saints in prison shows; the name of Jesus has jurisdiction in heaven, on earth and beneath the earth.
+- **Simplicity of the gospel** — Peter raised the lame man by the use of Jesus' name, with no seven or nineteen steps; God is reassembling and giving the simplicity of the gospel again.
+- **Man is a spirit, not a soul** — Man was created a spirit in God's image; born again implies a first birth before the fall, after which the living soul was corrupted and is now in renovation and renewing until the rapture, which is why the Bible talks about soul winning.
+- **Renewing for the soul, exercise for the spirit** — There is a renewing that goes with the soul and an exercise that goes with the spirit; interchanging them and exercising soul power blows a man into a different world of spirits and exposes him to different hearings.
+- **Voices of blood** — Souls do not die, and blood poured out in village sacrifices speaks in the earth realm, giving necromancy and hearing from the dead as in Saul's day; Abel's blood cried and God heard, because every source relates to its product and every blood system is designed to speak and to hear.
+- **The blood of Jesus speaks better things** — Jesus' blood is a unique, superior blood, offered through the Holy Ghost, and every spirit is related to blood, which is what makes Christianity powerful.
+- **Exercise unto godliness** — Studying the word, praying in the Holy Ghost, worship, meditation and stirring joy exercise the human spirit and connect it to the Holy Ghost, downloading fire; soul-only people instead renew the mind with occultic books, as in Acts 19.
+- **Rest for the soul** — Matthew 11:28-29 has been hijacked so that labouring in the kingdom opens a door to suffering; the soul was meant to be brought under God's rest system, and popular verses like John 3:16 and Romans 3:23 carry deep things.
+- **The name-account was already open** — Jesus raised Lazarus and Elisha raised the dead before Jesus died, and David used a post-dated cheque on Jesus' name against Goliath, because the deposit of His name was open from the foundation of the world and became massively active after the resurrection.
+- **Maturity is fullness, not quotations** — By His stripes I am healed and I shall not die are baby-level quotation speaking; maturity is joy unspeakable and full of glory, a fullness where a man sometimes cannot talk.
+- **A gospel according to each man** — Paul wrote according to my gospel, and there is a gospel according to Borngreat of too much money, love and favour; copying and pasting another man's gospel is dangerous, and following a father is a technology.
+- **Blessing with the soul** — A man can bless people with his soul without the Holy Ghost, as in Genesis 27, and a witchcraft-carrying soul can transfer what it carries to whoever is open.
+- **Protocol of hearing** — The Holy Spirit speaks to the human spirit, not the soul, and the human spirit communicates to the soul; God does not bypass protocol, and the flesh being weak is the soul's activity countering spirit leadings.
+- **One spirit with the Lord** — He that is joined unto the Lord is one spirit; the merged human spirit still learns by submitting daily through reading God's word, whose words are spirit and life, energising the spirit so life flows out in ordinary contact.
+- **Root downward** — It is effective where there is adequate root in the gospel; daily reading of God's word, understood or not, takes deep root downward so the vine fills the land, and root is what survives persecution, fame-seekers like Simon the sorcerer, and opposition.
+- **Understanding is the goal** — Philip asked the Ethiopian, Understandest thou what thou readest; understanding, not preaching material or memory verses, makes roots go downward so fever and affliction are shaken off by faith.
+- **Stirring the deep** — Deep calleth unto deep: exercising the human spirit stirs the deep in man to call to the deep in the Holy Ghost, an altar and sacrifice call God to take His place, and carrying one verse all week strengthens the spirit until rhema is released.
+- **Hand the microphone to the Holy Ghost** — The Spirit helps our infirmities with groanings which cannot be uttered; most stop short in prayer and are left with stubbornness, while the violent take it by force, and that force is faith.
+- **A prepared vessel** — Build your human spirit until you become a human concordance, because a prepared vessel is more dangerous than a prepared sermon; the Holy Ghost pulls out of a man the word stored in his human spirit.
+- **Fed before he gave** — Melchizedek fed Abraham spiritually before Abraham gave a tenth, so Abraham could refuse the king of Sodom's money; Abraham believed God and it was accounted as righteousness, not for his performance.
+- **Counsel like deep water** — Counsel in the heart of man is like deep water drawn out by understanding; the human spirit draws counsel from the Holy Ghost and that water imparts to the soul.
+- **Three realms of salvation** — The spirit is regenerated by Jesus in redemption, the soul and mind are renewed continuously until the rapture by our own responsibility with God's word, and the mortal body becomes immortal when we see Him; in every Peter there is a Simon still changing.
+- **Works of the flesh are hosted in the soul** — Adultery begins as thought and lusting in the soulish mind while the flesh is only the passive instrument, so attack the flesh by renewing the mind; John 3:17, God did not send His Son to condemn the world, is the real gospel, so restore wounded soldiers instead of condemning them.
+- **Yield your members** — To whom you yield your members, to him you are servants; yield the flesh to the spirit through the renewed soul, because an unrenewed soul yields the flesh to a thought immediately.
+- **The Spirit quickens the mortal body** — If the Spirit that raised Jesus dwells in you, He is there to vitalise your mortal body; the blood of Jesus speaks daily over the believer, no enchantment can touch him, and revelation is received spiritually, not by flesh and blood or scientific gnosis.
+- **Alive in the spirit** — The breath came before man became a living soul, and that breath is what the Holy Ghost brought back to the born-again; the believer is a new species, not an improvement on old Adam, existing by the Spirit and not by blood: I have the life in the spirit, I am alive in the spirit.
+
+## Scripture references
+- Genesis 2:7 — And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life;… (named/quoted in the teaching)
+- Leviticus 17:11 — For the life of the flesh is in the blood: and I have given it to you upon the altar to make an atonement… (quoted in substance)
+- Romans 8:16 — The Spirit itself beareth witness with our spirit, that we are the children of God: (quoted in substance)
+- Proverbs 20:27 — The spirit of man is the candle of the LORD, searching all the inward parts of the belly. (quoted in substance)
+- 1 John 1:5 — This then is the message which we have heard of him, and declare unto you, that God is light, and in him… (quoted in substance)
+- Matthew 5:14 — Ye are the light of the world. A city that is set on an hill cannot be hid. (quoted in substance)
+- John 1:9 — That was the true Light, which lighteth every man that cometh into the world. (quoted in substance)
+- Genesis 15:2-5 — And Abram said, Lord GOD, what wilt thou give me, seeing I go childless, and the steward of my house is… (quoted in substance)
+- Genesis 12:2 — And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be… (quoted in substance)
+- Isaiah 26:3 — Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee. (named/quoted in the teaching)
+- Genesis 15:6 — And he believed in the LORD; and he counted it to him for righteousness. (quoted in substance)
+- James 2:23 — And the scripture was fulfilled which saith, Abraham believed God, and it was imputed unto him for… (quoted in substance)
+- Mark 9:23 — Jesus said unto him, If thou canst believe, all things are possible to him that believeth. (quoted in substance)
+- 1 Peter 3:19 — By which also he went and preached unto the spirits in prison; (quoted in substance)
+- Matthew 27:52-53 — And the graves were opened; and many bodies of the saints which slept arose, 53 And came out of the graves… (quoted in substance)
+- Philippians 2:10 — That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things… (quoted in substance)
+- Acts 3:12 — And when Peter saw it, he answered unto the people, Ye men of Israel, why marvel ye at this? or why look… (quoted in substance)
+- Acts 3:16 — And his name through faith in his name hath made this man strong, whom ye see and know: yea, the faith… (quoted in substance)
+- Genesis 1:26-27 — And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish… (quoted in substance)
+- John 3:3 — Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot… (quoted in substance)
+- Proverbs 11:30 — The fruit of the righteous is a tree of life; and he that winneth souls is wise. (quoted in substance)
+- 1 Samuel 28:7 — Then said Saul unto his servants, Seek me a woman that hath a familiar spirit, that I may go to her, and… (quoted in substance)
+- Genesis 1:1 — In the beginning God created the heaven and the earth. (named/quoted in the teaching)
+- Genesis 4:10 — And he said, What hast thou done? the voice of thy brother’s blood crieth unto me from the ground. (quoted in substance)
+- Hebrews 12:24 — And to Jesus the mediator of the new covenant, and to the blood of sprinkling, that speaketh better things… (quoted in substance)
+- Hebrews 9:14 — How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to… (quoted in substance)
+- Genesis 3:8 — And they heard the voice of the LORD God walking in the garden in the cool of the day: and Adam and his… (quoted in substance)
+- 1 Timothy 4:7 — But refuse profane and old wives’ fables, and exercise thyself rather unto godliness. (quoted in substance)
+- Acts 19:19 — Many of them also which used curious arts brought their books together, and burned them before all men:… (quoted in substance)
+- Matthew 11:28-29 — Come unto me, all ye that labour and are heavy laden, and I will give you rest. 29 Take my yoke upon you,… (named/quoted in the teaching)
+- John 3:16-17 — For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not… (named/quoted in the teaching)
+- Romans 3:23 — For all have sinned, and come short of the glory of God; (named/quoted in the teaching)
+- John 11:43-44 — And when he thus had spoken, he cried with a loud voice, Lazarus, come forth. 44 And he that was dead came… (quoted in substance)
+- 2 Kings 4:32-35 — And when Elisha was come into the house, behold, the child was dead, and laid upon his bed. 33 He went in… (quoted in substance)
+- 1 Samuel 17:45 — Then said David to the Philistine, Thou comest to me with a sword, and with a spear, and with a shield:… (quoted in substance)
+- Isaiah 53:5 — But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our… (quoted in substance)
+- Psalm 118:17 — I shall not die, but live, and declare the works of the LORD . (quoted in substance)
+- 1 Peter 1:8 — Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy… (quoted in substance)
+- Romans 16:25 — Now to him that is of power to stablish you according to my gospel, and the preaching of Jesus Christ,… (quoted in substance)
+- Genesis 27:3-4 — Now therefore take, I pray thee, thy weapons, thy quiver and thy bow, and go out to the field, and take me… (quoted in substance)
+- Matthew 26:41 — Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak. (quoted in substance)
+- 1 Corinthians 6:17 — But he that is joined unto the Lord is one spirit. (named/quoted in the teaching)
+- John 6:63 — It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are… (named/quoted in the teaching)
+- Acts 27:10 — And said unto them, Sirs, I perceive that this voyage will be with hurt and much damage, not only of the… (quoted in substance)
+- Psalm 80:9 — Thou preparedst room before it, and didst cause it to take deep root, and it filled the land. (named/quoted in the teaching)
+- Acts 8:18-19 — And when Simon saw that through laying on of the apostles’ hands the Holy Ghost was given, he offered them… (quoted in substance)
+- 2 Timothy 4:14 — Alexander the coppersmith did me much evil: the Lord reward him according to his works: (quoted in substance)
+- James 5:19-20 — Brethren, if any of you do err from the truth, and one convert him; 20 Let him know, that he which… (quoted in substance)
+- Acts 8:30-31 — And Philip ran thither to him, and heard him read the prophet Esaias, and said, Understandest thou what… (quoted in substance)
+- Psalm 42:7 — Deep calleth unto deep at the noise of thy waterspouts: all thy waves and thy billows are gone over me. (named/quoted in the teaching)
+- Psalm 95:4 — In his hand are the deep places of the earth: the strength of the hills is his also. (named/quoted in the teaching)
+- Psalm 28:7 — The LORD is my strength and my shield; my heart trusted in him, and I am helped: therefore my heart… (quoted in substance)
+- Psalm 27:1-2 — The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom… (quoted in substance)
+- Romans 8:26 — Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but… (named/quoted in the teaching)
+- John 16:33 — These things I have spoken unto you, that in me ye might have peace. In the world ye shall have… (quoted in substance)
+- Matthew 11:12 — And from the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent… (quoted in substance)
+- Ezekiel 47:3-5 — And when the man that had the line in his hand went forth eastward, he measured a thousand cubits, and he… (quoted in substance)
+- Genesis 14:18-24 — And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God. 19… (quoted in substance)
+- Genesis 12:13 — Say, I pray thee, thou art my sister: that it may be well with me for thy sake; and my soul shall live… (quoted in substance)
+- Romans 4:3 — For what saith the scripture? Abraham believed God, and it was counted unto him for righteousness. (quoted in substance)
+- Proverbs 20:5 — Counsel in the heart of man is like deep water; but a man of understanding will draw it out. (named/quoted in the teaching)
+- Romans 12:2 — And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove… (named/quoted in the teaching)
+- John 21:3-9 — Simon Peter saith unto them, I go a fishing. They say unto him, We also go with thee. They went forth, and… (quoted in substance)
+- Galatians 5:19-20 — Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness,… (named/quoted in the teaching)
+- 1 John 3:2 — Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when… (quoted in substance)
+- Romans 6:16 — Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey;… (quoted in substance)
+- Romans 8:11 — But if the Spirit of him that raised up Jesus from the dead dwell in you, he that raised up Christ from… (quoted in substance)
+- Numbers 23:23 — Surely there is no enchantment against Jacob, neither is there any divination against Israel: according to… (quoted in substance)
+- Matthew 16:17-18 — And Jesus answered and said unto him, Blessed art thou, Simon Bar-jona: for flesh and blood hath not… (quoted in substance)
+
+## Key quotes
+- "Blood has ability to speak. Blood has ability to preserve. Blood keeps family histories."
+- "There is a renewing that goes with the soul. There is an exercise that goes with the spirit."
+- "If you interchange them and you want to exercise your soul power, you will be blown into a different world of spirits."
+- "Every blood system is designed to speak, and every blood system is also designed to hear."
+- "You become a human concordance, because a prepared vessel is more dangerous than a prepared sermon."
+- "God cannot renew your mind for you; you are the one who will renew it, with His word that is already available."
+- "I do not exist by blood; I exist by the Spirit. I have the life in the spirit. I am alive in the spirit."

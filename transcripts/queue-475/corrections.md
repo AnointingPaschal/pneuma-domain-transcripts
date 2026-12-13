@@ -1,0 +1,44 @@
+# Corrections / uncertain decodes — Queue 475
+
+Caption quality: poor in singing (repeated fragments, Pidgin praise lyrics, music and applause) and fair to poor in speech. Nigerian English/Pidgin is misheard throughout (human/woman, unction/auction, soulish/soloulish, Borngreat/Bongra, Warri/worry), audience responses are interleaved into the preacher's lines, and proper names and figures are frequently garbled. The teaching was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable; 16 [unclear] markers remain in the body where a word, name or figure could not be recovered. Significant decodes below are rendered by sense, kept as spoken, or flagged uncertain — never silently guessed.
+
+- 01:40 "Apostle Bong claim it" → Apostle Borngreat Clement (skipped opening). Praise/worship lyrics 02:03–39:59 largely fragmentary; unambiguously singing throughout, skipped.
+- 45:33 "unworldly" → unworthily (1 Corinthians 11:27, skipped communion exhortation). 52:26 "blood on the lint" → lintel (Exodus 12, skipped).
+- 1:02:06 "I don't need bomb" — unintelligible transition remark, skipped, not rendered.
+- 1:03:13 "trace on ethiological history" → trace the aetiological history (medical family history). 1:04:49 "buy pants of blood" → pints of blood.
+- 1:05:44 Hebrew term garbled ("Hebrew K which mean lives plural") → rendered by meaning only, "means lives, in the plural", without inventing a transliteration.
+- 1:06:20 "candle light unto the Lord" → standard Proverbs 20:27 wording, "candle of the Lord".
+- 1:08:53–1:09:30 Abraham/star passage rendered by sense; "Elaza" → Eliezer (Genesis 15:2); exact wording of the Eliezer line uncertain.
+- 1:10:14–1:10:26 soul components captioned fragmentarily ("intellect, emotions, uhhuh and what… imagination is just a unit there") → rendered "intellect, emotions and will", with imagination as a unit; "will" inferred and flagged.
+- 1:13:48–1:13:59 belief/dead-but-alive sentence rendered by sense; no single standard verse matches exactly, so no reference assigned.
+- 1:16:35 "seven pedestrian to raising the lame" → seven steps to raising the lame man (parallel to "19 step").
+- 1:19:49 "this is where your cult is in blend in now" — unintelligible, dropped; surrounding complete sentences kept.
+- 01:20:27 "Etel" → Airtel; "foul" → fowl; "wars" → words; "had" → heard; 01:24:22 "in the sh" → in the shrine (by sense).
+- 01:24:44 Hebrews 9 "yielded his spirit/life through the Holy Ghost" rendered to Hebrews 9:14 sense; exact spoken wording uncertain.
+- 01:26:03 slipper/bathroom illustration rendered by sense; 01:26:40 scan type unclear, generalised to "other scans"; 01:27:05 "bascopic/biccopic/transcopic valves" → bicuspid/tricuspid valves.
+- 01:35:05–01:35:14 occult book allusion ("48… blue and red cover") kept unnamed, as he left it unnamed.
+- 01:38:29 and 01:39:40 illustration names uncertain, omitted, illustration kept; 01:39:38 figure after "2.9 billion" unintelligible, marked [unclear].
+- 01:40:37 "for Gretch" → for the crèche (sense); 01:41:08 "standing at Sansan" → standing as a statue (sense, uncertain); 01:42:20 ministry name unintelligible, generalised; 01:42:36 "breaching" → breathing.
+- 01:43:38 "Papa Heagen" → Papa Hagin (Kenneth Hagin); "heavy auction" → heavy unction throughout; 01:44:35 one word unintelligible, marked [unclear]; 01:45:26 "Emmanuel Oah" surname unclear, marked [unclear]; 01:46:26 "Apostle Daniel" kept as spoken.
+- 01:50:41–01:50:55 Genesis 27: he names Jacob, but the food-for-blessing figure is Isaac; kept as spoken in the body, discrepancy flagged in notes.md and scriptures.md.
+- 01:51:15–01:51:38 freezer/cooked-message aside unintelligible general talk, omitted.
+- 01:57:11 "worry" → Warri (twice); 01:57:46 one phrase unintelligible, marked [unclear]; 01:58:30 faith-definition pastor's name unclear, not guessed.
+- 02:00:00 opening fragment unintelligible (mid-sentence from the previous span), omitted; body starts at the first complete sentence. 02:00:21–02:01:27 rebuke/ethnic-percentage passage badly misheard; rendered conservatively by sense, figures and ethnic claims unreliable, one word marked [unclear].
+- 02:03:15 "moy or aara" → moi-moi or akara; 02:04:54 Sophie's-mother place name unclear, omitted; 02:05:48 price 1.6 million as captioned, currency unstated; 02:07:45 "endoperm" → endosperm; 02:08:18 "deserving" → dissolving.
+- 02:10:03 "su" → Scripture Union (he spells it out); 02:10:49 "Oedo" → Oyedepo (probable); "CS" rendered C. S. Lewis, uncertain; 02:11:32 "sloger" → slogan.
+- 02:16:21–02:16:48 cousin/reverend-father/Kaduna anecdote partly garbled, rendered by sense; 02:17:44 "you living translation" → Living Translation (first Bible he bought).
+- 02:18:19 Psalm 42:7 quoted but named "Psalm 95:4", and 02:38:49 quoted again but named "Psalm 107:24" — misreferences flagged; true reference kept in scriptures.md. Song-author name at 02:18:26 ("Apostle Dabs") uncertain, marked [unclear].
+- 02:20:20 "ultism/otic" → occultism/occultic; "mmon" → Mormon (probable); realm term "santos" uncertain, marked [unclear] where kept (also 02:32:49).
+- 02:25:44 "strength of his heel" → strength of the hills (Psalm 95:4 standard wording). 02:28:57 "remman" → rhema.
+- 02:30:12–02:32:35 grandmother's-pot analogy and tongues demonstration garbled; sense-rendered, vocal sounds omitted. 02:34:28 "glory that cannot be altered" → groanings which cannot be uttered (Romans 8:26); "spiritual orgasm" kept as spoken.
+- 02:35:44 and 02:36:26 place/family names unclear, marked [unclear] or omitted; eleven years married kept as spoken. 02:38:17 "secret 47" → Ezekiel 47 (from ankle/knee/loins). 02:39:25 "cabashing" → kabashing; "that cloud" marked [unclear]; "itizing" → itemising.
+- 02:40:01 "woman spirit / woman concordance" → human spirit / human concordance (recurring mishear). 02:40:46 "ting" → taming (sense, uncertain). 02:42:43 "deep has collect onto" → deep had called unto deep (Psalm 42:7 idiom, by sense).
+- 02:43:04 unintelligible lead-in dropped; the king in the Genesis 12/20 illustration is not named by him in the captions and was not named in the body. "Did Yahoo with his wife" kept as his illustration wording.
+- 02:45:12–02:45:24 business/church handover sentence heavily garbled, rendered by sense. 02:50:32 "headly bleeding" → heavy laden (Matthew 11:28).
+- Flesh/soul percentages shift as spoken (about 90%, 1%, 98%) and were not harmonised.
+- 02:55:31 Romans 6 wording sense-rendered; exact verse (6:13 or 6:16) uncertain, entered as Romans 6:16. 02:56:42 "You can't exercise your mind" kept as spoken sense; possibly "exorcise", flagged.
+- 02:57:01 "your noses" → your gnosis (he uses gnosis again at 03:06:26). 02:57:20 medical names ("Dr. Vow / Dr. Paul") uncertain, rendered generically as medical personnel and doctors.
+- 02:58:04 "Anthropoda" → Arthropoda; snail class rendered molluscs by sense. 02:58:59 "ab made of your human version… talking m" → abode of your human version… talking man (sense, uncertain).
+- 02:59:24 "typhford" → typhoid; 03:00:14 "salmon ty one over 80" → Salmonella typhi, one over eighty (Widal titre sense); 03:00:25 dustbin/stagnant water/catarrh decodes by sense, "catarrh" uncertain; 03:00:38 morning line garbled, rendered minimally.
+- 03:02:17 "quicken your mother spirit" → quicken your mortal body (Romans 8:11; he says "mortal body" at 03:02:38). 03:04:26 "Bongra" → Borngreat. 03:06:29 unclear whether he said "rock" (Matthew 16:18); rendered as his explanatory sense. 03:06:51 "I will piss the soul" → I will dissect the soul (sense, uncertain verb). 03:07:09 "end up an 80s" → end up an atheist.
+- 03:08:39 "dropped as a remnant to close me" kept as spoken sense; possibly "revelation". 03:09:29 one line unintelligible, omitted, next complete sentence kept; no [unclear] inserted there.

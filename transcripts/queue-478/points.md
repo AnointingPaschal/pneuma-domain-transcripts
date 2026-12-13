@@ -1,0 +1,109 @@
+# Notable Points — Building Your Spirit, Part Six
+Speaker: Apostle Borngreat Clement · Uploaded 13 July 2025 · Preaching 01:04:14 – 03:47:40
+
+## Points
+- **Christ, not Satan, is the focus** — his calling is to focus the church on Christ; when that light comes in, there will be no darkness, and gathering only to bind Satan misses the gospel.
+- **Corporate grace** — the early church had everything in common with genuine love, and the operation of the Holy Spirit was high; coming individually only to receive is an error of this generation.
+- **Jesus identifies with believers** — in Paul's commission, Jesus presented Himself as the one Paul was persecuting, because God sees the born-again as Christ through the finished work.
+- **Watchmen and gates** — Samuel appearing to Saul and Balaam before Balak show watchmen at gates, dead or alive; the human spirit can be invoked to an atmosphere, so it must be built, and money must not swallow prophecy.
+- **Ye are gods, but educated** — those to whom the word came are called gods and scripture cannot be broken, yet no one functions as a god until his human spirit receives enough education.
+- **Songs programme the blood** — the school song on doing good to the least of Christ's brethren was recorded in their blood system through the human spirit and regimented his whole set.
+- **Soul winning, not spirit winning** — God handles the spirit; the soul is what He finds difficult to change for a man, and God's order is spirit, soul and body, not the church's reversed body, soul and spirit.
+- **Receiving, not giving, life** — the sinner receives life from Christ and does not give his life to Christ; God gave, whosoever believes shall have, and those who receive grace and righteousness reign in life, seated with Christ far above powers.
+- **The word puts asunder** — Hebrews 4:12 is the foundation of part six: the quick and powerful word separates soul and spirit so the spirit connects to the Holy Ghost and broadcasts to the soul; God joined husband and wife, but He never joined soul and spirit.
+- **Fame goes before you** — Jesus returned in the power of the Spirit and His fame went abroad; prayer sends a man's aroma and fame ahead of him.
+- **Created spirit, formed body** — God breathed into Adam and man became a living soul; the human spirit was created and with God before the body was formed, carries God's information, and is the candle of the Lord searching the inward parts.
+- **Christ in you** — the body connects Christ to the earth and Christ connects the believer to the spirit realm, so he can do all things through Christ who strengthens him.
+- **Do not force the flesh** — he used the flesh to do the work of the Spirit, forcing people to believe in him, and it never worked; do not force anybody to believe in you.
+- **Intuition, conscience, communion** — the three aspects of the human spirit: intuition knew what Gehazi had done, conscience judges, and communion, joined to the Lord as one spirit, must be fixed on the Holy Ghost and watered daily.
+- **Worship is giving** — the first mention of worship is Abraham going to give Isaac, with no music on the mountain; a song can be an aspect of worship, but the main worship is in giving, and God tests availability before confiding more grace.
+- **God speaks sound** — Adam heard the voice of the Lord walking, and the Holy Ghost came with a rushing mighty sound; God speaks sound, and the trained human spirit must decode it, as Paul taught on sounds and interpretation.
+- **Discernment in ministration** — prophetic people must discern in healing and deliverance rather than perform; the word eaten separates spirit and soul so the spirit broadcasts and the soul learns.
+- **In God before earth** — the Lord has been our dwelling place in all generations; we were in God before heaven and earth, created in His image, and entered earth at an appointed timing.
+- **Consistency, not effort** — the river in Ezekiel rose ankle, knee and waist over the same distance: the same Spirit and word, with growth by consistent consciousness; the devil fears a consistent man, and the path of the just shines more and more.
+- **Amen is a person** — Revelation 3:14 calls Jesus the Amen, the faithful and true witness; saying amen holds His hand to sign and authorise what was said, as a signature authorises a letter.
+- **Knowledge already in the spirit** — when God breathed into Adam, the human spirit contained a knowledge of God from being with Him, and meditation cracks open what is already there; programme the spirit by soaking in the word, not by shouting and running around.
+- **Blood controls flesh** — the life of the flesh is in the blood, so blood records, talks and reports, as Abel's blood cried to God, while the blood of Jesus speaks better things in the heavenly sanctuary.
+- **No partition in Christ** — David saw the tabernacle with no partition, which is Christ; the new creation lives in incorruption and immortality, his life hid with Christ in God.
+- **Your own watch and altar** — each man has his own watch, as Elisha had his atmosphere and called for a minstrel; strength is the strength of the altar backing a man, and Balaam shows money corrupting that hearing.
+- **Angels minister, not worshipped** — angels minister to and for the heirs of salvation like waiters bringing what is ordered; man in God's image is in the Creator realm, angels are creatures, and Christ has translated us from darkness into light.
+- **Thought codes into blood** — as a man thinketh in his heart, so is he: focused thought is coded by the human spirit into the blood, a man is snared by his words, and controlling the gate of thought controls the gate of destiny.
+- **Imagination is a technology** — what the builders in Genesis 11 imagined, even God could not stop; use positive imagination, and pray always as charging and fumigating, not as religion.
+- **Programme children in Zoe** — tell children greater is He that is in them, for they are born not of corruptible seed; switch them from the blood system to the Zoe realm early.
+- **Headship and fatherhood energy** — Samuel's soul was still strong with his mantle, Elisha was anointed years before the mantle, and Isaac's blessing enhanced Jacob's own calling without changing his profession; even Esau had enough.
+- **Summary: life not in blood** — the life of every animal is in the blood, but the born-again were born not of blood nor of the will of man; the Spirit of life in Christ is our source, and we are members of His flesh and bones, with no blood appearing there.
+
+## Scripture references
+- Acts 2:44 — in substance
+- Acts 9:5 — quoted
+- 1 Samuel 28:14 — in substance
+- Numbers 22:18 — in substance
+- John 10:34-35 — quoted
+- Psalm 82:6 — quoted
+- Matthew 25:40 — quoted
+- Proverbs 11:30 — quoted
+- 1 Thessalonians 5:23 — quoted
+- Proverbs 4:18 — in substance
+- Acts 26:18 — in substance
+- Genesis 3:9 — quoted
+- Isaiah 49:16 — in substance
+- John 1:12 — quoted
+- John 10:10 — in substance
+- John 3:16 — in substance
+- Romans 5:17 — in substance
+- Ephesians 2:6 — in substance
+- Hebrews 4:12 — quoted
+- Luke 4:14 — in substance
+- 2 Corinthians 4:18 — in substance
+- Matthew 19:6 — quoted
+- Genesis 2:7 — quoted
+- Jeremiah 1:5 — in substance
+- Proverbs 20:27 — quoted
+- Colossians 1:27 — in substance
+- Philippians 4:13 — quoted
+- 2 Kings 5:25-26 — in substance
+- 1 Corinthians 6:17 — quoted
+- Genesis 22:5 — quoted
+- Genesis 3:8 — in substance
+- Acts 2:2 — in substance
+- 1 Corinthians 14:10-11 — in substance
+- Psalm 90:1 — quoted
+- Genesis 1:26-27 — in substance
+- John 7:38 — in substance
+- Ezekiel 47:3-5 — in substance
+- 1 Samuel 3:9-10 — in substance
+- Revelation 3:14 — quoted
+- Leviticus 17:11 — quoted
+- Genesis 4:10 — in substance
+- Hebrews 12:24 — in substance
+- Amos 9:11 — in substance
+- 2 Corinthians 5:17 — in substance
+- Colossians 3:3 — in substance
+- Habakkuk 2:1 — in substance
+- 2 Kings 3:15 — in substance
+- Matthew 4:11 — in substance
+- Hebrews 1:14 — in substance
+- Colossians 1:13 — in substance
+- Luke 18:1 — in substance
+- Genesis 11:6 — in substance
+- Proverbs 6:2 — in substance
+- Proverbs 23:7 — quoted
+- Isaiah 53:5 — in substance
+- John 3:6 — in substance
+- 1 John 4:4 — in substance
+- 1 Peter 1:23 — in substance
+- John 1:13 — quoted
+- Genesis 27:28-29 — in substance
+- Genesis 33:9 — in substance
+- Romans 8:2 — quoted
+- Ephesians 5:30 — quoted
+
+## Key quotes
+- "That is where my calling is: to focus you on Christ. And when that light comes in, there will be no darkness."
+- "One of the things God finds difficult to change for you is your soul."
+- "I was using the flesh to do the work of the Spirit. I am begging you today: do not force the flesh. Do not force anybody to believe in you."
+- "A song can be an aspect of worship, but the main worship is in giving."
+- "Amen is a person."
+- "If you can control the gate of your thought, you can control the gate of your destiny."
+- "Your blood attends classes every single moment, and the lecturer here is the human spirit that has been with God and came from God."
+- "The life of every animal is in the blood, but the life of every born-again person is not in the blood; it is in the spirit."

@@ -1,0 +1,103 @@
+# Notable Points — Birthing and Finishing by the Prophetic Mandate
+Speaker: Apostle Borngreat Clement · Uploaded 17 July 2025 · Preaching 33:39 – 02:34:20
+
+## Points
+- **God is an organized God** — He has a building system in His kingdom, and the Thursday mandate is to teach apostolically; people come for healing and direction, which is good, but Jesus also kept the multitude teaching the Beatitudes.
+- **Teaching roots the spirit** — The teaching ministry cannot be removed from the church; it exists so the human spirit takes root downward, and an emergency word from the morning watch opened the role of a prophet beyond calling names, on the principle of honour.
+- **Descended and ascended** — Ephesians 4:10: Christ descended, was buried in the belly of the earth and died in man's place to break Adamic bondage; identification means legally seeing all He suffered so vitally you have no appointment with death.
+- **Many heavens** — He ascended far above all heavens, so there is a first heaven, a second heaven, and the heavenly places in Christ where believers are already seated; God's goal is dominion and soul-winning on earth, not merely taking you to a heaven you are already in.
+- **The topic announced** — Birthing and finishing by the prophetic mandate: the role of a prophet in birthing and finishing, from Ephesians 4:11 and the office of a prophet in the list of offices.
+- **Even a prophet needs a prophet** — Graces you carry may not benefit you until a higher grace activates them; no destinies are disconnected from each other, so receive through honour and stay within your calling.
+- **Prophets and teachers together** — Acts 13:1 proves the prophetic office extended into the new testament; prophets build and preserve, teachers lay doctrinal foundation, and together they balance the church and prevent excessiveness.
+- **Minister to the Lord** — Acts 13:2: ministering to the Lord in fasting, prayer and worship centred on the word, not ministering to people for promotion; controlling the gate of your altar pushes you to your throne, ruling in the midst of enemies.
+- **Levels of separation** — Natural birth, translation from darkness into the kingdom of His dear Son, light and knowledge, then commissioning — separation for the work.
+- **Friends and destiny** — Paul and Barnabas contended over John Mark, whose comfort zone was his mother's upper-room house; Barnabas discipled him gradually until Paul later asked for Mark because he needed him — build yourself instead of explaining yourself.
+- **Birthing grace** — There is a grace to birth vision, business and companies; a prophet's prayer births, nurtures and helps you finish well, but pride truncates it, and the future must be prayed about from the teenage years.
+- **Brought out and preserved** — Hosea 12:13: by a prophet Israel was brought out of Egypt and by a prophet preserved; the deliverance oil partners with preservation oil, but people who jump from prophet to prophet never activate preservation and their gains crash.
+- **The Shunammite woman** — She honoured Elisha as a holy man of God without first asking for a baby; barrenness was answered, and when the child died the preservation oil resurrected him.
+- **Fruit, singular, is love** — Galatians 5: the fruit of the recreated human spirit is love, the folder from which joy, peace, longsuffering and the rest come out; peace and joy are produced from within, not prayed for or sourced from spouse, government or bank alerts.
+- **God so loved** — John 3:16 is past tense, so God cannot love the born-again person again; Romans 5:5, His love is already shed abroad in the heart by the Holy Ghost, and agape stirred up controls phileo and erotic love.
+- **Befriend the Holy Spirit** — He came with all His power, gifts and dimensions and did not leave love in heaven; pursue Him, not power and gifts, and like Paul say, "That I may know him."
+- **A love child of a love God** — 1 John 4:8–10: God is love, so His child is not love-deficient; seeking human love to balance God's love is the enemy's deception.
+- **A junction of purpose** — God separates people into ordained places however close they are; trouble in the first year there does not mean God is absent, for He is with you as a mighty terrible one.
+- **Prophets are preservatives** — Fake prophets who took money and betrayed people do not alter the office's original blueprint; the prophetic mandate is God's greatest tool in the church.
+- **Starter and finisher** — Isaiah 46:10: God declares the end from the beginning, convoking you before He matriculates you and giving the certificate before school; Jesus endured the cross for the joy set before Him, carrying His purpose like a certificate.
+- **Behold the template** — Philippians 1:6: between starting and finishing, behold what God told you; wisdom against foolishness, as with the ten virgins, is the entry ticket into the kingdom.
+- **I will build my church** — The church is God's, not the pastor's; nine years in a forest community survived by partnering with God's wisdom, and a believer should let God build him according to pattern.
+- **Fruit that will last** — His 2004 Kaduna call was to bring forth lasting fruit; the ministry raises men rather than attracting ready-made millionaires.
+- **The elders builded** — Ezra 6:14, the major verse: the elders prospered through the prophesying of Haggai and Zechariah, prophets who kept prophesying every day until the work finished; gossip and rumour in church stunt growth and respect for one's father.
+- **Remove the decree first** — Micah 7:11: a fallen family wall is an old utterance and blood pattern supervised by an earth spirit; do not rush to the physical building — first remove the decree, and confront the Sanballat and Tobiah figures.
+- **Rahab and grace** — A nationally recognised prostitute with negative discernment hid the spies, bound the scarlet cord picturing the blood of Jesus, and was preserved while good people in Jericho died; grace was preached from the old covenant, and Joshua said "bring out the woman," not the harlot.
+- **In the lineage of Jesus** — Salmon married Rahab and Jesus came from that lineage; grace is not a topic, grace is Jesus Himself, and a bad family background is no barrier once you come to Christ and format your mind.
+- **Washed by the word** — The washing of water by the word cleanses the grandparents' past from the human spirit, so keep eating God's word continually and guard your heart with all diligence against anti-men-of-God talk.
+- **Three roles of a prophet** — Starting and birthing, continuity, and finishing and preserving; anointing is not something you tap and run away from, and whoever births has ability to continue.
+- **Apostolic harvest** — Genesis 8:22 is seedtime and harvest, reaping where you sow; John 4:37–38 is reaping where you bestowed no labour, because "sent" is apostello — God positions ravens, a widow and helpers for the one He called.
+- **Believe His prophets** — 2 Chronicles 20:20: believe in the LORD and be established, believe His prophets and prosper; relationship is honour, expressed in consistent seed, first fruit and tithing, and God restores the years the locust has eaten.
+- **Separated from the culture system** — From his own family story of loss, remarriage and rejection, God separated him from the culture system; God is a beginner, a starter and also a finisher, and what He began He will surely complete.
+
+## Scripture references
+- Matthew 5:3 — the Beatitudes preached to the multitude (in substance)
+- Isaiah 37:31 — take root downward (in substance)
+- Ephesians 4:10 — descended, ascended far above all heavens (named and quoted)
+- Hebrews 6:6 — crucifying Him the second time (in substance)
+- Ephesians 2:6 — seated together in heavenly places in Christ (in substance)
+- Ephesians 4:11 — apostles, prophets, evangelists, pastors and teachers (named and quoted)
+- Acts 13:1 — prophets and teachers at Antioch (named and quoted)
+- Acts 13:2 — ministered to the Lord; Separate me Barnabas and Saul (named and quoted)
+- Psalm 110:2 — rule thou in the midst of thine enemies (in substance)
+- Colossians 1:13 — translated from darkness into the kingdom of His dear Son (in substance)
+- Acts 15:39 — Paul and Barnabas contended over John Mark (in substance)
+- Acts 12:12 — the house of Mary, mother of John Mark (in substance)
+- 2 Timothy 4:11 — take Mark, for he is profitable (in substance)
+- Hosea 12:13 — by a prophet brought out, by a prophet preserved (named and quoted)
+- 2 Kings 4:9 — I perceive this is a holy man of God (in substance)
+- Galatians 5:22–23 — the fruit of the Spirit is love (chapter named, quoted)
+- John 14:27 — my peace I give unto you (in substance)
+- John 16:33 — in the world ye shall have tribulation (in substance)
+- James 1:2 — count it all joy (in substance)
+- John 3:16 — God so loved (named and quoted)
+- Romans 5:5 — love of God shed abroad by the Holy Ghost (named and quoted)
+- Ephesians 3:18 — breadth, length, depth and height of God's love (chapter named, in substance)
+- Philippians 3:10 — that I may know him (in substance)
+- 1 John 4:8–10 — God is love (named, quoted in substance)
+- Jeremiah 20:11 — the LORD is with me as a mighty terrible one (in substance)
+- Isaiah 46:10 — declaring the end from the beginning (named, quoted in substance)
+- Hebrews 12:2 — endured the cross for the joy set before Him (in substance)
+- Philippians 1:6 — He who began a good work will complete it (quoted in substance)
+- Matthew 25:1–2 — ten virgins, five wise and five foolish (in substance)
+- Matthew 16:18 — I will build my church (quoted)
+- John 15:16 — bring forth fruit that will last (in substance)
+- Ezra 6:14 — the elders of the Jews builded and prospered through prophesying (named and quoted)
+- Micah 7:11 — in the day thy walls are built, the decree removed (named and quoted)
+- Joshua 2:18 — the scarlet cord (in substance)
+- Joshua 6:22–23 — go into the harlot's house, bring out the woman (quoted)
+- John 1:11–12 — He came to His own, His own received Him not (named, quoted in substance)
+- Matthew 1:5–6 — Salmon, Rahab and the lineage to David (quoted in substance)
+- Ephesians 5:26 — the washing of water by the word (in substance)
+- Proverbs 4:23 — guard your heart with all diligence (in substance)
+- Genesis 8:22 — seedtime and harvest (named, quoted in substance)
+- John 4:37–38 — one soweth, another reapeth (named and quoted)
+- Matthew 6:26 — the birds of the air (in substance)
+- 1 Kings 17:4–6 — ravens commanded to feed Elijah (in substance)
+- 1 Kings 17:9 — a widow at Zarephath commanded to feed him (in substance)
+- 2 Chronicles 20:20 — believe His prophets, so shall ye prosper (named and quoted)
+- Joel 2:25 — I will restore the years the locust has eaten (chapter named, in substance)
+
+## Key quotes
+- "God is an organized God, and that is why we have a building system in His kingdom."
+- "Even if you are a prophet, you also need another prophet who will birth something in you."
+- "No destinies are disconnected from each other."
+- "The office of a prophet cannot be talked out."
+- "There is a grace to birth vision, a grace to birth business, and a grace to birth companies."
+- "By a prophet the LORD brought Israel out of Egypt, and by a prophet was he preserved."
+- "The fruit, singular, of the spirit is love, and when you open love up, the eight jump out."
+- "You are a love child of a love God, and you are not love-deficient."
+- "The prophetic mandate is God's greatest tool in the church."
+- "God is a starter and also a finisher, and He is more interested in finishing with you."
+- "In the realm of God, He convokes you before He matriculates you."
+- "Do not burn up your hope, and do not burn up your vision."
+- "The elders of the Jews builded, and they prospered through the prophesying."
+- "Any wall you are to rebuild, first of all you remove the decree."
+- "Grace is not a topic; grace is Jesus Himself."
+- "Believe in the LORD your God, so shall ye be established; believe His prophets, so shall ye prosper."
+- "God is a beginner, God is a starter, and He is also a finisher; that which God began in your life, He will surely complete."

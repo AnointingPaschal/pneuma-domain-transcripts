@@ -1,0 +1,78 @@
+# Corrections / uncertain decodes — Queue 479
+
+Caption quality: fair to poor. Teaching sentences decode reliably by sense in most stretches, but Nigerian English/Pidgin, proper names, place names and fast illustrations are frequently garbled. Significant decodes below are rendered by sense; uncertain items are flagged, never silently guessed. 38 [unclear] markers remain in the body.
+
+## Rendered by sense
+- 39:16 "the priesthood of the east" kept; exact preposition uncertain, possibly "in the East".
+- 39:18 "One of the problem in Eolan" → "One of the problems in Igboland" (high confidence from context); 39:32 "zillious" → zealous.
+- 39:40 "how God's presence coordinates" kept as heard; possibly "operates".
+- 42:55 "accelerate inconsistency" → "accelerate in consistency".
+- 43:19, 43:40 "Alidang" and "chess" → Aliko Dangote and Chelsea (cement, sugar, refinery and football-club context).
+- 45:00, 45:17 "apostle sman" and "bungra" → Apostle Selman and Borngreat.
+- 46:44 "drinking" → trekking (uncertain).
+- 47:10, 47:24 "Elesia" → ecclesia; "not even ironic" → "not even after Aaron" (uncertain).
+- 50:33–51:07 pronouns in the Selman sacrifice passage garbled, rendered by sense.
+- 52:04 "holy holistic" → holy of holies (uncertain).
+- 54:36, 54:46 "betting" → birth; "Touhu … air void and noise" → tohu, void and without form.
+- 55:48 "soloulish" → soulish; 58:55 "malinga" → manhood (by sense).
+- 60:40–61:00 God versus LORD God distinction kept as the preacher's stated reading, following his corrected repetition at 69:46–70:07.
+- 63:28–63:32 "chemitos and sound" → came into being and sounded (uncertain).
+- 65:27, 65:40 "fortress of things to come" → foretaste of things to come; "give lectur" → give lectures (his repeated metaphor).
+- 66:08 "diode" → typhoid (probable); 66:28, 66:44 students in white around the bed and "albino / rat of experiment" rendered by sense.
+- 67:14, 67:27, 67:55 "corr" → cooperate; CS expanded as caesarean section; "receit" → re-sit.
+- 69:14 "judged by the Holy Ghost" kept as heard; possibly "charged".
+- 72:48 "utensils in heaven" kept as heard; 75:18 "grace ceremony" kept as heard for the Genesis 2:7 amalgamation.
+- 76:02 Hebrew "chay" and the plural "lives" claim are the preacher's rendering.
+- 78:24 "recording the verse" → reservoir (uncertain).
+- 01:33:33 "Li satire. Next" → "Next slide."
+- 01:38:16 familiar spirit / hypnotism wording garbled, rendered by sense with [unclear]; 01:38:26 "I can kick her from any rather" garbled, [unclear] retained.
+- 01:44:08 "lint of the house" → lintel.
+- 01:46:08–01:46:14 "ora doesn't extinct desperate churches" → "oracles do not go extinct. Desperate churches are everywhere" (flagged guess).
+- 01:46:59 "transfer of trade" → transfer of traits.
+- 01:51:02–01:51:20 "transacting with me in his law" → transacting with Melchizedek, in his loins (Hebrews 7 context).
+- 01:54:17–01:54:31 "Jesse and PSG" → Chelsea and PSG; "spotting my head / my baba" → having a haircut / my barber.
+- 01:59:04 "so they march" → they march in (sense uncertain).
+- 02:01:45 "mantle is a code of conduct of the anointing" kept as heard; "coat" is a possible spoken alternative.
+- 02:02:03 onward "NYC" → NYSC; "man too" → mantle; "multi" → mufti; "traffic wording" → traffic warden.
+- 02:03:28–02:03:43 "apostolic co" → apostolic call (covering possible).
+- 02:06:14 "halist" → herbalists.
+- 02:07:42 literal "I will still kill you" rendered by sense as "I will still deal with you"; strength uncertain.
+- 02:08:16–02:09:00 Ave Maria circle and concentration rendered by sense; 6 a.m. "power summit" kept as spoken, referent unclear.
+- 02:09:14–02:10:25 "cist" → cultist; flat side of cutlass used to flog.
+- 02:12:29 "Apostle Bong" → Apostle Borngreat; 02:12:44 "accepted of the blood" kept as spoken.
+- 02:14:24 tribe name unintelligible, left [unclear]; "matrinia" → matrilineal.
+- 02:15:37 "cow" → cattle; 02:16:18 "oblan cord" → umbilical cord.
+- 02:20:38 "postgraduate hearts" → postgraduate class (uncertain).
+- 02:22:29 Gehazi captioned "Gaza", corrected by context; film title unintelligible, left [unclear].
+- 02:27:27–02:27:36 gnosis wording rendered by sense (knowing/information in the blood); exact phrasing uncertain.
+- 02:32:04 "kata" → catarrh; plasmodium kept.
+- 02:33:31 "code prosperity… file and folder" → encode prosperity, replace files and folders; 02:33:45 prayer-vocabulary items (koboko, knockout, catapult, grenade, AK-47, silencer) decoded as heard.
+- 02:34:15 "Genesis 1 23" → Genesis 1:2–3, confirmed by the brooding and "let there be light".
+- 02:36:01 "optimity" → timidity (2 Timothy 1:7).
+- 02:38:20–02:38:51 Pidgin aside partly unintelligible; Zenith Bank and phone alert kept, rest rendered by sense or omitted.
+- 02:42:02 staying away from the village rendered by sense; 02:44:12 "make you scared / put fear in you" rendered by sense, exact verb uncertain.
+- 02:46:39 "give them b money" → give them money; 02:46:54–02:46:58 "world of charms / human-life realm" confident by context, final clause construction uncertain.
+- 02:47:33–02:47:36 "he had changed all their soul" → "He had exchanged [unclear] their souls"; exact verb and object uncertain.
+- 02:48:37–02:48:42 opening phrase unintelligible and omitted; "Andrew" kept as heard, possibly illustrative.
+- 02:49:50–02:49:52 "Nightmare doesn't make me individual" → "A nightmare does not move me"; 02:50:00 "You respond at your way" → "You respond in your own way" (exact phrase uncertain).
+
+## Kept as spoken / uncertain
+- 40:05 place or hill name unclear; rendered only as "passing through that hill".
+- 47:56–48:05 destination and father's name unrecoverable; rendered generically as "my father".
+- 48:55–49:01, 49:08, 49:30 security tables and rotation, "stable street", and the place rendered "Kist" are garbled or unclear.
+- 62:12–62:14 unintelligible fragment omitted.
+- 70:55–71:13 traditional names partly unclear; one [unclear] retained, with "chi" clear.
+- 01:36:23–01:36:27 incomplete lines about what he was dealing with and what hearers had not checked that morning; retained as [unclear].
+- 01:40:16–01:41:03 compound anecdote: burial dates 31st and 1st–2nd as heard; lines about somebody dying, walking with support, and "doing CH" garbled with [unclear] markers.
+- 01:42:31–01:43:16 daughter anecdote fragmentary; rendered by sense with [unclear] markers.
+- 01:45:03–01:45:08 living-testimony, bondage and programmes lines garbled; [unclear] markers retained.
+- 01:49:55 parents' curse wording incomplete; [unclear] retained.
+- 01:52:18–01:52:29 shrine-letter item "come with pine col" unintelligible; [unclear] retained. Wednesday 9:00 as heard.
+- 01:55:00 club name rendered Arsenal as a guess; the underlying word may mask another club name. Scores 5-1, 4-1 and "three goals" as heard.
+- 01:55:20–01:56:37 fragmentary lines on betting tips, running from an unnamed thing, and the public-function anecdote; [unclear] markers retained.
+- 02:08:16 "your P2B was there" [unclear] omitted; 02:10:25 "not only car body" [unclear] omitted.
+- 02:17:06 "escape 46 years" kept as heard; figure uncertain.
+- 02:36:01 children's names uncertain and omitted with the skipped declarations.
+- 02:47:59 place name in Taraba uncertain, left [unclear]; 02:48:17–02:48:22 bed-position detail unintelligible, omitted.
+- 02:49:14–02:49:22 "Zoe and [unclear] biscuit"; names uncertain.
+- Skipped-segment names not relied on: daughter's name at 03:06:20 (possibly Chidimma), "Tom" (02:56:14), "Luchi" (02:58:58), millipede local name (03:05:48–03:06:01) — all inside skipped ministration and testimony.

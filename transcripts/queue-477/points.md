@@ -1,0 +1,98 @@
+# Notable Points — Building Your Human Spirit
+Speaker: Apostle Borngreat Clement · Uploaded 13 July 2025 · Preaching 23:29 – 02:24:04
+
+## Points
+- **Built systematically, not imposed on** — God instructed him not merely to pick messages to prove he can preach, but to build the people systematically through this series on crucial issues of the Christian journey, so they become all God ordained them to be.
+- **The Holy Spirit as ambassador** — The Holy Spirit in the believer is like an ambassador with a consulate: He represents heaven's affairs and is engaged through the proper relationship, not approached casually like a stranger on the street.
+- **Train the human spirit** — The human spirit must be related with and trained; building your human spirit is the emphasis, because a believer who does not build up in growth will struggle under the hand of the devil.
+- **What you know is your victory** — Assumption does not work in this kingdom; the devil deals with a person according to how renewed the mind is, not according to how long the person has been in church.
+- **Do not conform, be transformed** — Romans 12:2: conformity is reasoning on the same page as the world system, while transformation takes place as the mind of the soul is renewed and the human spirit is trained.
+- **Growth is in you, not in the Holy Ghost** — The Holy Spirit in you does not grow and does not need growth; growth takes place in your human spirit and in the mind of your soul, deliberately, daily, with targets.
+- **Use technology to feed** — With an audio Bible a believer can listen through Matthew chapter by chapter, even between 2:30 and 6 in the morning; technology has removed the excuse for not building up.
+- **Man has a spirit** — Proverbs 20:27, 'The spirit of man is the candle of the LORD,' proves every man, born again or not, has a human spirit distinct from the Holy Ghost.
+- **Feelings are the language of the flesh** — 'I feel good' or 'I do not feel like going to church' is the flesh talking, and mood that rises with money and falls when broke shows the flesh, not the spirit, is in charge.
+- **Territories have spirits** — Localities are governed by spirits, including a spirit of laziness in this territory; a believer must study the territory God gave him and understand the spirit working there.
+- **The young rich ruler, personalised** — He removed 'ruler' and put his own name in the Bible's 'young rich ruler,' confessing himself a young rich pastor, because a person can be young, rich and a ruler at the same time.
+- **The life of the flesh is in the blood** — Leviticus 17:11: blood controls and sustains the flesh, can live outside the flesh, hears confession, records activity like a journalist from before birth, and signals the flesh.
+- **Saul, Samuel and the witch of Endor** — In 1 Samuel 28 the familiar spirit invoked Samuel, who repeated the prophecy that the kingdom was taken from Saul and given to David; the witch then fed Saul as an initiation, a warning about who you eat with spiritually.
+- **Blood speaks** — Abel's blood cried from the ground and recorded the event before God, and the blood of Jesus speaks better things than that of Abel.
+- **Formed from dust, breathed by God** — Genesis 2:7: the outward man was formed from dust while the inner man came from God's breath; the human spirit and soul were formed together and communicated with God without corruption before the fall.
+- **After the fall** — The soul was corrupted, as seen in Cain's evil thought, anger, malice and fear, and the human spirit was cut off and corrupted by tradition and culture; hence spiritual, carnal and natural men.
+- **The entrance of the word gives light** — Psalm 119:130: the preached word strikes the word-base stored in the human spirit like a match and sparks stirring; where no scripture is stored, there is no charge.
+- **Methods must connect, not compete** — Whether worship is loud or silent before the Lord in His holy temple, both are valid if they connect a person to God; believers should not teach against one another's methods.
+- **Dust returns to dust** — The flesh returns to the earth it came from, and even food and clothing come from the earth, so the body must relate to the earth while it lives.
+- **You existed in God before birth** — Psalm 90 and Jeremiah 1:5: man was in God as breath before he was formed in the belly, entered the first Adam when God breathed, and God does not need to repeat the forming for every person.
+- **Grace is transferred, not manufactured afresh** — Eve came from Adam's bone, Elisha was anointed from Elijah's office, and the seventy elders received of Moses' spirit; what a man carries can be transferred to another by honour and seed.
+- **Honour carriers of grace** — Do not look down on anybody, including the old man in the village who carries a grace of long life; honour him, give to him, and ask him to pray for you.
+- **Study to show yourself approved** — The Holy Ghost works through a believer to the extent of the light and knowledge the believer brings, so study is not optional.
+- **Beholding changes you** — As a man beholds his face in a mirror, the soul and human spirit must see possibility; beholding the glory of the Lord changes a person into the same image from glory to glory, upgrading the mindset.
+- **Members of one another** — Believers are members of one another and of the body of Christ, so each person should join a unit or support the work by going, by money, or by prayer.
+- **Created and formed** — Man was both created and formed: the formed man is the physical man from the earth, and the created man is the spiritual man, made in the image and likeness of God.
+- **There is a spirit in man** — Job 32:8 and Proverbs 20:27 confirm the human spirit apart from the Holy Ghost, and this human spirit can be programmed.
+- **Connection and impartation** — His grandmother required even a coin, a leaf or a stick from those she cured, because something must leave a person and connect them to the one they receive from; Isaac's blessing of Jacob over food was a soulish impartation.
+- **Jesus watched the offering** — Jesus stood watching how much people dropped in the offering, and giving and seed are connecting principles, whatever bloggers today would say.
+- **Two spirits bear witness** — Romans 8:16: the Holy Spirit bears witness with our spirit that we are children of God, and that communication between the two spirits is exercised in prayer, study and meditation.
+- **Rest for your soul, food for your spirit** — Matthew 11:29: the light of knowledge rests the soul as food rests the body, because the food of the soul is knowledge; John 6:63 and Matthew 4:4: the food of the spirit is God's word, eaten daily.
+- **Your life is hid with Christ** — Colossians 3:3: the born-again believer's life is hid with Christ in God, beyond the reach of witchcraft, and Romans 8:11 promises the Spirit who raised Jesus will quicken mortal bodies.
+- **Break the limit in giving** — Offering stretches faith and breaks inner limits; his own student story of two hundred naira found in an envelope shows God supplying what He asks a person to give.
+- **The inner man renewed daily** — 2 Corinthians 4:16: the outward man perishes while the inward man is renewed day by day, maintaining joy, peace and fellowship.
+- **Flesh as a purposeful limitation** — God set boundaries to the seas, and the flesh is likewise a purposeful limitation on the information the human spirit carried from God; floods and tsunamis are territorial invocations.
+- **Preserved by connection** — Lot was preserved in Sodom through his connection to Abraham, who was connected to God; one righteous man, and the praying church, preserve a territory.
+- **Love God beyond what He gives** — Many stop praying when God answers them, as some stop after marriage; the soul and human spirit must be trained to live for Him, not for what He gives.
+- **Zoe life and god-consciousness** — The life sustaining the human spirit is the Zoe life, superior to mere human life; 'ye are gods,' so the believer commands from that realm rather than fearing witches.
+- **Faith comes by hearing** — Romans 10:17: there is a hearing of faith in the human spirit, and faith is the response of the human spirit to the word of God, not to the senses.
+- **Discipleship transfers what we carry** — Matthew 28:19: the church has missed the real purpose of discipleship, because in discipleship we transfer and replicate the grace we carry.
+- **Reprogram your blood** — Poverty coded in the blood from grandfather and father can be reprogrammed, because the believer was born not of blood nor of the will of man, but of God.
+- **A genuine prophet sees clearly** — A prophet must see clearly in the spirit and have clarity about what he sees; revelation should spark realisation, realisation enable resolution, and resolution bring transformation.
+
+## Scripture references
+- Romans 12:2 — do not conform to this world, but be transformed by the renewing of your mind (quoted in substance)
+- Proverbs 20:27 — the spirit of man is the candle of the LORD (quoted)
+- Matthew 19:20-22 — the young rich ruler (named in substance; personalised with his own name)
+- Leviticus 17:11 — the life of the flesh is in the blood (quoted)
+- 1 Samuel 28:15-19 — Samuel repeats to Saul that the kingdom is rent from him and given to David (narrated)
+- Genesis 4:10 — the voice of Abel's blood crieth from the ground (quoted in substance)
+- Hebrews 12:24 — the blood of Jesus speaketh better things than that of Abel (quoted in substance)
+- Genesis 2:7 — God formed man of the dust and breathed into him the breath of life (quoted)
+- Psalm 119:130 — the entrance of thy words giveth light (quoted)
+- Habakkuk 2:20 — the LORD is in his holy temple; let all the earth keep silence (quoted in substance)
+- Genesis 3:19 — dust thou art, and unto dust shalt thou return (alluded to)
+- Psalm 90:1-3 — Lord, thou hast been our dwelling place in all generations (quoted)
+- Jeremiah 1:5 — before I formed thee in the belly I knew thee (quoted)
+- Genesis 1:26-27 — man made in the image and likeness of God (quoted in substance)
+- Genesis 2:21-22 — Eve made from Adam's rib (narrated)
+- 1 Kings 19:15-16 — Elijah to anoint Hazael, Jehu and Elisha (narrated)
+- Numbers 11:16-17, 25 — God takes of Moses' spirit and puts it on the seventy elders (narrated)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (quoted in substance)
+- James 1:23 — a man beholding his natural face in a glass (alluded to)
+- 2 Corinthians 3:18 — beholding as in a glass the glory of the Lord, changed from glory to glory (quoted in substance)
+- Ephesians 4:25 — we are members one of another (quoted in substance)
+- Job 32:8 — there is a spirit in man (quoted)
+- Mark 12:41-44 — Jesus beholds how the people cast money into the treasury (narrated)
+- Genesis 27:27-29 — Isaac blesses Jacob (narrated)
+- Romans 8:16 — the Spirit beareth witness with our spirit (quoted)
+- Matthew 11:28-30 — take my yoke upon you and ye shall find rest unto your souls (quoted)
+- John 6:63 — the words that I speak unto you, they are spirit, and they are life (quoted)
+- Matthew 4:4 — man shall not live by bread alone (quoted)
+- Colossians 3:3 — your life is hid with Christ in God (quoted)
+- Romans 8:11 — the Spirit of him that raised up Jesus shall quicken your mortal bodies (quoted in substance)
+- 2 Corinthians 4:16 — the outward man perishes, the inward man is renewed day by day (quoted in substance)
+- Psalm 104:9 — God set a bound the waters may not pass over (alluded to; reference probable)
+- Genesis 19:29 — God remembered Abraham and sent Lot out of the overthrow (narrated)
+- Acts 12:21-23 — Herod acclaimed as a god and eaten of worms (narrated, Herod not named)
+- Daniel 4:32-33 — Nebuchadnezzar driven from men to eat grass (narrated)
+- Psalm 82:6 — ye are gods (quoted)
+- Romans 10:17 — faith cometh by hearing (quoted)
+- Matthew 28:19 — go and make disciples of all nations (quoted in substance)
+- John 1:13 — born, not of blood, nor of the will of man, but of God (quoted)
+
+## Key quotes
+- "In this kingdom what you know is your victory."
+- "Assumption does not work in this kingdom."
+- "The growth in you does not take place in the Holy Spirit; the Holy Spirit does not need growth inside you."
+- "Territories have spirits."
+- "Your blood is like a journalist from the day you were born, even before you were born."
+- "This human spirit can be programmed."
+- "You need to love God beyond what He is giving you."
+- "In discipleship we transfer what we carry."
+- "You need to calm down; there is a process to this thing."

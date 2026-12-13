@@ -1,0 +1,106 @@
+# Notable Points — Building Your Spirit (Part Two)
+Speaker: Apostle Borngreat Clement · Uploaded 6 July 2025 · Preaching 01:41:05 – 03:40:26
+
+## Points
+- **Do not expose what God is cooking** — Some believers do not allow God to finish cooking before they expose it; Zechariah's problem was his mouth, not the barrenness, so God closed his mouth for nine months lest his speech alter what heaven had brought to pass.
+- **Building your spirit, part two** — Continuing Thursday's series, the Apostle vowed not to pastor a generation that loves prophecy more than the word of God; he is an apostolic agent called to teach the simplicity of the word, not complex grammar that leaves people broke and diabetic.
+- **Why "your spirit"** — God is a Spirit, and He built in man a spiritual system that can connect to Him in the spirit, while also giving man contact with the physical world and the dominion mandate of Genesis 1:28 to rule other creatures on the earth.
+- **The soul is multifaceted** — The mad man of Gadara hosted a legion of five to six thousand demons, proving the soul can accommodate many spirits; that is why God emphasises the soul He came to save, and why winning souls is wisdom.
+- **Genesis 2:7 — dust and breath** — The Lord God formed man of the dust of the ground, a refined product of the earth, and breathed into his nostrils the breath of life, a plural word for lives, so both the human spirit and the soul were born and man became a living soul.
+- **Saviours shall come up** — Obadiah 1:21 speaks of saviours in the plural who shall come up on mount Zion to judge the mount of Esau; believers are born saviours, and the kingdom will be restored through them to belong to Jesus.
+- **In the beginning is a personality** — Genesis 1:1 reads in Christ God created the heaven and the earth, because Jesus, the Lamb slain before the foundation of the world, is the beginning and the end; He did not begin when Mary gave birth to the physical Him.
+- **Confess Jesus, not sin** — Romans 10:9 shows you did not confess your sin to be born again; you confessed Jesus as Lord, and when you grab Jesus His dominion over sin and His grace come on your life, so the message is Jesus first.
+- **Results do not endorse the calling** — Moses was told to speak to the rock, hit it twice in disobedience, and water still came out; you can walk in disobedience and still have results, and it can cost you leaving the earth before your time.
+- **Look up to Him alone** — The ark had only one window, at the top, so Noah's family would not look sideways at the water and catch fear; the ark is you, the temple of the Holy Spirit, and the top window is the door of your human spirit into the spirit.
+- **Steering, body and tyre** — The Holy Ghost is the driver, the human spirit is the steering, the soul is the body of the car and the body is the tyre; the tyre cannot dictate where it wants to go, and when the steering turns the body is supposed to follow.
+- **Romans 8:16 — two spirits** — "The Spirit itself beareth witness with our spirit": the Holy Ghost and our spirit, the human spirit, which God cannot build for you; you are meant to build it, and the more you build it the easier it becomes to hear from the Holy Ghost.
+- **Joined unto the Lord, one spirit** — 1 Corinthians 6:17 is automatic, not a process: one spirit means the same format, made malleable only through constant fellowship, as the word cements the human spirit and the Holy Spirit into one like a bricklayer's blocks.
+- **Intuition, conscience, communion** — Under the human spirit are intuition, conscience and communion, against the soul's will, intellect and emotion; resisting conscience through a built-up soul ends in a reprobate mind and a seared conscience that can no longer speak.
+- **Anti-covenant in church** — Believers, baptised into one body and dwelling in the secret place of the Most High, must not talk another church down or carry gossip, hatred, malice and unforgiveness; different apostles carry different light from the same Holy Ghost, and doctrine must not separate the kingdom covenant.
+- **Confession unto possession** — The love confession releases the personality into being and is not demon-centric; God's order is spirit, soul and body, and Christ's finished work, the legal side of redemption, must be executed by voluntarily building the human spirit to lord over the soul.
+- **Outer man and inner man** — 2 Corinthians 4:16: the outer man perishes and is sustained by the earth, while the inner man, renewed after God's image and fed by the word, is renewed day by day; not reading the Bible starves the human spirit.
+- **Soulish exercise is occult** — People exercise their soul to practise the occult, soulish travel and witchcraft; a developed soul networks with demons and familiar spirits, records information like a device, and can accommodate different kinds of spirits.
+- **Overflow from the word** — The more of God's word you take in, the more you come to overflow and outpouring, like the aroma of his grandmother's clay-pot soup going out to the street and gathering people.
+- **Fame is vibes** — Jesus returned in the power of the Spirit into Galilee and His fame went abroad because He generated it on the mountain; the Holy Ghost is a chief spreader of vibes, and Satan likewise generates negative vibes.
+- **The life of the flesh is in the blood** — Leviticus 17:11: God gave the blood on the altar to make atonement for the soul, not the spirit, so a sacrificial animal on a shrine represents the person's soul, and blood carries life, information and a voice.
+- **Blood talks** — In the hospital you may not be able to talk, but your blood can talk; blood records information, traces genetic coding and lineage, and Abel's blood cried from the ground, which is why the blood of Jesus speaks against altars.
+- **A new spirit line** — Born again, the bloodline is blocked and Christ, who is our life, begins a new spirit line; the believer is born of incorruptible seed, the seed of Christ, so village curses cannot come near.
+- **Dimensions of the Spirit** — Philip was caught away to Azotus, Elijah outran Ahab's chariot, and the resurrected Jesus passed through walls, because as He is, so are we in this world; these are biblical dimensions, not occultism.
+- **Paul and the snake** — The viper's venom entered Paul's natural blood, yet he did not die, and with the same bitten hand he healed Publius's father of fever and bloody flux, opening the door into the city.
+- **The Holy Ghost is a person** — Do not grieve the Holy Spirit; He is gentle and emotional and lives in the human spirit, not only fire, so partner with Him in prayer, study, meditation and consciousness, walking by faith and not by the sight of the porous soul.
+- **Known before the womb** — Before you were formed in your mother's womb God knew you, and the Lord has been our dwelling place in all generations, so believers are senior to Satan by existence; Levi paid tithes in Abraham's loins, showing transactions in that realm affect descendants.
+- **Charge before you speak** — Exercise yourself unto godliness, pray in the Holy Ghost and study the word until you are full, like a battery at one hundred percent; do not speak when your spirit is down, because talking from that frequency confronts circumstances.
+- **Gift without a built spirit** — The gifts and calling of God are without repentance, so an anointing can function while the heart is bitter if the human spirit is down; working on the spirit makes the heart malleable and loving.
+- **Partakers of the divine nature** — The human spirit merged with the Holy Ghost carries divine DNA, and what is in the Holy Ghost can be coded into it through fellowship at that frequency; exercising the soul instead networks it with demons and people run mad.
+- **Same problem, different dimension** — Moses stretched his rod over the water, Joshua was given only the word and the priests' feet parted the Jordan, and Jesus walked on top of the water; God does not solve the same problem the same way, and revelation makes you walk on top of what your parents struggled through.
+- **Association and the built spirit** — Work on your association, because your circle either builds or drains the human spirit; anytime you speak in tongues you are not speaking to the devil, you are charging your human spirit.
+- **Persuaded, without fear** — Paul's persuasion that nothing could separate him from the love of God came from the built-up human spirit, where faith operates and fear cannot; do not read the Bible only with the intellect of the soul.
+- **Ready for God to use you** — Studying Michael Jackson's discipline and charity, and the change coming to Africa's value system, he closed by asking whether the church is positioned and ready for God to use them.
+
+## Scripture references
+- Luke 1:20 — Zechariah dumb until the day of performance (quoted in substance)
+- Genesis 1:28 — dominion mandate over the earth (named)
+- Mark 5:9 — Legion, the mad man of Gadara (quoted in substance)
+- Proverbs 11:30 — he that winneth souls is wise (quoted in substance)
+- Genesis 2:7 — formed of dust, breath of life, living soul (named and quoted)
+- Obadiah 1:21 — saviours on mount Zion judging mount Esau (named and quoted)
+- Genesis 1:1 — in the beginning God created heaven and earth (named and quoted in part)
+- Romans 10:9 — confess with thy mouth the Lord Jesus (quoted in substance)
+- Hebrews 12:2 — looking unto Jesus (quoted in substance)
+- Revelation 13:8 — Lamb slain from the foundation of the world (quoted in substance)
+- Revelation 1:8 — I am the beginning and the end (quoted in substance; also Revelation 22:13)
+- Numbers 20:11 — Moses struck the rock and water came out (quoted in substance)
+- Ecclesiastes 11:5 — bones formed in the womb (quoted in substance; attributed loosely to Psalms or Job)
+- Genesis 7:11 — fountains of the great deep broken up (quoted in substance)
+- Genesis 6:16 — one window in the ark, at the top (quoted in substance)
+- 1 Corinthians 6:19 — body the temple of the Holy Ghost (quoted in substance, used twice)
+- Romans 8:16 — the Spirit beareth witness with our spirit (named and quoted)
+- 1 Corinthians 2:14 — things of the Spirit spiritually discerned (quoted in substance)
+- 1 Corinthians 6:17 — joined unto the Lord, one spirit (named and quoted)
+- Psalm 91:1 — secret place of the Most High (quoted in substance)
+- 1 Corinthians 12:13 — baptised into one body (quoted in substance)
+- Ephesians 4:7 — grace given according to the measure (quoted in substance)
+- Romans 1:28 — reprobate mind (quoted in substance)
+- 1 Timothy 4:2 — conscience seared (quoted in substance)
+- Romans 10:10 — confession made unto salvation, his "unto possession" (quoted in substance)
+- 1 Thessalonians 5:23 — spirit, soul and body preserved (quoted in substance)
+- 2 Corinthians 4:16 — outward man perishes, inward man renewed (named and quoted)
+- Ephesians 4:24 — new man created after God, renewed in His image (named; wording blends Colossians 3:10)
+- Luke 4:14 — Jesus returned in the power of the Spirit, fame abroad (named and quoted)
+- Leviticus 17:11 — life of the flesh is in the blood (named and quoted)
+- 1 John 4:17 — as He is, so are we in this world (quoted in substance)
+- Acts 8:39-40 — Philip caught away, found at Azotus (quoted in substance)
+- 1 Kings 18:45-46 — Elijah outran Ahab's chariot (quoted in substance)
+- Colossians 3:4 — Christ, who is our life, shall appear (quoted in substance)
+- Acts 28:3-6 — viper on Paul's hand, no harm (quoted in substance)
+- Acts 28:7-9 — Publius's father healed of fever and bloody flux (quoted closely)
+- Ephesians 4:30 — grieve not the Holy Spirit (quoted in substance)
+- 2 Corinthians 5:7 — walk by faith, not by sight (quoted in substance; named as first Corinthians)
+- Genesis 4:10-11 — voice of Abel's blood cries from the ground (named and quoted)
+- Jeremiah 1:5 — before I formed thee in the belly I knew thee (quoted in substance)
+- Psalm 90:1 — Lord, thou hast been our dwelling place (quoted in substance)
+- Hebrews 7:9-10 — Levi paid tithes in Abraham (quoted in substance)
+- Galatians 3:29 — seed of Christ, heirs according to promise (quoted in substance)
+- 1 Peter 1:23 — born again of incorruptible seed (quoted in substance)
+- Psalm 46:1 — ever-present help in time of need (quoted in substance)
+- 1 Timothy 4:7 — exercise thyself unto godliness (quoted in substance)
+- Jude 1:20 — praying in the Holy Ghost, building up yourselves (quoted in substance)
+- Ephesians 5:18 — be filled with the Holy Ghost (quoted in substance)
+- Romans 11:29 — gifts and calling of God without repentance (quoted in substance)
+- 2 Peter 1:4 — partakers of the divine nature (quoted in substance)
+- Exodus 14:21 — Moses stretched out his hand over the sea (quoted in substance)
+- Joshua 1:8 — this book of the law shall not depart out of thy mouth (quoted in substance)
+- Joshua 3:13-17 — priests' feet in Jordan, waters cut off (quoted in substance)
+- John 6:66 — many disciples went back and left Jesus (quoted in substance)
+- Matthew 14:25 — Jesus walking on the sea (quoted in substance)
+- Romans 8:38-39 — nothing shall separate us from the love of God (quoted in substance)
+
+## Key quotes
+- "God cannot build your spirit; you are meant to build it."
+- "Results do not endorse the calling of God."
+- "The Holy Ghost is a chief spreader of vibes."
+- "Do not speak when your spirit is down; charge before you speak."
+- "Anytime you speak in tongues, you are not speaking to the devil; you are charging your human spirit."
+- "And this blood can talk; blood has a voice."
+- "The problem your parents struggled with, whether to stretch a hand or walk through it, your own is that you walk on top."
+- "I vowed years ago that I would not pastor a generation that loves prophecy more than the word of God."
