@@ -1,0 +1,100 @@
+# Notable Points — The Power of the Gospel
+Speaker: Apostle Borngreat Clement · Uploaded 21 August 2025 · Preaching 41:06 – 02:45:02
+
+## Points
+- **The gospel is the bedrock** — God mandated a season of emphasising the gospel so eyes do not leave Jesus and begin to seek things; the gospel is the most misunderstood part of Christianity because of how it is presented.
+- **Bewitchment as distraction** — witchcraft is often simply diverting a person's day and attention from the original thing, swerving them from their schedule and destiny.
+- **Fatherhood and followership** — a father of training and incubation nurtures a vision like a midwife; mentorship and followership must not be argued away, and sensitivity is required to follow well.
+- **Prosperity and favour** — God is not against prosperity, as the young rich ruler shows; a demonic system makes people forgotten by helpers, yet God brings remembrance in His day, as with Joseph.
+- **The gospel comes by revelation** — the secret things belong to God and the revealed things to His children; Paul received the gospel by revelation and rose by revelation, not by dreams.
+- **Who has believed our report?** — Isaiah 53 is the frame: believing is personal, and the arm of the Lord is God coming to earth to partner with a generation.
+- **Bitterness cuts off the head** — John the Baptist doubted in prison from entitlement, offence followed, and he died before Jesus; do not fight what you want.
+- **Suffering and restoration** — Isaiah 53 and Psalm 22 show the suffering, Isaiah 54 and Psalm 23 the resurrection and restoration; leave the cross for the empty tomb.
+- **Amalekite opposition** — God's leading does not stop opposition; modern school-fees, rent, job, visa and husband issues stand in the way, and opposition confirms God's word.
+- **Letter versus Spirit** — the letter kills but the Spirit gives life; supernatural intelligence from the Holy Ghost is above artificial intelligence.
+- **Surely He hath** — Isaiah 53:4 is past tense: griefs, sorrows, diabetes, hypertension, poverty and oppression were already carried, so do not carry what He carried.
+- **Beholding** — as Israel looked up at the brazen serpent and lived, the believer looks at the lifted, resurrected Christ and the venom dies; beholding changes the beholder.
+- **The gospel is the power** — Romans 1:16: the gospel itself is the power of God unto salvation, to Jew and Gentile alike, making a new creature with no discrimination.
+- **Finished and ongoing work** — anchor on the finished work, then do the greater works: preach Christ, not a pastor or a church, and confess Him before demanding habit change.
+- **First foundation: forgiveness of sins** — God exalted Jesus as Prince and Saviour to give repentance and forgiveness; sins past, present and future are forgiven once for all, and healing follows forgiveness while condemnation kills.
+- **Words of this life** — Acts 5: the apostles were sent to speak all the words of this life, not hellfire or church doctrine; Gamaliel's wisdom warns against fighting what may be of God.
+- **Second foundation: righteousness of God** — right standing before right living, a gift received, established in Christ far from oppression, with no weapon prospering and no condemnation.
+- **Man's righteousness versus God's** — zeal without knowledge establishes its own rules; Peter fell to religion at Antioch, and a condemning voice is not God's voice.
+- **Third foundation: eternal life** — God has given eternal life in His Son, present tense, known without doubt; the believer has passed from death to life and been translated into the kingdom of His dear Son.
+- **Preach the glorious gospel** — sent as Jesus was sent, with life without measure; the gospel is not a licence to sin, and anywhere it is preached there is easy provision.
+
+## Scripture references
+- Isaiah 53:1-5 — who has believed our report; surely He hath borne our griefs (named and quoted)
+- Matthew 23:9 — no man is your father, spoken to the Pharisees (quoted in substance)
+- Matthew 24:14 — gospel of the kingdom preached in all the world (quoted in substance)
+- Romans 5:7 — hardly for a righteous man will one die (quoted in substance)
+- Ephesians 2:12 — cut off from God's commonwealth (quoted in substance)
+- Luke 18:18 — the young rich ruler (quoted in substance)
+- Genesis 40:23 — the butler forgot Joseph (quoted in substance)
+- Deuteronomy 29:29 — secret and revealed things (named)
+- Acts 26:16 — for this purpose I have appeared to you (quoted in substance)
+- Galatians 1:11-12 — gospel received by revelation (quoted in substance)
+- Genesis 12:1 — to a land which I will show you (quoted in substance)
+- Matthew 11:2-6 — John in prison asks if Jesus is the Messiah (quoted in substance)
+- Psalm 22:1 — my God, why hast thou forsaken me (quoted)
+- Psalm 23:1 — the Lord is my shepherd (quoted)
+- John 21:25 — the world could not contain the books (quoted in substance)
+- Exodus 17:8 — Amalek fought with Israel (quoted in substance)
+- 2 Corinthians 3:6 — the letter killeth, the Spirit giveth life (quoted in substance)
+- Acts 4:13 — they had been with Jesus (quoted in substance)
+- Isaiah 54:1-3 — sing, O barren; enlarge the tent (quoted)
+- Numbers 21:8-9 — the brazen serpent on a pole (quoted in substance)
+- John 3:14 — as Moses lifted up the serpent (quoted in substance)
+- 2 Corinthians 3:18 — beholding as in a glass (quoted in substance)
+- Hebrews 5:14 — senses exercised by use (quoted in substance)
+- Romans 1:16 — the gospel is the power of God (named and quoted)
+- Galatians 5:6 — neither circumcision nor uncircumcision (quoted in substance)
+- 2 Corinthians 5:16-17 — if any man be in Christ, a new creature (named)
+- John 14:12 — greater works shall he do (quoted in substance)
+- Acts 8:5 — Philip preached Christ in Samaria; cited by him as Acts 8:4 (named)
+- Romans 10:9-10 — confess and believe unto salvation; he named verse 8 (named)
+- John 10:10 — I came that they might have life (quoted in substance)
+- John 3:16 — God so loved the world (named, quoted in substance)
+- Hebrews 13:8 — Jesus Christ the same yesterday, today and for ever (named)
+- Hebrews 9:12 — eternal redemption once for all; he named Hebrews 10 (named)
+- Acts 5:18-32 — all the words of this life; Prince and Saviour (read verse by verse)
+- Revelation 1:5-6 — washed us in His blood, made us kings and priests (quoted in substance)
+- Ephesians 2:2 — prince of the power of the air (quoted in substance)
+- 1 Corinthians 2:8 — they would not have crucified the Lord of glory (quoted in substance)
+- Acts 5:34-39 — Gamaliel's counsel (read)
+- Acts 13:38 — through this man is preached forgiveness of sins (named and quoted)
+- Ephesians 1:7 — redemption through His blood (named and quoted)
+- Colossians 1:14 — redemption through His blood (named and quoted)
+- Hebrews 4:16 — come boldly to the throne of grace (named)
+- 1 Timothy 6:16 — dwelling in unapproachable light (quoted in substance)
+- 2 Timothy 1:9-10 — life and immortality brought to light (quoted in substance)
+- Romans 10:1-4 — zeal without knowledge; Christ the end of the law (read)
+- Romans 5:17 — gift of righteousness, reign in life (named)
+- Isaiah 54:13-14 — in righteousness shalt thou be established (quoted)
+- 1 Corinthians 1:30 — Christ made unto us righteousness (named)
+- Colossians 3:3 — life hid with Christ in God (quoted in substance)
+- Isaiah 54:17 — no weapon formed shall prosper (quoted)
+- Galatians 2:11-14 — Peter withdrew from Gentile brethren (quoted in substance)
+- Romans 8:1-2 — no condemnation in Christ Jesus (quoted in substance)
+- 2 Corinthians 5:21 — made sin for us, made the righteousness of God (named and quoted)
+- Ephesians 5:26 — washing of water by the word (quoted in substance)
+- Psalm 119:9 — cleanse his way by the word (quoted in substance)
+- 1 John 5:8-13 — God has given us eternal life (read)
+- John 5:24 — passed from death unto life (quoted)
+- Colossians 1:13 — translated into the kingdom of His dear Son (named and quoted)
+- 1 Peter 2:9 — called out of darkness into marvellous light (quoted in substance)
+- John 5:26 — the Father has given the Son life in Himself (quoted)
+- John 20:21 — as my Father has sent me, so send I you (quoted in substance)
+
+## Key quotes
+- "The gospel is the bedrock of Christianity, and yet the gospel is the most misunderstood."
+- "God has planned your destiny, Jesus has paid a price for it, and the Holy Ghost's duty is to guide you into it."
+- "Believing is a personal thing."
+- "Bitterness cuts off the head, the business and the harvest, so do not fight what you want."
+- "Surely He hath borne our griefs and carried our sorrows; He hath, not He shall."
+- "Do not carry what He already carried."
+- "The gospel is not only the power of God; the gospel is the power of God unto salvation."
+- "Announcing forgiveness of sins is the first foundation of the gospel."
+- "Righteousness is right standing before right living."
+- "God has given us eternal life, and this life is in His Son."
+- "The gospel is simple; it is not giving people a licence to sin."

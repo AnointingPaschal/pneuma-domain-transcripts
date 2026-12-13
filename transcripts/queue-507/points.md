@@ -1,0 +1,122 @@
+# Notable Points — Wonders of Praise
+Speaker: Apostle Borngreat Clement · Uploaded 24 August 2025 · Preaching 00:00 – 01:54:35
+
+## Points
+- **Respect the gift of God in your life** — The message opens already in progress with his campus years, when he was prophesying lectures and the shifting of assignments and used the prophetic over a test postponed four times. Later, by revelation, he knew what was operating and gave it attention and respect: from today, respect the gift of God in your life.
+- **Do not declare what you have not experienced** — The problem in the body of Christ is ministers declaring upon people experiences they have not had yet, then envying their own sons and daughters when God changes their story. If you have, you can give.
+- **Praise is a posture of the heart** — God inhabits the praises of His people (Psalm 22:3 in substance). Praise is not merely music or traditional dancing; the hand posture is the moment you talk to heaven, and transactions happen in that atmosphere, as in the Living Faith praise atmosphere he describes.
+- **Praise is a revelation** — In Judges 1, after the death of Joshua, Israel asked the Lord who should go up first against the Canaanites. Joshua was not meant to take the land for them, just as a pastor can pray for your exam but cannot write it for you.
+- **Every promised land is full of giants** — The promised land holds its "-ites", applied practically to house rent, marriage and other battles. You must hear from God before you do anything, and not compete in your heart.
+- **Consecration and the John the Baptist pattern** — He heard God nine or ten years ago, came into the forest with no signboard and no poster in town, and God turned it into a city. John did ministry in the wilderness with no printing machine and the whole of Jerusalem came to him; people come by destiny and unction, and he cannot do the work of the Holy Ghost.
+- **Challenges are a sign of life** — Affliction does not mean God has left you. The devil targets attention through one troubled area, and battle-tested ministers learn rejection, criticism and persecution without losing humility or their personality to people's comments.
+- **Testimonies must be handled sensitively** — Present what God has done in a way that does not make others feel forgotten, because levels of blessing differ.
+- **The Lord in Judges 1 is Jesus** — Romans 10:9 is named for confessing the Lord Jesus. Jesus agreed to be with man from the beginning, became man, died for man, and is now in believers by His Spirit, the Holy Ghost, the another Comforter of John 14:16, while God the Father is seated in one place.
+- **Brooks dry by design** — Elijah's brook dried, the ravens supplied him, and God then commanded a widow at Zarephath to sustain him (1 Kings 17). Brooks are not natural rivers; seasons of help, kings, politicians and helpers must be used wisely and not wasted, and God changes the pattern when one source dries.
+- **Do not let bloggers muzzle the unction** — If the widow's mite (Mark 12) happened in our time, bloggers would brand it a scam. Stick to the ancient pattern of Scripture and do not let the new move make you careful with your unction.
+- **Neighbourliness and genuine love** — Set a table before a visitor without asking, for food has a mouth (Psalm 23:5 in substance). Do not be an island: the Good Samaritan parable (Luke 10) is about who your neighbour is, and a neighbour can rush you to hospital when you faint alone.
+- **Fathers must release sons** — Philip went down to Samaria under persecution and great miracles followed (Acts 8). Branch pastors must not die watching headquarters screens while their potential dies; that is how the church expands.
+- **Know your calling and your books** — Power ministry and the Puritan pattern differ; discipleship discovers gifting first, and right books and mentors belong to a season.
+- **Graces and audiences vary** — Isaiah 49:16 was read in Amplified wording: God has indelibly imprinted a picture of you on the palm of each hand. A tattoo that cannot be deleted does not change who you are, and the people others condemn are the people God called him to rescue.
+- **Do not join the fights of men** — Bloggers cash out on cut phrases from three-hour sermons, and brethren who should be focused on prayer and study click until their minds are polluted. Instead of the body of Christ, there is now a body of men fighting; do not partake of those fights.
+- **Soul winning costs money, time and love** — Rescuing women from prostitution meant paying debts and contributions, renting a house in town, enrolling her in tailoring, renewing the mind and following up with patience. Wealth is for soul winning: you do not want them to do hookup, so you must give the money to hook into the realms of Christ.
+- **Recovered with no condemnation** — The daughter met on a hotel staircase on Friday sat in church on Sunday in a fine gown, and again at the Monday meeting, recovered with no condemnation (Romans 8:1 in substance) because God trained him as a master soul winner. Leave displaying newcomers to the pastor; there are people you are fighting, and it is God you are touching.
+- **Who will go up?** — After Moses and Joshua there was a leadership vacuum, and the question still stands for families and nations waiting for a prepared vessel. International ministry is not necessary where the people in a territory yield to God; the earnest expectation of the creature waits for manifestation (named as Romans 8:22, wording from verse 19).
+- **Your mountain is your Canaanite** — Sickness, poverty, debt, habits and impulses are the fight each person must go up against; do not wait for the pastor to go up for your family.
+- **Keep a prophetic archive** — Record and war with prophecies in a folder; carelessness and insensitivity lose words. A 120-day fast aligns the prophetic body, and God speaks every second to a generation that wants to hear Him.
+- **Wisdom alongside anointing** — Anointing is not the end goal. Travel wisdom, first class against economy and the danger of night journeys, sits beside the anointing; highly anointed people can lack wisdom.
+- **Pray for active ministers** — Appreciate one another's revival work instead of killing vessels, and pray for ministers who are actually doing the work.
+- **Service your roots** — Gratitude to pastors, priests and helpers must be practised, from the Kaduna pastor to Uncle Alex. Forgotten help gives Satan a footing, and there are ordinances beyond prayer: you pray too much because there are ordinances you do not know to practise.
+- **Childhood dreams have an appointed time** — Moulding houses, fences and gates on the sand in the village was not ordinary imagination; the dream is for an appointed time (Habakkuk 2:3 in substance).
+- **Judah means praise, and praise goes first** — Jacob prophesied over Judah that his brethren would praise him and the sceptre would not depart (Genesis 49:8-10), and Moses blessed Judah likewise (Deuteronomy 33:7). That is why the answer came back "Judah shall go up first": in the praise already offered, the congregation had stepped into inheritance.
+- **At the crossroads, raise praise** — Put on praise at home, dance, and let praise confuse the enemy camp. Paul and Silas did not query God in Acts 16; as they praised, the prison doors opened. When you do not know what to say and do not know what to do, that is the best time for praise.
+- **Hustling years and godly mentors** — Teaching in secondary schools in Jos, soaking garri, lessons and kabashing, with mentors and right books for a season, formed the vessel. Fathers who fight online and churches that cannot pay staff are contrasted with focus that survives personal storms.
+- **Life hid in Christ** — "My life is hid in Christ, and Christ in God" (Colossians 3:3 in substance). In this ministry there is no emergency and, as he puts it, we do not bury members; the life Jesus brought is aionios zoe, and nothing dies in his hands.
+- **Praise has gone ahead** — At an interview where there is no vacancy, praise goes inside first and clears the way. Be intentional about praising God in all situations, and stop the negative speech that builds a negative atmosphere.
+- **Character and a perfect heart** — The season's teaching targets character and internal growth; new-creation screaming over wickedness must be balanced so believers are corrected and perfected from within. The same mouth that says "this is my prophet" must not call him wicked in another second.
+- **Praise loosens bondage** — Every bondage is easily lifted through praise, and praise is beyond music: if there is no music where you are, use your mouth and name who God is — the Alpha and the Omega, the ever-present help in times of need — and chains break in the Judah system.
+- **Praise is offered to God, not men** — Do not give to men the praises that belong to God, and do not perform on stage to show skill. Watch the vocabulary and content of the songs you sing.
+- **Know your wiring** — Forced-by-God ministry has no eye service; know your purpose rather than copying other people's devotion patterns. Giving is lineage and lifestyle, inherited stinginess must be confronted, and parents should be given to while they are alive, not millions at burial.
+- **Something good can come out of Nazareth** — Family patterns of alcohol and anger must be confronted, not covered with tongues (John 1:46 in substance). A despised background does not disqualify a person, and grace explains the call.
+- **Church money is for church people** — Praise has gone ahead, and the money of the house is for the people of the house.
+- **David's dance explained** — David dropped the royal outer garment and danced in the priestly tunic; the nakedness was not stripping (2 Samuel 6). Those who know God took them from nothing dance before their Father from experience, and no one should expose himself on praise Sunday on David's excuse.
+- **Give unto the Lord glory and strength** — Psalm 29:1 is named and quoted. Your praise will be deep if your experience is deep with God; praise God for blessings that came through men, and thank the men.
+- **No strange incense** — Exodus 30:8-9 is named and quoted: Aaron burned perpetual incense, and no strange incense was to be offered. Do not reserve your best dance for nightclubs and burial ceremonies, and do not praise God only for what He will do; praise Him for who He is, without a hidden agenda, and He fights the battle.
+- **When you do not know what to do, praise** — Jehoshaphat's company had no might and did not know what to do, but their eyes were on God (2 Chronicles 20:12). God answered that they need not fight but stand still and see His salvation, and go out tomorrow (verse 17); tomorrow is the next attempt at the job, the door, the prayer or the step.
+- **Result one: God takes over the battle** — When they began to sing and to praise, the Lord set ambushments against Ammon, Moab and mount Seir, and Judah became spectators of a clean victory (2 Chronicles 20:22-23). Praise must go ahead, in church and at home.
+- **Result two: prison doors open** — Acts 16:25 is named: Paul and Silas praising at midnight shook the place and shattered the prison gates. Prison doors open when praise is raised.
+- **Result three: God executes vengeance through high praise** — Psalm 149:6-7 is named and quoted: the high praises of God in the mouth and a two-edged sword in the hand. The sword is God's word inside the vocabulary of praise; begging songs that ask God to look and bless are not praise, while naming Him mighty God, great I AM and Alpha and Omega is praise.
+- **Holy stubbornness and discernment** — From NYSC and mission-field stories: do not write any man off, be stubborn with prayer, and resist false prophecy that confuses young ministers, including vision-based marriage traps. Chop God's word, or church people will use you.
+- **Praise clears the atmosphere** — Praise services and fasting seasons are held by revelation, breaking barriers over the city so addicts tire of drugs and the clouds that hinder prayer are cleared. That was what was going on in the praise; that is what we are doing.
+- **Commanded helpers** — Returning a large envelope after a ministry visit: a money-oriented ministry's anointing will not last, because the people who give in preaching places are ravens commanded (1 Kings 17:4 in substance). People not commanded to help you will introduce you to all manner of evil.
+- **Point four: barriers sink when praise takes place** — Jericho's wall was a barrier between Israel and the promised land; they went round seven days and blasted praise, and the wall fell down flat so every man went up straight before him (Joshua 6:20-22 named and quoted). The wall sank rather than leaving rubble to climb, and Rahab's house was upon that thick wall. Barriers to marriage, promotion, family peace and the next level of victory are destroyed by praise.
+- **Point five: every mocker goes into silence** — Every mocker goes into silence when praise and dance take place, and the text named is 2 Samuel 6:20-22, Michal mocking David's dancing before the Lord. The teaching ends on the naming of that text.
+
+## Scripture references
+- Psalm 22:3 — God inhabits the praises of His people (in substance)
+- Judges 1:1-2 — after the death of Joshua, who shall go up first; Judah shall go up (named by chapter and quoted in substance)
+- Matthew 3:5 — the whole of Jerusalem came out to John in the wilderness (in substance)
+- Romans 10:9 — if thou shalt confess with thy mouth the Lord Jesus (named by chapter and quoted in part)
+- John 14:16 — another Comforter (in substance)
+- 1 Kings 17:4-9 — ravens commanded, the brook dried, a widow commanded at Zarephath (in substance)
+- Mark 12:41-44 — Jesus beholding the treasury and the widow's mite (in substance)
+- Zechariah 4:6 — not by power, nor by might (quoted in a song lyric)
+- Psalm 23:5 — set a table before him (in substance)
+- Luke 10:30-37 — the man going down to Jericho and who is neighbour (in substance)
+- Acts 8:5-8 — Philip went down to Samaria and preached Christ (named and quoted in substance)
+- Isaiah 49:16 — indelibly imprinted, tattooed, on the palms of my hands (quoted in Amplified wording)
+- Romans 8:1 — recovered with no condemnation (in substance)
+- Romans 8:19 — the earnest expectation of the creature waiteth for the manifestation (named as Romans 8:22, wording from verse 19)
+- Habakkuk 2:3 — the dream is for an appointed time (in substance)
+- Genesis 49:8-10 — Judah, thy brethren shall praise thee; the sceptre shall not depart (in substance)
+- Deuteronomy 33:7 — Moses' blessing of Judah (in substance)
+- Acts 16:25-26 — Paul and Silas praised and the prison doors opened (named by chapter, later named by verse and quoted in substance)
+- Colossians 3:3 — my life is hid in Christ, and Christ in God (in substance)
+- Revelation 1:8 — the Alpha and the Omega (in substance)
+- Psalm 46:1 — the ever-present help in times of need (in substance)
+- John 19:26 — woman, behold your children (joking allusion)
+- John 1:46 — something good must come out of every Nazareth (in substance)
+- 2 Samuel 6:14-16 — David danced before the Lord in a linen ephod, and Michal despised him (in substance)
+- Psalm 29:1 — give unto the Lord, O ye mighty, glory and strength (named and quoted)
+- Exodus 30:8-9 — perpetual incense, and no strange incense (named and quoted)
+- 2 Chronicles 20:12 — we have no might, neither know we what to do, but our eyes are upon thee (named and quoted in part)
+- 2 Chronicles 20:17 — ye shall not need to fight; stand still and see the salvation of the Lord (named and quoted)
+- 2 Chronicles 20:22-23 — when they began to sing and to praise, the Lord set ambushments (named and quoted)
+- Psalm 149:6-7 — high praises in their mouth, a two-edged sword in their hand, to execute vengeance (named and quoted)
+- Exodus 3:14 — the great I AM (in substance)
+- Psalm 23:4 — walked through the valley of the shadow of death (in substance)
+- Philippians 4:19 — according to his riches (fragment quoted)
+- Joshua 6:20-22 — the wall fell down flat, and every man went up straight before him (named and quoted)
+- Joshua 2:15 — Rahab's house was upon the town wall (in substance)
+- 2 Samuel 6:20-22 — Michal mocking David's dancing before the Lord (named only)
+
+## Key quotes
+- "Praise is not what we do; praise is a revelation."
+- "Every promised land is full of giants."
+- "You must hear from God before you do anything."
+- "I cannot do the work of the Holy Ghost."
+- "The brook will always dry, because brooks are not natural rivers."
+- "Food has a mouth. Don't talk on behalf of food."
+- "Don't be an island."
+- "Graces vary, your audience varies, your target audience varies."
+- "The people you are condemning are the people God called me to rescue."
+- "Don't partake of those fights."
+- "There are people you are fighting, and it is God you are touching."
+- "You must have a prophetic folder, an archive of prophecies that come on your head."
+- "Anointing is not the end goal. Some of you are highly anointed, but you do not have wisdom."
+- "You pray too much because there are ordinances you do not know to practise."
+- "If you cannot appreciate what men do to you, you cannot appreciate what God is doing."
+- "Praise must go first."
+- "When you do not know what to say and you do not know what to do, that is the best time for praise."
+- "We must be intentional about praising God in all situations."
+- "Every bondage is easily lifted through praise."
+- "We do not give to men the praises that belong to God."
+- "Something good must come out of every Nazareth."
+- "Church money is for church people."
+- "Your praise will be deep if your experience is deep with God."
+- "Praise Him for who He is."
+- "Praise makes God take over our battle and give us clean victory."
+- "Prison doors open when praise is raised."
+- "God executes vengeance through the high praise of His people."
+- "Barriers between people and their promised land sink when praise takes place."
+- "With this your money-oriented ministry thing, your anointing will not last."
+- "Every mocker goes into silence when praise and dance take place."

@@ -1,0 +1,85 @@
+# Notable Points — The Prayer Realm
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 14 August 2025 · Preaching 41:08 – 02:17:38
+
+## Points
+- **Still on the subject of prayer** — This is the house's prayer season, and a believer does not get tired of prayer: if you pray and you are tired, you rest and continue.
+- **Prayer brings out what is within** — Prayer, from the Greek proseuche, brings out from your inside what you have within; if it is not in you, you cannot bring it out. The names called out to God in prayer come from revelation gained by fellowship and study, as a coined worship song comes from what the singer has within.
+- **The God who could not be touched now lives in you** — Touching Mount Sinai meant death, yet that same God is now inside the believer by grace, and words sometimes fail at the wonder of it. He is I am that I am, to you who you have revelation of Him to be.
+- **Monologue and dialogue** — Prayer is communication and can be monologue, making requests known to God with thanksgiving (Philippians 4:6), or dialogue, reasoning together with the Lord until He responds (Isaiah 1:18). There is no single format.
+- **Come with a definite request** — Solomon offered a thousand burnt offerings and, when God said, Ask what I shall give thee, he knew at once that he wanted wisdom (1 Kings 3:4-6). Come to prayer expectant, whether for an item or for another realm of intimacy and fellowship.
+- **The prayer realm does not need doubt** — Mark 11:22-24: doubt invalidates the prayer of faith like uprooting a seed, and repeating the prayer because you fear God did not hear the first time is unbelief. Whosoever and whatsoever are for anyone, not only pastors and long fasters; leave prayer thanking God as one who has received.
+- **Strongholds are information** — Training, education, culture and tradition form thought patterns that oppose the word of God (2 Corinthians 10:3-5). Doubt is knowledge: the borrowed axe head floated and the Red Sea parted, but prior information made even Israel cross in fear, so eradicate information that does not feed faith.
+- **Belief manifests** — A child on a bed, a man who believed himself invincible, a prisoner who believed a harmless injection would kill him: what a person believes has power of manifestation. The believer is already dead and his life is hid with Christ in God (Colossians 3:3), so meditate until the word becomes reality and let the inner picture correspond with the confession, for the weak must say, I am strong (Joel 3:10).
+- **Praying in the Spirit is the order** — Ephesians 6:18, John 3:5-6 and Galatians 5:16 and 25: believers are spirits, meant to live and walk in the Spirit, and God accepts what is offered through the Spirit. Even Jesus offered Himself through the eternal Spirit (Hebrews 9:14), worship must be in spirit and in truth (John 4:24), and Abel's offering was accepted because it was by faith (Hebrews 11:4).
+- **Two atmospheres in prayer** — The known language and the unknown language of tongues (Mark 16:17). Praying in tongues is the gateway to the supernatural, speaking mysteries unto God in faith because you do not know what you are saying (1 Corinthians 14:2).
+- **Why we pray in the Spirit: edification and magnifying God** — Tongues edify the one praying and stir the gift within (1 Corinthians 14:4; Jude 1:20), as Paul spoke with tongues more than all (1 Corinthians 14:18) and their father taught praying on the go. Tongues also magnify God (Acts 10:46).
+- **Praying aright and praying supernaturally** — The Spirit helps our infirmities and intercedes when we do not know what to pray (Romans 8:26), so we do not ask amiss (James 4:3); if you do not know, shout the name of Jesus, for prayer is relationship, not formula. In tongues the spirit prays beyond the mind (1 Corinthians 14:14), giving inspiration for investments and other matters you know nothing about, and God restores lost years (Joel 2:25).
+- **Rest and sensitivity** — Praying in the Spirit is rest and refreshing (Isaiah 28:11-12) and increases spiritual sensitivity, for as many as are led by the Spirit of God are the sons of God (Romans 8:14). The Spirit of truth shows things to come (John 16:13), illustrated from Port Harcourt teaching and his own examinations.
+- **Prayer banking** — Pray into folders, my wife, my children, my husband, rather than only into specific names, so whoever enters the folder receives the deposit (Ezekiel 21:27). Jesus stilled the storm from deposits already banked (Mark 4:35-39); as clouds full of rain empty themselves, banked prayer reaches unstoppable manifestation (Ecclesiastes 11:3), and the fire on the altar must never go out (Leviticus 6:10-14).
+- **Systems of prayer banking** — Praying in the Spirit (Jude 1:20; Philippians 1:19); backing every utterance by faith with declarations from the word until there is a shift (Mark 11:23-24), as a mother declared righteousness over an addicted son; thanksgiving living and a joyous lifestyle (Philippians 4:6), thanking God before the answer is seen; and continuous affirmation and confession, boldly saying, The Lord is my helper (Hebrews 13:5-6). Life is in stages, and another man's preservation may rest on a grandmother's prayer bank, so live your own life.
+- **Effective way to fast and pray** — Heart posture first, for God watches the disposition and not the external things. Then understanding: the Spirit who raised Jesus dwells in you (Romans 8:11), power comes upon you (Acts 1:8), Christ is in you (Colossians 1:27), and the Spirit of God is the Spirit of Christ (Romans 8:9), so confidence replaces doubt. Then praying according to the Scriptures.
+- **When, who and why we pray** — Men ought always to pray (Luke 18:1-8), timed through the fasting season and under the breath anywhere. We pray to the Father in the name of Jesus, who is the way, the truth and the life (John 14:6). We pray to express dependence and confidence and to connect to divine resources: Christ made unto us wisdom (1 Corinthians 1:30), illustrated by a workplace report and his wife's business tithing; ability (Philippians 4:13); and supply, for God shall supply all your need (Philippians 4:19).
+
+## Scripture references
+- Exodus 19:12 — touch the mount and die (in substance)
+- Exodus 3:14 — I am that I am (quoted)
+- Philippians 4:6 — by prayer and supplication with thanksgiving let your requests be made known unto God (named and quoted)
+- Isaiah 1:18 — Come now, and let us reason together, saith the Lord (quoted)
+- 1 Kings 3:4-6 — Solomon at Gibeon; Ask what I shall give thee (named and quoted)
+- Mark 11:22-24 — Have faith in God; believe that ye receive them, and ye shall have them (named and quoted)
+- 2 Corinthians 10:3-5 — casting down imaginations, and bringing into captivity every thought (named and quoted)
+- 2 Kings 6:5-6 — the borrowed axe head made to swim (in substance)
+- Exodus 14:21-22 — the sea divided and Israel went through on dry ground (in substance)
+- Hebrews 9:27 — it is appointed unto men once to die (in substance)
+- Colossians 3:3 — ye are dead, and your life is hid with Christ in God (named and quoted)
+- Joel 3:10 — let the weak say, I am strong (quoted)
+- Ephesians 6:18 — praying always with all prayer and supplication in the Spirit (named and quoted)
+- John 3:5-6 — Except a man be born of water and of the Spirit (named and quoted)
+- Galatians 5:16 — Walk in the Spirit, and ye shall not fulfil the lust of the flesh (named and quoted)
+- Galatians 5:25 — If we live in the Spirit, let us also walk in the Spirit (named and quoted)
+- Hebrews 9:14 — through the eternal Spirit offered himself without spot to God (named and quoted)
+- John 4:24 — they that worship him must worship him in spirit and in truth (named and quoted)
+- Hebrews 11:4 — By faith Abel offered unto God a more excellent sacrifice than Cain (named and quoted)
+- Mark 16:17 — they shall speak with new tongues (named and quoted)
+- 1 Corinthians 14:2 — he that speaketh in an unknown tongue speaketh not unto men, but unto God (named and quoted, also in the Amplified rendering)
+- 1 Corinthians 14:4 — He that speaketh in an unknown tongue edifieth himself (named and quoted)
+- Jude 1:20 — building up yourselves on your most holy faith, praying in the Holy Ghost (named and quoted)
+- 1 Corinthians 14:18 — I thank my God, I speak with tongues more than ye all (quoted)
+- Acts 10:46 — they heard them speak with tongues, and magnify God (named and quoted)
+- James 4:3 — Ye ask, and receive not, because ye ask amiss (named and quoted)
+- Romans 8:26 — the Spirit itself maketh intercession for us with groanings which cannot be uttered (named and quoted)
+- Romans 10:13 — whosoever shall call upon the name of the Lord shall be saved (in substance)
+- 1 Corinthians 14:14 — if I pray in an unknown tongue, my spirit prayeth, but my understanding is unfruitful (named and quoted, Amplified rendering)
+- Joel 2:25 — I will restore to you the years that the locust hath eaten (in substance)
+- Isaiah 28:11-12 — This is the rest wherewith ye may cause the weary to rest; and this is the refreshing (named and quoted)
+- Romans 8:14 — as many as are led by the Spirit of God, they are the sons of God (named and quoted)
+- John 16:13 — he will guide you into all truth; he will shew you things to come (named and quoted)
+- Ezekiel 21:27 — I will overturn, overturn, overturn it (named and quoted)
+- Mark 4:35-39 — Let us pass over unto the other side; Peace, be still (named and quoted in part)
+- Ecclesiastes 11:3 — If the clouds be full of rain, they empty themselves upon the earth (named and quoted)
+- Leviticus 6:10-14 — the fire shall ever be burning upon the altar; it shall never go out (named and read)
+- Luke 18:1-8 — men ought always to pray, and not to faint; the persistent widow (in substance)
+- Philippians 1:19 — through your prayer, and the supply of the Spirit of Jesus Christ (named and quoted)
+- Isaiah 53:1 — Who hath believed our report? (in substance)
+- Hebrews 13:5-6 — we may boldly say, The Lord is my helper (named and quoted)
+- Romans 8:11 — the Spirit of him that raised up Jesus from the dead dwell in you (named and quoted)
+- Acts 1:8 — ye shall receive power, after that the Holy Ghost is come upon you (named and quoted)
+- Colossians 1:27 — Christ in you, the hope of glory (named and quoted)
+- Romans 8:9 — if any man have not the Spirit of Christ, he is none of his (named and quoted)
+- John 14:6 — I am the way, the truth, and the life (quoted)
+- 1 Corinthians 1:30 — Christ Jesus, who of God is made unto us wisdom (named and quoted)
+- Philippians 4:13 — I can do all things through Christ which strengtheneth me (named and quoted)
+- Philippians 4:19 — my God shall supply all your need according to his riches in glory by Christ Jesus (named and quoted)
+
+## Key quotes
+- "If you pray and you are tired, you rest and continue."
+- "If it is not in you, you cannot bring it out."
+- "The prayer realm does not need doubt."
+- "Doubt invalidates your previous prayer request each time you repeat the prayer of faith."
+- "What you believe has power of manifestation."
+- "Praying in tongues is the gateway to the supernatural."
+- "There is no formula for it. It is a relationship."
+- "The fire on the altar must never go out."
+- "Life is in stages. What is normal to your neighbour may not be normal to you."
+- "Understanding brings tremendous results."
+- "You pray out of relationship."

@@ -1,0 +1,113 @@
+# Notable Points — Growing Your Faith Exceedingly
+Speaker: Apostle Borngreat Clement · Uploaded 31 August 2025 · Preaching 01:24 – 02:35:47
+
+## Points
+- **Receive it and work it out** — Prophecy does not just fly and land on your head; you will have to receive it and work it out. Some believers, after receiving a word, let any little storm change their confession, and that is what the message deals with under the subject of faith. Faith is not magic.
+- **The Thessalonian model** — 2 Thessalonians 1:1-3: Paul, Silvanus and Timotheus wrote to a church in God the Father and the Lord Jesus Christ, with grace and peace. Grace is the ability and personality of Jesus, and peace carries prosperity, healing and deliverance already contained in Christ.
+- **Faith growing, charity abounding** — "Your faith groweth exceedingly, and the charity of every one of you all toward each other aboundeth." Faith is personal and is meant to grow; love, giving to one another and refusing gossip are why their faith grew so fast, while hatred, malice and gossip retard faith.
+- **The believer's anointing** — Mark 16:17 in substance: signs follow them that believe, so every believer carries a believer's anointing and needs no title before God can use him. The seven men of Acts 6, chosen even to serve food and full of the Holy Ghost, broke out in power from a grassroots place.
+- **Preach Christ, and signs follow** — Philip preached Christ in Samaria and miracles followed (Acts 8:5-6); Simon the sorcerer tried to buy the gift of God and was exposed by apostolic authority. Paul discerned the divination spirit in the girl of Acts 16, for not every prophecy is of God, and persecution followed.
+- **The same measure** — Romans 12:3: God has dealt to every man the measure of faith, so no believer is faith-deficient. Hebrews 11:6: without faith it is impossible to please God, and crying or church office cannot substitute for carrying out the principles of faith.
+- **Charity in the house** — A heartbreak illustration inside the church shows the labour of love: both parties kept, neither wished evil, neither chased away. Wishing people evil, gossiping and tearing brethren down are witchcraft in the house and stop faith from growing.
+- **Jesus builds His church** — He is the author and finisher of our faith (Hebrews 12:2), He said "I will build my church" (Matthew 16:18), the Father gives the kingdom (Luke 12:32), and power came with the Holy Ghost (Acts 1:8). Ministers must not compete with Him or call the church their own.
+- **Three sabbaths in Thessalonica** — Acts 17:1-6: Paul, as his manner was, reasoned out of the scriptures for three sabbath days, opening and alleging that Christ must needs have suffered and risen again. A great multitude believed, envy set the city on an uproar, and the young church was accused of turning the world upside down.
+- **Demonstration, not enticing words** — 1 Corinthians 2:4: Paul's preaching was in demonstration of the Spirit and of power. God's power can be demonstrated to heal, not merely talked about, and a good manner, not gossip, should mark the believer.
+- **Increase and growth** — Luke 17:5, "Increase our faith": growing in faith differs from a one-off increase and is not automatic. Grace for grace (John 1:16) and faith to faith (Romans 1:17) mark the levels, and even Elisha's bones raised the dead (2 Kings 13:21), so a fallen brother should be restored, not discarded.
+- **Love among brethren** — The Thessalonians endured persecution with patience and faith (2 Thessalonians 1:4) and loved one another without fighting, gossip or bitterness. Jonah resented mercy for Nineveh (Jonah 4:1), but God's shepherds feed the people with knowledge (Jeremiah 3:15), and prophecy without teaching is a gift soon lost.
+- **Supplying the kingdom** — Israel brought more than enough for the tabernacle until restrained (Exodus 36:5-7) and left Egypt with silver and gold (Exodus 12:35-36). No launching is seen in scripture for kingdom projects; growing faith makes believers responsible for the kingdom without persuasion.
+- **Number one: the condition of your faith** — Pay attention to the condition of your faith, checking it as engine oil is checked before a long journey. Meditation and attitude belong here: Nehemiah wept and acted instead of gossiping about the broken wall, Zechariah heard "not by might, nor by power, but by my spirit" with shoutings of grace, grace, and the silver and gold are God's (Haggai 2:8).
+- **Number two: the confession of your faith** — Hebrews 13:5-6 and 2 Corinthians 4:13: He has said, so we may boldly say; I believed, therefore have I spoken. Our saying must be what He has said, not what we are passing through, calling things that be not as though they were (Romans 4:17), as God renamed Sarai Sarah before any child appeared (Genesis 17:15-16).
+- **Confess the life within** — "The Lord is my shepherd; I shall not want" (Psalm 23:1). David confessed in the name of the Lord of hosts and Goliath fell; the believer is used to "greater is he that is in me" (1 John 4:4), "He sent his word, and healed them" (Psalm 107:20), the Spirit quickening the mortal body (Romans 8:11), and birth of incorruptible seed (1 Peter 1:23), not to tablets, drip and transfusion.
+- **Covering and confession** — Lot was saved for Abraham's sake (Genesis 19:29) and the jailer's house was saved with him (Acts 16:31-34), so the anointing should cover household and neighbours. The believer is the light of the world (Matthew 5:14), fears no evil in the valley (Psalm 23:4), and receives promotion from above, not from any direction (Psalm 75:6-7).
+- **Say it and do not reverse it** — Mark 11:23-24: whosoever shall say to the mountain and not doubt shall have whatsoever he saith. God supplies all need according to His riches (Philippians 4:19), all things are yours (1 Corinthians 3:21-22), and the accepted-in-the-beloved believer (Ephesians 1:6) keeps saying what appeals to the King (Psalm 45:1), for the Lord has pleasure in the prosperity of His servant (Psalm 35:27).
+- **The mouth governs the outcome** — "As ye have spoken in mine ears, so will I do to you" (Numbers 14:28), and angels hearken to the voice of His word (Psalm 103:20). Exposing the home to outsiders sells out families; instead confess the home, the marriage and the body according to the word.
+- **Hearing, praying, acting** — Faith cometh by hearing (Romans 10:17); Peter spoke wholeness to Aeneas (Acts 9:34); building up yourselves on your most holy faith, praying in the Holy Ghost (Jude 1:20), with 1 Thessalonians 3:10 and Luke 22:32 named for praying for people. Jesus began both to do and teach (Acts 1:1), so mould the blocks and build stepwise, for faith is motion.
+- **Number three: the compassion of faith** — Galatians 5:6: faith which worketh by love. The love of God shed abroad in the heart (Romans 5:5) becomes compassion when it moves toward God and men, and Jesus, moved with compassion, healed the sick easily (Matthew 14:14). Bitterness removes the healing atmosphere.
+- **Number four: the conviction of your faith** — Hebrews 11:1: faith is the substance and evidence, the proof and persuasion of the believer. Paul was persuaded that nothing could separate him from the love of God (Romans 8:38-39); study to show yourself approved (2 Timothy 2:15), refuse death by the written word, "I shall not die, but live" (Psalm 118:17), as even Hezekiah's sentence changed (2 Kings 20:1-6), and rest on "I will never leave thee, nor forsake thee."
+- **Number five: the commitment of faith** — Condition, confession, compassion, conviction and commitment make faith grow exceedingly with increasing love, as in Thessalonica under persecution (2 Thessalonians 1:3; Acts 17). Teaching, not mere gathering, produced boldness and freedom from fear.
+- **Resumed teaching after ministration** — Detect who your man of God is and when the anointing comes on him; do not be casual, carrying bitterness. A genuine born prophet speaks from the extremity with holy anger when dissatisfied with people's struggle, and no one should be talked into a life he cannot maintain.
+
+## Scripture references
+- 2 Thessalonians 1:1 — Paul, and Silvanus, and Timotheus, unto the church of the Thessalonians (named and quoted)
+- 2 Thessalonians 1:2 — Grace unto you, and peace, from God our Father and the Lord Jesus Christ (quoted)
+- 2 Thessalonians 1:3 — your faith groweth exceedingly, and the charity of every one of you all toward each other aboundeth (quoted repeatedly, also in another rendering)
+- Mark 16:17 — these signs shall follow them that believe (quoted in substance)
+- Acts 6:3-5 — seven men full of the Holy Ghost, Stephen among them (in substance)
+- Acts 8:5-6 — Philip preached Christ in Samaria and miracles followed (named as Acts 8, quoted)
+- Acts 8:18-20 — Simon offered money for the gift of God (in substance)
+- Acts 16:16-18 — the divination girl and Paul casting out the spirit (in substance)
+- Romans 12:3 — God hath dealt to every man the measure of faith (named and quoted)
+- Hebrews 11:6 — without faith it is impossible to please God (quoted)
+- 2 Thessalonians 1:4 — patience and faith in persecutions and tribulations (quoted)
+- Hebrews 12:2 — author and finisher of our faith (in substance)
+- Matthew 16:18 — I will build my church (in substance)
+- Luke 12:32 — your Father's good pleasure to give you the kingdom (in substance)
+- Acts 1:8 — ye shall receive power, after that the Holy Ghost is come upon you (in substance)
+- Acts 17:1 — they came to Thessalonica, where was a synagogue of the Jews (named and quoted)
+- Acts 17:2 — Paul, as his manner was, three sabbath days reasoned out of the scriptures (quoted)
+- 1 Corinthians 2:4 — demonstration of the Spirit and of power (named and quoted)
+- Acts 17:3 — Christ must needs have suffered, and risen again from the dead (quoted)
+- Acts 17:4 — devout Greeks a great multitude, and chief women not a few (quoted)
+- Acts 17:5 — moved with envy, set all the city on an uproar (quoted)
+- Acts 17:6 — these that have turned the world upside down (quoted)
+- Luke 17:5 — Increase our faith (named as Luke, quoted)
+- John 1:16 — grace for grace (in substance)
+- Romans 1:17 — from faith to faith (in substance)
+- 2 Kings 13:21 — Elisha's bones raised the dead man (in substance)
+- Jonah 4:1 — Jonah displeased at mercy for Nineveh (in substance)
+- Jeremiah 3:15 — shepherds after mine heart, feeding with knowledge (in substance)
+- Macedonian and Thessalonian giving — sending help to the mission field without persuasion (in substance; exact reference not identifiable)
+- Exodus 36:5-7 — the people brought much more than enough (in substance)
+- Exodus 12:35-36 — Israel spoiled the Egyptians (in substance)
+- Nehemiah 1:3-4 — the wall broken down; Nehemiah wept and prayed (in substance)
+- Zechariah 4:6-7 — not by might, nor by power, but by my spirit; grace, grace (named, in substance)
+- Haggai 2:8 — the silver is mine, and the gold is mine (in substance)
+- Hebrews 13:5-6 — I will never leave thee, nor forsake thee; we may boldly say (named and quoted)
+- 2 Corinthians 4:13 — I believed, and therefore have I spoken (named, then quoted)
+- Romans 4:17 — calleth those things which be not as though they were (in substance)
+- Genesis 17:15-16 — Sarai renamed Sarah, mother of nations (in substance; Abram renamed Abraham also used)
+- Psalm 23:1 — The Lord is my shepherd; I shall not want (named and quoted)
+- 1 Samuel 17:45-47 — David in the name of the Lord of hosts against Goliath (in substance)
+- 1 John 4:4 — greater is he that is in you (in substance)
+- Psalm 107:20 — He sent his word, and healed them (in substance)
+- Romans 8:11 — quicken your mortal bodies by his Spirit (in substance)
+- 1 Peter 1:23 — born again of incorruptible seed (in substance)
+- Genesis 19:29 — God remembered Abraham and sent Lot out (in substance)
+- Acts 16:31-34 — Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house (in substance)
+- Matthew 5:14 — Ye are the light of the world (quoted in substance)
+- Psalm 23:4 — valley of the shadow of death; I will fear no evil (named and quoted)
+- Psalm 75:6-7 — promotion cometh neither from the east, nor from the west (in substance)
+- Mark 11:23-24 — whosoever shall say to this mountain (named, in substance)
+- Philippians 4:19 — God shall supply all your need according to his riches (in substance)
+- 1 Corinthians 3:21-22 — all things are yours (in substance)
+- Ephesians 1:6 — accepted in the beloved (quoted phrase)
+- Psalm 45:1 — my heart is inditing a good matter (quoted phrase)
+- Psalm 35:27 — the Lord hath pleasure in the prosperity of his servant (in substance)
+- Micah — exposing the home to outsiders (book named only; exact verse not identifiable)
+- Numbers 14:28 — as ye have spoken in mine ears, so will I do to you (in substance)
+- Psalm 103:20 — angels hearkening unto the voice of his word (named and quoted)
+- Romans 10:17 — faith cometh by hearing (named and quoted)
+- Acts 9:34 — Jesus Christ maketh thee whole (in substance)
+- Jude 1:20 — building up yourselves on your most holy faith, praying in the Holy Ghost (named and quoted)
+- 1 Thessalonians 3:10 — perfect that which is lacking in your faith (named only)
+- Luke 22:32 — when thou art converted, strengthen thy brethren (named as 22:33)
+- Acts 1:1 — all that Jesus began both to do and teach (named, in substance)
+- Galatians 5:6 — faith which worketh by love (named and quoted)
+- Romans 5:5 — the love of God is shed abroad in our hearts (in substance)
+- Matthew 14:14 — moved with compassion, and he healed their sick (in substance)
+- Hebrews 11:1 — faith is the substance of things hoped for, the evidence of things not seen (in substance, reference heard approximately)
+- Romans 8:38-39 — persuaded that nothing shall separate us from the love of God (in substance)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (in substance)
+- Psalm 118:17 — I shall not die, but live (quoted in substance)
+- 2 Kings 20:1-6 — Hezekiah told to die, prayed, and fifteen years were added (in substance)
+
+## Key quotes
+- "Prophecy does not just fly and land on your head. You will have to receive it and work it out."
+- "Faith is not magic."
+- "Your faith groweth exceedingly, and the charity of every one of you all toward each other aboundeth."
+- "You are not faith-deficient, but you are only not utilising it."
+- "Check the condition of your faith the way you check the condition of your engine oil before you go on a long journey."
+- "My saying should be what He has said."
+- "Faith comes by hearing, by praying in the Holy Ghost, and then you walk it out."
+- "Most people's faith does not work because it does not come from love."
+- "Do not allow people to talk you into a life you cannot maintain."

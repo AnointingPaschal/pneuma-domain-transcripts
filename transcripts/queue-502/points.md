@@ -1,0 +1,100 @@
+# Notable Points — Maintaining a Perfect Heart
+Speaker: Guest minister (name not stated in the captions) · Uploaded 17 August 2025 · Preaching 01:40:37 – 03:49:46
+
+## Points
+- **Prosperity through believing a prophet** — 2 Chronicles 20:20: establishment is by believing God, but prosperity comes through believing His prophets. God set principles in motion, and prayer does not replace practising them; a genuine prophet is not broke, and poverty must be hated and the mindset upgraded.
+- **Foolishness is not practising principle** — Paul called the Galatians foolish (Galatians 3:1). Honour and respect must be practised rather than everything being made a prayer point, and scripture is the final authority.
+- **Natural and spiritual birth** — Mary gave birth to Jesus in the manger, and Jesus gave birth to Mary spiritually in the upper room, where she was among the 120 who spoke in tongues at Pentecost.
+- **Anointing atmosphere and jurisdiction** — The anointing creates an atmosphere and realm. Elijah, a man of like passions, locked heaven by his own word because the jurisdiction was given to him; he disappeared and appeared because the Holy Ghost carried him, and that same Holy Ghost now lives in the believer, bringing communication, communion and transportation under koinonia.
+- **Soul winning is not evangelism** — Evangelism reaches masses; soul winning is one on one. The rapture is near, believers must wake up, and a September-rapture claim is answered with his word that 2026 is a year of mighty supply.
+- **A good heart is needed to prophesy** — Believers do not operate at the same frequency or office. Judging a minister by hair or appearance disqualifies a man from receiving prophecy for him; pride is already on this generation.
+- **Do not fight ministers over appearance** — The Bakare and Pastor Chris jerry-curl quarrel and the Ogbueli separation story show ministers fighting over hair and trousers. A kingdom heart gives and serves without judging by outward appearance.
+- **Prophetic integrity** — The prophetic should be normal, not entertainment or show. In the senator's wife and Prado illustrations, wealth, titles and gifts must not change the prophecy or buy the prophet; do not joke with your word before men of rank, and do not compete with your source — he is not in competition with Apostle, who is his father.
+- **Valleys, sound and the correctional gift** — Daniel walked with kings under a heavy covering; Ezekiel was called in captivity and saw the valley of dry bones. Believers are seated with Christ and control from the mount rather than fighting in Zion. The body of Christ is full of fight, and many have taken up a so-called correctional gift instead of focusing on their calling.
+- **Bitterness against a repentant man** — Ahithophel was bitter against David over Bathsheba though David had repented under Nathan's word. God seeks a perfect, pure heart, not title, achievement or souls won; David remained a man after God's heart.
+- **Inspiration** — All scripture is given by inspiration (2 Timothy 3:16), and teaching comes by revelation or inspiration. Easily inspired men are genuine and dangerous prophets.
+- **The main text: Amaziah** — 2 Chronicles 25:1-2: Amaziah did right in the sight of the LORD, but not with a perfect or loyal heart. A man can do right things, give, lead and build with a wrong motive; competitive giving is pride, and partial, halfway service is not wholehearted devotion. Saul likewise offered sacrifice outside his office with a disobedient heart.
+- **God looks at the heart** — Samuel said "surely" over Eliab, but God refused Jesse's tall sons and chose David, who was working on his heart in the wilderness. Man looks on the outward appearance, but the LORD looks on the heart; leadership is by heart, not height.
+- **Service the heart at the throne of grace** — Come boldly to obtain mercy (Hebrews 4:16) and deal with bitterness and unforgiveness there; do not let the sun go down on offence. Joseph refused Potiphar's wife because of a good heart, and God saw a prime minister in him.
+- **Bitterness kills the bitter** — Absalom, Ahithophel and Haman died before the people they were bitter against. A right heart draws God's favour and a wrong heart draws His frown; Uzziah's heart was lifted up and he ended a leper, while David's broken and contrite heart kept him quick to repent and receive instruction.
+- **Loyalty and fatherhood** — The Bishop Fred Addo, Joshua Talena and Idahosa–Duncan-Williams illustrations teach contrition, loyalty and a pure heart in followership. The Absalom spirit, fake loyalty and controlling spirits destroy followership; there is no vacancy for a self-appointed spiritual mother over a father's house.
+- **Incubation** — Hagar was sent back by the angel to her mistress because she was still carrying destiny and needed an incubation system; only later, driven out, did God come through for her in the wilderness by covenant.
+- **Decay of heart, decay of life** — Every decay in life, business and ministry is the decay of a man's heart and motive. Some things withheld are not delay but motive: God knows what fame and money would be used to do. A controlling, Jezebel heart in a home or ministry is an impure heart.
+- **Why maintain a good heart** — God's realm is hosted in the heart or spirit: the spirit of man is the candle of the LORD (Proverbs 20:27), the Holy Spirit educates the human spirit, and blood talks, as Abel's blood cried and the blood of Jesus speaks better things. Joined to the Lord, the believer is one spirit with Him (1 Corinthians 6:17); God's love is shed abroad in the heart (Romans 5:5), so argue in love in marriage and keep promises to children; and a perfect God hates an evil heart that broods evil.
+- **How to maintain it** — Study the Word to show yourself approved (2 Timothy 2:15), for the entrance of God's words gives light (Psalm 119:130); meditate constantly, rooting downward like the palm tree, letting the book of the law not depart from your mouth (Joshua 1:8); walk constantly in love without ulterior motive; and keep a redemptive perspective, seeing that while we were yet sinners Christ died for us.
+- **Benefit: soul winning becomes easy** — 2 Corinthians 5:16-21: know no man after the flesh, not even children or mother once the anointing comes on them. In Christ a man is a new creation — not a "new creation man" — and must see all things new, thinking big without competing with Christ in another, for as a man thinks in his heart, so is he.
+- **Hidden in Christ** — Occult means secret or hidden: the believer dwells in the secret place and his life is hidden with Christ in God, so no kidnapper or evil road has a right over one whose ransom has been paid on the cross.
+
+## Scripture references
+- 2 Chronicles 20:20 — Believe in the LORD your God, so shall ye be established; believe his prophets, so shall ye prosper (quoted)
+- Galatians 3:1 — O foolish Galatians (quoted in part)
+- Luke 2:7 — Jesus laid in a manger (in substance)
+- Acts 1:14-15 — Mary among about an hundred and twenty (in substance)
+- Acts 2:1-4 — They were all filled with the Holy Ghost and spoke with other tongues (in substance)
+- 1 Kings 17:1 — There shall not be dew nor rain these years, but according to my word (in substance)
+- James 5:17 — Elijah was a man subject to like passions as we are (named and quoted in part)
+- 1 Kings 18:7-15 — Elijah meets Obadiah and will show himself to Ahab (retold in substance)
+- 2 Corinthians 13:14 — The grace of our Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost (quoted)
+- 1 Thessalonians 5:2-5 — The day of the Lord comes as a thief; children of light are not in darkness (in substance)
+- Daniel 6:2-3 — Daniel preferred above the presidents and princes (in substance)
+- Ezekiel 37:1-2 — The valley full of dry bones (in substance)
+- Genesis 14:17 — The valley of Shaveh (named)
+- 1 Samuel 17:2 — Israel pitched by the valley of Elah (in substance)
+- Ephesians 2:6 — Seated together in heavenly places in Christ Jesus (in substance)
+- Hebrews 12:22 — Ye are come unto mount Sion (in substance)
+- Habakkuk 2:20 — The LORD is in his holy temple (quoted in part)
+- Genesis 3:8 — They heard the voice of the LORD God walking in the garden (in substance)
+- 2 Samuel 11:2-4 — David and Bathsheba, the wife of Uriah (in substance)
+- 2 Samuel 15:12 — Ahithophel, David's counsellor (in substance)
+- Jeremiah 22:28-30 — Coniah written childless (in substance)
+- Jeremiah 37:15-16 — Jeremiah put in prison (in substance)
+- 2 Samuel 12:7 — Thou art the man (in substance)
+- 1 Samuel 13:8-14 — Saul's sacrifice and the kingdom given to a man after God's heart (in substance, verse 14 quoted in part)
+- Acts 13:22 — David, a man after mine own heart (in substance)
+- 2 Timothy 3:16 — All scripture is given by inspiration of God (quoted in part)
+- 2 Chronicles 25:1-2 — Amaziah did right, but not with a perfect heart (named and quoted)
+- 1 Samuel 16:6-7 — The LORD looketh on the heart (quoted in part)
+- Hebrews 4:16 — Come boldly unto the throne of grace (in substance)
+- Ephesians 4:26 — Let not the sun go down upon your wrath (in substance)
+- Genesis 39:8-9 — Joseph refuses to do this great wickedness (in substance)
+- Exodus 2:5-6 — Pharaoh's daughter sees the child in the ark (in substance)
+- 2 Samuel 18:9 — Absalom caught by the head in the oak (in substance)
+- 2 Samuel 17:23 — Ahithophel hanged himself (in substance)
+- Esther 7:9-10 — Haman hanged on the gallows he prepared for Mordecai (in substance)
+- 2 Chronicles 26:16 — Uzziah's heart was lifted up to his destruction (in substance)
+- Psalm 51:17 — A broken and a contrite heart, O God, thou wilt not despise (in substance)
+- Genesis 16:7-9 — The angel sends Hagar back to her mistress (in substance)
+- Genesis 21:14-19 — Hagar and Ishmael in the wilderness and God hears the lad (named chapter, in substance)
+- 1 Kings 21:7 — Jezebel takes control for Ahab (in substance)
+- Jeremiah 29:11 — I know the thoughts that I think toward you (in substance)
+- 2 Kings 3:15 — Bring me a minstrel (quoted in part)
+- Proverbs 20:27 — The spirit of man is the candle of the LORD (named and quoted)
+- Genesis 4:10 — The voice of thy brother's blood crieth unto me (in substance)
+- Hebrews 12:24 — The blood of sprinkling, that speaketh better things than that of Abel (in substance)
+- 1 Corinthians 6:17 — He that is joined unto the Lord is one spirit (quoted)
+- Romans 5:5 — The love of God is shed abroad in our hearts by the Holy Ghost (in substance)
+- 2 Timothy 2:15 — Study to shew thyself approved unto God (quoted in part)
+- Psalm 119:130 — The entrance of thy words giveth light (in substance)
+- Psalm 92:12 — The righteous shall flourish like the palm tree (in substance)
+- Joshua 1:8 — This book of the law shall not depart out of thy mouth (named and quoted in part)
+- Romans 5:8 — While we were yet sinners, Christ died for us (in substance)
+- 2 Corinthians 5:16-21 — Know no man after the flesh; a new creature; ambassadors for Christ (named range, verses 16-17 quoted)
+- Proverbs 23:7 — As he thinketh in his heart, so is he (in substance)
+- Psalm 91:1 — He that dwelleth in the secret place of the most High (in substance)
+- Colossians 3:3 — Your life is hid with Christ in God (in substance)
+
+## Key quotes
+- "Your prosperity is not with God; that is not what the Bible said. The Bible said, believe in the LORD your God, so shall ye be established; believe his prophets, so shall ye prosper."
+- "Soul winning is not evangelism; evangelism is different."
+- "If you do not have a good heart, you cannot prophesy."
+- "You can do good things for God without a pure heart."
+- "I am not in competition with Apostle. This is my father. You do not compete with your source."
+- "Amaziah did that which was right in the sight of the LORD, but yet not with a loyal heart."
+- "Man looks on the outward appearance, but the LORD looks on the heart."
+- "Bitterness kills the bitter before the person who committed the offence."
+- "Every decay in any life, business and ministry is always the decay of a man's heart."
+- "The operation of God's realm is hosted in the heart, or in the spirit, because the Holy Spirit communicates with your human spirit."
+- "Blood talks."
+- "A perfect God hates an evil heart that incubates and broods evil."
+- "If you walk in love, your heart is pure."
+- "In Christ, that man became a new creation; there is no new creation man."

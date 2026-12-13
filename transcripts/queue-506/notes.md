@@ -1,0 +1,20 @@
+# Notes — Wonders of Praise (Queue 506)
+- Video i7d8NJfmX38, uploaded 24 August 2025, duration 02:40:44, title "WONDERS OF PRAISE  BY APOSTLE BORNGREAT CLEMENT", category Teaching / Other.
+- Speaker: Apostle Borngreat Clement. Evidence: the video title names him as the minister; in the brief teaching he speaks in the first person as the head of this ministry, referring to the direction the Lord gave "us" to take up a praise, to people "added to this ministry", to his daughter and her mother, to his own preaching engagements and travel over the previous forty-eight hours, to having "repented from ministry four and a half years ago", and to being a medical person who had stayed in a hospital. No other speaker teaches in the segment.
+- Teaching start 02:29:10: "Just have your seat. I want to talk to you briefly. Then we praise God again. And there's need to educate you spiritually about what we do." His own words at about 02:30, "what has happened for the last two hours, thirty-eight minutes", confirm that everything before was praise.
+- Teaching end 02:40:43: the recording ends abruptly mid-sentence during the brief teaching, on the food-in-the-hand illustration ("...it shows that you are in a good state of condition. Give—"). The incomplete final word is not rendered, and nothing after it exists in the recording. The promised further five minutes of praise is therefore not in the recording.
+- Source: YouTube has no captions for this video (checked twice), so the audio was downloaded and transcribed locally with Whisper small (VAD), and the result was decoded and corrected sentence by sentence. Only 02:28:09 to the end was transcribed in detail, because everything before was praise and singing, verified by sampling the audio every fifteen minutes from 00:00 to 02:15 (all singing and praise, no teaching) and by his own statements quoted above. Audio quality in the teaching segment is usable but the local transcription mishears Nigerian English and Pidgin, names and places especially. [unclear] count: 8.
+
+## Skipped segments (not transcribed)
+- 00:00–02:28:09 — Praise and singing, about two and a half hours. Verified by sampling the audio every fifteen minutes from 00:00 to 02:15; every sample was singing or praise, with no teaching anywhere in that span.
+- 02:28:09–02:29:02 — Opening led prayer closing the praise: urging the people to lift their voices, bury pride, pray in the Holy Ghost and talk to God their Father, ending "in Jesus' name". Skipped as led prayer, not teaching.
+- 02:29:02–02:29:10 — Seating instruction ("Have your seat") immediately before the teaching begins.
+- 02:36:22–02:36:29 — Stage talk inside the teaching (asking where the engineer was travelling to, noting the prayer service was over); teaching resumes at 02:36:30.
+- 02:36:44–02:36:48 — Media and slide instruction inside the teaching; the teaching sentence around it is kept.
+- Audience responses throughout the brief teaching ("yes sir", amen and similar interjections) removed everywhere; celebratory calls are likewise not rendered.
+
+## Gaps and uncertainties
+- 8 [unclear] markers, all in names, places and single phrases the local audio transcription could not recover with confidence; see corrections.md. None was guessed.
+- No scripture was named, quoted or explained anywhere in the brief teaching, so scriptures.md records that plainly and the points list no references. "Abba" at 02:29:02 fell inside the skipped led prayer and is not counted as a scripture used in teaching.
+- The teaching is genuinely brief — about eleven and a half minutes — because the meeting was a praise meeting and he said so himself; it is also incomplete, as the recording cuts off mid-sentence at 02:40:43 before the closing praise he announced.
+- Claims kept as spoken include the forty-eight hours of travel and preaching, the microphone held from half past eight until two minutes after two, vehicles undriven for three or four months, and having repented from ministry four and a half years ago.

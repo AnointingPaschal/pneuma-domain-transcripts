@@ -1,0 +1,90 @@
+# Notable Points — Cultivating a Kingdom Heart — The Wayside Heart
+Speaker: Apostle Borngreat Clement · Uploaded 28 August 2025 · Preaching 32:24 – 02:22:01
+
+## Points
+- **Cultivating a kingdom heart** — From Mark 4:1-10, the seed was constant, so where it fell is the subject. The soils are the posture and position of our hearts and how we receive God's word; the heart is the field, and this session takes only the first soil, the wayside, leaving stony ground and good ground for later.
+- **The seed is the word** — Luke 8:11 names the seed as the word of God, the basis of Christianity and of life. God's word has a target, the heart (Psalm 119:130); for some it only penetrates the ear and passes through, because the devil runs a wayside ministry during listening.
+- **A heart on the road** — The wayside heart is a heart on the road where traffic is heavy: heavy traffic of thoughts. The person is seated with you, talking, but the mind is elsewhere, so the seed cannot be embedded in the soil and the word is wasted.
+- **Deliberate attack on attention** — The wayside condition is deliberately attacked so the word never takes root: worry about food (Matthew 6:34 in substance), phone distraction in church, idle talk and unfounded ideas having free passage. Hearers must be doers of the word, not hearers alone (James 1:22).
+- **The cure is intentional study and meditation** — His own song-programmed Bible-study practice illustrates it: God restricts meditation to His book (Joshua 1:8), study shows yourself approved unto God (2 Timothy 2:15), and we are His workmanship created in Christ Jesus (Ephesians 2:10), so a wayside heart is not our portion and the heart can be educated and aligned to God.
+- **Character, not head knowledge** — All his teaching since January is targeted at character and rebranding, not new rhema for people whose character is zero. Everything being head knowledge is a wayside sign; talking the word, confessing healing and that the body is the temple of the Holy Spirit (1 Corinthians 6:19; Matthew 8:17), engages what prayer alone does not.
+- **All things are mine** — 1 Corinthians 3:21-23 is confessed aloud: every good idea and wisdom of God and the best things of life are the believer's. A wayside heart will not participate in or react to that word.
+- **Wilderness, bitterness and compassion** — God brings water in the wilderness and makes it a fruitful field (Isaiah 32:15), contrary to complaining confessions. Bitterness, complaint and gossip block prayer; compassion is a unit of love, and faith works by love (Galatians 5:6).
+- **Guard the heart and the sense-gates** — Guard your heart diligently, for out of it are the issues of life (Proverbs 4:23); heart means mind, and you can selectively determine which thought has priority. We walk by faith, not by sight (2 Corinthians 5:7), and the five senses feed the heart, so what enters through eyes and ears must be guarded.
+- **Distractions named** — Phones in church, football addiction and analysis (bodily exercise profits a little, 1 Timothy 4:8, but addiction fills memory meant for scripture), gambling such as Bet9ja and Nairabet, and Zee World, Netflix and Africa Magic displacing biblical imagination all cultivate a wayside heart.
+- **Selective permeability** — A cultivated kingdom heart filters discussion: seated among people talking for two hours, it lets only the beneficial seed enter, even catching a verse mentioned in passing, as in his Malachi chapter 4 illustration, and checking it at home until God speaks.
+- **Hannah's kingdom heart** — Hannah prayed at Shiloh, donated Samuel without wasting time, and her prayer atmosphere protected him while living with Eli (1 Samuel 1:27-28 in substance). Earnestly contend to maintain the ancient dimension (Jude 1:3); stray thoughts are transferred like stray bullets, and prayer shields and deprogrammes the heart (Luke 18:1).
+- **A mind stayed on God** — Isaiah 26:3 is the technology of intention: perfect peace for the mind stayed on God. Those who look to Him are brightened (Psalm 34:5), Philippians 4:8 is the covenant thinking syllabus, and meditation stays on one verse, as with John 3:16 unpacked for hours, until the word lifts a man as it lifted Ezekiel (Ezekiel 2:2).
+- **Witchcraft begins in the flesh** — Galatians 5:20-21 lists witchcraft among the works of the flesh: malice, offence and bitterness hosted long open the door. The word cannot mix with faith in a wayside heart (Hebrews 4:2), so root and understanding must be forced by attention.
+- **Characteristic two: trampling the seed** — Luke 8:5: the seed beside the road is trampled under foot and the birds, demonic systems and thoughts, eat it; culture and tradition are strongholds choking prophecy. Received prophecy must be fought for and not neglected (1 Timothy 1:18; 1 Timothy 4:14), and quoting scripture as a joke, even "occupy till I come" (Luke 19:13), is trampling.
+- **Value the word above comedy** — One person carrying God's dimension changes a location, as Philip did in Samaria (Acts 8:5), against crowd-gathering comedy and disdaining preachers or marking their grammar. Characteristic three is the unbelief heart: ignorance versus unpersuadableness, while faith comes by hearing God's word (Romans 10:17).
+- **Talk God's love** — Confess that He will never leave you nor forsake you (Hebrews 13:5), that you are the righteousness of God in Christ Jesus (2 Corinthians 5:21) and a chosen, peculiar people (1 Peter 2:9), loved with an everlasting love (Jeremiah 31:3). Talk like David (Psalm 27:1), personalise "the Lord is my shepherd" (Psalm 23:1), and know yourself accepted of the beloved (Ephesians 1:6), a love child of a love God.
+- **The seed must grow mightily** — Acts 19:20: the word must grow mightily and prevail in the person first, not anger or bitterness. Grace and peace are multiplied through knowledge (2 Peter 1:2); knowledge activates grace and assumption brings nothing in the kingdom.
+- **Dangers of a wayside heart, one: full of dust** — The world system is copied until the heart is full of dust. Re-reading books, marking a Bible and adding cross-references build knowledge; do not be deceived, for no grace works without knowledge.
+- **Mental and spiritual warfare previewed** — 2 Corinthians 10:5 governs mental warfare and strongholds, Ephesians 6:12 the spiritual resistance structure of Satan. Balancing the two shows where to work; the problem is often not a village demon but understanding.
+- **Danger two: full of noise** — A noisy heart has no serenity and chases titles and doctorates. Philip had no title yet shook Samaria (Acts 8:5); persecution sponsored him there, so do not wait for an encounter before winning souls on your own street, and do not make yourself a bishop out of noise.
+- **Danger three: always victims of accident** — Wayside hearts fall into 419, parties and predicaments because anything goes. Do not look down on prophets or try to surprise them, as Gehazi did with Elisha (2 Kings 5:26 in substance); ask questions, get direction and hear from God before ventures such as the Bitcoin "surprise" investment.
+- **Everybody is not your friend** — Cheapness, making everybody a friend, leaves the heart on the road. His friends in ministry are his children; the heart must come home to scripture, restrict social media and online "mountain" deception, and be mended by the word.
+- **To be continued** — He closes still on the wayside heart, before the stony ground: "This is the seed that fell on the way. It is a little chapter we read, but the explanation is deep."
+
+## Scripture references
+- Mark 4:1-10 — the parable of the sower read aloud (named and quoted)
+- Luke 8:11 — "The seed is the word of God" (named and quoted)
+- Psalm 119:130 — the entrance of thy words giveth light (quoted)
+- Matthew 6:34 — do not worry about tomorrow's food (in substance)
+- James 1:22 — doers of the word, not hearers alone (in substance)
+- Joshua 1:8 — meditate in this book of the law (quoted)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (quoted)
+- Ephesians 2:10 — we are his workmanship, created in Christ Jesus (named and quoted)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (in substance)
+- Matthew 8:17 — Himself took our infirmities (in substance)
+- 1 Corinthians 3:21-23 — all things are yours (in substance)
+- Isaiah 32:15 — the wilderness shall be a fruitful field (named and quoted)
+- Galatians 5:6 — faith which worketh by love (in substance)
+- Proverbs 4:23 — keep thy heart with all diligence (quoted)
+- 2 Corinthians 5:7 — we walk by faith, not by sight (in substance)
+- 1 Timothy 4:8 — bodily exercise profiteth little (in substance)
+- 1 Samuel 1:27-28 — Hannah gives Samuel to the Lord (in substance)
+- Jude 1:3 — earnestly contend for the faith (in substance)
+- Luke 18:1 — men ought always to pray (quoted)
+- Isaiah 26:3 — kept in perfect peace, mind stayed on thee (named and quoted)
+- Psalm 34:5 — they looked unto him, and were lightened (in substance)
+- Philippians 4:8 — think on these things (named, in substance)
+- John 3:16 — for God so loved the world (named, meditated on)
+- Ezekiel 2:2 — the spirit entered into me and set me upon my feet (in substance)
+- Galatians 5:20-21 — witchcraft among the works of the flesh (named, in substance)
+- Hebrews 4:2 — the word not mixed with faith (named, in substance)
+- Luke 8:5 — seed by the way side, trodden down, devoured by fowls (named and quoted)
+- 1 Timothy 1:18 — war a good warfare by the prophecies (in substance)
+- 1 Timothy 4:14 — neglect not the gift given by prophecy (in substance)
+- Luke 19:13 — occupy till I come (in substance)
+- Acts 8:5 — Philip preached Christ in Samaria (in substance)
+- Romans 10:17 — faith cometh by hearing (in substance)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (in substance)
+- 2 Corinthians 5:21 — made the righteousness of God in him (in substance)
+- 1 Peter 2:9 — a chosen generation, a peculiar people (in substance)
+- Jeremiah 31:3 — with everlasting love have I loved thee (in substance)
+- Psalm 27:1 — the Lord is my light and my salvation (quoted)
+- Psalm 23:1 — the Lord is my shepherd (in substance)
+- Ephesians 1:6 — accepted in the beloved (in substance)
+- Acts 19:20 — so mightily grew the word of God and prevailed (named and quoted)
+- 2 Peter 1:2 — grace and peace multiplied through knowledge (in substance)
+- 2 Corinthians 10:5 — casting down imaginations and strongholds (in substance)
+- Ephesians 6:12 — we wrestle not against flesh and blood (in substance)
+- 2 Kings 5:26 — went not mine heart with thee, Gehazi (in substance)
+- Malachi 4 — mentioned only in a hypothetical illustration, no verse taught (named)
+- Hebrews 4 and Hebrews 6 — mentioned only as cross-references in his Bible margins, not taught (named)
+
+## Key quotes
+- "The wayside heart is a heart on the road where traffic is heavy — heavy traffic of thoughts."
+- "The seed cannot get embedded in the soil because of the traffic; the word of God coming in cannot penetrate."
+- "I am not out this year for new rhema; I am afraid of brethren who look for rhema while their character is zero."
+- "Guard your heart diligently, for out of it are the issues of life."
+- "Compassion is a unit of love, and faith works by love."
+- "Prayer shields your heart; it deprogrammes your mind from a lot of distraction."
+- "Do not say, 'The Lord is his shepherd.' Say it for yourself."
+- "This is how to mend a wayward heart: you bring it home to Scripture."
+- "I am a love child of a love God in a love atmosphere."
+- "No grace works without knowledge; knowledge activates grace."
+- "Assumption brings nothing in the kingdom."
+- "This is the seed that fell on the way. It is a little chapter we read, but the explanation is deep."
