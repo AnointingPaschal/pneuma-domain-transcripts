@@ -1,0 +1,23 @@
+# Corrections / uncertain decodes — Queue 651
+Caption quality: fair in the teaching passages, poor in singing, fast and shouted passages, and very poor in traditional/colonial names, Igala-land place names, and figures. Nigerian English and Pidgin are misheard throughout, and "Borngreat" is repeatedly captioned as "Bry/Bung/Bongress." Every sentence was decoded by sense; the significant uncertain decodes are listed below. [unclear] count in the body: 143. Nothing below was silently guessed: wholly unintelligible fragments were marked [unclear] or dropped where they carried no recoverable meaning, as noted.
+
+- 00:01–31:18 — no teaching; singing is garbled (e.g. the "everybody again" refrain 03:46–07:06) but unambiguously praise/worship, so no decode decisions were needed.
+- 33:13 "miss a booy and draw" — decoded "be in between and draw back", uncertain. 33:38 "S spirit" — earth spirit; 34:09 "ctor spirit" — ancestral spirit, both from following repetitions.
+- 35:52 "Usuka" — Nsukka, probable. 36:17 building name ("DMG") — [unclear]; "over eleven million" kept as heard.
+- 37:28–37:40 A/B identity illustration heavily garbled — rendered generically as A; sense preserved, wording uncertain. 41:12, 42:35–42:37, 42:49–42:56, 43:25–43:31, 43:51, 44:20–44:28, 46:11–46:18, 51:40 — [unclear] names, places and fragments as marked.
+- 48:44 "Punctioning as God" — "Functioning as God", confident from context; this is the display title.
+- 57:55–01:04:08 traditional ruler, colonial and Igala names, titles and places almost entirely garbled (monarch system, River [unclear], Duke, Jackson, second-class chief, addendum, Idoko charm, village-square incident, three brothers) — names marked [unclear], none invented; do not publish those names without an audio check. Igala, Nsukka, Port Harcourt, Salvation Ministries, Warri and Pneuma Domain are context decodes.
+- 01:05:07 2 Timothy 2:15 and 01:05:18 2 Corinthians 12:2-4 completed to standard wording. 01:06:56 "Psalm 86" — Psalm 82 by content and later confirmation (01:26:16); kept as true reference.
+- 01:08–01:14 doctor, Papa's church in Warri, young pastor/bus and Bishop/Mummy story names and amounts as heard, several [unclear]. 01:13:49 James said 5:16 — James 5:17 by wording; kept as true reference.
+- 01:29:10 "mechano generator called compassion" — mechanism word [unclear]. HIV healing story kept as his teaching illustration.
+- 01:30–01:59 place names, car phrase, mosquito filter-feeder detail, gratuity/cashew figures (9.2 million, 25,000) as heard; consciousness illustrations (01:43:24–01:44:29) and campus story (01:45:58–01:47:26) heavily garbled, kept conservatively with [unclear], no invented detail.
+- 01:38:58 "First Corinthians 4:4" — 2 Corinthians 4:4 by content (god of this world); kept as true reference and flagged. 01:52:44, 01:54:05, 01:54:18–01:54:34, 01:56:30, 01:57:00, 01:58:30–01:59:30 — [unclear] fragments as marked.
+- 02:00:04–02:04:21 shrine-subscription passage: throne backing, "error/shrine", thirty billion figure, MTN salary joke (27,000 and 300 as heard), traditional-wedding list — rendered by sense, uncertain points marked [unclear].
+- 02:08:01–02:13:42 led confession: "heal of God" — heir of God; "AAZERA/PCC news" — Al Jazeera/BBC news, BBC uncertain; unintelligible lines dropped, verbatim repeats given once. Confession scriptures identified by wording; references were not named aloud.
+- 02:14:12 "God is dead in me now" — rendered "God is there in me now" by context, uncertain. 02:14:51 "not bewitchable" kept as his coined word. 02:17:39, 02:18:00–02:18:20 DNA pairings (guanine/cytosine, divine health pairing) partly [unclear]. 02:19:32–02:20:25 unintelligible fragments dropped or rendered by sense.
+- 02:23:52 "John 4:8" — 1 John 4:8 by wording; kept as true reference. 02:17:42 2 Peter 1:4 attributed by him to Paul; noted, not corrected in his words.
+- 02:24:24 "number five" announced, never stated — fragment dropped, communion teaching kept. 02:24:35–02:26:07 communion hurry/spoiling/none-feeble rendered by sense; Psalm 105:37 presented by him inside the Exodus account.
+- 02:47:18–02:47:20 "19 step to rapture" — retained as "nineteen steps to the rapture", exact idiom uncertain, needs audio check if quoted.
+- 02:50:14–02:50:30 "some will grow in the house of Ai" — decoded Samuel grew up in the house of Eli; exact verse (1 Samuel 2:26 vs 3:19) uncertain, kept as 2:26 with the uncertainty noted.
+- 02:52:35 "Covenant with God. Please grab…" — incomplete, not retained. Names in skipped announcements/ministration as heard, unverified.
+- Scripture references completed to standard wording where identifiable; references spoken unclearly kept at the true reference as noted in notes.md.

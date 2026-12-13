@@ -1,0 +1,98 @@
+# Notable Points — Breaking the Yoke of Poverty: Principles of Building Wealth
+Speaker: Apostle Borngreat Clement · Uploaded 22 February 2026 · Preaching 01:58:47 – 03:28:52
+
+## Points
+- **Wealth can be built** — Rounding up the February series, he teaches principles of building wealth: wealth can be built, and poverty can be avoided.
+- **Cities spread through prosperity** — Zechariah 1:17 answers frowning at money teaching; the church and kingdom require much money, salvation is free but Bibles are bought, and the free-shop outreach to almost three hundred women showed the poverty outside.
+- **Principle one: the new covenant** — The first way of building wealth is taking your position in the new covenant, building the mindset first that Jesus died for your poverty, so Satan cannot scatter later investments.
+- **Drop the blame game** — Blaming a father or grandfather keeps a man poor like his parents; say "I am rich" because Jesus paid a price, as his 2013 dollar-printed wedding card said "too much money" before the money came.
+- **Born of the Spirit** — John 3:6: the flesh birth carries the forefathers' curse, but being born again is initiation into a higher life, seated with Christ far above principalities and powers.
+- **The two animals** — In the old covenant the high priest confessed Israel's sin over one animal whose blood was shed with water poured on it, and the second carried confessed sin alive into the wilderness; both picture Jesus, so poverty was transferred to Jesus' account.
+- **Sin consciousness is poverty mentality** — Poverty is not the absence of material things but the presence of a mentality; prophets cash out by telling people their grandfather made them poor, yet God donated His Son in a blood sacrifice.
+- **He became poor** — 2 Corinthians 8:9: though He was rich, yet for your sakes He became poor, that ye through His poverty might be rich; believers are now on the receiving end.
+- **No condemnation** — The Judge died on the cross, we have an advocate with the Father, and there is now no condemnation; talk back to the devil instead of accepting disqualification.
+- **The blood speaks** — The blood of Jesus speaks better things and does not cry; blood and water from His pierced side fulfilled the basin, He took our infirmities, and His blood carries divine health.
+- **Junctions and gates** — Ritual sacrifices are left at junctions because demons connect at junction altars; believers have the junction of prayer at the gate of the day, as at the evening sacrifice and the hour of prayer.
+- **Empty packaging blocks helpers** — A pastor who borrowed a clean Corolla to impress his helper nearly lost the car God had already moved the Apostle to buy him; do not package yourself too much for your helper, and humble yourself as he did protocol work to reach Dr Paul.
+- **Dare big things** — The gospel is focused on Christ, not demonology and generational curses; signs follow believers, so lay hands, refuse fear, and declare your business cannot fail because Jesus did not fail.
+- **A Father who has paid** — As his son has confidence because school fees are paid, believers rely on the new covenant position; Jesus gathered the twelve baskets, and bread multiplied in the disciples' hands, so things prosper in believers' hands.
+- **Secret place and added value** — Greatness needs a secret place of revelation and prayer, not a secret cult; a gospel that cannot add value to society is never the gospel, and the church's presence raised land value and sustains okada riders and agents.
+- **Three things Jesus became** — Number one, He became sin so that you can become righteous (2 Corinthians 5:21); righteousness is conferred as a gift, not earned by morality.
+- **City on a hill** — The believer cannot be hidden, the mountain of the Lord's house draws people who need help, and God made the believer His eternal excellency.
+- **Eat Christ richly** — The amount of Christ cut and eaten determines the portion you leave with; let the word of Christ dwell in you richly, for the word of His grace builds you up while law builds men down.
+- **Poverty is bad** — Hotel breakfasts, cutlery, toilets and excellence expose ignorance and poverty mentality; the church must teach the future, including driving for youth, and build world-class facilities.
+- **Blood money** — The cure is relying on the covenant that blood has been shed: money in the kingdom is blood money because the blood of Jesus was shed for it, as in communion.
+- **Ignorant of God's righteousness** — Romans 10:1-3: zeal without knowledge rejects the freely given righteousness; righteousness is an imparted nature and right standing, and no charm can hold a righteous man.
+- **The law demands one hundred percent** — Hundreds of commandments on toilets, menstruation and mixed crops and garments show nobody can keep the law; offend in one point and you are guilty of all.
+- **Gift of righteousness** — Romans 5:17: receive abundance of grace and the gift of righteousness and reign in life; God works in you to do His good pleasure, and entering Christ, in whom God is well pleased, pleases God.
+- **Keep saying it** — Confession from campus and the 2013 wedding card preceded the money; keep saying what God said, and confession in hospital and in life shapes outcomes.
+- **He became a curse** — Number two, He became a curse so that you will be blessed with Abraham's blessing; these are the believer's own days of greater works, not Elijah's days.
+- **Paint the future with Scripture** — As a man thinks in his heart, so is he; your going out and coming in are blessed, the Holy Ghost is the painter, Scripture is the paint, and your body is His temple.
+- **More than Elijah** — Elijah locked heaven by his word without consulting God; the born-again believer must be bold, call things that be not as though they were, and choose courses and work with value in this country.
+- **Study Christ above all** — Courses without jobs and professional pride do not make wealth; above all study Christ, for He became sin, became a curse, and became poor that you might be rich.
+- **Divine nature and God's delight** — Believers are partakers of His divine nature, smallness and poverty are not in God's nature, God delights in the prosperity of His people, and He gives power to make wealth.
+- **Rich in wisdom and understanding** — The Solomon principle for next Sunday: wisdom made Solomon rich without pursuing money; add value, as Proverbs principles taught in a Muslim community earned millions in consultancy.
+- **No capital is no excuse** — The widow in Barnawa, Kaduna, began supplying plastering sand with no money and became one of the richest women in that territory; build your talent and grace, such as organisation into event planning.
+- **Church is a nice place** — Big men and contracts are inside the church; quote and do not over-quote, for big men do not like people who play games.
+
+## Scripture references
+- Zechariah 1:17 — "My cities through prosperity shall yet be spread abroad" (quoted in substance; heard as 11:17)
+- John 3:6 — born of the flesh / born of the Spirit (named and quoted)
+- Leviticus 16:21-22 — sin confessed over the goat sent into the wilderness (in substance)
+- 2 Corinthians 8:9 — though He was rich, yet for your sakes He became poor (named and quoted)
+- 1 John 2:1 — we have an advocate with the Father (quoted in substance)
+- Romans 8:1 — there is therefore now no condemnation (quoted in substance)
+- Hebrews 12:24 — the blood of Jesus speaketh better things (quoted in substance)
+- John 19:34 — blood and water from His pierced side (named and quoted)
+- Matthew 8:17 — Himself took our infirmities (quoted in substance)
+- 1 Kings 18:36 — the time of the evening sacrifice (in substance)
+- Acts 3:1 — Peter and John at the hour of prayer (in substance)
+- Mark 16:17 — these signs shall follow them that believe (quoted in substance)
+- John 6:11-13 — five thousand fed, twelve baskets gathered (in substance)
+- 2 Corinthians 5:21 — made sin for us, that we might be made the righteousness of God (named and quoted)
+- Psalm 91:1 — he that dwelleth in the secret place of the most High (quoted in substance)
+- Ephesians 2:6 — seated together in heavenly places in Christ Jesus (quoted in substance)
+- Ephesians 1:21 — far above all principality and power (quoted in substance)
+- Matthew 5:14 — a city set on an hill cannot be hid (quoted in substance)
+- Micah 4:1 — the mountain of the Lord's house, people shall flow unto it (named, quoted in substance)
+- Isaiah 60:15 — I will make thee an eternal excellency (quoted in substance)
+- Colossians 3:16 — let the word of Christ dwell in you richly (quoted)
+- Ephesians 4:20 — ye have not so learned Christ (quoted in substance)
+- Acts 20:32 — the word of his grace, which is able to build you up (named and quoted)
+- Romans 10:1-3 — zeal not according to knowledge, ignorant of God's righteousness (named and read)
+- Deuteronomy 23:12-13 — dig without the camp and cover it (quoted in substance; he directed hearers to Leviticus 22)
+- Leviticus 15:19 — put apart seven days (in substance)
+- Leviticus 19:19 — no mingled seed or mingled garment (in substance)
+- James 2:10 — offend in one point, guilty of all (named and quoted)
+- Romans 5:17 — abundance of grace and of the gift of righteousness (named, quoted in substance)
+- Philippians 2:13 — God worketh in you to do of his good pleasure (in substance)
+- Deuteronomy 28:1 — if thou shalt hearken diligently (quoted in substance)
+- Matthew 3:17 — This is my beloved Son, in whom I am well pleased (quoted in substance)
+- Colossians 3:4 — Christ, who is our life (quoted in substance)
+- Galatians 3:13-14 — Christ made a curse for us, that Abraham's blessing might come (quoted in substance; he named Galatians 3:29)
+- John 14:12 — greater works than these shall ye do (quoted in substance)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted in substance)
+- Deuteronomy 28:6 — blessed when thou comest in and when thou goest out (quoted in substance)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (quoted in substance)
+- 1 Kings 17:1 — no dew nor rain but according to my word (in substance)
+- Romans 4:17 — calleth those things which be not as though they were (quoted in substance)
+- Deuteronomy 28:2 — blessings shall come on thee and overtake thee (named)
+- 2 Peter 1:4 — partakers of the divine nature (chapter named, phrase quoted)
+- Psalm 35:27 — the LORD hath pleasure in the prosperity of his servant (quoted in substance)
+- Deuteronomy 8:18 — he that giveth thee power to get wealth (named, quoted in substance)
+
+## Key quotes
+- "Wealth can be built. You can build wealth."
+- "Salvation is free, but Bibles are not cheap; you buy them with money."
+- "Poverty is not the absence of material things; it is the presence of a mentality."
+- "The blood that is working for me does not cry; it speaks."
+- "Do not package yourself too much for your helper."
+- "Any gospel that cannot add value to society is never the gospel."
+- "God's truth is superior to anointing."
+- "You did not become righteous by doing righteous things."
+- "The preaching of Moses and the law and rules and regulations builds men down."
+- "Either you use God's Scripture to paint a picture of your future, or you use the enemy's stories to paint that picture."
+- "Above all, study Christ."
+- "Smallness is not in His nature. Poverty is not in the nature of God."
+- "Do not say you do not have capital; I do not like hearing that."
+- "Church is a nice place."

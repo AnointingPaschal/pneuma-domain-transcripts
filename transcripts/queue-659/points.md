@@ -1,0 +1,110 @@
+# Notable Points — Attending to Unanswered Prayers
+Speaker: Apostle Borngreat Clement · Uploaded 23 February 2026 · Preaching 45:43 – 02:30:30
+
+## Points
+- **Come to God small** — Sometimes you come to a meeting and come to God so big that there is nothing God can make out of you; bury your pride, worship God and be free, for localising every minister God gives you stops the oil replicating while men are still alive.
+- **Love beyond your tribe** — God cannot send you to the nations when you cannot love people outside your tribe, for the anointing cannot take you far if your heart of love is limited to your immediate family; there is no practical love where a man dies of stroke behind fences and nobody rescues him.
+- **Do not make a god of a man** — Do not make a god out of any man, including the preacher, and then become lazy and unable to talk to God the Father, for that defeats the aim of the gospel; freely you have received, freely you shall give, and the God of the Bible is available to everybody.
+- **Call and I will answer** — Jeremiah 33:3, with James 5:16 named beside it, guarantees answered prayer on God's side for anyone who calls, not pastors, prophets, apostles, bishops or any ecclesiastical title alone; the answer may come as God showing you the solution, and the system of answers varies with perception and growth.
+- **The gate of sight** — When the gate of your sight is under attack you see everybody as an enemy, and the demon accuses the very person caring for the afflicted; shift attention from hunting who caused the sickness or death to the solution, for God wishes above all things that thou mayest prosper and be in health.
+- **Great and mighty things** — Heaven has downloaded many answers, but ignorance resists them, so study to show yourself approved and open up to the things of the spirit; there is always a time when prayers seem unanswered, and that does not change God, who cannot lie by two immutable things.
+- **The Word is now in you** — God's word is not a means to an end but the beginning and the end, God Himself; the Word was with God because the Word is with you now, and God was in Christ reconciling the world unto Himself, so Christ in the believer carries that reconciling work.
+- **A prophetic atmosphere** — A prophet is an inspired man and a prophetic meeting is an inspired atmosphere, not only laying on of hands and falling under power; like the minstrel called for Elisha, inspiration lets a man speak from heaven to earth, and both sides must be connected, as Xender and Flash Share must both be on.
+- **Attention is a consciousness** — Do not come to a prayer meeting only because prayer must be done; pay attention to every inch, from choir to opening prayer to the minister sharing the grace, so inspiration can inflate you like a balloon and you leave filled.
+- **Cause one: sinners** — God does not answer the prayers of sinners except for repentance; another god, Satan, produces fake answers for those covenanted to him, which is why shrines have testimonies, while Isaiah 59:1-2 shows iniquities separating man from God until he is born again.
+- **His own unanswered prayer** — His son was attacked because of the ministry and died despite every prayer, even prayers his wife did not know, yet years later he understood the grace connected in that event; what you call unanswered prayer is another way God brings a solution in another format.
+- **David and Michal** — David risked his life bringing the foreskins of the Philistines, itself a prayer, yet Saul refused him Michal; that unanswered prayer was God's protection, for her five sons were later taken in 2 Samuel 21, and David would have lost his own sons in one day.
+- **Principles, not bypass** — A believer lives by God's principles after the first miracle of salvation, sowing rather than bothering heaven for money; stingy, cunning and manipulative people pray too much trying to bypass God's ordinance, and manipulation practised builds an airport for the spirit of witchcraft.
+- **Go to court** — The devil cannot condemn you but he can accuse you, for he is the accuser of the brethren; if you pray over an issue and it is not coming, go to God as Judge, not only as Father, admit wrong, obtain mercy, receive your verdict and voice it so Satan stays off.
+- **Humility is access** — If my people, which are called by my name, shall humble themselves; proud people cannot go for a verdict, while natural humility and easy forgiveness carry a man far in the spirit, for your sacrifice to God first is your heart, not what you have.
+- **The famine and the Gibeonites** — In 2 Samuel 21 David inquired of the Lord over three years of famine and learned it was for Saul's bloody house, because Saul broke Joshua's covenant and slew the Gibeonites; David humbled himself before them, accepted their terms of seven of Saul's sons, and water dropped from heaven.
+- **Saul, timing and obedience** — Saul came as a permissive will before David, the fulfilment of the sceptre prophecy, offered sacrifice himself and killed the Gibeonites without consulting elders; obedience is better than sacrifice, and forcing chronos ahead of divine timing brings consequences.
+- **Inquire, do not only bind** — When you bind and cast and affliction still lingers, affliction points to inquiry; God shows the hidden cause first so you can produce a permanent, generation-lasting solution, litigating and legislating in the spirit realm rather than making noise for thirty-two hours.
+- **Choose your battles** — In all your getting, get wisdom to choose your battle well; do not join others to fight a man of God to please people, but check his backing and his God before you fight him, so as not to waste your strength.
+- **The economy of mercy** — Mephibosheth enjoyed mercy again and again and was spared from the seven because of the covenant between David and Jonathan; mercy engaged in heaven's court silences accusation and ends condemnation, whatever your past or family background.
+- **Cause two: relationship** — Prayer is relationship-based, not a business mindset that comes only when there is a problem; 1 Corinthians 1:9 calls believers to the fellowship of God's Son, prayer is dialogue with a download back, and before they call, I will answer is the prayer of intimacy.
+- **Inside the beloved Son** — You cannot please God by your own effort, for you are inside His beloved Son, in whom He is well pleased, and He cannot reject you without rejecting Jesus; because of Abraham Lot was saved, and relatives come to light through your stewardship.
+- **Fatherhood and motherhood** — The fatherhood of God is specific, the light of how He walks with you, while the motherhood of God is general, the God of all flesh with no favourites; do not be jealous of how God blesses another, but find your own place to draw and follow God small small at your level.
+- **Gratitude and envy** — Pile together the goodness of God that made you say thank you, for envy over another's marriage or blessing blocks your own; God separated Michal from David because He saw the future, so stop complaining and keep your heart free with your Maker.
+- **Cause three: corrupted motives** — God does not answer prayer whose motive is corrupted, such as praying a landlord dead when that man may be a partner and a son of the house under covenant; the nature of God, which is love, cannot answer a prayer outside His system.
+- **Cause four: ignorance of His character** — For God so loved the world, that he gave, so prayer must be love-motivated and love-guided, seeking conversion of sinners and enemies rather than their death; forgiving is not forgetfulness, so forgive, keep your distance, and let genuine repentance govern closeness again.
+- **Cause five: locked answers** — Some answers are time-locked, as his nine-year-old son's leg touching the car pedal does not make it time to drive; some are experience-locked, lest you destroy a generation, and some association-locked, until character changes and you enter the circle and frequency that can release what you need.
+- **Association and fatherhood** — Coming into the perimeter of his spiritual father changed everything, for association has levels you cannot break into by prayer alone; be patient with God, with yourself and with people, lest complaining and depression make you lose a platform meant to carry you to your peak.
+- **Cause six: do what He asked** — We ask God to do what He asked us to do: evangelise rather than send angels, love the brethren ourselves, and lay hands on the sick and command sickness to go; obedience, not more talking, is the answer.
+- **Cause seven: already done** — We ask God to do what He has done, quoting heal me, Lord, when healing, prosperity and anointing are past tense from the new birth; Ephesians 1:3 says who hath blessed us with all spiritual blessings in Christ, and faith presents the document to angelic custom officers to move blessings into the physical.
+- **Bitterness and approach** — Praying with bitterness and unforgiveness hinders prayer, and approaching God differently from His system hinders it too; approach Him as a friend and Father in Luke 11, worshipping and hailing Him first until He asks, as He asked Solomon, what do you want.
+- **Approach Him as Judge** — Luke 18:1 and Daniel 7:10-11 open the courtroom of heaven, where judgment is set and the books are opened; Satan accuses daily, even Joshua the high priest in Zechariah 3, so do not argue or explain, but plead mercy, cite the blood, collect your verdict and carry Romans 8:1, no condemnation.
+- **Strong reasons** — Come with your strong reason: Genesis 1:28, be fruitful and replenish the earth, is a reason for a child or husband that serves God's mandate, not competition with a sister, and a job reasoned as sorting things and sponsoring the gospel, even fifty-fifty, is stronger than ten years of crying.
+- **Advocate and verdict** — If any man sin, we have an advocate with the Father, and the righteous Judge judges on behalf of the righteousness of God, which is you; leave the battlefield of shaking every enemy, go to court, file your case, obtain mercy for your family and present the verdict for angels to execute.
+- **The Lamb slain beforehand** — Satan can accuse you but he cannot condemn you; whatever case he builds, take him to court daily on the basis of the Lamb slain before the foundation of the world, and taking advantage of that blood by revelation keeps him at a distance.
+
+## Scripture references
+- Matthew 10:8 — freely ye have received, freely give (quoted in substance)
+- Jeremiah 33:3 — call unto me, and I will answer thee, and shew thee great and mighty things (named and quoted)
+- James 5:16 — the effectual fervent prayer of a righteous man availeth much (named only, not quoted)
+- 3 John 1:2 — I wish above all things that thou mayest prosper and be in health (quoted in substance)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (quoted in substance)
+- Hebrews 6:18 — by two immutable things, in which it was impossible for God to lie (quoted in substance)
+- John 1:1 — in the beginning was the Word, and the Word was with God, and the Word was God (quoted)
+- 2 Corinthians 5:19 — God was in Christ, reconciling the world unto himself (quoted in substance)
+- 2 Kings 7:1 — by this time tomorrow (quoted in substance)
+- 2 Kings 3:15 — get me a minstrel (quoted in substance)
+- John 9:31 — God heareth not sinners (quoted in substance, no reference named)
+- 1 Samuel 18:25-27 — the foreskins of the Philistines for Michal (quoted in substance)
+- Galatians 5:20 — witchcraft as a work of the flesh (quoted in substance)
+- 2 Samuel 21:1-12 — famine, Gibeonites, seven sons, Mephibosheth spared, rain returns (named and quoted verse by verse)
+- Joshua 9:15 — Joshua made peace and a league with the Gibeonites (quoted in substance)
+- Revelation 12:10 — the accuser of our brethren (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted in substance)
+- 2 Chronicles 7:14 — if my people, which are called by my name, shall humble themselves (quoted in substance)
+- Genesis 49:10 — the sceptre shall not depart from Judah (quoted in substance)
+- 2 Corinthians 12:9 — my grace is sufficient for thee (quoted in part)
+- 1 Samuel 15:22 — obedience is better than sacrifice (quoted)
+- Proverbs 4:7 — with all thy getting get understanding (quoted in substance)
+- Psalm 136:1 — his mercy endureth for ever (quoted in part)
+- Isaiah 59:1-2 — your iniquities have separated between you and your God (named and quoted)
+- 1 Corinthians 1:9 — called unto the fellowship of his Son Jesus Christ our Lord (named and quoted)
+- Isaiah 65:24 — before they call, I will answer (quoted in substance)
+- Matthew 17:5 — this is my beloved Son, in whom I am well pleased (quoted in substance)
+- Genesis 19:29 — God remembered Abraham, and sent Lot out (quoted in substance)
+- Acts 16:31 — believe on the Lord Jesus Christ, and thou shalt be saved, and thy house (quoted in substance)
+- Acts 10:44 — the Holy Ghost fell on all them which heard the word in Cornelius's house (quoted in substance)
+- Jeremiah 32:27 — the God of all flesh (quoted in substance)
+- John 3:16 — for God so loved the world, that he gave (quoted in part)
+- Jeremiah 17:14 — heal me, O LORD, and I shall be healed (quoted in substance)
+- Ephesians 1:3 — who hath blessed us with all spiritual blessings in heavenly places in Christ (named and quoted)
+- Luke 11:1-2 — Lord, teach us to pray; our Father which art in heaven (named and quoted)
+- Luke 11:5-8 — the friend who went to his friend at midnight (quoted in substance)
+- 1 Kings 3:5 — God asked Solomon what He should give him (quoted in substance)
+- Luke 18:1 — men ought always to pray, and not to faint (named and quoted in substance)
+- Daniel 7:10-11 — the judgment was set, and the books were opened (named and quoted)
+- Romans 8:1-2 — there is therefore now no condemnation to them which are in Christ Jesus (named and quoted)
+- Zechariah 3:1 — Satan standing at Joshua the high priest's right hand to resist him (quoted in substance)
+- Luke 11:24-26 — the unclean spirit returns to the house it left (quoted in substance)
+- Genesis 1:28 — be fruitful, and multiply, and replenish the earth (quoted)
+- Isaiah 41:21 — bring forth your strong reasons (quoted in substance)
+- 1 John 2:1 — if any man sin, we have an advocate with the Father (quoted in substance)
+- Revelation 13:8 — the Lamb slain from the foundation of the world (quoted in substance)
+
+## Key quotes
+- "Sometimes you come to a meeting, and you come to God so big, and there is nothing God can make out of you."
+- "The anointing of God cannot take you far if your heart of love is limited to your immediate family."
+- "How long can the multitude be rushing to the God of one man, when the God of the Bible is available for everybody?"
+- "There are many things heaven has downloaded to you in the form of answers, but ignorance is resisting it."
+- "God's word is not a means to an end. God's word is the beginning and the end."
+- "A prophet is an inspired man, and a prophetic atmosphere is an inspired atmosphere."
+- "God does not answer the prayers of sinners, except if it is for repentance."
+- "What you call unanswered prayer is another way God also brings a solution in another format."
+- "Maturity in the kingdom produces more results than your mechanical means of staying with the devil, with stinginess or a cunning way of achieving things."
+- "The devil cannot condemn you, but he can accuse you."
+- "Your sacrifice to God first is your heart, not what you have."
+- "Humility is an access in the realm of the spirit."
+- "When you bind and cast and take authority and something is still lingering, affliction points to inquiry."
+- "Do not joke with the economy of mercy."
+- "Prayer, first of all, is communication. It is a dialogue; it is not a monologue."
+- "If He cannot reject Jesus, He cannot reject me, because I identify with the One He accepted."
+- "Forgiving is not forgetfulness."
+- "What God will do in 2027, if you like, cry and kill yourself with fasting before then, will not come before its time, because some prayers are time-locked."
+- "The gospel is in your custody, not in the custody of angels."
+- "I am in Christ and the blessings are in Christ. Me and blessing, we are together, and I move them to the physical by faith."
+- "Satan can accuse you, but he cannot condemn you."

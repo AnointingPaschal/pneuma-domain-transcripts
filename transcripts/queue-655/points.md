@@ -1,0 +1,93 @@
+# Notable Points — Breaking Barriers or Limitation
+Speaker: Apostle Borngreat Clement · Uploaded 16 February 2026 · Preaching 32:37 – 02:35:25
+
+## Points
+- **Standing as a government** — He did not come depending on a spiritual gift but standing as a government representing where God put him in the spirit, as Elijah locked heaven when Baal replaced the living God under Ahab and Jezebel. A limit is that level you have been at, which is the enemy of the next phase, and most of God's children are performing below their ranking.
+- **Breaking the limitation of life** — At 41:40 he announced the topic, breaking barriers or limitation, from Micah 4:1-2. Limits are placed by self, by the enemy and by environment, and there are levels and layers God has ordained for every rising.
+- **Pride, a self-placed limit** — Pride does not come as pride but as something you feel is your right, and a little exposure can end a career when night prayers, fasting and evangelism become nothing again. Strong men in the kingdom are men God can touch about wrongdoing who break down on the spot, as David did over Uriah's wife, while Jeremiah's day locked Jeremiah up.
+- **Environmental limitation** — Nazareth asked whether anything good could come out of it, an environmental limit. The seven sons of Sceva tried to withdraw deliverance where they had made no deposit, and it reversed on them.
+- **Gift versus government** — Elijah, John G. Lake, Oyakhilome and a line of healing evangelists from Woodworth-Etter and McPherson to Kuhlman, Coe, Allen, Wigglesworth, Idahosa and Osborn were governments in a realm, not merely gifted. Studying the Bible, not reading for argument, is how such capacity is built.
+- **The mountain that cannot be hid** — Micah 4:1: the mountain of the house of the Lord established on top of the mountains, exalted above the hills, people flowing into it. Jesus said a city set on a hill cannot be hid, while a city built in a hole can have its destiny buried and its product confined to its locality.
+- **Seated in heavenly places** — You in Christ and Christ in you at the top is being seated in heavenly places in Christ Jesus. Nations go up, not down, to the mountain of the Lord to be taught His ways, and when His ways are taught His acts become easy.
+- **Ways, not only acts** — Moses knew God's ways while Israel knew only His acts, manna, quail and the Red Sea. Grace itself teaches, every office is to teach, and a generation that will not study has placed a limit on itself.
+- **Teaching who they are** — The church fails when it commands conduct without first teaching people who they are, for the flesh-born man lies by system while the Spirit-born man operating in the Spirit cannot. Paul could say he spoke the truth in Christ and had wronged no man because a higher governmental law made him a new creation, kainos, a different zone with different laws.
+- **Government on His shoulder** — Isaiah 9:6 is about heaven's authority backing a man, not gift or popularity, and Joshua's sun stood still because the earth responded to his feet. Believers can operate at that authority level.
+- **Micah's breaker God** — Micah 4:3, God judging among the people, then Micah 2:10-12 precept upon precept: arise and depart, false prophets of wine and strong drink scattering families, and God assembling Jacob and gathering the remnant of Israel. Micah 2:13 introduces the breaker God.
+- **Prophecy confirms, never informs** — Joel 2:28, the Spirit poured on all flesh, so prophecy confirms what God already told your spirit and must not bamboozle you. A deadly thing shall not hurt you, your going out and coming in are blessed, and Paul defied Agabus because he already knew bonds awaited him.
+- **Commissioning and confirmation** — At his commissioning God promised his word would not fall to the ground, as with Samuel, and his mentor prayed the same unprompted. God confirms His word twice, a verse all week, then preached, then on television.
+- **Character before release** — A daughter sent to IMT and UNN was held back two years for character training before release, for grace without character ends as Kathryn Kuhlman's marriage story warns. Anointing is not withdrawn after failure, and restoration is staying in the word, the cleansing of water by the word, not a church committee.
+- **Assembled noise and unity** — Micah 2:12-13: God assembles His people, they make great noise, and the Breaker comes up before them and passes through the gate. Psalm 133 unity is the heart in consciousness of what is written, and that unity brings God onto the scene.
+- **Four results on the mountain** — When limits are broken, authority is restored, power is released, visibility comes on the hill that cannot be hidden, and higher influence over the city follows. Campus self-reliance, music programming the subconscious, and dependence on uncles were his illustrations of the opposite.
+- **Mount Zion consciousness** — Hebrews 12:22-24, we have come to Mount Zion, and Ephesians 2:6, seated with Christ in heavenly places, so pray and operate from the mountaintop. Invisible barriers are real, but more real is the Breaker God of Micah 2:13.
+- **Step one: salvation** — God so loved the world, Christ translated us from darkness into the kingdom of His dear Son, and sin, the barrier of Isaiah 59:2, is broken in the new birth. Old things are passed away and the believer is a new creation.
+- **Step two: continuous love** — Walk in love, for the earth and its fullness are God's and fullness is accessed through love. Love maintains glory while anointing and gift can operate alongside anger or sin, and the anointing is not sexually transmitted; every oil is contacted by honour.
+- **Step three: confidence and finishing strong** — David trusted the God of the lion and the bear against Goliath, and the God who brought you through birth, graduation and marriage can be trusted for job, pregnancy and children. Pride leads to suicide, as with Judas and John the Baptist in prison, but the woman who returned to God had a greater latter end.
+- **Points four to nine** — Consciousness of His presence, engaging the anointing that breaks the yoke, reading the Bible and engaging light as Pastor Meshach did with Matthew 8:17, prayer and fasting, being a carrier of His presence, and remaining planted in the house of the Lord. The cattle on a thousand hills are God's, and the body is the temple of the Holy Ghost.
+- **You are the weapon** — Jeremiah 51:20: thou art my battle axe and weapons of war, not that Jeremiah has a weapon but that he is the weapon, an armoury. Jeremiah 1:10, set over nations to root out, pull down, destroy and throw down before building and planting, and God called Abraham alone.
+- **Trust God, not government** — Do not meet the enemy like a policeman with a baton when you are a machine gun in the spirit, and by their logo you shall know them. If the foundations be destroyed, what can the righteous do, so expect from God, not from men, and a tambourine given on his birthday was valued as a weapon above billions.
+
+## Scripture references
+- 1 Kings 17:1 — used in the teaching (see scriptures.md for wording and explanation)
+- 1 Kings 16:31-33 — used in the teaching (see scriptures.md for wording and explanation)
+- Micah 4:1-2 — used in the teaching (see scriptures.md for wording and explanation)
+- 2 Samuel 12:13 — used in the teaching (see scriptures.md for wording and explanation)
+- Jeremiah 38:6 — used in the teaching (see scriptures.md for wording and explanation)
+- John 1:46 — used in the teaching (see scriptures.md for wording and explanation)
+- James 5:17 — used in the teaching (see scriptures.md for wording and explanation)
+- Acts 19:13-16 — used in the teaching (see scriptures.md for wording and explanation)
+- Matthew 5:14 — used in the teaching (see scriptures.md for wording and explanation)
+- Ephesians 2:6 — used in the teaching (see scriptures.md for wording and explanation)
+- Psalm 103:7 — used in the teaching (see scriptures.md for wording and explanation)
+- 2 Timothy 2:15 — used in the teaching (see scriptures.md for wording and explanation)
+- Matthew 28:19-20 — used in the teaching (see scriptures.md for wording and explanation)
+- Titus 2:11-12 — used in the teaching (see scriptures.md for wording and explanation)
+- John 3:6 — used in the teaching (see scriptures.md for wording and explanation)
+- Romans 9:1 — used in the teaching (see scriptures.md for wording and explanation)
+- Isaiah 9:6 — used in the teaching (see scriptures.md for wording and explanation)
+- Joshua 10:12-13 — used in the teaching (see scriptures.md for wording and explanation)
+- 2 Corinthians 5:17 — used in the teaching (see scriptures.md for wording and explanation)
+- Micah 4:3 — used in the teaching (see scriptures.md for wording and explanation)
+- Micah 2:13 — used in the teaching (see scriptures.md for wording and explanation)
+- Micah 2:10 — used in the teaching (see scriptures.md for wording and explanation)
+- Micah 2:11 — used in the teaching (see scriptures.md for wording and explanation)
+- Micah 2:12 — used in the teaching (see scriptures.md for wording and explanation)
+- Joel 2:28 — used in the teaching (see scriptures.md for wording and explanation)
+- Mark 16:18 — used in the teaching (see scriptures.md for wording and explanation)
+- Deuteronomy 28:6 — used in the teaching (see scriptures.md for wording and explanation)
+- Acts 21:11 — used in the teaching (see scriptures.md for wording and explanation)
+- Acts 20:23 — used in the teaching (see scriptures.md for wording and explanation)
+- 1 Samuel 3:19 — used in the teaching (see scriptures.md for wording and explanation)
+- Psalm 62:11 — used in the teaching (see scriptures.md for wording and explanation)
+- Ephesians 5:26 — used in the teaching (see scriptures.md for wording and explanation)
+- Psalm 133:1 — used in the teaching (see scriptures.md for wording and explanation)
+- Hebrews 12:22-24 — used in the teaching (see scriptures.md for wording and explanation)
+- John 3:16 — used in the teaching (see scriptures.md for wording and explanation)
+- Colossians 1:13 — used in the teaching (see scriptures.md for wording and explanation)
+- Isaiah 59:2 — used in the teaching (see scriptures.md for wording and explanation)
+- Ephesians 5:2 — used in the teaching (see scriptures.md for wording and explanation)
+- Psalm 24:1 — used in the teaching (see scriptures.md for wording and explanation)
+- 1 Samuel 17:37 — used in the teaching (see scriptures.md for wording and explanation)
+- Psalm 24:6-7 — used in the teaching (see scriptures.md for wording and explanation)
+- Isaiah 10:27 — used in the teaching (see scriptures.md for wording and explanation)
+- Matthew 8:17 — used in the teaching (see scriptures.md for wording and explanation)
+- Psalm 50:10 — used in the teaching (see scriptures.md for wording and explanation)
+- Matthew 17:21 — used in the teaching (see scriptures.md for wording and explanation)
+- 1 Corinthians 6:19 — used in the teaching (see scriptures.md for wording and explanation)
+- Jeremiah 51:20 — used in the teaching (see scriptures.md for wording and explanation)
+- Jeremiah 1:10 — used in the teaching (see scriptures.md for wording and explanation)
+- Isaiah 51:1-2 — used in the teaching (see scriptures.md for wording and explanation)
+- 2 Corinthians 4:18 — used in the teaching (see scriptures.md for wording and explanation)
+- Psalm 11:3 — used in the teaching (see scriptures.md for wording and explanation)
+
+## Key quotes
+- "That level you have been at is the enemy of the next phase."
+- "The problem we have is that most of God's children are performing below their ranking."
+- "Satan keeps men performing below their ranking, all in the name of religion."
+- "Pride does not come to men as pride; pride comes as something that you feel is your right."
+- "Strong men in the kingdom are not men who pray for long or demonstrate anointing; they are men whom God can touch and they can break down on the spot."
+- "When His ways are taught, His acts become easy."
+- "Invisible barriers are real, but more real is the Breaker God."
+- "What maintains glory, the constant fire of His presence, is walking in love."
+- "The anointing of God is not sexually transmitted."
+- "It is pride that leads to suicide."
+- "Once it is not where you are lost in God, you do not value gifts."

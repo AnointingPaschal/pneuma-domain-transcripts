@@ -1,0 +1,104 @@
+# Notable Points — The Supernatural Power of the New Creation
+Speaker: Apostle Borngreat Clement · Uploaded 19 February 2026 · Preaching 00:00 – 01:48:13
+
+## Points
+- **Recording begins mid-teaching** — The message is already in progress when the recording starts, in the series he names at 25:27 as the supernatural power of the new creation; he says he has already preached thirty-five minutes, and his mandate throughout is unveiling the power of Christ and reminding God's people of what they already have.
+- **Fasting is not a spiritual exercise** — Believers who do not pay attention remain at the mercy of another deity, comfortable with Holy Ghost fire, head-shaking and fasting with no front or back; fasting is used in hospitals, by Muslims and by diabolic people to subdue the flesh so the soul can commune with a spirit, and the Holy Spirit likewise needs licence in a man's soul.
+- **Pay rapt attention to teaching** — When a believer understands these ordinances, the supernatural becomes easy and boldness comes; he determines when the witch in his yard packs out, instead of running from a wicked man, and he stops initiating himself to strange spirits through instructions from men who merely shout Jesus.
+- **Lucifer and the lower angels** — One-third of the angels went in rebellion with Lucifer because those lower angels confused him with God; Lucifer was never in the third heaven and was not a choir leader, for that is theological belief, not Bible, and God lives above and beyond heaven, not inside it to be met there, because Christ is in the believer now.
+- **Made a god to Pharaoh** — God made Moses a god to Pharaoh because Pharaoh was already a god in his realm, so believers must not approach the gods of a realm as mere humans; it takes a god to bury a god, and the genuine office of a prophet carries jurisdiction, not noise.
+- **A new creature, a new superman** — If any man be in Christ, he is a new creature: in Christ is a location and government, old things including family demons and generational curses have already passed away, and behold, gazing with the eye of possibilities, is the believer's own assignment which God cannot do for him.
+- **Anointed, past tense, and of God** — God anointed Jesus of Nazareth, already done; ye are of God is the believer's address and identity, and with God all things are possible was spoken to men not yet born again, while for the new creation with me all things are already possible.
+- **Born a spirit, mind renewed** — He that is born of the Spirit is spirit, so there are no steps to become spiritual; the spirit does not grow and the Holy Spirit is the same from day one, while the soulish mind is transformed by renewing, complete in Christ in the spirit and increased as the word of Christ dwells richly and Christ is deliberately learned.
+- **Armed Ephraim turned back** — The children of Ephraim, armed with bows, turned back in the day of battle; power-loaded believers cry for help instead of speaking and acting while heaven waits, though they are ambassadors of Christ enforcing heaven's order on earth.
+- **Signs, the commission and the seventy** — These signs shall follow them that believe was spoken to a mixed, not-yet-born-again audience, the mandate is to make disciples of all nations, and the seventy returned with devils subject to them before the new birth; Paul never tells the new creation to have faith, because God has dealt to every man the measure of faith, to be grown, stirred and exercised.
+- **Balance: monastery and nations** — Those in the monastery caught a vision of intercession but Satan took it over, because locking oneself up contradicts making disciples of all nations; prayer cannot be everything, there must be balance, and travailing-prayer movements without going out will not last.
+- **Wisdom must carry money and anointing** — The poor wise man delivered the city and was forgotten, so wisdom without money and anointing leaves no monument; demonstration of the Spirit and of power, not enticing words, grammar or merely falling, is the ministry template, and a method may change, hitting the rock or speaking to it, while the same water flows.
+- **The word of a king is power** — Where the word of a king is, there is power, and the amount of word rooted in the spirit, not the brain, backs a man's speech; believers are made kings and priests who rule by power, and grace located Paul, the least of all, beyond eloquence like Apollos or Herod's godlike voice.
+- **No division in the house** — I am of Paul, I am of Apollos is carnality, whether between ministers or between a pastor and his wife; I planted, Apollos watered, God gave the increase, and whether in pretence or in truth, Christ preached is enough, for judgment begins in the house of God against those who attack new churches to retain members.
+- **Know no man after the flesh** — Verse 16 comes before the popular verse 17: henceforth know we no man after the flesh; the new-creation mindset follows its own template without competition, is created for greater works and good works, God's workmanship with His DNA, meant for higher exploits by power, not intellectualism.
+- **Barriers: religion and sin consciousness** — While Peter yet spake, the Holy Ghost fell on Cornelius's Gentile household despite Peter's religious reluctance, so religion is a barrier; sin consciousness, saying I am not worthy to lay this hand on the sick, is another, and both keep power from flowing.
+- **Days of His power** — These are not the days of Elijah but the believer's own day, the day of His power in which His people are willing; power belongs to God, believers are associates of the God kind, the God on the earth is the new creation, and power must be claimed and spoken, I have power, before it can be done.
+- **Learn from Satan's consistency** — A cast-out demon returns to check its house, Satan does not give up, does not check your ranking and does not forget his mission, so the believer must not give up on God or forget the mission of unveiling the power of Christ.
+- **Power for witness, endued from on high** — Ye shall receive power and be witnesses, not tongues alone; tarry until endued with power from on high, because the job cannot be done without power, and governmental, preventive power keeps violence and destruction from a territory where fathers stand.
+- **Stones, bread and the law** — Jesus refused to turn stones to bread, refusing cheap publicity, because the stone is the law He came to end and packaging law as bread continues the problem; man lives by every word from God's mouth, and Jesus Himself is the bread of life, needing no stone to look like bread.
+- **Manifestation draws men** — This beginning of miracles in Cana manifested His glory and the news spread; the kingdom is not in word, sweet talk or history, but in power, and the Bible is a compendium of power.
+- **The order of Pentecost** — Pentecost was an existing feast, yet the Holy Ghost fell on the hundred and twenty in the upper room, not the feast celebrants, as a birth happens in the inner room while the wedding feast is outside; the sound filled all the house first, then cloven tongues sat on each of them, so environments, houses and streets carry the deposit and refill those who enter.
+- **Power banks and spiritual accumulation** — Handkerchiefs from Paul healed the sick because clothes became power banks storing power, and believers are supernatural power banks full of units of energy; after prayer the place was shaken before the people were filled, for prayer deposits anointing in beds, rooms and cities, a spiritual accumulation that keeps a territory.
+- **Full of power, destroying the devil's works** — I am full of power by the Spirit of the Lord is the new creation's confession, how much more than Micah who was not born again; God anointed Jesus with the Holy Ghost and with power, and the Son of God was manifested to destroy the works of the devil, which cannot be done without power.
+- **The supernatural defined** — The supernatural is God introduced into natural things: the widow's oil multiplied and refused to finish, bread and fish multiplied, and the super Jesus walked on the natural sea; there is no supernatural without natural entities for God to react with.
+- **Behold before you lay hands** — Behold, all things are become new: see the healed result in the picture first, with the eye of possibilities, as a man pictures his visa interview before he goes; God cannot behold for you, so teaching is repeated and taken time over until the picture grows.
+- **Five classes of power** — There are classes of power in the Bible, dunamis, exousia, kratos, ischus and a fifth term, and a believer must know which one he is demonstrating and when to engage each realm; ischus is angelic-frequency power, as Peter's chains fell off and Paul and Silas were loosed, and power is beyond falling, for a man needs to grow.
+- **Some things are not bound** — In a meeting, some things God is doing must not be cast out: Pastor Chris recognised Israel the singer's headache as a good symptom, laid his hand on it and praised God instead of binding anything, and that is how Israel came up; knowing what anointing is stops funny things in ministry.
+
+## Scripture references
+- Revelation 12:4 — his tail drew the third part of the stars of heaven (quoted in substance)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted in substance)
+- Exodus 7:1 — I have made thee a god to Pharaoh (quoted)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (named and quoted repeatedly)
+- Acts 10:38 — how God anointed Jesus of Nazareth with the Holy Ghost and with power (named and quoted)
+- 1 John 4:4 — ye are of God, little children (quoted in substance)
+- Matthew 19:26 — with God all things are possible (quoted in substance, contrasted)
+- John 3:6 — that which is born of the Spirit is spirit (quoted)
+- Romans 12:2 — be ye transformed by the renewing of your mind (named and quoted)
+- Colossians 2:10 — ye are complete in him (quoted in substance)
+- Colossians 3:16 — let the word of Christ dwell in you richly (quoted)
+- Ephesians 4:20 — ye have not so learned Christ (quoted in substance)
+- Psalm 78:9 — the children of Ephraim turned back in the day of battle (named and quoted)
+- 2 Corinthians 5:20 — now then we are ambassadors for Christ (quoted in substance)
+- Mark 16:17-18 — these signs shall follow them that believe (quoted; named as Mark 16:15)
+- Matthew 28:19 — go ye therefore, and teach all nations (quoted in substance)
+- Luke 10:17 — the seventy returned again with joy (quoted in substance)
+- Mark 11:22 — have faith in God (quoted in substance, contrasted)
+- Romans 12:3 — God hath dealt to every man the measure of faith (named and quoted)
+- Ecclesiastes 9:14-16 — the poor wise man delivered the city and was forgotten (named as Ecclesiastes)
+- 1 Corinthians 2:4 — in demonstration of the Spirit and of power (named and quoted)
+- Exodus 17:6 — thou shalt smite the rock (quoted in substance)
+- Numbers 20:8 — speak ye unto the rock before their eyes (quoted in substance)
+- Ecclesiastes 8:4 — where the word of a king is, there is power (named)
+- Revelation 1:6 — hath made us kings and priests unto God (quoted in substance)
+- Acts 12:22 — it is the voice of a god, and not of a man (quoted in substance)
+- 1 Corinthians 15:9 — I am the least of the apostles (quoted in substance)
+- 1 Corinthians 3:4 — I am of Paul; and another, I am of Apollos (quoted in substance)
+- 1 Corinthians 3:6 — I have planted, Apollos watered; but God gave the increase (quoted in substance)
+- Philippians 1:18 — whether in pretence, or in truth, Christ is preached (quoted in substance)
+- 1 Peter 4:17 — judgment must begin at the house of God (quoted in substance)
+- 2 Corinthians 5:16 — henceforth know we no man after the flesh (quoted, verse named)
+- John 14:12 — greater works than these shall he do (named and quoted)
+- Ephesians 2:10 — we are his workmanship, created in Christ Jesus unto good works (named)
+- Acts 10:44 — while Peter yet spake these words, the Holy Ghost fell on all them (named and quoted)
+- Psalm 110:3 — thy people shall be willing in the day of thy power (quoted in substance repeatedly)
+- Psalm 62:11 — power belongeth unto God (quoted in substance)
+- Matthew 12:43-45 — I will return into my house from whence I came out (quoted in substance)
+- Acts 1:8 — ye shall receive power, after that the Holy Ghost is come upon you (named and quoted)
+- Luke 24:49 — tarry ye in the city of Jerusalem, until ye be endued with power from on high (named and quoted)
+- Isaiah 60:18 — violence shall no more be heard in thy land (quoted in substance)
+- Matthew 4:3-4 — man shall not live by bread alone (quoted)
+- John 6:35 — I am the bread of life (quoted in substance)
+- John 2:11 — this beginning of miracles did Jesus in Cana of Galilee (quoted in substance)
+- 1 Corinthians 4:20 — the kingdom of God is not in word, but in power (quoted in substance)
+- Acts 2:1 — when the day of Pentecost was fully come (named and quoted)
+- Acts 2:2 — suddenly there came a sound from heaven as of a rushing mighty wind (quoted)
+- Acts 19:11-12 — handkerchiefs or aprons from Paul's body healed the sick (quoted in substance)
+- Acts 2:3 — cloven tongues like as of fire sat upon each of them (quoted)
+- Acts 4:31 — when they had prayed, the place was shaken (named as Acts chapter 4, in substance)
+- Micah 3:8 — I am full of power by the spirit of the LORD (quoted in substance; chapter spoken unclearly)
+- 1 John 3:8 — for this purpose the Son of God was manifested, that he might destroy the works of the devil (quoted)
+- 2 Kings 4:6 — the oil stayed when there was not a vessel more (quoted in substance)
+- Acts 12:7 — his chains fell off from his hands (quoted in substance)
+- Acts 16:26 — every one's bands were loosed (quoted in substance)
+
+## Key quotes
+- "Fasting is not a spiritual exercise."
+- "When you spiritualise fasting, you will suffer with the devil for a long time."
+- "All my teaching is geared towards giving you the awareness of what you already have, of who you already are."
+- "Behold is your assignment; God cannot behold for you."
+- "He that is born of the Spirit is spirit, so there are no steps to become spiritual."
+- "Wisdom without money and anointing leaves no monument."
+- "The kingdom of God is not in words and sweet talk and stories of things."
+- "These are not the days of Elijah; this is your own day, the day of His power."
+- "Power belongs to God, and the God on the earth is the new creation."
+- "Satan does not give up, so I will not give up on God."
+- "The supernatural is God introduced into natural things."
+- "My calling is to unveil the power of Christ."
+- "Power is beyond falling; you need to grow."

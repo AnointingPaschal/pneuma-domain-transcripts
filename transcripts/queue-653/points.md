@@ -1,0 +1,102 @@
+# Notable Points — Breaking the Chain of Poverty: Taking Position in the New Covenant
+Speaker: Apostle Borngreat Clement · Uploaded 15 February 2026 · Preaching 00:38:07 – 02:31:24
+
+## Points
+- **Apostolic government and order** — The apostolic and prophetic anointing is a government in the spirit, not disorderliness; there is order in the home, all the language of heaven is order, and the church must shift from gift to government so the gift is managed under a system and does not puff a man up.
+- **Disobeying order blocks results** — A man can be highly anointed and hear much from God yet struggle in business, marriage, career and ministry because he will not listen to anybody or submit to order.
+- **A government sent to the East** — He is not just a preacher in the land but a government God sent to the East, prospering in the midst of persecution; whether men like Borngreat or not does not stop his progress or God using him.
+- **The centurion and authority** — The centurion introduced the system of government: "I am a man under authority; just send the word, do not come physically," and Jesus marvelled at that faith; military loyalty to authority pictures the order of God.
+- **Popularity is not heaven's proof** — Social media can make a man popular and trending without heaven being aware of his work; do not be carried away by the generation, but walk in the Spirit.
+- **The fasting years and transition** — In his early days his name was fasting, travelling from Jos through Makurdi to Enugu for meetings, praying in the car while others ate; there is a transition, and continuing that pattern would not have produced the work of today.
+- **Thanksgiving, not warfare, over food** — Food does not need warfare prayer; the Bible says give thanks, even concerning food offered to idols, so simply thank God and eat.
+- **The host who saw something** — The minister hosting him monitored how little he ate, asked him to preach the crusade and medical outreach, and a connection was taking place; honour and recognition open doors.
+- **Reverend Gabriel Michael remembered** — Thirteen years after Reverend Gabriel Michael, "Double Angel," gave him early platforms, he searched for him, found him, and he was in the church building; do not disconnect from those who honoured you, for somebody you disconnected with for thirteen years may carry your next level.
+- **A year of training and honour** — This year is for training and growth, not noise; guest ministers will come, men who once honoured us must be honoured, and no man can be a lone ranger in the kingdom.
+- **Valentine corrected by history** — Saint Valentine did not die for romance; Emperor Claudius decreed against young men marrying, Valentine rebelled, was imprisoned and executed on February the fourteenth, and was later canonised; read ordinary history and stop being churchy, and study like the Berean Christians.
+- **Breaking the chain of poverty** — Poverty is against you, poverty is not of God, and poverty is the ideology of the enemy, because when a man is poor his decisions are affected.
+- **The poor wise man forgotten** — Ecclesiastes 9:14-15: a poor wise man delivered the besieged city by his wisdom, but no man remembered him because he was poor; a poor man can have wisdom and can come out of poverty, but wealth and wisdom must go together, else there is no memorial or a return to poverty.
+- **Time and chance** — Ecclesiastes 9:11: the race is not to the swift nor riches to men of understanding, but time and chance happen to them all; use the time you have now to study and learn skills so that when the chance comes there is a platform to use.
+- **A waiting period is not a wasting period** — Young people waiting years for visas, and singles waiting for marriage, must not waste the waiting period; build capacity while you wait.
+- **Social media strongholds** — Continually watching bloggers, comedy and dirty programmings builds images in the mind until they become strongholds and imaginations that form a belief system; faith comes by hearing, and that is why many fast and come out with nothing.
+- **God speaks in the day-to-day** — With a pure heart, God speaks through ordinary activity with people, not mainly through angelic appearances; bitterness and keeping people's bad records give demons room to take it further.
+- **Benjamin, the new creation** — When Joseph's ten brothers came he killed no animal, but when Benjamin came everything changed and blood was shed; Benjamin is a type of the new creation, the Benjamin generation for whom Jesus shed His blood.
+- **Creation speaks** — Psalm 19: the heavens declare the glory of God and the firmament shows His handiwork; a palm tree bent by the breeze bounces back, teaching that no matter the storm you can stand up again, and the things seen came out of things not seen.
+- **God meets a man in what he knows** — Abraham the stargazer was told to count the stars, for God uses what a man is used to to introduce Himself; when God says "Call unto Me," He already knows He is the provider, so trust Him again even if the last trust failed.
+- **No other foundation** — There is no foundation that can be laid other than that which was laid; life before Christ, with failure and generational curses, is different from life after receiving Christ, so walk in His light and dump your experience for God's reality.
+- **Principle one: take position in the new covenant** — The first principle of building wealth and remaining wealthy is to take position in, or take advantage of, the new covenant; do not rush first to gather physical money and call it wealth, but understand why you can never be poor.
+- **"I will never be poor"** — That confession is not spoken so God will make it happen in the future; it rests on the assurance of what the blood of Jesus purchased, past tense, for His blood was shed against poverty.
+- **He became so that you can become** — Though He was rich, He chose to become poor so that you will become rich; He became, past tense, so that you can become, present-tense reality, and if the mental realm accepts this reality no alligator pepper can make you poor.
+- **Already provided** — God had His own provided ram for Abraham; what you have been waiting for has come to pass, and giving and first fruit are faith in a provision already made, not payment for one yet to come.
+- **The finished work, not nineteen steps** — While we were yet sinners God's love was commended towards us, and freely we have received; putting everything into nineteen steps of what you must do was the old covenant, and charging for what Jesus already paid for is wickedness.
+- **"For ye know"** — Paul's emphasis is knowledge, not belief or argument; know ye not that your body is the temple of the Holy Ghost, and John writes that you may know you have eternal life, for in the New Testament you are born with faith like a follow-come charger with a new phone.
+- **John 9 and sin-consciousness** — The disciples asked whose sin caused the man's blindness, father's or mother's, and Jesus said none of the above, for the miracle was reserved for His glory; we are too sin-conscious and not Christ-conscious, and the permanent cure to sin is preaching what Jesus did to sin on the cross.
+- **Satan has no gift** — Every good and perfect gift does not come from Satan; Satan has no money to give anybody, but manages and recycles what God already put in a man's future, so ritualists and Yahoo boys withdraw from tomorrow to eat today at the bargain of the soul.
+- **Your life is hid with Christ in God** — God put your life in Christ and Christ inside Himself, so nobody can collect your life from God; you are too protected to pray for protection, and waking from a death dream already proves you are more powerful than the encounter.
+- **Hidden, yet naked before God** — Where can I hide from Your presence? Hidden in God means honest and naked before God, making right decisions from His presence rather than from pastor or parents, and the corn of wheat must die before glory and harvest come.
+- **Do not perform the old covenant** — The church dumps the sacrifice and goes back to perform Deuteronomy 28 to qualify, but rules, regulation and sin-preaching are not the gospel; do not design doctrine to back up your poverty.
+- **Honour and liberality** — Visiting ministers are honoured with envelopes, wine and gifts kept ready in his office, because a stingy host cannot flow with a prosperity anointing; the labourers are few, so stay busy on the field.
+- **Discipleship by love and character** — His mechanic of over ten years, the barbers where he barbs, drivers, cooks and hairdressers come to church through love and character, not compulsion; that is the gate of the government, and pure discipleship on the street is the last move of God.
+- **Money on a mission** — He drops money for everyone in the salon and goes in a Corolla because his money is on a mission; from head to toe his clothes and shoes are gifts, for human relationships are stronger than physical cash.
+- **Substitution: He stepped down** — Rich as He was, He gave it all away for us; He is no longer rich in that sense and we are the rich ones now, for somebody must step down, and as He is, so are we in this world.
+- **"You are all that matters"** — Making room for Jesus in front of ministry, marriage, career and faculty settles quarrels and ambition; I can do all things through Christ, and Christ is all we have.
+- **Value system and character** — He became rich through a value system and kingdom principles, learning early in school and at the bank that talking anyhow against what you cannot yet have buys a poor future; ask God now for wisdom, character and humility, for it is not by power nor by might.
+- **In one stroke** — In one stroke He became poor and we became rich; the King James "might be rich" sounds like struggle, but another rendering says by His poverty we could become rich beyond measure, and prosperity must be mental first or money will scatter.
+- **Parents who impoverished themselves** — Mama and Baba took loans and lived in poverty so their son could study medicine; ingratitude to such parents is rebuked, for that is the picture of Christ impoverishing Himself for us.
+- **The three exchanges** — Jesus became sin so we become righteous, became a curse so we become a blessing, and became poor so we become rich; it is not a prayer point, for a blessing should not be praying for blessing, and when the mindset enters, even tomato selling grows to trailer scale.
+- **Consistency and positional righteousness** — Jesus in Gethsemane said "Nevertheless" and endured the cross; accept positional righteousness first and stay in the status, for a dog is a dog before it barks, and rejecting the gift to try by mentality is pride and legalism.
+- **Morality is not the gospel** — What He became is what we have become, and trying to become what He became for you is bondage forever; no man is called to preach sin but to preach Jesus and what Jesus did to sin, for Islam and Singapore have morality, and morality is not the gospel.
+
+## Scripture references
+- Matthew 8:8-10 — the centurion, "I am a man under authority... speak the word only" (quoted in substance)
+- Galatians 5:16 — walk in the Spirit (quoted in substance)
+- 1 Timothy 4:4-5 — food received with thanksgiving, sanctified by the word of God and prayer (quoted in substance, reference not named)
+- 1 Corinthians 10:27-30 — eat what is set before you, asking no question, with thanksgiving (quoted in substance, reference not named)
+- Acts 17:11 — the Berean Christians who studied (named in substance)
+- Ecclesiastes 9:14-15 — the poor wise man who delivered the city, but no man remembered him (named and read aloud)
+- Ecclesiastes 9:11 — the race is not to the swift, but time and chance happeneth to them all (named and quoted)
+- Romans 10:17 — faith cometh by hearing (quoted in substance)
+- 2 Corinthians 10:4-5 — strongholds and imaginations in the mind (quoted in substance)
+- Matthew 5:8 — blessed are the pure in heart (quoted in substance)
+- Genesis 44:2 — the silver cup in Benjamin's sack, Joseph and Benjamin retold (quoted in substance)
+- Psalm 19:1 — the heavens declare the glory of God (named, quoted in substance)
+- Hebrews 11:3 — things seen were not made of things which do appear (quoted in substance)
+- Genesis 15:5 — Abraham told to count the stars (quoted in substance)
+- Jeremiah 33:3 — call unto Me (quoted in substance)
+- 1 Corinthians 3:11 — no other foundation can be laid (quoted in substance)
+- 2 Corinthians 8:9 — though He was rich, yet for your sakes He became poor, that ye through His poverty might be rich (named and quoted repeatedly)
+- 2 Corinthians 4:18 — while we look not at the things which are seen (quoted in substance)
+- Genesis 22:13 — the ram caught in the thicket, already provided (quoted in substance)
+- Romans 5:8 — while we were yet sinners, Christ died for us (quoted in substance)
+- Matthew 10:8 — freely ye have received, freely give (quoted in substance)
+- 1 Peter 5:7 — casting all your care upon Him (quoted in substance, uncertain)
+- Acts 3:16 — faith in the name of Jesus raised the lame man (named in substance)
+- 1 Corinthians 6:19 — know ye not that your body is the temple of the Holy Ghost (quoted in substance)
+- 1 John 5:13 — that ye may know that ye have eternal life (quoted in substance)
+- John 9:1-7 — whose sin caused the blindness; none of the above (named, quoted in substance)
+- James 1:17 — every good gift and every perfect gift is from above (quoted in substance)
+- John 17:12 — of those given to Him He has lost none (quoted in substance)
+- Matthew 9:37 — the harvest is plenteous and the labourers are few (quoted in substance)
+- John 10:10 — I am come that they might have life (quoted in substance)
+- Colossians 3:3 — your life is hid with Christ in God (named, quoted in substance)
+- Psalm 139:7-9 — where can I hide from Your presence (quoted in substance)
+- John 12:24 — except a corn of wheat fall into the ground and die (quoted in substance)
+- Deuteronomy 28:1-2 — the old-covenant blessings chapter named as what the church tries to perform (named)
+- 1 John 4:17 — as He is, so are we in this world (quoted in substance)
+- Philippians 4:13 — I can do all things through Christ (quoted in substance)
+- Zechariah 4:6 — not by power nor by might (quoted in substance)
+- Galatians 3:13-14 — Christ made a curse for us, that the blessing of Abraham might come (quoted in substance)
+- Matthew 26:39 — nevertheless not as I will, but as Thou wilt (quoted in substance)
+- Hebrews 12:2 — who endured the cross (quoted in substance)
+- 2 Corinthians 5:21 — He was made sin for us, that we might be made the righteousness of God (quoted in substance)
+
+## Key quotes
+- "All the language of heaven is order."
+- "You must dump your experience and follow God's reality."
+- "Poverty is not of God."
+- "Make sure wealth and wisdom go together."
+- "A waiting period is not a wasting period."
+- "He became so that you can become."
+- "Satan has no money to give anybody."
+- "What he became is what we have become."
+- "Trying to become what he became for you is bondage forever."
+- "Morality is not the gospel."

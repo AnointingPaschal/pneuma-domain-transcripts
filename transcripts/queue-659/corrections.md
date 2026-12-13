@@ -1,0 +1,52 @@
+# Corrections / uncertain decodes — Queue 659
+Caption quality: poor in singing, fast and shouted passages, and in names, ethnic names, scripture names and figures; fair in slower teaching passages. Nigerian English and Pidgin are misheard throughout. Every sentence was decoded by sense; the significant uncertain decodes are listed below. [unclear] count in the body: 18. Nothing below was silently guessed: wholly unintelligible fragments were marked [unclear] or dropped where they carried no recoverable meaning, as noted.
+
+- 00:00–45:26 — no teaching; caption quality in praise and worship singing is fragmentary and largely unintelligible (repeated "fire" refrain, "king of Zion", garbled "Judas/Lion" for the lyric "Lion of Judah" at 11:22), but all of it is skipped prayer, worship and exhortation, so no decode decisions were needed.
+- 41:32 "your Hebrew language", 46:40 "the problem of the Hebrews", 01:18:43–01:19:23 "Euroban" and "the EOS" — decoded Igbo/Igbos and Yoruba by sense and context; the 46:40 instance is in the body as "Igbos".
+- 46:31 "like the one of the idol that came to on Saturday" — unintelligible as captioned, possibly a named visiting minister; omitted, sentence rendered without it. The government and reverend-father remarks at 46:34–46:38 are rendered by sense; the persons and events are not identifiable.
+- 47:16–47:20 song illustration "if it's a rumor you can cram everything" — rendered with [unclear]; possibly a named local song or language.
+- 51:30 "egleas administrative structure" — ecclesiastical administrative structure; 51:38 "press bitter" — presbyter; "arbishop" — archbishop.
+- 55:13 "I and Dr. buried" — a doctor's name, unintelligible; rendered "Dr. [unclear]".
+- 57:21 "pastor Chris Kilomi" — Pastor Chris Oyakhilome; 57:23–57:25 the age figures around hearing him as a child are partly unintelligible and rendered with [unclear], sense preserved.
+- 59:51 "prophets are not dollars" — prophets are not dullards. 01:02:14 "noby" — nabi, kept as spoken. 01:03:12 "get me a mistress" — minstrel (2 Kings 3:15). 01:03:50 "the two zender and flashier" — Xender and Flash Share.
+- 01:05:33 "you can never get me oh man" — rendered with [unclear]. 01:06:05 the driver's name in "match him bomba to bamba" — bumper to bumper, name [unclear]; 01:06:20 "the money to be in just" — rendered with [unclear].
+- 01:09:32 "how many skin of so so Philistine… daughter Micah" and 01:13:11 "brought the first king of the Philistine" — foreskins of the Philistines and Michal (1 Samuel 18), standardised.
+- 01:10:18, 01:10:44, 01:12:32–01:12:37, 01:13:37 — partly unintelligible sentences rendered by sense with [unclear] markers.
+- 01:14:35 "exacences of Bible" — exegesis of the Bible. 01:14:23 "Gibbeonites" — Gibeonites. 01:15:58 "DMG building January equip it… almost getting to 18 million" — rendered as spoken; DMG not expanded and no currency added.
+- 01:15:33 "David would have lost five of his children in one day" — rendered as spoken; see notes.md. 01:17:00 "after 70 years" for the Joshua-to-Saul interval — doubtful figure, kept with [unclear].
+- 01:18:25 "proud people can't go for verit" — verdict. 01:19:15 "geos" — generals. 01:19:39 "flanning your face" — frowning your face. 01:19:50 "in the coming" — rendered with [unclear], possibly "in the coming generation".
+- 01:21:36 "anti-governant" — anti-covenant behaviour, by sense. 01:22:13 "Bet pang" — unintelligible aside, omitted. 01:22:41–01:23:17 names in the skipped grammar anecdote ("pastor Emma", "Dr. Awamba", "Cheesy") — uncertain, not rendered.
+- 01:25:07–01:25:12 "Septter will not depart of Israel until the 10TH GENERATION" — Genesis 49:10 in substance; "tenth generation" uncertain and omitted. 01:25:24 "permissive way / perfect way" — permissive will / perfect will.
+- 01:28:26 "baram enter his realm" — unintelligible, omitted, sense kept. 01:29:01–01:29:04 the children figures (fifteen, eleven, six) are as captioned and kept; illustrative numbers may be misheard.
+- 01:33:02 "part of the weakness of that covenant" — witnesses of that covenant, by sense. 01:33:09 "pass the rain" — hold back the rain. 01:34:36–01:35:05 "Micah" throughout — Michal.
+- 01:35:39–01:36:15 the Mephibosheth "three mercies" sequence is garbled; rendered by sense (brought to the king; sided against David in Absalom's revolt; spared from the seven).
+- 01:37:28 "Ammonai" — Armoni. 01:38:36 "Adre… Basilia the meholatite" — Adriel son of Barzillai the Meholathite. 01:38:59–01:39:20 "respite… Aya" — Rizpah daughter of Aiah. All standardised to 2 Samuel 21 wording.
+- 01:42:09–01:42:47 the Greek and bracket discussion around "God is faithful" is garbled; condensed to its sense.
+- 01:44:26–01:44:49 names "Franki" and "Luchi" — uncertain; rendered generically to avoid inventing names.
+- 01:46:30 "KOLENOS/KOLINOS" — Cornelius (Acts 10). 01:48:04–01:48:33 motherhood wording partly garbled; rendered by sense.
+- 01:50:03–01:50:09 "is pra me more with love" — rendered "He praised me more with love", verb uncertain.
+- 01:52:32 "aresh" — afresh. 01:52:58 "his exchildren were slaughtered" — Michal's children were slaughtered, by sense.
+- 01:55:02 "Professor of Kashmir" — uncertain; rendered "a professor" only. 01:55:03 "apostle bongra" — Apostle Borngreat; see speaker evidence in notes.md.
+- 01:56:52 "love at the aex" — love at its apex. 01:57:14 "this pedestrian" — this dimension. 01:57:53 the means-of-harm wording — rendered generically, exact words uncertain.
+- 01:58:41 "2030", 01:59:17 "9 years", 01:59:28 "2027" — figures as captioned, kept. 01:59:56 "Mrs. Daddy B" — broken-off name fragment at the span join, not rendered.
+- 02:00:43 "Apostle Daniel Musa" — name as captioned, kept; could be a mishearing of another name and should be checked against audio before being relied on. 02:00:57 the Kogi State person and 02:01:06 "Baba [unclear]" — names unintelligible, marked [unclear].
+- 02:02:21 "some may basel" — some may backslide. 02:03:22 "send your angels to Deno" — place or name unintelligible; rendered "send Your angels to them".
+- 02:04:31 "Who is the guy in this context?" — kept as spoken; sense unclear in captions. 02:05:24 "My favorite track is not considering you anything" — rendered "My favourite Scripture is not considering you anything", wording uncertain.
+- 02:05:56 "fate" — faith. "Custom officers" for angelic beings kept as his illustration.
+- 02:06:59–02:07:24 camera figures ("4,000 resolution… 10,080 resolution for 5 CCS… 8,000… 10,000") — numbers kept as captioned, likely 4K/8K cameras, middle figures rendered with two [unclear] markers. "MG building" rendered DMG building to match 02:38:45.
+- 02:07:56–02:08:22 the money-alert and immigration illustration — rendered by sense; details uncertain.
+- 02:08:37 and 02:08:50 point numbering confused in captions ("number eight or nine… number 10 or number nine"); his uncertainty is preserved rather than renumbered.
+- 02:10:28 "Dr. Chuka" — name kept as captioned; the MC and musician illustration details are partly unintelligible and rendered by sense. 02:11:13 "Jehovah sharp sharp, Jehovah too much money" — kept as spoken.
+- 02:12:00 "case fire" — case file, throughout. 02:13:03 "his forefather sparehead the slave trade" — spearheaded the slave-trade business.
+- 02:14:04–02:14:20 lawyer illustration — "Simon of Aramatia" decoded Joseph of Arimathea; the playful legal citations kept as spoken.
+- 02:15:42 "accuse Zakaria the high priest" — Joshua the high priest (Zechariah 3); caption conflates Zechariah and Joshua.
+- 02:16:16–02:16:38 "supplying walls / senior advocate of Nigeria" — decoded SAN and supplying or supply more words; the seven criteria figure kept as spoken.
+- 02:17:19 "You just collected bad" — collected your verdict, by sense. 02:17:43 the agreement and fifty-fifty salary wording — rendered by sense, details uncertain.
+- 02:19:17 the judge and lost-case wording — rendered by sense; a possible "your attorney" mishearing is not asserted.
+- 02:22:58 "Friday night vision" — night vigil. 02:23:17 "make a pee" — make a plea; "check the body" kept as spoken, sense uncertain. 02:25:56 "go for a pe" — go for appeal.
+- 02:27:30 "If I shout with Jerry, Jerry remain Jerry" — kept as spoken; who or what "Jerry" is remains unclear.
+- 02:28:03–02:28:06 names "Gideon" and "Brochuk" — uncertain; rendered "there will be Gideon… many bros". 02:28:30–02:28:46 "we are done with two document" — kept as spoken; what the two documents are is not explained.
+- 02:29:37 "Roman 8:1-22" — rendered Romans 8:1-2, as he quotes verse 1; flagged here.
+- 02:32:23 "ISAIAH 16:11" in the skipped declaration — the quotation is Isaiah 60:11; noted in notes.md, not in the teaching.
+- Figures kept as spoken throughout: fifty thousand, forty thousand and two million (02:00), platform five and seven years against fifteen and ten (02:02:29), camera resolutions and six cameras (02:07), seven SAN criteria (02:16:24), fifty-fifty salary (02:17:45), ten years crying (02:17:24) and twenty-one days hallelujah dance (02:27:21).
+- Scripture quotations were completed to standard wording where identifiable; references used in substance with no reference named were kept at their true reference as listed in notes.md.

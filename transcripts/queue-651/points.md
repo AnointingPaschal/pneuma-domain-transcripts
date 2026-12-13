@@ -1,0 +1,140 @@
+# Notable Points — Functioning as God
+Speaker: Apostle Borngreat Clement · Uploaded 9 February 2026 · Preaching 00:31:20 – 02:52:34
+
+## Points
+- **Daniel's God of gods** — The brief word before prayers and communion opens in Daniel 2:47, where Nebuchadnezzar confesses Daniel's God is a God of gods, a Lord of kings and a revealer of secrets; the sermon is titled "Functioning as God."
+- **Do not stand in between** — Serve Satan and he will reward you, serve God and He will reward you, so do not combine the two or draw back; be serious with God, with the devil and with your business, and do nothing halfway.
+- **Earth spirit and God-environment** — Traditionalists pouring libation have a built consciousness of ancestral communication; likewise studying the word, opening to the Holy Spirit, worship and meditation build a hearing, seeing, knowing and doing system in the realm of God.
+- **Healing needs no protocol** — Peter and John healed at the gate called Beautiful before reaching the prayer meeting, so healing can happen at the airport, mall, street or farm; greater is He that is in you, and shouting to bring God down is ignorance when He is already present.
+- **Audacity and formation** — A man walking Nsukka knowing he is a god will have a changed step and vocabulary; all are in Christ but formations and rankings differ, popularity is God's timing and election of grace, and one breakthrough held by consistency becomes a favour system, not fifteen breakthrough services a year.
+- **Eyes to see solutions** — Fast growth under a minister comes when God opens your eyes to create solutions rather than watch problems and gossip; forty years in a ministry can still end in idolatry and gossip if the eye never opens.
+- **Territorial presence** — As a territorial supervisor he dealt with gates blocking good things from the land, and a pastor's nightly attacks broke when his leg entered that territory on a baby visit; men are not at the same level, and a visit can break a cage.
+- **End-time carefulness** — The end-time church is polluted and people sit under truth while listening online to rubbish that counters it; a man can buy a car, or a phone, that kills him spiritually, so carefulness and order matter.
+- **Ye are gods, at frequencies** — Psalm 82:6: we are all gods but do not function at the same frequency; functionality is a function of how much of Him is formed in your heart, and the more you know Him the more He functions in and through you.
+- **God works in you first** — Philippians 2:13: God works in you before through you, and what is vested in you is what He rubs on others; character counters the move when He has not worked in a man, as one counselling session showed his wife.
+- **Freely give the notes** — Freely we receive, freely we give; he does not hide his sermon notebook, and whether in pretence or seriousness Christ must be preached; the message was prepared in three minutes after six hours of waiting.
+- **A god to Pharaoh** — Exodus 7:1: Moses could not meet Pharaoh, regarded as a god, as a human being; believers meet tomorrow's trouble as gods, not humans trying to be spiritual, for that which is born of the Spirit is spirit (John 3:6).
+- **The prophet's envelope** — Money left in a house cancelled a surgery, as handkerchiefs and aprons from Paul healed the sick; be sensitive when a prophet gives, do not present yourself as a beggar, and pray he does not build your house — you will build your own for him to dedicate.
+- **An assembly of gods** — God in me and God in you makes a god assembly, not merely a name; powerful men were mistaken for gods, and colonial and traditional titles and addenda were attached to what people did not know, a mindset he was sent to reverse in Igala land.
+- **Knowledge is a deliverer** — They that know their God function; study to shew thyself approved unto God, for when God colonises you His language comes into your spirit, as Paul heard inexpressible language in the realm.
+- **Sent one and territory** — Preservation is in the calling and the territory; if you are not sent, be quiet and attach your voice to who is sent; recognising territorial owners with seed opened Port Harcourt and Warri meetings without struggle.
+- **Celebrate, do not envy** — Sow into and celebrate those already where you want to enter, even enemies; envy puts poverty fifteen degrees backward, and every destiny is interconnected.
+- **Psalm 82:1, the congregation of the mighty** — God standeth in the congregation of the mighty, who are the believers, and He in combination with them is Almighty; religion minuses you from God, the gospel adds you to His system, for as He is so are we in this world.
+- **Elijah's authority** — James 5:17's man of like passions is explained in 1 Kings 17:1, where Elijah said "by my word" there shall not be rain; Moses functioned as a god till death and God hid his body, for a human cannot bury a god.
+- **Accepting the wicked** — Psalm 82:2: believers accepted wicked persons and family activity because they refused to rise; rising in knowledge and authority ends the wicked man's standing, and followers of standing men must stand themselves.
+- **Know, not merely have** — "God of Borngreat did this" must become your own God activated; grace and peace multiply through knowledge, God is now inside you, your body is His temple, and greater is He in you than in the world.
+- **Defend the poor, lend to God** — Psalm 82:3 and Proverbs 19:17: defend the poor and fatherless, heal the sick and give to the poor, for pitying the poor lends to the Lord who repays in full; church is not a begging ground.
+- **Father, not colleague** — Receiving requires seeing him as father, not colleague; no man is called to succeed in ministry but to fulfil it, as the Bishop and Mummy and his own wife's ten-thousand-naira stories illustrate.
+- **Deliver the needy** — Psalm 82:4: rid the poor, sick, afflicted and addicted out of the hand of the wicked, for creation waits for the manifestation of the sons of God and Jesus went about doing good and healing; lay hands and command, do not blame, for compassion in love heals easily, as the HIV lady after his rice.
+- **Prayer banking and intimacy** — Peter and John withdrew from a previous deposit; he does not fast in January and February, ate rice, and received the message in relationship and intimacy, for prayer is fellowship and study, not performance.
+- **They know not** — Psalm 82:5: gods who do not know they are gods walk in darkness, lose discernment to fraud, and the foundations of the earth are out of course — weather, crops, sickness, hatred and anti-covenant everywhere; knowledge needs understanding, so Paul prayed Ephesians 1:17-18.
+- **Die like men, or know** — Psalm 82:6-7: ignorance makes gods die like men and fall like princes; knowing makes a man eat a God-meal as an associate of the God kind.
+- **Joint account, sole signatory** — Romans 8:17: joint-heirs with Christ, authorised to sign; Matthew 16:19 is agreement, not binding demons in heaven, and whatever you allow or disagree with on earth heaven honours.
+- **Life and immortality** — The Father gave the Son life in Himself and the Son emptied it into believers; immortality dwelling in unapproachable light has been brought to light through the gospel, and Christ in you brought heaven inside you, so you are already in heaven.
+- **Consciousness governs conduct** — As a torn trouser, a period or unpaid rent governs walking and sitting, consciousness that Christ lives in you stops gossip and sin; bring children to consciousness of God rather than shouting, for religion produces campus looseness and condemnation instead of amazing grace.
+- **Inherit all nations** — Psalm 82:8: through believers who know and understand, God inherits all nations; refusing to study the Word leaves territories that cannot be taken, so wake up.
+- **Born, not grown, spiritual** — John 3:6 in several translations: God births gods, you do not grow spiritually but renew the mind of the soul, and light assists functionality; not by might nor power but by His Spirit.
+- **Heirs and joint-heirs** — All souls are God's, but the born-again have Christ's account activated; the sons of Sceva had no deposit and the demon asked who they were, while joint-heirs ask the Father in Jesus' name against a ready cheque.
+- **The word comes to gods** — John 10:35: Jesus quoted Psalm 82, Scripture cannot be broken, and the word of God comes to gods; fall in love with your Bible beyond a religious book.
+- **Shrine subscription** — Buying the kola nut, wine and list a shrine demands subscribes you and your generations to its fear system, like an MTN registration that survives throwing away the SIM; if the shrine was not in the deal at the start, do not go, do not reply, but pay what you owe.
+- **Unsubscribe and rest** — Unsubscribe from negative realms and subscribe to Christ for permanent rest; if you offend God run to God, not from Him, and do not leave God because a church system offended you.
+- **How to function as a god, one: be in the realm** — The new birth brought you into God's realm through Jesus the last Adam; if any man be in Christ he is a new creature, and as He is so are we.
+- **Two: speak God's language** — Hebrews 13:5-6: boldly say what the Word says, not symptoms or the enemy; his long confession — heir of God, incorruptible seed, accepted in the Beloved, head not tail, righteous, Abrahamic blessing, answered before calling, all things mine — is how he prays, and it was all Scripture.
+- **Three: consciousness of the divine nature** — 2 Peter 1:4: partakers of the divine nature with God's DNA and code, divine health and prosperity pairing in that structure; talk in line and carry yourself as God walking into places.
+- **Four: walk in love** — Romans 5:5 and 1 John 4:8: God's realm is love; the church has manifested anointing but not yet stepped fully into love, and operating in love, those who hate you cannot harm you.
+- **Communion as initiation** — Eat in a hurry as in Exodus, spoil the Egyptians, none feeble; communion initiates into a higher life of favour, money and deliverance, with the mind of Christ that sickness can no longer put anything on you.
+- **Closing asides** — Go home and heal the sick, the God realm is activated and complicating the supernatural multiplies steps; hold Samuel's verse to preserve children instead of worrying; a believer is not in covenant with God but is the product of the covenant Jesus cut with His Father, hence a new creation.
+
+## Scripture references
+- Daniel 2:47 — God of gods, Lord of kings, revealer of secrets (quoted)
+- Psalm 82:6 — Ye are gods, children of the most High (quoted)
+- Acts 3:6-7 — Peter and John raise the lame man at Beautiful (in substance)
+- 1 John 4:4 — greater is He that is in you (in substance)
+- Philippians 2:13 — God works in you first (in substance)
+- Matthew 10:8 — freely received, freely give (in substance)
+- Philippians 1:18 — Christ preached in pretence or seriousness (in substance)
+- Exodus 7:1 — made thee a god to Pharaoh (quoted)
+- John 3:6 — born of the Spirit is spirit (quoted, several translations)
+- Acts 19:11-12 — handkerchiefs and aprons from Paul (in substance)
+- Daniel 11:32 — they that know their God (in substance)
+- 2 Timothy 2:15 — study to shew thyself approved (quoted)
+- 2 Corinthians 12:2-4 — Paul heard inexpressible language (in substance)
+- Psalm 82:1 — God in the congregation of the mighty (quoted; first said Psalm 86)
+- 1 John 4:17 — as He is, so are we (quoted)
+- James 5:17 — Elijah a man of like passions (named as 5:16)
+- 1 Kings 17:1 — by my word no rain (in substance)
+- Deuteronomy 34:5-6 — God buried Moses (in substance)
+- Psalm 82:2 — judge unjustly, accept the wicked (quoted)
+- 2 Peter 1:2 — grace and peace through knowledge (in substance)
+- 1 Corinthians 6:19 — body the temple of the Holy Spirit (in substance)
+- Psalm 82:3 — defend the poor and fatherless (quoted)
+- Proverbs 19:17 — pity the poor, lend to the Lord (quoted)
+- Psalm 82:4 — deliver the poor and needy (quoted)
+- Romans 8:19 — manifestation of the sons of God (in substance)
+- Acts 10:38 — anointed Jesus went about doing good (in substance)
+- Mark 16:18 — lay hands on the sick (in substance)
+- Psalm 82:5 — they know not, foundations out of course (quoted)
+- Ephesians 1:17-18 — spirit of wisdom, eyes enlightened (in substance)
+- Psalm 82:7 — die like men, fall like princes (quoted)
+- Romans 8:17 — heirs of God, joint-heirs with Christ (quoted)
+- Matthew 16:19 — bind/allow on earth and heaven, with Matthew 18:18 (in substance)
+- 2 Corinthians 4:4 — god of this world (in substance; said First Corinthians)
+- John 5:26 — life in Himself given to the Son (quoted)
+- 1 Timothy 6:16 — only hath immortality (in substance)
+- 2 Timothy 1:10 — immortality brought to light (in substance)
+- 2 Corinthians 5:17 — in Christ a new creature (quoted)
+- Colossians 1:27 — Christ in you, hope of glory (in substance)
+- Hebrews 12:22 — come unto mount Sion (quoted)
+- Psalm 82:8 — inherit all nations (quoted)
+- Zechariah 4:6 — not by might nor power (quoted)
+- Ezekiel 18:4 — all souls are mine (in substance)
+- Acts 19:15 — Jesus I know, and Paul I know (quoted)
+- John 16:23 — ask the Father in my name (quoted)
+- John 10:35 — called them gods, Scripture unbroken (quoted)
+- Matthew 11:28 — come unto me and rest (in substance)
+- Hebrews 13:5-6 — never leave thee, boldly say (quoted)
+- 1 Peter 1:23 — born of incorruptible seed (in substance, confession)
+- Ephesians 1:6 — accepted in the Beloved (in substance, confession)
+- Deuteronomy 28:13 — head and not the tail (in substance, confession)
+- Proverbs 28:1 — righteous bold as a lion (in substance, confession)
+- 2 Corinthians 5:21 — righteousness of God in Christ (in substance, confession)
+- Galatians 3:14 — Abrahamic blessing (in substance, confession)
+- 1 John 5:14-15 — confidence He hears and answers (in substance, confession)
+- Isaiah 65:24 — before they call, I answer (in substance, confession)
+- 1 Corinthians 3:21-22 — all things are yours (in substance, confession)
+- Romans 8:28 — all things work together for good (in substance, confession)
+- Luke 21:15 — mouth and wisdom adversaries cannot gainsay (in substance)
+- Numbers 23:23 — no enchantment against Jacob (in substance)
+- 2 Peter 1:4 — partakers of the divine nature (in substance; attributed to Paul)
+- Romans 5:5 — love of God shed abroad (quoted)
+- 1 John 4:8 — God is love (quoted; named as John 4:8)
+- Exodus 12:11 — eat in haste (in substance)
+- Exodus 12:35-36 — spoiled the Egyptians (in substance)
+- Psalm 105:37 — none feeble (in substance)
+- Philippians 2:5 — let this mind be in you (quoted)
+- 1 Samuel 2:26 — Samuel grew in Eli's house (in substance)
+
+## Key quotes
+- "You serve Satan, he will reward you. If you serve God, he will reward you. So do not combine the two."
+- "You do not need protocol for healing, because the Healer that lives in you is not a protocol God."
+- "We are all gods, but we do not function at the same frequency."
+- "Your functionality as god on the earth realm is a function of Him that you have formed into your heart."
+- "He cannot work through you without working in you."
+- "You are meeting those circumstances as a spiritual being, not a human being trying to be spiritual."
+- "Knowledge is a deliverer."
+- "They that know their God, not them that have their God."
+- "I borrow God more money than men."
+- "Every time you give to the poor, you make a loan to the Lord."
+- "We are born deliverers. We are called deliverers."
+- "I do my healing from intimacy."
+- "My prayer is for fellowship and study."
+- "If you are not currently in heaven, definitely you will not make it."
+- "The day you enter Christ, you have entered heaven."
+- "God cannot give birth to a human being."
+- "You do not grow spiritually. We are born spiritual."
+- "If you fear and buy those things and go, to your generation, to your great-grandchildren, the shrine will come after them, because you have subscribed."
+- "Anytime you offend God, do not run from God; run to God."
+- "Do not leave God because one system of God offended you."
+- "Speak what the word of God says. Do not speak symptoms."
+- "You are raised to the power of whatever you are conscious of."
+- "A believer cannot be in covenant with God. We are the product of a covenant that Jesus cut with His Father."
