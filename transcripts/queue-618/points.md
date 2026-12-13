@@ -1,0 +1,105 @@
+# Notable Points — Practical Steps to Mighty Supply
+Speaker: Unnamed guest minister · Uploaded 29 December 2025 · Preaching 12:54 – 01:53:47
+
+## Points
+- **Practical steps, small things** — Continuing what was started the previous day, the speaker taught practical things to do to make sure what God spoke becomes a reality. The things that count are small things: let the weak say, I am strong, and do not lose your joy, because frowning drives God's presence away.
+- **Exempted from the world's agenda** — God's agenda runs contrary to the devil's agenda for the world: gross darkness shall cover the people, but His glory shall be risen upon them. It is not the happenings outside that decide the way we react; we are the ones in charge.
+- **Right expectation** — The first step is expectation: direct prayer to God in the morning and look up in expectation (Psalm 5:3). Desire can be read as expectation, and expectation shall not be cut off (Proverbs 10:24; 23:18), whether for a spouse, grace, strength or the power of the Holy Ghost.
+- **Process before glory** — When the Lord builds up Zion He appears in His glory (Psalm 102:16), so God builds pillars of character to sustain glory and delay is building, not abandonment. Pursuing God is never in vain (Isaiah 45:19).
+- **Guard what you hear** — Expectations are created by words, as Herod and all Jerusalem were troubled by what they heard (Matthew 2:3). Do not base expectation on what happened to others, for as a man thinketh, so is he; voice your expectation like blind Bartimaeus and refuse to be silenced.
+- **Forget the former things** — God will never consult your past to shape your future, so forget disappointment and heartbreak and behold the new thing (Isaiah 43:18–19). What you see in line with what God shows you, He hastens to perform, as with Jeremiah's almond tree.
+- **Sudden mighty supply, through process** — When the Lord turns captivity, we are like them that dream (Psalm 126:1–3), and Joseph went from prisoner to prime minister in a twinkle of an eye. Yet any man who will rise must pass through process: David was trained, Saul skipped process and was controlled by what people would say.
+- **Feeding on the word** — Man shall not live by bread alone, but by every word that proceeds out of the mouth of God (Matthew 4:4). Feed along the line of your expectation in targeted feeding, as Bishop Oyedepo zeroed in on Ezekiel 37, and let the word of Christ dwell in you richly, beginning with healing, protection and provision.
+- **A lifestyle of giving** — Mighty supply requires mighty giving (Luke 6:38), to God first and to men, including first-fruit giving practised as God leads. Give not grudgingly or of necessity, not from competition or coercion, for Jesus said when you give, not if you give.
+- **Believe the prophet over your life** — The widow of Zarephath received Elijah and obeyed to make him a little cake first, and the barrel and cruse did not fail; the prophet's widow borrowed vessels not a few and poured until the vessels ran out. Obey prophetic instructions, carry your man of God along, and submit your leading for safety.
+- **Following the leading of the Holy Ghost** — It is not in man that walketh to direct his steps (Jeremiah 10:23), so God sends His Angel, the person of the Holy Ghost, before us into a prepared place (Exodus 23:20–23), and the supply comes from Him. God persuades and never pressures, so anytime you feel pressured to decide, apply brake.
+- **Intimacy and enquiring of the Lord** — You become whom you fellowship with, and thine ears shall hear a word behind thee saying, This is the way (Isaiah 30:21). David never took a step until he heard God, enquiring again and again for details, while Saul feared the people and lost the throne; ask God questions, for it is never old-fashioned.
+- **Praise and thanksgiving** — Habakkuk rejoiced though the fig tree did not blossom, David encouraged himself in the Lord, and when the people praise God the earth yields her increase (Psalm 67:5–6). Paul and Silas praised in prison and everywhere shook, while murmuring is a destroyer of destiny.
+- **Thanksgiving and multiplication** — With joy shall ye draw water out of the wells of salvation, and out of them shall proceed thanksgiving and the voice of them that make merry (Jeremiah 30:19). That is God's agenda for the year: He will multiply them and they shall not be few, and they shall see it and taste of it.
+
+## Scripture references
+- Joel 3:10 — let the weak say, I am strong (quoted in substance)
+- Isaiah 60:1-2 — gross darkness, but His glory risen upon you (quoted in substance)
+- Psalm 5:3 — in the morning will I direct my prayer unto thee, and will look up (named and quoted)
+- Isaiah 43:18-19 — forget the former things; behold, I do a new thing (quoted in substance)
+- Psalm 102:16 — when the LORD shall build up Zion, he shall appear in his glory (named and quoted)
+- Isaiah 45:19 — seek ye me in vain — I the LORD speak righteousness (named and quoted)
+- Proverbs 10:24 — the desire of the righteous shall be granted (named and quoted)
+- Proverbs 23:18 — thine expectation shall not be cut off (named and quoted)
+- Matthew 2:3 — Herod was troubled, and all Jerusalem with him (named; narrative)
+- Psalm 78:26-29 — east wind bringing quails in the wilderness (narrative, quoted in substance)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted in substance)
+- Mark 10:46-52 — blind Bartimaeus cries, Son of David, have mercy on me (narrative)
+- Jeremiah 1:11-12 — the almond tree; I will hasten my word to perform it (quoted in substance)
+- Psalm 103:12 — as far as the east is from the west (quoted in substance)
+- Psalm 126:1-3 — we were like them that dream; our mouth filled with laughter (named and quoted)
+- Genesis 41:39-41 — Joseph set over all the land of Egypt (narrative, in substance)
+- Acts 16:24 — Paul's feet made fast in the stocks (narrative, in substance)
+- 1 Samuel 8:19-20 — the people demand a king like all the nations (narrative, in substance)
+- 1 Samuel 13:8-14 — Saul's impatience in offering the sacrifice (narrative, in substance)
+- Matthew 4:4 — man shall not live by bread alone (named and quoted)
+- Ezekiel 37:7 — I prophesied as I was commanded (named; narrative)
+- Isaiah 6:6-7 — the live coal touching the lips (quoted in substance)
+- Luke 5:2-6 — Simon lets down the net at thy word; a great multitude of fishes (read and quoted)
+- 2 Timothy 2:6 — the husbandman that laboureth must be first partaker of the fruits (quoted)
+- Colossians 3:16 — let the word of Christ dwell in you richly (quoted; caption reference corrected)
+- Exodus 23:29-30 — the land given little by little (quoted in substance)
+- Luke 6:38 — give, and it shall be given unto you (named and quoted)
+- Ecclesiastes 11:3 — the clouds full of rain empty themselves (quoted in substance)
+- Genesis 22:9-10 — Abraham binds Isaac and takes the knife (narrative, in substance)
+- 2 Corinthians 9:7 — not grudgingly, or of necessity (quoted in substance)
+- Matthew 6:3 — when thou doest alms (named; give, pray, fast pattern)
+- 1 Kings 17:9-14 — the widow of Zarephath makes Elijah a little cake first (read and quoted)
+- Matthew 10:41 — he that receiveth a prophet shall receive a prophet's reward (quoted in substance)
+- 2 Kings 4:1-6 — the prophet's widow borrows vessels and pours the oil (read and quoted)
+- Hosea 12:13 — by a prophet the LORD brought Israel out of Egypt (quoted in substance)
+- Ezra 6:14 — the elders builded and prospered through the prophesying (quoted in substance)
+- Proverbs 11:14 — in the multitude of counsellors there is safety (quoted in substance)
+- Ecclesiastes 10:10 — wisdom is profitable to direct (quoted in substance)
+- Jeremiah 10:23 — it is not in man that walketh to direct his steps (named and quoted)
+- Exodus 23:20-23 — behold, I send an Angel before thee (read and quoted)
+- Philippians 1:19 — the supply of the Spirit of Jesus Christ (named; quoted in substance)
+- Jeremiah 17:9 — the heart is deceitful above all things, and desperately wicked (quoted in substance)
+- Isaiah 48:17 — I am the LORD thy God which teacheth thee to profit (quoted in substance)
+- Deuteronomy 30:19 — I have set before you life and death; therefore choose life (named and quoted)
+- Isaiah 30:21 — thine ears shall hear a word behind thee, saying, This is the way (named and quoted)
+- 1 Samuel 23:2 — David enquired of the LORD, Shall I go and smite these Philistines? (named and quoted)
+- 1 Samuel 13:14 — the LORD hath sought him a man after his own heart (quoted in substance)
+- 1 Samuel 15:24 — I feared the people, and obeyed their voice (narrative, in substance)
+- 1 Samuel 30:24-25 — as his part is that goeth down to the battle, so shall his part be that tarrieth by the stuff (narrative, in substance)
+- 1 Samuel 23:4 — David enquired of the LORD yet again (named and quoted)
+- 2 Samuel 2:1 — Shall I go up into any of the cities of Judah? Whither shall I go up? Hebron (named and quoted)
+- 2 Samuel 5:19 — Shall I go up to the Philistines? Go up (named and quoted)
+- 2 Samuel 5:23 — thou shalt not go up; but fetch a compass behind them (named and quoted)
+- 2 Samuel 21:1 — famine three years; David enquired of the LORD (named and quoted)
+- Genesis 25:22-23 — Rebecca enquires of the LORD; two nations are in thy womb (narrative, in substance)
+- Matthew 7:7 — ask, and it shall be given you (quoted in substance)
+- Habakkuk 3:17-19 — although the fig tree shall not blossom, yet I will rejoice in the LORD (named and quoted)
+- 1 Samuel 30:6 — David encouraged himself in the LORD his God (quoted in substance)
+- Psalm 67:5-6 — let the people praise thee; then shall the earth yield her increase (named and quoted)
+- Acts 16:25-26 — Paul and Silas prayed and sang praises; the prison was shaken (named; narrative)
+- 1 Corinthians 10:8-10 — twenty-three thousand fell; neither murmur ye (quoted in substance)
+- Matthew 14:19-21 — Jesus gave thanks, and the loaves fed five thousand (narrative, in substance)
+- Isaiah 12:3 — with joy shall ye draw water out of the wells of salvation (quoted)
+- Jeremiah 30:19 — out of them shall proceed thanksgiving and the voice of them that make merry (named and quoted)
+## Key quotes
+- "Should a person lose his joy in any circumstance, he has lost the battle, because frowning will never attract God."
+- "It is not the happenings outside that decide the way we react; we are the ones in charge, not the happenings outside."
+- "God is never in a hurry to make a man. He must put in place the pillars of character that will sustain the glory when it comes."
+- "Our pursuit of God is never in vain."
+- "Expectations are created by words."
+- "God will never consult your past to shape your future."
+- "Any man that will rise in this life must pass through a process. God will take time to prepare you."
+- "We must have a targeted feeding pattern this year."
+- "Mighty supply requires mighty giving."
+- "Give as God leads you. It is the giving that is guided by His leading that will produce results."
+- "Believe the prophet God has placed over your life and obey his prophetic instructions."
+- "God is not wicked; God pays."
+- "God will persuade; God will not bring pressure. God will not force you."
+- "Anytime you feel pressured to take a decision, apply brake; this one is not coming from God."
+- "You become whom you fellowship with."
+- "David would never take a step until he heard what God was saying."
+- "It is never old-fashioned to ask God questions."
+- "Praising God leads to increase; it leads to mighty supply."
+- "Murmuring is a destroyer of destiny."
+- "Challenges will come, but never allow them to break your joy."

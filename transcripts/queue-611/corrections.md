@@ -1,0 +1,41 @@
+# Corrections / uncertain decodes — Queue 611
+Caption quality is fair for scripture reading and main points, but Nigerian names, places, Pidgin and song lines are badly misheard in places. The teaching was decoded sentence by sentence; the significant sense decodes, items kept as spoken, and remaining uncertainties are listed below. Three [unclear] markers remain.
+
+- 03:26, 44:36, 01:19:40 — Caption "Apostle Bongre Clement" rendered Apostle Borngreat Clement; the speaker speaks of him as "my father" throughout, so the teacher is credited as an unnamed minister of the house.
+- 15:04 — Caption "whiskey and devido… dancing Atlanta" rendered "Wizkid and Davido… dancing Alanta" (Nigerian musicians; Alanta is a Nigerian dance). Sense-confident, names not spelled in captions.
+- 15:57 — "timbra and h" rendered "timbrel and harp" per Psalm 149:3 standard wording.
+- 16:27 — "turn trousers" rendered "torn pair of trousers."
+- 17:26 — The Enugu etymology ("on top of a hill") is kept as spoken, not verified.
+- 18:04 — "buy shawama" rendered "buy shawarma"; the ten thousand figure has no currency named and is kept as spoken.
+- 19:02 — "thanksgiving should be the Uber" kept as spoken; the wrapping and carrying metaphor follows. Possible mishear of another carrier word.
+- 20:33 — "Pastor Chris" kept as spoken; no surname given.
+- 21:00 — Account balance "18,473 points" rendered "18,473"; the figure and any decimals are uncertain.
+- 22:35 — "legs up for the past four months" kept as spoken; the hospital sense is not added to the text.
+- 25:16 — Caption "let's go to mass… Satan will use everybody as a plating" rendered "Let us go to Mars… as a plaything." Both words are sense decodes and uncertain.
+- 26:09 — Garbled heat illustration rendered as Pidgin, "I no do again; the heat is too much." Wording uncertain, sense clear.
+- 29:08 — Admission score "370" kept as spoken; the examination is not named.
+- 30:01–30:17 — Lipstick-and-mouth fragment undecodable as complete sentences; skipped as general talk.
+- 32:28 — "Smarties" kept; a coloured-sweets brand that fits the childhood story.
+- 33:36 — "palot chair" rendered "parlour chair"; could be "plastic chair."
+- 39:45 — "Pastor Yinka" and "Odoku" kept as heard, unverified; "getting an alert" is a bank credit alert.
+- 41:20 — Fish illustration ending rendered by sense; the exact punchline is uncertain.
+- 46:14 — "greet your pictures" dropped as undecodable; the rest of the sentence is rendered by sense.
+- 46:52 — Caption decoded as Pidgin "Na who dey alive dey write carryover" and kept in Pidgin as spoken.
+- 48:12 — Place where the chemistry teacher was before Lagos is unintelligible; marked [unclear].
+- 49:17 — Tail of the "urgent 2K" phrase undecodable; rendered by sense.
+- 50:32 — Children's names "Faithful or Zoe" kept as heard, uncertain.
+- 51:34 — "bubble God" rendered "bobo God" (Nigerian slang for deceiving or flattering). Uncertain, sense fits.
+- 51:45 — Figures and sequence in the man-moved-by-thanks illustration are garbled; rendered by sense without figures.
+- 53:24 — "open check" rendered "open cheque."
+- 55:52–58:23 — Caption gap inside the teaching; nothing invented. Caption "vengeance upon the hidden" at 58:23 decoded as "vengeance upon the heathen" per Psalm 149:7.
+- 59:08 — "Reverend Omopai/Omar," "Aquaomb," "Olumb Lumba" and "bedbed your hair" decoded as Reverend Uma Ukpai, Akwa Ibom, Olumba Olumba and barbered your hair, fitting the well-known crusade story. "He was under that" kept as heard; its sense is unclear.
+- 01:04:05 — "thank a miss / pray am" rendered "thank amiss / pray amiss."
+- 01:05:38 — "lie down in the palace" rendered "lie down in the place"; uncertain.
+- 01:05:58 — Igbo-sounding word after "God" unintelligible; marked [unclear].
+- 01:06:56 — "Reverend Mosimoba" kept as captioned, unverified; could be a mishearing.
+- 01:07:39 — "IGC programme" kept as heard; the person's name he asks about is unintelligible and marked [unclear].
+- 01:08:50 — "Salem City" kept as captioned, unverified.
+- 01:10:27 — "Adibia entered the shrine" rendered "a dibia entered the shrine" (dibia, an Igbo native doctor).
+- 01:11:36 — Caption "Even God magire" rendered "Even God Himself will get tired" by Pidgin sense; wording uncertain.
+- 01:12:27 — Rendered Pidgin "I be child of God"; exact phrasing uncertain.
+- 01:14:32 — Caption "Psalm 101:3" in the singing-and-dancing list rendered Psalm 149:3, the dancing verse; Psalm 101:3 does not concern dancing. Discrepancy flagged, not silently certain.

@@ -1,0 +1,45 @@
+# Corrections / uncertain decodes — Queue 619
+Caption quality: poor in sung, shouted and fast passages and in names/figures; the teaching is mostly recoverable by sense. Nigerian English and Pidgin are misheard badly ("human domain" for Pneuma Domain throughout, "Bongre Clement" for Borngreat Clement). Significant decodes below are rendered by sense; uncertain items are flagged, never silently guessed. [unclear] count in the body: 13.
+
+- 00:00–02:27 — skipped prayer/praise/testimony/led-prayer material: testifier names (about 24:59–25:16), "Pastor Mati" (about 30:24) and place names (about 32:58–33:04) uncertain; "026" decoded as the 2026 "mighty supply" declaration; "royal mass transist" decoded Royal Mass Transit. Prayer-base citations corrected: "Philippians 1:18" is Ephesians 1:18 (01:15:32); "Roman 8:4" is Romans 8:14 (01:17:31).
+- 02:28:33 — "all those whatever" rendered "all those things"; sense clear, exact words not.
+- 02:29:42–02:29:44 — "vanizer" decoded "vulcanizer"; "strange auction" decoded "strange unction".
+- 02:30:06–02:30:12 — garbled clause rendered as doing things for the body of Christ while mocking God; exact construction uncertain.
+- 02:30:42 — "global flame" kept as "Global Flame" (apparently a conference/platform); the exchange after it reconstructed from sense. At 02:41:43–02:41:48 the "birthed it" wording is garbled and uncertain.
+- 02:32:57–02:33:10 — garbled declarations passage compressed to its clear sense (expecting declarations of blessing and a key into the new year); exact words unrecoverable, no fragment published.
+- 02:33:42 — "what you destroy by ordinance" decoded "by disobedience", required by the obedience/sacrifice point that follows.
+- 02:33:58 — unrecoverable aside ("stay inside his nose") omitted before "God cannot be mocked".
+- 02:34:06–02:34:10 — "IGC" kept as heard (unidentified event/body where the mighty-supply theme was declared from December 10th).
+- 02:35:23–02:35:28 — "ordination and constellation" wording uncertain; covenant-of-life sense clear.
+- 02:36:57–02:37:18 — Zadok/Abiathar passage rendered by sense; "abata system" decoded "Abiathar system".
+- 02:37:32, 03:01:19, 03:24:34, 04:19:29 — "human domain" decoded "Pneuma Domain" (confident from context).
+- 02:37:56 — "it will punch you" rendered "it will punish you". 02:38:14 — rendered "within the bound where God keeps you". 02:39:03 — rendered "sent back from abroad, home"; exact verb uncertain.
+- 02:39:24 — "minding puseness" decoded "minding your business". 02:39:39 — "carried away nursing" rendered "carried away by nonsense". 02:39:50–02:39:58 — final sentence completed from the song cue that follows.
+- 02:40:00–02:40:06 — opening contentment sentence and song line "God will bless you even where you are" reconstructed; exact words uncertain.
+- 02:41:02 — "furnace of prayer" from caption "fancy of prayer"; plausible, uncertain.
+- 02:54:39–02:54:47 — "Where is the [unclear] of your church?" key noun unintelligible, left [unclear].
+- 02:56:23–02:56:51 — Jos cold/weather anecdote reconstructed ("suspended the weather", "sent their cold back"); sense preserved, wording uncertain.
+- 02:59:16–02:59:34 — Plateau State "one baba" / Trump example: referent not named in captions, kept as spoken without identification; "entitled to a collar" uncertain.
+- 03:01:21–03:01:27 — "economic hours … remain like bonga fish" partly garbled; bonga fish kept as heard.
+- 03:03:21–03:03:26 — travel/return wording uncertain. 03:05:46–03:06:22 — rich-man phone-call names (Chuks, Barrister, Ewu, Oluchi, Access Bank) and figures (3.9 billion / 69.9 billion / 88 billion) as captioned, all uncertain.
+- 03:06:26–03:06:28 — "check how poverty [unclear]" tail unintelligible. 03:07:07–03:07:23 tray/soup/pepper illustration and 03:08:09–03:08:19 village-people anecdote reconstructed, details uncertain.
+- 03:11:22–03:11:44 — "a hub of the next community" and "if [space is] not taken" garbled, uncertain.
+- 03:13:20 — "like we said in Jos" from caption "in Josh"; treated as the place Jos. 03:15:12–03:15:16 — sentence tail missing in captions, bracketed.
+- 03:16:09 — "Isaiah 48:11 — sorry, Ezekiel" self-correction kept as captioned; no quotation followed.
+- 03:17:36–03:19:59 — banker-fiancée story: "Borny" as her name for him; "Access Bank headquarters" from "asset bank"; NYSC from "NYC"; several phrases reconstructed and five [unclear] markers left; the story's final captioned words ("poverty —") completed at the join by sense.
+- 03:20:01 — "Pastor Emma Clement" kept as heard; identity uncertain. 03:20:20–03:20:30 name omitted, "booby" decoded pulpit by sense.
+- 03:23:24 — wine type unintelligible, rendered simply "wine". 03:25:20 — fatherhood line decoded by sense. 03:27:40 — likely "from Pneuma Domain", rendered cautiously. 03:28:21 — "global flame" decoded "global family" here. 03:29:40 — "bom name" decoded "my name".
+- 03:30:37–03:31:20 — Kaduna/UNN professor land story ("UNM" decoded UNN) compressed faithfully; Kogi property details uncertain.
+- 03:32:30 — "Father Baka" decoded Father Mbaka. 03:34:47–03:35:53 — Enugu/Jos/road-seat decodes by sense; "follow fidelity" uncertain, rendered "I just followed" (Fidelity Bank at 03:48:59 kept).
+- 03:36:21 — "shama" decoded shawarma. 03:37:53 — "Don't be born great" kept as name-play on Borngreat as heard.
+- 03:39:45–03:43:18 — opinion-of-men passage partly garbled, rendered to sense; "under auction" decoded "under unction"; tithe/land/engineer figures as heard with [unclear] markers; "GS2" decoded JSS2.
+- 03:45:50–03:46:00 — one-trouser/one-shirt fragment partly kept, remainder [unclear]/skipped.
+- 03:52:25 — university retirement at 70 kept as heard. 03:56:40 — "op junction" omitted, crowd sense kept. 03:58:33 — "dying by kingdom financing" decoded kingdom financing system. 03:59:12 — favour-system stinginess line partly garbled, [unclear] inserted.
+- 04:01:13–04:01:20 — names/place before the Kaduna calling unclear, omitted; only the clear 4 June / John 15:16 content kept.
+- 04:09:57 — place name ("isuka") unclear, decoded generally as "this place".
+- 04:16:25, 04:18:53 — "Zad" decoded Zadok, consistent with both occurrences.
+- 04:20:50–04:20:54 — the apostle's name unintelligible; rendered impersonally ("It was also said yesterday"). 04:21:05 — "it's a new dog" decoded "it's a new dawn".
+- 04:22:49 — "No prophecy from my mouth has ever s…" completed as "has ever fallen to the ground" from context.
+- 04:23:15–04:23:19 — garbled claim rendered to its clear sense only ("Read your Bible. One day you will realise what I am saying").
+- 04:39:54–04:39:56 — "connect your destiny to atmosphere" decoded "connect your destiny to the right atmosphere".
+- Skipped closing material: "mommy yog" (04:44:47) and "year of tip" (04:44:57) unclear; birthday prayer not included.

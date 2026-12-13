@@ -1,0 +1,86 @@
+# Notable Points — Benefits of Sonship
+Speaker: Apostle Borngreat Clement · Uploaded 21 December 2025 · Preaching 25:28 – 02:02:14
+
+## Points
+- **He came unto his own** — Jesus came to his own, the biological Jews, and his own received him not (John 1:11); he was sent to the lost sheep of Israel (Matthew 15:24). Gentile hearers were not in that original plan, and only the sin-bearing aspect of his death reflects fallen Adam's race.
+- **Rejection co-opted the Gentiles in** — Because his own rejected him, God opened a new belief system to Jew and Gentile alike: as many as received him were given power to become sons of God (John 1:12). Sonship is dug out of that verse.
+- **Any man in Christ** — The criterion is not being in Israel or keeping Moses' law, but any man of any race being in Christ, a new creation (2 Corinthians 5:17). Fatherhood is not bought with a cheque or built by correspondence; a son is known by relationship, not by shouting amen.
+- **Sons of God in categories** — Angels are called sons of God and met in heaven with Lucifer present (Job 1:6); in this message sons of God means the born-again. Adam before the fall moved in the spirit realm and needed no canoe or farming; struggle came after the fall.
+- **No man has been to heaven** — Enoch walked with God and God took him (Genesis 5:24), and Elijah went up by a whirlwind (2 Kings 2:11), yet Jesus said no man has ascended to heaven except the Son of man who came from heaven (John 3:13). Read Scripture by asking who is speaking, to whom, and in what dispensation.
+- **The kingdom is within** — "Seek first the kingdom" (Matthew 6:33) was spoken before the resurrection to men not yet born again, when the kingdom was promissory. After the resurrection the kingdom is within you (Luke 17:21): Christ in the believer is the confirmation of sonship, and looking for a kingdom you are already inside is a waste of time.
+- **Heaven came with Christ into you** — Christ did not leave heaven behind when he came to live inside the believer, so heaven is in you. Like Dagon bowing before the ark with no referee (1 Samuel 5), sickness must bow to the indwelling presence overnight, and hosting that presence, as Obed-Edom hosted the ark (2 Samuel 6:11), brings supply.
+- **Old pictures, new position** — Old things have passed away, yet the mind retains old pictures which Satan replays. Thanks be to God who always causes us to triumph (2 Corinthians 2:14): the gospel fills the heart so circumstances and ingratitude do not move your position.
+- **Outsiders brought in** — In the parables of the tenants and the wedding feast (Matthew 21–22), the invited refused and the host brought in anybody from the streets. God brings in people with no pastor in their lineage; a gospel that cannot see good in bad people fights God's move, for it was church people that killed Jesus.
+- **Son, not staff** — The prodigal's father embraced a son while the pig-farm owner traced his staff (Luke 15). How you see God — a difficult iron-breaker or Daddy — determines how miracles work for you; in God's eye you are a son, not staff, as his own children live rent-free in their father's house.
+- **Benefit one: placed in Christ** — Sonship gives the locational privilege of being in Christ, brought into the sure foundation laid in Zion (Isaiah 28:16), delivered from darkness into the kingdom of God's dear Son (Colossians 1:13). No other foundation can be laid than Christ (1 Corinthians 3:11): being born again is downloading the app, but you must install and open it.
+- **Installed bit by bit** — Let the word of Christ dwell in you richly (Colossians 3:16), a little here and a little there (Isaiah 28:10), until every cell recognises the light in your spirit and divine health results. Your life is hid with Christ in God and you are dead (Colossians 3:3), bought with a price (1 Corinthians 6:20), crucified with Christ yet alive (Galatians 2:20); study Romans 6, 7 and 8, watching the tenses.
+- **Benefit two: full of God's word** — Sonship gives the privilege of being full of God's word: out of the abundance of the heart the mouth speaks (Matthew 12:34), and the capacity and quality of the word in a person determine the move of faith. Faith is practical, not automatic or theory.
+- **Consciousness of Scripture** — The campus lady who kicked a stone queried the angels charged over her (Psalm 91:11–12) and the pain disappeared: fullness of the word speaks in the moment of pressure. Study to show yourself approved unto God (2 Timothy 2:15), know your own line, and be original rather than an echo or copycat of other voices.
+- **Eat the word without dosage** — The Word became flesh (John 1:14) and God's word gave birth to the believer, so keep searching the Scriptures (John 5:39): preach, read, listen and meditate until applications for business and life appear in meditation.
+- **Benefit three: ambassador of heaven** — Sonship makes the believer an ambassador and representative of heaven on earth (Hebrews 12:20–25; 2 Corinthians 5:20). Check the grace and capacity on your life before speaking beyond your jurisdiction, hide under covering while growing, mind your boundaries and privacy, and do not talk about what you do not know of people's beginnings, for God will avenge his children.
+- **Citizens of heaven now** — We are citizens of heaven, where the Lord Jesus Christ lives, eagerly waiting for him to return as Saviour (Philippians 3:20). Like an embassy worker in Nigeria paid in dollars, the ambassador of Christ draws heaven's benefits here; the born-again person has already made heaven and should not struggle to go back home.
+- **As he is, so are we** — In the spirit, as he is, so are we who are born of the Spirit (1 John 4:17; John 3:6). It does not yet appear what we shall be, but when he appears we shall be like him (1 John 3:2): that concerns the body, which will change to immortality in the twinkling of an eye (1 Corinthians 15:52).
+- **Seated in the third heaven** — Believers are seated with Christ far above principalities and powers (Ephesians 2:6; 1:21), beyond the second heaven where occult powers operate, in God's own heaven. Functioning from that consciousness, hell's activity cannot touch you and God's voice should not be strange.
+- **Holy by presence, not by law** — The mountain was holy solely because God stood on it, so that even a beast touching it was stoned (Hebrews 12:20). Likewise the believer's body is the temple of the Holy Spirit (1 Corinthians 6:19): holiness is nature and identity, not rule-keeping and legalism, as the long illustration of the Scripture Union couple shows.
+- **Honour and kingdom principles** — Principles govern the world for believer and unbeliever alike: continuing kindness to a father's benefactor's household, as David sought any left of the house of Saul to show kindness (2 Samuel 9:1), is service and honour. If you want his anointing, get his principle.
+- **I stop here** — The ambassador point is announced a final time — "You are an ambassador of heaven. I stop here. I have so many of those" — and the teaching closes before praise and the travellers' prayer.
+
+## Scripture references
+- John 1:11 — he came unto his own, and his own received him not (named and read)
+- Matthew 15:24 — sent to the lost sheep of Israel (quoted in substance, unnamed)
+- John 1:12 — power to become sons of God (read in Living Bible and King James wording)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creation (named, quoted repeatedly)
+- Job 1:6 — the sons of God presented themselves, Satan among them (quoted in substance, unnamed)
+- Genesis 5:24 — Enoch walked with God, and God took him (quoted in substance)
+- 2 Kings 2:11 — Elijah went up by a whirlwind into heaven (quoted in substance)
+- John 3:13 — no man hath ascended up to heaven but the Son of man (quoted in substance)
+- Matthew 6:33 — seek first the kingdom of God (quoted in substance)
+- Luke 17:21 — the kingdom of God is within you (quoted in substance)
+- 1 Samuel 5:2–4 — Dagon fallen before the ark (quoted in substance, unnamed)
+- 2 Samuel 6:11 — the ark in the house of Obed-Edom, and the Lord blessed him (quoted in substance, unnamed)
+- 2 Corinthians 2:14 — thanks be to God, who always causes us to triumph (quoted in substance)
+- Matthew 21:33–41 — the parable of the tenants (quoted in substance, unnamed)
+- Matthew 22:1–10 — the parable of the wedding feast (quoted in substance, unnamed)
+- Luke 15:20–24 — the father embraces the returning son (quoted in substance, unnamed)
+- Isaiah 28:16 — a tried stone, a precious corner stone, a sure foundation (named and quoted)
+- Colossians 1:13 — delivered from darkness, translated into the kingdom of his dear Son (quoted in substance)
+- 1 Corinthians 3:11 — no other foundation than Jesus Christ (quoted in substance)
+- Colossians 3:16 — let the word of Christ dwell in you richly (named and quoted)
+- Isaiah 28:10 — precept upon precept, line upon line, here a little (quoted in substance)
+- Colossians 3:3 — ye are dead, and your life is hid with Christ in God (chapter named, quoted)
+- 1 Corinthians 6:20 — ye are bought with a price (quoted in substance)
+- Galatians 2:20 — I am crucified with Christ: nevertheless I live (quoted in substance)
+- Romans 7:5 — when we were in the flesh (named in a study assignment on Romans 6–8)
+- Psalm 23:4 — the valley of the shadow of death (quoted in substance)
+- Mark 9:23 — all things are possible to him that believeth (quoted in substance, unnamed)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (quoted in substance)
+- Psalm 91:11–12 — angels charged over thee, lest thou dash thy foot (quoted in substance)
+- 2 Timothy 2:15 — study to show thyself approved unto God (named and quoted)
+- John 1:14 — the Word was made flesh (quoted in substance)
+- John 5:39 — search the Scriptures (quoted in substance)
+- Hebrews 12:20–25 — the mountain, mount Sion and the heavenly Jerusalem (named; verse 20 read aloud)
+- Romans 12:19 — vengeance is mine, I will repay, saith the Lord (quoted in substance, unnamed)
+- Philippians 3:20 — our citizenship is in heaven (named, read in another translation)
+- 1 John 4:17 — as he is, so are we in this world (quoted in substance)
+- John 3:6 — that which is born of the Spirit is spirit (quoted in substance)
+- 1 John 3:2 — when he shall appear, we shall be like him (quoted in substance)
+- 1 Corinthians 15:52 — changed in a moment, in the twinkling of an eye (quoted in substance)
+- Ephesians 2:6 — seated together in heavenly places in Christ Jesus (quoted in substance)
+- Ephesians 1:21 — far above all principality and power (quoted in substance)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (quoted in substance)
+- 2 Samuel 9:1 — is there any left of the house of Saul, that I may shew him kindness (quoted in substance)
+- 2 Corinthians 5:20 — ambassadors for Christ (implied in the closing ambassador point, unnamed)
+
+## Key quotes
+- "Rejection co-opted the Gentiles into the picture, and God created a belief system open to Jew and Gentile alike."
+- "The kingdom is not something you seek after the resurrection; Christ in you is the kingdom within you."
+- "Christ did not leave heaven behind when he came to live inside you, so heaven is in you."
+- "Being born again is downloading the app; you must install it and open it."
+- "In God's eye you are a son, not staff."
+- "Your life is hid with Christ in God, so what they threaten to take is not with you."
+- "The capacity and the quality of God's word in you determine the move of faith in your life."
+- "Study to show yourself approved unto God, not approved unto men."
+- "You will not make heaven, because you already made heaven."
+- "Holiness is your nature because you host the Holy Spirit, not a set of rules you struggle to keep."
+- "If you want to get my anointing, get my principle."
+- "You are an ambassador of heaven."

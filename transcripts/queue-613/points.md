@@ -1,0 +1,85 @@
+# Notable Points — Engaging Your Season for Mighty Supply
+Speaker: Pastor CJ and Apostle Borngreat Clement · Uploaded 18 December 2025 · Preaching 33:21 – 02:16:48
+
+## Points
+- **It is our season of mighty supply** — Jesus died, and held on for the glory ahead, because of the mighty supply His death, burial and resurrection would birth; the teaching is on engaging that season.
+- **The belief system** — as a man thinks in his heart, so is he; mighty supply is for all who believe, not only pastors or leaders. Abraham got by belief what others get by works, Israel came out of Egypt by belief, and all things are possible to him that believes.
+- **Belief shifts with knowledge** — what primary school called impossible, further knowledge opens; meditation on the word grows the belief system until it becomes reality, and negative meditation does the same.
+- **Engage it through prayer** — prophecy has gone ahead, but manifestation is not automatic; Elijah declared no rain publicly because he had prayed earnestly privately, and prayed again for rain. Prayerlessness is pride; Jabez and Hezekiah prayed and their stories changed.
+- **Engage it through the word of God** — the word is quick and powerful, nothing is hidden in God's sight, and the word reveals the next investment, leaps walls, and brings a man into a large place. Words are spirit and life, so blessings and curses live on.
+- **Engage it through the mercy of God** — Joseph found mercy and favour in prison, Israel was led out by mercy, and God raises the poor from the dust to sit with princes, not because they were good but because of mercy.
+- **Engage it through obedience** — God's promise to Solomon was conditional; Moses struck the rock and missed the land, Adam and Eve fell by disobedience, Jesus obeyed like a lamb, and to obey is better than sacrifice. Simple, consistent obedience moves angels into action.
+- **Engage it through seed, sacrifice and giving** — Isaac's blessing followed venison, a man's gift makes room for him, Solomon sacrificed into an open cheque, and the king of Moab's sacrifice turned a battle Israel was prophesied to win. Giving can change any situation; God Himself gave His Son.
+- **Engage it through the ministry of the prophet** — by a prophet Israel came out of Egypt and was preserved, the elders prospered through prophesying, and believing God's prophets brings prosperity: ideas, connections, direction and health, not only bank alerts.
+- **Receiving from a prophet: sight** — how a man sees his prophet determines what he receives; receiving a prophet in the name of a prophet brings a prophet's reward.
+- **Receiving by faith** — faith comes by hearing the word; guard what you hear and see, because information forms belief. The believer is dead and hid with Christ in God, and there is no enchantment against Jacob.
+- **Receiving by honour shown in service** — Joshua served Moses from his youth and was full of the spirit of wisdom; Elisha killed his oxen, followed Elijah as helper, and was known as the one who poured water on Elijah's hands. You serve to receive, and service is a sign of honour.
+- **Serve the set man, look to God** — Elijah could not grant Elisha's request himself; God opened Elisha's eyes and decided the reward. God is not unrighteous to forget labour of love, and substance presented honourably is a sign of honour.
+- **The Apostle's closing exhortations** — prayer for Nigeria from Isaiah 60:18, Proverbs 21:1 and 1 Timothy 2:1–2; God is real and answers are received before praying; the supply of the Spirit; knowledge must become revelation, revelation revolution, then application; focus, win souls locally, and walk by the principles of God, who is not a respecter of persons.
+
+## Scripture references
+- Hebrews 12:2 — "for the glory ahead, He held on" (quoted in substance)
+- Proverbs 23:7 — "as he thinketh in his heart, so is he" (named and quoted)
+- Romans 4:1–5 — Abraham believed God (named and quoted)
+- Exodus 14:31 — Israel believed the Lord and Moses (named and quoted)
+- Mark 9:23 — all things possible to him that believes (quoted in substance)
+- 1 Corinthians 6:17 — joined to the Lord, one spirit (quoted in substance)
+- Psalm 1:3 — like a tree planted in abundance (quoted in substance; identification from wording)
+- Psalm 121:1–2 — my help is from the Lord (quoted in substance)
+- Joshua 6:15 — Jericho compassed seven times (quoted in substance from the account)
+- James 5:16 — effectual fervent prayer (named and quoted)
+- James 5:17 — Elias prayed earnestly (quoted)
+- 1 Kings 17:1 — it shall not rain (quoted in substance)
+- James 5:18 — he prayed again, heaven gave rain (quoted)
+- 2 Chronicles 7:14 — humble themselves and pray (named and quoted in part)
+- 1 Chronicles 4:9–10 — Jabez prayed (quoted in substance)
+- 2 Kings 20:1–6 — Hezekiah prayed and was healed (quoted in substance)
+- Hebrews 4:12 — word quick and powerful (named and quoted)
+- Hebrews 4:13 — nothing hidden in His sight (quoted)
+- Psalm 18:29 — leaped over a wall by my God (quoted in substance)
+- 2 Samuel 22:20 — brought into a large place (named and quoted in part)
+- John 6:63 — words are spirit and life (quoted in substance)
+- Genesis 39:21 — Joseph showed mercy (named and quoted)
+- Exodus 15:13 — led out by mercy (named, in substance)
+- Psalm 113:7–9 — poor raised from the dust (named and quoted)
+- 2 Chronicles 7:16–18 — condition to Solomon (named and quoted)
+- Numbers 20:11 — Moses struck the rock (quoted in substance from the account)
+- Genesis 3:6 — Adam and Eve ate and disobeyed (quoted in substance)
+- Isaiah 53:7 — lamb led to the slaughter (quoted in substance)
+- 1 Samuel 15:19–22 — to obey is better than sacrifice (named and quoted)
+- Genesis 27:4 — venison, then blessing (quoted in substance from the chapter)
+- Proverbs 18:16 — a man's gift makes room (named and quoted)
+- 2 Chronicles 1:6–7 — Solomon's sacrifice and open cheque (quoted in substance; captions say 1 Chronicles)
+- 2 Kings 3:14–18 — ditches filled with water (named and quoted)
+- 2 Kings 3:26–27 — king of Moab's sacrifice (named and quoted)
+- John 3:16 — God gave His only begotten Son (quoted in substance)
+- Hosea 12:13 — by a prophet brought out of Egypt (named and quoted)
+- Ezra 6:14 — prospered through prophesying (named and quoted in part)
+- 2 Chronicles 20:20 — believe His prophets, so shall ye prosper (named and quoted in part)
+- Matthew 10:41 — receive a prophet, prophet's reward (named and quoted)
+- Romans 10:17 — faith cometh by hearing (named and quoted)
+- Mark 16:18 — drink deadly things, not hurt (quoted in substance)
+- Colossians 3:3 — life hid with Christ in God (quoted in substance)
+- Numbers 23:23 — no enchantment against Jacob (named and quoted in part)
+- Numbers 11:28 — Joshua, Moses' servant from his youth (named and quoted)
+- Deuteronomy 34:9 — Joshua full of the spirit of wisdom (named and quoted in part)
+- 1 Kings 19:21 — Elisha followed Elijah as helper (named and quoted)
+- 2 Kings 3:11 — poured water on the hands of Elijah (named and quoted)
+- 2 Kings 2:9–10 — if you see me taken (quoted in substance)
+- 2 Kings 6:16–17 — open his eyes (quoted)
+- Hebrews 6:10 — not unrighteous to forget labour of love (quoted in substance)
+- Malachi 1:6–8 — son honours father; polluted offerings (named and read)
+- Isaiah 60:18 — violence no more heard in the land (named and quoted; captions say Isaiah 16:18)
+- Proverbs 21:1 — king's heart in the hand of the Lord (named and read)
+- 1 Timothy 2:1–2 — prayers for kings and authority (named and read)
+- Philippians 1:19 — supply of the Spirit of Jesus Christ (named and quoted in phrase)
+- Acts 10:34 — God is not a respecter of persons (quoted in substance; cf. Romans 2:11)
+
+## Key quotes
+- "It is our season of mighty supply."
+- "The belief system is more powerful than what you heard."
+- "Because your belief system has to shift according to your knowledge."
+- "The more you meditate, the more your belief system grows."
+- "The prophet can bring you into your mighty supply."
+- "You serve to receive, and your service is a sign of honour."
+- "There are principles of God that you need to understand and walk by, and I tell you, things will run in that way."

@@ -1,0 +1,44 @@
+# Corrections / uncertain decodes — Queue 617
+
+Caption quality is fair to poor: the teaching is mostly intelligible, but Nigerian names, places and Pidgin are badly misheard in places, and several illustrations are garbled. Scripture quotations were completed to standard King James wording where the reference was identifiable. Twelve [unclear] markers remain. Significant decodes, rendered by sense unless stated:
+
+- 00:00 Recording opens mid-teaching; the opening words "already on now" are rendered "It is already on now" and nothing before them was invented.
+- 01:57 "alianship with the Holy Ghost" rendered "alliance with the Holy Ghost" (could be "relationship").
+- 02:38 "What a wonderful lay" rendered "What a wonderful thing"; final word uncertain.
+- 04:27–04:35 "discharged that vocal emission… carried on the wings of that vocal emission into abundance" kept as spoken sense; wording uncertain.
+- 06:41 "selling sheets from dove" rendered selling droppings; 06:56 and 11:37 "It will never be abortion" decoded by sense as the recurring phrase "It will never be our portion".
+- 13:33 "the all breasted God" kept as spoken (El Shaddai sense); 13:55 "by mail words the creation of wars" rendered "by mere words", uncertain; 14:01 "publishing it experientially" kept.
+- 15:22 "like man that cannot be leveled" rendered "like a mountain that cannot be levelled", uncertain. Figures kept as spoken: PhD fees five hundred and something thousand at staff rate against one point something million normally.
+- 16:06 Song reference rendered "Great is Thy faithfulness" from "great and faithfulness"; 16:23 "God use all manner of revenants" rendered "God used all manner of avenues", uncertain; 16:34–16:38 sleep lines rendered by sense.
+- 18:26 "That's why I wasted people. Please don't play cal around God" rendered "That is why I warn people: please do not play games around God", uncertain; 18:33 "notice me" kept as Nigerian idiom; 18:56 "Father, there's on the mountain" rendered "Father, there is fire on the mountain", uncertain.
+- 19:48 "my heart was already warmed up towards yesterday" rendered "warmed up towards it", uncertain.
+- 20:02–21:43 Surgery illustration: 2019, four surgeries, five hours thirty minutes, wound unhealed till September, ninety days' fasting, all kept as spoken. 20:28 "I come to church with God" decoded "with gauze" (laughter follows); 21:34 "place was spinning" rendered "the place was paining me"; 21:43 "those teachings were pushing their way out" decoded "those stitches".
+- 23:29 "only potent date" decoded "only Potentate" (1 Timothy 6:15); 23:37 "he was posting by himself" decoded "boasting by Himself"; 24:30 Job "yet will I toss him" decoded "yet will I trust in him".
+- 27:41 "if the person is caner" decoded "carnal"; 27:55 "mom yogi" unintelligible — rendered "Mummy [unclear]".
+- 28:56 "that prness in your heart" decoded "promptness"; 29:03 the bishop he observed is not named — rendered "Bishop [unclear]"; 29:46 "Usuka" decoded Nsukka, fitting the university context.
+- 29:15–29:19 "As I hear, so I do" attributed to Jesus, kept as spoken; the nearest text is John 5:30, "as I hear, I judge".
+- 34:18 "Impair us" rendered "in prayers" by sense, uncertain; 37:22 "Orga" rendered "Oga", kept as spoken; 40:09 "Three of us" rendered the preacher's "True or false?"; 40:45 "Abby" rendered "abi?", kept as spoken.
+- 41:04–41:06 "so worthy to drive the last move" rendered "so wealthy as to drive the last move of God", by sense.
+- 42:40–42:52 Book and author garbled: rendered "James [unclear]" with the title as quoted by the preacher, "He that must know God must give Him time"; author not guessed.
+- 43:01 "Our father-in-law" rendered "our father in the Lord" by sense (the hostel-obedience story).
+- 45:15 "worrying" rendered "warring", confirmed by repetition; 48:20 "precious Moses" rendered "pressured Moses".
+- 49:05 The preacher may have said "ten spies"; rendered without the number, since twelve were sent and ten brought the evil report. Flagged, not asserted.
+- 49:25–49:53 The claim that Pharaoh's chariot was recently discovered and covered up is the preacher's, transcribed as spoken and not verified.
+- 50:13 An unintelligible fragment was dropped and the sentence completed by sense; 51:00–51:03 "equating theel like grasshoppers" rendered "equating themselves like grasshoppers"; 52:30–52:43 "cases/cakas" rendered "carcasses"; 53:00–53:03 "journey of 4 days or 40 days" kept with both figures as spoken.
+- 56:16–56:19 "my ant goes up very high I'll be a stray every word I say" rendered "my antenna goes up very high. I weigh every word I say", by sense, uncertain; 56:29–56:33 "big no water of trouble" rendered "big water of trouble".
+- 56:49–56:57 Isaiah 8:12 restored to standard wording ("A confederacy"); 57:23–57:25 "what you are lying to" rendered "what you are aligning to"; 57:36 caption "6:2" rendered Isaiah 66:2, matching the quotation; 58:04–58:06 "gave birth to fed children" rendered "faith children"; 59:23 "Thou art at Pharaoh" restored to Psalm 45:2, "Thou art fairer than the children of men".
+- 01:01:24 "produced by firefighters" rendered "Faith Comes By Hearing" (audio-Bible producer), a sense decode, uncertain.
+- 01:02:58 "tell them accept me" rendered "Except me; I am exempted", by sense.
+- 01:04:45–01:04:50 "Rah Bonke, Billy Graham, Charles, Gifin" rendered "Reinhard Bonnke, Billy Graham, Charles Finney [unclear]"; the third name is uncertain and flagged.
+- 01:05:20 "Satan is befetting many people" rendered "buffeting"; 01:06:56–01:06:58 a garbled shout rendered as people's reaction, "Is this the guy carrying a Bible?"
+- 01:08:18–01:08:35 Driver and father episode partly garbled, rendered by sense; "fight your other brother" rendered "elder brother", uncertain; 01:08:35 "strange reference" rendered "strange reverence".
+- 01:09:22–01:09:31 "changed from one level of glory to another as we look into the perfect law of liberty" conflates 2 Corinthians 3:18 with James 1:25; kept as spoken and both references listed.
+- 01:10:28 "started missing to the girl and the team was touching the girl" rendered "started ministering to the girl, and the thing was touching the girl"; 01:10:57 "bound the business of God" rendered "about the business of God".
+- 01:11:14–01:11:24 The visiting reverend from Jos: name and event unintelligible, rendered "Reverend [unclear] from Jos… preached [unclear] then in the university". The name was not guessed.
+- 01:11:57–01:12:05 "let there be kakata" rendered "let there be a near accident", by sense; 01:12:09–01:12:22 bus-singing dialogue partly garbled, rendered by sense with [unclear] for the opening words.
+- 01:12:45–01:13:19 Bus-route place names garbled; "Peace Park" kept, the other stops marked [unclear] and not guessed.
+- 01:14:57 "arrest the book of Haram, Apostle Paul" rendered "arrest Boko Haram people, and Apostle Paul", a sense decode.
+- 01:15:42–01:15:47 Office prayer lines rendered by sense; 01:18:28–01:19:13 vision-story pronouns garbled, rendered by sense.
+- 01:19:39 "He chapter one, the book of Hegi" decoded Haggai chapter one; the reading at 01:19:36–01:21:44 was completed to standard King James wording of Haggai 1:2–10, including verse 4, which the reading appears to skip.
+- 01:23:15 "raise their feet" rendered "raise their faith", by sense, uncertain.
+- 01:28:14–01:28:17, in the skipped ministration, "Aposment" decoded as Apostle Clement; the exact spoken form is uncertain but "my father" is clear, and it is key speaker evidence.

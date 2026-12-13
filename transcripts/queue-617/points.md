@@ -1,0 +1,98 @@
+# Notable Points — How to Partake of the Year of Mighty Supply
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 28 December 2025 · Preaching 00:00 – 01:23:45
+
+## Points
+- **Exemption in end-time trouble** — The uproars across the nations are a symptom of the end time: the day shall burn as an oven for the proud and wicked, but the Sun of righteousness arises with healing for those who fear God's name (Malachi 4:1–2). God has an exemption programme for the church, as His people were exempted in Egypt, so the believer's focus must stay on what God has spoken, not on the pressure outside.
+- **Mighty supply through the Holy Ghost** — The year's word of mighty supply comes "through the supply of the Spirit of Jesus Christ" (Philippians 1:19). When God gave the Holy Ghost He gave everything, so in the coming year the believer must not joke with alliance with the Holy Ghost.
+- **Never doubt prophecy** — Whatever preservation and mighty supply will come is already packaged in the prophetic declaration delivered through the man of God. Believe in the Lord and be established; believe His prophets and prosper (2 Chronicles 20:20), for prophets are God's mouthpiece.
+- **Samaria's famine and Elisha's word** — In besieged Samaria an ass's head and dove's dung sold at famine prices and mothers ate their children (2 Kings 6:25, 28–31), yet the king knew Israel's deliverance was in the prophet's hand: by a prophet the Lord brought Israel out of Egypt and by a prophet He preserved them (Hosea 12:13). Elisha then declared flour and barley at a shekel in the gate of Samaria by the next day (2 Kings 7:1).
+- **Do not analyse the declaration** — The lord on whose hand the king leaned analysed Elisha's word with his small brain and asked if God would make windows in heaven; he saw the supply but never ate of it (2 Kings 7:2). Mary, by contrast, asked how it would be, heard of the overshadowing of the Highest, and said, "Let it be unto me according to thy word" (Luke 1:35, 38).
+- **The Lord gave the word** — God does not hype anybody; when He speaks He means what He says. "The Lord gave the word" of mighty supply, and "great was the company of those that published it" (Psalm 68:11) — published experientially, in business, finances and health. Each person's mighty supply is according to his eating and need, as with the manna (Exodus 16), and there will be no lack and want in 2026.
+- **Decide to be a partaker** — His accumulated PhD fees, reduced because he is staff, were liquidated by God through all manner of avenues while his heart stayed at rest, because God is the One thinking thoughts toward him (Jeremiah 29:11). "If ye be willing and obedient, ye shall eat the good of the land" (Isaiah 1:19); like blind Bartimaeus, a man must make up his mind and be determined for change, and be himself before God without pretence.
+- **The ninety-day fast and the healed wound** — In 2019 he had four surgeries in one day and the wound refused to heal for months because his body rejected the stitches; during a ninety-day fast God pushed the stitches out and the wound sealed within a week. When a man makes up his mind to encounter God, God has been waiting for him.
+- **Doubt your doubt, not God** — Before doubting God, consider who is talking: the only Potentate, the God of all flesh, of whom nothing is too hard (Jeremiah 32:27). Even where there is no road, a road is created; like Job, come to restful assurance: "Though he slay me, yet will I trust in him" (Job 13:15).
+- **Align the belief system** — To enjoy mighty supply, align the belief system with the declaration: "Blessed is she that believed: for there shall be a performance of those things which were told her from the Lord" (Luke 1:45). God is only waiting to see if you will believe. Do not carry God's word to a carnal person for analysis; when the idea drops, start execution at once.
+- **Access and prompt obedience** — Two gifts make a high flyer: constant access to the voice of the Holy Ghost, and promptness to obey immediately, as Jesus said, "As I hear, so I do." Delay is dangerous because it gives Satan room for suggestions; mighty supply is packaged in God's day-to-day instructions.
+- **Grow in intimacy with the source** — The second expectation is intimacy with the Holy Ghost, the source of mighty supply: "the communion of the Holy Ghost, be with you all" (2 Corinthians 13:14). As the pillar of cloud and fire guided and sheltered Israel (Exodus 13:21–22), so He guides now, in a dangerous time of kidnapping and banditry when a believer can only move at His instance.
+- **Acquaint yourself with Him** — Give Him time in word study and prayer: "Acquaint now thyself with him, and be at peace: thereby good shall come unto thee" (Job 22:21). Do not come to God only for rent, school fees and a car; once you have gotten God, you have gotten everything. Acknowledge Him in all your ways (Proverbs 3:6) and involve Him in every decision.
+- **The Lord is my shepherd** — He must first be Lord, yet He never violates a man's will. The sheep that leaves the shepherd becomes food for foxes and wolves; "I shall not want" and green pastures mean the shepherd guides to abundance, not lack (Psalm 23:1–3). The church will be so wealthy as to drive the last move of God.
+- **Know His voice** — Intimacy makes a man acquainted with God's voice, as Samuel needed Eli's guidance to recognise it (1 Samuel 3). He that must know God must give Him time; the father in the Lord obeyed instructions to stay with God in the hostel, and those instructions paid off. "Thine ears shall hear a word behind thee, saying, This is the way, walk ye in it" (Isaiah 30:21).
+- **War with the prophetic declaration** — Prophecies do not fulfil themselves; God delivers bullets and men must load and fire them. "According to the prophecies which went before on thee, that thou by them mightest war a good warfare" (1 Timothy 1:18). Keep declaring mighty supply of health, wisdom and whatever is needed.
+- **As you have spoken, so will I do** — "As ye have spoken in mine ears, so will I do to you" (Numbers 14:28). The spies were the people's doubt: ten brought an evil report of giants and grasshoppers (Numbers 13:27, 32–33), the people spoke of their carcasses falling (Numbers 14:2–3), and a short journey became forty years (Numbers 14:29–33), though they had defeated Og king of Bashan without spies and seen Pharaoh drowned in the Red Sea. Joshua and Caleb spoke in line with God's word — "they are bread for us" (Numbers 14:6–9) — and alone entered. Be moved, like Noah, by what God said, not by the giants you see (Hebrews 11:7).
+- **Guard the mouth** — Stuff the heart with God's word of abundance, for "out of the abundance of the heart the mouth speaketh" (Matthew 12:34); contrary speech uproots what was planted. Like David, be careful with your mouth before unbelievers (Psalm 39:1): when they say the country is difficult, answer, "Minus me." Do not say "A confederacy" with the people or fear their fear; sanctify the Lord of hosts as your fear and dread (Isaiah 8:12–13). God looks to the man who trembles at His word (Isaiah 66:2), and confession of faith is a must, as Jesus declared the waterpots carried to the master of the ceremony (John 2:7–8).
+- **Grace poured into the lips** — "Grace is poured into thy lips: therefore God hath blessed thee for ever" (Psalm 45:1–2): speaking very well manifests in blessings. Among unbelievers, be very careful what comes out of your mouth: "When men are cast down, then thou shalt say, There is lifting up" (Job 22:29).
+- **Feed on the word** — Christians struggle to declare who they are because they do not attend to the word. Listen to the Bible in audio, even in the background; the spirit man does not sleep, and the word inoculates the environment. "Open thy mouth wide, and I will fill it" (Psalm 81:10): say what you want to see, not what is happening, and be unapologetic about your exemption.
+- **Kingdom expansion and soul winning** — The next thing that brings mighty supply is involvement in kingdom expansion, especially soul winning, the heartbeat of God bringing in the last harvest. Start from your own testimony; winning souls keeps a believer under check as an ambassador and spokesperson for Christ (2 Corinthians 5:20). His own rage was broken when he read, "Be ye angry, and sin not" (Ephesians 4:26); study first to eat and be changed, glory to glory, looking into the perfect law of liberty (2 Corinthians 3:18; James 1:25).
+- **Do not write anybody off** — A Cameroonian sister who preached with a megaphone in the market received ten brand-new clothes while witnessing in a salon. He himself was born again through a visiting reverend and first preached in a bus, trembling until boldness came. Anybody can be arrested by the gospel; make your office a centre of evangelism, as he does with his Pharmacy students.
+- **Answered before you call** — The portion of soul winners is Isaiah 65:24: "Before they call, I will answer; and while they are yet speaking, I will hear." God goes ahead of the need and supplies before the mouth opens to ask.
+- **Consider your ways** — In Haggai 1:2–10 God told His people they sowed much and brought in little, earning wages for a bag with holes, because His house lay waste while every man ran to his own house. Abandoning God's projects caused their struggle; pursuing His heartbeat enlarges a man abundantly. Set a goal of a soul a week, establish converts, and lead them into Holy Ghost baptism without fear, for Jesus is the Baptiser.
+
+## Scripture references
+- Malachi 4:1–2 — the day burning as an oven; the Sun of righteousness arising with healing (quoted)
+- Philippians 1:19 — "through the supply of the Spirit of Jesus Christ" (quoted phrase)
+- Exodus 8:22–23 — God's people exempted in Egypt (in substance; reference not named)
+- 2 Chronicles 20:20 — believe in the Lord and be established; believe His prophets and prosper (named and quoted)
+- 2 Kings 6:25 — famine in Samaria; ass's head and dove's dung sold (named and quoted)
+- 2 Kings 6:28–29 — the two mothers and the eaten son (retold)
+- 2 Kings 6:30–31 — the king rent his clothes and threatened Elisha's head (quoted)
+- Hosea 12:13 — by a prophet brought out of Egypt, by a prophet preserved (named and quoted)
+- 2 Kings 7:1 — flour and barley at a shekel tomorrow in Samaria's gate (named and quoted)
+- 2 Kings 7:2 — windows in heaven; see it but not eat thereof (quoted)
+- Luke 1:35, 38 — overshadowed by the Highest; let it be unto me according to thy word (quoted in substance)
+- Psalm 68:11 — the Lord gave the word; great was the company that published it (named and quoted)
+- Exodus 16:16–18 — manna gathered according to each family's eating (in substance)
+- Jeremiah 29:11 — the thoughts that I think toward you (quoted phrase)
+- Isaiah 1:19 — willing and obedient, eat the good of the land (quoted)
+- Mark 10:46–52 — blind Bartimaeus determined for change (in substance; reference not named)
+- 1 Timothy 6:15 — the only Potentate (phrase quoted)
+- Jeremiah 32:27 — God of all flesh; nothing too hard (quoted)
+- Job 13:15 — though He slay me, yet will I trust in Him (named and quoted)
+- Luke 1:45 — blessed is she that believed; there shall be a performance (named and quoted)
+- John 5:30 — "As I hear, so I do" (in substance; wording as spoken)
+- 2 Corinthians 13:14 — the communion of the Holy Ghost be with you all (named and quoted)
+- Exodus 23:20 — I will send an angel ahead of you (in substance)
+- Exodus 13:21–22 — pillar of cloud by day, pillar of fire by night (in substance)
+- Job 22:21 — acquaint thyself with Him and be at peace (named and quoted)
+- Proverbs 3:6 — acknowledge Him in all thy ways (quoted in substance)
+- Psalm 23:1–3 — the Lord is my shepherd; I shall not want; green pastures (named and quoted in part)
+- 1 Samuel 3:7–10 — Samuel learning to recognise God's voice under Eli (in substance)
+- Isaiah 30:21 — a word behind thee: this is the way, walk ye in it (named and quoted)
+- 1 Timothy 1:18 — war a good warfare by the prophecies (named and quoted)
+- Numbers 14:28 — as ye have spoken in mine ears, so will I do (named and quoted)
+- Numbers 13:27, 32–33 — milk and honey; giants, grasshoppers, the land eating its inhabitants (retold)
+- Numbers 14:2–3 — carcasses to fall in the wilderness (retold)
+- Numbers 14:6–9 — Joshua and Caleb: go up at once; they are bread for us (retold)
+- Numbers 14:29–33 — carcasses fall; children enter; forty years (retold)
+- Numbers 21:33–35 — Og king of Bashan defeated (in substance)
+- Exodus 14:27–28 — Pharaoh and his army drowned in the Red Sea (in substance)
+- Hebrews 11:7 — Noah moved by what God told him and built the ark (in substance)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (quoted)
+- Psalm 39:1 — careful with the mouth while the wicked is before me (in substance)
+- Isaiah 8:12–13 — say not a confederacy; sanctify the Lord of hosts as your fear (named and quoted)
+- Isaiah 66:2 — to this man will I look, that trembleth at my word (named and quoted in substance)
+- John 2:7–8 — fill the waterpots; carry to the master of the ceremony (in substance)
+- Psalm 45:1–2 — grace poured into thy lips; God hath blessed thee for ever (named and quoted)
+- Job 22:29 — when men are cast down, say, there is lifting up (named and quoted)
+- Psalm 81:10 — open thy mouth wide and I will fill it (quoted in substance)
+- 2 Corinthians 5:20 — an ambassador and spokesperson for Christ (in substance)
+- Ephesians 4:26 — be ye angry and sin not (named and quoted)
+- 2 Corinthians 3:18 — changed from glory to glory (in substance)
+- James 1:25 — the perfect law of liberty (in substance, conflated with 2 Corinthians 3:18 as spoken)
+- Isaiah 65:24 — before they call I will answer (named and quoted)
+- Haggai 1:2–10 — consider your ways; sown much, brought in little; build the house (named and read aloud)
+
+## Key quotes
+- "God has His exemption programme for the church, because it will never, never get better for the natural system."
+- "Whatever preservation will come our way, whatever mighty supply will come our way, all of them are already packaged in that prophetic declaration."
+- "God is not in the business of hyping anybody. When He speaks, He speaks what He means, and He means what He says."
+- "If at all you must doubt, doubt your doubt, not God."
+- "The problem is not God; God is just waiting to see if you will believe."
+- "Delay is dangerous. That is when Satan will start making all manner of suggestions."
+- "Mighty supply will be packaged in His day-to-day instructions that shall come our way."
+- "Once you have gotten God, you have gotten everything."
+- "Prophecies do not fulfil themselves. It is men that run with prophecies to make them fulfilled."
+- "Let your life be moved by what God has said, not by what you see."
+- "Confession of faith is not, 'If I like it.' It is a must. This is kingdom lifestyle."
+- "Say those things you want to see, not what is happening."
+- "You do not know what you are loaded with until you go out to preach."
+- "Anybody can be arrested by the gospel."
