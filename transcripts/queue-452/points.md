@@ -1,0 +1,108 @@
+# Notable Points — Ways to Receive More Grace
+Speaker: Son of the house standing on behalf of Apostle Borngreat Clement (name not stated clearly in the captions) · Uploaded 15 June 2025 · Preaching 41:19 – 01:52:29
+
+## Points
+
+- **A privilege to carry His presence** — In Moses' day only one man could enter God's presence, and Israel begged Moses to hear God and report back; now that same undiluted presence is in the believer, and God has not changed.
+- **Ways to receive more grace** — Anointing cannot increase — once you are anointed, you are anointed — but there is more grace; grace is the unmerited favour and kindness of God, the opposite of karma, and for the preacher simply the help of God on a man.
+- **Grace differs, anointing is the same** — Tailors share the anointing of sewing yet differ in grace and results; a man can have many graces while the anointing is the same, as his Enugu banking interview showed — not a formula, but looking unto God as enablement.
+- **Way one: faith** — Faith is a currency of the spirit for demanding what God has destined; Romans 12:3 says God dealt to every man the measure of faith, so every believer has the same measure to contact more grace, and the just shall live by faith.
+- **Mustard-seed faith** — The impulse to open the Bible, come to church or kneel and pray is mustard-seed faith, and Jesus meant literally that such faith can tell a mountain to move.
+- **Faith responds to the word** — Pastor Chris: faith is being conscious of the word of God and acting like it is true; our father: faith is the response of the human spirit to the word of God — so the question is what you give attention to, as a charm at the office or a coffin dream reveals.
+- **Too protected to be bothered** — Colossians 3:3-4: ye are dead and your life is hid with Christ in God, and Christ is our life, so the devil cannot reach the believer; God dwells in unapproachable light, and the only thing we shall see of the wicked is their reward (Psalm 91:8).
+- **Faith transacts grace** — Justification, peace, access into grace (Romans 5:1-2) and salvation itself (Ephesians 2:8) are all by faith; nobody has a bigger measure, the difference is attention to the word.
+- **Faith comes by hearing** — Romans 10:17: hearing is the system of entrance and the word of God the recommended thing to hear; little faith must grow into great faith, like a muscle exercised, to overcome great fear.
+- **Way two: knowledge** — 2 Peter 1:2: grace and peace are multiplied through the knowledge of God; impartation can give grace, but grace through knowledge cannot be stolen and gives higher command in the spirit — sit down and write, as Bishop Oyedepo teaches.
+- **Anointing without knowledge dies** — A friend of Reverend David Abioye with gifts of faith and miracles resented going forward for impartation at T. L. Osborn's meeting in Benin and died weeks later with all that anointing; go for knowledge, as William did, eating while looking at the word.
+- **Giants went for the Word** — Smith Wigglesworth allowed no reading material but the Bible in his house and Oral Roberts was never fully dressed without one; many things can be faked, but the Word and glory of God cannot.
+- **Revelation, not higher revelation** — Understanding "Christ in you, the hope of glory" is all you need; Wigglesworth's watchword was greater works, and Reverend Kumuyi could say "I know You and You know me" because of fellowship through knowledge, as Archbishop Benson Idahosa declared healing in the rain.
+- **Power without understanding destroys** — The man who fasted for power cursed his dog over licked pap and the power left him; Solomon said in all thy getting get understanding, which is why the fathers know the weight of their words.
+- **Count all loss for knowledge** — Paul counted all loss for the excellency of the knowledge of Christ (Philippians 3:7-8), as our father left his medical certificate for full-time ministry — easy to say, not easy to do.
+- **The love of God is extreme** — Jesus, the Lion, humbled Himself like a sheep to the slaughter; Peter cut off an ear and Jesus could have called angels, He prayed the cup might pass and sweated blood, yet love held Him while Judas, expecting Him to disappear, took thirty pieces of silver and hanged himself.
+- **Way three: boldness** — Hebrews 4:14-16: come boldly to the throne of grace to obtain mercy and find grace; Esther reckoned herself dead, entered uninvited as a living sacrifice, received the sceptre, and Israel was delivered by one person's boldness.
+- **David ran toward Goliath** — David combined boldness and faith, telling Saul of the lion and bear and running to meet the uncircumcised Philistine in the name of the Lord of hosts; a child of covenant cannot be disadvantaged against one outside covenant, and knowing God is with you is enough.
+- **Daniel was bold unto death** — Knowing the decree was signed, Daniel opened his windows toward Jerusalem and prayed openly, pleasing God not men; a king's irreversible decree shows the believer-king's word is not powerless, so keep speaking positively despite mockery.
+- **Boldness in the furnace** — Shadrach, Meshach and Abednego felt nothing in a furnace that killed their executioners, the king saw one like the Son of God, and their answer — "We are not careful to answer thee" — was about God and fellowship, not punishment.
+- **Way four: humility** — 1 Peter 5:5 and James 4:6: God resists the proud and gives more grace to the humble; humility is accepting the simplicity of the scriptures, a heart thing before an outward one, and praying itself shows humility while not praying shows pride.
+- **Hezekiah and Manasseh humbled themselves** — Hezekiah, meant to die, humbled himself and received grace; Manasseh, captive in Babylon, humbled himself greatly, prayed, and was restored to Jerusalem, knowing the Lord was God.
+- **Naaman and the how of God** — Great Naaman was wroth that Elisha sent a messenger and told him to wash in Jordan; leave the how to God, know only the what and the why, and his flesh came again like a little child's — redemption as new life, not old life restored.
+- **Humility brings obedience and service** — Christ humbled Himself and became obedient unto death (Philippians 2:5-8); humble men serve — Joshua served Moses into his eighties, Elisha served Elijah and asked a hard thing, Pastor Chris and Apostle Johnson Suleman served Archbishop Benson Idahosa and are not small today.
+- **Serve because of grace, not age** — It pays to serve, and we serve people because of what is on them, not their age: the General Overseer, Bishop Oyedepo and our father are not the oldest in their houses — when you know and understand, you humble yourself and serve.
+
+## Scripture references
+- Exodus 20:18-19 — The preacher recalled that when God's presence fell on Mount Sinai, Israel told Moses to go and hear God and report back, because they could not handle that presence. He taught that the same undiluted presence is now in the believer, and God has not changed. (quoted in substance)
+- Romans 12:3 — The preacher stressed the definite article: God has dealt to every man the measure of faith, not a measure, so every believer has the same measure. Faith is a currency of the spirit, a virtue for demanding what God has destined, and it is used to contact more grace. (named and quoted)
+- Habakkuk 2:4 — The preacher quoted the line that the just shall live by faith in support of his first way of receiving more grace. The believer lives and transacts by the measure of faith God has already dealt to him. (quoted in substance)
+- Romans 4:4-5 — The preacher read that reward to the one who works is reckoned of debt, not of grace, while the faith of the one who believes on Him who justifies the ungodly is counted for righteousness. His point was simple: with faith you receive more grace. (named and quoted)
+- Matthew 17:20 — The preacher taught that the impulse to open the Bible, come to church, or kneel and pray is mustard-seed faith. Jesus was not speaking in parables: such faith can tell a mountain to move, and the mountain will move. (quoted in substance)
+- Hosea 9:7 — The preacher used the prophet being called a fool and the spiritual man mad to explain faith responses, like his calm reply to a coffin dream about himself. What makes no sense to the world makes spirit sense to the believer. (quoted in substance)
+- Colossians 3:3 — The preacher insisted that dead is dead, not living like dead men, and that the believer's life is hidden with Christ, and Christ in God. The devil cannot reach the believer without first finding and entering God, then Christ, so the believer is too protected to be bothered. (named and quoted)
+- Colossians 3:4 — Christ is the believer's life, the preacher taught, so to kill the believer would be to kill Christ. That is not possible, and when Christ appears the believer will appear with Him in glory. (named and quoted)
+- 1 Timothy 6:16 — The preacher answered threats of "you shall see" with the unapproachable light God dwells in. Unapproachable means unapproachable, and no man can approach unto it. (named and quoted)
+- Psalm 91:8 — The only thing the believer is allowed to see concerning the wicked, the preacher taught, is their reward. So to the person who says "you shall see", the answer is "I will see your reward". (named and quoted)
+- Romans 5:1-2 — Justification, peace with God and access into grace are all by faith, the preacher taught. Faith is the currency for transactions in the spirit, and with it the believer receives more grace. (named and quoted)
+- Ephesians 2:8 — Salvation itself came by grace through faith, the preacher taught. Justification, peace, access and salvation are all transacted through the same measure of faith. (named and quoted)
+- Romans 10:17 — The preacher divided the verse into two sections: faith comes by hearing is the system of entrance, and the word of God is the recommended thing to hear. What a person listens to, the word or social media, determines whether faith or fear is built, and little faith must grow into great faith to overcome great fear. (named and quoted)
+- 2 Peter 1:2 — Grace and peace are multiplied through the knowledge of God and of Jesus our Lord, the preacher taught. The more a believer studies and knows the word, the more grace is multiplied, and grace gained through knowledge cannot be stolen. (named and quoted)
+- Colossians 1:27 — It is not higher revelations that make a man, the preacher taught, but revelations understood. If a believer truly understands Christ in you, the hope of glory, that is all he needs. (quoted in substance)
+- John 14:12 — This was Smith Wigglesworth's watchword, the preacher said: greater works shall you do. He believed he would do something more than what Jesus did, and there must be something more. (quoted in substance)
+- Proverbs 4:7 — Solomon's charge to get understanding explains why the fathers do not speak anyhow, the preacher taught: they know the weight of their words. The man who received power would not have cursed carelessly if he had understood what he carried. (quoted in substance)
+- Philippians 3:7-8 — Paul counted all things loss for the excellency of the knowledge of Christ Jesus and pressed on to knowledge, the preacher taught. He applied it to our father leaving his medical certificate for full-time ministry, which is easy to say and not easy to do. (named and quoted)
+- Isaiah 53:7 — Jesus humbled Himself like a sheep to the slaughter, the preacher taught, though He is the Lion. The extreme love of God held Him while men He created flogged and spat on Him. (quoted in substance)
+- Matthew 26:51 — Peter drew his knife and cut off an ear, showing how fast he was and that the disciples were holding themselves back, the preacher taught. Jesus had authority and knowledge, yet chose not to use them, for the redemption of man. (quoted in substance)
+- Matthew 26:53 — Jesus could have called angels to come, the preacher taught, but He chose not to. Even the Roman soldier who flogged Him could afterwards receive Christ, because love held Him down. (quoted in substance)
+- Matthew 26:39 — Jesus was not in the mood to die, the preacher taught: He prayed that the cup might pass, but nevertheless submitted. It was love, not feeling, that held Him. (quoted in substance)
+- Luke 22:44 — The preacher pointed to Jesus sweating blood as the measure of what He felt in Gethsemane. No believer has yet got to that point, and it was love that held Him. (quoted in substance)
+- Matthew 26:15 — Judas collected thirty pieces of silver expecting Jesus to disappear as He had before, wanting to gain on both sides, the preacher explained. This time Jesus was actually caught. (quoted in substance)
+- Matthew 27:3-5 — When Jesus was caught, Judas could not hold it: he took the money back to the high priest and hanged himself, the preacher taught. Without the love of God, no man could have done what Jesus did. (quoted in substance)
+- Hebrews 4:14-16 — This is the basis of the third way, boldness: believers come boldly to the throne of grace to obtain mercy and find grace to help in time of need. We have a great high priest who was tempted in all points yet without sin, so we hold fast our profession. (named and quoted)
+- Esther 5:2 — Esther boldly entered the king's presence uninvited, reckoning herself dead, and the king stretched out his sceptre to her, the preacher taught. The deliverance of Israel came through one person's boldness, and she received grace. (quoted in substance)
+- Romans 12:1 — Presenting your body a living sacrifice was Esther, the preacher taught, because before she entered she reckoned herself dead. Boldness that reckons itself dead receives grace. (quoted in substance)
+- 1 Samuel 17:34-37 — David told Saul how he slew the lion and the bear and declared that this uncircumcised Philistine would be as one of them, the preacher taught. The Lord who delivered him from the paw of the lion and the bear would deliver him from the hand of the Philistine. (named and quoted)
+- 1 Samuel 17:45-48 — David came in the name of the Lord of hosts and ran toward Goliath, combining boldness and faith, the preacher taught. He did not know how it would happen, but he knew God was with him, and that knowledge is enough. (named and quoted)
+- Deuteronomy 31:8 — God will never leave nor forsake His own, the preacher taught, and that knowledge is enough for boldness. David ran to meet Goliath because he was conscious that God was with him. (quoted in substance)
+- Isaiah 41:10 — God upholds His own with the right hand of His righteousness, the preacher taught. What a believer is conscious of determines whether he runs toward the challenge or cannot even walk to meet it. (quoted in substance)
+- Daniel 6:10 — Daniel knew the writing was signed, yet opened his windows toward Jerusalem and prayed three times a day, the preacher taught. He was thinking of his fellowship, not the punishment, and that is boldness. (named and quoted)
+- Galatians 1:10 — Shall I please men or God was Daniel's stance, the preacher taught. Boldness refuses to soften obedience to please men. (quoted in substance)
+- Romans 8:35 — Paul asked whether tribulation could separate us from the love of Christ, the preacher taught. Daniel practically lived the tribulation aspect of that word and was bold unto death. (quoted in substance)
+- 1 Peter 2:9 — Believers are royal, kingly priests, the preacher taught, so their word is not powerless. A king's decree could not be reversed in Daniel's day, and the believer-king should keep speaking positively despite mockery. (quoted in substance)
+- Daniel 3:22 — The men who threw Shadrach, Meshach and Abednego into the furnace died from its heat, yet the three felt nothing, the preacher taught. That shows how hot the furnace was, and how God was with them in it. (quoted in substance)
+- Daniel 3:25 — The king's eyes were opened and he saw the form of one like the Son of God in the fire, the preacher taught. He marvelled that the king even knew the Son of God. (quoted in substance)
+- Isaiah 43:2 — When you pass through the fire, God says, I will be with you, the preacher taught. His presence is with His own in the fire itself. (quoted in substance)
+- Daniel 3:16 — We are not careful to answer thee in this matter was their reply to the king, the preacher taught: not softening words to please him, and unable to bow to his god. It was not about the punishment but about God and fellowship, boldness unto death. (quoted in substance)
+- 1 Peter 5:5 — God resists the proud and gives grace to the humble, the preacher read, opening the fourth way, humility. The more humble you are, the more grace you receive. (named and quoted)
+- James 4:6 — He gives more grace, and gives grace unto the humble, the preacher read. Humility is therefore a direct way to contact more grace. (named and quoted)
+- 2 Chronicles 7:14 — If God's people humble themselves and pray, the preacher taught, praying itself shows humility. Not praying shows pride, thinking you are sufficient for the situation and do not need God. (quoted in substance)
+- 2 Kings 20:1-6 — Hezekiah was meant to die, the preacher taught, but he humbled himself and received grace. The passage was announced but not read in full for want of time. (named, not read in full)
+- 2 Chronicles 33:11-13 — Manasseh was taken captive to Babylon, and in affliction he humbled himself greatly, prayed, and was brought again to Jerusalem into his kingdom, the preacher taught. Then Manasseh knew that the Lord was God. (named and quoted)
+- 2 Kings 5:1 — Naaman was a great, honourable man and a mighty man of valour, not a small man, the preacher taught. His pride at Elisha's manner of receiving him is what had to break. (named and quoted)
+- 2 Kings 5:10-11 — Elisha sent a messenger telling Naaman to wash in Jordan seven times, and Naaman was wroth because he expected the prophet to come out and strike his hand over the place, the preacher taught. We must leave the how to God and know only the what and the why. (named and quoted)
+- 2 Kings 5:14 — Naaman dipped himself seven times and his flesh came again like the flesh of a little child, the preacher taught: fresh skin, not his old skin restored. It is a picture of redemption as a new life, not the restoration of the old life. (named and quoted)
+- Philippians 2:5-8 — Christ, being in the form of God, made Himself of no reputation, took the form of a servant and humbled Himself, becoming obedient unto death, the preacher read. Humility brings obedience, and serving in the house is a sign of it. (named and quoted)
+- Exodus 33:11 — Joshua served Moses from when he was a teenager until, in his eighties, he took over the mantle, the preacher taught. It is humble men who serve, and Joshua served and received grace. (quoted in substance)
+- 2 Kings 2:9-10 — Elisha served Elijah and was given an open cheque to ask anything, and he asked a hard thing, the preacher taught. Humble men serve and receive, as Elisha and Joshua both did. (quoted in substance)
+
+## Key quotes
+- "Grace is the help of God on a man."
+- "When the hand of God is upon you, your limitations will disappear."
+- "Once you are anointed, you are anointed; there is nothing like more anointing, but we have more grace."
+- "Faith is a currency of the spirit."
+- "God has dealt to every man the measure of faith, so every believer has the same measure."
+- "Faith is the response of the human spirit to the word of God."
+- "I'm too protected to be bothered."
+- "Unapproachable means unapproachable."
+- "The more you study the word, the more you know the word, grace is multiplied unto you."
+- "The grace through knowledge cannot be stolen."
+- "Many things can be faked, but the Word of God cannot be faked, and the glory of God cannot be faked."
+- "It is not higher revelations that make a man; it is revelations that make a man."
+- "Knowledge will colour your belief system, and what you believe is what you manifest."
+- "The love of God is extreme."
+- "You don't have to understand the situation; just know that God is with you."
+- "Daniel was bold unto death."
+- "Who told you that your word is powerless — you who are a king?"
+- "The more humble you are, the more grace you receive."
+- "Leave the how for God; you only need to know the what and the why."
+- "Redemption is a new life; it is not the restoration of the old life."
+- "Humility brings obedience."
+- "It pays to serve, and it is only a humble man who can serve."
+- "When you know, when you understand, you humble yourself and serve."
