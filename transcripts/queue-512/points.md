@@ -1,0 +1,175 @@
+# Notable Points — The Power of the Gospel
+Speaker: Apostle Borngreat Clement · Uploaded 1 September 2025 · Preaching 00:39 – 02:03:02
+
+## Points
+- **The gospel mandate** — God mandated a three-to-four-month emphasis on the gospel so that eyes stay on Jesus and do not begin to seek things. The gospel is the bedrock of Christianity and yet the most misunderstood, because the way it is presented is not the way God brought it into being; he promised its three fundamental dimensions, its fulcrum, pillars and ingredients.
+- **Guided into the prepared place** — One role of the Holy Spirit is guiding believers into the prepared place and people their blessings are attached to. God has planned your destiny, Jesus has paid a price for it, and the Holy Ghost's duty is to guide you into it.
+- **Bewitchment as twisted attention** — Witchcraft is not only a bird; it is your day and attention twisted from God's original leading, as a friend diverts your schedule or talks you out of the green gown into pink, then green becomes mandatory. Parents forcing law over engineering to reclaim family land, and ministry callings dwarfed into a local assembly, show potential dwarfed by tampering.
+- **Knowing your ordination early** — Sensitivity to the mode of your ordination prevents tampering: seventeen years in the Redeemed Christian Church of God as Sunday school teacher and zonal youth president, refusing an imposed pastorate and marriage, already raising the dead. Pray indeed, because destinies are interconnected but not connectable everywhere.
+- **Fatherhood is not celebrity mentorship** — Claiming big-name fathers without contact or meeting is mentorship mistaken for fatherhood; a true father meets you face to face and grows as you grow. Fathers of faith and movements differ from a follower who ended up a father, and not every anointed or popular pastor is a father, for the father realm is a womb God gives a generation.
+- **His own father and followership** — Fourteen years of following, visits, food, blessing and one-on-one talks, with children and vision spoken by prophecy in the parlour. Matthew 23:9 was spoken to the Pharisees, not against training fatherhood; every womb needs a midwife, pride kills, and followership, not bragging with names or expecting land and a car, activates fatherhood.
+- **Partaking of the oil** — Showing off church screens and praise services means nothing if the teaching and grace produce no physical change you can show. That change is where a person is indeed partaking of the oil.
+- **Why Jesus came** — Isaiah 53 is the preamble of the prophecy of Jesus' coming, and the gospel of the kingdom must be preached everywhere (Matthew 24:14). The gospel is not any sermon that you hear Jesus inside; many connect men to their own effort and doctrine, not to the gospel.
+- **Who hath believed our report** — It is hard to believe a man would go to the cross and die for his enemies, when hardly will a good man die for a good or a bad man, yet God Himself died for the imperfect who hate Him (Isaiah 53:1; Romans 5:7). Believing is a personal thing; you need to shift your life.
+- **Sin as nature, not only acts** — Adam's nature separated humanity from God's commonwealth, and products such as masturbation come from a nature, as malaria symptoms are not malaria. Kill the parasite that causes it, not only the headache, catarrh and temperature with paracetamol.
+- **Preachers and prosperity** — The idea that a man of God must be poor is Satan's deception: the young rich ruler became, in his Bible, "the young rich pastor," and prosperity comes with or without tithe and offering. The money somebody is going to give you is not with the person; the atmosphere leaves your head, hits the helper's mind, and he supplies the resources.
+- **Forgotten, then remembered** — A demonic system makes people forgotten, as Joseph was forgotten by the butler, yet God was behind the forgetting until Pharaoh's mega day brought remembrance (Genesis 40:23; 41:14-16). Ministry is not grammar and age, as the three plots of land in Kubwa, Abuja, given after five years of waiting, showed.
+- **The gospel comes by revelation** — To whom is the arm of the Lord revealed? It cannot be taught, instructed or learned in a theological institution, because the secret things belong to God and the revealed things to His children (Deuteronomy 29:29). Position yourself on the platform of revelation, for He cannot reveal the totality of Himself in one day.
+- **Paul's progressive revelation** — Saul was knocked down, but the encounters continued; fourteen years later he went up to Jerusalem by revelation, taught by no man, and met James and Peter (Acts 26:16; Galatians 1:12; 2:1-2, 9). Climb by revelation, not by dreams, asking God to speak from His heavens, the third heaven, while already seated in your heaven (Ephesians 2:6; 2 Corinthians 12:2).
+- **Abraham's unnamed land** — "The land which I will show you" has no name; obedience and movement came first, and Canaan was mentioned after he jumped out (Genesis 12:1). Applied to marriage: agree first that you want to marry, do not dictate so-and-so to God, and a miracle will happen.
+- **Joseph, Mary and the unbelievable report** — Joseph did only introduction and they were still apart when Gabriel came and Mary became pregnant, preserving the divine programme (Luke 1:31-35). Isaiah saw a future generation and asked who would believe God would be born as a child and claim to be the Messiah.
+- **John's prison doubt and bitterness** — John sent from prison asking if Jesus was the Messiah, expected entitlement-style rescue, took offence, and bitterness cut off his head, while Jesus answered with the supernatural: the lame walk and the blind see (Matthew 11:2-6). Bitterness always cuts off people's heads, including the head of a business, so do not fight or preach against what you want.
+- **The suffering and the restoration** — Isaiah 53:2 and 53:5 show Him battered beyond recognition, chastised so we are free; Isaiah 53 and Psalm 22 are the cross, and Isaiah 54 and Psalm 23 are the resurrection and restoration. "My God, my God, why hast thou forsaken me?" gives way to "The Lord is my shepherd; I shall not want," so leave the cross, where He spent under twenty-four hours.
+- **Daniel's world powers and the victim pattern** — Four horns and four powers in his scheme, Egypt, Babylon, Rome and America, with no further power before the rapture, and the Jew a victim under each: Abimelech, Egypt, Shadrach, Meshach and Abednego, and Paul sent to Rome. God's leading invites Satan's opposition, the Amalekite and Hittite obstacles of school fees, rent, capital, job, spouse and children, and that opposition confirms the word.
+- **Religion, dimensions and the letter** — Religion can cage and format the brain and keep you fighting what you are supposed to embrace; the same event is seen from different foundations, so do not reject grace that does not sound like your pastor, and break the wall of your church building. Read the Bible for day-to-day application, not as a theologian: the letter kills, but the Spirit quickens, and supernatural intelligence is superior to artificial intelligence (2 Corinthians 3:6; Acts 4:13).
+- **Isaiah 54:1-3 and 53:3-4** — The barren sings, the tent is enlarged, and the seed breaks forth and inherits the Gentiles, while He was despised, rejected and left alone with Roman soldiers as faces were hidden. Surely, past tense, He bore our griefs and carried our sorrows, diabetes, poverty, oppression and dream attacks, smitten of God for our sake.
+- **Beholding and looking up** — See rent and embarrassment placed on the cross, then shift to the empty tomb, and the symptoms disappear, for in the kingdom of light the only way we survive is by beholding. The brazen serpent lifted on the pole and the Son of man lifted up teach the same law: do not look down, look up and live (Numbers 21:8-9; John 3:14-15), and looking at symptoms instead of Jesus multiplies them (2 Corinthians 3:18).
+- **Exercised gifts and men on the move** — A gift held unexercised for fifty years stays unbuilt; follow experiential men whose senses are exercised by practice, because the work is on the field (Hebrews 5:14). God loves men who are on the move and directs them, as Philip preached Christ in Samaria under persecution (Acts 8:5).
+- **The gospel is the power** — Romans 1:16: the gospel is God's power to the Jew first and also to the Greek, God of all flesh reconciling all races, with no discrimination in the new location, where a man in Christ is a new creature knowing no man after the flesh. The gospel does not contain power and does not have power; the gospel is the power, liquid fire penetrating the spirit, warming the heart and bringing no condemnation.
+- **Preach Christ, not yourself** — Do not preach your church, your man of God, your denomination or your changed character; tell the sinner, even while smoking, that Jesus loves him, and let him confess now, because confession saves and habit-change first breeds argument (Romans 10:9-10). Greater works are done from the finished work, laying hands on the sick by faith (John 14:12).
+- **Eternal life is present tense** — "I came that you may have life" and John 3:16 as proposal become possession: you have that life now, present-tense reality, from the new birth, not as a reward after good works. Having it, you can give it, and ignorance of it lets the devil exploit the believer.
+- **Foundation one: forgiveness of sins** — Past, present and future, the same Jesus and eternal redemption once for all root the gospel in forgiveness (Hebrews 13:8; 9:12; 10:10). Acts 5:31: exalted as Prince and Saviour to give repentance and forgiveness, Prince cancelling prince, believers washed and made kings and priests directly, reigning in this life, and forgiveness removes condemnation, the real killer.
+- **Follow your spirit, get your purpose** — The mind is connected to the flesh and the spirit to God, so follow your spirit in career and marriage, with no idols in choosing a wife and no hanging on a woman's success. His own wife, a senior pharmacist, was received by purpose, and a man must not make a woman's success the basis of hanging around her life.
+- **All the words of this life** — The imprisoned apostles were freed by an angel and sent to speak in the temple all the words of this life, not church doctrine or hellfire (Acts 5:18-20). They taught unafraid as living dead men, answered the council with obedience to God and the resurrection, and Gamaliel warned that a work of God cannot be overthrown.
+- **Announce forgiveness** — Through this man is preached the forgiveness of sins, in whom we have redemption through His blood (Acts 13:38; Ephesians 1:7; Colossians 1:14). Announce to people that their sins are forgiven; that is good news, and do not tell them how they are going to burn in hell, for rule-heavy preaching drives people back to Satan.
+- **Foundation two: the righteousness of God** — Righteousness in the New Testament means right standing before right living, boldness at the throne of grace where the old throne was unapproachable, immortality brought to light through the gospel. It is a gift, singular, a person, Christ Himself, wisdom, righteousness, sanctification and redemption, established in whom believers are far from oppression, terror and every weapon, their life hid in Christ (Romans 5:17; Isaiah 54:13-14, 17; 1 Corinthians 1:30; Colossians 3:3).
+- **Two kinds of righteousness** — Ignorant of God's righteousness, people establish their own rules, "here we believe," while Paul prayed for erring brethren first, because if you pray for them you cannot fight them (Romans 10:1-3). A "God told me" that divides is not from heaven, and Peter's withdrawal at Antioch shows the veil of religion, for interpreting gospel teaching as criticism is its symptom.
+- **Made righteous as He was made sin** — He was made sin without committing anything, and we were made righteous without doing enough, with no protest in heaven at either exchange (2 Corinthians 5:21; Romans 8:1-2). God qualifies the self-disqualified, as with Gideon and Jeremiah, so do not count on your weakness but on your righteousness, run to God and not from Him, and be washed by the word.
+- **Foundation three: eternal life now** — John 3:16 is present tense, eternal life received with Jesus and not earned, the God-kind of life superior to Satan, sickness and oppression, patrolling the body. Forgiven people forgive easily, and bitterness, which fuels sickness, blockage and delay, loses its hold.
+- **The record: know you have it** — 1 John 5:8-13: God has given eternal life, the life is in His Son, and John wrote so that believers know without doubt that they have it; Christ in you brought His life with Him. Passed from death and darkness into life and marvellous light, sent as the Father sent the Son, with life without measure and life more abundantly (John 5:24, 26; Colossians 1:13, 27; 1 Peter 2:9; John 20:21).
+
+## Scripture references
+- Isaiah 53:1 — Who hath believed our report? and to whom is the arm of the Lord revealed? (named as Isaiah 53 and quoted repeatedly)
+- Matthew 23:9 — call no man your father upon the earth (quoted in substance)
+- Matthew 24:14 — this gospel of the kingdom shall be preached in all the world (quoted in substance)
+- Romans 5:7 — hardly will a righteous man die, yet for a good man some would dare to die (quoted in substance)
+- Matthew 19:16-22 — the young rich ruler who went away sorrowful (in substance)
+- Genesis 40:23 — the chief butler did not remember Joseph, but forgot him (in substance)
+- Genesis 41:14-16 — Pharaoh sent and called Joseph, and he interpreted the dream (in substance)
+- Deuteronomy 29:29 — the secret things belong unto the Lord, but the revealed things belong unto us (named and quoted)
+- Acts 26:16 — for this cause have I appeared unto thee, and of those things in the which I will appear unto thee (in substance; he retold Saul's encounter)
+- Galatians 1:12 — I neither received it of man, neither was I taught it, but by the revelation of Jesus Christ (quoted in substance)
+- Galatians 2:1-2 — fourteen years after I went up again to Jerusalem by revelation (named as Galatians chapter 2, quoted in substance)
+- Galatians 2:9 — James, Cephas and John gave to me and Barnabas the right hands of fellowship (in substance)
+- Ephesians 2:6 — hath raised us up together, and made us sit together in heavenly places in Christ Jesus (in substance)
+- 2 Corinthians 12:2 — such an one caught up to the third heaven (in substance)
+- Genesis 12:1 — get thee out of thy country unto a land that I will shew thee (quoted in substance)
+- Luke 1:31-35 — thou shalt conceive and bring forth a son, and the Holy Ghost shall come upon thee (in substance)
+- Matthew 11:2-6 — John in prison asked, Art thou he that should come? and Jesus answered, the blind receive their sight and the lame walk (in substance)
+- Isaiah 53:2 — he shall grow up as a tender plant, with no form nor comeliness and no beauty that we should desire him (quoted)
+- Isaiah 53:5 — he was wounded for our transgressions, and the chastisement of our peace was upon him (quoted in substance)
+- Psalm 22:1-2 — My God, my God, why hast thou forsaken me? I cry in the daytime, but thou hearest not (quoted)
+- Psalm 23:1-2 — The Lord is my shepherd; I shall not want. He maketh me to lie down in green pastures (quoted)
+- Luke 23:32-33 — there were also two other malefactors led with him to be put to death (in substance)
+- John 21:25 — if all that Jesus did were written, the world itself could not contain the books (in substance)
+- Daniel 8:22 — four kingdoms shall stand up out of the nation (in substance; he spoke of Daniel's four horns and world powers)
+- Genesis 20:1-2 — Abraham said of Sarah, She is my sister, and Abimelech took her (in substance)
+- Genesis 26:6-7 — Isaac dwelt in Gerar and said of Rebekah, She is my sister (in substance)
+- Genesis 46:5-7 — Jacob and all his seed came into Egypt (in substance)
+- Exodus 17:8-13 — Amalek fought with Israel in Rephidim, and Moses held up his hand (in substance)
+- Deuteronomy 7:1 — the Hittites and the other nations greater and mightier than thou (in substance)
+- Daniel 1:6-7 — Daniel, Hananiah, Mishael and Azariah were given Babylonian names (in substance)
+- Acts 25:11-12 — Paul appealed unto Caesar and was sent to Caesar (in substance)
+- Romans 3:29 — Is he the God of the Jews only? Is he not also of the Gentiles? (in substance)
+- 2 Corinthians 3:6 — the letter killeth, but the spirit giveth life (quoted in substance)
+- Acts 4:13 — they took knowledge of them, that they had been with Jesus (in substance)
+- Isaiah 54:1-3 — Sing, O barren; enlarge the place of thy tent; thou shalt break forth on the right hand and on the left (quoted)
+- Isaiah 53:3 — he is despised and rejected of men, a man of sorrows and acquainted with grief (quoted)
+- Matthew 26:56 — all the disciples forsook him, and fled (in substance)
+- Isaiah 53:4 — surely he hath borne our griefs and carried our sorrows, yet we esteemed him stricken, smitten of God (quoted)
+- John 20:1-2 — Mary Magdalene came to the sepulchre and saw the stone taken away (in substance)
+- Numbers 21:8-9 — make thee a fiery serpent and set it upon a pole, and every one that is bitten shall look upon it and live (in substance)
+- John 3:14-15 — as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up (quoted)
+- 2 Kings 9:30 — Jezebel painted her face and tired her head and looked out at a window (in substance)
+- 2 Corinthians 3:18 — we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image (quoted in substance)
+- Hebrews 5:14 — those who by reason of use have their senses exercised to discern both good and evil (quoted in substance)
+- Romans 1:16 — I am not ashamed of the gospel of Christ, for it is the power of God unto salvation to every one that believeth, to the Jew first and also to the Greek (named and quoted)
+- Jeremiah 32:27 — Behold, I am the Lord, the God of all flesh (quoted in substance)
+- Galatians 5:6 — neither circumcision availeth any thing, nor uncircumcision, but faith which worketh by love (in substance, run together with Colossians 3:11)
+- Colossians 3:11 — there is neither Greek nor Jew, circumcision nor uncircumcision, but Christ is all and in all (in substance)
+- 2 Corinthians 5:16-17 — henceforth know we no man after the flesh; if any man be in Christ, he is a new creature (named and quoted)
+- John 14:12 — greater works than these shall ye do, because I go unto my Father (named and quoted in substance)
+- Acts 8:5 — Philip went down to the city of Samaria and preached Christ unto them (quoted in substance; he said Acts 8:4)
+- Romans 10:9-10 — if thou shalt confess with thy mouth the Lord Jesus and believe in thine heart, thou shalt be saved (quoted in substance; he said Romans 10:8)
+- John 10:10 — I am come that they might have life, and that they might have it more abundantly (quoted in substance repeatedly)
+- John 3:16 — God so loved the world that he gave his only begotten Son, that whosoever believeth in him should not perish but have everlasting life (named and quoted)
+- Hebrews 13:8 — Jesus Christ the same yesterday, and to day, and for ever (named and quoted in substance)
+- Hebrews 9:12 — by his own blood he entered in once into the holy place, having obtained eternal redemption for us (quoted in substance; he said Hebrews chapter 10)
+- Hebrews 10:10 — we are sanctified through the offering of the body of Jesus Christ once for all (quoted in substance)
+- Acts 5:31 — him hath God exalted with his right hand to be a Prince and a Saviour, for to give repentance to Israel and forgiveness of sins (named and quoted repeatedly)
+- Revelation 1:5-6 — from Jesus Christ, the faithful witness and prince of the kings of the earth, who washed us from our sins in his own blood and made us kings and priests (named and quoted in substance)
+- Ephesians 2:2 — the prince of the power of the air, the spirit that now worketh in the children of disobedience (in substance)
+- 1 Corinthians 2:8 — had they known it, they would not have crucified the Lord of glory (in substance)
+- Acts 5:18-20 — they laid hands on the apostles and put them in prison, but the angel opened the doors and said, speak all the words of this life (read and quoted)
+- Acts 5:21-25 — they entered into the temple early in the morning and taught, and the men put in prison were found standing in the temple teaching the people (read)
+- Acts 3:6-8 — Peter said, In the name of Jesus Christ of Nazareth rise up and walk, and the lame man leaped (in substance; chapter named)
+- Acts 5:26-30 — we ought to obey God rather than men; the God of our fathers raised up Jesus, whom ye slew and hanged on a tree (read)
+- Acts 5:32 — we are his witnesses of these things, and so is also the Holy Ghost, whom God hath given to them that obey him (read)
+- Acts 5:34-39 — Gamaliel said, if this counsel be of men it will come to nought, but if it be of God ye cannot overthrow it (read)
+- Acts 13:38 — through this man is preached unto you the forgiveness of sins (named and quoted)
+- Ephesians 1:7 — in whom we have redemption through his blood, the forgiveness of sins, according to the riches of his grace (named and quoted)
+- Colossians 1:14 — in whom we have redemption through his blood, even the forgiveness of sins (named and quoted)
+- Hebrews 4:16 — come boldly unto the throne of grace, that we may obtain mercy and find grace to help in time of need (named and quoted in part)
+- 1 Timothy 6:16 — who only hath immortality, dwelling in the light which no man can approach unto (in substance)
+- 2 Timothy 1:9-10 — our Saviour Jesus Christ hath abolished death and brought life and immortality to light through the gospel (named, quoted in substance)
+- Romans 10:4 — Christ is the end of the law for righteousness to every one that believeth (in substance)
+- Romans 5:17 — they which receive abundance of grace and of the gift of righteousness shall reign in life by one, Jesus Christ (named and quoted in part)
+- Isaiah 54:13-14 — all thy children shall be taught of the Lord, and in righteousness shalt thou be established, far from oppression (named and quoted)
+- 1 Corinthians 1:30 — of him are ye in Christ Jesus, who of God is made unto us wisdom, and righteousness, and sanctification, and redemption (named and quoted)
+- Colossians 3:3 — ye are dead, and your life is hid with Christ in God (quoted in substance; chapter named)
+- Isaiah 54:17 — no weapon that is formed against thee shall prosper, and their righteousness is of me, saith the Lord (named by verse and quoted)
+- Romans 10:1-3 — my heart's desire is that they might be saved; they have a zeal of God but not according to knowledge, and have not submitted to the righteousness of God (read)
+- Galatians 2:11-14 — Paul withstood Peter to the face at Antioch, because he withdrew from eating with the Gentiles (in substance)
+- 2 Corinthians 5:21 — he hath made him to be sin for us, who knew no sin, that we might be made the righteousness of God in him (named and quoted)
+- Romans 8:1-2 — there is therefore now no condemnation to them which are in Christ Jesus, for the law of the Spirit of life hath made me free (in substance)
+- Judges 6:12 — the angel said unto Gideon, The Lord is with thee, thou mighty man of valour (in substance)
+- Judges 6:15 — Gideon said, my family is poor in Manasseh, and I am the least in my father's house (in substance)
+- Jeremiah 1:5-8 — before I formed thee in the belly I knew thee; be not afraid of their faces, for I am with thee (in substance)
+- Ephesians 5:26 — that he might sanctify and cleanse it with the washing of water by the word (in substance, run together with Psalm 119:9)
+- Psalm 119:9 — wherewithal shall a young man cleanse his way? by taking heed thereto according to thy word (in substance)
+- 1 John 5:8-13 — God hath given to us eternal life, and this life is in his Son; these things have I written that ye may know that ye have eternal life (read, with verse 13 also in the Passion Translation wording)
+- Colossians 1:27 — Christ in you, the hope of glory (in substance)
+- John 5:24 — he that heareth my word and believeth on him that sent me hath everlasting life and is passed from death unto life (named and quoted)
+- Colossians 1:13 — who hath delivered us from the power of darkness and translated us into the kingdom of his dear Son (named and quoted in part)
+- 1 Peter 2:9 — ye are a chosen generation, called out of darkness into his marvellous light (in substance)
+- John 5:26 — as the Father hath life in himself, so hath he given to the Son to have life in himself (named by verse and quoted)
+- John 20:21 — as my Father hath sent me, even so send I you (in substance)
+
+## Key quotes
+- "The gospel is the bedrock of Christianity, and yet the gospel is the most misunderstood."
+- "God has planned your destiny, Jesus has paid a price for it, and the Holy Ghost's duty is to guide you into it."
+- "The gospel is not any sermon that you hear Jesus inside."
+- "There is a nature of sin, and there is a product of that nature that manifests in people."
+- "You follow God by following men."
+- "Ministry is not grammar and age."
+- "The gospel comes by revelation."
+- "He cannot reveal the totality of Himself to you in one day."
+- "In this kingdom, it is light that separates men. The end-time church is a church of light; it is not age."
+- "That is why believing is a personal thing. You need to shift your life."
+- "Bitterness always cuts off people's heads."
+- "He is bigger than your trouble, bigger than your problem, and bigger than your circumstances."
+- "There is a way it can cage your brain, format you, and keep you going in one little light, and you will be fighting what you are supposed to embrace."
+- "A leading of God does not mean Satan will not fight you; that opposition confirms what God is saying."
+- "In this kingdom, the kingdom of light, the only way we survive is by beholding."
+- "Do not look down; look up and live."
+- "If you take your eyes off Jesus and you start looking at the symptoms, the symptoms will be multiplying."
+- "The work is on the field; be on the move."
+- "When you meet people, preach the gospel. Do not preach your church. Do not preach your man of God. Do not preach your denomination."
+- "The gospel does not contain power. The gospel does not have power. The gospel is the power."
+- "Anytime you hear the gospel, it warms your heart; it does not bring condemnation."
+- "You have that life now. This is the gospel. You have that life, present-tense reality."
+- "What kills people most of the time is the condemnation from their past."
+- "Follow your spirit; leave your mind, because your mind is connected to the flesh, your spirit is connected to God."
+- "Announce to people that their sins are forgiven. That is good news. Don't tell them how they are going to burn in hell."
+- "It takes a condemned man to condemn people."
+- "Righteousness in the New Testament means right standing before right living."
+- "Righteousness is a gift, and if it is a gift, that means somebody gave it to you. Jesus gave you his own righteousness."
+- "You are not even available to be oppressed, because your life is hid in Christ, and Christ in God."
+- "When brethren are having issues, pray for them first. If you pray for them, you can't fight them."
+- "He was made sin without committing anything. I also could not do enough righteousness by my effort; I was made righteous."
+- "Don't count on your weakness; count on your righteousness."
+- "We don't run from God to solve the problem of what is happening to us; we run to God."
+- "Forgiven people forgive easily."
+- "Eternal life is not a reward for your good work on earth. Eternal life came to you because Jesus gave it to you."
+- "That life is superior to Satan. That life is superior to sickness. That life is superior to any kind of demonic oppression."
+- "The life was not left in heaven waiting for the rapture. As Christ was coming to you by faith, he came into you with his life."

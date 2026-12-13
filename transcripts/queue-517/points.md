@@ -1,0 +1,96 @@
+# Notable Points — What to Know About Spiritual Warfare
+Speaker: Apostle Borngreat Clement · Uploaded 1 September 2025 · Preaching 01:12:15 – 03:14:06
+
+## Points
+- **Continuing the warfare series** — Last Monday's teaching on what to know about spiritual warfare continues. Warfare divides into two: the mental realm, which Paul dealt with in 2 Corinthians 10, and the Ephesians 6 realm of principalities.
+- **Mental warfare is the most deadly** — Pulling down imaginations and everything exalting itself against the knowledge of God is the first battlefield. Gross darkness is mindset, perception and ignorance: a demon cast out returns to a mind with no light of revelation, bringing seven worse.
+- **Strong in the Lord** — Ephesians 6:10 is the curriculum of spiritual warfare. Strength is strength in the revelation of the gospel, not in culture, certificates or earthly boasting; believers are already called to glory and virtue (2 Peter 1:3), but must learn to function in what they know.
+- **Glory risen, darkness covering** — Isaiah 60:1-2: arise and shine, for the glory is risen in present tense through Christ's resurrection, while darkness covers the earth as darkness of economy and darkness of insecurity. Believers are carriers of that glory.
+- **Ananias and the lordship atmosphere** — Acts 9 read verse by verse: Ananias fortified Damascus by intercession, so Saul fell and recognised the Lord on entry. A deposit of lordship in a person or territory can be picked up by others; Samuel at Naioth likewise struck Saul down from a distance.
+- **Calling, order and mercy** — God gave Saul's commission detail through Ananias, not directly: a calling must align with Scripture and be confirmed. The persecutor became "Brother Saul", so do not judge fallen children or let a witch kill you and then repent using your death as testimony.
+- **The wiles are deception, not power** — Ephesians 6:11: the wiles, the methodeia, are scheming, craftiness, gossip, betrayal and con tricks. A powerless devil convinces the powerful believer that he is powerful and makes him afraid.
+- **Standing on finished victory** — Ephesians 6:13-14: stand, having done all, on the Elder Brother's victory, not fighting for your own. By His stripes ye were healed (Isaiah 53:5); the believer is the righteousness of God in Christ, light of the world and a citizen of heaven.
+- **The blood is engaged by light** — 1 John 1:7: no text tells a believer to cover himself with the blood; walking in the light engages the blood to cleanse and defend. Invented weapons are unsustainable.
+- **Most holy faith** — Jude 1:20 and Romans 10:17: praying in the Holy Ghost charges faith, hearing the word feeds it, and doing kingdom works puts it in motion. Faith is motion, not emotion.
+- **Demons are not principalities** — Ephesians 6:12: demons possess flesh and blood and are cast out; principalities have their own bodies, own territories, and govern the pattern of a land. Princes are wrestled corporately, as Daniel joined his brethren in vigil and agreement prayer.
+- **Wrestling is pattern warfare** — Affliction, rumour and repetition are the princes' patterns; the prince of the power of the air works through media and rumour. Affliction shall not rise the second time: forgive, but do not forget.
+- **Unity multiplies angelic command** — One chases a thousand and two put ten thousand to flight, explained by legions of angels; brethren dwelling in unity generate what no familiar spirit can stand. Satan therefore fights couples, siblings and prayer partners.
+- **Jesus stepped down as Prince** — Revelation 1:5-6: the King of kings, who is not dieable, stepped down to the prince realm to fight the prince of this world prince-to-prince, washing believers in His blood and making them kings. Our life is hid with Christ in God.
+- **Vigilance and no place** — 1 Peter 5:8 and Ephesians 4:27: the roaring lion devours only those who believe he has power over them, and his whole agenda is a place, a heart through demons or a territory through principalities. Men ought always to pray.
+- **Bodyless demons, embodied princes** — Jude 1:6: fallen angels who left their estate lost their celestial body and need human or animal bodies and faculties; princes already have bodies. The sons of Sceva show demons are servants who obey the name, while princes negotiate covenants with men through culture.
+- **Know your enemy** — 2 Corinthians 2:11: Satan gets advantage through ignorance of his devices, including collaboration and title-seeking among ministers. Principles are seed: what is planted in a territory, family or ministry grows by pattern.
+- **Territory is given to men** — God told a bishop in America in 1982 to arise, go back to Africa and make His people rich, because Africa was his territory. God gives territory to some men, and a minister must know where he is sent.
+- **Demons have no legality** — Mark 16:17 and 1 Corinthians 6:17, 19: demons have no jurisdiction in a body that is the temple of the Holy Ghost and one spirit with the Lord, so they are ordered out. They need permission and an open door.
+- **A god to address a god** — Exodus 7:1: Moses was made a god unto Pharaoh because Egypt's system was principality-level power. Diana, shrine covenants, market curfews and python worship show princes ruling through culture; the spirit of antichrist is already in the world.
+- **Break family protocol** — Family covenants, the wife's-family nine-month and wedding-gown rules, a grandfather's thirteen wives, land and schooling patterns must be broken by the believer now subscribed to the kingdom of light. The first female professor, pilot or doctor in a family should expect war, and has already won before the battle.
+- **Angels minister from outside** — Hebrews 1:14 and Psalm 103:20: angels are servants outside the believer, as a security man does not sleep in the bedroom. Consciousness of their operation as commands are given makes them work.
+- **Archē over a territory** — Principality means archē, kingly rulership, distinct from dunamis and exousia at demon level. A prince over Africa now drives young men's earrings, plaited hair and conduct through music and repeated hearing, for faith cometh by hearing and the spirit behind a song works on the mind.
+- **Are you a slave?** — Deuteronomy 15:16-17: it is slaves whose ears are pierced, the slave free to go who chooses to stay with his master. Earring-wearing is a mark of belonging to a master, driven by the principality in the air, not mere fashion.
+
+## Scripture references
+- 2 Corinthians 10:4-5 — pulling down imaginations against the knowledge of God (cited as 10:1-5, quoted in substance)
+- Ephesians 6:10 — be strong in the Lord, and in the power of his might (named and quoted)
+- Isaiah 60:1-2 — arise, shine; darkness shall cover the earth (named as Isaiah 60, quoted in substance)
+- 2 Peter 1:3 — called to glory and virtue (chapter named, quoted in substance)
+- Matthew 12:43-45 — the returning demon brings seven worse (in substance)
+- 1 Samuel 19:23-24 — Saul struck down coming to Naioth (in substance)
+- Acts 9:4-17 — Saul, Ananias and the chosen vessel (read and quoted)
+- Acts 2:47 — the Lord added to the church daily (in substance)
+- Ephesians 6:11 — the wiles, methodeia, of the devil (quoted in substance)
+- Ephesians 6:13-14 — having done all, to stand (in substance)
+- Isaiah 53:5 — by his stripes ye were healed (in substance)
+- 2 Corinthians 5:21 — the righteousness of God in Christ (in substance)
+- Ephesians 2:14 — the middle wall of partition broken down (in substance)
+- Hebrews 4:16 — come boldly unto the throne of grace (in substance)
+- Matthew 5:14 — ye are the light of the world (in substance)
+- Philippians 3:20 — our citizenship is in heaven (in substance)
+- 1 John 1:7 — walking in the light, the blood cleanseth (in substance)
+- Jude 1:20 — building up yourselves on your most holy faith (quoted)
+- Romans 10:17 — faith cometh by hearing (quoted, and in substance at the close)
+- Ephesians 6:12 — we wrestle not against flesh and blood (quoted in part, throughout)
+- Daniel 2:17-19 — Daniel and his brethren in vigil and agreement (in substance)
+- Daniel 10:13 — the prince of Persia resisted three weeks (in substance)
+- Ephesians 2:2 — the prince of the power of the air (in substance)
+- Nahum 1:9 — affliction shall not rise up the second time (in substance)
+- Deuteronomy 32:30 — one chase a thousand, two ten thousand (in substance)
+- Matthew 26:53 — legions of angels (in substance)
+- Psalm 133:1 — brethren dwelling together in unity (in substance)
+- Psalm 119:130 — the entrance of thy words giveth light (in substance)
+- John 14:30 — the prince of this world (in substance)
+- Revelation 1:5-6 — prince of the kings of the earth, made us kings (named and quoted)
+- Ephesians 2:6 — seated with Christ (in substance)
+- 1 John 4:4 — greater is he that is in you (in substance)
+- Colossians 3:3 — our life is hid with Christ in God (in substance)
+- 1 Peter 5:8 — your adversary the devil, as a roaring lion (quoted in substance)
+- Ephesians 4:27 — neither give place to the devil (named and quoted)
+- Revelation 12:7-9 — Michael fought the dragon, no place in heaven (in substance)
+- Genesis 1:26-28 — the dominion mandate given to man (in substance)
+- Matthew 4:10-11 — the last Adam defeated Satan in temptation (chapter named, in substance)
+- Jude 1:6 — angels who kept not their first estate (named and quoted in substance)
+- Luke 18:1 — men ought always to pray (in substance)
+- 2 Corinthians 2:11 — not ignorant of his devices (named and quoted)
+- Acts 19:13-16 — the seven sons of Sceva (in substance)
+- Mark 16:17 — cast out devils (in substance)
+- 1 Corinthians 6:17 — joined to the Lord, one spirit (in substance)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (in substance)
+- Exodus 7:1 — I have made thee a god to Pharaoh (quoted in substance)
+- 1 John 4:3 — the spirit of antichrist already in the world (chapter named, in substance)
+- Deuteronomy 28:60 — the diseases of the Egyptians (in substance)
+- Colossians 1:13 — translated into the kingdom of light (in substance)
+- Hebrews 1:14 — ministering spirits sent forth to minister (named, not quoted)
+- Psalm 103:20 — angels hearkening to the voice of his word (named, not quoted)
+- Deuteronomy 15:16-17 — the slave's ear pierced (Leviticus and Deuteronomy named; true reference Deuteronomy, in substance)
+
+## Key quotes
+- "Mental warfare is the most deadly warfare, because gross darkness is the mindset, the perception and the ignorance in people."
+- "To be strong in the Lord is to be strong in the revelation of the gospel, not in culture, certificate or earthly things."
+- "Demons are not princes, and they are not principalities; demons are cast out, but princes are wrestled."
+- "The wiles of the devil are deception, not power: a powerless devil convinces the powerful believer that he is powerful."
+- "Standing is not fighting for your own victory; it is standing on the finished victory of your Elder Brother."
+- "There is no text that tells you to cover yourself with the blood; you engage the blood by walking in the light."
+- "Affliction shall not rise up the second time: forgive, but do not forget."
+- "The King of kings is not dieable, so He stepped down to the prince realm to fight a prince-versus-prince battle for you."
+- "Satan's whole agenda is a place: a heart through demons, or a territory through principalities."
+- "Demons have no jurisdiction and no legality in a body that is the temple of the Holy Ghost."
+- "You take a god to address a god."
+- "It is slaves whose ears they pierce. Are you a slave?"

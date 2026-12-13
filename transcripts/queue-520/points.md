@@ -1,0 +1,90 @@
+# Notable Points — Cultivating a Kingdom Heart Part 2
+Speaker: Apostle Borngreat Clement · Uploaded 5 September 2025 · Preaching 02:34 – 01:28:38
+
+## Points
+- **A teaching meeting, not a show** — Men in the end time do not love teaching; they love action, power and the breaking of chairs, but there is a higher realm. The spirit over the land is a spirit of religion, so God sent the light of apostolic teaching, and the root that withstands storm, tumult and peril is a root in God's word, gained by the price of study or by listening to those who have studied (Jeremiah 3:15).
+- **The four grounds** — Mark 4:1-8 read together: seed by the wayside, on stony ground, among thorns and on good ground. The series cultivates the heart of the kingdom, and this part stays with the wayside heart and its dangers, with the stony heart to follow.
+- **Availability is not a bribe** — People use availability in God's presence to intimidate God, and young ministers chase titles and associations while having no loyalty to any altar. The real template of prophetic ministry is not visions: prophets are builders, and a teaching ministry balances the prophetic so prophets do not drift to the wayside (Acts 13:1).
+- **The gift stays, the heart disconnects** — The gifts and calling of God are without repentance (Romans 11:29); God gives once and for all. What is missing is a heart connected to the Giver, and some disconnect from Him while still using the gift.
+- **Principalities seek partnership** — Principalities have no legitimate activity in the earth realm, so they look for people with legal rights and propose partnership, as Satan overheard the baptism voice (Matthew 3:17) and proposed stones to bread to the bread of life (Matthew 4:3; John 6:35). Man shall not live by bread alone (Matthew 4:4), and a wayside heart not in line with purpose would have fallen.
+- **Powers bring addiction** — After principalities come powers, whose work is addiction and pattern through the flesh, as with Indian hemp and repeated sexual sin. Paul found the law of God in his mind warring with another law in his flesh (Romans 7:23), until the law of the Spirit of life in Christ Jesus (Romans 8:2) defied both.
+- **Law, sin and death are a triplet** — What the law could not do, weak through the flesh (Romans 8:3): law-messages centre on sin and make people weak. Jesus dealt with all three together, blotting out the handwriting of ordinances and nailing it to His cross (Colossians 2:14), being made sin who knew no sin (2 Corinthians 5:21), and dying. He is the way, and no middle wall of partition remains (John 14:6).
+- **Danger one: gathering dust** — The wayside heart gathers dust, and dust is a picture of the flesh (Genesis 2:7), so such believers deliberately gather flesh, mix the masquerade and the ancestors with church, and in pain confess as if they never knew God, however godly their titles look.
+- **Danger two: full of noise** — A house by the wayside hears every vehicle at 1 a.m.; such hearts are full of noise, fear of the unknown and dreams called revelations, with no root in God's word and no serenity. Even Paul wrote "in a certain place" (Hebrews 2:6), so the exact reference is not compulsory, but understanding the scripture is. Purpose must guide whom you listen to, for the first prayer is not what to study but what your purpose on earth is.
+- **Danger four: the boundary heart** — The marginal heart, neither hot nor cold (Revelation 3:15-16), today this and tomorrow that, condemns the souls Jesus came to save, as with Zacchaeus (Luke 19:10) and the woman who washed His feet (Luke 7:37-38), instead of standing persuaded that nothing separates it from God's love (Romans 8:38-39). Churches and schools are opened from other men's templates, in Salem City and beyond, while the assignment is neglected.
+- **Hear only Him** — Balaam's donkey saw and spoke (Numbers 22:28), yet man made in God's image (Genesis 1:26-27) should hear God himself, and God can raise children from stones (Matthew 3:9), so He asks availability. His sheep hear His voice and not a stranger's (John 10:27; John 10:5); the Father said, "Hear ye him" (Matthew 17:5), as Moses promised (Deuteronomy 18:15).
+- **Glory already given** — The saints of old looked forward to this realm (Hebrews 11:40), believers are called to glory and virtue (2 Peter 1:3), the harvest is plenteous and labourers few (Matthew 9:37), and Jesus came to give life (John 10:10). The fertile heart stays its mind on God in perfect peace (Isaiah 26:3).
+- **The hierarchy of Ephesians 6** — Be strong in the Lord (Ephesians 6:10-12): principalities seek partnership and legal right, powers bring addiction, rulers of darkness legislate covenant rules signed by forefathers, and spiritual wickedness in high places execute death through human agents. Satan himself said "It is written", for he has his own written structure. Faith keeps looking unto Jesus (Hebrews 12:2), and the born-again man is already translated into God's kingdom (Colossians 1:13) and needs no second deliverance.
+- **Something in the air** — Satan is the god of this world and prince of the power of the air (2 Corinthians 4:4; Ephesians 2:2), dropping thoughts into minds so that family patterns of wife-beating, many wives and divorce repeat at a certain age. The cure is a heart not on the wayside, for that is where Satan operates; Jesus said to leave wheat and tares to grow until harvest (Matthew 13:30). Principalities bargain with ministers never to teach the seated position with Christ (Ephesians 2:6).
+- **Something rubbed on her** — The Samaritan woman (John 4:29), with no card or ordination, brought the whole city, for out of the believer's belly flow rivers of living water (John 7:38) and the new creation's past is wiped away (2 Corinthians 5:17). Rahab (Joshua 6:25) married Salmon and stands in the line of Obed, Jesse and David (Matthew 1:5-6); criticism cannot stop what God is doing. Mary persisted at the tomb where Peter left (John 20:17; Luke 24:5), and persistence makes heaven respond.
+- **Shallow, and open to visitors** — The boundary heart is not deep in Christ; the word of Christ must dwell richly in all wisdom (Colossians 3:16), for believers have not so learned Christ by church activity (Ephesians 4:20). The fifth danger is a heart accessible to unwanted visitors and every wind of doctrine (Ephesians 4:14): useless dreams, unnecessary relationships and unprofitable activities. In this kingdom we speak to see (Mark 11:23).
+- **The stony heart next** — The seed is fine but rock grows no crop; the superficial heart is firm and stubborn. God takes away the stony heart and gives a heart of flesh (Ezekiel 36:26), and never wants His people to keep the stony heart.
+
+## Scripture references
+- Jeremiah 3:15 — I will give you pastors after my heart (quoted in substance)
+- Mark 4:1-8 — the sower and the four grounds (named and read)
+- Acts 13:1 — prophets and teachers in the church (quoted in substance; he said Jerusalem, the text names Antioch)
+- Romans 11:29 — the gifts and calling of God are without repentance (named as Romans 11, quoted)
+- Matthew 3:17 — This is my beloved Son, in whom I am well pleased (quoted in substance)
+- Matthew 4:3 — If thou be the Son of God, command that these stones be made bread (named as Matthew 4, in substance)
+- John 6:35 — I am the bread of life (quoted in substance)
+- Matthew 4:4 — Man shall not live by bread alone (quoted in substance, twice)
+- Romans 7:23 — another law in my members, warring against the law of my mind (named as Romans 6 and 7, in substance)
+- Romans 8:2 — the law of the Spirit of life in Christ Jesus (quoted in substance)
+- Romans 8:3 — For what the law could not do, in that it was weak through the flesh (named and quoted)
+- Colossians 2:14 — Blotting out the handwriting of ordinances that was against us (named as Colossians 2; once said as 2:15, the words are verse 14)
+- 2 Corinthians 5:21 — He hath made him to be sin for us, who knew no sin (named, in substance)
+- John 14:6 — I am the way (quoted in substance)
+- Genesis 2:7 — man formed of the dust of the ground (quoted in substance)
+- Hebrews 2:6 — in a certain place (quoted in substance)
+- Revelation 3:15-16 — neither cold nor hot (quoted in substance)
+- Luke 19:10 — Zacchaeus; the Son of man is come to seek and to save (in substance)
+- Luke 7:37-38 — the woman washing His feet with her hair (in substance; his attribution of her kept)
+- Romans 8:38-39 — I am persuaded that neither death nor anything can separate us (quoted in substance)
+- Numbers 22:28 — Balaam's donkey saw the angel and spoke (in substance)
+- Genesis 1:26-27 — man in the image and likeness of God (quoted in substance)
+- Matthew 3:9 — God is able of these stones to raise up children (quoted in substance)
+- John 10:27 — My sheep hear my voice (quoted in substance)
+- John 10:5 — a stranger will they not follow (quoted in substance)
+- Matthew 17:5 — This is my beloved Son; hear ye him (quoted in substance)
+- Deuteronomy 18:15 — a prophet from among thy brethren; unto him ye shall hearken (quoted in substance)
+- Hebrews 11:40 — the saints of old looking forward to our realm (named as Hebrews 11, in substance)
+- 2 Peter 1:3 — called us to glory and virtue (quoted in substance)
+- Matthew 9:37 — The harvest truly is plenteous, but the labourers are few (quoted in substance)
+- John 10:10 — I am come that they might have life (quoted in substance)
+- Isaiah 26:3 — Thou wilt keep him in perfect peace, whose mind is stayed on thee (named and quoted)
+- Ephesians 6:10-12 — Be strong in the Lord; principalities, powers, rulers of darkness, spiritual wickedness (named and quoted)
+- Hebrews 12:2 — Looking unto Jesus (quoted in substance)
+- Colossians 1:13 — translated us into the kingdom of his dear Son (quoted in substance)
+- Ephesians 2:2 — the prince of the power of the air (quoted in substance, twice)
+- 2 Corinthians 4:4 — the god of this world (quoted in substance, blended with Ephesians 2:2)
+- Matthew 13:30 — Let both grow together until the harvest (quoted in substance)
+- Ephesians 2:6 — seated together in heavenly places in Christ Jesus (quoted in substance)
+- John 4:29 — Come, see a man, which told me all things (quoted in substance)
+- John 7:38 — out of his belly shall flow rivers of living water (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted in substance)
+- Joshua 6:25 — Rahab the harlot saved alive (in substance)
+- Matthew 1:5-6 — Salmon, Obed, Jesse, David (in substance)
+- John 20:17 — Touch me not; for I am not yet ascended (quoted in substance)
+- Luke 24:5 — Why seek ye the living among the dead? (quoted in substance)
+- Colossians 3:16 — Let the word of Christ dwell in you richly in all wisdom (quoted in substance)
+- Ephesians 4:20 — ye have not so learned Christ (quoted in substance)
+- Ephesians 4:14 — carried about with every wind of doctrine (quoted in substance)
+- Mark 11:23 — whosoever shall say to this mountain (quoted in substance, "If thou shalt say")
+- Ezekiel 36:26 — I will take away the stony heart, and give you a heart of flesh (named and quoted)
+
+## Key quotes
+- "The anointing cannot stop problems. In fact, it attracts problems into your life."
+- "What can make you withstand the storm in the midst of storm, tumult and peril? It is the root you have in God's word."
+- "The real template of prophetic ministry is not even in seeing visions. Prophets are builders."
+- "Principalities do not have legitimate activity in the earth realm, so they look for people who have a legality."
+- "The law has never been for man. The law is against you from day one."
+- "Any heart on the wayside is full of noise."
+- "The first thing you pray for is not God to show you what you are going to study in university; it is, 'What is my purpose on earth?'"
+- "Your purpose will guide you on who and who to listen to."
+- "We seem to have more zeal than the original Jesus, so that the souls we are to convert, we end up condemning them."
+- "Once you are born again, you are translated from the kingdom of darkness into the kingdom of God."
+- "If your heart is on the wayside, all these things can still work there, because that is the heart where Satan operates."
+- "The thought that is coming is not your thought."
+- "In this kingdom we say to see. If you want to see before you speak, you will die without seeing."
+- "God never wants you to have that stony heart."

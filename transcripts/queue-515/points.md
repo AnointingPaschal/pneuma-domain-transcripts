@@ -1,0 +1,115 @@
+# Notable Points — Cultivating a Kingdom Heart
+Speaker: Apostle Borngreat Clement · Uploaded 1 September 2025 · Preaching 00:53 – 01:50:54
+
+## Points
+- **The seed is constant; the heart is the variable** — From Mark 4:1-9, with Luke 8:11 identifying the seed as the word of God, this first part of the series takes only the seed that fell by the wayside. The stony ground and the good ground describe the posture and position of our hearts, the way we view and receive God's word, and the aim is to position the heart so the word penetrates, fertilises, germinates and roots before manifestation and testimony.
+- **The target of God's word is your heart** — Psalm 119:130: the entrance of thy words giveth light. Many long-time churchgoers can quote scripture yet collapse under opposition because the word never entered the heart, and fleshly emotion outweighs the spiritual archive. A developed human spirit rooted in the word makes a good recipient of the seed, and the Thursday meeting is for teaching, not prophecy and healing on demand.
+- **Characteristic one: a heart on the road** — The wayside heart's mind travels during the message, Bible reading and meditation, and the devil deliberately distracts it with tonight's food, colleagues, gowns and topics already "known". Knowing every topic without root leaves nothing to face the devil with on the evil day.
+- **The deliberate wayside attack chain** — A rough driver, then parking and security, then the wrong seat, then the choir and the pastor: anger rises from fifty to seventy to eighty percent, and the person connects only five minutes to the close. After five or ten years there is only foundation-boasting, with no partaking of healing, wealth, liberation or testimony.
+- **Doers, not hearers only** — James 1:22 in substance: hearkening to the word makes a doer. The heavy-traffic heart is full of garri and rice, urination, children's church, school-day joke-cracking and child-chasing in service, and the cure begins with a reconfiguration of attention.
+- **Programme the mind before you read** — His own cure is a short worship song and instrumentals before two hours of Bible study, putting the mind off wayside traffic and onto the song's highway so the word penetrates deeper. Everything about spirituality must be intentional and deliberate, because God is not a magician and the human spirit needs serious training; it applies to academics too.
+- **Meditation restricted to the book** — Joshua 1:8: this book of the law shall not depart out of thy mouth, but thou shalt meditate therein day and night. Occult and transcendental meditation on other material is contrasted with meditation whose source is God's word alone.
+- **Fifteen thoughts at once** — Rent due, gossip, late coming and calls in the compound fill the heart, and productivity is built, not a gift. The devil uses rootless regulars and pastors as experiments to weaken others, while a heart full of traffic thoughts is empty after shouting.
+- **Character over rhema** — Study to show yourself approved (2 Timothy 2:15 in substance); we are His workmanship, created in Christ Jesus (Ephesians 2:10). The teaching since January targets character and rebranding, not new rhema with zero character and head knowledge, for walking with God is a personal journey.
+- **A talking Christian is a practising Christian** — The body is the temple of the Holy Spirit (1 Corinthians 6:19 in substance), Himself took our infirmities (Isaiah 53:4 in substance), and all things are mine (1 Corinthians 3:21-22 in substance). Wayside brethren ever pray but never talk the reality, and non-reaction to the word shows religious programming.
+- **Wayside pastors and the wilderness** — Sermon rat race, the Bible tossed for preaching points and rootless confessions in sickness and debt mark the wayside pastor. Yet in the wilderness there is water (Isaiah 43:19-20 in substance) and the wilderness shall become a fruitful field (Isaiah 32:15 in substance) for the one who engages it instead of complaining.
+- **Faith must produce love** — Galatians 5:6 in substance: bitterness, complaint, gossip and criticism block the channel of prayer, and the same mouth that needs blessing cannot be used for complaint. Compassion, a unit of love added to faith, brings fast answers, while faith without love leaves people sick despite fasting.
+- **Wandering thoughts and the Android phone** — Biscuit, door, security, tyre and fifteen exits from the hall, plus phone chatting and other programmes in service, mark the restless wayside heart. Leave the phone locked in the car and bring a hard-copy Bible, for Jesus targeted the heart because the devil targets it.
+- **Guard the heart and its five gates** — Proverbs 4:23: keep thy heart with all diligence. The mind is porous but controllable, and the five senses are gates feeding it, so we walk by faith and not by sight (2 Corinthians 5:7 in substance).
+- **What you watch broadcasts into you** — Guard that gate deliberately in movies, comedy and the phone, because the realm and altar behind what you watch affect your brain. Football watching can absorb the soul: the mind is memory space, and player analysis occupies the space where scripture, wisdom and career knowledge should stay, though playing ball for exercise profits a little (1 Timothy 4:8 in substance). Gambling on football is an application of the wandering wayside heart.
+- **Films programme the imagination** — Africa Magic and foolish films plant images that become the basis of your talking years later, as with the wicked mother-in-law character. Deliberately reading biblical characters forms the imagination the other way, until Jesus walking on the sea shapes your own encounters.
+- **Till the heart ahead of time** — Worship songs before reading and prayer charge the atmosphere, and compassion in intercession makes the Holy Spirit trust you with information about people. A cultivated heart is receptive and selectively permeable, filtering discussion and picking up a verse mentioned in passing, as Hannah at Shiloh lived amid wickedness without being programmed by it and gave back the child she had waited for (1 Samuel 1:27-28 in substance).
+- **Stray thoughts are like stray bullets** — Thoughts can be transferred and generated, carrying immorality and anger atmospheres from one person to another. Men ought always to pray (Luke 18:1 in substance), for prayer shields the heart, keeps it busy and deprograms the mind from distraction.
+- **Altars programme people** — The herbalist illustration shows altars releasing things that programme people into madness and worsened sickness to keep them returning and paying. The wayside heart likewise explains the unfinished master's degree, the disorganised home and the unstable mind, while Isaiah 26:3 promises perfect peace to the mind stayed on God, and they that look unto Him are lightened (Psalm 34:5 in substance).
+- **Confession guides thought** — The mind is programmed to see what you say, as with banana and groundnut, oranges and suya. Quoting scripture fertilises you and takes the heart off the wayside, while idle talk and unfounded ideas have free passage in the wayside heart; the cure is deliberate focus, learning to keep thought on one thing for more than thirty minutes with a nursery-school humble heart.
+- **Pride is a wayside heart** — Fathers of faith intimidating others, refusing to say plainly "I am sick", and listing works before God instead of coming by "it is written" all show pride. The Bible says to pray for one another (James 5:16 in substance): go straight and humble yourself.
+- **The ever-cluttered heart cannot meditate** — No verse can gain ground in a heart busy thinking many things at once. Staying on John 3:16 word by word for hours brings inspiration and vision, as the word entered Ezekiel and lifted him up (Ezekiel 2:2 in substance), while hosted malice, offence and bitterness become witchcraft (Galatians 5:20) and possession.
+- **Understanding, not grammar** — The goal of every teaching is understanding, so the seed germinates in fertile ground and manifests in testimony; practical application, not exegesis and grammar, is the calling. In the wayside heart the word cannot mix with faith (Hebrews 4:2 in substance), and a word not understood cannot root, hence illustration.
+- **Characteristic two: trampling the seed** — Luke 8:5 in the Amplified Version: the seed fell beside the road and was trampled underfoot. Not valuing prophecy, not adding faith and not following it up crushes the seed, so Paul told Timothy to fight for his prophecy (1 Timothy 4:14 and 1:18 in substance), and the Apostle's own 2016 Enugu prophecy was not trampled and spread globally. The birds of the sky are demonic thought-strongholds of culture and tradition, and thought management is destiny control.
+- **Comedians and joking with scripture** — Bringing comedians to the pulpit and quoting "occupy till I come" (Luke 19:13 in substance) for laughter in the office trample God's word. The joy of the Lord (Nehemiah 8:10 in substance) is not supplied by a comedian, and two people carrying a dimension of God beat a crowd gathered by comedy, as one Philip turned Samaria upside down.
+- **Marking grammar instead of hearing** — The wayside heart disdains preachers and criticises their presentation and grammar rather than listening with rapt attention. It is not grammar that brought you to church; listen to the word, and give priority to the things of the Spirit.
+- **Two kinds of unbelief** — Unbelief from ignorance is cured by knowledge and teaching; unpersuadableness, which uses knowledge to argue, is cured by humbling yourself under the mighty hand of God (1 Peter 5:6 in substance). Faith cometh by hearing, and hearing by the word of God (Romans 10:17).
+- **Talking the word as a lifestyle** — The love child of a love God confesses in the mirror: He will never leave me nor forsake me (Hebrews 13:5 in substance), the righteousness of God in Christ Jesus (2 Corinthians 5:21 in substance), a chosen generation (1 Peter 2:9 in substance), loved with everlasting love (Jeremiah 31:3 in substance), the Lord my light and my salvation (Psalm 27:1), the Lord my shepherd (Psalm 23:1), accepted in the Beloved (Ephesians 1:6 in substance). Speak healing on normal days, not only when sick, and bring the straying heart home to scripture instead of comedy, football and worry.
+- **Restrict your intake** — He produces content rather than consuming it, and warns against social-media noise and "type amen" mountain deception and those who patronise it. Many people have millions of ideas but never executed them; they stopped at receiving.
+- **Seed before kingdom growth** — Everywhere God intends to grow His kingdom, He must cast the seed of His word first (Luke 8:11). So mightily grew the word of God and prevailed (Acts 19:20 in substance): the word must grow mightily in the person first, not anger and not bitterness, because the word produces life.
+- **Danger one: full of dust** — The wayside heart copies every world system and trend, its mind unmanaged and its books unread; the neater your Bible is, the more it proves you do not read it. Knowledge activates grace (2 Peter 1:2 in substance), and mental warfare (2 Corinthians 10:5) must be distinguished from spiritual warfare (Ephesians 6:12) so you know where to work per time.
+- **Danger two: full of noise** — Pulpit and social-media noise, competition and title-chasing fill the wayside heart, yet Philip shook Samaria without a title (Acts 8:5-6 in substance). God can put glory in your life; you do not need a title, and do not copy the anointing, copy the lifestyle.
+- **Danger three: victim of accident** — Anything goes for the heart on the road: parties, wrong relationships and unconsulted business and investment, as in the Bitcoin and fraudsters story, and the cheapness of everybody being my friend. Consult God and the prophet, remembering Elisha's "Did not my spirit go with you?" to Gehazi (2 Kings 5:26 in substance), for a wayside heart does not go far.
+- **To be continued** — He closed still on the wayside heart, before getting to the stony ground: "This is the seed that fell by the way. It is a little chapter we read, but the explanation is deep."
+
+## Scripture references
+- Mark 4:1-9 — the sower sowed, and some fell by the way side (named and read)
+- Luke 8:11 — the seed is the word of God (named and quoted, twice)
+- Psalm 119:130 — the entrance of thy words giveth light (named and quoted)
+- Matthew 6:25 — take no thought for what ye shall eat (in substance)
+- James 1:22 — be ye doers of the word, and not hearers only (James named, in substance)
+- Joshua 1:8 — this book of the law shall not depart out of thy mouth; meditate therein day and night (named and quoted)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (in substance)
+- Ephesians 2:10 — we are his workmanship, created in Christ Jesus (named and quoted)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (in substance)
+- Isaiah 53:4 — surely he hath borne our griefs, and carried our sorrows (in substance)
+- 1 Corinthians 3:21-22 — all things are yours (in substance)
+- Isaiah 43:19-20 — water in the wilderness (in substance)
+- Isaiah 32:15 — the wilderness shall become a fruitful field (Isaiah named, in substance)
+- Galatians 5:6 — faith which worketh by love (in substance)
+- Proverbs 4:23 — keep thy heart with all diligence (named and quoted)
+- 2 Corinthians 5:7 — we walk by faith, not by sight (Paul named, in substance)
+- 1 Timothy 4:8 — bodily exercise profiteth little (in substance)
+- Malachi — a verse mentioned in passing conversation and checked afterwards (book named only; the reference as heard is not identifiable, so no verse is listed)
+- 1 Samuel 1:27-28 — Hannah gave the child she had prayed for back to the Lord (in substance)
+- Luke 18:1 — men ought always to pray (in substance)
+- Isaiah 26:3 — thou wilt keep him in perfect peace, whose mind is stayed on thee (named and quoted)
+- Psalm 34:5 — they looked unto him, and were lightened (in substance)
+- James 5:16 — pray one for another (in substance)
+- John 3:16 — for God so loved the world, that he gave his only begotten Son (quoted and meditated word by word)
+- Ezekiel 2:2 — the spirit entered into me and set me upon my feet (Ezekiel chapter 2 named, in substance)
+- Galatians 5:20 — the works of the flesh, and witchcraft is there (named, in substance)
+- Hebrews 4:2 — the word preached did not profit, not being mixed with faith (Hebrews chapter 4 named, in substance)
+- Luke 8:5 — some fell beside the road, and it was trampled underfoot (named in the Amplified Version and quoted)
+- 1 Timothy 4:14 — neglect not the gift given by prophecy with the laying on of hands (in substance)
+- 1 Timothy 1:18 — war a good warfare by the prophecies (in substance)
+- Luke 19:13 — occupy till I come (in substance)
+- Nehemiah 8:10 — the joy of the Lord is your strength (in substance)
+- 1 Peter 5:6 — humble yourselves under the mighty hand of God (in substance)
+- Romans 10:17 — faith cometh by hearing, and hearing by the word of God (named and quoted)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (in substance)
+- 2 Corinthians 5:21 — made the righteousness of God in him (in substance)
+- 1 Peter 2:9 — a chosen generation, a peculiar people (in substance)
+- Jeremiah 31:3 — with everlasting love have I loved thee (in substance)
+- Psalm 27:1 — the Lord is my light and my salvation; whom shall I fear (quoted)
+- Psalm 23:1 — the Lord is my shepherd (quoted)
+- Ephesians 1:6 — accepted in the beloved (in substance)
+- Acts 19:20 — so mightily grew the word of God and prevailed (Acts chapter 19 named, in substance)
+- 2 Peter 1:2 — grace and peace be multiplied through the knowledge of God (in substance)
+- 2 Corinthians 10:5 — casting down imaginations and strongholds in the mind (named)
+- Ephesians 6:12 — we wrestle not against flesh and blood (named)
+- Acts 8:5-6 — Philip preached Christ in Samaria (Acts chapter 8 named, in substance)
+- 2 Kings 5:26 — did not mine heart go with thee (in substance)
+
+## Key quotes
+- "The basis of Christianity, the basis of life, is the word of God."
+- "The target of God's word is your heart."
+- "Before the word can begin to bring victory for you, at least it has to take root inside you."
+- "Everything about your spirituality must be intentional and deliberate, because God is not a magician."
+- "Walking with God is a personal journey."
+- "A talking Christian is a practising Christian."
+- "The same mouth that needs blessing cannot be used for complaint."
+- "In that your wilderness, there is water there; engage that water and there will be germination and a fruitful field."
+- "The problem is not that church, the problem is not God, the problem is not where you fellowship; the problem is your wayside heart of distraction."
+- "The mind of man is porous; it has no control, but you can control it."
+- "Your mind is like a memory space in your phone."
+- "Football has become the god of our generation."
+- "Prayer shields your heart; it keeps you busy; it deprograms your mind from a lot of distraction."
+- "Your confession produces your thought."
+- "The goal of every teaching is understanding."
+- "Witchcraft does not begin with the spirit of witchcraft; it starts with malice, it starts with offence, it starts with bitterness."
+- "You must start learning how to put your thought on one thing for more than thirty minutes."
+- "It is not grammar that brought you to church; listen to the word."
+- "Everywhere God intends to grow his kingdom, he must cast the seed of his word first."
+- "The word of God needs to grow in you mightily first — not anger, not bitterness."
+- "The neater your Bible is, the more it is proof that you do not read it."
+- "Do not copy my anointing; copy my lifestyle."
+- "Knowledge activates grace; assumption cannot bring anything in the kingdom."
+- "God can put glory in your life; you do not need a title."
+- "A wayside heart does not go far."
+- "My heart is not on the wayside."

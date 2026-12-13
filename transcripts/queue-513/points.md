@@ -1,0 +1,87 @@
+# Notable Points — Wonders of Praise
+Speaker: Apostle Borngreat Clement · Uploaded 1 September 2025 · Preaching 00:43 – 02:10:50
+
+## Points
+- **Do not force your uniqueness** — Every ministry has an instruction from above, and a dimension of God given to one man must not be forced on a generation. Pastors teaching to counter one another on social media is the fight that forcing uniqueness produces.
+- **Praise is a weapon, not a performance** — Praise is not what we do; praise is a weapon and a revelation, done with understanding rather than religiously. People dance at burials, traditional weddings, nightclubs and birthdays, yet mope in God's presence, then carry their problems to friends who can offer no spiritual service.
+- **By direction and revelation** — The church dances and praises not because it is the poorest or most rejected in town, but by direction and revelation, following the Lord's instruction during the fast to take up praise on the twentieth day. Something has been shifted from destinies in the praise, and eyes must be opened so the same demon does not return tomorrow.
+- **Criticising ministers and families** — Some ministers do not preach; their duty is criticising, seeing error in the body day and night, and some families operate at the same frequency. A demand of a generation rests on the man of God, who must watch his phases, humility and obedience rather than joke with destiny.
+- **Praise is God's habitat** — Psalm 22:3: God inhabits the praises of Israel. Praise is the only thing God cannot do for Himself, and a man praising himself is out of alignment; let people sing your song.
+- **Respect the gift in your life** — Ministers must not declare experiences they have not had, and believers must respect the gift of God in their own lives. Praise is a posture of heart, and the atmosphere of praise, as seen in other houses, is caught by revelation.
+- **Judges 1: who shall go up?** — After the death of Joshua, Israel asked who should go up first against the Canaanites (Judges 1:1-2). Joshua was not meant to take the land for them, just as the preacher can pray for students but cannot write their examinations; every promised land is full of giants, so hear God before starting.
+- **No signboard, God draws** — John the Baptist had no printing machine in the wilderness, yet Jerusalem went out to him (Matthew 3:5). The ministry came into the forest with no signboard or poster, refusing to do the Holy Ghost's work of drawing people whose destiny is tied to the house.
+- **Mind your business** — Things said carelessly put others in an atmosphere where it looks as if God has forgotten them. Insensitive questions and testimony talk must be handled with care, and people must not be detached from their personality by the opinions of others.
+- **The Lord they asked is Jesus** — Romans 10:9 and John 14:16: confessing the Lord Jesus is how a man is born again, and the Comforter, the Holy Ghost, now lives in the believer. Moses and Joshua are gone, but the vision cannot end, and the promised land still holds its Hittites and Amorites, met today as rent and waiting seasons.
+- **The brook will dry** — Elijah's brook Cherith dried, the ravens fed him, and God commanded a widow at Zarephath to sustain him (1 Kings 17:4-9). Brooks are seasonal, and so are opportunities and helpers; do not scatter resources or cut off destiny helpers in a brook season, for God changes the pattern and commands the next supply.
+- **Bloggers and the ancient pattern** — Jesus watched the widow's mite (Mark 12:41-44), and in today's blogger culture He Himself would be labelled a scammer. Stick to the ancient pattern of Scripture and do not let bloggers silence the unction; the choir's "not by power nor by might" (Zechariah 4:6) once carried a meeting into an atmosphere beyond the prepared teaching.
+- **Food and neighbourhood** — Hospitality is a secret: keep the pot on fire, feed everyone who comes, and set a table before the visitor (Psalm 23:5). Food has a mouth and speaks to the stomach; do not be an island, for neighbourhood relationship can save a life, as the parable of the man going to Jericho shows (Luke 10:30-37).
+- **Release sons, do not compete** — Philip was driven by persecution to Samaria and preached Christ with great miracles (Acts 8:5-8); that is how the church expands. Fathers must not fear releasing sons and branches, and sons must not compete with a father carrying heavy glory.
+- **God's tattoo and no condemnation** — Isaiah 49:16: God has imprinted a picture of His people on the palms of His hands, so do not condemn yourself or others for what is already on the body. The people others condemn are the people God called him to rescue, recovered by love with no condemnation (Romans 8:1), and wealth is also for winning souls.
+- **Who will go up for your family?** — Creation eagerly waits for the manifestation of the sons of God (Romans 8:19, cited as verse 22). Do not wait for the preacher to go up for your family; your own Hittite may be sickness, poverty, debt or habit, and a prophetic archive of words spoken over you must be kept, not treated carelessly.
+- **Childhood dreams and roots** — The dream is for an appointed time (Habakkuk 2:3): childhood sand-house building was not ordinary imagination. Service your roots, honour the pastor in whose house you grew up, and appreciate men, for a man who cannot appreciate men cannot appreciate God.
+- **Judah means praise** — Jacob blessed Judah as praise with the sceptre not departing (Genesis 49:8-10), and Moses spoke over Judah (Deuteronomy 33:7), so the people remembered the prophecy and sent Judah first. Jesus came from that lineage as Deliverer; let praise go first, especially at a crossroads, as Paul and Silas demonstrated in prison (Acts 16:25-26).
+- **Hidden in Christ** — "My life is hid in Christ, and Christ in God" (Colossians 3:3): before an enemy touches the believer, he must touch Christ. In this ministry there is no emergency, members are taught not to fall sick, and praise going ahead clears the way into harvest, even where there was no vacancy.
+- **Praise to God, not to men** — Praise is offered to the Lord, the ever-present help in trouble (Psalm 46:1), not to men. "Give unto the Lord, O ye mighty, give unto the Lord glory and strength" (Psalm 29:1); God may use a man to bless you, but praise for the gift of men goes to God first, lest the brook of human channels dry.
+- **Something good from Nazareth** — Despite a family background of alcohol, something good came out of that Nazareth (John 1:46) by grace, not by a praying mother. Family patterns must be queried and fought, not covered, for some inherit stinginess and struggle down the line.
+- **David danced before his Father** — David removed the royal garment and danced before the Lord, mocked by Michal (2 Samuel 6:14-22). Praise is experiential: those God lifted from nobody to somebody dance before their Father, with modesty kept on praise Sundays.
+- **No strange incense** — Exodus 30:8-9: Aaron burned perpetual incense, and no strange incense was to be offered. Incense is the type of praise; God specified its ingredients and priests, so believers must not offer masquerade or bar-style dance, hidden agendas, or praise only for what God will do, but praise Him for who He is.
+- **Result one: God takes over the battle** — Second Chronicles 20:12, 17 and 22-23: "Neither know we what to do: but our eyes are upon thee"; "Ye shall not need to fight"; and when they began to sing and praise, the Lord set ambushments against the enemy. Praise makes God take over the battle and gives claimed victory; the believer becomes a spectator in his own battle.
+- **Result two: prison doors open** — Acts 16:25-26: Paul and Silas praising, the prison shaken and doors opened. Prison doors open when praise is raised, without querying or complaining to God.
+- **Result three: vengeance through high praise** — Psalm 149:6-7: high praises in the mouth and a two-edged sword in the hand, to execute vengeance and punishments. The word of God must be inside the praise; begging songs are not praise, and commanded helpers, like the commanded ravens, meet the man who praises, as God never leaves nor forsakes and supplies all need (Hebrews 13:5; Philippians 4:19).
+- **Result four: barriers sink** — Joshua 6:20-22: the priests blew, the people shouted, the wall sank flat and every man went straight up into the city, Rahab's house spared. Barriers between a person and the husband's house, promotion, family peace and the next level are destroyed and sink in praise.
+- **Result five: mockers silenced** — Every mocker goes into silence when praise and dance take place (2 Samuel 6:20-22), as Michal's mocking of David's dancing ended in silence.
+
+## Scripture references
+- Psalm 22:3 — thou that inhabitest the praises of Israel (named and quoted, twice)
+- Judges 1:1-2 — after the death of Joshua, who shall go up first; Judah shall go up (named and quoted)
+- Matthew 3:5 — then went out to him Jerusalem, and all Judaea (in substance)
+- Romans 10:9 — confess with thy mouth the Lord Jesus (quoted in part)
+- John 14:16 — I will pray the Father, and he shall give you another Comforter (in substance)
+- 1 Kings 17:4-9 — ravens commanded, the brook dried up, a widow commanded at Zarephath (quoted and in substance)
+- Mark 12:41-44 — Jesus watching the widow's mite (in substance)
+- Zechariah 4:6 — not by might, nor by power, but by my spirit (quoted in a choir line)
+- Psalm 23:5 — thou preparest a table before me (quoted in part)
+- Luke 10:30-37 — the man going to Jericho and who his neighbour is (in substance)
+- Acts 8:5-8 — Philip went down to Samaria and preached Christ (named and in substance)
+- Isaiah 49:16 — I have imprinted a picture of you on the palm of each of my hands (quoted, Amplified wording on screen)
+- Romans 8:1 — no condemnation (in substance)
+- Romans 8:19 — the manifestation of the sons of God, eagerly waited for (named as Romans 8:22, quoted in substance)
+- Habakkuk 2:3 — the vision is for an appointed time (in substance)
+- Genesis 49:8-10 — Judah, praised by his brethren; the sceptre shall not depart (in substance)
+- Deuteronomy 33:7 — Moses' blessing on Judah (in substance)
+- Acts 16:25-26 — Paul and Silas praising, prison doors opened (named and quoted, repeatedly)
+- Colossians 3:3 — your life is hid with Christ in God (quoted in substance)
+- Psalm 46:1 — a very present help in trouble (in substance)
+- John 19:26-27 — woman, behold thy son (in substance, jocularly)
+- John 1:46 — can there any good thing come out of Nazareth (in substance, adapted)
+- 2 Samuel 6:14-22 — David dancing before the Lord and mocked by Michal (narrated, and verses 20-22 named)
+- Psalm 29:1 — give unto the Lord, O ye mighty, glory and strength (named and quoted)
+- Exodus 30:8-9 — perpetual incense; ye shall offer no strange incense (named and quoted)
+- 2 Chronicles 20:12 — neither know we what to do: but our eyes are upon thee (named and quoted)
+- 2 Chronicles 20:17 — ye shall not need to fight in this battle (named and quoted)
+- 2 Chronicles 20:22-23 — when they began to sing and to praise, the Lord set ambushments (named and quoted)
+- Psalm 149:6-7 — high praises in their mouth, to execute vengeance (named and quoted, twice)
+- Psalm 23:4 — the valley of the shadow of death (in substance)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (in substance)
+- Philippians 4:19 — my God shall supply all your need according to his riches (in substance)
+- Joshua 6:20-22 — the people shouted, the wall fell down flat, Rahab spared (named and quoted)
+
+## Key quotes
+- "Praise is not just what we do; praise is a weapon."
+- "Praise is not what we do; praise is a revelation."
+- "We are not dancing because we are the poorest in town."
+- "Praise is the only thing that God cannot do for Himself."
+- "Every promised land is full of giants."
+- "Do not force your uniqueness on the masses."
+- "The brook will always dry, because brooks are not natural rivers."
+- "Food has a mouth; do not talk on behalf of food."
+- "Do not be an island."
+- "Your own Hittite may not be the Canaanite."
+- "Let praise go first."
+- "Before you touch me, you must touch Christ."
+- "We do not offer praise to men."
+- "Praise makes God take over our battle and give us claimed victory."
+- "Prison doors open when praise is raised."
+- "God executes vengeance through the high praise of His people."
+- "Barriers between people and their promised land sink when praise takes place."
+- "Every mocker goes into silence when praise and dance take place."

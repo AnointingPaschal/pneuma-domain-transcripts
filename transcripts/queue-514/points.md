@@ -1,0 +1,116 @@
+# Notable Points — What to Know About Spiritual Warfare
+Speaker: Apostle Borngreat Clement · Uploaded 1 September 2025 · Preaching 00:43 – 01:57:04
+
+## Points
+- **Disobedience is a warfare strategy** — You cannot come to church and, even in God's presence, be disobedient to ushers. The devil looks for a strategy to deal with people: hate your man of God, bypass protocol, and under that atmosphere nothing will happen to you. Heaven is organised, and if you disobey authority you are wasting your time.
+- **The written word and the man are the same** — 2 Corinthians 10:1-3 is the main text: Paul in his letter is Paul present, talking by the Spirit. Though we walk in the flesh, we do not war after the flesh.
+- **The flesh is a carrier, not the enemy** — We have this treasure in earthen vessels (2 Corinthians 4:7); the outer man clothes and carries the inner man, so feed, maintain and keep the body healthy. God wishes you to prosper and be in health as your soul prospers (3 John 1:2) — body, soul and spirit must all be attended to.
+- **God restores time** — Joel 2:25 in substance: God does not restore money or cars; He restores what was eaten in time, because time is an entity the enemy works with, and God works with time and chance (Ecclesiastes 9:11).
+- **Mental warfare and spiritual warfare** — 2 Corinthians 10 is more of the mental, soulish realm; Ephesians 6:12 is the spiritual realm, and the two combine. Satan's wiles are his methodeia, his method and strategy.
+- **Recognise greater grace** — John the Baptist said of the coming One, "I am not worthy" (Matthew 3:11). A true man of God recognises bigger graces and submits to men he should honour; a man who recognises nobody greater is puffed up.
+- **Egypt mentality takes longest to remove** — One night of vengeance in Egypt killed every firstborn and Israel came out (Exodus 12:29), but forty years could not remove the Egypt mentality. Mental warfare, Satan's programming of the mind, is harder than satanic power.
+- **Priesthood before kingship** — You are a kingdom of priests and kings (Revelation 1:6). No man can activate your priesthood except you yourself; priesthood of the word and of prayer gives birth to the kingly anointing, and fasting is part of it.
+- **Manipulation is witchcraft** — Though we live in the natural realm, we do not wage a military campaign employing human weapons or manipulation. "Touch my head small" is physical manipulation; ignorance in the mental realm destroys a person in a way a touch cannot fix, and you do not cast out thoughts easily.
+- **Strongholds are thought patterns** — Our spiritual weapons are energised with divine power to dismantle the defences behind which people hide (2 Corinthians 10:4). Strongholds are not external demons but mental patterns such as fear; speaking God's word raises light from the spirit and pulls them down.
+- **One flesh, one self** — Two become one (Genesis 2:24), so insulting your husband or wife is insulting yourself. Fleshly methods — quarrelling, frowning, not greeting — lose not only that fight but money, contracts and marital doors.
+- **The supply of the Spirit differs** — Philippians 1:19: the supply differs by situation, growth and sensitivity. Daniel's supply in the lions' den was fear upon the lions (Daniel 6:22); Samson's was might to tear the lion (Judges 14:5-6). Do not force another person's method.
+- **Warfare through spoken words** — "I shall not die, but live" (Psalm 118:17); He shall supply all my need (Philippians 4:19); no enchantment or divination against me (Numbers 23:23); they shall lay hands on the sick and they shall recover (Mark 16:18). Mighty through God means mighty through the word.
+- **Light must meet light** — God is light (1 John 1:5) and you are the light of the world (Matthew 5:14). The spirit of man is the candle of the Lord (Proverbs 20:27); charge it with light by study (2 Timothy 2:15), and sit where God can reach you (Psalm 110:1).
+- **Hearing forms strongholds** — Faith cometh by hearing (Romans 10:17), so six months of devil- and problem-focused ministry forms a stronghold. Christ lives inside you (Galatians 2:20), so "Pass me not" contradicts the written word that He will never leave you nor forsake you (Hebrews 13:5).
+- **Confess the written word above symptoms** — By His stripes I am healed (Isaiah 53:5; 1 Peter 2:24); I am the righteousness of God in Christ Jesus (2 Corinthians 5:21); I and the children God has given me are for signs and wonders (Isaiah 8:18). Speaking your reality over the natural realm is the good fight of faith (1 Timothy 6:12), for His words are spirit and life (John 6:63).
+- **Build up yourself** — Build up yourselves on your most holy faith, praying in the Holy Ghost (Jude 1:20). Satan is the god of this world (2 Corinthians 4:4) and cannot be fought through the flesh; that which is born of the Spirit is spirit (John 3:6), and all warfare is assessed from the spirit realm.
+- **You are not the fighter** — Most spiritual fight is angels versus demons. Daniel prayed in Babylon while the prince of Persia withstood the angel twenty-one days until Michael came (Daniel 10:12-13); prayer energises angels, and your shouting is not what makes it work.
+- **Know the strength of your calling** — Elisha saw what his servant could not (2 Kings 6:16-18) and received the double portion by seeing Elijah go (2 Kings 2:9-10). Elijah's strength was mantle and power, Elisha's was vision; know your own.
+- **God does not run shifts** — He neither sleeps nor slumbers (Psalm 121:3-4), so pray by faith and sleep while God works. Casting down imaginations and bringing every thought into captivity (2 Corinthians 10:5) is mental warfare cured by light, not shouting.
+- **Growth ends what binding cannot** — Meditating on "I lie not in Christ" (Romans 9:1) produces sincerity; when you ought to be teachers (Hebrews 5:12), deliberate study is expected. Look unto Jesus (Hebrews 12:2); the word of His grace builds you up and gives you an inheritance (Acts 20:32).
+- **Stand in the evil day** — We wrestle not against flesh and blood but against principalities and powers (Ephesians 6:12). Take the whole armour, one armour, to withstand in the evil day and, having done all, to stand (Ephesians 6:13); take heed lest you fall (1 Corinthians 10:12), and do not mock others in their evil day.
+- **Events are recorded** — Abel's blood cried from the ground (Genesis 4:10); familiar spirits record every event of a life, and seeds sown are replayed years later. Men ought always to pray (Luke 18:1) — not begging God to come down, but acting on earth for heaven, since the Holy Ghost lives in you.
+- **Be strong in the Lord** — Ephesians 6:10 is the first concept of spiritual warfare: strength in the Lord and the power of His might, not in a serious face, shouting, title or long fasting. The armour (Ephesians 6:14-19) is God's word about Satan as a defeated foe; praying for the leader is big meat, for ninety percent of the church's prayer for the leader is not an error.
+- **Jesus is your elder brother** — "Go and tell my brethren" (John 20:17): He is the Firstborn and your elder brother, not your neighbour, so report trouble to Him as family. It is not by power nor by might (Zechariah 4:6), and nothing shall by any means hurt you (Luke 10:19).
+- **Stand against the wiles** — The wiles of the devil (Ephesians 6:11) are his methodeia, his scheme: deception, excuse-making, urgent-money pressure, and convincing believers he is powerful when he is powerless. Standing against is holding position on the finished work, not going against him in the flesh.
+- **Stand on a written word** — None shall lack her mate (Isaiah 34:16); He will never leave you nor forsake you (Hebrews 13:5); eternal redemption obtained once for all (Hebrews 9:12; 10:10); of those the Father has given Me I lose none (John 6:39); I will multiply them and none shall be small (Jeremiah 30:19); no weapon formed against you shall prosper (Isaiah 54:17). No amount of prayer points can change that stand.
+- **Two things to stand on** — Stand on what Christ has done, the finished work, and stand on the knowledge of who you are. Having done all to stand, still stand: you are not sitting, not falling, not sleeping, not backing up.
+
+## Scripture references
+- 2 Corinthians 10:1 — Paul beseeching by the meekness and gentleness of Christ (quoted)
+- 2 Corinthians 10:2 — that I may not be bold when present against those who think we walk after the flesh (quoted)
+- 2 Corinthians 10:3 — though we walk in the flesh, we do not war after the flesh (quoted repeatedly, also in other renderings)
+- 2 Corinthians 4:7 — treasure in earthen vessels (in substance)
+- 3 John 1:2 — prosper and be in health, even as thy soul prospereth (in substance)
+- Joel 2:25 — restore the years the locust has eaten (in substance)
+- Ecclesiastes 9:11 — time and chance (in substance, phrase only)
+- Ephesians 6:12 — wrestle not against flesh and blood, but against principalities and powers (named, then quoted)
+- Matthew 3:11 — John the Baptist: I am not worthy (in substance)
+- Exodus 12:29 — every firstborn in Egypt smitten (in substance)
+- Revelation 1:6 — a kingdom of priests and kings (in substance)
+- 2 Corinthians 10:4 — weapons not carnal, mighty through God to pulling down strongholds (quoted repeatedly)
+- Genesis 2:24 — two shall become one flesh (in substance)
+- Mark 16:15 — Go ye into all the world (in substance; cf. Matthew 28:19)
+- Philippians 1:19 — this shall turn to my salvation by the supply of the Spirit (named and quoted)
+- Daniel 6:22 — God shut the lions' mouths (in substance)
+- Judges 14:5-6 — Samson tore the lion (in substance)
+- Psalm 118:17 — I shall not die, but live (in substance)
+- Philippians 4:19 — God shall supply all your need (in substance)
+- Numbers 23:23 — no enchantment or divination against Jacob (in substance)
+- Mark 16:18 — they shall lay hands on the sick, and they shall recover (in substance)
+- 1 John 1:5 — God is light (in substance)
+- Matthew 5:14 — ye are the light of the world (in substance)
+- Psalm 110:1 — sit thou at my right hand (in substance)
+- Proverbs 20:27 — the spirit of man is the candle of the Lord (named and quoted)
+- 2 Timothy 2:15 — study to shew thyself approved (in substance)
+- Romans 10:17 — faith cometh by hearing (in substance)
+- Galatians 2:20 — Christ liveth in me (in substance; cf. Colossians 1:27)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (in substance)
+- Isaiah 53:5 — by his stripes we are healed (in substance)
+- 1 Peter 2:24 — by whose stripes ye were healed (in substance)
+- 2 Corinthians 5:21 — the righteousness of God in Christ (in substance)
+- Isaiah 8:18 — I and the children God has given me are for signs and wonders (in substance)
+- 1 Timothy 6:12 — fight the good fight of faith (in substance)
+- John 6:63 — the words I speak are spirit and life (named and quoted)
+- Jude 1:20 — building up yourselves on your most holy faith, praying in the Holy Ghost (in substance)
+- 2 Corinthians 4:4 — the god of this world (named, in substance)
+- John 3:6 — that which is born of the Spirit is spirit (named and quoted)
+- Daniel 10:12-13 — the prince of Persia withstood twenty-one days until Michael came (in substance)
+- 2 Kings 6:16-18 — they that be with us are more than they that be with them (in substance)
+- 2 Kings 2:9-10 — if thou see me go, the double portion (in substance)
+- Psalm 121:3-4 — he that keepeth thee will not slumber nor sleep (in substance)
+- 2 Corinthians 10:5 — casting down imaginations, bringing every thought into captivity (quoted)
+- Romans 9:1 — I lie not in Christ (named)
+- Hebrews 5:12 — when ye ought to be teachers (in substance)
+- Hebrews 12:2 — looking unto Jesus (in substance)
+- Acts 20:32 — the word of his grace, able to build you up (named and quoted)
+- Ephesians 6:13 — take the whole armour, withstand in the evil day, having done all, to stand (quoted)
+- 1 Corinthians 10:12 — take heed lest he fall (in substance)
+- Genesis 4:10 — the voice of thy brother's blood crieth from the ground (in substance)
+- Luke 18:1 — men ought always to pray (in substance)
+- Ephesians 6:10 — be strong in the Lord, and in the power of his might (quoted repeatedly)
+- Ephesians 6:14-19 — stand therefore, the armour, praying always, and for me that utterance may be given (quoted)
+- Luke 10:19 — nothing shall by any means hurt you (in substance)
+- John 20:17 — go to my brethren (in substance)
+- Zechariah 4:6 — not by might, nor by power, but by my spirit (in substance)
+- Ephesians 6:11 — put on the whole armour, stand against the wiles of the devil (quoted)
+- Isaiah 34:16 — none shall lack her mate (in substance)
+- Hebrews 9:12 — eternal redemption (in substance; he cited Hebrews chapter 10)
+- Hebrews 10:10 — sanctified once for all (in substance)
+- John 6:39 — of all the Father has given me I should lose nothing (in substance)
+- Jeremiah 30:19 — I will multiply them, and they shall not be few (in substance)
+- Isaiah 54:17 — no weapon formed against thee shall prosper (in substance)
+
+## Key quotes
+- "Heaven is so organised that if you disobey authority, you are wasting your time."
+- "Though we walk in the flesh, we do not war after the flesh."
+- "God does not restore money; He restores what was eaten in time."
+- "No man can activate your priesthood except you yourself."
+- "Manipulation is witchcraft."
+- "Strongholds are not external demons; they are mental thought patterns, and speaking God's word pulls them down."
+- "The supply of the Spirit differs by situation, so do not force another person's method."
+- "Light must meet light for interaction with God."
+- "You are not the fighter; the fight in the spirit realm is angels versus demons."
+- "God is on duty twenty-four hours; He does not run shifts."
+- "Growth ends what binding cannot."
+- "Every man has an evil day, so do not mock those in theirs."
+- "Be strong in the Lord, and in the power of His might — not in your shouting, your title or your long fasting."
+- "Jesus is not your neighbour; He is your elder brother."
+- "The devil is powerless, but his scheme is to convince you he is powerful."
+- "Stand on what Christ has done, and stand on the knowledge of who you are."
+- "Having done all to stand, still stand: you are not sitting, not falling, not sleeping, not backing up."
