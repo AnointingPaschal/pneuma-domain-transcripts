@@ -1,0 +1,109 @@
+# Corrections / uncertain decodes — Queue 542
+Caption quality: teaching captions in Nigerian English and Pidgin with systematic mishearings decoded by sense throughout — borehole for "ball hole", shot put and javelin, lawn tennis, herbalists, jurisdiction, prophetic unction, venue, coffins, knighthood, Papa Hagin, Eckankar, Pneuma Domain for "human domain", pharmacognosy, Nsukka, PFN, Omega Fire Ministry. 88 [unclear] markers remain, mostly names, places and short garbled clauses. Flagged below by span, never silently guessed.
+
+## Span A (00:00–40:00)
+- 00:09 "PG host" — postgraduate hostel governor, University of Nigeria (UNN); exact office wording uncertain (skipped segment anyway).
+- 00:24 "don't go and bless Mosul with governor" — unintelligible joke, skipped.
+- 03:45 "Bishop Pedo" — mentor bishop's name unclear; draft "Bishop [unclear]". Do not guess (possibly a Nigerian bishop he listens to Sundays 6 a.m.).
+- 04:02 "Barack Junction" rendered Barracks Junction (Enugu) — probable, flagged.
+- 04:05 "Once he sees pop" — unclear; draft [unclear].
+- 09:43 commandments arithmetic: caption "ten commandment and the other 620... 630" rendered as spoken (traditional total is 613); kept as his figures.
+- 13:11-13:22 "I like car the blood of Jesus is in vain... gimmies" rendered by sense ("as if the blood of Jesus is in vain... gimmicks").
+- 13:25 daughter "cheesy" rendered Chizzy — name uncertain.
+- 13:52 "ion bender" rendered Iron Bender (song/title uncertain).
+- 14:16 "evangel theological et seminary" rendered Evangel Theological Seminary — probable.
+- 14:36 "guj bureau" — man's workplace unclear; draft [unclear] bureau.
+- 14:44-14:56 crusade place names ("inu Iodo"), Bible-school registry/ranking — unclear.
+- 15:10, 15:28 "gole" — clothing/religious item unclear (goggle?); draft [unclear].
+- 15:35-16:00 band names Davidido/Ojo/Daddy Mo(yo) — skipped segment.
+- 17:04 project place "Ki" — unclear (Kogi?); draft [unclear]. "ball hole" confidently borehole throughout.
+- 17:30 borehole men's offer wording partly unclear; rendered by sense.
+- 19:19-19:31 water-tanker source wording rendered by sense.
+- 20:09 "short boot, javeine" = shot put, javelin; "long tennis" = lawn tennis; "draft" = draughts.
+- 20:55 "on the pit" rendered on the pulpit; child gender pronouns inconsistent in captions, rendered he/him after first lines (caption mixes she/he; ~20:52 "toss"?). Flag.
+- 21:21 "Apostle Bri" rendered Apostle Borngreat (speaker evidence).
+- 22:10 "institution that Jesus car" — unclear; draft [unclear].
+- 23:15 "trust God mushiously. Follow Vicki" — partly unclear; draft "trust God [unclear]".
+- 23:42 "juridation" = jurisdiction.
+- 24:36 uncle "drag trailers in Ibado" rendered drove trailers in Ibadan.
+- 25:27 "halist" rendered herbalists; "collect foul" = collect fowl.
+- 25:44 "I was in PA" rendered Port Harcourt (PH) — probable, flagged.
+- 26:35 "sismon" — film-script location wording rendered by sense.
+- 27:58 "I'm seeing 14 as well" — unclear figure; draft [unclear].
+- 29:24 King James sentence fragment — draft [unclear] at break.
+- 29:37-30:30 governor/president anecdote: persons unnamed in captions; rendered without names. "28 years ago" kept as spoken.
+- 30:33-30:37 Islamic system term ("noby... ani") unclear; draft [unclear] system. "seiatic office" rendered seer office; "prophetic auction" = prophetic unction.
+- 31:12 "Rukabara" place unclear; "honor wife major wife general" rendered as spoken-ish list, uncertain.
+- 31:30 "trace you to ozie" place unclear; "bite" = bike.
+- 33:49 "baby Christian bequaring your oil" — unclear; draft [unclear].
+- 34:18-34:26 union/state names unclear ("push you to state why not why not").
+- 34:35 "married from an state" rendered Enugu State — probable from context (crossbreeding, Middle Belt contrast) but flagged uncertain.
+- 34:39 "in Kias they don't think far" — his home area name unclear; draft [unclear]. Benue/Plateau/Adamawa/Middle Belt clear.
+- 34:59 "mommy yog's house" — name unclear.
+- 35:28 design description ("10 people in the front a god") rendered by sense, uncertain.
+- 35:55 "ah it'sotic they do bony" — unclear; draft [unclear] x2.
+- 36:05 place "an" (Enugu?) unclear; 36:17 "one shoulder n car" unclear; 36:28 "mesmerized the head of witches and wizard of land" speaker unclear.
+- 36:51 "punishing cutting chair" — unclear (painting?); draft [unclear] cutting [unclear].
+- 37:52 "I'm very one of my sister" rendered by sense; "carbon copy" clear.
+- 38:22 "Justice Hassan Idoko" name as captioned, unverified; "Director of Budget Benue State" as captioned.
+- 38:54 "one saying forever and all those jagon" rendered by sense (names called him, jargons).
+- 39:25 "spirit of inco" — unclear; draft [unclear]. "went out" grammar illustration clear.
+- 39:53-39:59 closing lines partly unclear; span ends mid-sentence in captions.
+
+## Span B (40:00–01:10:00)
+- [40:03] opening fragment "doctors everything there house we have a port" — rendered by sense as the goat/charm illustration already in progress; exact opening words unrecoverable in this span.
+- [40:47–40:56] banana/apple/fridge-drink aside partly garbled; rendered by sense.
+- [41:10] "four beasts" rendered "faced beasts" (sense: dared/faced things).
+- [41:56–42:13] rainmaker/friend intervention story: pronouns and sequence partly garbled; rendered by sense, no names.
+- [43:04] "new metal" rendered "new mantle" (uncertain).
+- [44:46] "venom" = venue (confident by sense).
+- [46:17–46:20] "bunker and the millow generation" rendered "bunker and the mellow generation" (uncertain).
+- [47:06–47:13] "too quick to be taking go quicker oath you have replaced with" — [unclear] in draft.
+- [47:39–47:46] "pastor Mai triumph" — name [unclear]; "Triumph" retained as heard.
+- [48:36] "budgeting for coughing" = coffins (confident by sense).
+- [51:27] "went to a niche" — omitted/rendered by sense around Feb 3 Coaster instruction; figures 23m/24m, 300k, 250k, 50k as captioned (currency unstated, presumably naira).
+- [52:31] "give them night" rendered knighthood/knight (sense from politician comparison; uncertain but coherent).
+- [53:50] Paul "I write that you may know" — exact reference uncertain (Eph 1:17-18 / 1 John 5:13 / 1 Cor "know ye not"); flagged, not asserted.
+- [56:19] "mother in grace" rendered "mother-in-law [unclear]".
+- [57:57] "tithe card" from "tight card" (confident by sense).
+- [58:02] "I want you to cover" — [unclear] retained.
+- [58:42–58:48] "the host are married. The Bible say the host" — rendered by sense as nobody argued/they followed; exact words unrecoverable.
+- [58:53–59:01] "round they are there that produce those banner inuka" — "Inuka" name as heard, uncertain.
+- [59:50] "out of apostle chapter 12" — garbled; possibly Acts reference; not asserted in draft.
+- [1:00:20] village/place name after "of fant" — [unclear]; [1:00:26] "Nupi" = Nupe (sense); [1:00:46] "Amaja" market name [unclear].
+- [1:01:26] "Okiwi" place name — [unclear] in draft.
+- [1:02:31] "disappearing" baby remark partly garbled; [unclear] retained.
+- [1:04:05] "Papa Heagen" rendered Papa Hagin (Kenneth Hagin; sense confident, spelling as rendered).
+- [1:05:36] "hearing God in in G" — [unclear] retained.
+- [1:07:54] "eanka" rendered Eckankar [unclear] (religion of light and sound fits).
+- [1:09:02–1:09:08] father's school-of-health outcome and qualification ("have a Ju") — [unclear] retained; death/killing sequence as captioned.
+- Dates/figures as spoken: wedding 8:30–9:00, 7-minute wedding preaching, church 9 years, 500,000 consultation joke, Coaster Feb 3/5, 56 cars toward 300 before 50, ATM 100,000 (50+50), rapture dates 23rd/24th, father employed ~1992.
+
+## Span C (01:10:00–01:40:00)
+- 01:10:04–01:10:08 "Ben Shu / Benin" and foundation illustration context (from prior span) — rendered by sense, name not guessed.
+- 01:10:55–01:11:09 Warri "Papa" identity, "gaga", restaurant name — not guessed; Papa left unnamed.
+- 01:12:34, 01:15:42–01:16:02 fake-prophet bird/object words ("kitchen", "pitch in") — rendered [unclear]; sense (perfumed object/bird sent, killed, second fell in compound) kept.
+- 01:16:49–01:16:51 "eating vessel" decoded earthen vessel (cf. 2 Corinthians 4:7 allusion, not listed as quoted).
+- 01:18:45–01:18:57 professor name / pharmacy unit list — [unclear].
+- 01:20:28–01:20:46 NIIT expansion, "java.com", ATM = HTML decoded by sense.
+- 01:22:42 "father men" decoded angels by sense.
+- 01:25:45–01:25:51 "equest" — [unclear].
+- 01:30:07 UNN (caption "UN"), Victoria/Solomon story details thin in captions — kept only what is audible.
+- 01:30:52 "prince over Nsukka" (caption "on suka") — probable, flagged.
+- 01:33:55 ministry name before "can raise" — [unclear].
+- 01:34:42 Living Faith Bible school material place/language ("Kyon") — [unclear]; Johnson posting place 01:34:50 — [unclear].
+- 01:36:34–01:36:42 Dr's name and classmate link (Isaac) — name [unclear], Isaac inferred from 01:36:55, flagged.
+- 01:37:48–01:37:50, 01:38:00–01:38:11 wedding anecdote figures ("58", church name) — kept approximate/[unclear].
+- 01:39:19 land price "8 650 something million" — rendered with both readings noted in draft brackets.
+- 01:39:45–01:39:52 Pastor Danjuma name and birthday number, Bishop Abioye (caption "abiui/abi") — probable decodes, flagged.
+
+## Span D (01:40:00–02:14:12)
+- 01:40:28 "daddy Mo" — name unclear, rendered "Daddy [unclear]".
+- 01:40:09-24 opening story details garbled (room/sleep in my house; "something in him that my life need that I will never introduce") — rendered by sense with one [unclear].
+- Dr Paul = almost certainly Dr Paul Enenche; wife "mommy bake" (01:49:37) rendered Mummy Becky. Kept as "Dr Paul"/"Mummy Becky" as spoken; assembler may keep unexpanded.
+- "Bishop" in point three (01:59:09) — identity not named in span; kept as Bishop.
+- Places: Calabar ("caliber", 01:47:39), Kogi State ("Ki state", 01:51:08 / 01:56:41), Jos ("jaws", 01:50:46), Nsukka ("insuka/Isuka", 02:02:22 / 02:03:46), Dominican Republic (01:56:46), Colombia (02:02:48). PFN rendered from "PFM" (02:03:08) and "BFN" (02:05:04). Omega Fire Ministry and Johnson Suleman named clearly (02:04:09-13, 02:03:28-30).
+- Figures kept as captioned: 20 million seed story (01:45:41), six-digit seed, 200 naira alert expanding to 1 million then about 6 million (01:55:21-49), 50,000 hall (02:02:28), 2,400/month vs 24,000 vs 240,000 hall figures (02:03:48-54) — last set internally odd, kept as spoken, flag.
+- "Remnant" venue (01:54:21-24, caption "remnant apos") unclear, possibly Remnant Christian Network; kept "Remnant [unclear]".
+- Guest pastor name 02:02:00 "Pastor Unamoko" unclear; Solomon/Solo and Victoria (couple) clear at 02:08:43, 02:10:33 approx.
+- Several short garbled clauses marked [unclear] in draft (16 total) rather than guessed: e.g. 01:46:26 connecting to [unclear], 01:48:50, 01:51:45, 01:52:07, 01:53:37, 01:56:32.

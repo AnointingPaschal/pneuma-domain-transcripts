@@ -1,0 +1,23 @@
+# Notes — Systems of Advancement in the Kingdom: Belief and Prayer (Queue 550)
+- Video KZ1RKJ9rjJQ, uploaded 16 October 2025, duration 01:19:03, title "Thursday Higher Realm Apostolic Network (HIRAN) with Apostle Borngreat Clement", category HIRAN. The display title is the topic he announces at 28:06, "systems of advancement in the kingdom", with the two systems he reaches in this recording, belief and prayer, because the video title gives no topic.
+- Speaker: a minister of Pneuma Domain Ministry whose name is not stated in the captions — not Apostle Borngreat Clement. Evidence: at 14:22 the speaker honours "my father, Apostle Borngreat Clement" in the third person and speaks of the privilege of standing on "this altar"; throughout the teaching he cites a separate "our father" / "Papa" (30:44, 31:02, 48:49, 01:12:08, 01:12:49, 01:13:37), tells his own marriage and uncle story and his own second-year/final-year engineering carryover story at UNN, and is never named. The Apostle himself does not speak in this recording on the available evidence. Other voices are the worship leader/choir, congregation responses and the scripture reader.
+- Teaching start 27:30: "Let me have John 3:16." He reads John 3:16 and announces the topic at 28:06. The thanksgiving and accident testimonies at 24:47–27:29 before the scripture and topic announcement are skipped as pre-teaching testimony.
+- Teaching end 01:19:01: the recording ends mid-teaching, mid-sentence ("Why? Because their focus was—"); the last complete sentence kept is at 01:18:55–01:18:59, "When they realize, what they were cooking has burnt; they did not even perceive it." No closing prayer, ministration or benediction is in the recording.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality: Nigerian English and Pidgin with frequent mishearings of names and terms; worship and tongues sections fragmentary or gibberish. [unclear] count: 5.
+
+## Skipped segments (not transcribed)
+- 00:00–06:35 — Worship singing ("You are the Lord" / "Your name is Yahweh").
+- 06:36–14:18 — Led prayer in tongues ("Lift up your voice and speak in other tongues… Pray in the Holy Spirit"), closing "In Jesus name we pray" at 14:18.
+- 14:22–14:40 — Greeting and honour of Apostle Borngreat Clement; remark about standing on the altar. Not teaching.
+- 14:47–24:36 — Worship music and singing, with welcome/seating at 20:06–20:14.
+- 24:47–27:29 — Pre-teaching thanksgiving and testimonies: Hebrew corpse/firewood proverb, "if Satan had the power to kill you…", his car accident with his wife, his father's car somersaulting five times, "it's the mercy of God".
+- 01:05:46–01:11:20 — Worship/singing break inside the teaching, after he announces prayer as the second system and calls for James 5:16, closing "In Jesus name we pray. Amen." Teaching resumes at 01:11:21 with the James 5:16 reading.
+- 51:53–52:14 — Music gap while he searches for the Abraham text; no speech.
+- Audience responses throughout (amen, applause, "yes sir", hallelujah, congregation repeats) removed everywhere. No prophecy to individuals, healing ministration or impartation occurs in the recording; the Archbishop-tape, tied-lion, invisible-man and engineering stories are illustrations inside the teaching and are kept.
+
+## Gaps and uncertainties
+- The speaker's name is never given; he is credited as a minister of the house, name not stated, rather than assumed to be the Apostle named in the title. Because he is not Apostle Borngreat Clement, this message's scriptures are not gathered onto the separate scriptures page, which carries the Apostle's messages only.
+- 5 [unclear] markers remain where a word or clause was truly unintelligible; see corrections.md.
+- Scripture handling: Proverbs 23:17 was requested at 28:49 and corrected by the preacher himself to Proverbs 23:7 at 32:53; both moments are kept as spoken. The 85-year-old asking for his mountain (Joshua 14:10-12) is spoken of as "Joshua was reminding him", though in the text Caleb speaks to Joshua; kept as spoken and flagged. Romans 5:1-5 was read aloud and then set aside by the preacher as not where he was going; it is kept in the teaching as read. Genesis 5 is an allusion to men living over 900 years with no verse named; Genesis 5:27 is used as the representative verse.
+- Figures and claims kept as spoken include death expected at 70, men living over 900 years, Moses at 120, the 85-year-old, pausing age at 19, seven days' fasting before village travel, everybody meant to get an E, and gossip buddies talking four hours.
+- The recording ends abruptly mid-sentence; whether the teaching continued beyond the upload cannot be known from this video.

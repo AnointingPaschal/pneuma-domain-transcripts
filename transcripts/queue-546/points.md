@@ -1,0 +1,115 @@
+# Notable Points — The Anointing: The Believer's Anointing and the Person of the Holy Spirit
+Speaker: Apostle Borngreat Clement · Uploaded 9 October 2025 · Preaching 40:25 – 02:43:58
+
+## Points
+- **A prepared heart hears in the spirit** — Prayer inclines the heart and makes its ground fertile and receptive, so a man catches what God wants per moment, which people translate as rhema. But God aims at living permanently in the New Testament system of the anointing with exceeding glory, not admiring Elijah's or Deborah's mantle from outside.
+- **All the old systems are embodied in Jesus** — Elijah, Deborah and the patriarchs are embodied in the personality of Jesus Christ, in whom the fullness of God dwells bodily (Colossians 2:9). Every beginning and end of revelation must channel toward Jesus, the Author who finished His system and made His finished end our New Testament beginning (Hebrews 12:2); His words shall not pass away (Matthew 24:35).
+- **The topic: the anointing** — From Acts 10:38, God anointed Jesus of Nazareth with the Holy Ghost and with power, and He went about doing good and healing all oppressed of the devil. The components are the Holy Ghost Himself and the power emanating from Him; the purpose is doing good against the devil's oppression, not merchandise or performance.
+- **Movements and their limits** — He surveys movements of the church and the faith movement's speaking and seeing, based on saying to the mountain without doubting (Mark 11:23). Maturity is knowing God is still God even when the physical answer delays, and knowing Him beyond the answer.
+- **Seek ye out of the book** — Isaiah 34:16 commands seeking out of the book of the LORD and reading carefully, without rushing: none of these shall fail, for His mouth has commanded and His Spirit has gathered them. Every verse carries God's answer, so align life to the word rather than tradition, economy, family or a doctor's report; search the Scriptures (John 5:39) and study (2 Timothy 2:15).
+- **Look at the unseen** — We look not at things seen, which are temporal, but at things unseen, which are eternal (2 Corinthians 4:18). Rating God by material things is misery; the Word became flesh (John 1:14), while Gentiles seek house, car and children as their priority (Matthew 6:32), and men who shout Hosanna can next say crucify him.
+- **The Holy Spirit is the Author** — In a dictated illustration he shows a writer is not an author: Moses and Matthew wrote, but all Scripture is given by inspiration of God (2 Timothy 3:16), and holy men spoke as they were moved by the Holy Ghost (2 Peter 1:21). Do not reduce the Holy Spirit to fire; He is a person, coequal with God, not the errand boy of the Trinity, and He lives in the believer.
+- **Indwelling, not visitation** — The Spirit bears witness with our spirit (Romans 8:16) because He indwells the reborn human spirit, not the soul, mind or flesh, giving awareness that He already dwells there. In the old covenant He appeared as pillar of cloud by day and pillar of fire by night (Exodus 13:21-22) to people not born again; Israel was baptized unto Moses (1 Corinthians 10:2), but we are baptized into Christ and have put on Christ (Galatians 3:27).
+- **Without measure, exceeding glory** — The old-covenant anointing had limits; the New Testament anointing is without measure, the exceeding glory (2 Corinthians 3:10). This generation is the anointed generation, Christos: if any man be in Christ, he is in the anointing (2 Corinthians 5:17), clothed with Christ as atmosphere and influx for career, ministry and family (Romans 13:14).
+- **Study slowly, with Selah** — Pause and think rather than bragging about finishing the Bible fifteen times a year with no reality the next day. Head or scholastic knowledge is not revelational knowledge, and the devil, who knows the written word, fears men who understand the anointing they are wearing.
+- **Touch not mine anointed** — Psalm 105:15 is not for men of God only but for every born-again child of God. The devil's anointing was corrupted, not removed, and still works through herbalists and witch doctors, but it cannot work against one fresh with oil under God's system.
+- **Seeing is the highest template** — Elisha's double portion (2 Kings 2:9-10) was the firstborn's position, not a quantity, and it depended on seeing Elijah taken. See yourself out of the mess and indebtedness with the eye of faith, as Abraham was shown the stars (Genesis 15:5); God stamps what the eye sees.
+- **Heaven's banking system** — Abraham, Jacob and the disciples Jesus sent out with nothing (Matthew 10:9-10) show a kingdom system where God sustains His own. Faith is the victory that overcomes the world (1 John 5:4), and faith comes by hearing the word (Romans 10:17), so listen repeatedly rather than assuming money will be given.
+- **Foolish things shame the wise** — God uses the foolish things of this world to shame the wise (1 Corinthians 1:27), raising generational voices from the streets while religious folks bank on self-righteousness. Philip the evangelist, no ordained minister with an office, brought Samaria under revival (Acts 8:5-8) and ended in Caesarea with four virgin daughters who prophesied (Acts 21:8-9).
+- **Philip the evangelist, not Philip the apostle** — Paul's company entered Philip's house in Caesarea (Acts 21:8). Philip the apostle, asked about feeding the five thousand (John 6:7), discouraged on the spot; Philip the evangelist was one of the seven appointed over the daily ministration (Acts 6:1-6), ordinary men full of the Holy Ghost, while the apostles gave themselves to prayer and the ministry of the word (Acts 6:4).
+- **Mercy hides and preserves** — It is of the LORD's mercies that we are not consumed (Lamentations 3:22); mercy's job is preservation and hiding a man until character is ready. Philip's big house could host Paul's company, and because the father was anointed, his daughters prophesied.
+- **The believer's anointing and its signs** — These signs shall follow them that believe (Mark 16:17-18): the born-again children are themselves the signs and wonders (Isaiah 8:18), laying hands on the sick and casting out devils. Stir the anointing by hearing (Romans 10:17) and by Spirit-filled conversation, as Elizabeth's babe leaped when Mary greeted her (Luke 1:41-44); phone conversations can sap or stir it.
+- **Mediums, methods and the invisible** — God changes method: Moses stretched the rod over the Red Sea (Exodus 14:16), the priests' feet touched Jordan and it parted (Joshua 3:13), and Jesus simply walked on the water (Matthew 14:25). Believers walk on top of circumstances and curses, keeping Jesus in the boat, for He will never leave nor forsake us (Hebrews 13:5). The anointing can rest on objects — Elisha's bones (2 Kings 13:21), Paul's handkerchiefs (Acts 19:12) — but faith itself is invisible.
+- **Unction from the Holy One** — Ye have an unction from the Holy One, and ye know all things (1 John 2:20); the anointing is that unction, born into at the new birth, with the Holy Ghost as component and power as outflow, channelled to destroy the works of the devil (1 John 3:8). It can rest on places and grounds, and opposition and mockery — physician, heal thyself (Luke 4:23) — often attend a sent man.
+- **Stay in the land** — God told Isaac to stay in the land and dig again until the well was not seized (Genesis 26:2-3). Fellowship with the anointing upon you, because the person of the anointing is Jesus and His word; reading your Bible is you and the anointing fellowshipping, beyond falling and breaking plastic chairs.
+- **Anointed to preach, heal and set at liberty** — The Spirit of the Lord is upon me, because He has anointed me to preach the gospel to the poor, heal the brokenhearted, preach deliverance to the captives, recovering of sight to the blind, and set at liberty them that are bruised (Luke 4:18; Isaiah 61:1). The poor are the knowledge-poor; brokenhearted healing is mind renewal; sight is beyond physical blindness (Acts 26:18).
+- **Graces by dimension** — There are diversities of gifts, administrations and operations (1 Corinthians 12:4-6); each minister has a dimension, and his is unveiling Christ's power so hearers know they have the anointing. Christ in you, the hope of glory (Colossians 1:27), means the Anointed One in you: the consciousness of "I am anointed" for task, study, house, marriage and home.
+- **Consciousness of who you are** — Jesus was conscious of what He carried: My kingdom is not of this world (John 18:36), and at "I am he" those who came for Him went backward and fell (John 18:6). If a righteous man falls seven times, he rises again (Proverbs 24:16): stand up, clean up, repent and move on.
+- **Power against, not for** — Jesus gave the twelve power against unclean spirits (Matthew 10:1): anointed to stop nonsense and be bold. As the Philistines had to return the ark (1 Samuel 5:1), the believer who is now God's temple (1 Corinthians 6:19) need not fear; no weapon formed against you shall prosper (Isaiah 54:17), and as a man thinketh in his heart, so is he (Proverbs 23:7). The Spirit who raised Christ dwells in the believer (Romans 8:11).
+- **Poverty mentality and one-direction thinking** — Refuse the mentality that waits, complains and thinks in many directions at once; believe the word, stand on it and talk it until it becomes reality. There are categories of the anointing, including the prophetic, and the anointing in view throughout is what a believer contacted the day he got born again.
+
+## Scripture references
+- Colossians 2:9 — in him dwelleth all the fulness of the Godhead bodily (in substance)
+- Hebrews 12:2 — Jesus the author and finisher of our faith (in substance)
+- Matthew 24:35 — heaven and earth shall pass away, but my words shall not pass away (quoted)
+- Acts 10:38 — how God anointed Jesus of Nazareth with the Holy Ghost and with power (named and quoted; the topic text, returned to repeatedly)
+- Mark 11:23 — say unto this mountain, and shall not doubt (in substance)
+- Isaiah 34:16 — seek ye out of the book of the LORD, and read (named and quoted repeatedly)
+- John 5:39 — search the scriptures (in substance)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (in substance)
+- 2 Corinthians 4:18 — look not at the things which are seen (quoted in substance)
+- John 1:14 — the Word was made flesh (quoted in substance)
+- Matthew 6:32 — after all these things do the Gentiles seek (in substance)
+- Matthew 21:9 — Hosanna to the Son of David (in substance)
+- Matthew 27:22 — let him be crucified (in substance)
+- 2 Thessalonians 3:2 — delivered from unreasonable and wicked men (quoted in substance)
+- 1 Corinthians 3:21 — all things are yours (quoted)
+- Ephesians 1:6 — accepted in the beloved (in substance)
+- Deuteronomy 33:25 — as thy days, so shall thy strength be (in substance)
+- 1 Peter 1:23 — born again of incorruptible seed (in substance)
+- Proverbs 4:18 — the path of the just is as the shining light (in substance)
+- 2 Timothy 3:16 — all scripture is given by inspiration of God (quoted in substance)
+- 2 Peter 1:21 — holy men of God spake as they were moved by the Holy Ghost (quoted in substance, twice)
+- Romans 8:16 — the Spirit itself beareth witness with our spirit (named)
+- Exodus 13:21-22 — pillar of cloud by day, pillar of fire by night (narrated in substance)
+- 1 Corinthians 10:2 — baptized unto Moses in the cloud and in the sea (quoted in substance)
+- Galatians 3:27 — baptized into Christ, have put on Christ (in substance)
+- 2 Corinthians 3:10 — the glory that excelleth (in substance)
+- Romans 13:14 — put ye on the Lord Jesus Christ (in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (in substance)
+- Psalm 105:15 — touch not mine anointed (quoted, returned to)
+- 2 Kings 2:9-10 — double portion; if thou see me when I am taken (narrated and quoted in substance)
+- Genesis 15:5 — look toward heaven and tell the stars (narrated in substance)
+- Matthew 10:9-10 — provide neither gold nor silver nor brass (in substance)
+- 1 John 5:4 — this is the victory that overcometh the world, even our faith (quoted)
+- Romans 10:17 — faith cometh by hearing (named and quoted, returned to)
+- Nahum 2:3-4 — chariots with flaming torches (quoted in substance; attributed by the preacher to Isaiah, flagged)
+- 1 Corinthians 1:27 — God hath chosen the foolish things of the world (in substance)
+- Acts 8:5-8 — Philip went down to Samaria and preached Christ (narrated in substance)
+- Acts 21:8-9 — Philip the evangelist; four virgin daughters which did prophesy (named and quoted)
+- John 6:7 — two hundred pennyworth of bread is not sufficient (narrated in substance)
+- Mark 2:1-4 — the roof broken up at Capernaum (narrated in substance)
+- Acts 6:1-6 — the seven appointed over the daily ministration (narrated in substance)
+- Acts 6:4 — continually to prayer, and to the ministry of the word (quoted in substance)
+- Lamentations 3:22 — it is of the LORD's mercies that we are not consumed (quoted)
+- Mark 16:17-18 — these signs shall follow them that believe (quoted, twice)
+- Isaiah 8:18 — I and the children whom the LORD hath given me are for signs and for wonders (named and quoted)
+- Luke 1:41-44 — the babe leaped in her womb (narrated in substance)
+- Exodus 14:16 — lift thou up thy rod and divide the sea (in substance)
+- Joshua 3:13 — the priests' feet in Jordan; the waters shall stand upon an heap (in substance)
+- Matthew 14:25 — Jesus went unto them, walking on the sea (narrated in substance)
+- Exodus 17:11 — when Moses held up his hand, Israel prevailed (narrated in substance)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (quoted)
+- 2 Kings 13:21 — the dead man revived at Elisha's bones (narrated in substance)
+- Acts 19:12 — handkerchiefs or aprons from Paul's body (in substance)
+- Romans 8:28 — all things work together for good (in substance)
+- 1 John 2:20 — ye have an unction from the Holy One (quoted)
+- 1 John 3:8 — the Son of God was manifested to destroy the works of the devil (in substance)
+- Luke 4:23 — physician, heal thyself (quoted in substance)
+- Genesis 26:2-3 — go not down into Egypt; dwell in the land (narrated in substance, with the wells of Genesis 26:18-22)
+- Luke 4:18 — the Spirit of the Lord is upon me, because he hath anointed me (named and quoted in parts)
+- Isaiah 61:1 — the Spirit of the Lord GOD is upon me (named)
+- Acts 26:18 — to open their eyes, and to turn them from darkness to light (in substance)
+- 1 Corinthians 12:4-6 — diversities of gifts, administrations and operations (named)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted in part)
+- John 18:36 — my kingdom is not of this world (in substance)
+- John 18:6 — they went backward, and fell to the ground (narrated in substance)
+- Proverbs 24:16 — a just man falleth seven times, and riseth up again (quoted in part)
+- Matthew 10:1 — he gave them power against unclean spirits (named and quoted)
+- 1 Samuel 5:1 — the Philistines took the ark of God (narrated in substance)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (in substance)
+- Isaiah 54:17 — no weapon that is formed against thee shall prosper (quoted)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted in part)
+- Romans 8:11 — the Spirit of him that raised up Jesus dwell in you (quoted in part)
+
+## Key quotes
+- "The Holy Spirit is not the errand boy of the Trinity; He is coequal with God, He is a person, and He lives in you."
+- "Seek ye out of the book of the LORD, and read it carefully; do not rush the Bible."
+- "The anointing is not for merchandise; it is the Holy Ghost and His power, going about doing good against the oppression of the devil."
+- "Touch not mine anointed is not talking about men of God only; it is talking about every child of God."
+- "In the old covenant the anointing had a limit; in the New Testament we have it without measure, the exceeding glory."
+- "Faith is the victory that overcomes the world, and faith comes by hearing the word."
+- "You are not for signs and wonders any longer; you are the signs and the wonders."
+- "Anytime you are reading your Bible, that is you and the anointing fellowshipping."
+- "Christ in you means the Anointed One in you, the hope of glory."
+- "The anointing we are talking about is what a believer contacted the day he got born again."

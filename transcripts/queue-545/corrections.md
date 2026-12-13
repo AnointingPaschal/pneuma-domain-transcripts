@@ -1,0 +1,33 @@
+# Corrections / uncertain decodes — Queue 545
+Caption quality: tongues in the first fifteen minutes are captioned as laughter and foreign speech and contain no English teaching. The teaching captions are Nigerian English and Pidgin with frequent mishearings of names, places and connective phrases; most sentences are recoverable by sense, with 7 [unclear] markers left where a word or clause was truly unintelligible. Significant decodes are listed below; uncertain items are flagged, never silently guessed.
+
+- 15:44 "upon the control" decoded as "upon the throne" in skipped worship singing.
+- 19:22-19:24 the "not" of Proverbs 3:5 is missing in the skipped corporate reading; 22:26-22:38 James 3:17 mishearings ("Where the witch" for "But the wisdom", "intuited" for "intreated", "partiality" lost) are in skipped led prayer.
+- 27:38 "No more delicious" decoded by sense as "No more divisions" in skipped unity prayer; 29:32 "Death is coming" is uncertain, possibly "Light is coming" beside Psalm 36:9, in skipped prayer and not asserted.
+- 36:19 "Apostle Paul" during prayer for the man of God is a mishear in skipped prayer and is not used as name evidence.
+- 45:24-45:45 demon-and-habit passage rendered by sense, with one [unclear]; "wealth is not your offering" kept as the clear sentence among garbled lines.
+- 45:55 verb rendered "obey instruction" (caption "pay instruction"); 46:03-46:05 "heaven will not do" kept incomplete with [unclear].
+- 49:41-50:00 disobedience and spirit-of-religion lines rendered by sense, including "around the oil" supplied by sense.
+- 50:11-50:45 house-dedication story details decoded by sense; the witch-summoning lines are as captioned, presumably figurative as spoken.
+- 52:19-52:24 evil-man foundation lines garbled and rendered minimally; the Lagos prophecy recount at 52:45-53:15 is skipped.
+- 53:40 "Isuka" land kept as captioned, spelling unverified, with [unclear]; 54:05-54:07 leaving the place as a church in nine years kept with [unclear].
+- 54:47 "small PJ car" kept as spoken, unexplained; 55:01-55:03 unintelligible phrase marked [unclear] and the sentence trimmed.
+- 55:32 "Pastor CJ" in skipped offering-counting instruction is as captioned and unverified.
+- 59:56-01:00:03 join: his sentence on respecting English people and their linguistics is completed across the chunk boundary; the 01:00:02 fragment is unintelligible and omitted.
+- 01:00:29-01:00:42 complaint-to-God passage reconstructed by sense; speaker shift is garbled.
+- 01:00:46 branch place name unidentifiable, rendered "one of our churches"; 01:00:54 a name or address form dropped as unclear.
+- 01:01:17 "fuel that car" and "sowing seed" are probable decodes; 01:01:31 Pastor Monday's transport rendered by sense; 01:01:58 "God is my source" rendered by sense from a mishear.
+- 01:02:34 and 01:02:43-01:02:52 standing and reward-bond lines rendered by sense; "bond" is a guess from a garbled word.
+- 01:03:15 feeding of the five thousand with the three-days detail of Matthew 15:32: conflation kept as spoken in the teaching and flagged in notes and scriptures.
+- 01:04:15 "Vicky" name uncertain; 01:04:31 wedding load rendered by sense.
+- 01:06:16 "Global Flame" ministry name spelling uncertain; 01:06:33 whole city possibly a place name; 01:06:48 toilet-system and cloud lines garbled and rendered by sense.
+- 01:07:05-01:07:27 father's house promise and 300,000 seed rendered by sense; figure as captioned, currency unstated.
+- 01:08:32 first tither's name lost in captions beside Linda; twenty thousand monthly and thirteen to fourteen years as captioned.
+- 01:09:20 one unintelligible line dropped; 01:10:36 street-noise phrase rendered by sense.
+- 01:11:01 "James' question" is a probable decode for James 5:14; a following fragment is dropped.
+- 01:11:38-01:11:51 seven sons of Sceva passage partly garbled; demon-possessed man's words completed to the standard wording.
+- 01:12:09 "When will you go out?" and 01:12:54 generic encounter examples rendered by sense; specific terms unintelligible.
+- 01:13:23-01:13:35 Philip and Peter authority tail heavily garbled and rendered by sense; weakest passage in the teaching.
+- 01:41:47-01:41:55 missing noun after "preconceived" marked [unclear], not guessed; 01:42:00-01:42:08 garbled clause after "knowledge is supposed to help" marked [unclear].
+- 01:42:10 "ebo" decoded as Igbo from language context, probable not certain.
+- 01:43:37-01:43:43 skipped declaration probably naming Pneuma Domain; flagged and not transcribed. The skipped mixer appeal's "5 million" and "IGC" have no currency or expansion in captions.

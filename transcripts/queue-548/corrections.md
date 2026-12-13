@@ -1,0 +1,40 @@
+# Corrections / uncertain decodes — Queue 548
+Caption quality: poor to fair. Nigerian English and Pidgin are misheard badly, the opening ten minutes interleave an animated film with live ministration, and fast stories lose names and figures. Every sentence was decoded by sense; 43 [unclear] markers remain where a name or word could not be recovered. Uncertain decodes are flagged below, never silently guessed.
+
+- 00:00–10:46 — Film dialogue and ministration lines heavily garbled by overlap; whole block skipped, no effect on the teaching text.
+- 12:04 — "give chance to Christ" rendered "give expression to Christ"; sense uncertain.
+- 15:21, 22:21, 26:54, 29:38 — Names and a Plateau place near Langtang unintelligible; omitted, sense kept. Classmate rendered Khadijah; school name omitted as uncertain.
+- 21:34 — "matrix ceremony" rendered "commissioning" (possibly matriculation).
+- 30:03 — Lamb slain before the foundation attributed to "the book of Hebrew"; true reference Revelation 13:8 noted in points and scriptures.
+- 33:14–36:48 — Prophetic digression skipped entire; its teaching-like fragments on Anna and Simeon and on Philippians 1:19 are documented in notes.md in case they should be restored.
+- 40:42 — "temporary look up at me" kept as heard; sense unclear.
+- 41:53–42:06 — Ecumenical Centre Abuja, Pastor Adeboye and Dr Kumuyi are contextual/phonetic decodes; "the Bishop" left unnamed and the book title "What God Wants in a University" is as heard, unverified.
+- 44:24, 46:56, 47:39 — "chef", Watchman Nee and Apostle Arome (from Remnant Christian Ministry context) are contextual decodes, flagged.
+- 48:57–49:04, 01:06:11, 01:07:45–01:08:15, 01:18:20 — Pidgin and road-story lines rendered to nearest sense only.
+- 53:21 — "outside the lane" from "outside the lemon"; guess.
+- 54:59–01:01:12 — Mixer and sound-equipment figures and terms as heard; some approximate.
+- 01:10:29 — He says "verse 56" for the last Adam; corrected to 1 Corinthians 15:47 and flagged.
+- 01:14:13 — "solar crystals" decoded "sola Christus", confident in context. 01:14:21 "Baiah" rendered Baal, a guess.
+- 01:19:41 onwards — Greek katalambano, lambano and paralambano normalised from caption garble, confident from John 1:5.
+- 01:22:34–01:24:47 — Air-supremacy teacher's name and ECOMOG/Liberia story names lost; sense kept, details approximate.
+- 01:25:32 — James cited as 5:17; wording is James 5:16, flagged.
+- 01:28:35–01:30:12 — Mixer, launching, professor and 2 a.m. supremacy-routine stretches partly unrecoverable; weakest in that span.
+- 01:30:30, 01:31:56 — "colonised" for caption "cloned" (atmosphere); may be his coinage, flagged.
+- 01:37:19, 01:43:44–01:45:21 — Accra companion, AI vision wording, second AI question and internet-app owner [unclear] rather than guessed.
+- 01:39:30 — "manaria" kept as spoken; his coinage for fear of men's opinion.
+- 02:01:23 — "milk and their golden [unclear]"; exact phrase not recovered.
+- 02:03:43 — "create from the world" decoded "create from the Word" from context.
+- 02:08:44 — "Exodus chapter 7" for the committee passage; true reference Exodus 20:19, flagged. Committee member's name [unclear].
+- 02:16:05 — Committee definition attributed to "Mataya Soko" as heard, unverified.
+- 02:17:14 — "Mansanai" decoded Mount Sinai, certain from context.
+- 02:27:20–02:27:53 — Private-jet place, stadium, airport and captain names [unclear] or genericised; car-versus-jet times clear.
+- 02:28:54–02:29:28 — Wine colour and malt-drink name garbled; drink name [unclear], evangelism method clear. The incomplete sentence at the span join was removed so the text ends that paragraph cleanly.
+- 02:30:20–02:32:40 — "one is abroad", Ibama Junction kept as heard, saloon and food-seller scene shaky.
+- 02:34:30–02:38:06 — Holy J story heavily Pidgin; sense preserved, wording approximate, four [unclear] markers.
+- 02:38:53 — Caption once says "Isaiah 57"; he repeats Isaiah 50 from verse 7, decoded Isaiah 50:7.
+- 02:42:02–02:42:21 — Caption gap; the Bible version read at 02:42:36 is unnamed in the text.
+- 02:42:59 — Caption "Aimc" decoded Abimelech from Genesis 20:6; his wording conflated Abraham, corrected to the text.
+- 02:44:45, 02:45:11 — "give him [unclear]" and "my [unclear] Bible"; names not recovered.
+- 02:46:21 — Slide points A–C not audible; kept literally.
+- 02:47:26 — Witchcraft leg-swelling illustration garbled; reconstructed minimally.
+- 02:50:44 — "holy crap" in captions decoded "holy craft", his coined term for meditation, consistent with 02:47:54.

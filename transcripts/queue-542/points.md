@@ -1,0 +1,115 @@
+# Notable Points — God's System of Answers to Prayer
+Speaker: Apostle Borngreat Clement · Uploaded 5 October 2025 · Preaching 00:39 – 02:06:30
+
+## Points
+- **God answers in the prison** — Jeremiah, locked up for speaking God's truth, received God's word in prison, not immediate deliverance (Jeremiah 33:1-3); Joseph likewise was imprisoned after Potiphar's wife's accusation while God's grace worked (Psalm 105:17-18). Many Christians have a preconception of how God should talk and copy other people's fasts and dreams; God has one unique atmosphere, His word, and operates by calling, relationship and language, and how effectively you act on what He told you. What is written is equivalent to what He will say.
+- **God is love, and love is reversed** — "I will never leave thee, nor forsake thee" (Hebrews 13:5); "God is love" (1 John 4:8); the love of God shed abroad in our hearts (Romans 5:5). Under the old covenant Israel was asked to love the Lord and keep the commandments, but the law in their members (Romans 7:23) made it impossible; herein is love, not that we loved God but that He loved us (1 John 4:10), while we were yet sinners (Romans 5:8). Absorb His love and loving, forgiving and a marriage home become unstruggled: husbands love your wives (Ephesians 5:25), do not try to understand her first.
+- **Already done: click into it** — The delegated life (Galatians 2:20) need not fear; the Lamb was slain from the foundation of the world (Revelation 13:8), the cross the venue to act what was done. Jacob found the Lord already in the place (Genesis 28:16) and Hagar was standing on water (Genesis 21:19). God has a system of answers; acquaint yourself with it so that when the answer comes you are not still praying, for most people give up because they thought prayer would bring immediate results.
+- **System one: the supply of the Spirit** — "Through your prayer, and the supply of the Spirit of Jesus Christ" (Philippians 1:19): salvation there is God's whole purpose, and through others' prayer the Spirit can be supplied to a place. The supply comes as joy instead of money, as a burden (Habakkuk 1:1 — God speaks in burdens, not English), as a nudge, and it matches wiring and ordination: calm for Daniel among lions (Daniel 6:22), might for Samson (Judges 14:5-6; 16:3; Isaiah 11:2). It refills and tops up like a clay pot and a pumped tyre: be filled with the Spirit (Ephesians 5:18), repeatedly.
+- **No curse, no foundation prayer** — God cursed the ground, not Adam (Genesis 3:17), and settled it after Noah (Genesis 8:21); Jacob's and Moses' pronouncements blessed (Genesis 49:28; Deuteronomy 33:1), and Jesus made a curse on the tree reversed all curses (Galatians 3:13). His own father's story, the forest church site, goats with charms eaten as pepper soup, and a duplex built in ninety days illustrate standing on the simplicity of the gospel: no foundation can be laid than Christ (1 Corinthians 3:11). Eyes on Jesus, not men's pockets (Hebrews 12:2); your life is hid with Christ in God (Colossians 3:3); translated into the kingdom of His dear Son (Colossians 1:13).
+- **The Spirit fills the house first** — At Pentecost the sound filled all the house where they were sitting before the tongues of fire sat on each (Acts 2:1-3); when they prayed in Acts 4 the place was shaken, then all were filled and spoke with boldness (Acts 4:31). There is a deposit where you pray, a heavenly power bank in the building; suddenly is a Holy Ghost characteristic Satan mimics. Peter's "such as I have" (Acts 3:6-7) came out of a filling, and anointing is not blind: held at the hand, it travelled to the ankle, the target point. Do not recommend back to God what He assigned to men (Acts 4:30; Mark 16:18).
+- **Bitterness wastes people** — John the Baptist lost disciples by declaring the Lamb of God (John 1:29) and was beheaded (Matthew 14:10); Ahithophel hanged himself (2 Samuel 17:23), Absalom died in the oak (2 Samuel 18:9), Haman on his own gallows (Esther 7:10), Judas hanged himself (Matthew 27:5), Saul wept yet pursued David (1 Samuel 24:16). Crying is not repentance; do not judge on one side or on emotion. Even Elisha's bones carried anointing (2 Kings 13:21), so deposits in places and objects matter.
+- **System two: men** — Naaman's healing was attached to a little maid (2 Kings 5:3); the Word was made flesh (John 1:14), God entering the system of men; Moses at the well turned a temporal helper permanent through character (Exodus 2:16-21). When you pray for a husband an angel will not marry you: God supplies answers through men, and the breakthrough you seek is with men. Be planted in the house of your planting (Psalm 92:13) and sensitive to seasons when men's time to leave is due.
+- **Shorten the distance to the anointed** — Familiarity with the anointed is a weakness; the highest blessing is God shortening the distance between you and the anointed, as Ananias was sent to Saul (Acts 9:17) and Samuel to Saul seeking donkeys (1 Samuel 10:1). Mantles are dropped on the ground, not handed hand to hand (2 Kings 2:13); hunger draws anointing (Mark 5:31); the words spoken are spirit and life already distributing answers (John 6:63), and love for God is measured by love for men (1 John 4:20). Believe God and His prophets (2 Chronicles 20:20); by a prophet Israel was brought out and preserved (Hosea 12:13); your path shines brighter and brighter (Proverbs 4:18).
+- **Wisdom, character, relationships** — The anointing you gather must meet men, so character and revelation on human relationships are needed; God called us to fulfil, not merely succeed in, ministry. Do not choose fatherhood by popularity, as the Hermon and Jordan illustration showed. His seed toward Apostle Johnson Suleman's Nsukka hall, refusing bitterness when the hall he paid for went to Omega Fire, and staying with the people waiting for counsel instead of chasing impartation, close the teaching: this journey is a journey of wisdom.
+
+## Scripture references
+- Jeremiah 33:1 — the word came to Jeremiah in prison (named and read)
+- Psalm 105:17-18 — Joseph sold, feet hurt with fetters (named, in substance)
+- Jeremiah 33:2 — the Lord that formed it, to establish it (quoted)
+- Jeremiah 33:3 — call unto me and I will answer thee (quoted)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (in substance)
+- 1 John 4:8 — God is love (named and quoted)
+- John 3:16 — God so loved the world (in substance)
+- Romans 5:5 — love of God shed abroad in our hearts (named, in substance)
+- Deuteronomy 6:5 — love the Lord thy God (in substance; he named Deuteronomy 28)
+- Romans 7:23 — a law in my members (in substance)
+- 1 John 4:10 — herein is love, not that we loved God (named and quoted)
+- Romans 5:8 — while we were yet sinners (named, in substance; Romans 5:7 alluded)
+- Ephesians 5:25 — husbands, love your wives (in substance)
+- Ephesians 5:22 — wives, submit yourselves (in substance)
+- Galatians 2:20 — I am crucified with Christ; Christ liveth in me (in substance, twice)
+- Revelation 13:8 — the Lamb slain from the foundation of the world (in substance)
+- Genesis 28:16 — the Lord is in this place, and I knew it not (in substance)
+- Genesis 21:19 — God opened Hagar's eyes to a well (in substance)
+- Philippians 1:19 — the supply of the Spirit of Jesus Christ (named and quoted, returned to)
+- Habakkuk 1:1 — the burden which Habakkuk did see (quoted; Habakkuk 3:1-2 named only, not explained)
+- 1 Samuel 3:9 — Eli instructing Samuel (in substance)
+- Psalm 120:7 — I am for peace, they are for war (in substance)
+- Daniel 6:22 — God sent His angel among the lions (in substance)
+- Judges 14:5-6 — Samson tearing the lion (in substance)
+- Judges 16:3 — Samson carrying the city gate (in substance)
+- Isaiah 11:2 — the spirit of might (in substance)
+- Genesis 3:17 — cursed is the ground (in substance)
+- Genesis 8:21 — I will not again curse the ground (in substance)
+- Genesis 49:28 — Jacob blessing his sons (in substance)
+- Deuteronomy 33:1 — Moses blessing Israel (in substance)
+- Galatians 3:13 — Christ redeemed us from the curse (named, in substance)
+- Hebrews 12:2 — looking unto Jesus (in substance)
+- 1 Peter 4:17 — judgment must begin at the house of God (in substance)
+- Colossians 3:3 — your life is hid with Christ in God (quoted)
+- Exodus 13:21-22 — pillar of cloud and fire (in substance)
+- Colossians 1:13 — translated into the kingdom of His dear Son (in substance)
+- Matthew 3:5 — Jerusalem and Judaea came to John (in substance; Mark 1:5 alongside)
+- John 4:18 — five husbands (in substance)
+- Acts 2:1-2 — sound filled all the house (in substance, twice)
+- 1 Corinthians 3:11 — no other foundation than Christ (in substance)
+- 2 Chronicles 20:20 — believe His prophets, so shall ye prosper (in substance, then named and quoted)
+- Acts 9:17 — Ananias laying hands on Saul (in substance)
+- Acts 2:3 — cloven tongues like fire (in substance; he said chapter 3)
+- Ephesians 5:18 — be filled with the Spirit (quoted)
+- Acts 3:6 — silver and gold have I none (in substance)
+- Acts 3:7 — feet and ankle bones received strength (in substance)
+- Acts 4:17-18 — bound not to preach in Jesus' name (in substance)
+- Acts 4:30 — stretch forth thine hand to heal (in substance)
+- Mark 16:18 — they shall lay hands on the sick (in substance)
+- Acts 4:31 — the place was shaken, all filled (in substance, three times)
+- Matthew 14:10 — John beheaded in prison (in substance)
+- John 1:29 — behold the Lamb of God (in substance; he said John 1:20)
+- 2 Samuel 17:23 — Ahithophel hanged himself (in substance)
+- 2 Samuel 18:9 — Absalom caught in the oak (in substance)
+- Esther 7:10 — Haman hanged on his own gallows (in substance)
+- Matthew 27:5 — Judas hanged himself (in substance)
+- 1 Samuel 24:16 — Saul weeping before David (in substance; 1 Samuel 26 alongside)
+- 2 Kings 13:21 — Elisha's bones raising the dead (in substance)
+- 2 Kings 5:3 — the little maid and Naaman (in substance)
+- John 1:14 — the Word was made flesh (quoted)
+- Exodus 2:16-21 — Moses at the well (in substance)
+- Psalm 92:13 — planted in the house of the Lord (in substance; Psalm 92 named)
+- John 6:63 — the words are spirit and life (quoted)
+- 1 John 4:20 — loving God and hating his brother (in substance)
+- Mark 5:31 — who touched me (in substance; Luke 8:45 alongside)
+- 2 Kings 2:13 — Elisha picking up the mantle (in substance)
+- Proverbs 4:18 — path shining brighter and brighter (in substance; "until rapture" for unto the perfect day)
+- 1 Samuel 10:1 — Samuel anointing Saul (in substance; 1 Samuel 9-10 narrated)
+- Hosea 12:13 — by a prophet Israel was brought out (named and quoted)
+
+## Key quotes
+- "The beauty of God's visitation is acting on what He told you."
+- "Whether God is going to appear, or whether God is saying something, what is written is equivalent to what He will say."
+- "Your brain is too small to factor the love of God."
+- "The victory you want to have is not going to be your effort; you already had it before you were born."
+- "God has a system of answers. There are systems of answers you need to acquaint yourself with, so that when the answer comes, you will not still be there praying."
+- "Most people give up on prayer because they thought prayer would bring immediate results."
+- "The gospel is the bedrock of our foundation of Christianity — the good news of His finished work."
+- "Your sermon is not for entertainment; it is not for impressing any man."
+- "Sometimes when you pray, God will not bring money, but He will supply you the Spirit in the form of joy."
+- "The supply of the Spirit is based on your wiring and your ordination."
+- "No ground is cursed against you."
+- "You are too protected to pray for protection."
+- "God does not speak English; He speaks in burdens."
+- "Your prayer investment is not in vain."
+- "The gospel is not in words alone; it is an action of love."
+- "Go back to the basis of the simplicity of the gospel."
+- "The aim of every preaching is understanding, not the shouting."
+- "Anointing is not blind; it is people that are blind."
+- "Bitterness is deadly. It is a strategy of the devil to waste people."
+- "Crying is not a sign of repentance."
+- "When you pray to God for husband, angel will not come and marry you. God supplies answer through men."
+- "God's system of answers are men. The breakthrough you are looking for is with men."
+- "The highest blessing God can give to a man is to shorten the distance between you and the anointed."
+- "Answers are channelled through men. God's method on earth is still men."
+- "After your vertical relationship, your horizontal relationship is the measurement of God."
+- "Mantles are not given hand to hand. Mantles are dropped on the ground."
+- "God did not call anybody to succeed in ministry. God called us to fulfil our ministry."
+- "This journey is a journey of wisdom."

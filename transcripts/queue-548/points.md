@@ -1,0 +1,140 @@
+# Notable Points — What Christ Made Available to Us
+Speaker: Apostle Borngreat Clement · Uploaded 12 October 2025 · Preaching 11:51 – 02:51:19
+
+## Points
+- **The purpose of Christ's coming** — Jesus came to give expression to Christ, the messianic anointing that makes God's realm relevant on earth (Acts 10:38); Nazareth, Nazarene and Nazarite open the consecration theme through Manoah, his wife and Samson.
+- **Do not condemn the consecrated** — when Samson is mentioned, religion remembers Delilah, not his consecration; his seven locks pictured the seven things of Revelation 5:12, and his hair growing again means a collapsed destiny can rise (Proverbs 24:16).
+- **Light to the world, not the church** — Jesus fulfilled Isaiah in Zebulun and Naphtali and preached the kingdom at hand (Matthew 4:14-17); the true Light lights every man (John 1:9), and believers are the light of the world (Matthew 5:14), so the mission field is the street and market and the one-man-superstar ministry has ended.
+- **No theory without application** — seeing and entering the kingdom (John 3:5) must not be split into theory; greater is He in the believer (1 John 4:4), and the school of the Spirit is permanent, line upon line (Isaiah 28:10).
+- **The Lamb slain before the foundation** — the cross acted out what was settled before creation (Revelation 13:8); believers were in Christ before Lucifer was created, created in God's image (Genesis 1:26-27), and God loved the world, not only the church (John 3:16).
+- **Behold the Lamb of God** — John saw the dying aspect of God whose purpose is to take away sin (John 1:29); the Lion does not die, the Lamb died, and humble available vessels unto honour (2 Timothy 2:21) are ordained in the end-time move.
+- **Wilderness church versus Zion church** — Abraham and Enoch walked with God under grace before Levitical rules (Acts 7:38); believers have come to Mount Sion (Hebrews 12:22-23), saved in Christ as new creatures (2 Corinthians 5:17) through Jesus the way (John 14:6), with the spirit of life in Christ Jesus (Romans 8:2).
+- **Saints are living people** — Ephesians 1:1 addresses living saints and the faithful in Christ Jesus; asking dead saints to pray is necromancy, and grace and peace are already given (Ephesians 1:2).
+- **Number one: all spiritual blessings** — "hath blessed" is past tense (Ephesians 1:3): God already blessed us with all, not some, spiritual blessings in heavenly places in Christ; riches without sorrow (Proverbs 10:22) from the God who is a Spirit (John 4:24), converted to earth through faith and meditation like currency.
+- **Seated where the blessings are** — raised and seated together in heavenly places (Ephesians 2:6), hidden in Christ in God (Colossians 1:27), crucified with Christ so fear is ejected (Galatians 2:20), born of the last Adam, a life-giving Spirit from heaven (1 Corinthians 15:45-47).
+- **Faith is a person** — before faith came we were kept under law, after faith came we are no longer under a schoolmaster (Galatians 3:23-25); Abraham walked by grace, Jesus the express image promotes the Father (Hebrews 1:3; John 15:5), and the accuser feeds on negative confession (Revelation 12:10), so let the weak say I am strong and the poor say I am rich (Joel 3:10; Nehemiah 8:10).
+- **Katalambano: seize it** — darkness cannot seize the light (John 1:1-5); katalambano goes and seizes the blessing, lambano receives within reach and paralambano takes alongside, so do not wait for somebody to lambano your marriage, contract or destiny for you.
+- **Air supremacy in prayer** — seated in heavenly places, the believer prays from heaven to earth without opposition, unlike Daniel whose prayer could be blocked by the prince of Persia (Daniel 10:13); effectual prayer is revelation of right standing (James 5:16), declaring the end from the beginning (Isaiah 46:10).
+- **Colonise the atmosphere** — Ananias's intercession knocked Saul down (Acts 9:17) and John the Baptist drew the whole city without posters (Matthew 3:5); the altar is spiritual radar over a territory, and who hath believed our report (Isaiah 53:1) is answered by visible growth.
+- **Faith in the name, and keep speaking** — faith in the name of Jesus healed the lame man (Acts 3:16), and something in the name itself brings blessings even to men Christ never knew (Matthew 7:22-23), so substance and meditation must fill the speaker.
+- **Number two: holy and without blemish** — chosen in Him before the foundation of the world (Ephesians 1:4); holiness is first God's nature imparted, not human performance, and "Holy" describes the Spirit's characteristics rather than naming Him (John 14:26).
+- **Imagination, hearing and holy craft** — faith comes by hearing (Romans 10:17); Elijah, Moses and Jonah show Scripture already contains what films imitate (1 Kings 18:38; Exodus 14:21; Jonah 1:17); not everybody will like you (Malachi 1:2-3), nothing finishes where God supplies (Philippians 4:19), and meditation creates reality.
+- **Chosen before formation** — God has been our dwelling place in all generations (Psalm 90:1-2); Jeremiah's priestly foundation (Jeremiah 1:1-4) did not replace the word, and before he was formed in the belly God knew, sanctified and ordained him (Jeremiah 1:5), so calling is not based on present ability or English.
+- **Created, not merely formed** — creation is from the Word (Genesis 1:1), awareness can lag behind reality (Genesis 28:16; 21:19; 2 Kings 6:17), man continues creation by naming (Genesis 2:19-20), and burden, not comfort, is God's language of calling (Jeremiah 1:6).
+- **Grace against committees** — Sarah laughed and was not punished (Genesis 18:10-15), the wilderness people formed a committee to avoid God (Exodus 20:19), and God marked Cain against every toucher (Genesis 4:13-15); do not insert yourself when God deals with His children, and do not fear their faces (Jeremiah 1:7-8).
+- **Holiness as imparted nature** — Mount Sinai was holy because God stood there, though it kept no commandments (Exodus 19:12-13); believers are a chosen generation and holy nation (1 Peter 2:9), seen with unstained innocence in His eyes, not by men's standard.
+- **No iniquity beheld in Jacob** — Balaam could not curse Israel because animal covenant blood covered God's eye (Numbers 23:21; Genesis 15:17); how much more the blood of Jesus, against whom there is no enchantment or divination (Numbers 23:23), and hymns begging to be filled contradict rivers of living water within (John 7:38).
+- **All things work together** — born again into a family where men do not die anyhow or go broke (Romans 8:28), children meet provision, and soul-winners embrace sinners as Jesus did at Zacchaeus's house (Luke 19:10) instead of condemning those God called them for.
+- **Perfected for ever by one offering** — Christ offered one sacrifice and sat down (Hebrews 10:12), and by one offering has perfected for ever and made perfectly holy those who are sanctified (Hebrews 10:14, read in several translations); God keeps from falling (Jude 1:24), no charge stands against God's elect (Romans 8:33; Isaiah 50:7), and keeping is God's work (Genesis 20:6).
+- **The Ephesians 1 slide recap** — adoption (1:5), accepted in the Beloved (1:6), redemption and forgiveness by riches of grace (1:7), wisdom made known (1:8-9), inheritance obtained (1:11), seal of the Spirit (1:13) and exceeding greatness of power (1:19) are already made available, to be meditated into manifestation rather than created negatively by fear.
+
+## Scripture references
+- Acts 10:38 — anointed with the Holy Ghost and power (quoted)
+- Judges 16:22 — Samson's hair growing again (in substance)
+- Revelation 5:12 — worthy is the Lamb, seven things (quoted)
+- Proverbs 24:16 — righteous falls seven times, rises (in substance)
+- Matthew 4:14-17 — light in Zebulun and Naphtali, kingdom at hand (quoted)
+- John 1:9 — true Light lights every man (in substance)
+- Matthew 5:14 — light of the world (quoted)
+- John 3:5 — born of water and Spirit (in substance)
+- 1 John 4:4 — greater is He in you (in substance)
+- Isaiah 28:10 — line upon line (in substance)
+- Revelation 13:8 — Lamb slain from the foundation (quoted; attributed to Hebrews in the message)
+- Genesis 1:26-27 — image and likeness (in substance)
+- John 3:16 — God so loved the world (quoted)
+- John 1:29 — behold the Lamb of God (quoted)
+- 2 Timothy 2:21 — vessel unto honour (in substance)
+- Acts 7:38 — church in the wilderness (in substance)
+- Hebrews 12:22-23 — Mount Sion, innumerable angels (quoted)
+- 2 Corinthians 5:17 — in Christ, new creature (in substance)
+- John 14:6 — the way, truth and life (in substance)
+- Romans 8:2 — spirit of life in Christ Jesus (in substance)
+- Ephesians 1:1 — saints and faithful in Christ Jesus (quoted)
+- Ephesians 1:2 — grace and peace (quoted)
+- Ephesians 1:3 — hath blessed with all spiritual blessings (quoted)
+- Proverbs 10:22 — riches, no sorrow added (in substance)
+- John 4:24 — God is a Spirit (in substance)
+- Ephesians 2:6 — seated together in heavenly places (quoted)
+- Colossians 1:27 — Christ in you, hope of glory (in substance)
+- Galatians 2:20 — crucified with Christ (in substance)
+- 1 Corinthians 15:45-47 — first and last Adam (quoted; cited as verse 56 in the message)
+- Genesis 2:7 — formed man of dust (in substance)
+- John 3:13 — no man ascended but He who came down (in substance)
+- Luke 16:22 — Lazarus in Abraham's bosom (in substance)
+- Ephesians 1:20-21 — far above principality and power (in substance)
+- Galatians 3:23-25 — before and after faith came (quoted)
+- Genesis 20:6 — God kept Abimelech from sinning (in substance)
+- Hebrews 1:3 — express image (in substance)
+- John 15:5 — without me nothing (in substance)
+- Revelation 12:10 — accuser of the brethren (in substance)
+- Joel 3:10 — let the weak say I am strong (in substance)
+- Nehemiah 8:10 — joy of the Lord is strength (in substance)
+- John 1:1-5 — Word, life, light, katalambano (quoted)
+- Daniel 10:13 — prince of Persia withstood (in substance)
+- James 5:16 — effectual fervent prayer (quoted; cited as 5:17 in the message)
+- Isaiah 46:10 — declaring the end from the beginning (in substance)
+- Isaiah 53:1 — who hath believed our report (in substance)
+- Acts 9:17 — Ananias laid hands on Saul (in substance)
+- Matthew 3:5 — Jerusalem went out to John (in substance)
+- Acts 3:16 — faith in His name healed (in substance)
+- Matthew 7:22-23 — I never knew you (in substance)
+- Ephesians 1:4 — chosen, holy and without blame (quoted)
+- John 14:26 — Comforter sent in my name (in substance)
+- Joshua 7:5 — Ai defeated Israel (in substance)
+- Romans 10:17 — faith by hearing (in substance)
+- 1 Kings 18:38 — fire of the LORD fell (in substance)
+- Exodus 14:21 — sea divided (in substance)
+- Jonah 1:17 — great fish swallowed Jonah (in substance)
+- Malachi 1:2-3 — Jacob loved, Esau hated (in substance; also Romans 9:13)
+- Philippians 4:19 — God shall supply all need (in substance)
+- 1 Kings 17:1 — God before whom I stand (in substance)
+- Psalm 90:1-2 — dwelling place in all generations (quoted)
+- Jeremiah 1:1 — son of Hilkiah, Anathoth (quoted)
+- Jeremiah 1:2-3 — word under Josiah to Zedekiah (in substance)
+- Jeremiah 1:4 — word of the LORD came (in substance)
+- Jeremiah 1:5 — before I formed thee (quoted)
+- Jeremiah 1:6 — I cannot speak, I am a child (in substance)
+- Genesis 1:1 — God created heaven and earth (in substance)
+- Genesis 28:16 — LORD in this place, I knew it not (in substance)
+- Genesis 21:19 — God opened Hagar's eyes (in substance)
+- 2 Kings 6:17 — open his eyes (in substance)
+- Genesis 2:19-20 — Adam named the animals (in substance)
+- Genesis 18:10-15 — Sarah laughed (in substance)
+- Exodus 20:19 — speak thou with us (in substance; cited as Exodus 7 in the message)
+- Genesis 4:13-15 — mark upon Cain (in substance)
+- Jeremiah 1:7 — say not I am a child (in substance)
+- Jeremiah 1:8 — be not afraid of their faces (in substance)
+- Exodus 19:12-13 — bounds about Mount Sinai (in substance)
+- 1 Peter 2:9 — chosen generation, holy nation (in substance)
+- Numbers 23:21 — no iniquity beheld in Jacob (quoted)
+- Genesis 15:17 — covenant furnace and lamp (in substance)
+- John 7:38 — rivers of living water (in substance)
+- Numbers 23:23 — no enchantment against Jacob (quoted)
+- Romans 8:28 — all things work together for good (in substance)
+- Hebrews 10:12 — one sacrifice, sat down (in substance)
+- Hebrews 10:14 — perfected for ever them that are sanctified (quoted, several translations)
+- Jude 1:24 — able to keep from falling (in substance)
+- Isaiah 50:7 — Lord God will help me (in substance)
+- Romans 8:33 — who shall lay charge to God's elect (in substance)
+- Luke 19:10 — seek and save the lost, Zacchaeus (in substance)
+- Ephesians 1:5 — adoption of children (in substance, slide recap)
+- Ephesians 1:6 — accepted in the Beloved (in substance, slide recap)
+- Ephesians 1:7 — redemption and forgiveness (in substance, slide recap)
+- Ephesians 1:8-9 — wisdom and mystery made known (in substance, slide recap)
+- Ephesians 1:11 — obtained an inheritance (in substance, slide recap)
+- Ephesians 1:13 — sealed with the Holy Spirit (in substance, slide recap)
+- Ephesians 1:19 — exceeding greatness of His power (in substance, slide recap)
+
+## Key quotes
+- "The one-man superstar in the body has ended; God is out recruiting the last-days army."
+- "You are the light of the world, not of the church."
+- "Hath blessed is past tense: God is not going to bless you tomorrow, He already blessed you."
+- "Faith is a person, and that person is Jesus."
+- "Darkness cannot seize the light, so you katalambano your blessing; you do not wait for somebody to lambano it for you."
+- "Holiness is first God's nature imparted to you, not first your performance."
+- "You were inside God when He was forming the devil, so you are senior to Satan."
+- "Before I formed thee in the belly, I knew thee: your calling is not based on today."
+- "If animal blood could cover Jacob in God's sight, how much more the blood of Jesus?"
+- "By one offering He has perfected for ever them that are sanctified."
+- "Nothing finishes where God supplies."
+- "A dead man does not die twice."
