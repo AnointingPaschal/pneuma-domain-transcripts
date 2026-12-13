@@ -1,0 +1,171 @@
+# Notable Points — The Atmosphere / Location Called Prayer
+Speaker: Apostle Borngreat Clement · Uploaded 14 September 2025 · Preaching 00:00 – 03:26:59
+
+## Points
+- **Prayer is a lifestyle and a location** — Men ought always to pray and not to faint (Luke 18:1). Prayer is not just what we do to get things from God; there is an atmosphere, a realm and a location called prayer itself, and men, not God, are the ones to pray. Christ has defeated the devil, but man's responsibility on the altar is to keep his atmosphere in the right environment.
+- **Every battle has a strategy** — Some battles need noise, as at Jericho, and others need silence; shouting where you should be quiet generates more trouble. God drew Pharaoh's daughter's attention to Moses' ark before the baby cried, teaching the right voice for the right helper at the right time, and a gift used out of order is the right thing at the wrong time (1 Corinthians 14:29-33).
+- **Sabbath is a person** — In the beginning it was not so (Matthew 19:8); Jesus said, "Come unto me" (Matthew 11:28), and the time to worship in spirit and in truth is now, any day, not only Sunday (John 4:23-24). Vision is not enough; the wisdom on how to handle it is where testimony is.
+- **Defy the culture** — Greater is He that is in you than he that is in the world (1 John 4:4), and no weapon formed against you shall prosper (Isaiah 54:17). The church in the forest needs no packaging, as all Jerusalem went out to John in the wilderness (Matthew 3:5-7), and prayer is not corporate typing of amen.
+- **Call unto me: knowledge is the exchange** — Jeremiah was shut up in prison when God said, "Call unto me, and I will answer thee, and shew thee great and mighty things, which thou knowest not" (Jeremiah 33:1-3). In the place called prayer the transaction is not material things; He shows you what is hindering the car instead of simply giving the car. Knocking is for strangers (Matthew 7:7); the believer is called into fellowship (1 Corinthians 1:9) and joined to the Lord as one spirit (1 Corinthians 6:17), so he does not knock from inside.
+- **Wisdom, discipline and the phone** — If any man lacks wisdom, let him ask of God (James 1:5). Fathers do not beg or launch themselves; your phone does not own you, you own your phone, and brotherly love is not measured by unpicked calls.
+- **Gift without prayer** — The gifts and calling of God are without repentance (Romans 11:29), so a gift can operate without a prayer life, but the Shekinah presence that draws men (John 12:32) comes from the altar. Some carry grace but have not activated it; priesthood is prayer and the word, and where the word of a king is, there is power (Ecclesiastes 8:4). Charge your altar, for the earth is given to the children of men (Psalm 115:16), and become a mobile shrine of the Almighty.
+- **Stand upon your watch** — Habakkuk stood upon his watch to see what God would say (Habakkuk 2:1); God speaks in pictures. The days of one-man Moses ministry are gone, for the Spirit lives in each believer, seated with Christ (Ephesians 2:6), and online amen is no substitute for standing at your gate in an emergency.
+- **Apostolic bulldozer, personal altar** — The apostolic clears the road and the pastoral dresses it. Corporate altar cannot grow you spiritually; you can change things in the realm by your personal altar. One spouse's faith can carry a family, for the two become one (Genesis 2:24), and in this generation we believe to see.
+- **One testament** — The old is covenants; the new is a testament, and a testament is of force only after the testator dies (Hebrews 9:16-17). The blood of Jesus speaks better things than the blood of Abel (Hebrews 12:24). Refuse to fake prophecy, and refuse fake tongues and singing without a place of prayer.
+- **Willingness and discipline** — Do not feel like praying; just pray. Secret prayer must exceed public prayer, mentorship teaches eating the word, and loud prayer must still walk in wisdom with neighbours. Lawyers, coffin makers and even enemies pray; if you leave your place vacant, you become a victim of another man's prayer (Luke 18:1). Powers create addiction (Ephesians 6:12), real intercessors are undercover, and "go ye" (Matthew 28:19) means go, without God first listing every danger.
+- **Ego, mentoring and Matthew 28** — Each time you talk about a realm you have not grown to, you elongate your manifestation. Teach all nations means the nation of humanity, and baptizing is soaking people in the word, with His presence always (Matthew 28:19-20). Elijah had a standing place before God and locked heaven for three and a half years (1 Kings 17:1).
+- **Your own place, or the blessing closes** — If you do not have a place called prayer in your own realm, it will close. Laying on of hands without an altar leaves only the testimony of who laid hands; prayer first changes you, killing character and anger gradually and birthing humility and patience. The highest attack is not cancer; it is a prayerless life. The strength of prayer is not from you, but from who you are praying to, and reading, singing and meditating are also prayer when the flesh is weak (Matthew 26:41).
+- **Abraham, friend of God on the altar** — Abraham did not end that friendship with his good works; he ended it on the altar of prayer. Having done all, stand (Ephesians 6:13-14). The Lord appeared to Abraham and three men stood by him (Genesis 18:1-2); men have entertained angels unawares (Hebrews 13:2), true angels refuse worship (Revelation 22:9), and Abraham stood yet before the Lord (Genesis 18:22). Covenant, obedience and intercessory prayer are the platforms; in covenant you become that person and that person becomes you. Two angels came to Sodom (Genesis 19:1), and Lot's daughters produced Moab (Genesis 19:31-38).
+- **Ruth broke the barrier** — Moab was excluded for refusing Israel passage (Deuteronomy 23:3-6), yet Ruth confessed, "Thy people shall be my people, and thy God my God" (Ruth 1:16-17), and entered the lineage of David and Jesus (Ruth 4:17-22). You can break that barrier in your family by developing a prayer atmosphere. Do not condemn Cain, whom God marked (Genesis 4:13-15); intercede instead, for my ministry is to keep interceding until there is a change.
+- **The standing place and eternal life** — Abraham stood in his place and saw the smoke of Sodom (Genesis 19:27-28), while Lot's wife looked and became a pillar (Genesis 19:26); the difference is the place. Perfect love casts out fear (1 John 4:18), nothing snatches His sheep (John 10:28-29) and nothing separates us from His love (Romans 8:35-39). Eternal life is present tense: he that has the Son has life (1 John 5:11-13), passed from death into life (John 5:24), for Jesus came that they might have life (John 10:10).
+- **Abraham justified by belief** — Sarah laughed and God was not angry (Genesis 18:10-15); Abraham believed God and it was counted for righteousness (Genesis 15:6), despite Ishmael, carrying Lot against the instruction to leave his father's house (Genesis 12:1), and calling Sarah his sister (Genesis 12:13-16). He rescued Lot in the war of Chedorlaomer (Genesis 14:12-16) and bargained God down over Sodom (Genesis 18:23-32). Take your place; it is called prayer, and corporate prayers cannot make up a prayer life.
+- **Inherited altars** — Abraham set up an altar at Bethel (Genesis 12:8) and Jacob unknowingly slept on that stone and saw open heaven (Genesis 28:11-13). Timothy stood on a praying grandmother and mother (2 Timothy 1:5). The prayer and kingdom service you are doing now are not too much; your great-grandchildren will come and stand on them. If you do not have a praying wife, make sure you have a praying mother, or you yourself must become prayer.
+- **Changing God's mind** — Hezekiah turned to the wall and God added years (Isaiah 38:1-5); we have the mind of Christ (1 Corinthians 2:16). God would not hide His plan from Abraham (Genesis 18:17), Abraham was declared righteous because he believed (Romans 4:3), and Moses' intercession turned God from destroying Israel (Exodus 32:11-14). If a man's prayer can alter God's plan, a man's prayer can destroy a certain agenda. Prayerlessness is worse than demonic oppression.
+- **Access is not fellowship** — Come boldly to the throne of grace, relying on the finished work and right standing, not boldness of face (Hebrews 4:14-16). Redemption gives access, but the altar of prayer births friendship and intimacy. Jesus called the twelve that they might be with Him (Mark 3:14); the friend at midnight had access without fellowship (Luke 11:5-8). A pastor's prayer can give you access, but it cannot create fellowship for you, and friendship is built by staying, not visitation.
+- **Pray always, without a gap** — Continue in prayer (Colossians 4:2), pray without ceasing (1 Thessalonians 5:17), praying always (Ephesians 6:18), continuing instant in prayer (Romans 12:12). Jesus withdrew to pray (Luke 5:16), and God made Moses a god to Pharaoh (Exodus 7:1). Do not allow a problem to make you pray, because you will hear the voice of the problem; the only way to pray is to pray.
+- **Prayer kills ego; labour for one another** — Prayer kills something in you first; if prayer cannot change you and is only changing things, you will not last. Anna and Simeon prayed unknown for decades and recognised Jesus (Luke 2:25-27; Luke 2:36-38). The real intercessors are not online people. Supplications, prayers, intercessions and giving of thanks are for all men (1 Timothy 2:1-2), and Epaphras laboured fervently in prayer that the saints would stand complete in God's will (Colossians 4:12). Pray one for another (James 5:16); every ministry is built on your knees, not your oratory.
+- **P.F.I.: petition, fellowship, intercession** — Petition rests on the finished work; fellowship conforms you to the image of Jesus and kills temperament, for the Holy Spirit has no temperament; intercession enforces God's plan in a territory. The widow's oil multiplied under a true prophet (2 Kings 4:1-7); "O foolish Galatians, who hath bewitched you?" (Galatians 3:1) rebukes prayer ignorance. He sent His word and healed them (Psalm 107:20); the only safe place is Christ, where the new creature lives (2 Corinthians 5:17) with life hid in Christ in God (Colossians 3:3).
+- **Father, Friend, Lord** — Come to Him as Father, who is not angry and comforts His people (Isaiah 40:1-2); as Friend, built by time spent together (Luke 11:5-8; John 15:15); and as Lord, exercising dominion over territory as Elijah did (1 Kings 17:1). Corporate prayer is not your place; do not replace personal prayer with it, for people who pray loud in public often have no private prayer.
+
+## Scripture references
+- Luke 18:1 — men ought always to pray, and not to faint (quoted)
+- Joshua 6:20 — the wall of Jericho fell down flat (quoted in substance)
+- Ephesians 3:20 — able to do exceeding abundantly (quoted in substance)
+- Exodus 2:5-6 — Pharaoh's daughter saw the ark and the baby (quoted in substance)
+- 1 Corinthians 14:29-33 — let the prophets speak; God is not the author of confusion (quoted in substance)
+- Isaiah 60:1 — arise, shine (quoted)
+- Matthew 19:8 — in the beginning it was not so (quoted)
+- Matthew 11:28 — come unto me (quoted in substance)
+- John 4:23-24 — worship in spirit and in truth; now is the time (quoted in substance)
+- 1 John 4:4 — greater is he that is in you (quoted)
+- Isaiah 54:17 — no weapon formed against thee shall prosper (quoted)
+- Matthew 3:5-7 — Jerusalem and Judaea went out to John (quoted in substance)
+- Jeremiah 33:1-3 — call unto me and I will answer thee (named and read)
+- Matthew 7:7 — knock, and it shall be opened (quoted in substance)
+- 1 Corinthians 1:9 — called unto the fellowship of his Son (quoted in substance)
+- 1 Corinthians 6:17 — joined unto the Lord is one spirit (quoted)
+- James 1:5 — if any lack wisdom, let him ask of God (quoted in substance)
+- Romans 11:29 — gifts and calling without repentance (quoted)
+- John 12:32 — I will draw all men unto me (quoted in substance)
+- Ecclesiastes 8:4 — where the word of a king is, there is power (quoted)
+- Psalm 115:16 — the earth hath he given to the children of men (quoted in substance)
+- Habakkuk 2:1 — I will stand upon my watch (named and read)
+- Ephesians 2:6 — seated together in heavenly places (quoted in substance)
+- Genesis 2:24 — they shall be one flesh (quoted in substance)
+- Hebrews 9:16-17 — death of the testator (quoted)
+- Hebrews 12:24 — blood that speaketh better things than Abel (quoted)
+- Ephesians 6:12 — principalities and powers (quoted in substance)
+- Matthew 28:19-20 — go ye and teach all nations; lo, I am with you always (quoted in substance)
+- 1 Kings 17:1 — before whom I stand; no rain but by my word (quoted in substance)
+- Matthew 26:41 — the spirit is willing, the flesh weak (quoted in substance)
+- Ephesians 6:13-14 — having done all, to stand (quoted)
+- Genesis 18:1-2 — the Lord appeared; three men stood by him (named and read)
+- Hebrews 13:2 — entertained angels unawares (quoted)
+- Judges 6:17-18 — Gideon asked the angel to wait (quoted in substance)
+- Revelation 22:9 — I am thy fellowservant; worship God (quoted in substance)
+- Genesis 18:22 — Abraham stood yet before the Lord (named and read)
+- Genesis 19:1 — two angels came to Sodom (quoted in substance)
+- Genesis 9:20-21 — Noah drunken and uncovered (quoted in substance)
+- Genesis 19:31-38 — Lot's daughters and Moab (quoted in substance)
+- Deuteronomy 23:3-6 — a Moabite shall not enter the congregation (quoted in substance)
+- Ruth 1:16-17 — thy people my people, thy God my God (quoted in substance)
+- Ruth 4:17-22 — Obed, Jesse, David (quoted in substance; Obed omitted in his telling)
+- Matthew 1:5-6 — Ruth in the lineage of David (quoted in substance)
+- Genesis 4:13-15 — the mark upon Cain (quoted in substance)
+- Genesis 19:27-28 — Abraham stood in the place; smoke of the country (quoted in substance)
+- Genesis 19:26 — Lot's wife became a pillar of salt (quoted in substance)
+- 1 John 4:18 — perfect love casteth out fear (quoted)
+- John 10:28-29 — none shall pluck them out of my hand (quoted in substance)
+- Romans 8:35-39 — nothing shall separate us from the love of God (quoted in substance)
+- Exodus 15:26 — none of these diseases (quoted in substance; he said diseases of the gentile, the text says Egyptians)
+- Genesis 2:7 — breath of life, living soul (quoted in substance)
+- John 14:12 — greater works than these (quoted in substance)
+- Philippians 4:13 — I can do all things through Christ (quoted in substance)
+- Hebrews 5:12 — ye ought to be teachers; milk of the word (quoted in substance)
+- Acts 27:22-25 — no loss of life; the angel stood by Paul (quoted in substance)
+- 1 John 5:11-13 — he that hath the Son hath life (named and read in substance)
+- John 5:24 — passed from death unto life (quoted in substance; heard as John 5:34, content is 5:24)
+- John 5:26 — the Father hath given the Son to have life in himself (quoted in substance)
+- John 10:10 — I am come that they might have life (quoted in substance)
+- Genesis 18:10-15 — Sarah shall have a son; Sarah laughed (quoted in substance)
+- Genesis 15:6 — Abraham believed; counted for righteousness (quoted)
+- Genesis 16:15 — Hagar bore Ishmael (quoted in substance)
+- Genesis 12:1 — get thee out of thy father's house (quoted in substance)
+- Genesis 12:13-16 — say thou art my sister; Abraham enriched (quoted in substance)
+- Genesis 14:12-16 — Abraham recovered Lot (quoted in substance)
+- Genesis 18:23-32 — Abraham bargained for Sodom (quoted in substance)
+- Genesis 12:8 — Abraham builded an altar at Bethel (quoted in substance)
+- Genesis 28:11-13 — Jacob slept and saw the ladder (quoted in substance)
+- 2 Timothy 1:5 — Lois and Eunice (quoted in substance; mother and grandmother reversed in his telling)
+- Isaiah 38:1-5 — Hezekiah turned to the wall and was heard (quoted in substance)
+- 1 Corinthians 2:16 — we have the mind of Christ (named and quoted)
+- Genesis 18:17 — shall I hide from Abraham (quoted in substance)
+- Romans 4:3 — Abraham believed God (named as Romans 4, quoted)
+- Exodus 32:11-14 — Moses besought the Lord; the Lord repented (quoted in substance)
+- Hebrews 4:14-16 — come boldly unto the throne of grace (named and read)
+- Mark 3:14 — that they should be with him (named and quoted in substance)
+- Luke 11:5-8 — friend at midnight (named and read)
+- Luke 11:1 — Lord, teach us to pray (quoted in substance)
+- 1 Corinthians 12:4-6 — diversities of gifts, same Spirit (quoted in substance)
+- Genesis 19:22-23 — Lot escaped to Zoar (quoted in substance)
+- Colossians 4:2 — continue in prayer (quoted in substance)
+- 1 Thessalonians 5:17 — pray without ceasing (named and quoted)
+- Ephesians 6:18 — praying always (named and quoted in substance)
+- Romans 12:12 — continuing instant in prayer (named and read)
+- Luke 5:16 — he withdrew himself and prayed (quoted in substance)
+- Exodus 7:1 — I have made thee a god to Pharaoh (named and quoted in substance)
+- Luke 2:25-27 — Simeon waited and came by the Spirit (quoted in substance)
+- Luke 2:36-38 — Anna served God with fastings and prayers (quoted in substance)
+- 1 Timothy 2:1-2 — supplications, prayers, intercessions (quoted in substance)
+- Colossians 4:12 — Epaphras labouring fervently in prayers (named and read)
+- James 5:16 — pray one for another (quoted in substance)
+- 2 Kings 4:1-7 — the widow's oil multiplied (quoted in substance)
+- Galatians 3:1 — O foolish Galatians (quoted)
+- Psalm 107:20 — he sent his word, and healed them (quoted)
+- 2 Corinthians 5:17 — if any man be in Christ, a new creature (quoted)
+- Colossians 3:3 — your life is hid with Christ in God (named as Colossians 3, quoted in substance)
+- Isaiah 40:1-2 — comfort ye my people; her warfare is accomplished (quoted)
+- John 15:15 — I have called you friends (quoted in substance)
+
+## Key quotes
+- "Prayer is not just what we do to get things from God."
+- "There is an atmosphere called prayer itself."
+- "Every battle has a strategy."
+- "When you are shouting where you are to be quiet, you generate more trouble."
+- "Prayer is a location; it is a realm."
+- "Vision is not enough; the wisdom on how to handle it is where testimony is."
+- "Sabbath is a person, and Jesus is that rest."
+- "In that place called prayer, the transaction is not material things. Knowledge is the exchange that should take place there."
+- "You do not knock while you are inside."
+- "Your phone does not own you; you own your phone."
+- "Some of you carry grace, but you have not activated it."
+- "God speaks in pictures."
+- "Corporate altar cannot grow you spiritually."
+- "In our generation, we don't see to believe; we believe to see."
+- "If you leave your place vacant, you become a victim of another man's prayer."
+- "Please don't feel like praying; just pray."
+- "The real intercessors, they are undercover."
+- "Each time you talk about a realm you have not grown to, you elongate your manifestation further."
+- "If you do not have a place called prayer in your own realm, it will close."
+- "Prayer first of all changes you before it changes people."
+- "The highest attack is not cancer; it is a prayerless life."
+- "The strength of prayer is not from you, but from who you are praying to."
+- "Abraham did not end that friendship with his good works; he ended that friendship on the altar of prayer."
+- "Ruth chose to break that barrier. You can break that barrier in your family by developing a prayer atmosphere."
+- "Be careful who you condemn, because you might become a victim of what you are condemning them for."
+- "My ministry is to keep interceding until there is a change."
+- "Corporate prayers cannot make up a prayer life."
+- "The prayer and kingdom service you are doing now are not too much. Your great-grandchildren will come and stand on them."
+- "One of the greatest demonic oppressions in our generation is prayerlessness; it is worse than demonic oppression."
+- "If a man's prayer can alter God's plan, then a man's prayer can destroy a certain agenda."
+- "Access is not the same thing as fellowship in prayer."
+- "Redemption gives you access, but the altar of prayer births friendship and intimacy, genuine fellowship with God."
+- "Friendship is not built by visitation; it is built by staying there."
+- "The only way to pray is to pray."
+- "Prayer kills something in you first. If prayer cannot change you and is only changing things, you will not last."
+- "The real intercessors are not online people."
+- "Every ministry, every workshop, every company, everything is built on your knees, not your oratory."
+- "You are not temperamental. You are holy. The Holy Spirit has no temperament."
+- "No nation is saved. The only place that is saved is a place called Christ."
+- "God is your Father. He is not angry at you any longer."
+- "People who pray loud in public, they do not have private prayer."

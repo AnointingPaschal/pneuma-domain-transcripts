@@ -1,0 +1,82 @@
+# Notable Points — The Glory Experience
+Speaker: Apostle Borngreat Clement · Uploaded 7 September 2025 · Preaching 36:38 – 02:25:32
+
+## Points
+- **Participate in the word** — A religious spirit thinks coming to church is all; teaching must move from the mind into the spirit, be meditated on and processed, or a man attends every service and still feels abandoned by God.
+- **Principles run without performance** — What a man sows he reaps; gossip sown in secret reaps its harvest in time, and knowing the irreversible consequence of God's principles restrains better than prohibition.
+- **Faith is exercised from small things** — Trust God for a little thing without phoning anybody and let faith grow by use; manipulating people into giving is witchcraft, not faith.
+- **Compassion before power** — Condemnation must be removed and a person seen by Scripture's provision, as a daughter of Abraham, before healing power reaches them; the supernatural is a daily consciousness because Christ in you does not go on vacation.
+- **Come to counsel ready to obey** — People who seek a prophet with their minds already concluded, like the accusers of the woman caught in adultery, seek an opinion, not obedience, and that carries judgment; the office of a prophet is different from the gift of prophecy.
+- **The glory experience** — Satan's threefold mission is to steal, kill and destroy, but Jesus came to give life more abundantly and to bring many sons unto glory; to be born again is to be born into the glory atmosphere, with no steps.
+- **Glory is for the living** — "Called to glory" on a mortuary poster is a deception; the only death linked with glory is being crucified with Christ, dead to your past and alive unto Him.
+- **Seven things Jesus received for us** — Power, riches, wisdom, strength, honour, glory and blessing were received by the slain Lamb for us; power comes with the Holy Ghost and its product is doing good, not colonising people in religion.
+- **Refuse Eli's curse** — Ministers who carry the Bible to charge seed so they can eat live hand to mouth under Eli's curse; God provides for the man He calls.
+- **Love is not performance-based** — While we were yet sinners Christ died for us, as a parent pays school fees for a child who does nothing for him; everything Jesus has is now yours.
+- **Fear disabled in Zion** — God gives peace in the land and none shall make you afraid; the land is Zion, where the born-again man has already come, not a place he is still marching to.
+- **Knowledge must become experiential** — John wrote that ye may know ye have eternal life; knowledge becomes revelation, then realization, then revolution, then restoration, as with the prodigal son.
+- **Compelling force** — A little communication with Jesus made the Samaritan woman an evangelist and pulled a whole city; stay under a system and stop jumping to prayer houses whose visions cut you off from the resource.
+- **Called to glory and virtue** — Divine power hath given, past tense, all things pertaining to life and godliness; the believer has obtained like precious faith, and grace and peace are multiplied through knowledge, which activates what is already given.
+- **Process and the rod** — Simon became Peter by staying under Jesus, so see people's Peter, not their Simon; Moses' rod still worked in disobedience, but results do not prove God is in it, and the Joshua generation crossed with no rod.
+- **Righteousness is a gift** — He who knew no sin was made sin that we might be made the righteousness of God; religion's steps to power are rubbish, and knowledge maintains what you already have.
+- **A born King** — Jesus was born King and withdrew from men who wanted to crown Him; experience and hymns are not doctrine, God's leadings differ, and some things are kept quiet until the right helper is near.
+- **The excellent spirit** — An excellent spirit was on Daniel, and now the Holy Spirit, Father of glory and custodian of excellence, lives in the believer; excellence sees beauty, does things the best way the first time, and shows in plates, food, family and the mental realm.
+- **Glory attracts attack** — Attack can come ahead of a coming miracle and in its midst; nobody is exempted from the glory life, which is beyond speaking in tongues.
+
+## Scripture references
+- John 11:38-44 — announced as text, not read or explained further (named)
+- John 4:24 — God is a Spirit, worship in spirit and in truth (quoted in substance)
+- Galatians 6:7 — whatsoever a man soweth, that shall he also reap (quoted in substance; principles attributed to Job)
+- Hebrews 5:14 — senses exercised by reason of use (quoted in substance)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted in substance)
+- Acts 8:29 — Philip joins the eunuch's chariot (retold in substance)
+- Romans 8:1 — no condemnation (quoted in substance)
+- Luke 13:16 — a daughter of Abraham (quoted in substance)
+- John 8:5 — the woman caught in adultery and the law of Moses (retold in substance)
+- John 10:10 — the thief steals, kills and destroys; Jesus gives life abundantly (named and quoted)
+- Hebrews 2:10 — bringing many sons unto glory (named and quoted)
+- 2 Corinthians 5:17 — if any man be in Christ, a new creature (quoted in substance)
+- Revelation 5:12 — worthy is the Lamb to receive power, riches, wisdom, strength, honour, glory and blessing (named and quoted)
+- Galatians 2:20 — crucified with Christ (quoted in substance)
+- Luke 10:19 — I give unto you power (quoted in substance)
+- Luke 24:49 — tarry until endued with power from on high (named and quoted)
+- Acts 1:8 — ye shall receive power after the Holy Ghost is come (quoted)
+- Acts 2:1 — the day of Pentecost fully come (named, in substance)
+- Acts 10:38 — God anointed Jesus with the Holy Ghost and with power (named and quoted)
+- 1 Samuel 2:36 — Eli's house begging bread (quoted in substance)
+- Romans 5:8 — while we were yet sinners (quoted in substance)
+- John 3:16 — for God so loved the world that He gave (named and quoted)
+- Judges 16:19 — Samson's seven locks shaved (in substance)
+- Leviticus 26:6 — I will give peace in the land, none shall make you afraid (named and quoted)
+- Hebrews 12:22 — ye are come unto Mount Zion (quoted in substance)
+- 1 John 5:13 — that ye may know ye have eternal life (named and quoted)
+- Luke 15:17-20 — the prodigal son comes to himself and returns (retold in substance)
+- John 3:3 — except a man be born again (in substance)
+- John 4:28-30 — the Samaritan woman brings the city (in substance)
+- Luke 14:23 — compel them to come in (quoted in substance)
+- Zechariah 4:6 — not by power nor by might (quoted in substance)
+- Leviticus 26:7 — ye shall chase your enemies (quoted in substance)
+- 2 Peter 1:1 — have obtained like precious faith (quoted)
+- Numbers 20:8-11 — Moses strikes the rock (retold in substance)
+- Exodus 4:2-4 — the rod in Moses' hand (in substance)
+- Joshua 3:15-17 — Jordan parted before the priests (in substance)
+- 2 Peter 1:2 — grace and peace multiplied through knowledge (quoted)
+- Hebrews 13:8 — Jesus Christ the same yesterday, today and for ever (quoted in substance)
+- 2 Peter 1:3 — hath given all things, called us to glory and virtue (named and quoted)
+- Hebrews 12:14 — without holiness no man shall see the Lord (quoted in substance)
+- 2 Corinthians 5:21 — made the righteousness of God in Him (named and quoted)
+- Romans 5:17 — abundance of grace and the gift of righteousness (named and quoted)
+- John 6:15 — they would make Jesus king (in substance)
+- Matthew 2:2 — where is he that is born King of the Jews (named and quoted)
+- Judges 14:5-6 — Samson tears the lion (retold in substance)
+- Exodus 2:5-6 — Moses in the basket, Pharaoh's daughter (retold in substance)
+- Daniel 6:3 — an excellent spirit was in Daniel (quoted in substance)
+- Ephesians 1:17 — the Father of glory (quoted in substance)
+
+## Key quotes
+- "A religious spirit is so dangerous that you will think coming to church is all about it."
+- "That is not faith; that is witchcraft."
+- "Christ in you does not go on vacation on Sunday or in those special programmes."
+- "You were born into that experiential glory."
+- "The product of that power is doing good."
+- "When knowledge comes, let it become revelatory, and after it becomes revelatory, let it become experiential."
+- "Once in a while, the glory life is beyond speaking in tongues: the excellent spirit, who hath called us to glory and virtue."

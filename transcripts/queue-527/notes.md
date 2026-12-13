@@ -1,0 +1,34 @@
+# Notes — Sunday 2nd Service (Queue 527) — NO TEACHING IN RECORDING
+
+- Video Y9szTafza3c, uploaded 14 September 2025, duration 01:26:10 (5170 seconds), title "SUNDAY 2ND SERVICE WITH  APOSTLE BORNGREAT CLEMENT", category Sunday Service, https://www.youtube.com/watch?v=Y9szTafza3c
+- **No teaching at all occurs in this recording.** The full 86 minutes were checked in three spans (00:00–29:57, 30:00–59:58, 01:00:01–01:26:08). The recording contains only opening prayer, praise/worship singing, welcome, announcements, testimonies, choir ministration, first-timers' welcome and welfare offering, further worship, and led prayer points, and it ends mid-thanksgiving-prayer at 01:26:08. No sermon by Apostle Borngreat Clement, or by anyone else, begins at any point, so no transcript.txt, points.md, corrections.md, scriptures.md or entry file was produced, following the precedent of Queue 57 (silent) and Queue 112 (no sermon).
+- Speaker evidence: Apostle Borngreat Clement never speaks in the recording; he is only referred to in the third person. The announcer welcomes people "on behalf of our set man" at 19:09 and refers to "our man of God" throughout the announcements (for example 20:57–21:06, 21:38–21:42, 26:18–26:23). Testimonies thank "our set man of God, Apostle [Borngreat] Clement" (34:17–34:20, 36:22–36:29, 39:24–39:30, names misheard in captions). The welcome speaker introduces "our man is Apostle B Clemens" [sic] at 51:58–52:03. The prayer leader at 01:06:41 says "we'll be praying for our father Clement" and at 01:07:12 leads prayer for Apostle Clement for greater doors of relevance in ministry. Actual speakers heard, none teaching: unnamed opening prayer leader, unnamed announcer, unnamed testimony coordinator, choir lead thanked as "our mommy", unnamed welcome speaker, unnamed worship/prayer leaders.
+- Teaching start: none. The nearest sermon-like line, "There's expectation that brings manifestation" at about 04:40, is a brief comment inside the opening expectation prayer after the Acts 3:1–5 reading, immediately used to lead prayer; it is not a sermon.
+- Teaching end: not applicable. At 01:24:43–01:25:13, near the end, the worship leader still exhorts the congregation that praying in the Holy Ghost is "positioning yourself to receive the word" and to let "the word penetrate your heart", showing the teaching was still anticipated and had not begun. The last captured line is thanksgiving prayer at 01:26:08 ("Thank you for the war" in captions, garbled, possibly "the word" — flagged, not guessed).
+- Source: YouTube auto-captions. Caption quality: fair for announcements and testimonies, very poor during singing/worship (long stretches of "[Music]" and artefacts such as "Heat. Heat."). [unclear] count: 0, because no teaching text was produced; uncertain names in skipped segments are noted below rather than marked in a body text.
+
+## Skipped segments (not transcribed) — the whole recording
+- 00:00–01:23 — Opening thanksgiving/worship prayer.
+- 01:24–03:34 — Psalm 107:1 read, led thanksgiving for the first service.
+- 03:35–07:11 — Acts 3:1–5 read, brief expectation comment, led prayer/declarations that second-service expectations are met.
+- 07:11–18:10 — Praise singing ("Mighty mighty God", "My God is good").
+- 18:10–19:56 — Welcome, seating, year/month slogans, welcome on behalf of the set man.
+- 20:00–32:18 — Announcements: weekly activities (Monday healing/prophetic meeting, Thursday Higher Realm Apostolic Network, Sunday services, home cells), campus fellowship, School of the Supernatural, teenage church, Domain Movies, partnership, membership/service units, sharing messages on social media, Daughters Foundation, welfare offering, youth ministry, wedding protocol, children's Bible club, School of Realities registration, 90-day fast, Friday marathon prayer watches, pastors'/leaders' meeting, and the Victoria and Solomon wedding on the 4th/5th.
+- 32:18–40:47 — Testimonies: Dr Joy's promotion to principal, Dr Obi's eye surgery, Sisters Chiamaka, Favour and Henrietta (name uncertain), and Mrs Rebecca (surname unclear), including prophecies referred to inside them.
+- 40:47–49:23 — Choir ministration ("only You are my helper" song, captions badly garbled).
+- 49:23–49:51 — Thanks to "our mommy" for the ministration.
+- 49:51–53:01 — Welcome of first-timers as "most valued dignitaries", prophetic/apostolic handshake instruction, welfare offering.
+- 53:01–01:00:06 — Worship singing, ending in worship in tongues.
+- 01:00:08–01:02:42 — Led prayer point 1 on Isaiah 43:2–3 (Passion Translation named).
+- 01:02:43–01:05:27 — Led prayer point 2 on Ephesians 1:17–18.
+- 01:05:33–01:06:34 — Praise singing.
+- 01:06:39–01:08:53 — Led prayer point 3 for Apostle Borngreat Clement on Isaiah 60:3.
+- 01:08:58–01:24:38 — Extended praise/worship singing ("You are the mighty God / great I am", "You are the Lord that never changes", "You are worthy of my worship").
+- 01:24:43–01:25:13 — Worship exhortation to pray in the Holy Ghost to receive the word (not teaching).
+- 01:25:18–01:26:08 — Thanksgiving prayer to the end of the recording; no teaching, altar call or closing blessing is captured.
+- Audience responses throughout removed/not applicable, as no teaching text exists.
+
+## Gaps and uncertainties
+- Scriptures occurring only inside skipped prayer, announcements, testimonies and worship, and therefore not teaching scriptures: 1 John 3:1 in substance (about 00:29), Psalm 107:1 (01:24), Acts 3:1–5 (03:35), Proverbs 23:18 in substance (about 05:59), a Timothy/grandmother allusion (about 29:29, cf. 2 Timothy 1:5; 3:15), the ten lepers allusion (32:39–32:52, Luke 17:11–19 in substance), Isaiah 43:2–3 (01:00:12), Psalm 125:1, Psalm 27:1, Psalm 91:11–12 and Jeremiah 20:11 in substance inside prayer (01:01:56–01:02:26), Ephesians 1:17–18 (01:02:52), John 10:27 in substance (01:04:32), Isaiah 60:3 (01:06:46), Matthew 5:14–15 in substance (01:08:25–01:08:34), and Acts 17:28 in substance (01:25:48). None belongs in a scriptures list for this queue.
+- Uncertain decodes are confined to skipped material and affect no teaching: garbled names/venues in announcements (campus fellowship venue, Daughters Foundation and youth-ministry names/contacts, wedding bishop's name), slogan wording at 18:39–18:53, the testimony coordinator's name at 32:07 (unrecoverable), testifier surnames, and heavily garbled sung portions. "Pneuma Domain Ministry" is repeatedly misheard in captions ("New Domain Ministry" and similar) and "Borngreat Clement" as "Bry/Bong Greg/Greg Clement"; both are plain from context and the video title.
+- Conclusion: this queue is a documented no-teaching recording — the service preliminaries and worship/prayer were captured, but the teaching itself is not in the recording. It should be recorded as processed with no published entry, like Queues 57 and 112, and not retried as a caption block, since captions were present throughout.

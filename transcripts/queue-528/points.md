@@ -1,0 +1,107 @@
+# Notable Points — Dimensions of Warfare Part 3
+Speaker: Apostle Borngreat Clement · Uploaded 15 September 2025 · Preaching 09:11 – 01:54:05
+
+## Points
+- **Warfare has two dimensions** — mental warfare, where strongholds of culture, tradition, experience and exposure exalt themselves against the knowledge of God, and the structured, strategic warfare of Ephesians 6. Strongholds are not demons; they cannot be cast out or bound, only cast down as the mind is renewed by knowledge.
+- **His own foundation illustrates the mental dimension** — born Catholic, a mass server, son of a catechist who planted two Catholic churches and groomed him for the priesthood, then raised by a Deeper Life uncle; a grandmother who named him God's friend and Big Man changed his mindset early, while others with money in the bank still deny themselves a good meal because their mindset is programmed into suffering.
+- **Be strong in the Lord means be strong in God's word** — study, read, listen and meditate until word formation roots you downward where nothing shakes you. In the power of His might, ischus, the word produces light that attracts and traps angelic activity, so angels sent with money and open doors stay instead of coming and going.
+- **Feedback keeps the angels trapped** — sitting every evening to check and speak quietly to yourself the verses read in the day is the kingdom system of feedback. To be born again is an initiation into a holy madness, and a man can create his own artificial harmattan to sponsor it.
+- **The prophet is a fool** — Hosea 9:7 says the days of visitation and recompense are come, not shall come, and recompense is an advanced realm of reward. Genuine prophets prophesy without packaging, like Elisha in famine, Hosea marrying and remarrying a prostitute, and Abraham leaving his father's house; too-intelligent, analytical believers cannot be used.
+- **The whole armour is singular** — a consciousness of God and the truth of the kingdom, not a physical sword; Paul used a Roman military picture for a spiritual reality. Standing is a kingdom command, against the wiles, the methodeia or fighting strategy, of the devil.
+- **The hierarchy does not come down** — principalities, powers, rulers of darkness and spiritual wickedness work through delegated structure, like the police ranks from Inspector General to the investigating officer. Demons are disembodied and need a body and are cast out; principalities and powers are not demons and cannot be cast out.
+- **Demon-consciousness fights helpers** — as a man thinketh in his heart, so is he, so ministries that think demons see demons in their helpers. The wrestle is not against flesh and blood but a long strategy to make you give up on God, so love God beyond healing.
+- **Having done all, stand — but not on your giving** — battles remain after fasting and prayer, and the Ibadan couple learned not to make their giving a basis for what redemption had already provided; when they began thanking Him for redemption, the womb opened. What hast thou that thou didst not receive.
+- **Principalities want territory** — mind, ministry, business and gifting; princes communicate through an organised structure while believers wear out binding and loosing without knowledge of the enemy.
+- **Powers bring addiction** — chains of habit that keep a man returning to what he hates, while rulers of darkness legislate the laws governing a territory, seen in COVID-era rules and in traditional marriage-rite lists that demand a particular goat or pig because it is already constituted in the realm.
+- **Spiritual wickedness works through human agents** — police, kidnappers, armed robbers, witches, herbalists and occultic men; family and church division, and the hated family priest, are products of this structure. If the family partners with the priest God set up for that family, every other person will be free.
+- **Battle one: affliction** — designed over years to wear the believer out until he stops praying and doing God's call. Many are the afflictions of the righteous, but affliction shall not rise the second time; the cure is standing, the joy of the Lord as strength, and rising again after every fall without making the afflicted feel forgotten.
+- **Battle two: misrepresentation** — the prince of the power of the air turns good works, giving and ministry against the believer, as with the newly married wife accused of charm and eye-service, and students trained through school who turn in their final year. The aim is to close the person down; the cure is keeping your peace instead of explaining to everybody.
+- **Battle three: torment and fear** — familiar spirits know lineage weaknesses, immorality and talking too much, and family deity covenants, so pets and dreams can carry a husband's role. Paul was buffeted, beaten and shipwrecked, yet in all these things we are more than conquerors.
+- **The cure for fear is stirring the gift** — God has not given the spirit of fear, but of power, love and a sound mind, so stir up the gift daily by prayer, praying in the Holy Ghost, the word, preaching and soul-winning. Prayer is a place and a system in God's realm where fear and discouragement clear; avoid constant social-media feedback-seeking.
+- **The general commission is enough** — go and make disciples of all nations, go ye into all the world; Benin is part of the world, so be on the move and God can redirect you to Abuja on the way. Do not wait ninety years copying another man's Damascus encounter, and do not strategise a calling around a sister who led praises in FCS.
+- **Join a burning church** — these signs shall follow them that believe, and Philip preached Christ in Samaria with miracles though persecution, not a recorded calling, moved him. Leave the entrepreneurship spirit in ministry and join an existing structure, Deeper Life, Mountain of Fire, Pneuma Domain or any burning church.
+- **Packaging is warfare of the mind** — the wedding cake is nine steps and you eat only the first two; the rest is paper. A man who bargained for packaging will say this is not what I bargained for when he sees the flesh aspect within three days.
+- **Number four: direct attack and confrontation** — Satan bound the daughter of Abraham for eighteen years and Jesus loosed her; God anointed Jesus to heal all oppressed of the devil. Satan is arrogant and strategic, sending local agents against those he does not take seriously.
+- **Individualised attacks divide the church** — graces and administrations differ but the Spirit is the same, so one man does not have it all. Speaking against another grace is a devilish system; ministries need one another, as Daniel needed his companions' prayer group before God revealed the secret.
+- **Boundaries, jurisdiction and timing** — communicate visions through the right channel, not rumour; know your boundaries and the atmosphere and timing of a home, because discernment is not doctrine and manifestations must be judged by the Spirit, not by packaging.
+- **Number five: manipulation, where witchcraft comes in** — Satan provoked David to number Israel so David and God would have a problem; he manipulates a leader to defile himself before the attack, because the target is the kingdom work and the man's peace on the throne, as with David's wife and son and Eve in the garden.
+- **Manipulation in ordinary life** — a man divorces his wife, a trailer driver is turned at an interview, a face is substituted in a dream, and people genuinely say I do not know what came over me. It may be manipulation, not only the flesh.
+- **Pride comes with every lifting** — prayer goes low and pride increases, so use one week every day to bring yourself to zero frequency before God, respect your office and ranking without exalting yourself, and remember Samson shook himself not knowing something had lifted.
+- **Defilement opens the door to small enemies** — Israel carried women to sleep with in the camp and little Ai defeated them; Balak hired Balaam and the counsel was immorality so God would turn His back. Satan knows weaknesses through familiar spirits, and princes come when you are weak, through nightclub drinks, transfers, status attacks and thought.
+- **Ranking in the spirit, not age or church size** — a Botswana pula dream showed jurisdiction leaving Nigeria for a nation's economy, and a Sunday word removing Mugabe was followed by Tuesday's breaking news. It depends on how much of the Spirit you carry and how much priesthood you can sustain, so do not advertise beyond your discipline.
+- **God takes territory gradually** — lest the wild beasts multiply; the Egypt generation died in the wilderness, spared peoples lured Israel into Baal worship, and Elijah later had to confront what compromise admitted. Abraham believed God and it was imputed to him for righteousness despite his wife, Lot and Hagar, and God called him His friend.
+- **The prince weaponises environment and elements** — famine, a people killing their own, sun and moon smiting by day and night; Satan can take charge of an element, as rain-makers manipulate weather at a traditional wedding from the realm of spiritual wickedness in high places. Joshua commanded the same sun to stand still against his enemies.
+- **Professing the life is not establishing it** — outward holiness of gown and earring without heart content leaves a believer exposed when the rain comes and the makeup runs.
+- **Number seven: using people to fight their destiny helper** — David played the harp for Saul's mental distress and defeated Goliath for Saul's peace, yet Saul left the throne to pursue small David. Genuinely join hands with others, not in pride, to fight these forces.
+- **Join what is already going on in the Spirit** — there is a song and a discussion already going on in the heavenlies; recognise when you have bumped into a realm and join it, and know when your own thought is merely initiating one. Walking with a prophet teaches this discernment.
+
+## Scripture references
+- 2 Corinthians 10:5 — casting down imaginations and every high thing against the knowledge of God (named and quoted)
+- Ephesians 6:10-14 — be strong in the Lord, the whole armour, principalities and powers, having done all to stand (named and quoted)
+- Hosea 9:7 — the days of visitation and recompense are come; the prophet is a fool (named and quoted)
+- 2 Kings 7:1 — by tomorrow a measure of fine flour for a shekel (quoted in substance)
+- Hosea 1:2-3; Hosea 3:1-3 — marry a prostitute, bring her back again (in substance)
+- Genesis 20:7 — that man is a prophet, spoken to Abimelech (quoted in substance)
+- Genesis 12:1-5 — come out of your father's house; Lot taken along (quoted in substance)
+- John 3:6 — born of the flesh is flesh, born of the Spirit is spirit (named and quoted)
+- Psalm 23:1-2 — the Lord is my shepherd, He maketh me to lie down (quoted)
+- Psalm 103:20 — angels hearkening to the voice of His word (named)
+- Ephesians 2:2 — the prince of the power of the air (quoted in substance, repeatedly)
+- Proverbs 23:7 — as a man thinketh in his heart, so is he (quoted)
+- 1 Corinthians 4:7 — what hast thou that thou didst not receive (quoted in substance)
+- Nahum 1:9 — affliction shall not rise the second time (quoted)
+- Psalm 34:19 — many are the afflictions of the righteous (quoted, three times)
+- Proverbs 24:16 — if he falls, he shall rise again (quoted in substance)
+- Nehemiah 8:10 — the joy of the Lord is your strength (quoted)
+- 1 Corinthians 10:12 — take heed how you stand lest you fall (quoted in substance)
+- 2 Corinthians 11:24-25; 2 Corinthians 12:7 — Paul beaten, shipwrecked and buffeted (in substance)
+- Romans 8:37 — in all these things more than conquerors (quoted)
+- 2 Timothy 1:6-7 — stir up the gift; not the spirit of fear (named and quoted)
+- Luke 9:62 — hand to the plough, looking back (quoted in substance)
+- Matthew 28:19 — go and make disciples of all nations (named, quoted in substance; a "Genesis 28" was also spoken, reference uncertain)
+- Mark 16:15 — go ye into all the world (named and quoted)
+- Acts 9:6 — arise, go to Damascus (in substance)
+- Mark 16:17 — these signs shall follow them that believe (quoted in part)
+- Acts 8:5-8 — Philip preaching Christ in Samaria (in substance)
+- Luke 13:16 — daughter of Abraham bound eighteen years, loosed (named, quoted in substance)
+- Acts 10:38 — anointed with the Holy Ghost and power, healing the oppressed (named and quoted)
+- Revelation 5:5 — the Lion of the tribe of Judah (in substance)
+- 1 Corinthians 12:4-6 — diversities of gifts, administrations and operations, same Spirit (in substance)
+- Ephesians 4:11 — graces and offices given to men (in substance)
+- Daniel 2:17-19 — Daniel and his companions pray, the secret revealed (chapter named, in substance)
+- 1 Chronicles 21:1 — Satan provoked David to number Israel (named as 2 Chronicles 21:1, quoted)
+- 2 Samuel 12:9-10 — David's wife and son, no peace on the throne (in substance)
+- Genesis 3:6 — Eve manipulated in the garden (in substance)
+- Romans 11:13 — Paul magnifying his office (in substance, identification uncertain)
+- Numbers 25:1-3 — women carried into the camp, Israel defiled (in substance)
+- Joshua 7:4-5 — little Ai defeats Israel (in substance)
+- Numbers 22:5-6 — Balak hires Balaam (chapter named, in substance)
+- Judges 16:20 — Samson shook himself, strength lifted (in substance)
+- Exodus 23:29-30 — taken into the land gradually, lest beasts multiply (in substance)
+- Numbers 14:29-33 — the Egypt generation dies, their children enter (in substance)
+- Joshua 9:3-6 — Gibeonites come disguised and are spared (in substance)
+- Judges 2:11-13 — spared peoples lure Israel to Baal (book named, in substance)
+- 1 Kings 18:21 — Elijah confronts Baal worship (in substance)
+- Genesis 15:6 — Abraham believed God, imputed for righteousness (quoted in substance)
+- Genesis 16:1-4 — Sarah gives Hagar to Abraham (in substance)
+- James 2:23 — Abraham called the friend of God (in substance)
+- Psalm 121:6 — the sun shall not smite thee by day, nor the moon by night (quoted)
+- Joshua 10:12-13 — Joshua commands the sun to stand still (chapter named, in substance)
+- 1 Samuel 16:23 — David's harp refreshes Saul (in substance)
+- 1 Samuel 17:49-50 — David defeats Goliath for Saul's peace (in substance)
+
+## Key quotes
+- "One of the things I saw in the early days is that warfare as it touches the devil can be divided into two."
+- "They are just strongholds, so they cannot be cast out and they cannot be bound."
+- "To be born again is an initiation into madness."
+- "Recompense is higher than reward."
+- "God works with prophets who have a foolish heart, not the ones who are wise, who do packaging."
+- "Afflictions — the purpose of affliction is to wear you out."
+- "That is why the Bible says affliction shall not rise the second time."
+- "Go into all the world, and Benin is part of the world."
+- "He can manipulate a leader to defile himself before they attack."
+- "When people say, I do not know what came over me, do not be too quick to say it is the activity of the flesh."
+- "It is not about age and where your church is; it is a ranking in the spirit."
+- "It is because he believed God, and it was imputed to him as righteousness."
+- "You must genuinely have that group — not in pride — where both of you join hands to fight these forces and fight this battle."
+- "In all these things we are more than conquerors."

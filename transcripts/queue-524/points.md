@@ -1,0 +1,90 @@
+# Notable Points — The Stony Ground (Heart)
+Speaker: Apostle Borngreat Clement · Uploaded 11 September 2025 · Preaching 00:02 – 01:49:13
+
+## Points
+- **Signs for every believer** — God's word is not a respecter of man and is not for pastors alone: these signs shall follow them that believe (Mark 16:17). The fivefold gifts equip the saints, who do the work of ministry (Ephesians 4:11-12), and saints are the born-again living, not canonised dead people.
+- **The second heart** — After the wayside heart, the Thursday series on cultivating the heart of the kingdom comes to the stony heart, the second positioning of the heart. The devil and all his cohorts put together have no power against the believer; that is the gospel, good news of satanic defeat.
+- **Jesus on the sea** — Mark 4:1-5: Jesus taught by the seaside from a ship, unafraid of marine spirits, to a multitude with no microphone, and fed five thousand men beside women and children (Matthew 14:21). He cloned the atmosphere, and believers must drop the fake Jesus and embrace the original.
+- **The greater work** — Greater works (John 14:12) is proclaiming the kingdom and winning souls, standing for Christ publicly under shame and persecution, not ashamed of the gospel (Romans 1:16). The entrance of the word gives light (Psalm 119:130), but school fees, rent and people-consciousness enter many minds instead; sympathy-begging and a sick mind must go, and the life of faith says, "If I perish, I perish" (Esther 4:16).
+- **Doctrine means teaching** — He taught many things by parables in His doctrine (Mark 4:2); now the Interpreter, the Holy Spirit, lives in the believer, so parables are no longer needed. Doctrine is teaching (Acts 5:28), not church customs: Peter had a house and a wife's mother (Matthew 8:14), so Peter was married, and Jesus having nowhere to lay His head (Matthew 8:20) described an itinerant movement, not a doctrine of homelessness.
+- **The opened Book** — Thanks be to God who always causes us to triumph (2 Corinthians 2:14); destinies and ideas are in the Book. A drunkard reading that Jesus is the bread of life (John 6:35) was echoed by the Holy Spirit in a hearer who started a bakery, so be sensitive while the message is going on.
+- **The first heart transplant** — Ezekiel 36:20-27: Israel profaned God's name among the heathen, God acted for His name's sake, gathered them, sprinkled clean water, cleansed them from idols, and promised a new heart, a new spirit, the stony heart taken away, a heart of flesh, and His Spirit within causing them to walk in His statutes. Some are hardening their hearts back to stony.
+- **Loose him** — Jesus gave Lazarus life but told those who tied him to loose him (John 11:44); God does not remove what He did not put in you. Having done all, stand (Ephesians 6:13-14), feeding a little here and a little there (Isaiah 28:10), and do not curse those who leave your church (Genesis 12:3).
+- **A home for serpents** — Only God knows the way of a serpent upon a rock (Proverbs 30:19); its track shows in dust, its food (Genesis 3:14), but not on rock, which holds the sun's heat. The stony heart welcomes serpents and hides their path.
+- **Mixed multitude** — Israel was corrupted by the mixed multitude out of Egypt (Exodus 12:38), reserved heathen nations after Joshua (Judges 1:1-2), and was introduced to Ashtoreth and Baal. The hundred and twenty waited in the upper room (Acts 1:15); not everyone calling Jesus Lord has his heart with Him (Matthew 7:21), and God leads for His name's sake (Psalm 23:3).
+- **A changed archive** — The transplant is not maintenance of the old heart: God changes the memory, the disc itself, so grudges cannot be recalled. He remembers sins no more (Hebrews 10:17), and in Christ all things are become new (2 Corinthians 5:17); beholding, imagination and meditation must see the new thing.
+- **As he thinketh** — Keep your heart with all diligence (Proverbs 4:23); as a man thinks in his heart, so is he (Proverbs 23:7), and thoughts create and transfer to people. Evil communications corrupt good manners (1 Corinthians 15:33), the mind records everything, and dreams come through the multitude of business (Ecclesiastes 5:3).
+- **Discernment and the new spirit** — Study to show yourself approved (2 Timothy 2:15); created in God's image (Genesis 1:27), the believer's spirit is active as God never sleeps (Psalm 121:4). The new spirit must supervise the new heart, and the new creation has the mind of Christ (1 Corinthians 2:16).
+- **Moses, a god to Pharaoh** — Moses advised God, who changed His mind (Numbers 14:12), because God made him a god to Pharaoh (Exodus 7:1); he climbed the mountain to die and has no known grave (Deuteronomy 34:5-6), and appeared with Elijah at the transfiguration (Matthew 17:3), entering the promised land spiritually.
+- **Two laws, one way out** — Paul found the law of God and another law in his members (Romans 7:23), until the law of the Spirit of life in Christ Jesus (Romans 8:2). The believer's life is hid with Christ in God (Colossians 3:3), prophets and teachers move together (Acts 13:1), and God works in us to do of His good pleasure (Philippians 2:13), so Paul could do all things (Philippians 4:13).
+- **Not in man to direct his steps** — Jeremiah 10:23 is the main sermon: the way of man is not in himself. The steps of a good man are ordered by the Lord (Psalm 37:23), where the Spirit of the Lord is given preference there is liberty (2 Corinthians 3:17), and Christ is all and in all (Colossians 3:11).
+- **No soil, no moisture** — Every seed needs soil and moisture to germinate, but on stony ground there is no depth of earth and the word bounces back (Matthew 13:5-6). They shall lick the dust like a serpent (Micah 7:17); the heart is desperately wicked and only God knows it (Jeremiah 17:9).
+- **Marks of the stony heart** — It is preformed and already made up, full of itself, loud and excited with other men's experiences, shallow and unable to meditate, directing every message to a wife or neighbour, rushing to be noticed and to write books it has not proved. David encouraged himself in the Lord (1 Samuel 30:6) and repented quickly, asking God to kill him and not the innocent (2 Samuel 24:17); the cure is a malleable heart, for stones of unbelief, tradition and culture make the heart rigid.
+
+## Scripture references
+- Mark 16:17 — these signs shall follow them that believe (quoted in substance)
+- Ephesians 4:11-12 — he gave some apostles, prophets, evangelists, pastors and teachers, for equipping the saints (named and quoted)
+- Mark 4:1-5 — teaching by the seaside, parables and doctrine, wayside and stony ground (named and read)
+- Matthew 14:21 — five thousand men beside women and children (in substance; three-days detail from the four thousand joined to it)
+- John 14:12 — greater works than these shall he do (quoted in substance)
+- Romans 1:16 — not ashamed of the gospel of Christ (quoted)
+- Psalm 119:130 — the entrance of thy words giveth light (named and quoted in part)
+- Esther 4:16 — if I perish, I perish (quoted in substance)
+- Acts 5:28 — ye have filled Jerusalem with your doctrine (quoted in substance)
+- Matthew 8:14 — Peter's house, his wife's mother sick of a fever (named and quoted)
+- Matthew 8:20 — the Son of man hath not where to lay his head (quoted in substance)
+- 2 Corinthians 2:14 — thanks be to God who always causes us to triumph (quoted in substance)
+- John 6:35 — I am the bread of life (quoted)
+- Ezekiel 36:20-27 — profaned my holy name; new heart, new spirit, stony heart taken away, my Spirit within you (named and read)
+- John 11:44 — loose him, and let him go (quoted in substance)
+- Ephesians 6:13-14 — having done all, to stand (quoted)
+- Isaiah 28:10 — a little here and a little there (in substance)
+- Genesis 12:3 — I will curse them that curse thee (quoted in substance)
+- Proverbs 30:19 — the way of a serpent upon a rock (quoted in substance; he said Psalms)
+- Genesis 3:14 — dust shalt thou eat (named chapter, in substance)
+- Exodus 12:38 — a mixed multitude went up with them (in substance)
+- Judges 1:1-2 — who shall go up for us? Judah shall go up (named book, in substance)
+- Acts 1:15 — the hundred and twenty in the upper room (in substance)
+- Matthew 7:21 — not every one that saith Lord, Lord (quoted in substance)
+- Psalm 23:3 — he leadeth me in the paths of righteousness for his name's sake (named and quoted)
+- Hebrews 10:17 — their sins and iniquities will I remember no more (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted)
+- Proverbs 4:23 — keep thy heart with all diligence (quoted, twice)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted, repeatedly)
+- 1 Corinthians 15:33 — evil communications corrupt good manners (quoted in substance)
+- Ecclesiastes 5:3 — a dream cometh through the multitude of business (in substance)
+- 2 Timothy 2:15 — study to shew thyself approved (in substance)
+- Genesis 1:27 — created in the image of God (in substance)
+- Psalm 121:4 — he that keepeth Israel shall neither slumber nor sleep (in substance)
+- 1 Corinthians 2:16 — but we have the mind of Christ (named and quoted; its Old Testament line is Isaiah 40:13, he said Psalms)
+- Numbers 14:12 — I will start a new generation with you (in substance)
+- Exodus 7:1 — I have made thee a god to Pharaoh (named and quoted)
+- Deuteronomy 34:5-6 — Moses died and no man knoweth of his sepulchre (in substance)
+- Matthew 17:3 — Moses and Elijah appeared with Jesus (in substance)
+- Romans 7:23 — another law in my members (chapter named, in substance)
+- Romans 8:2 — the law of the Spirit of life in Christ Jesus (in substance)
+- Colossians 3:3 — your life is hid with Christ in God (chapter named, in substance)
+- Acts 13:1 — prophets and teachers (in substance; he said Jerusalem, the verse names Antioch)
+- Philippians 2:13 — it is God which worketh in you (in substance)
+- Philippians 4:13 — I can do all things (quoted in part)
+- Jeremiah 10:23 — the way of man is not in himself (named and quoted, twice)
+- Psalm 37:23 — the steps of a good man are ordered by the Lord (in substance; he said Proverbs)
+- 2 Corinthians 3:17 — where the Spirit of the Lord is, there is liberty (in substance)
+- Colossians 3:11 — Christ is all, and in all (in substance)
+- Matthew 13:5-6 — seed on stony places, no depth of earth (in substance)
+- Micah 7:17 — they shall lick the dust like a serpent (named and read)
+- Jeremiah 17:9 — the heart is deceitful above all things, and desperately wicked (named as Jeremiah 17)
+- 1 Samuel 30:6 — David encouraged himself in the Lord (in substance)
+- 2 Samuel 24:17 — kill me, not the innocent people (in substance)
+
+## Key quotes
+- "God's word is not a respecter of man."
+- "Every believer in Christ is a candidate for signs and wonders."
+- "The devil and all his cohorts put together have no power against me."
+- "Doctrine means teaching."
+- "Don't have a stony heart, because that is the home of serpents."
+- "This kind of heart is a breeding ground for all evil."
+- "Keep your heart at the level of malleability. Make it soft always."
+- "A stony heart is a preformed heart already. It is a heart that is already made up."
+- "Wherever the Spirit of the Lord is permitted, is given preference to be the Lord, there is power."
+- "There are stones under the soil of this heart: stones of unbelief, tradition and culture."

@@ -1,0 +1,81 @@
+# Notable Points — Dimensions of Warfare Part 2
+Speaker: Apostle Borngreat Clement · Uploaded 8 September 2025 · Preaching 00:00 – 02:08:10
+
+## Points
+- **Bold because of redemption** — The recording opens mid-teaching: only a baby minister does not know what he is dealing with. We are bold to talk about the defeated devil simply because of redemption and the finished work of Christ; groups that neglect it rely on their own effort and make the devil look powerful, killing brethren while intercessors are weakened by grief.
+- **Mockery opens attacks** — Afflictions hit the body of Christ when brethren are hard on people and mock their trouble. Over the University of Nigeria there is a priest over the land silencing people one after another, and a controlling principality over an institution must be faced as a structure, not as flesh and blood.
+- **Stand against the wiles** — Ephesians 6:11 is about the methodeia, Satan's deception and methodology for taking territories, not demons. Standing is firmness on the finished work, not the absence of affliction: Romans 8:35, 37 and 38-39, Paul persuaded nothing could separate him, expose the pseudo-gospel that standing means nothing ever comes.
+- **Investigate from the spirit** — You do not investigate the activity of the flesh in the flesh. Born of the Spirit (John 3:6), already a spirit worshipping the Father in spirit and truth (John 4:24), the believer faces the attack from the realm that controls the physical; confronting the human agent in flesh and blood only exposes him to more harm.
+- **The god of this world wants the globe** — Satan's title in 2 Corinthians 4:4 is his agenda: charge and control of territories. The chaplet's round globe, Islam's beads, the five Olympic rings from Olympia, home of the gods, and football with betting are all one round thing gathering and occupying men's minds, so expectation shifts from God to a bet.
+- **Wrestle, fall, rise** — Ephesians 6:12 names a continuous wrestling against principalities, powers, rulers of darkness and spiritual wickedness. The righteous falls seven times and rises (Proverbs 24:16, attributed by him to David); many are the afflictions of the righteous (Psalm 34:19), in different strategies at each stage of life, and the devil goes about seeking whom he may devour (1 Peter 5:8). Check the log in your own eye (Matthew 7:3-5) instead of fighting brethren while the common enemy works.
+- **Principalities want territory** — Demons are bodiless and possess people, even animals, and are cast out in Jesus' name (Mark 16:17). Princes have their own body, never come down, and want territory: a different prince over Makurdi than over another city, releasing common reasoning through forefathers' covenants and shrines. They study a gifted man's lineage through the familiar spirit, find the weakness — lust, land-grabbing, money — and hand him to the powers.
+- **Powers bring fear and addiction** — The powers work through the flesh: a first success, another channel after three months, then addiction to the lifestyle until the voice ceases, as with the elder brother who never drank Coke in the village and is now brought home drunk in Lagos. Give no place to the devil (Ephesians 4:27): one vacant compartment of the mind is accommodation enough for doubt.
+- **Do not condemn, intercede** — He saw Nigeria look like South Africa years ago, men kissing in public and dressing naked, and it has come to pass. The answer is not condemnation or pursuing people from church but intercession and love that rescues; morality preaching about fornication and hair is what NGOs also preach, and it is not the gospel.
+- **Seven strategies, three tonight** — Satan attacks believers in seven dimensions; three are given here, the rest to follow, before the weapon against his strategy is shown. The structure negotiates with millionaires and men in authority — governors, knights, political and economic power — because neither the devil nor heaven can use a poor man very far: Jesus gave His mother to John, not Peter (John 19:26-27), and Peter said, "Silver and gold have I none" (Acts 3:6).
+- **Rulers of darkness make the rules** — The magistrates enact the traditional wedding list and community laws from the terms agreed with the principality. So the tempter came to Jesus not to fight or possess but to negotiate partnership from the Father's announcement, "This is my beloved Son" (Matthew 3:17): keep your sonship, change this stone to bread, add our policy, and we will do the marketing (Matthew 4:3).
+- **Apostolic authority discerns** — The slave girl hailing Paul for three days was demonic promo (Acts 16:16-19); Simon the sorcerer cleaned chairs among Philip's members until Peter exposed him (Acts 8:18-23). When the demon left the girl her masters lost their gain and came after Paul: offices matter, and grammar cannot replace an office a man does not have.
+- **Spiritual wickedness are human beings** — High priests, atama, wicked uncles and masquerades enforcing culture, communicating with the dead. Against the whole structured system the word is, "Stand therefore" and withstand in the evil day (Ephesians 6:13-14). Pioneering men who broke ground from nothing should be celebrated, not talked against, and a local critic is named as Paul named Alexander (2 Timothy 4:14).
+- **Fight corporately, renew minds** — Church fights increase because the structure does not want churches together against it. A principality is fought as a corporate body, as Shadrach, Meshach and Abednego stood together (Daniel 3:12); he cannot be cast out, only unsubscribed with his followers, and then minds are renewed with what Christ has done (Romans 12:2), because a mindset cannot be cast out and discipleship, not repeated deliverance, knocks off shrine mindsets.
+- **Dimension one: affliction** — The prayer person in a family, liberating cousins, is targeted with joblessness, a mad sibling, a business-investment trap promising sixteen million a month to a church whose offering is thirty-five thousand. A Ghanaian pastor's members invested hundreds of millions, it collapsed, and police carried him from the pulpit; the Apostle fasted three days and was teleported into Ghana to pray with him. Affliction is not a demonic-possession problem and not a sign God left a man; its aim is to wear him out until he sits down.
+- **Having done all, stand** — Mockers said, "Physician, heal yourself" (Luke 4:23), over his own son's sickness, and tagged him a grace preacher whose ring was a charm. Having prayed and given with nothing happening, do not sit down: stand, help others stand, and refuse the painful sights the prince of the air (Ephesians 2:2) engineers. Root decides it — the wayside and rocky hearts (Matthew 13:19-21) break under betrayal, while deep-rooted men like the bishop whose wife was healed in Tulsa, the childless pastor who dances, and the House on the Rock daughter who has never walked keep joy, confident He who began the work will perform it (Philippians 1:6).
+- **Do not be isolated** — A small lion separates one buffalo from thousands and the herd surrenders it; that is Satan's strategy through offence and unforgiveness. Do not despise the gathering of the brethren (Hebrews 10:25): forgive fast, stay in alignment, and know that relatives' sickness draining money and joy is an affliction strategy, for many are the afflictions of the righteous and the Lord delivers him out of them all (Psalm 34:19).
+- **The abandoned singer** — After the caption gap, teaching resumes with a brother who spoke out expecting brethren to stand, was cautioned, abandoned even by close people, and died under torment while choirs still sing his music in big churches. It is not a demonic problem: when his own son Divine died, cars lined up to mock, and brethren expected him to cope alone as Judas expected Jesus to disappear (Matthew 27:5). Instead, love one another (John 13:34), fast for the afflicted brother, and do not sow gossip you will reap (Galatians 6:7).
+- **Dimension three: torment and fear** — Paul was buffeted, took thirty-nine strokes and shipwreck, and was unchanged because he was rooted deep in Scripture (2 Corinthians 11:24-25). Fear is a gate consuming men with terrors (Psalm 73:19) — what if I start and fail, what will people say — but God has not given the spirit of fear (2 Timothy 1:7). Stir up the gift (2 Timothy 1:6) by the word, meditation, prayer, love and acting on God's word, and walk in perfect love, which casts out fear (1 John 4:18). Affliction, misrepresentation and torment are the three areas given.
+- **Dimension four: polluting the environment** — Occultic men deposit sickness and stroke in the moon, sun and rain by astral travel, because believers' legs on the earth block a direct planting. The sun and moon God created are perfect — "The sun shall not smite thee by day, nor the moon by night" (Psalm 121:6) — and men started using the elements to harm people.
+- **The highest weapon** — In the closing recap: Jesus has defeated the devil and does not want anybody to know it. You are the righteousness of God in Christ Jesus and your sins are forgiven (2 Corinthians 5:21); say it daily and stand against the wiles of the devil (Ephesians 6:11) on God's word and the finished work, not on what you can do, and victory is yours.
+
+## Scripture references
+- Ephesians 6:11 — put on the whole armour of God, stand against the wiles of the devil (quoted repeatedly, methodeia explained)
+- Romans 8:35 — who shall separate us from the love of Christ; affliction listed (named as Romans 8, in substance)
+- Romans 8:37 — in all these things more than conquerors (in substance)
+- Romans 8:38-39 — I am persuaded neither death nor anything can separate us (in substance)
+- John 3:6 — that which is born of the flesh is flesh, of the Spirit is spirit (named and quoted)
+- John 4:24 — God is a Spirit, worship in spirit and truth (named as John 4, in substance)
+- 2 Corinthians 4:4 — the god of this world (named, in substance)
+- Matthew 7:3-5 — the log in your own eye (in substance)
+- Ephesians 6:12 — we wrestle not against flesh and blood; the hierarchy (quoted)
+- Proverbs 24:16 — the righteous falls seven times and rises (in substance; he attributes it to David)
+- Psalm 34:19 — many are the afflictions of the righteous (in substance, then quoted twice; he once names Proverbs 24:10 mid-quotation)
+- 1 Peter 5:8 — going about seeking whom he may devour (in substance)
+- Mark 16:17 — in my name shall they cast out devils (in substance)
+- John 19:26-27 — Jesus entrusts His mother to John (in substance)
+- Acts 3:6 — silver and gold have I none (in substance)
+- Ephesians 4:27 — give no place to the devil (in substance)
+- Matthew 3:17 — this is my beloved Son (in substance)
+- Matthew 4:3 — if thou be the Son of God, command these stones be made bread (in substance)
+- Acts 16:16-19 — the slave girl, servants of the most high God, masters lose their gain (in substance)
+- Acts 8:18-23 — Simon the sorcerer exposed by Peter (in substance)
+- Ephesians 6:13-14 — withstand in the evil day, having done all, stand; stand therefore (quoted)
+- 2 Timothy 4:14 — Paul naming Alexander (in substance)
+- Daniel 3:12 — Shadrach, Meshach and Abednego, with Nebuchadnezzar's dream from Daniel 2 (in substance)
+- Romans 12:2 — renewing of your mind (named as Romans 12, in substance)
+- Luke 4:23 — physician, heal thyself (in substance)
+- Ephesians 2:2 — the prince of the power of the air (in substance, phrase only)
+- Matthew 13:19-21 — wayside and rocky hearts, no root (in substance, unnamed)
+- Philippians 1:6 — he which hath begun a good work will perform it (in substance)
+- Hebrews 10:25 — not forsaking the assembling of ourselves together (in substance)
+- Matthew 27:5 — Judas hanged himself (in substance)
+- John 13:34 — love one another (in substance)
+- Galatians 6:7 — whatsoever a man soweth, that shall he also reap (in substance)
+- 2 Corinthians 11:24-25 — forty stripes save one, thrice shipwreck (in substance)
+- Psalm 73:19 — brought into desolation, consumed with terrors (quoted)
+- 2 Timothy 1:7 — God hath not given us the spirit of fear (quoted)
+- 2 Timothy 1:6 — stir up the gift of God (quoted)
+- 1 John 4:18 — perfect love casteth out fear, fear hath torment (in substance)
+- Psalm 121:6 — the sun shall not smite thee by day, nor the moon by night (quoted)
+- 2 Corinthians 5:21 — made the righteousness of God in him (in substance)
+
+## Key quotes
+- "We are bold to talk about the defeated devil simply because of redemption."
+- "So you don't investigate the activity of the flesh in the flesh; you investigate the activity of the flesh from the spirit realm."
+- "That he knocked you down doesn't mean you are out."
+- "The devil can never be your friend, and we don't expect him to be our friend."
+- "Demons don't have a body, so they need a body to enter, to possess, so that they can go through."
+- "Do not condemn them from today; rather, be interceding and see the way you can use love to rescue them."
+- "Every man has his own evil day."
+- "That a child of God is passing through affliction is not a sign that God left him or that he has become the worst sinner on earth."
+- "So the goal of affliction is to wear you out."
+- "You cannot cast out their mindset; you need to renew their mind into the image of Christ."
+- "Fear is not His nature. Fear is the nature of Satan."
+- "Jesus has defeated the devil, and he does not want anybody to know that he is defeated."
+- "As you have this thought daily and walk in this consciousness, victory is yours."

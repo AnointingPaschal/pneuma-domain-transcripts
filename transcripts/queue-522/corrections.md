@@ -1,0 +1,121 @@
+# Corrections / uncertain decodes — Queue 522
+Caption quality: teaching captions in Nigerian English and Pidgin with systematic mishearings decoded by sense throughout — herbalist and shrine, birthright, Esther generation, ginomai and katalambano, Indian and Shoprite, kratos, dunamis and arche, addiction for "addition", SIM and Glo, Shekinah, Pneuma Domain for "human domain", bursting for "busting", affidavit. 17 [unclear] markers remain where a word, name or place was truly unintelligible, 16 of them between 40:00 and 01:10:00. Flagged below by span, never silently guessed.
+
+## Span A (00:00–40:00)
+- 02:07 "glory is our betting" → rendered "Glory is our birthright" (sense; word uncertain).
+- 03:51–03:59 garbled question about the gospel → rendered by sense: "what is the gospel? It will take the whole of your time to study and understand the contents of the gospel."
+- 05:15 "fourth service" → "first service" (context: he repeatedly says first service).
+- 08:35–09:17 herbalist/shrine illustration: "haralist" = herbalist, "shine" = shrine, "Shiran" = shrines; road/place names unintelligible and omitted; "African magic" = Africa Magic (TV). 08:41 "Is anybody have haralist in your village" rendered accordingly.
+- 10:17 "the har's hand" = the herbalist's hand; 10:36 "slid the throat… throat is being caught" = slits/cuts the throat; 10:45 "walls are being escorted" = words are escorted with it; 10:59 "wars go with it" = words go with it.
+- 11:18 "a pissing demon" = appeasing a demon.
+- 12:08 "I'm sorry to give us remission" → rendered "to give us remission of sin, instead of atonement" (self-correction in speech).
+- 13:41 "around Shanahan" (poster location) → left as [unclear] in draft — the single [unclear].
+- 14:59/15:13 "Kenan"/"Ken" (a person standing) — name uncertain; rendered generically as "a person standing there", name omitted.
+- 15:42–15:48 "the and then Solomon also built you if you have not walked…" — broken syntax rendered by sense across two paragraphs.
+- 16:04 "I know they do again" → "I do not understand again" (Pidgin sense; uncertain).
+- 18:44 "Esa generation" → "Esther generation" (paired with Deborah; sense).
+- 20:01 "John 14:E1" → John 14:2 (quoted words are vv. 2–3); 20:21 "physical beauty" → "physical building"; 20:35 "Buddhas that walking in heaven" → "buildings that walk in heaven" (sense).
+- 21:06 "head of PMP that principalities" → "head of all principality and power" (Col. 2:10).
+- 21:26 "glory seers" → "glory carriers" (sense; uncertain).
+- 21:37–21:44 step-teaching mockery garbled ("you could jab… let me use the data") → rendered by sense, filler dropped.
+- 25:12 "they break ion" → "they break you down" (uncertain; possibly "break yoke").
+- 25:19–25:33 child anecdote: names/details garbled ("cheesy was coming. I baker", "e in my house") → rendered generically (a child breaking things in his house); no names kept.
+- 26:23 "open the seed" = open the seal; "lionic" kept as his coined word throughout.
+- 28:58 "I give unto K power" → "I give unto you power" (Luke 10:19).
+- 29:34 "Araria market" — place name uncertain; rendered simply "the market".
+- 29:47–30:11 transformer sound imitations omitted; rendered as teaching statements.
+- 31:28 "ginomi" = ginomai; 33:18 "catalano" = katalambano (Greek terms as he explained them).
+- 32:01 China/manufactured moon kept as spoken illustration.
+- 35:03–35:09 "Reach under the sound of my voice. If you can lift step teaching" → "Under the sound of my voice, if you can leave step-teaching…" (sense).
+- 36:36–36:39 "it doesn't cross kotonu. There's no iron to break in a miracle" → kept "does not cross Cotonou"; the iron sentence dropped as unintelligible in context.
+- 38:11–38:14 HIV/testimony fragment dropped (see skipped); 38:33 "Dickin Ken" name uncertain (possibly Deacon Ken) — greeting skipped.
+- 38:51–38:55 food order garbled ("package oper with white whatever and cander") → rendered simply as packaged rice.
+- 39:30–39:45 "let the ancient world be… I said I won't step here today. I'm changing you" → rendered by sense ("ancient word… meant to change me… open heart"), song-like fragments not kept verbatim.
+- Figures kept as spoken: plane 32,000/40,000 feet (17:09), three weeks without light and light within ten minutes (37:15–37:27), white man over thirty-something years (37:36), nineteen steps / seven steps (21:34, 35:18).
+
+## Span B (40:00–01:10:00)
+- [unclear] count in draft: 16.
+- 40:38–41:00 phone/manager illustration: context begins before chunk; rendered by sense ("already picked the call before checking the name; manager"). Uncertain.
+- 41:11 "diagnosed of a child" decoded as diagnosed with HIV from 42:41/44:04 context. Confident by sense.
+- 44:04–44:10 diffusion wording belongs to skipped declaration.
+- 45:08 place name "Suka new around 134" decoded "[unclear] new, around 2013 or 2014" (serving period, 12–13 years ago). Place uncertain.
+- 45:16 "having righteous" decoded "having rashes" by sense. Uncertain.
+- 46:03 "smuggle" decoded "mother" by sense. Uncertain.
+- 46:28–47:00 church-property/Facebook/Islam mockery and "god of rain in Igboland" passage: names and exact referent unclear; rendered generically, one [unclear] retained. "hippos/hiboland" decoded Igbo/Igboland by sense.
+- 47:20–47:24 "Jesus starting you don't wear jeans" partly unclear; retained with [unclear].
+- 47:50 "If you vest me" decoded "If you invite me"; "three quarter encumbants" decoded "three-quarter trousers". Uncertain.
+- 48:08–48:14 sweater/short item partly unclear; one [unclear].
+- 49:45 biscuit source "from Amen" unclear; [unclear] retained. 49:57–50:09 song lyric partly unclear; [unclear] retained, lyrics otherwise not reproduced.
+- 51:49 bucket/dirty water quarrel decoded by sense.
+- 53:38 Peter "he is that" unclear; [unclear] retained. 54:07 what John carried besides anointing unclear; [unclear] retained.
+- 54:51 "which of your children are you trying to expend" rendered as spoken sense; possibly "expand". Figures retained as spoken: coaster 23 million plus (4 Feb, Tuesday), 250,000 wired of 300,000 left, 60-something million project since February. Not verified.
+- 56:56 "crusade set" and 57:05 "when I'm breed I'm counting" unclear; rendered by sense with [unclear] where needed.
+- 58:17 "flew to London, I mean in India" retained as self-correction. 58:47 "homo" = Omo detergent; "shop right/price" = Shoprite; northern yoghurt drink (possibly fura) left as yoghurt. 59:42 supply-call aside partly unclear; [unclear] retained.
+- 1:00:28 "Pastor Bren" decoded "Pastor Borngreat".
+- 1:01:04 "graduate from mant to carrying rather" unclear; rendered "graduate from [unclear] to carrying [glory]".
+- 1:01:40 "One and an popular" dropped as fragment; sense covered by following sentence.
+- 1:02:35 "any poop" unclear; [unclear] retained.
+- 1:05:50 "went back to his ancestor" decoded "went back to his [place]". Uncertain.
+- 1:07:56 "cracktos/cattos/cto" decoded kratos; 1:08:58 "the ar" decoded arche, kingly realm; five layers of power, three promised, only dunamis/kratos/arche named in span.
+- 1:09:13 generator/coil/combustion passage rendered by sense; chunk ends mid-sentence ("voltage will flow through that wire and came to..."), draft closes sentence with bracketed completion "[the light]" — assembler should join with next chunk and remove bracket if continuity differs.
+- Caption quality: poor Nigerian-English auto-captioning, frequent homophone errors, missing punctuation; decoded sentence by sentence, no raw caption lines retained.
+
+## Span C (01:10:00–01:40:00)
+- 01:10:21 "catos" and 01:10:52 "Katus", 01:11:00 "Iscos", 01:11:16 "charact": rendered as Greek terms kratos / ischus used in this series for glory-power realms; exact intended spellings uncertain.
+- 01:12:21 "um is a principality" and 01:12:24 "pastor is a principality": a name before "is a principality" is lost in captions; draft keeps only the recoverable "Pastor is a principality." Assembler may check chunk context for the name.
+- 01:12:42 "realm of check ministry": kept as captioned; sense uncertain (possibly "cheque ministry" — ministry for money/checks). Flagged.
+- 01:13:49 "daddy doesn't do power move": "Daddy" not named in captions (Redemption Camp context suggests the Redeemed overseer, but draft does not supply a name).
+- 01:14:51 "Dr. Paul": surname not in captions; kept as "Dr. Paul."
+- 01:16:12 "mommy bake who was cramming joke": rendered "Mummy, who was cracking jokes"; identity uncertain, name not supplied.
+- 01:16:27 "another woman of God… with a garment enter me": rendered "a garment entered me"; possibly "an anointing/garment came on me." Uncertain.
+- 01:16:50 "you touch HIV": kept as spoken (somebody came, he touched HIV, glory dealt with it); no further detail in captions.
+- 01:20:41 "over I think it's honey": fragment lost; draft renders the recoverable sense (for a while now he has not bought a car).
+- 01:21:13 "Shin/Shiny": rendered "Shina"; a person who travels with him and loves cars, like his wife. Name spelling uncertain.
+- 01:24:34–01:24:49: garbled (business glory, devil, tying something in a shop, keke); rendered by sense, some connective detail unrecoverable.
+- 01:30:37–01:30:40 "Kaduna in powerhouse assembly, Reverend Robert, Dr. Robert Church": rendered "Powerhouse Assembly, Reverend Dr. Robert's church"; full name uncertain.
+- 01:31:08 "show work": rendered "ashawo work" (Nigerian Pidgin for prostitution), consistent with hotel/customers context; flagged as decode.
+- 01:31:41–01:31:51: young-minister/corper fragment ("deal demons… faces are very compulsory") rendered by sense; "phases" for "faces" is a decode.
+- 01:32:06 "doing a corporation": kept as "doing cooperation"; sense uncertain (possibly "cooperating/cooling down" after marriage).
+- 01:32:15–01:32:35 green "worship snake" story: rendered as captioned; village/place names absent.
+- 01:33:22 "Ibraim and Huseni": rendered "Ibrahim and Hussaini"; spellings uncertain. "moss" = mosque; "personage" = parsonage; "copper/copa" = corper (NYSC).
+- 01:34:44 "pastor Chris trained me": kept as captioned; which Pastor Chris is not stated.
+- 01:35:26 festival place "in U" and 01:35:29–01:35:36 "Thai or the time… wore a chalk": place name lost; rendered "tied a cloth and wore chalk" (traditional festival dress). Uncertain.
+- 01:35:52 "pastor Bakar from Lar": name/place uncertain; draft renders "a pastor from there" and omits the uncertain name. Assembler may restore if audio/context confirms.
+- 01:36:11 "malinga": rendered "manhood" (the shrink/restore illustration); the in-laws' gate, "run froma… go trace" (01:36:21–01:36:26) place names lost.
+- 01:38:14 "the authority will be normal": kept close to captions; sense uncertain (possibly "the authority will be on you").
+- Figures kept as spoken: Redemption Camp "3 kilometre by 3 kilometre," pillar 36, car every two months / within two weeks, borehole within a week, "some millions" wired, poster death at 24, feeding of 5,000, forty days, two Methodist churches planted, three pots, woman healed and dancing three days later, bangle prayer "48 hours" (skipped segment only).
+
+## Span D (01:40:00–02:10:00)
+- Numbering of effects as spoken: (1) loss to gain, (2) death to life, (3) bondage to liberty, then darkness to light with Colossians 1:13, then "(number) four" sorrow to joy, then "number six" stench to honour, "number seven" grave to glory. No "number five" is audible in captions; darkness-to-light may have been intended as five. Draft keeps his audible numbers; assembler may wish to note the gap.
+- 01:40:03/01:40:25 "bony face" decoded as his father addressing him as "Borngreat" (sense: father calling him by name). Uncertain wording.
+- Greek exposition 01:44:36-01:45:04: captions "kakma / ka crema / katakma / kata is I N, KMA is death" — rendered by sense as condemnation being a judgement ending in death; exact Greek forms he used are not recoverable from captions, so no specific Greek spelling asserted in draft.
+- Masquerade story 01:46:35-01:48:07: "katakqua", "obina", "eager eager", place "yola" (Yola?), "bib big masqu" — names/terms unrecoverable; rendered generically (young man, big Christmas masquerade, served his master in business, settled). "addition" = addiction throughout; "seam" = SIM; "glow" = Glo; "vest say they chop your data" rendered by sense.
+- Place names: where he lives "amadim" (01:52:46) unrecoverable — rendered "where I live"; land story place "Nikal" (01:54:15) omitted; mission places "Oolo" (01:56:04), "boo" (01:57:09, 01:58:??) omitted; "best lady that's Toyota" (01:57:07) rendered "small Toyota vehicles"; "eos/evil" = elders (01:58:18-01:58:39, sense: he sent for the elders/Igwe-type leaders — exact title uncertain, "elders" used).
+- Figures kept as spoken: church land forest 9 years; home built, moved in after 82 days; plot now 25 million, two plots offered at 40 million "bonaza" (bonanza), bought at 1.6 million 7-8 years ago (currency unstated, presumably naira — not asserted in draft); land case 4 plots, 2 taken, 6 years; mission 2 years ago, arrival 9:30pm, 250-300 pieces of yam, riot 9 days later, about 20-something killed; Pneuma Domain 9 years vs 20/30-something-year ministries; conference 2009; two years away from Apostle Danjuma; travel 13-14 hours to Jos. All from captions, unverified.
+- Names: "Braati/broati" (02:02:05, 02:06:43) rendered "my brother" (same person likely; exact name unrecoverable). "Barister Empress" and "Miss Blessing Ungo" (01:59:15-01:59:18) rendered Barrister Empress and Miss Blessing (surname uncertain, dropped). "Apostle Danjuma global flame" = Apostle Danjuma of Global Flame (02:01:51). "TDJs" = T. D. Jakes. "Living Faith", "Dunamis", "Omega Fire" as spoken. "Dominion Prime Estate/City Estate" both forms appear; kept as spoken in each place.
+- 02:06:55-02:07:25: apostle who married Pastor Chris's younger sister, "celebrate Jesus", calling is money/ministry finance/seed sowing — name in captions ("Apostle Bengal buffoon") unrecoverable and not guessed; draft renders the teaching illustration without the name.
+- "Emmanuel Manda/Mandua" (02:07:41-02:07:58) decoded as Prophet Emmanuel Makandiwa (well-known prophet of that name; captions phonetically close). Flagged as decode, not certain.
+- "seminary" passed while driving to "mommy's house" (02:07:39), "par 73 road" (02:07:53), "Tony tuning his channel" — rendered by sense (mother's house, brother tuning TV); road name dropped as unrecoverable.
+- "I came to Josh" (02:09:11) decoded as Jos (city; Daddy/Mummy there). "Mummy faith" (02:09:33) possibly Mummy's name; rendered "Mummy". "human domain" throughout = Pneuma Domain. "busting" kept as his word for bursting forth (growth vs bursting). "shikina/Shakina" = Shekinah. "matched together" business/self (02:03:09) rendered as joined together; "give a ram to that business" (02:03:20) rendered "give the business its own identity" by sense; "bones you are frying" (02:05:01) rendered "business you are running" by sense. "agent" work (02:04:42) kept as agency work. "one plus / paper" seed cheque (02:04:10) rendered cheque by sense.
+- [unclear] count in draft: 0. Unrecoverable names/places were rendered generically or omitted and are listed above instead.
+
+## Span E (02:10:00–02:44:46)
+- 02:10:16 "the own is tap and Run" → "Your own is tap and run" (sense).
+- 02:10:26 "Learn to be fair" → rendered "Learn to be faithful" (sense; could be "fair" literally — flag).
+- 02:10:54 posting place name and 02:10:59 "Indo" unintelligible; rendered generically (place with no road; returning to finish process). 02:11:08 "the Jonu", 02:11:16 "pastor John ODO" → Pastor John Odo (spelling uncertain). 02:11:25 "my lunch" → "my lounge" (sense). 02:11:31 "secret" → secretariat (sense).
+- 02:12:15 place "in a bank" (Methodist church location) unintelligible — omitted place name. Interpreter's Igbo lines 02:12:35, 02:13:11 unintelligible — not rendered; no [unclear] inserted as sense carried by surrounding teaching. 02:12:43 book "endurement of power" → enduement of power (title uncertain). Benny Hinn book titles decoded from "Ben / good morning Holy Spirit / welcome Holy Spirit / blood covenant".
+- 02:14:33 "will be govern but quar for primary school" → will be governor, but you quarrelled over primary school (sense).
+- 02:15:20 "nurse sorry for your time goodness no time but you are owing me explanation" — garbled transition; rendered as "Let me explain from Exodus 33" (sense).
+- 02:16:52 "fasting for 40 years in Jaws" → forty days in Jos (supported by day 1–36 at 02:43:00).
+- 02:17:12 "Clement who get better" → Clement who gave birth to me (sense). 02:18:01–02:18:07 places father taken to ("land", "rockham in Ben state") unintelligible — rendered generically, no place asserted. 02:18:17 "they be winching" → began witchcraft (sense). 02:18:39 "they hit him off" kept vague. 02:18:49 "quing heaven" → querying heaven.
+- 02:20:22 "no kalu kalala" unintelligible — rendered "no small thing". 02:20:56 "power when you see a power glory sponsor power" decoded by sense.
+- 02:21:28 "redeem" → Redeemed (RCCG). 02:23:22 "pool of beside her" → pool of Bethesda. 02:23:30 "blind bimos" → blind Bartimaeus.
+- 02:24:19 "when you raa the dunamines will switch into cats" — tongues/dunamis/power decode uncertain; rendered generically (pray in tongues, dunamis switches into power). 02:24:32 kingly oil kept as spoken.
+- 02:25:12–02:25:33 town names in jumping-ministry illustration garbled (ihaka/umu/olo/umbu/naked) — rendered generically as another town/place. 02:25:51 "numa domain" → Pneuma Domain. 02:26:47 "bishop from alter" → the Bishop, from the altar (which bishop not named in span; not asserted).
+- 02:27:38 "money prayer" → morning prayer. 02:28:01 "carry you do your hair in that office" kept near-verbatim, sense uncertain.
+- 02:29:14 Pastor Frank in Redeemed kept; 02:29:25–02:29:42 lineage names garbled ("Apostle Kur", "Apostle Dum", "Apostle Najuma") — rendered generically as father/apostle lineage, names NOT asserted. Assembler: check earlier chunks for correct lineage names.
+- 02:33:54–02:35:02 escape illustrations: names garbled ("Robert", "Barary", "asene", "Mupai", woman) — rendered generically (apostle, assassins, archbishop, man of God); identities not asserted. 02:35:08 companions "Shahi and Tony" — only Tony kept (named again 02:35:24); "Usuka" → Nsukka (sense, uncertain). 02:35:21 "meina" checkpoint decode uncertain. 02:35:47–02:36:12 car/gear lines garbled — sense rendered (turned, marched down, glory confused gunmen).
+- 02:37:08–02:37:22 pastor/birds story: pastor name and place garbled ("John man pastor", "yam") — rendered generically. Birds kept as spoken (caption "bed/best" → birds by wing/flying context).
+- 02:39:30–02:40:07 early ministry road/gallery lines partly garbled ("aurora", road name) — sense rendered.
+- 02:42:47 "not by garag" → not by noise (sense, uncertain). 02:43:47 "fid David" → affidavit. 02:44:07–02:44:34 surname examples garbled (Yoruba question kept; example surnames not asserted).
+- [unclear] count in draft: 0 (unintelligible fragments omitted or rendered generically and flagged here rather than inserted).
