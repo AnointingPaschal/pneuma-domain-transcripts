@@ -1,0 +1,27 @@
+# Corrections / uncertain decodes — Queue 500
+Caption quality: worship sections repetitive and often fragmentary but unambiguously singing; teaching captions Nigerian English and Pidgin with systematic mishearings decoded by sense throughout — "numa/human domain" is Pneuma Domain, "Aqua in Ki state" Ankpa in Kogi State, "Robans" Roban Stores, "golf tree" Golf 3, "abaka" Abakaliki, "bokei" aboki, "icon" ICAN, "OMD" OND, "Exodus 9:11" Ecclesiastes 9:11 from the quotation, "Polio/publicos/Pablo" Publius, "bloody flock" bloody flux, "Ireland" island, "cautiously" courteously, "Rama Bible school" Rhema Bible School, "redeem headquarter/zona pastor" Redeemed headquarters/zonal pastor, "bend boutique" bend-down boutique, "African communion" rendered Anglican Communion. 69 [unclear] markers remain where words were truly unintelligible, mostly names, places and illustration details.
+
+## Significant decodes rendered by sense
+- 52:43 counsellor's name or role [unclear]; 55:09 place name [unclear] or Lagos; 58:17, 59:14, 59:42 and 01:00:42 fragments [unclear].
+- 01:03:23 child's name and 01:03:39 hometown [unclear]; 01:04:33 and 01:04:39 Kogi-area place names [unclear]; 01:06:41–01:06:57, 01:08:03 and 01:09:16 phrases [unclear].
+- 01:10:46–01:12:52 illustration names [unclear] ("Jessica" kept as heard); 01:13:14–01:14:33 fragments [unclear]; 01:15:29 and 01:15:42 restored-lives names [unclear]; 01:17:32 phrase in the Hezekiah retelling [unclear].
+- 01:23:54 "do with globin" rendered haemoglobin; 01:24:09 DNA base names rendered guanine, thymine and uracil as standard names, his pairing claim kept as spoken; 01:24:21 Zoe-life pairing partly [unclear], Sophia and Soteria kept as heard.
+- 01:26:32 "Ion breaker" rendered yoke breaker, "mayu" Man U; 01:26:50 two [unclear]; 01:34:59 and 01:36:43 names [unclear]; 01:38:22 "anastasphy" rendered psuche as the bios/psuche/Zoe triad he is invoking, flagged as interpretive.
+- 01:33:29 the seed sentence is garbled in the captions ("that seed can have diabetes; that means a witch can program — no"); kept close to the captions, with the intended sense — the incorruptible seed cannot carry it — stated in the points. Flagged rather than silently rewritten.
+- 01:40:58–01:43:22 children's prophetic names and the Igbo "Chi" names passage heavily garbled, rendered conservatively with [unclear]s; 01:44:52, 01:47:11, 01:50:48 and 01:51:03–01:51:28 coaster-route place names [unclear]; driver name rendered Sheni throughout, uncertain.
+- 01:53:15 "left with 250" kept bare, currency unstated; 01:59:54 "darkness shall cover blood" completed to Isaiah 60:2 standard wording; the chunk-boundary duplication at 01:59:57–02:00:03 merged into one sentence.
+- 02:01:06 place name [unclear], the only marker in 02:00:00–02:40:00; Professor Casmir spelling uncertain; "be billed" kept in the Nigerian sense of being asked for money.
+- 02:08:27 Priscilla and Aquila narrowed to Acts 18:2-3 by sense, no reference named; 02:09:13 "PCJ" initials kept as heard; 02:09:30 white-and-black early-morning ministry group unnamed in the captions and left unnamed.
+- 02:12:46 Anglican Communion rendered by sense, uncertain; 02:24:38 "JP" and 02:24:58 "ZP" expanded Jerusalem Pilgrim and Zion Pilgrim by sense, uncertain; 02:25:21 perfection of beauty cited as Psalm 50:2, the phrase also occurring in Lamentations 2:15; 02:25:54 "we don't seek" rendered "we do not get sick", uncertain.
+- 02:32:52 reference heard as "Exodus 9:11", corrected to Ecclesiastes 9:11 from the quotation at 02:33:49. The declarative open-door lines at 02:30:37 and 02:32:35 are kept as the frame of the teaching point and flagged here.
+- 02:35:28 race demonstration: the other runner's name unintelligible and omitted; Frank and Professor Casmir kept as heard. 02:38:51 bus-gift lines rendered by sense.
+- 02:40:27 "sign of poverty" rendered discernment and poverty losing visibility, wording uncertain; 02:41:17 rich members' complaint to the big bishop partly [unclear]; 02:43:15 drink word [unclear]; 02:44:17 prosperity-and-prophet phrasing uncertain.
+- 02:42:05 Psalm 44 taken as named; no verse specified, so no scriptures-page entry. 02:59:35 son in Canada detail dropped as unintelligible; 03:03:09 names of those who left the ministry and the visiting apostle [unclear]; 03:05:09 Apostle Edu's surname unintelligible.
+- 03:10:44 "PCJ" rendered generically; 03:12:45 rock-song singer's name unintelligible and omitted; 03:19:01 earring anecdote partly unclear, only the intelligible sense kept; 03:19:46 "kona" rendered situation.
+- 03:28:39 church-in-Nigeria sentence rendered by sense, uncertain; 03:29:12–03:29:19 closing teaching words partly uncertain, rendered "Do not let me be carried away by the madness in the kingdom."
+
+## Kept as spoken
+- John 1:13 rendered "born of the word of God" where the verse says "but of God"; the discrepancy is noted on the scriptures page.
+- Sixteen angels given to him, the automated door sensing the Zoe-life image, "men don't die anyhow" in this family, and the blood-on-the-lintel and ark illustrations, as preached.
+- Figures kept as heard: 120 days, sixteen stops on the Kogi drive, ages 13/17/19/23 in the restored-life illustration, 250,000 twice, almost 100 million and 15 million kept for others, 55 cars in nine years, 400,000 saved for a bus, 240,000 Bible-school fees, 50,000 at the counter, favour since 2009.
+- "I am a king" and the equipment-giver, cheque-refusing and white-bus illustrations, as heard.

@@ -1,0 +1,116 @@
+# Notable Points — Fasting, Prayer and the Righteousness of God
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the recording) · Uploaded 31 July 2025 · Preaching 38:26 – 02:19:51
+
+## Points
+- **A season of praying and fasting** — A new season and climate begins tomorrow, all about praying and fasting, and the exhortation prepares the house for it.
+- **Fasting is not eating, and eating** — The father's saying: fasting is all about not eating and all about eating; the issue is what you are not eating and what you are eating. Without replacing physical food with spiritual food, a man is only starving (Matthew 4:2).
+- **Suspended in a realm** — Jesus was not avoiding food; He was focused and suspended in a realm, and hunger came only when He came out of it. Fasting's main focus is consciousness and fellowship with God, not starvation, which is different from fasting.
+- **Prayer comes from the stored word** — Out of the abundance of the heart the mouth speaks (Matthew 12:34); study, meditation and messages store the knowledge prayer speaks from. God understands the groaning of the heart, not sweet English (Romans 8:26).
+- **Hold the word unseen** — "I will never leave you nor forsake you" (Hebrews 13:5) and Christ made poor that we might be rich (2 Corinthians 8:9) are meditated on in aloneness and hardship before anything is visible; God always shows up and is never late.
+- **Nobody is late** — The prophetess in the temple past eighty worked by God's timing, not society's template; no one is late by a timetable they did not set.
+- **Believe you receive when you ask** — Praying according to the word, we are sure He hears (1 John 5:14); believe you have received at the moment of asking, not tomorrow (Mark 11:24).
+- **God exceeds experience** — Jabez's turned story, the divided Red Sea, greater works (John 14:12) and the floating axe head all show God's acts beyond what a man has seen; with God all things are possible, and to him that believes (Matthew 19:26; Mark 9:23).
+- **Fast what distracts** — Some things are lawful but not beneficial (1 Corinthians 6:12); heavy food, friends and gisting can be fasted, as their father taught, because they induce sleep instead of prayer.
+- **A spot and a time** — Jesus withdrew to the wilderness and rose a great while before day to a solitary place (Luke 5:16; Mark 1:35); find a spot and a time, make prayer a habit, and know silent presence is fellowship.
+- **Do not box God in** — He may answer not by a still small voice (1 Kings 19:12) but by a flashing scripture or a person speaking in line with your prayer.
+- **Prayer makes power available** — The effectual fervent prayer of a righteous man avails much (James 5:16); Hannah changed her situation by prayer, and praying itself is humility, for the matter you will not pray about is the one pride says you can handle (2 Chronicles 7:14).
+- **The written word judges** — The king's heart is in the Lord's hand (Proverbs 21:1), judgment written can be executed (Psalm 149:9), and no weapon formed shall prosper (Isaiah 54:17).
+- **Tongues edify and vitalise** — He that speaks in a tongue edifies himself (1 Corinthians 14:4), and the Spirit that raised Jesus vitalises the mortal body (Romans 8:11), as life in Jesus healed the woman who touched His garment and travelled on handkerchiefs to the sick.
+- **Building up in the Holy Ghost** — Praying in the Spirit builds stature like a bodybuilder (Jude 1:20) and strengthens with might in the inner man — enabled with miracle-working power, not a matter of loudness or formula (Ephesians 3:14-16).
+- **Prayer is a lifestyle** — Like breathing in and out; in cases never seen before, a man may have no words to mix, but he knows God is for him and nobody can be against him (Romans 8:31).
+- **Two kinds of persons pray** — The righteous person prays and reigns in life; the unrighteous person prays to receive the life (Romans 5:17). This frames the message for the day.
+- **Born a sinner by nature** — By one man sin entered and death passed upon all (Romans 5:12); people sin because they are sinners, not the reverse — a thief is a thief by nature, as a husband is a husband by declaration. The born-again man is born righteous and stands without fear, guilt or condemnation.
+- **Righteousness of God in Christ** — A gift by nature on receiving Christ, not by actions, goodness or holy appearance (2 Corinthians 5:21); God checks the nature carried, not the day's failures. A well-behaved sinner and an ill-mannered righteous man are judged by nature, for we were by nature children of wrath (Ephesians 2:3).
+- **In Christ, made alive** — As in Adam all die, in Christ shall all be made alive (1 Corinthians 15:22); righteousness is the ability to stand in God's presence without fear or guilt, a boldness imputed into the human spirit and not worked for.
+- **Only believe** — The righteousness of God is by faith unto all that believe, with no difference (Romans 3:22); all have sinned (Romans 3:23) and are justified freely by grace (Romans 3:24). When you believe, you possess.
+- **Hid with Christ in God** — Dead, hid with Christ, Christ in God (Colossians 3:3): Satan cannot reach a man in Christ, and only belief in the contrary empowers him. Whose report have you believed (Isaiah 53:1)?
+- **Dominion and the hedge** — Dominion was given to man (Genesis 1:26-28), and Satan could not pass Job's hedge without permission (Job 1:6-12); still less can he touch a man God has put in Himself, in light no man can approach (1 Timothy 6:16).
+- **The law cannot be kept** — Justified by faith without deeds of the law (Romans 3:28); the Ten Commandments and hundreds more laws — razor on the hair's edges, mixed seed and mixed cloth (Leviticus 19:27, 19:19) — prove man insufficient in every way.
+- **He became sin** — Jesus came to fulfil the law (Matthew 5:17); He that knew no sin became sin itself (2 Corinthians 5:21), acting by faith when led of the Spirit, not by feelings.
+- **Attempting, not keeping** — No one achieves God's righteousness by attempting to keep the law; the just shall live by faith (Galatians 3:11; Habakkuk 2:4). Guilty of one point is guilty of all (James 2:10).
+- **Grace is now speaking** — Firewood on the Sabbath meant stoning and touching Sinai meant death, yet the woman caught in adultery heard, "cast the first stone" (John 8:7); it does not balance, but that is the grace of God.
+- **Gift, not salary** — Not having mine own righteousness of the law, but that through the faith of Christ (Philippians 3:9); righteousness is a gift received at birth and imputed (Romans 5:17; Romans 4:8, 22-23), not wages for work done.
+- **Lead them to Christ** — Everyone present being born again gives an assignment to reach others; the essence is not to bring them to your church but to Christ, and any Bible-believing church is fine for them.
+
+## Scripture references
+- Matthew 4:2 — when he had fasted forty days and forty nights, he was afterward an hungred (quoted)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (in substance)
+- Romans 8:26 — groanings which cannot be uttered (in substance)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (in substance)
+- 2 Corinthians 8:9 — though he was rich, yet for your sakes he became poor (in substance)
+- Luke 2:36-37 — Anna in the temple with fastings and prayers (in substance; he said Hannah)
+- 1 John 5:14 — if we ask any thing according to his will, he heareth us (in substance)
+- Mark 11:24 — believe that ye receive them, and ye shall have them (quoted)
+- 1 Chronicles 4:9-10 — Jabez and his prayer (in substance)
+- Exodus 14:21-22 — the sea divided and Israel went through (in substance)
+- John 14:12 — greater works than these shall he do (in substance)
+- 2 Kings 6:5-6 — the axe head made to swim (in substance)
+- Matthew 19:26 — with God all things are possible (in substance)
+- Mark 9:23 — all things are possible to him that believeth (in substance)
+- 1 Corinthians 6:12 — all things are lawful, but not all expedient (in substance)
+- 1 Timothy 4:8 — bodily exercise profiteth little (in substance)
+- Luke 5:16 — he withdrew himself into the wilderness, and prayed (quoted)
+- Mark 1:35 — rising up a great while before day, he prayed in a solitary place (quoted)
+- 1 Kings 19:12 — a still small voice (in substance)
+- James 5:16 — the effectual fervent prayer of a righteous man availeth much (quoted)
+- 1 Samuel 1:10-20 — Hannah's prayer and Samuel's birth (in substance)
+- 2 Chronicles 7:14 — if my people shall humble themselves, and pray (quoted)
+- Proverbs 21:1 — the king's heart is in the hand of the LORD (in substance)
+- Psalm 149:9 — to execute upon them the judgment written (in substance)
+- Isaiah 54:17 — no weapon that is formed against thee shall prosper (in substance)
+- 1 Corinthians 14:4 — he that speaketh in an unknown tongue edifieth himself (quoted)
+- Romans 8:11 — shall also quicken your mortal bodies by his Spirit (quoted)
+- Matthew 9:20-22 — the woman touched the hem of his garment (in substance)
+- Acts 19:12 — handkerchiefs from Paul's body to the sick (in substance)
+- Jude 1:20 — building up yourselves on your most holy faith, praying in the Holy Ghost (quoted)
+- Ephesians 3:14-16 — strengthened with might by his Spirit in the inner man (quoted)
+- Romans 8:31 — if God be for us, who can be against us (in substance)
+- Deuteronomy 6:5 — thou shalt love the LORD thy God with all thine heart (in substance)
+- Matthew 26:39 — nevertheless not as I will, but as thou wilt (in substance)
+- Matthew 26:53 — more than twelve legions of angels (in substance)
+- Romans 5:17 — they which receive the gift of righteousness shall reign in life (quoted)
+- Romans 5:12 — by one man sin entered into the world, and death by sin (quoted)
+- 2 Corinthians 5:21 — made the righteousness of God in him (in substance)
+- Ephesians 2:3 — were by nature the children of wrath (quoted)
+- 2 Corinthians 7:2 — we have wronged no man (in substance)
+- 1 Corinthians 15:22 — in Adam all die, in Christ shall all be made alive (quoted)
+- Romans 3:22 — the righteousness of God by faith unto all that believe (quoted)
+- Romans 3:23 — all have sinned, and come short of the glory of God (quoted)
+- Romans 3:24 — justified freely by his grace (quoted)
+- Colossians 3:3 — your life is hid with Christ in God (in substance)
+- Isaiah 53:1 — who hath believed our report (in substance)
+- Genesis 1:26-28 — dominion given to man (in substance)
+- Job 1:6-12 — the hedge about Job and Satan's permission (in substance)
+- 1 Timothy 6:16 — dwelling in the light which no man can approach unto (in substance)
+- Romans 3:28 — justified by faith without the deeds of the law (quoted)
+- Exodus 20:1-17 — the Ten Commandments (in substance)
+- Leviticus 19:27 — neither shalt thou mar the corners of thy beard (in substance)
+- Leviticus 19:19 — mingled seed and mingled garment (in substance)
+- Matthew 5:17 — I am not come to destroy, but to fulfil (in substance)
+- Galatians 3:11 — no man is justified by the law; the just shall live by faith (quoted)
+- Habakkuk 2:4 — the just shall live by his faith (quoted within Galatians 3:11)
+- James 2:10 — guilty of one point, guilty of all (in substance)
+- Numbers 15:32-36 — the Sabbath stick-gatherer stoned (in substance)
+- Exodus 19:12-13 — whosoever toucheth the mount shall be put to death (in substance)
+- John 8:7 — he that is without sin, let him cast the first stone (in substance)
+- Romans 3:20 — by the deeds of the law there shall no flesh be justified (in substance)
+- Philippians 3:9 — not having mine own righteousness, which is of the law (quoted)
+- Romans 4:8 — blessed is the man to whom the Lord will not impute sin (quoted)
+- Romans 4:22-23 — it was imputed to him for righteousness, not for his sake alone (quoted)
+- John 3:3 — except a man be born again, he cannot see the kingdom of God (in substance)
+
+## Key quotes
+- "Fasting is all about not eating, and it is all about eating; the issue is what you are not eating and what you are eating."
+- "When you do not replace your food with spiritual food, you are starving."
+- "The main focus of fasting is your consciousness."
+- "Prayer is meant to be a lifestyle, like the way we breathe."
+- "Any matter you do not pray about is a matter pride says you can handle."
+- "A righteous person prays and reigns in life; an unrighteous person prays to receive the life."
+- "People sin because they are sinners; they are not sinners because they sin."
+- "Righteousness is the ability to stand in the presence of God without fear or guilt."
+- "Only believe: when you believe, you possess."
+- "It is only belief in the contrary that empowers the devil."
+- "The key word is attempting, not keeping, because you cannot keep the law."
+- "It does not balance, but that is the grace of God."
+- "Righteousness is imputed; it is not a salary."
+- "The essence is not to bring them to church; the essence is to bring them to Christ."

@@ -1,0 +1,102 @@
+# Notable Points — Open Doors
+Speaker: Apostle Borngreat Clement · Uploaded 14 August 2025 · Preaching 50:08 – 03:29:15
+
+## Points
+- **A spirit of backwardness** — Habits follow believers everywhere and are called humility, but it is a spirit of backwardness: no boldness, so every demon in a territory sights you first and keeps you where you are not supposed to be. Secretive believers who form a bitterness conference, while an unbelieving friend holds every detail of their lives, show the same spirit at work in the church.
+- **A season of open doors** — Revelation 3:8: the Lord told him it is a season of open doors, confirmed by an apostle friend preaching the same topic. The doors are already open beyond finance — spirit, encounter, marital — and the emphasis is "no man can shut it"; believers must behold the open door rather than pray for closed doors to open.
+- **Allegiance and immunity** — No man is not allegiant to any spirit; those who worship python and divination come online to deceive believers out of loyalty to their own Spirit. Gathering under an apostolic setting boosts spiritual immunity, as eating well boosts the body's; until immunity is low, you cannot fall sick.
+- **No man means no man** — "I have set before Andrew an open door that no man can shut": Andrew needs no other pastor to pray closed doors open, whatever the size, status or witchcraft of the man. Spiritual growth is valuing what is written above what is happening.
+- **God sends His word through men** — Psalm 107:20 named: anytime God wants to do anything in advance He sends His word ahead, and every word must be sent to a generation through men. Value those God sends, and understand the ordinances and jurisdiction of men.
+- **Hearing God and the written word** — Matthew 4:4 is the bread of inward fellowship; distraction breaks the echoing of the word. A voice rehearsing past mistakes in condemnation cannot be God, whose thoughts are for good (Jeremiah 29:11), who says you shall live and not die (Psalm 118:17), and who came to give abundant life (John 10:10). Even Hezekiah, told to put his house in order and die, turned to God and the prophet was sent back — do not be too quick to think you hear directly.
+- **Born again into a family where men don't die anyhow** — Life and immortality have been given; your pastor's belief system is your problem wherever you worship. The church began on Sunday 14 February 2016, nine years ago, days after his ordination on 6 February.
+- **A commanded centre of life** — Lions in the ark ate nobody because God commanded them in; the blood on the lintel kept even quarrelling people inside safe, because the angel only saw the blood and passed over. Colossians 1:13 is past tense — "who hath delivered" — and "the power" is singular, so one deliverance covers poverty, sickness and the rest.
+- **God is your Father** — Luke 11:13: as a father gladly gives his son what he asks in wisdom, the Father gives the Holy Ghost, and with Him everything. John 1:12-13, James 1:18 and 1 Peter 1:23 witness the new birth by the word; the incorruptible seed cannot carry diabetes and cannot be programmed by a witch.
+- **The Zoe life** — The life given is not bios nor psuche but Zoe, the very life that makes God God, already in the believer. Consciousness and acknowledgement of what you have — Peter's "such as I have" (Acts 3:6), Philemon 1:6 — is the mechanism, while physical pursuits block the eye from the inner heritage (2 Corinthians 4:18).
+- **Names prove nothing** — Peter alone had a change of name, by his office of election; others bore their names before meeting Jesus. A Christian-sounding name proves nothing about a person.
+- **Automated doors** — Isaiah 45:1: the door of this season is not mechanical, needing knocking and struggle, but automated like a store door, sensing the Zoe-life image in the spirit and opening on its own accord.
+- **Number one: become a person of value** — Value is what you can offer, when you can offer it, and how you offer it. Improve your business, your packaging and your pricing; empty packaging can extinguish a God-opened door, and you yourself can be the man who shuts it.
+- **Kings come to the brightness of your rising** — Isaiah 60:1-3: Gentiles come to the light, but kings come only to the brightness of your rising, the value system built by daily adding value. Isaiah 60:16 is a prophetic symbol: when kings come, do not drop your value and bill them; talk to them first and they open the way.
+- **Time and chance** — Ecclesiastes 9:11 explains why a church worker owns a car while a government worker of fifteen years still treks. The road to greatness is too narrow, and great people are few at the top.
+- **Number two: character** — Doors God opens can be destroyed by character. Study to show yourself approved (2 Timothy 2:15); God takes years to build and hide a man. In every territory God assigns people ahead, as Priscilla and Aquila were for Paul; do not chase relationships away.
+- **Character, not village people** — Character-deficient people pray against village people while the real problem is character (Ephesians 6:13). Heaven watches the level of trust a person can carry; integrity with money, land and cheques is the proof.
+- **Eat Christ** — The sour-grapes proverb (Ezekiel 18:2) is a belief system, not a destiny. Being in Christ is not enough; eat Christ, let the word dwell richly (Colossians 3:16), learn Christ (Ephesians 4:20), until the family yoke breaks.
+- **Already come to Zion** — Hebrews 12:22-23: believers have already come to Mount Zion, the heavenly Jerusalem and an innumerable company of angels; they are not still marching or needing a pilgrimage title. Zion's beauty (Psalm 50:2) comes on whatever you put on, and the inward man is renewed daily (2 Corinthians 4:16).
+- **Number three: faithfulness and steadfastness** — Luke 15:8: guard every open door diligently as the woman searched for the lost coin with light. Faithfulness in a contract, business, ministry or career keeps the door open so you are called again.
+- **Number four: the spirit of favour** — Ecclesiastes 9:11 named and quoted: favour is time and chance, putting a person in the right place at the right time before the right people. Professors and the skilled are not automatically the richest; favour has been on him since 2009.
+- **Gifts that blind the eyes** — There are gifts that cover the eyes; rich members use money and seeds to oppress and transfer pastors, and a minister without discernment loses visibility to poverty. Depend on spiritual forces for success: keep your Harvard and bring the force of the Spirit on it. "I am a king" — a gift given to God must not buy unusual loyalty.
+- **Number five: the prophetic maintains the open door** — Hosea 12:13: by a prophet Israel was brought out and preserved. 2 Chronicles 20:20: established by believing God, prosper by believing His prophets. Moses cried only when Pharaoh's daughter arrived; do not leave or grow above the prophet who birthed your business.
+- **Bitterness hinders the open door** — One of the things that hindered the open door was bitterness; when it was dealt with, God said a door was open. Do not disconnect from your house of planting or from your prophet, even abroad.
+- **Paul and the viper** — Acts 28: whenever fire is kindled by prayer, fasting and the word, a viper comes out. King James wording can confuse — "no little kindness" means great kindness — and the end goal of reading is understanding. Men ought always to pray and not to faint (Luke 18:1); we will not stop praying.
+- **Shake off the beast** — Acts 28:5: Paul did not stay negotiating with the beast or hunting who did it; knowing who did it only increases bitterness and suspicion. Shake it into the fire and feel no harm.
+- **Jesus is the rock, and we are inside the rock** — Micah 7:17 and Genesis 3:14: serpents lick and eat dust, so do not be dust; the born-again believer is a rock snakes can crawl over but cannot eat. Believers do not hold God by their small hand; He holds them inside the rock — that is grace, against religion.
+- **Watchers change their minds** — Acts 28:6: enemies watch expecting a fall, but after long watching with no harm they change their minds. The attack positioned Paul before Publius (Acts 28:7); the same hand healed Publius' father (Acts 28:8) and the diseased of the island (Acts 28:9). Attacks on ministers are often because of the many lives in the coming season, so pray for ministers and stop correcting fathers online.
+
+## Scripture references
+- Revelation 3:8 — I have set before thee an open door, and no man can shut it (named and quoted)
+- Psalm 107:20 — He sent his word, and healed them (named only)
+- Matthew 4:4 — Man shall not live by bread alone (named and quoted)
+- Jeremiah 29:11 — thoughts of peace, and not of evil (in substance)
+- Psalm 118:17 — I shall not die, but live (in substance)
+- John 10:10 — I am come that they might have life more abundantly (in substance, then quoted in part)
+- Isaiah 38:1 — set thine house in order; for thou shalt die (in substance; Hezekiah not named)
+- Genesis 7:16 — they went in as God had commanded him (in substance; Noah's ark)
+- Exodus 12:7-13 — the blood on the lintel, and the LORD will pass over (in substance)
+- Colossians 1:13 — who hath delivered us from the power of darkness (named and quoted)
+- Luke 11:13 — how much more shall your heavenly Father give the Holy Spirit (in substance)
+- John 1:12-13 — power to become the sons of God, born of God (in substance; rendered "of the word of God")
+- James 1:18 — of his own will begat he us with the word of truth (named and quoted)
+- 1 Peter 1:23 — born again, not of corruptible seed (in substance)
+- Acts 3:6 — silver and gold have I none; but such as I have give I thee (quoted)
+- Philemon 1:6 — communication of thy faith effectual by acknowledging (in substance)
+- 2 Corinthians 4:18 — while we look not at the things which are seen (in substance)
+- Matthew 16:18 — thou art Peter (in substance)
+- Isaiah 45:1 — the two-leaved gates shall not be shut (in substance)
+- Isaiah 60:1-3 — arise, shine; kings to the brightness of thy rising (named and quoted)
+- Ecclesiastes 9:11 — the race is not to the swift; time and chance happeneth to them all (in substance, then named and quoted; once heard as "Exodus 9:11")
+- Isaiah 60:16 — thou shalt suck the milk of the Gentiles, and the breast of kings (named by verse and quoted)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (in substance)
+- Acts 18:2-3 — Priscilla and Aquila with Paul (in substance; narrowing by sense)
+- Ephesians 6:13 — having done all, to stand (in substance)
+- Ezekiel 18:2 — the fathers have eaten sour grapes (in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted in part; later adapted)
+- Colossians 3:16 — let the word of Christ dwell in you richly (quoted in part)
+- Ephesians 4:20 — ye have not so learned Christ (quoted in part)
+- Hebrews 12:22-23 — ye are come unto mount Sion, and unto an innumerable company of angels (chapter named and quoted)
+- Acts 8:35 — Philip opened his mouth and preached unto him Jesus (in substance)
+- Psalm 50:2 — out of Zion, the perfection of beauty (in substance)
+- 2 Corinthians 4:16 — the inward man is renewed day by day (quoted in part)
+- Luke 15:8 — what woman having ten pieces of silver, if she lose one piece (named and quoted)
+- Psalm 44 — named only, no verse specified or quoted; read it at home
+- Hosea 12:13 — by a prophet the LORD brought Israel out of Egypt (named and quoted)
+- 2 Chronicles 20:20 — believe in the LORD your God, so shall ye be established; believe his prophets, so shall ye prosper (named and quoted)
+- Exodus 2:5-10 — Pharaoh's daughter and the child Moses (in substance)
+- Acts 28:1-9 — Paul and the viper; Publius; the island healed (chapter named, read and quoted verse by verse)
+- Luke 18:1 — men ought always to pray, and not to faint (in substance)
+- Micah 7:17 — they shall lick the dust like a serpent (named and quoted in substance)
+- Genesis 3:14 — upon thy belly shalt thou go, and dust shalt thou eat (in substance)
+
+## Key quotes
+- "There are habits that follow believers everywhere. Sometimes they call it humility, but it is not humility; it is a spirit of backwardness."
+- "No man is not allegiant to any spirit."
+- "Until your immunity is low, you cannot fall sick."
+- "I have been born again into a family where men don't die anyhow."
+- "Your pastor is your problem wherever you worship."
+- "Once you have the Holy Ghost, you have everything."
+- "Being born again, not of corruptible seed."
+- "Value is what you can offer; when you can offer it and how you offer it matters."
+- "Kings don't come because you have arisen."
+- "Open doors respond to value."
+- "The road to greatness is too narrow."
+- "There are doors God opens, but character can destroy it."
+- "Character-deficient people pray against village people, thinking it is village people. Meanwhile it is your character."
+- "If any man be in Christ, then from that Christ, now begin to eat Christ."
+- "You will be in the right place at the right time. Time and chance is called favour."
+- "There are gifts that cover the eyes."
+- "Keep your Harvard, and bring the force of the Spirit on it."
+- "One of the things that hindered the open door was bitterness."
+- "What brings fire is prayer and fasting and the word."
+- "You do not negotiate with the beast; shake it off into the fire, so that you will feel no harm."
+- "Jesus is the rock, and He gave birth to us as a rock."
+- "Do not be dust."
+- "Your hand is too small to hold God; He is the One holding us."
+- "Everybody is correcting fathers; I see them replying to each other. Stop it."

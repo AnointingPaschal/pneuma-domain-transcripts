@@ -1,0 +1,84 @@
+# Notable Points — Hindrances to Answered Prayers
+Speaker: Apostle Borngreat Clement · Uploaded 7 August 2025 · Preaching 42:16 – 02:09:03
+
+## Points
+- **Boldness, not timidity** — Talking boldly at home but shrinking in God's presence is a spirit of timidity, not spirituality; the Holy Ghost of Acts 2 produces boldness, and the righteous are bold as a lion (Proverbs 28:1).
+- **Excellence and dominion** — Contacting the Holy Ghost and the spirit in the house brings an excellent spirit and a dominion mandate; do not call fear humility or talk yourself out of God's realm.
+- **Supernatural, not super-spiritual** — The supernatural is God's super realm combined with the natural; the bread multiplied in the disciples' hands, not Jesus' (Matthew 14:19), so believers are the multiplication agents and business multiplies once started.
+- **The promise** — Jeremiah 33:3 guarantees answered prayer; the teaching names the hindrances that stop people receiving.
+- **Hindrance 1: timing God** — Giving God deadlines from your own brain ("if not this year, by January I will…") wastes faith, because some answers are time-locked in God's calendar. Prophetic timing is different: Elisha's "by this time tomorrow" (2 Kings 7:1) and "by this time next year" came from God, who can be accurate.
+- **Hindrance 2: familiarity** — Familiarity stops asking: people assume God knows their problem because they serve Him. Matthew 7:7 commands asking; asking opens dialogue and initiates God's dimension.
+- **Genesis 3 background** — Fear entered through disobedience and nakedness (Genesis 3:7-14); Adam shifted blame to the woman God gave unasked (Genesis 2:18), and the woman to the serpent. God never asked the serpent to explain, yet the church now interrogates demons beyond where Jesus stopped with Legion (Mark 5:9).
+- **Hearing God daily** — Faith comes by hearing (Romans 10:17); sermons about hearing Satan breed hearing Satan, while communion hears God daily, even about dressing.
+- **Elder-brother mindset** — The elder brother (Luke 15:25-30) was familiar, small in demand — not even a baby goat — and sad at another's liberty; even Saul was known by name (Acts 9:4), so "He knows my name" is no substitute for asking specifically.
+- **Mindset, process and gratitude** — A shifted mindset (the Lagos friend at the boutique), gratitude for process, and capacity built over time break the small mindset that keeps pastors and believers at envelope level; ask, seek, knock still boils down to ASK (Matthew 7:7).
+- **Discipling the next generation** — Mothers must disciple sons from a little age in responsibility and respect for women instead of forcing marriage to meet up with mates.
+- **Hindrance 3: heart posture disconnected from utterance** — Out of the abundance of the heart the mouth speaks (Matthew 12:34); words not held as a picture in the heart fail in prayer. Jacob's imagination (Genesis 30), Hannah's track record, Babel (Genesis 11:6) and calling things that be not as though they were (Romans 4:17) show imagination's power, which Satan attacks with past hurts.
+- **Job's two problems** — Fear created what Job feared (Job 3:25), and sin-consciousness (Job 1:5) kept him more conscious of sin than of God's hedge; look into the word's mirror that you are righteous (2 Corinthians 3:18), for as a man thinks in his heart, so is he (Proverbs 23:7).
+- **Works of the flesh first** — Witchcraft begins as works of the flesh (Galatians 5:19-21): bitterness and gossip make a landing ground before any spirit takes control; the same pattern governs cigarettes, alcohol and habits.
+- **Process little by little** — God clears the way little by little (Exodus 23:29-30) so character can carry the future; the old you died, so let the new man be renewed (Colossians 3:10).
+- **Hindrance 4: not thankful in advance** — Believe you have received when you pray and rejoice in advance (Mark 11:23-24), applied to a job, a baby, marriage and a car; read the Bible supernaturally, not super-spiritually (Luke 15:11-16), for signs follow them that believe (Mark 16:17).
+- **Smart soul-winning** — Win people by love, not condemnation (Galatians 3:1): the pedicure shop and the young man with plaited hair and earrings, followed up until he brought his friends and waited at the airport.
+- **Know your target audience** — Jesus recruited fishermen (Matthew 4:18-22), ate at Zacchaeus' house (Luke 19:4-5) and with Mary and Martha, and was called a glutton (Matthew 11:18-19); the trained disciples turned their generation upside down (Acts 17:6). Leave men's opinions and stay in the perimeter of the word — occupy till I come (Luke 19:13), come up hither (Revelation 4:1).
+- **Come as a child and stand** — Let ego mellow, do not let failure become identity or wound your soul over an issue; having done all, stand (Ephesians 6:13-14).
+- **Hindrance 5: unforgiveness** — If you pray holding anything against anybody, go back first and settle it (Mark 11:25).
+- **Hindrance 6: not believing the finished work** — He who did not spare His own Son will freely give all things (Romans 8:32); Jesus is eager to give based on redemption.
+- **Hindrance 7: praying in doubt** — He who comes to God must believe He is a rewarder (Hebrews 11:6); knowing how big God is is what makes you not doubt Him.
+
+## Scripture references
+- Acts 2:4 — filled with the Holy Ghost, speaking with tongues (named/quoted in substance)
+- Ecclesiastes 1:2 — vanity of vanities (quoted in substance)
+- Proverbs 28:1 — the righteous bold as a lion (quoted)
+- Matthew 14:19 — He blessed, broke and gave to the disciples (quoted in substance)
+- Jeremiah 33:3 — call unto me and I will answer thee (quoted)
+- 2 Kings 7:1 — by this time tomorrow at the gate of Samaria (quoted in substance)
+- 2 Kings 4:16 — by this time next year (quoted in substance)
+- Matthew 7:7 — ask, seek, knock (quoted, three times)
+- Genesis 3:7-14 — eyes opened, fear, hiding and blame-shifting (read/quoted)
+- Genesis 2:18 — I will make him an help meet (quoted in substance)
+- Mark 5:9 — "What is thy name?" "Legion" (quoted in substance)
+- Romans 10:17 — faith cometh by hearing (quoted in substance)
+- Luke 15:25-30 — the elder brother and the fatted calf (retold)
+- Acts 9:4 — Saul, Saul, why persecutest thou me? (quoted)
+- Matthew 12:34 — out of the abundance of the heart (quoted)
+- Mark 11:23-24 — believe that ye receive them (quoted)
+- Romans 4:17 — calling things that be not as though they were (quoted in substance)
+- Genesis 30:37-43 — Jacob's rods at the watering troughs (retold)
+- 1 Samuel 1:20 — Hannah's son Samuel (allusion)
+- Genesis 11:6 — nothing restrained from them which they imagined (quoted in substance)
+- Job 3:25 — the thing I greatly feared is come upon me (quoted)
+- Job 1:5 — Job offering sacrifices for his children (allusion)
+- 2 Corinthians 3:18 — beholding as in a glass (quoted in substance)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted)
+- Galatians 5:19-21 — works of the flesh, including witchcraft (named)
+- Exodus 23:29-30 — little by little, lest the beasts multiply (quoted in substance)
+- Colossians 3:10 — renewed after the image of Him that created him (quoted in substance)
+- Luke 15:11-16 — the prodigal son (retold)
+- Mark 16:17 — these signs shall follow them that believe (quoted)
+- Galatians 3:1 — O foolish Galatians (quoted)
+- Matthew 4:18-22 — Jesus calling the fishermen (allusion)
+- Matthew 28:19-20 — make disciples of all nations; lo, I am with you always (quoted in substance)
+- Acts 17:6 — turned the world upside down (quoted in substance)
+- Luke 19:4-5 — Zacchaeus in the tree, "I must abide at thy house" (retold)
+- Matthew 11:18-19 — John neither eating nor drinking; Jesus called a glutton (quoted in substance)
+- Luke 10:38-42 — Mary and Martha's house (allusion)
+- Luke 19:13 — occupy till I come (quoted)
+- Revelation 4:1 — come up hither (quoted)
+- Ephesians 6:13-14 — having done all, to stand (quoted in substance)
+- Mark 11:25 — forgive, if ye have ought against any (quoted in substance)
+- Romans 8:32 — He that spared not His own Son (quoted in substance)
+- Hebrews 11:6 — He is a rewarder of them that diligently seek Him (quoted in substance)
+
+## Key quotes
+- "That is not spirituality; that is stupidity — timidity and ignorance raised to whatever power your own percentage is."
+- "If you are going to be bold to command demons, you must be bold in His presence."
+- "The supernatural is a combination between the super realm of God's spirituality in combination with the natural."
+- "The multiplication agents are the believers in Christ, not God."
+- "Timing God is different from prophetic timing."
+- "Whether you are seeking or you are knocking or you are asking, it still boils down to ask."
+- "You have never actually asked for a thing. You are just assuming, because you have been serving God."
+- "Thought produces more result for you than your talking, because it is out of the abundance of the heart, the thought dimension, that the mouth speaks."
+- "Believe that you have received, and right there your receiving is right there."
+- "I know my calling. I know my target audience."
+- "Do not be tuned into the opinions of men, because you are going to be depressed. You are going to be contented with God's word."
+- "What can make you not doubt Him is knowing how big He is."

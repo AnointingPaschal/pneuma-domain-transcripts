@@ -1,0 +1,83 @@
+# Notable Points — Effective Way to Fast and Pray
+Speaker: Apostle Borngreat Clement · Uploaded 4 August 2025 · Preaching 30:36 – 02:11:19
+
+## Points
+- **A new season, not routine** — Opening at Isaiah 58:6 in the ninety-day fast: God is beginning things new globally, so sit up, relearn and unlearn religious things, and sit into God's word.
+- **Light aids visibility** — Matthew 5:14: we are the light of the world, and like the woman who lit a lantern to search for her coin (Luke 15:8-10), whatever your life needs in this season you will find.
+- **God is handicapped until there is a man** — Whatever God has does not work in the hand of God: in feeding the five thousand the bread did not multiply in Jesus' hand but in the disciples' and sharers' hands until twelve baskets remained (Matthew 14:19-20). When your hands become His hands, things multiply in your hand.
+- **True worship and the true fast** — John 4:24: worship in spirit and in truth begins when the sound and instruments are off. Isaiah 58:7-8: the fast God chose deals bread to the hungry, and then your light breaks forth as the morning — fasting breaks you into light and direction through study, hearing, meditation and prayer.
+- **Daylight dawning in the spirit** — 2 Peter 1:19: the more sure word is a light shining in a dark place until the day dawns; revelation glimmers and grows through word study during the fast.
+- **Responsiveness and order** — Order, responsiveness and honour connect you to what a man carries; the anointing of the book you read makes you the book, and early-ministry quarrels at home taught him that a wife's support and financial upliftment follow alignment.
+- **The tempter comes because of the word** — Luke 8:12: Satan comes because of the word given, not because of anointing; every truth preached brings an exam in that area, and offence aims at bitterness against God, people and self.
+- **Little things kill giants** — God used small David against Goliath (1 Samuel 17), and a brief small act with Bathsheba brought trouble to giant David (2 Samuel 11): the death of giants is in little things they ignore.
+- **Departments of prayer** — Prayer has departments like university games: importunity, petition, faith, prophetic, meditative and agreement prayer; the need determines the method, and approaching wrongly wastes time because God is a God of principle.
+- **Two prayers God cannot answer** — Dr T. L. Osborn taught him: asking God to do what He has already done, and asking God to do what He asks you to do. Angels do not preach the gospel, and the Holy Spirit who came at Pentecost (Acts 2:1) has not gone back to heaven.
+- **Three atmospheres of ignorance** — Half knowledge, no knowledge at all, and unwillingness to know, illustrated by the wrong keys at the gate: verify which ignorance you are dealing with.
+- **The when of prayer: always** — Luke 18:1, men ought always to pray and not to faint; prayer brings out God's thoughts, for Jeremiah 29:11 shows God has many thoughts and draws one per season, and those thoughts are in the written word.
+- **Prayer is dialogue** — God speaks through His written word (John 10:27); Samuel learned to hear by experience, God sought a friend and confidant in the boy, and Abraham was told what God would do to Sodom while Lot, who disconnected and chose the green part, was never the same (Genesis 13, 18).
+- **The word cannot fail** — Psalm 119:89, the word is settled in heaven; Matthew 24:35, heaven and earth pass but His words do not; Hebrews 6:18, it is impossible for God to lie. Read the Bible by topic and bank on what cannot fail.
+- **Prayer on the go** — Lecturers, workers, drivers and parents pray in in-between moments: steering-wheel meditation, toilet and washing, lifts, buses and office, redeeming the time instead of feeding bitterness; discipline prays messages into your system.
+- **Who we pray to** — John 16:23 and John 14:6: we pray to the Father in the name of Jesus, the way, the truth and the life — not to Mary, ancestors or any other being.
+- **Fasting must go with prayer** — Do not focus on fasting alone: pray, study the word, win souls and carry kingdom activity in between, else it is an unfruitful exercise. Sharing God's word gains you ninety percent while hearers gain ten, so soul-winning by gisting charges your own spirit.
+- **Utterance creates atmosphere** — "Glory to God" said sixty-five times in a car, slogans like "we die here", and negative pictures all create clouds: be careful with the slogans you welcome, for your utterance is what Satan takes advantage of. Elisha's spirit went with Gehazi (2 Kings 5:26).
+- **Why we pray** — One, to express dependence on God (2 Chronicles 7:14); two, confidence that He hears (Psalm 65:2; 1 John 5:14, asking according to His will, which is His word); three, to connect to divine resources — wisdom (1 Corinthians 1:30), ability (Philippians 4:13) and the supply of the Spirit (Philippians 1:19); four, to strengthen fellowship with God (1 Corinthians 1:9).
+- **Come boldly, come up hither** — Hebrews 4:16, the daily throne of grace for mercy and help; Revelation 4:1, "come up hither" — prayer lifts you to where God shows you things.
+- **Outcomes of prayer** — One, definite answers (Jeremiah 33:3, call and He will show great and mighty things); two, access to revelation and mysteries (Isaiah 58:8, light breaking forth); three, spiritual buoyancy and intensity (Luke 9:29, the countenance altered as He prayed); four, spiritual authority and force in a territory, as demons cried "before the time" (Matthew 8:29) and the healed Gadara man became a signboard (Mark 5:15); five, spiritual vitality and strength.
+- **Humility in power** — A former vice-chancellor shopping alone in Enugu, no police or assistant, taught him not to overuse power: the seat will be filled in five minutes when you are gone, so humble yourself and treat men well.
+- **How to pray effectively** — Generate focus and avoid distraction and phone-pressing; generate passion, the engine of intensity; and maintain a clear mind and conscience, regarding no iniquity in your heart (Psalm 66:18).
+
+## Scripture references
+- Isaiah 58:6 — the fast that I have chosen (named)
+- Matthew 5:14 — ye are the light of the world (in substance)
+- Luke 15:8-10 — the woman lighting a candle to seek the lost coin (in substance)
+- Matthew 14:19-20 — the bread blessed, broken and multiplied, twelve baskets left (in substance)
+- John 4:24 — worship him in spirit and in truth (quoted in substance)
+- Isaiah 58:7 — deal thy bread to the hungry (quoted)
+- Isaiah 58:8 — then shall thy light break forth as the morning (quoted)
+- 2 Peter 1:19 — a light that shineth in a dark place, until the day dawn (in substance)
+- Luke 8:12 — the devil taketh away the word out of their hearts (in substance; Luke 8:5 named)
+- 1 Samuel 17:45-50 — David prevailing over Goliath with a sling and a stone (in substance)
+- 2 Samuel 11:2-4 — David saw Bathsheba and took her (in substance)
+- Acts 2:1 — when the day of Pentecost was fully come (in substance)
+- Luke 18:1 — men ought always to pray, and not to faint (quoted)
+- Jeremiah 1:5 — before I formed thee in the belly I knew thee (in substance)
+- Jeremiah 29:11 — I know the thoughts that I think toward you (quoted in part)
+- John 10:27 — my sheep hear my voice (in substance)
+- 1 Samuel 3:10 — speak; for thy servant heareth (in substance)
+- Genesis 18:17-19 — shall I hide from Abraham that thing which I do (in substance)
+- Genesis 13:10-11 — Lot chose the well-watered plain of Jordan (in substance)
+- Psalm 119:89 — thy word is settled in heaven (in substance)
+- Matthew 24:35 — heaven and earth shall pass away, but my words shall not pass away (in substance)
+- Hebrews 6:18 — by two immutable things, impossible for God to lie (in substance)
+- John 16:23 — whatsoever ye shall ask the Father in my name (in substance)
+- John 14:6 — I am the way, the truth, and the life (quoted)
+- 2 Kings 5:26 — went not mine heart with thee (in substance)
+- Isaiah 9:8 — the Lord sent a word into Jacob (quoted)
+- 2 Chronicles 7:14 — if my people shall humble themselves, and pray (in substance)
+- Hebrews 4:16 — come boldly unto the throne of grace (quoted in substance)
+- Psalm 65:2 — O thou that hearest prayer (quoted)
+- 1 John 5:14 — if we ask any thing according to his will, he heareth us (quoted)
+- 1 Corinthians 1:30 — Christ made unto us wisdom (in substance)
+- Philippians 4:13 — I can do all things through Christ (quoted in part)
+- Philippians 1:19 — the supply of the Spirit of Jesus Christ (in substance)
+- 1 Corinthians 1:9 — called unto the fellowship of his Son (quoted)
+- Revelation 4:1 — come up hither, and I will shew thee things (in substance)
+- Jeremiah 33:3 — call unto me, and I will answer thee (quoted)
+- Luke 9:29 — as he prayed, the fashion of his countenance was altered (quoted)
+- Matthew 8:29 — art thou come hither to torment us before the time (in substance)
+- Mark 5:15 — the man that had the legion, sitting, clothed, in his right mind (in substance)
+- Psalm 66:18 — if I regard iniquity in my heart (in substance)
+
+## Key quotes
+- "Whatever God has does not work in the hand of God. God is handicapped until there is a man."
+- "Something must multiply in your hand, not in the hand of God."
+- "The tempter comes because of the word, not because of the anointing."
+- "The death of giants is in the little things they ignore."
+- "There are two prayers that God can never answer: asking God to do what He has already done, and asking God to do what He asks you to do."
+- "When you are sharing God's word with people, you are gaining ninety per cent; the people receiving are only ten per cent."
+- "Be careful with the slogans you welcome, because your utterance creates the atmosphere around you."
+- "We pray to the Father in the name of Jesus."
+- "Fasting without prayer and the word is an unfruitful exercise."
+- "Do not overuse power; always consider that there is a moment when that power will be taken from you."
+- "Prayer produces spiritual buoyancy and intensity."
+- "Maintain a clear mind."

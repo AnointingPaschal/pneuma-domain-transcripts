@@ -1,0 +1,35 @@
+# Corrections / uncertain decodes — Queue 498
+Caption quality: poor throughout, typical of auto-captions on Nigerian English and Pidgin, with biblical names badly mangled ("Judah" for Judas, "Ahito" for Ahithophel, "Bashba" for Bathsheba, "Oriah" for Uriah, "Abselum" for Absalom, "Amna" for Amnon, "Jonabad" for Jonadab, "Bazahaz" for Baal-hazor, "modia" for Mordecai, "Anatma" for Akeldama). Every sentence was decoded by sense; the items below are rendered by sense, kept as spoken, or flagged uncertain rather than silently guessed. [unclear] count in the body: 3.
+
+- 00:00–28:51 (skipped singing and exhortation) — "mighty battle" sung as mighty man of battle; "Elise/shall die" decoded as El Shaddai; worship lyrics 11:51–18:38 largely unintelligible; "17 times" waking figure and "worthy/weighty" (28:48) unverified. None affects the teaching text.
+- 31:45 — "fasting for 120 days or 30 rather" kept as spoken; the 120-day programme is referenced repeatedly.
+- 32:57 "like a trade" rendered "like a trait"; 33:40 "opro it" rendered "uproot it"; 34:01 bulldozer and iron-breaker phrase uncertain.
+- 35:14 — Absalom and Ahithophel preview rendered by sense (one struck after two years, one after years); 35:27 "both of them were Peter" decoded "both of them were bitter."
+- 38:35 — "on the sting/stinging" decoded throughout as "on the steering" (driving); "enter bush" kept as Nigerian idiom.
+- 41:36 — "Pastor CJ" name as captioned, spelling unverified. 43:16 "in Essence one" rendered "in your school days" (possibly SS1); figures "approaching 38" and "four children" kept as captioned.
+- 45:07–47:00 — choir passage heavily garbled; "ria/riaza" decoded rehearsal, immorality and brother-asking-sisters-out rendered by context.
+- 50:04 — names Andrew and a second name unintelligible, dropped; 50:45 food word unintelligible, rendered "food." 51:23 "New York City times, bunch daily times" rendered New York Times and Daily Times.
+- 52:21–52:44 — village phone-call illustration heavily garbled (Titi, street uncle, unpainted house), rendered by sense; 52:48 "our daily manner" decoded Daily Manna.
+- 54:43 "I will baseline" decoded "I will backslide." 55:02–56:08 Hebrew/Greek meanings kept as his claims, unverified.
+- 01:01:19 — "Genesis 51" is a misreference for Genesis 50; chapter number omitted in the body, true reference kept in the scripture list.
+- 01:02:13 — "on loan for more than seven years" kept as spoken, sense uncertain; 01:02:43 Pidgin surface-level phrase rendered by sense, exact words unrecoverable.
+- 01:06:33 — "the woman will do K" rendered "will do well," uncertain; white-cloth burial scene partly garbled.
+- 01:08:26 — crankshaft figure "one hundred and fifty" as spoken, currency unstated; 01:09:11 "13 people" and 120 days kept as spoken.
+- 01:11:25–01:12:22 — hormone, blood-pressure, kidney and garri illustration rendered by sense; medical claims are his, not endorsed.
+- 01:14:48 onward — daughter's name captioned "cheesy"; spelling uncertain (Cheesy/Chizzy), kept as Cheesy. "Golden Morn" (01:15:24) likely but not certain; doors/gear and bathing-water phrases uncertain.
+- 01:20:07 — "He cargo / I was cheating deeply" rendered "He carted it away / I was cheated deeply." 01:21:47 mother, choir and virgin insult scene partly garbled.
+- 01:25:19 — "This cousin is weakened" garbled, rendered minimally; exact sense unrecoverable. 01:26:59 "assess bank" decoded Access Bank, figure five million kept.
+- 01:31:59 "big queue" rendered "big compound," uncertain; 01:33:06 cousin and domain access rendered by sense; 01:33:54 following fragment after "Abomination" dropped.
+- 01:35:58 — "wheel" decoded will throughout; "merity" rendered morality, uncertain; 01:39:23 "The light, the fortism" rendered "The latter fortifies you," uncertain.
+- 01:42:21 "respirate" rendered "perspire" for the inspired/perspired wordplay; 01:43:04 balloon phrase uncertain. Poultry and football banter trimmed as noted.
+- 01:47:13 — two-brains illustration kept as spoken, not anatomically corrected; 01:48:28 wedding-night chemical claim kept as his illustration.
+- 01:49:50 "boaram" decoded Boko Haram by sense. 01:49:52–01:54:23 personal account of his son's death badly garbled: rendered conservatively, no third party named, three [unclear] markers left for place names, a drug source and a location phrase; a name at 01:51:02 dropped as unintelligible.
+- 01:52:40 "monthly alarm" rendered monthly allowance; 01:53:28 "liberation man" rendered liberation mandate, uncertain; 01:54:43 "I for God" rendered "I fought for God," uncertain.
+- 02:00:52 — alcohol aside heavily garbled, rendered by sense; 02:02:07 food name omitted; "shack" rendered get drunk.
+- 02:03:12 — occult methods garbled, rendered generally with no charm named; 02:05:00 "every pala" rendered "every power on that road," uncertain; 02:05:08 journey thanksgiving rendered by sense.
+- 02:05:13 — "PCG house" initials unclear, rendered somebody's house; "to Enu" inferred Enugu; "Musuka/inuka" decoded Nsukka; Peace Park and Benin kept, intermediate town omitted.
+- 02:06:31 — blood-price and litre figures inconsistent in captions, rendered without specific figures to avoid false precision.
+- 02:07:27 — Davido song allusion rendered in substance; great-grandmother line's referent uncertain, kept generally. 02:09:53 notorious man's name unclear, rendered generally; 02:11:21 Lagos-area place unclear, rendered "live far away."
+- 02:12:57 — "lost my son" kept as spoken. 02:13:26 sun-going-down prescription attributed by him to Jesus; it is Ephesians 4:26, flagged in the scripture list.
+- 02:16:48 — Herod chronology as spoken is wrong (Herod Agrippa I died after Jesus), flagged, rendered as spoken. 02:17:21 "house of defeat" rendered house of David by sense.
+- 02:18:25 — shop-woman aside unintelligible, omitted; main shop teaching kept. 02:19:37 anointing-too-small sentence rendered by sense.

@@ -1,0 +1,113 @@
+# Notable Points — Pikria — The Danger of Bitterness
+Speaker: Apostle Borngreat Clement · Uploaded 3 August 2025 · Preaching 01:29:12 – 03:44:54
+
+## Points
+- **An unpopular sermon** — Hebrews 12:15: the season is pregnant with blessings, and believers must not be ignorant of the devices of the enemy (2 Corinthians 2:11). What he is about to share is worse than cancer and worse than demons.
+- **Isolation is already attack** — When love for prayer and for being around brethren wanes, the attack is not coming; it has already happened and is finishing up. Obey the seven days of Gym-Tonguing within the 90 days prayer.
+- **Pikria, the danger of bitterness** — Hebrews 12:15 in KJV and TPT: a root of bitterness springs up from within, destroys the person, then defiles many. Pikria means extreme wickedness, bitter root, bitterness itself, bitter hatred.
+- **Three realms of bitterness** — Bitterness against people, against yourself, and against God. The devil has no hand in a believer's life until he finds bitterness; offence nurtured graduates into a landing site for demons and sicknesses.
+- **John the Baptist heartbroken** — John campaigned for Jesus, announced Him as the Lamb of God (John 1:29), lost two key disciples to Him, and was His cousin (Luke 1:36); arrested and kept in prison, he nurtured bitterness against Jesus (Matthew 11:2-3), and it led to his head being cut off.
+- **Entitlement mentality** — Bitterness comes when you feel people did not help you enough: given two million, you are bitter it was not twenty million, and Satan turns your bitterness against your own helper. As long as you look up to man, you have left God's supply.
+- **You were right, but you punish yourself** — What they did was wrong, yet bitterness makes the offended suffer more than the offender, who may obtain mercy and forge ahead. Bitterness can be in your soul and you will not know.
+- **Definition of bitterness** — Including a combination of unforgiveness and deep displeasure at a wrong deed; it is more dangerous than the offence itself.
+- **Examples across Scripture** — Miriam and Aaron against Moses (Numbers 12:1), Joseph's brothers (Genesis 37), Cain against Abel (Genesis 4), David feigning madness to escape (1 Samuel 21:12-15); the offender may later get mercy and a testimony, so do not die for the wicked.
+- **Root 1: unforgiveness** — Unforgiveness and wrong deeds from people; offences must come (Matthew 18:7, Luke 17:1-4), the sun must not go down on offence (Ephesians 4:26), and Jesus' seven-times-a-day mathematics rules offence out completely. Do not recruit others to fight your battle; that is witchcraft and conspiracy.
+- **Root 2: persecution** — If you have any spirituality and love God, persecution and offence will come to ruin your life in the spirit; Satan deliberately generates offence, including through bloggers, to rob believers.
+- **Root 3: a meaningful destiny** — If your future will disturb the devil, offence will come aiming to abort your destiny; a man of God walking in offence cannot study or preach five minutes without condemnation.
+- **Root 4: envy and jealousy** — Resentment from envy: Pilate knew Jesus was delivered for envy (Matthew 27:15-20), yet Jesus prayed "Father, forgive them" (Luke 23:34) and endured for the joy ahead (Hebrews 12:2). The patriarchs sold Joseph from envy (Acts 7:9); envy rose at Paul's multitudes (Acts 13:44-45; 17:4-5) and blinded the prodigal's elder brother (Luke 15:25-30).
+- **Secret friends remain** — Nicodemus defended and buried Jesus (John 7:50-51; 19:39) and Simon of Cyrene carried the cross (Matthew 27:32) when the multitude fled; do not kill yourself over present followers.
+- **Root 5: frustration** — Frustration from confrontation, delayed expectation, and not forgiving yourself; Job complained in the bitterness of his soul (Job 7:11) before his restoration when he prayed for his friends (Job 42:10).
+- **No gift of correction** — 1 Corinthians 12 lists no gift of correcting the body; public online correction is a deviation. We know in part (1 Corinthians 13:9), so correct in love and in private, following Matthew 18:16-18, not on social media.
+- **Consequence 1: it troubles every system** — Bitterness troubles the whole system and brings sickness; Satan cannot penetrate the atmosphere of love until bitterness moves you out of it.
+- **Consequence 2: fruitlessness** — A barren woman reconciled with her mother and conceived two weeks later after eight years; Hannah's bitterness died at Shiloh and she conceived (1 Samuel 1:9-18). Bitterness makes people labour without fruit.
+- **Consequence 3: wickedness and curses** — Joab's bitterness over Abner led to murder and David's curse on his house (2 Samuel 3:26-29; 1 Kings 2:5-6). Bitterness breeds witchcraft.
+- **Consequence 4: death** — Job 21:25: another dies in the bitterness of his soul; people die on sickbeds still refusing to forgive.
+- **Consequence 5: no pleasure** — Bitterness forbids pleasure and satisfaction; the bitter never eat with delight (Job 21:25; Isaiah 38:15-17 cited).
+- **Consequence 6: bondage** — Simon the sorcerer was in the gall of bitterness and the bond of iniquity (Acts 8:21-23); yokes break when bitterness is released.
+- **Consequence 7: aborted destiny** — Bitterness aborts destiny; Joseph forgave and spoke kindly (Genesis 50:20-21), and fruitfulness followed forgetting the past (Genesis 41:51-52).
+- **Consequence 8: frustrated prayer** — Mark 11:25: forgive when praying, or bitterness antagonises answers to prayer.
+- **Consequence 9: guilt established** — Matthew 6:14-15: until you forgive others you remain unforgiven by God, so bitterness establishes guilt and condemnation.
+- **Consequence 10: disconnected from God's presence** — Isaiah 59:1-2: bitterness disconnects people from God's presence and blocks His glory.
+- **Solution 1: forgive people** — Forgive those who hurt you; the offender is God's responsibility in judgment, not yours (Luke 17; Romans 12:19).
+- **Solution 2: forgive yourself** — You cannot go backward into the future; do not lament what you cannot amend, amend it. In Christ you are a new creature (2 Corinthians 5:17), cleansed by His blood (1 John 1:7), through Christ who strengthens you (Philippians 4:13); take no thought for tomorrow (Matthew 6:34) and over-deliver after rejection (2 Timothy 2:15).
+- **Solution 3: release bitterness against God** — Job sought reconciliation even in bitterness (Job 10:1-4); you were created because you are needed (Jeremiah 1:5), God's thoughts are of good (Jeremiah 29:11), the devil destroys while Jesus gives life (John 10:10), and God's covenant cannot fail (Psalm 89:34). The anger of man cannot move God (James 1:20); identify His faithfulness and the action step to take (Mark 5:28 cited).
+
+## Scripture references
+- 2 Corinthians 2:11 — not ignorant of the enemy's devices (in substance)
+- Hebrews 12:15 — root of bitterness springing up (quoted, KJV and TPT)
+- John 1:29 — Behold the Lamb of God (quoted)
+- Luke 1:36 — Mary and Elizabeth relatives (in substance)
+- Matthew 11:2-3 — John sends from prison (in substance)
+- Genesis 5:24 — Enoch walked with God (in substance)
+- Colossians 3:3 — life hid with Christ in God (in substance)
+- Haggai 2:9 — latter glory (in substance)
+- Numbers 12:1 — Miriam and Aaron against Moses (in substance)
+- Genesis 37:3-11 — Joseph's coat, dreams and brothers (in substance)
+- Genesis 4:3-8 — Cain and Abel (in substance)
+- 1 Samuel 21:12-15 — David feigning madness (in substance)
+- Matthew 18:7 — offences must come (quoted)
+- Ephesians 4:26 — sun not go down on offence (in substance)
+- Luke 17:1-4 — offences, millstone, rebuke, seven times forgive (quoted)
+- Matthew 14:10 — John beheaded (in substance)
+- 1 Kings 19:10 — Elijah: I only am left (in substance)
+- 1 Kings 19:18 — seven thousand reserved (in substance)
+- 2 Kings 5:2-4 — Naaman's slave girl (in substance)
+- Genesis 50:20-21 — Joseph forgives his brothers (quoted in substance)
+- Job 42:10 — Job prayed for his friends (in substance)
+- Matthew 27:15-20 — Pilate, envy, Barabbas (read)
+- Luke 23:34 — Father, forgive them (quoted)
+- Hebrews 12:2 — joy set before Him (in substance)
+- John 3:1-2 — Nicodemus by night (in substance)
+- John 7:50-51 — Nicodemus defends Jesus (in substance; he said chapter 17)
+- John 19:39 — Nicodemus buries Jesus (in substance)
+- Matthew 27:32 — Simon of Cyrene (in substance)
+- Acts 7:9 — patriarchs sold Joseph from envy (in substance)
+- Jeremiah 20:11 — mighty terrible one (in substance)
+- Acts 13:44-45 — envy at Paul's multitudes (in substance)
+- Acts 17:4-5 — envy, lewd fellows, uproar (in substance)
+- Luke 15:25-30 — elder brother angry (in substance)
+- 1 Corinthians 12:8-10 — gifts list, no gift of correction (in substance)
+- 1 Corinthians 13:9 — we know in part (in substance)
+- Job 7:11 — complain in bitterness of soul (quoted in substance)
+- John 18:9 — of those given, lose none (in substance)
+- Hosea 4:17 — Ephraim joined to idols, let him alone (in substance)
+- 1 Peter 5:6 — humble yourselves (in substance)
+- Matthew 18:16-18 — witnesses, tell the church, bind (read; announced as 34–36)
+- 1 Samuel 1:9-18 — Hannah bitter, then no more sad (read in part)
+- 2 Samuel 3:26-29 — Joab kills Abner, David's curse (in substance)
+- 1 Kings 2:5-6 — David warns Solomon about Joab (in substance)
+- Job 21:25 — dies in bitterness of soul (quoted)
+- Isaiah 38:15-17 — cited only, not read
+- Acts 8:21-23 — gall of bitterness (read)
+- Genesis 41:51-52 — Manasseh and Ephraim (in substance)
+- Mark 11:25 — forgive when praying (read)
+- Matthew 6:14-15 — forgive to be forgiven (cited)
+- Isaiah 59:1-2 — separated from God (cited)
+- Romans 12:19 — vengeance is God's (cited)
+- Philippians 4:13 — I can do all things through Christ (in substance)
+- 2 Corinthians 5:17 — new creature (in substance)
+- 1 John 1:7 — blood cleanses from all sin (in substance)
+- Matthew 6:34 — take no thought for tomorrow (read)
+- 2 Timothy 2:15 — study to show yourself approved (in substance)
+- Job 10:1-4 — Job speaks in bitterness (read)
+- Jeremiah 1:5 — known before formed (quoted; heard as Jeremiah 15)
+- Jeremiah 29:11 — thoughts of good (quoted in substance)
+- John 10:10 — thief destroys, Jesus gives life (in substance)
+- Psalm 89:34 — covenant cannot fail (in substance; heard as Psalm 39:34)
+- James 1:20 — anger of man (in substance)
+- Mark 5:28 — cited as action step, not read or explained
+
+## Key quotes
+- "What I am about to share with you is worse than cancer. It is worse than demons."
+- "The moment you no longer love prayer, you are already under attack."
+- "Isolation is already taking place, and it will not be long before the devil begins to pounce on you."
+- "The devil, as powerful as the devil may be, has no hand in the life of a believer until he finds bitterness."
+- "Bitterness is self-destructive in such a way that the person you are bitter against may obtain mercy somewhere and be forging ahead, but you that they offended may end up having more problems than the person that offended you."
+- "As long as you begin to look up to man, you have left God's supply."
+- "Why will you allow somebody who is to be punished for what they did to you to make you end up punishing yourself more?"
+- "Please do not allow anybody to rent you to hate who has not done you anything."
+- "Bitterness breeds witchcraft."
+- "You cannot go backward into the future."
+- "Do not ever lament on what you cannot amend. Instead of lamenting, amend."
+- "God did not create you to waste you. You were created because you are needed."
+- "God is faithful. He is reliable and dependable."

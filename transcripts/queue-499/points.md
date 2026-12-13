@@ -1,0 +1,117 @@
+# Notable Points — Bitterness Part Two
+Speaker: Apostle Borngreat Clement · Uploaded 10 August 2025 · Preaching 46:37 – 03:21:07
+
+## Points
+- **Approach the Spirit with expectation** — The things of the Spirit are simple; familiarity elongates what God needs to do, and there is no wilderness spirit — ignorance and writing off men of God outside your circle keep people waiting for years.
+- **Bitterness, the subject since last week** — Hebrews 12:15: bitterness has rooted itself in Christians' hearts, deposits from childhood are still there, and it hinders much in this season while promoting Satan to look powerful, though he has no power.
+- **A landing site for the devil** — Seated with Christ in heavenly places (Ephesians 2:6), yet bitterness against God, people and self gives the devil a landing site and shows in sickness and tears; the gospel makes the devil small (Isaiah 14:16-17).
+- **Moses and Joshua** — Joshua was commissioned with the word in his mouth (Joshua 1:8), not a rod; God's agreement with Moses was to bring Israel out to worship (Exodus 8:1), and Joshua brought them only to the boundary, so Judges 1:1-2 asks who will go up first, and Judah — praise — goes first.
+- **Not used to it** — David removed Saul's armour because he was not used to it (1 Samuel 17:38-39); do not take up unforgiveness, bitterness or malice, which you were not made for.
+- **Hearing produces** — Faith comes by hearing (Romans 10:17); hearing symptoms produced symptoms in him, hearing generational curses keeps people in one spot, and hearing generational blessings produces blessings.
+- **Attacks that are examinations** — The viper's venom did nothing to Paul and the bitten hand healed Publius's father (Acts 28:3-9); some attacks are a promotional examination, not a reason to be bitter against God, and Job was turned when he prayed for his offending friends (Job 42:10).
+- **Built up to the inheritance** — The word of His grace builds believers up and gives an inheritance among the sanctified (Acts 20:32); obedience is better than sacrifice (1 Samuel 15:22), and Moses reversed Jacob's curse over Reuben (Genesis 49:3-4; Deuteronomy 33:6).
+- **Strategic soul winning** — Invite neighbours to Christ before inviting them to the building; do not conclude a brother in church is born again until you interact with him — you need discernment.
+- **Judah the burden-bearer** — Judah offered to take Benjamin's place (Genesis 44:33), Jesus is the Lion of the tribe of Judah (Revelation 5:5), Benjamin received five portions of grace (Genesis 43:34), and Judah sold Joseph rather than shed his blood (Genesis 37:26-27).
+- **God edits the genealogy** — Tamar, Rahab and Ruth stand in Matthew 1:3-6; God raises people from unlikely lineages until others ask, can anything good come out of Nazareth (John 1:46), cutting a stone without hands (Daniel 2:34).
+- **Ruth from Moab** — Lot's daughters bore Moab and Ammon (Genesis 19:30-38), yet Ruth the Moabite entered David's line; a righteous man falls seven times and rises (Proverbs 24:16), Judah's signet and rod were pledged to Tamar (Genesis 38:17-18), Rahab was brought out of Jericho (Joshua 6:17) and stands in the hall of faith (Hebrews 11:31) while Esau is profane (Hebrews 12:16-17).
+- **Perez broke forth** — The scarlet thread was on Zerah's hand, yet Perez was born first (Genesis 38:27-30); hold to Jeremiah 29:11, for something good can come out of your village if God is involved.
+- **Confession crosses barriers** — Deuteronomy 23:3 barred the Moabite, but Ruth confessed, your people will be my people (Ruth 1:16); confessing Jesus as Lord is how a person is born again (Romans 10:9-10), and if any man be in Christ he is a new creature (2 Corinthians 5:17).
+- **Another measure** — Ruth worked for one measure and Boaz added six, making seven, the number of rest (Ruth 3:15); Ruth and Boaz produced Obed, Jesse, David and Solomon (Ruth 4:17).
+- **Ahithophel's hidden bitterness** — David took Bathsheba, Uriah's wife, when kings go to war (2 Samuel 11:1-5); Bathsheba was Ahithophel's granddaughter (2 Samuel 23:34), so Ahithophel counselled David for years pretending and smiling, while David remained a man after God's heart (Acts 13:22).
+- **Bitterness defined** — In Hebrew bitterness is poison and in Greek a sharp, pointed edge that pierces and exposes a person to demonic attack; Satan is a group devil, offenders often do not know, and bitterness blocks the channel of the Spirit.
+- **Gall of bitterness** — Peter told Simon he was in the gall of bitterness (Acts 8:23); bitterness and witchcraft begin as works of the flesh (Galatians 5:19-21) and, hosted long, become addiction beyond self-control.
+- **Root that defiles many** — Hebrews 12:15: the root of bitterness springs up, troubles the carrier, hinders grace and defiles the home and others, as daughters bitter against marriage from what they watched.
+- **His own bitterness** — He was bitter against his mother Mary, who remarried after his father died when he was eleven and left seven children for five years; healing came by recalling her name, saying I love you and praying until joy bubbled at the name.
+- **Amnon, Tamar and Jonadab** — 2 Samuel 13: Jonadab the shrewd cousin devised the feigned sickness, Amnon raped Tamar and hated her, Absalom kept her desolate and nursed bitterness two years, then had Amnon killed and fled to Geshur for three years; lust does not last, love is eternal.
+- **The bitter die first** — Haman died before Mordecai (Esther 7:10) and Judas died before Jesus (Matthew 27:5); offenders may obtain mercy, so let go early.
+- **Absalom at the gate** — Bitterness moved Absalom from killing to rebellion to seeking the throne, stealing hearts at the gate with eye service (2 Samuel 15:1-6); purpose is not platform, as Joseph's rise shows (Genesis 41:39-41).
+- **Leave an inheritance, not bitterness** — The mixed multitude escaped with Israel and brought the golden calf (Exodus 12:38; 32:4); leave children an inheritance (Proverbs 13:22), not bitterness and histories.
+- **Joab and the woman of Tekoa** — Joab perceived David's heart toward Absalom and sent the wise woman of Tekoa in mourning (2 Samuel 14:1-3); discernment comes from being with the man of God.
+- **The bitterness conference** — Absalom sent for Ahithophel and the plot gained strength (2 Samuel 15:12-14); Ahithophel advised Absalom to go in to David's concubines (2 Samuel 16:20-21), for bitterness makes a genuine counsellor speak from the flesh.
+- **Blessed and hid** — Whom God has blessed no man can curse (Numbers 23:20), and the believer's life is hid with Christ in God (Colossians 3:3); Ittai stayed with David in rejection (2 Samuel 15:19-21) while Shimei cursed him (2 Samuel 16:5-13) and David stayed quiet.
+- **Mercy and a crippled mind** — Mephibosheth ate at David's table (2 Samuel 9:7) yet the matter turned in David's trouble; Absalom went in to the concubines on the roof and Ahithophel's advice was received as God's word (2 Samuel 16:15-23).
+- **Counsel turned to foolishness** — Ahithophel's plan to pursue David with twelve thousand men would have killed him (2 Samuel 17:1-2); David prayed his counsel be turned to foolishness and sent Hushai to counter it (2 Samuel 15:31-37).
+- **Both hanged** — Ahithophel hanged himself when his advice was not followed (2 Samuel 17:23) and Absalom was left hanging in the oak (2 Samuel 18:9); David wept, was forgiven, and Solomon came from Bathsheba to the throne (2 Samuel 12:13-14).
+- **Walk in love** — Absalom's handsome hair hanged him (2 Samuel 14:25-26); part in peace where parting is necessary (Matthew 19:6), for the love of God is shed abroad in our hearts by the Holy Ghost (Romans 5:5).
+- **God shoots bitter people** — Psalm 64:2-7: the wicked aim bitter words like arrows and plan their trap, but God shoots them with His arrow; do not become bitter or fight them yourself.
+- **Ethnic bitterness** — Bathsheba's grandfather had every right to be annoyed, yet had to let go; Biafra-era bitterness against the Nigerian government has worsened insecurity and disunity in the east, and no nation bitter against another will stand.
+
+## Scripture references
+- Hebrews 12:15 — quoted
+- Ephesians 2:6 — in substance
+- Isaiah 14:16-17 — in substance
+- Joshua 1:8 — quoted
+- Exodus 8:1 — in substance
+- Judges 1:1-2 — quoted
+- 1 Samuel 17:38-39 — in substance
+- Romans 10:17 — in substance
+- Acts 28:3-9 — in substance
+- Job 42:10 — in substance
+- Acts 20:32 — quoted
+- 1 Samuel 15:22 — in substance
+- Genesis 49:3-4 — in substance
+- Deuteronomy 33:6 — in substance
+- Genesis 44:33 — in substance
+- Revelation 5:5 — quoted
+- Genesis 43:34 — in substance
+- Genesis 37:26-27 — in substance
+- Matthew 1:3-6 — in substance
+- John 1:46 — in substance
+- Daniel 2:34 — in substance
+- Genesis 19:30-38 — in substance
+- Proverbs 24:16 — in substance
+- Genesis 38:17-18 — in substance
+- Joshua 6:17 — in substance
+- John 4:28-30 — in substance
+- Hebrews 11:31 — in substance
+- Hebrews 12:16-17 — in substance
+- Genesis 38:27-30 — in substance
+- Jeremiah 29:11 — quoted
+- Deuteronomy 23:3 — in substance
+- Ruth 1:16 — in substance
+- Romans 10:9-10 — in substance
+- 2 Corinthians 5:17 — quoted
+- Ruth 3:15 — in substance
+- Ruth 4:17 — in substance
+- 2 Samuel 11:1-5 — in substance
+- 2 Samuel 23:34 — in substance
+- Acts 13:22 — quoted
+- Acts 8:23 — in substance
+- Galatians 5:19-21 — in substance
+- 2 Samuel 13:1-39 — in substance
+- Esther 7:10 — in substance
+- Matthew 27:5 — in substance
+- 2 Samuel 15:1-6 — in substance
+- Genesis 41:39-41 — in substance
+- Exodus 12:38 — in substance
+- Exodus 32:4 — in substance
+- Proverbs 13:22 — in substance
+- 2 Samuel 14:1-3 — in substance
+- 2 Samuel 15:12-14 — quoted
+- 2 Samuel 16:20-21 — quoted
+- Numbers 23:20 — in substance
+- Colossians 3:3 — in substance
+- 2 Samuel 15:19-21 — in substance
+- 2 Samuel 16:5-13 — in substance
+- 2 Samuel 9:7 — in substance
+- 2 Samuel 16:15-23 — in substance
+- 2 Samuel 17:1-2 — in substance
+- 2 Samuel 15:31-37 — in substance
+- 2 Samuel 17:23 — quoted
+- 2 Samuel 18:9 — in substance
+- 2 Samuel 12:13-14 — in substance
+- 2 Samuel 14:25-26 — in substance
+- Matthew 19:6 — in substance
+- Romans 5:5 — quoted
+- Psalm 64:2-7 — quoted
+
+## Key quotes
+- "There is nothing like a wilderness spirit. You put yourself there."
+- "Bitterness has rooted itself in the hearts of Christians of our generation."
+- "Praise is not a song. It is a heart posture of how mighty God is."
+- "That you failed does not mean you are a failure."
+- "Bitterness destroyed those who are bitter, not even those they are bitter against."
+- "Bitterness kills those who have it, not even the person who caused it in your life."
+- "Bitter people end up hanging themselves."
+- "The end of bitter people is that God will shoot at them."
+- "No nation that is bitter against another nation will stand; you will see them going down."
