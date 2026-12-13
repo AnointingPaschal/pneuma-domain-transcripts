@@ -1,0 +1,86 @@
+# Notable Points — One with the Holy Ghost: Mantle, Grace and Consciousness
+Speaker: Apostle Borngreat Clement · Uploaded 26 July 2025 · Preaching 01:40:00 – 03:59:34
+
+## Points
+- **A value system enhances impartation** — A container turned upside down receives nothing and must also be in alignment, like a basin placed properly under rain; empty your heart, drop familiarity, and ask what you are taking back.
+- **Love a man to see his God** — Until you foolishly and passionately love a man, the God of that man cannot appear to you; the God you are looking for is in men, and the ordinances of God are superior to the anointing you carry.
+- **Mantle enforces anointing** — Elisha received anointing when Elijah cast his cloak on him and served for years; every anointing must be enforced by the mantle, and mantles are enforcers of the anointing, not the same thing as anointing.
+- **The Holy Ghost through body parts** — In the old covenant God deposited power in various units of man to show His humanity: the hand of God in Moses and Elijah, authority on Joshua's feet at Jordan and Jericho, power in Samson's hair and head, and the eaten word in Jeremiah's and John's belly.
+- **Elisha, the eye of God** — Elisha's whole ministry was seeing, which is why the mantle's condition was "if you see me go"; he saw Gehazi taking gifts, Syria's war plans, the blinded Syrians led into Samaria, and the camp of fire around his servant.
+- **Hearing confirms godship** — Exodus 7:1: Moses was made a god to Pharaoh and Aaron his prophet; hearing from God confirms godship through sonship, while opening your mouth to speak is functioning as a prophet.
+- **No anointing from above** — Anointing is already invested in men, so refusing every man wastes your time; if God became a man, men can operate as God on earth, and he can boldly say, "I and the Holy Ghost are one."
+- **Grace is a reality, not a topic** — Nobody is called to preach grace; grace is a dispensation, the end goal of the total embodiment of God from Genesis to Revelation, received of Christ's fullness, and Zechariah cried, "Grace, grace," the double realm.
+- **Two methods grace reaches you** — Grace comes by contact and alignment with a carrier, who pours on you, and through knowledge, for grace and peace are multiplied through knowledge; humble yourself and drop comparison to pick up what a carrier carries.
+- **Consciousness of oneness** — Everything in the kingdom is summarised in a consciousness; Peter saw himself as the Holy Ghost when Ananias lied to him, and gossip, rumour and history-talk destroy revival in the church.
+- **It seemed good to the Holy Ghost and to us** — Acts 15:28 is the summary of the sermon: walk in the consciousness that you are now one with the Holy Spirit, with no disagreement and a renewed mindset.
+- **Hear the messages again** — You have not attended the conference until you go home and listen to all the messages again, one per night over four days; once God has spoken, twice have I heard, and repeated hearing fathers you into a dimension.
+- **Do not condemn struggling saints** — The palm-wine-drinking church leader, the cultist who joined the choir, and the beer-drinking young man were changed by love, intercession and the washing of water by the word, not by condemnation; do not do the work of the Holy Ghost.
+- **Technologies of the spirit** — Some habits are not subject to prayer but to growing above them by eating the word; a meal-deficiency syndrome of deficient information is cured by continuous study, letting the word grow mightily in you.
+- **Born again into a family** — Sin is the nature that produces sickness and poverty, not only fornication and adultery; the Zoe life patrols every fibre of the believer, who is free from sickness and no longer a stranger.
+- **Constant touch and resilience** — Stubborn problems require constant touch, like several cuts of a cutlass bringing down a tree; the ministry is the resilience to stand and continue, and Elisha was anointed the day Elijah saw him but waited years for the mantle.
+- **Receive your own** — During impartation do not watch other people's prophecy like film; you have to receive your own, and when God will take you far He does not give you a local, local-government anointing.
+- **Appreciate divine health** — Visiting hospitals teaches appreciation of divine health; no nation is finding it easy because of the perilous times, so make up your mind.
+- **The angel of the assignment** — God can replay an encounter, as with Pharaoh's dream; believe the operation of God when you read the Bible, for the word of a prophet can reverse a negative situation, as when the armed robbers were commanded to return and be arrested.
+- **Put your name in the Bible** — Learn to put your name in the Bible, for it is the same Spirit and the same God; the grace that does not let the widow's oil finish means things do not finish in his hand, and a man cannot give what he does not have.
+- **Register and do not escape process** — Register a company, even a groundnut business, and do nothing illegally; when the supply opportunity comes, borrowing a friend's company invites being cheated, so go and register.
+- **Pastors prosper after their people** — Even as a pastor, until the people you pastor see prosperity, you will not see it.
+- **Apostolic oil and a good heart** — The purpose of apostolic oil is governing authority over a local body; know a man by his circle and by friends he still keeps after many years, and do not forget those who do good to you.
+- **Humility sees detail** — Pastor John taught him humility and observance: going quietly, you see the pin on the ground that car, bike and runner miss; take your time and do not rush into things.
+- **Greatness needs a father** — They may not know your name, but they will know your father's name, as in "God of Abraham, Isaac and Jacob," now summarised in Jesus' name.
+- **Serve where you work** — Reading is no excuse not to serve God; the work is out there where you work, so extend the grace on your life in your office and win souls, carrying your spiritual womb with no excuse.
+
+## Scripture references
+- 1 Kings 19:19 — Elijah cast his cloak on Elisha (in substance)
+- 2 Kings 2:9–10 — if you see me go, the double portion (quoted in substance)
+- Exodus 14:16 — stretch out thine hand over the sea (in substance)
+- Exodus 14:21 — Moses stretched out his hand and the sea parted (in substance)
+- 1 Kings 18:46 — the hand of the LORD was on Elijah (in substance)
+- Joshua 1:3 — wherever the sole of your feet shall tread (quoted in substance)
+- Joshua 3:13–17 — feet in Jordan and the waters parted (in substance)
+- Joshua 6:3 — marching round Jericho (in substance)
+- Judges 16:17–22 — Samson's power in his hair, shaved and growing again (in substance)
+- Jeremiah 15:16 — Jeremiah ate the word (in substance)
+- Revelation 10:9–10 — John ate the little scroll (in substance)
+- Exodus 7:1 — I have made you a god to Pharaoh (named in substance, quoted)
+- 2 Kings 5:25–27 — Gehazi and the gifts from Naaman (in substance)
+- 2 Kings 6:8–12 — Elisha reports Syria's war plans (in substance)
+- 2 Kings 1:9–12 — fire consuming the captains of fifty (in substance; attributed in flow to Elisha)
+- 2 Kings 6:18–20 — Syrians blinded and led into Samaria (in substance)
+- 2 Kings 6:17 — open the servant's eyes to the camp of fire (in substance)
+- John 10:30 — I and my Father are one (quoted)
+- John 1:16 — of His fullness have we all received grace (quoted in substance)
+- Colossians 2:9 — the fullness of God dwelleth in Him bodily (quoted in substance, conflated with John 1)
+- Zechariah 4:11–14 — the two olive trees (in substance)
+- Zechariah 4:7 — Grace, grace unto it (he says verse 8; quoted)
+- 2 Peter 1:2 — grace and peace multiplied through knowledge (named in substance, quoted)
+- Acts 5:1–4 — Ananias and Sapphira lied to the Holy Ghost (named and quoted)
+- Ezekiel 18:20 — the soul that sinneth shall die (in substance)
+- Acts 15:28 — it seemed good to the Holy Ghost and to us (named and quoted)
+- Ephesians 5:26 — the washing of water by the word (quoted in substance)
+- Acts 19:20 — so mightily grew the word of God (quoted, with hearers' names inserted)
+- Psalm 62:11 — once God has spoken, twice have I heard (quoted in substance)
+- 2 Peter 1:21 — holy men wrote by the Holy Ghost (in substance)
+- Ephesians 5:17 — do not be foolish (in substance)
+- Genesis 41:15–16 — Pharaoh's dream played back (in substance, no verse named)
+- Exodus 3:6 — God of Abraham, Isaac and Jacob (in substance)
+- Daniel 11:32 — you will do exploits (in substance)
+
+## Key quotes
+- "There is a value system that enhances impartation."
+- "Until you foolishly and passionately love a man, the God of that man cannot appear to you."
+- "The ordinances of God are superior to the anointing you carry."
+- "Every anointing must be enforced by the mantle."
+- "Mantles are enforcers of the anointing."
+- "All of Elisha's ministry is summarised in seeing."
+- "No anointing comes from above; it is already invested in men."
+- "Nobody is called to preach grace; you are only called to experience the grace of God."
+- "Grace is not a topic; it is a reality."
+- "Everything about the kingdom is summarised in a consciousness."
+- "Walk in the consciousness that you are now one with the Holy Spirit."
+- "You have not attended this conference until you leave here and start listening to all the messages again."
+- "Don't do the work of the Holy Ghost; don't do the work of the word of God."
+- "There are stubborn problems that require constant touch."
+- "Learn to put your name in the Bible; it is the same Spirit and the same God."
+- "A man cannot give what he does not have."
+- "Do not escape process."
+- "Your greatness needs a father."

@@ -1,0 +1,119 @@
+# Notable Points — The Believer and the Holy Spirit
+Speaker: Pastor Mathias Okoh · Uploaded 25 July 2025 · Preaching 51:35 – 02:58:18
+
+## Points
+- **The Spirit cannot be exhausted** — God took of the Spirit on Moses for the seventy elders and Moses did not reduce; distributed even to a million people, the Spirit is given in equal magnitude, so do not envy anybody.
+- **One with the Holy Spirit** — Christ prepared a body so the Holy Spirit could indwell the body of Christ in billions of people at once; the believer and the Holy Spirit are one, a mobile shrine.
+- **God is experienced** — God cannot be explained, He can be experienced; the Samaritan woman preached from encounter, and Jacob limped after meeting God, while the manifestation of the Spirit is inversely proportional to the flesh.
+- **With you, then in you** — John 14:16-17: the Spirit was with the disciples before they were born again and would be in them; at Pentecost they were baptized into the Holy Ghost, receiving capacity like an upgraded phone.
+- **The help meet is the Helper** — Genesis 2:18 ezer is not the woman but a picture of the Saviour and Helper God would bring, who must be greater than man; no human being can be that helper.
+- **Not fire, not a dove** — Misconceptions reduce the Holy Spirit to fire, a dove or a mystic force; the dove only described how He would come on Christ so John could identify Jesus.
+- **Fruitful wilderness** — Isaiah 32:15: when the Spirit is poured out the wilderness becomes fruitful, so manifestation must produce tangible results, not only shaking.
+- **A divine person** — A person has will, emotion and mind; the Holy Spirit is a divine personality, and knowing Him as a person leads to relating with Him rather than only seeking fire when needed.
+- **Only the Spirit reveals Christ** — Blasphemy against the Holy Spirit cannot be forgiven because He alone reveals Christ; Peter's confession was by inspiration, and confessions are tested by challenges.
+- **Consciousness and awareness** — The kingdom operates by consciousness: Peter gave such as he had, handkerchiefs and a shadow carried power, and awareness of carrying God regulates life like a pregnant woman's awareness.
+- **Awake to righteousness** — The remedy for sin is not flogging or consciousness of sin but awakening to righteousness; time with God is not wasted economic time, for the Spirit lets a man achieve in a day what takes others a lifetime.
+- **Mind, will and emotion** — 1 Corinthians 2, Romans 8 and 1 Corinthians 12:11 show His mind and will in distributing gifts as He wills; Ephesians 4:30-31 shows He can be grieved.
+- **Sealed and assured** — The seal is a mark of ownership; a Christian with the Holy Ghost cannot appear in hell, and light does not run from darkness.
+- **Bitterness grieves Him** — Bitterness, wrath, anger, clamour, evil speaking and malice grieve the Holy Spirit; the man at the pool was bitter, witchcraft begins as a craft of bitterness, Cain gained nothing, and Elisha's anger blocked his flow until the minstrel came.
+- **The answer to how** — Mary's "How shall this be?" is answered by the Holy Spirit coming upon her; God gives the Spirit as the full package for every need, and Mary and Joseph yielded without a track record.
+- **God paints pictures** — Almond tree, Aaron's rod, Laodicea and the potter's house show God communicating spiritual things through physical things people know.
+- **Three pictures in the Old, one in the New** — The Exodus 23 Angel, Abraham's unnamed servant in Genesis 24, and the unnamed man with a pitcher in Mark 14 picture the Holy Spirit who has no name of His own and leads to a prepared place.
+- **Anywhere better dey** — Do not be led by opportunity like Lot choosing Sodom or Naomi leaving the house of bread; God serves turn by turn, and seedtime precedes eating.
+- **Led in marriage and work** — His sister refused a suitor she did not feel led to marry, and he himself was rejected for not being a medical doctor; not by power, certificate or CV, but by the Spirit, as with David.
+- **Let Him lead you** — Romans 8:14: the end goal of the Holy Spirit is to lead us; the wise men abandoned the star, Peter was led where he did not want to go, and maturity yields our will.
+- **A conscious relationship** — Teach children to say "Holy Spirit, show me, remind me"; the greatest advantage of a believer is the Holy Spirit, whom the world does not have.
+- **Fulfil, do not succeed** — Success in ministry is a worldly standard; God called men to fulfil ministry, and those who measure themselves with others are not wise.
+- **The supply of the Spirit** — Paul in prison had joy, supply and rejoicing by the supply of the Spirit; Samson received might and Daniel favour, the specific dimension needed, and lifted hands signify surrender.
+
+## Scripture references
+- Numbers 11:16-17 — (in substance)
+- Hebrews 10:5 — (quoted in substance)
+- 2 Corinthians 5:19 — (quoted in substance)
+- John 4:29 — (in substance)
+- Revelation 1:17 — (in substance)
+- Genesis 32:31 — (in substance)
+- John 14:16-17 — (named and read)
+- Acts 11:15-17 — (in substance)
+- John 3:12 — (in substance)
+- John 16:12 — (in substance)
+- Genesis 2:18 — (quoted in substance)
+- John 1:32-33 — (in substance)
+- Isaiah 32:15 — (quoted in substance)
+- Acts 4:13 — (in substance)
+- John 14:18 — (quoted; he said verse 13)
+- Matthew 12:31-32 — (in substance)
+- Matthew 16:16 — (in substance)
+- 1 Corinthians 6:19 — (in substance)
+- Psalm 51:11 — (in substance)
+- Proverbs 20:27 — (in substance)
+- Romans 8:9 — (named and quoted)
+- Acts 3:6 — (in substance)
+- Acts 19:12 — (in substance)
+- Acts 5:15 — (in substance)
+- 1 Corinthians 15:34 — (in substance)
+- 2 Corinthians 5:21 — (in substance)
+- 1 Kings 18:44-46 — (in substance)
+- Romans 9:16 — (in substance)
+- 2 Corinthians 5:16 — (in substance)
+- 1 Corinthians 2:10-11 — (named; verse 11 quoted)
+- Romans 8:26-27 — (named)
+- 1 Corinthians 12:11 — (named and quoted in substance)
+- Ephesians 4:30-31 — (named and read)
+- John 6:39 — (in substance)
+- 2 Timothy 1:12 — (in substance)
+- John 1:5 — (in substance)
+- John 5:7 — (in substance)
+- John 5:14 — (in substance)
+- Galatians 5:20 — (in substance)
+- Genesis 4:4-5 — (in substance)
+- 2 Kings 3:15 — (in substance)
+- Luke 1:34-35 — (quoted)
+- Luke 11:13 — (quoted in substance)
+- Hebrews 9:14 — (quoted in substance; spoken as 9:4)
+- Jeremiah 1:11-12 — (in substance)
+- Numbers 17:8 — (in substance)
+- Revelation 3:16 — (in substance)
+- Jeremiah 18:1-6 — (in substance)
+- Exodus 23:20-24 — (read)
+- Genesis 24:4 — (in substance)
+- Mark 14:13-15 — (named and read)
+- John 4:7 — (in substance)
+- Genesis 13:10-15 — (in substance)
+- Ruth 1:1-6 — (in substance)
+- Isaiah 55:10 — (quoted in substance)
+- Luke 9:14-17 — (in substance)
+- Job 8:7 — (quoted)
+- Zechariah 4:6 — (quoted in substance)
+- 1 Samuel 17:33 — (in substance)
+- Romans 8:14 — (quoted)
+- Isaiah 11:2 — (in substance)
+- 2 Corinthians 3:17 — (quoted in substance)
+- Matthew 2:9-10 — (in substance)
+- John 21:18 — (quoted in substance)
+- John 14:26 — (quoted in substance)
+- 2 Corinthians 10:12 — (quoted in substance)
+- Philippians 1:19 — (quoted in substance)
+- Philippians 4:19 — (quoted)
+- Philippians 4:4 — (quoted)
+- Judges 15:14-15 — (in substance)
+- Daniel 6:22 — (in substance)
+- 1 Timothy 2:8 — (in substance)
+
+## Key quotes
+- "You cannot exhaust the Spirit."
+- "God cannot be explained; God can be experienced."
+- "The manifestation of the Holy Spirit is inversely proportional to the manifestation of the flesh."
+- "The Holy Spirit is a person; He is not a dove."
+- "When you see Him as fire, you are only waiting for the day you want to use fire."
+- "Where there is no consciousness, where there is no awareness, there will never be manifestation."
+- "People sin because they don't know who they are."
+- "Please don't limit the Holy Spirit to church. His application is everywhere, in any field, anywhere."
+- "If a Christian appears in hell, hell will become heaven."
+- "How can light be running away from darkness?"
+- "You cannot be angry and retain the consciousness of His presence at the same time."
+- "Do not go to where better dey; go to where the Spirit of God will lead you."
+- "It is not by power; it is not by certificate; it is not by title."
+- "The greatest advantage of a believer is the Holy Spirit."
+- "God did not call anybody to succeed in ministry; He called men to fulfil ministry."
+- "So the answer to every need is the supply. It is the supply of the Spirit."

@@ -1,0 +1,114 @@
+# Notable Points — Training the Human Spirit
+Speaker: Apostle Borngreat Clement · Uploaded 21 July 2025 · Preaching 23:52 – 03:06:42
+
+## Points
+- **There is a spirit in man** — Job 32:8 is the anchor of the series: not the Holy Spirit but the human spirit in every person, which must be trained; the goal of preaching is understanding, otherwise it is mere noise.
+- **Deliverance without enlightenment fails** — If a demon is cast out and the human spirit stays dwarfed, the things return worse; gifted, promoted men misbehave because their spirits were never trained.
+- **Exercise the spirit unto godliness** — 1 Timothy 4: bodily exercise profits little, but exercising the human spirit profits in all things; God's order is exercise the spirit and renew the mind, while Satan reverses it into soul-exercise and occultism.
+- **Burn the curious-arts books** — Acts 19: only when the soul-charging books were burned did the word grow mightily; manipulation books, phone and money bondage must burn for the word of grace to build the spirit.
+- **Capacity to host what God releases** — The inward man is renewed daily and the released word does not return empty; if your spirit cannot host it, another with capacity receives it.
+- **Zoe life** — The life promised in godliness is zoe, the God-kind of life, not psuche or bios; awareness of zoe makes a believer superior to circumstances, and even inanimate things answer to it.
+- **The spiritual man is mad** — Hosea 9:7: prophets do foolish-looking things with serious results, speaking to cars and things; a mad man does not know fear, and the Holy Spirit within is eager to keep you from sickness.
+- **He lives in you** — 1 Corinthians 6:17: human spirit and Holy Spirit have merged, so give Him attention instead of crying "where are You?"; be still, incubate with the word as God hovered in Genesis 1, then speak and everywhere shakes.
+- **Conduction levels** — Power is administered at the level of the trained human spirit; do not copy another man's method, for one says "go, it is done" and another says "fast three days," each at his level.
+- **Christ-conscious, not demon-conscious** — Angels have charge over you, so think on them rather than armed robbers; what a man sees and does in the spirit is a function of how strengthened his human spirit is.
+- **Recognise and service grace** — The grace you do not recognise and service, you remain in lack of; know what God put in you and in other men, and receive from them.
+- **Befriend the person of the Holy Spirit** — The answer to all needs is the Holy Ghost; strive to know His person more than His power and gifts, and He can use you anywhere, anytime.
+- **Provision in the wilderness** — Hagar's well was beside her unseen and Isaac dug wells where Philistines envied him; command water where you are instead of naming the wilderness.
+- **Boldness is a symptom** — "Do not fear their faces": it takes faith to prophesy, and a strengthened spirit talks boldly; inferiority signals a down spirit.
+- **Jesus roasted, not raw** — Roasting the lamb spread the aroma; preach Jesus roasted, cook your album, calling and vibes, for fame is vibes and Satan uses negative vibes against the church.
+- **Fasting is abstinence and suspension** — Matthew 4: Jesus was not hungry because He was suspended in the spirit; fasting abstains from food, phone and friends for solitude, and must include eating the word or the spirit goes down.
+- **Focus, not disorganisation** — Fix the heart on God's word about a subject and research it for weeks; Christians who jump from topic to topic never go deep enough for anything to appear.
+- **Give, do not pay** — Abraham gave tithe before the law and Levi paid in him; seek first the kingdom, teach men the love of God, and they will give without being charged.
+- **Live from and speak the word** — Man lives by every word from God's mouth; speaking it energises the human spirit and educates the blood, for the life is in the blood.
+- **Power already given** — All power was given to Jesus and then to the believer; from Acts 1 to Acts 10 the power landed at Pentecost and never went back up, so use it horizontally instead of asking vertically.
+- **Meditation** — Joshua 1:8: the word must not depart from your mouth; worry is negative meditation, and meditation moves from thinking to muttering to roaring until it takes root downward.
+- **Bright clouds** — Zechariah 10:1: ask for rain in the time of latter rain and God makes bright clouds, finance and opportunity with no dark sign; the more oppressed, the more multiplied.
+- **Depth and shape of the spirit** — Hold one verse for weeks and months; the word is not a newspaper, and depth is known by how a man talks, not by his cap.
+- **A healthy spirit conquers adversity** — Proverbs 18:14: the spirit of a man sustains his infirmity, but a wounded, depressed spirit cannot cope; handled faith and study balanced with prayer build that spirit.
+- **Honour and separate roles** — God is no respecter of persons; Mary bore Jesus in the manger and was birthed by Him in the upper room, so honour fathers and pastors in their places and never let familiarity cancel it.
+- **Act on the word** — Peter stepped on water, the woman touched the hem, Bartimaeus cried out; praying in tongues edifies a man like an edifice, storey upon storey, until spiritual structures birth natural things.
+
+## Scripture references
+- Job 32:8 — there is a spirit in man (named and quoted)
+- Matthew 12:43–45 — the demon returns worse (in substance)
+- 1 Timothy 4:6–8 — exercise thyself unto godliness; zoe life (named and quoted)
+- Romans 12:2 — renew your mind (in substance)
+- Acts 19:16–20 — curious arts books burned; the word grew mightily (named and quoted)
+- Acts 20:32 — I commend you to the word of his grace (quoted in substance)
+- Luke 2:46–47 — Jesus at twelve in the temple (in substance)
+- 2 Corinthians 4:16 — inward man renewed daily (named and quoted)
+- Isaiah 55:10–11 — the word shall not return void (quoted in substance)
+- Genesis 2:7 — God breathed into his nostrils (in substance)
+- Hosea 9:7 — the prophet is a fool, the spiritual man is mad (named and quoted)
+- Romans 8:11 — the Spirit of Him that raised up Jesus (in substance)
+- 1 Corinthians 6:17 — joined unto the Lord, one spirit (named and quoted)
+- Psalm 46:10 — be still, and know that I am God (quoted)
+- Ephesians 6:13 — having done all, to stand (in substance)
+- Genesis 1:1–3 — the Spirit hovering; let there be light (in substance)
+- Psalm 91:11 — He shall give His angels charge over thee (in substance)
+- 1 John 4:4 — greater is He that is in me (quoted in substance)
+- Luke 11:11–13 — how much more shall He give the Holy Spirit (quoted in substance)
+- Genesis 21:14–19 — Hagar and the well (in substance)
+- Genesis 26:12–22 — Isaac digging wells (in substance)
+- Jeremiah 1:8 — do not fear their faces (quoted in substance)
+- Exodus 12:8–9 — roast the lamb (named as Exodus 7, quoted in substance)
+- Luke 4:14 — Jesus returned in the power of the Spirit, fame abroad (quoted in substance)
+- Matthew 4:1–2 — led up into the wilderness; when He had fasted (named and quoted)
+- Exodus 34:28 — Moses fasting, suspended (in substance)
+- 2 Corinthians 2:14 — thanks be to God, who always causes us to triumph (quoted in substance)
+- Isaiah 26:3 — perfect peace, mind stayed on Him (quoted in substance)
+- John 3:16 — God so loved the world that He gave (quoted in substance)
+- Genesis 14:20 — Abraham gave tithe to Melchizedek (in substance)
+- Hebrews 7:9 — Levi paid tithes in Abraham (in substance)
+- Matthew 6:33 — seek first the kingdom (quoted in substance)
+- Matthew 4:3–4 — man shall not live by bread alone (quoted in substance)
+- Leviticus 17:11 — the life is in the blood (in substance)
+- Matthew 4:8–9 — the kingdoms of the world offered (in substance)
+- Matthew 28:18 — all power given unto Me (quoted in substance)
+- Luke 10:19 — I give unto you power (quoted in substance)
+- Acts 1:8 — ye shall receive power (quoted in substance)
+- Acts 2:1 — Pentecost fully come (in substance)
+- Acts 3:6 — the lame man raised (in substance)
+- Acts 4:17–18 — forbidden to speak in the name of Jesus (in substance)
+- Acts 5:1–5 — Ananias and Sapphira (in substance)
+- Acts 6:3 — men full of the Holy Ghost appointed (in substance)
+- Acts 7:59 — Stephen committed his spirit (in substance)
+- Acts 12:1–5 — James killed, Peter released (in substance)
+- Acts 8:5–8 — Philip in Samaria (in substance)
+- Acts 9:3–4 — Paul knocked down (in substance)
+- Acts 10:44–45 — the Holy Ghost at Cornelius' house (in substance)
+- Acts 2:44 — all things common (in substance)
+- Acts 4:32 — one heart and one soul (in substance)
+- Joshua 1:8 — meditate therein day and night (named and quoted in substance)
+- Psalm 23:1 — the Lord is my shepherd, I shall not want (quoted in substance)
+- Luke 6:38 — give, and it shall be given unto you (quoted in substance)
+- Isaiah 60:3 — Gentiles come to thy light (quoted in substance)
+- Isaiah 60:16 — suck the breast of kings (quoted in substance)
+- Zechariah 10:1 — ask rain; He shall make bright clouds (named and quoted in substance)
+- 2 Kings 3:16–17 — water without wind or rain (in substance)
+- Exodus 1:12 — the more oppressed, the more multiplied (in substance)
+- Ephesians 3:20 — exceedingly abundantly above all (quoted in substance)
+- Hebrews 13:5 — I will never leave thee nor forsake thee (quoted in substance)
+- Jeremiah 20:11 — the Lord is with me as a mighty terrible one (quoted in substance)
+- Proverbs 18:14 — the spirit of a man will sustain his infirmity (named and quoted)
+- 1 John 1:1 — that which we have handled (in substance)
+- 2 Timothy 2:15 — study to show thyself approved (quoted in substance)
+- Acts 10:34 — God is no respecter of persons (in substance)
+- Acts 1:14–15 — Mary among the hundred and twenty (in substance)
+- Matthew 14:28–29 — Peter on the water (in substance)
+- Mark 5:25–34 — the woman with the issue of blood (in substance)
+- Mark 10:46–52 — blind Bartimaeus (in substance)
+- 1 Corinthians 14:4 — praying in a tongue edifies himself (in substance)
+
+## Key quotes
+- "There is a spirit in you. That is what we are referring to as the human spirit."
+- "Your lazy human spirit, your slim human spirit, took you there."
+- "The grace you do not recognise and service, you remain in lack."
+- "Strive to know His person more than His power."
+- "What you see in the spirit is a function of how strong your human spirit is."
+- "It takes faith to prophesy."
+- "Preach Him roasted. While you are in the forest, it will pull men."
+- "Part-time Christians looking for full-time results: it does not work."
+- "The Word of God is not a newspaper."
+- "Manifestation does not listen to English language alone."

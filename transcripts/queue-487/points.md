@@ -1,0 +1,93 @@
+# Notable Points — Sealed with the Holy Spirit of Promise
+Speaker: Pastor Mathias Okoh · Uploaded 25 July 2025 · Preaching 01:51:48 – 03:09:00
+
+## Points
+- **One with the Holy Ghost** — The Holy Spirit is a personality and the believer has become one with Him, joined to the Lord as one spirit; that oneness is enhanced daily by consciousness, awareness and acknowledging what we have.
+- **Isaiah's description** — Isaiah 11:2 gives the picture of the Holy Spirit: the Spirit of the Lord, wisdom and understanding, counsel and might, knowledge and the fear of the Lord.
+- **One Spirit, not seven** — Some call the list seven manifestations or seven Spirits, but 1 Corinthians 12:11 says that one and the selfsame Spirit works all these, manifesting in different ways through different people, while one Man came with the fullness.
+- **The fruit is singular** — Galatians 5:22-23 says "fruit", not "fruits"; the one fruit is love, shed abroad in our hearts by the Holy Ghost, and joy, peace and the rest are components of love.
+- **The candlestick of one material** — Exodus 25:31-33: pure gold, one material, a shaft with three branches on each side, all of the same; what Moses described in Exodus, Isaiah prophesied.
+- **Seven lamps before the throne** — Revelation 4:5 leads into Zechariah 4; the New Testament is the explanation of the Old, and deep things are hidden in the passages people jump over when reading.
+- **Not by might, nor by power** — Zechariah 4:1-9: the golden candlestick, bowl, seven lamps and two olive trees, and the word to Zerubbabel that the mountain becomes a plain, the headstone comes with shoutings of grace, and the hands that laid the foundation shall finish.
+- **God speaks in pictures** — Jeremiah 12:5: footmen first, then the skilful horsemen; God answered Jeremiah's complaint about the wicked prospering in terms his hearers knew, as the lampstand was known from the temple.
+- **Liberty under His lordship** — 2 Corinthians 3:17: where the Spirit of the Lord is, there is liberty of expression of His other arms; submission to the lordship of the Spirit is the channel through which the oil flows, and the Spirit's might is not human might or energy.
+- **Do not boast in a king's decree** — Ezra 4: they boasted in Cyrus and his decree, then a later king's decree stopped the work by force; no king lasts forever, supply from man always ends, and the work must not depend on human connection.
+- **Prophecy restarts the work** — Ezra 5:1-2: Haggai and Zechariah prophesied, and Zerubbabel and Jeshua resumed building with the prophets helping; Haggai 2:6-8, the silver and the gold are God's, so do not live by a politician's promise or anxiety over policies.
+- **Oil without struggle** — Zechariah 4:11-14: the two olive trees, Joshua and Zerubbabel, supply oil so the lamp never struggles; against a work mentality, the believer sits in Christ as Noah sat in the ark, and God brings things his way, as Jacob said, "The Lord brought it to me."
+- **The mountain becomes a plain** — Zechariah 4:7 re-read: opposition and circumstances are crushed, and the shout is grace, grace, not labour; the work is accomplished by the energy and might of the Spirit.
+- **Not permitted around the anointing** — 2 Kings 4:1-7: the prophet's widow could not accept that her husband served the Lord and ended in debt; certain things are not permitted around the anointed, and the condition is not permanent.
+- **Temporal and permanent** — 2 Corinthians 4:18: sickness is temporal, healing is permanent, as with a beloved one's high cancer test result; Romans 8:11, the Spirit who raised Christ quickens the mortal body and cannot cohabit with sickness; the believer is God's temple, bought with a price, and no other tenant shares the house.
+- **Those seven** — Zechariah 4:10: despise not the day of small things; the plummet is in Zerubbabel's hand with those seven, the eyes of the Lord running through the whole earth.
+- **Sealed with the Spirit of promise** — Ephesians 1:13-14 and 4:30, his chosen topic from the sevenfold work: the seal closes well against unauthorised access, is a stamp of authority like a king's seal, and is a mark of ownership, as the herbalist's red rope marked his goat; what bears God's mark, like Caesar's coin, cannot be touched.
+- **The earnest is a down payment** — 2 Corinthians 1:22: part payment in a shop removes the item from the shelf and keeps it for the buyer; God who made the deposit cannot fail to complete the purchase of His own possession, and the earnest is a guarantee and foretaste of the fullness.
+- **Earnest, not pledge** — Genesis 38:17-19: Judah's signet, bracelets and staff were a pledge, handed back when the full payment came; the earnest is of the same nature as the full price, part of it, and the Holy Spirit is with us forever.
+- **A more-than-enough supply** — Philippians 1:19: epichoregia, the supply of the Spirit of Jesus Christ, is a sponsor giving far more than the need, wisdom and favour for Paul's trials; Luke 11:13, the sum of God's good giving is the Holy Spirit Himself.
+- **Let the river direct you** — Ezekiel 47: ankle, knee and loin-deep water leaves a man in control, but when the water swallows him the river directs him and everything lives; John 21:18, Peter led where he did not want to go — the Spirit will not lead you astray.
+- **Open, aligned vessels** — Numbers 11: the seventy elders received of the Spirit on Moses and prophesied; 1 Samuel 10:10, Saul among the prophets; Acts 2:17, poured out on all flesh, but only open vessels are filled; John 14:17, the Spirit of truth whom the world cannot receive.
+- **Do not let prophecy be beaten out** — Acts 3:6 and 4:29-30: Peter healed the lame man and, beaten, still prayed for God to stretch forth His hand; discouragement and conditions must not silence the believer's mouth.
+- **Hope for your future** — In the garri and all-night years with Pastor Enoch, when others testified of jobs and they had none, the word "There is hope for your future" lifted him; Acts 19:20, so mightily grew the word of God and prevailed — keep saying it, declaring good things while circumstances look opposite.
+- **Keep prophesying to the mountain** — Psalm 103:20, angels hearken to the voice of His word and a closed mouth is a closed destiny; words went ahead of his wife's delivery and his first son's name; speak Zechariah 4:6-7 to the mountain, call things that be not as though they were, and eat the good of this nation, for the silver and the gold are about to come.
+
+## Scripture references
+- 1 Corinthians 6:16-17 — joined to the Lord is one spirit (quoted in substance, reference not named)
+- Isaiah 11:2 — the Spirit of the Lord, wisdom, understanding, counsel, might, knowledge, fear of the Lord (named and quoted)
+- 1 Corinthians 12:11 — that one and the selfsame Spirit (named and quoted)
+- Romans 5:5 — love of God shed abroad by the Holy Ghost (in substance)
+- Galatians 5:22-23 — the fruit of the Spirit is love (named)
+- Exodus 25:31-33 — candlestick of pure gold, shaft and six branches (named and quoted)
+- Revelation 4:5 — seven lamps of fire, the seven Spirits of God (named and quoted)
+- Zechariah 4:1-9 — candlestick, not by might nor by power, mountain a plain, hands shall finish (named and quoted)
+- Jeremiah 12:5 — footmen and horsemen, swelling of Jordan (quoted in substance)
+- 2 Corinthians 3:17 — where the Spirit of the Lord is, there is liberty (quoted)
+- Ezra 4:3-5 — as King Cyrus hath commanded us; adversaries weakened their hands (named and quoted)
+- Ezra 4:21-24 — the work stopped by a king's decree (in substance)
+- Ezra 5:1-2 — Haggai and Zechariah prophesied, building resumed (named and quoted)
+- Haggai 2:6-8 — I will shake the heavens; the silver and gold are mine (quoted in substance)
+- Zechariah 4:11-14 — the two olive trees, the two anointed ones (in substance)
+- Genesis 7:9 — the animals came two by two into the ark (in substance)
+- Genesis 27:20 — the Lord thy God brought it to me (quoted in substance)
+- 2 Kings 4:1-7 — the prophet's widow and the oil (in substance)
+- 2 Corinthians 4:18 — things seen are temporal, unseen eternal (quoted in substance)
+- Romans 8:11 — the Spirit shall quicken your mortal bodies (in substance)
+- 1 Corinthians 6:19-20 — temple of the Holy Ghost, bought with a price (in substance)
+- Zechariah 4:10 — despise not the day of small things; those seven (named and quoted)
+- Ephesians 1:13-14 — sealed with the Holy Spirit of promise, earnest of inheritance (named and quoted)
+- Ephesians 4:30 — grieve not the Holy Spirit, whereby ye are sealed (named and quoted)
+- Matthew 22:21 — render to Caesar and to God (in substance)
+- 2 Corinthians 1:22 — sealed us, earnest of the Spirit in our hearts (named and quoted)
+- Genesis 38:17-19 — Judah's pledge: signet, bracelets and staff (named and quoted)
+- John 14:16 — the Holy Spirit with you forever (in substance)
+- Philippians 1:19 — the supply of the Spirit of Jesus Christ (named and quoted)
+- Luke 11:13 — how much more shall your Father give the Holy Spirit (in substance)
+- Ezekiel 47:3-5 — ankle, knee and loin-deep waters (in substance)
+- Ezekiel 47:9 — everything shall live whither the river cometh (in substance)
+- John 21:18 — another shall lead thee whither thou wouldest not (in substance)
+- Numbers 11:16 — gather seventy elders (in substance)
+- Numbers 11:25 — they prophesied and did not cease (in substance)
+- 1 Samuel 10:10 — Saul prophesied among the prophets (in substance)
+- Acts 2:17 — pour out of my Spirit upon all flesh (quoted)
+- John 14:17 — the Spirit of truth whom the world cannot receive (in substance)
+- Acts 3:6 — such as I have give I thee (in substance)
+- Acts 4:29-30 — stretch forth thy hand to heal (in substance)
+- Jeremiah 29:11 — "There is hope for your future" (in substance, Revised Standard Version wording)
+- Acts 19:20 — so mightily grew the word of God and prevailed (quoted)
+- Psalm 103:20 — angels hearkening to the voice of His word (in substance)
+- Romans 4:17 — calling things that be not as though they were (in substance)
+- Isaiah 1:19 — eat the good of the land (in substance)
+
+## Key quotes
+- "The Holy Spirit is not seven. The Holy Spirit is one."
+- "In this kingdom, consciousness and awareness trigger everything."
+- "The New Testament is just the explanation of the Old."
+- "Not by might, nor by power, but by my Spirit, saith the Lord of hosts."
+- "Every supply from man must surely end."
+- "I cannot be around the anointing and suffer certain things."
+- "That sickness is temporal. Every other thing that I can see is temporal."
+- "The Holy Spirit of God is the down payment that God has put on you, claiming that you are now His own."
+- "God Almighty made a deposit, and He could not buy it? The owner of the universe made a down payment, and He could not complete the payment?"
+- "What you are living now is a rehearsal of the real thing to come."
+- "We like to control the Spirit, not for the Spirit to control us."
+- "The only vessels that will be filled are the vessels that are open."
+- "A closed mouth is a closed destiny."
+- "Even if the circumstances do not align with what you are saying, it will align. It will only take time, and it will align."
+- "Do not waste this moment. It is time to prophesy."

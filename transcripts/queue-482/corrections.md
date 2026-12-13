@@ -1,0 +1,36 @@
+# Corrections / uncertain decodes — Queue 482
+Caption quality: worship sections repetitive and heavily garbled but unambiguously singing; teaching captions clear Nigerian English with typical mishearings of names, places and scripture wording. Scripture quotations completed to standard wording where identifiable; John 15:6's ending was cut off in the captions and completed to the King James wording. [unclear] count: 3.
+
+- 33:27 "Tamos" rendered Tammuz, the fourth Hebrew month; confident. The tribe of Reuben and gate of righteousness associations are the preacher's own claims, kept as taught.
+- 37:27 "Zuma of South Africa" kept as captioned; exact reference not verified.
+- 44:19–44:36 "the book … the revivalist that is God's generals" rendered as the book God's Generals on revivalists, given by our father to chapter coordinators; moderate confidence in exact phrasing.
+- 45:16 "to cause to be" as the third meaning of parah (creativity and investment) kept as captioned.
+- 51:46 "that night it was 200 sperms that were released" kept as said; figure not corrected.
+- 55:36–55:41 John 15:6 ending cut off in captions ("and they are what?"); completed to "and they are burned."
+- 59:40 "when this door was still working" kept as captioned; sense uncertain.
+- 59:52 "Abacle" rendered Abakaliki, confirmed by the continuation of the story in the next span; the [unclear] first placed there was removed on assembly.
+- 01:00:53 "in that kada" rendered "in that cadre"; uncertain.
+- 01:01:53 "making mad" rendered "making mouth" (boasting); fairly confident. 01:03:47 "that New Yorker came" rendered "that new oga came"; confident. "Oga(s)" decodes at 01:00:24, 01:03:09, 01:05:22 confident.
+- 01:06:40 "common trans" rendered Common Entrance; the neighbour's name is missing in the captions and was omitted rather than guessed.
+- 01:09:16 "find the area first carry grace" rendered "find the area where you carry grace"; wording uncertain.
+- 01:11:06 Galatians 5:24 read in part, then abandoned by the preacher himself; only the first clause was actually read aloud, completed to standard wording in the text and not counted as a scripture used.
+- 01:13:39–01:13:55 Titus 3:14 translation labels: captions interleave "TPT" and "Amplified" around the two renderings; order follows caption order but label-to-text pairing is uncertain.
+- 01:15:09 "good measure, pressed down, shaken together and running over" attributed by the preacher to the blessing of the Lord; the wording is Luke 6:38, recorded under that reference with the discrepancy noted.
+- 01:15:39 "in the content" kept as spoken; possibly "in the container".
+- 01:16:52–01:17:03 an interrupted further Deuteronomy 8:18 rendering was omitted as an incomplete reading, not teaching content.
+- 01:18:40 workplace/axis name unintelligible; rendered [unclear], not guessed. 01:18:56 "Nepal bill collection" rendered NEPA bill collection; confident.
+- 01:19:23 the lady described as nurse, immigration officer and medical lab scientist; kept as spoken though the combination is odd. 01:20:31 drug cost "600,000" with no currency stated; none added.
+- 01:22:35 "no photo but the tire will just quench" rendered "no fault, but the tyre will just quench, like the brake is just [unclear]"; one [unclear] retained. 01:22:48 "add one knot" rendered "add one nut".
+- 01:23:29 "I will chat and leave the car here" rendered "I would charter another vehicle and leave the car there"; uncertain.
+- 01:24:44 "made the gear to say" rendered "made the girl to say"; confident. 01:24:54 the land-gift quote ends abruptly in captions; ended at "I will give you two."
+- 01:26:23 "Medukri" rendered Maiduguri; fairly confident.
+- 01:29:42 "they started shorting blood" — verb unintelligible (possibly vomiting or stooling blood); rendered "they started [unclear] blood".
+- 01:30:31 "in anra" rendered Anambra; plausible, not certain. 01:37:44 "Oka" rendered Awka; 01:39:33 "Nazarea" rendered Nasarawa; both fit the geography but are not certain.
+- 01:31:45 "If Baris was here" rendered "If the barrister was here"; uncertain. 01:32:05 "army um waters" rendered army headquarters, confirmed by clear uses later.
+- 01:32:14 a truncated clause ("he blew her w—") omitted as incomplete and unrecoverable.
+- 01:34:19 "Dog beat her" rendered "a dog bit her". 01:35:06 overlapping "there is power here" lines rendered "Do not mind those people; there is power here"; exact negation uncertain.
+- 01:36:47 "the Enugu church" kept; exact phrase uncertain, pastor not named.
+- 01:39:16–01:39:23 the husband's answer at army headquarters garbled; rendered as a complete exchange, exact wording uncertain.
+- 01:42:03 "that drug she doesn't know where that drug is" kept as spoken; what drug is not explained.
+- 01:42:27 "No source, no growth and no impact" kept as captioned; possibly "no souls", but "no souls won" follows separately.
+- 01:43:00 "white grapes" rendered wild grapes, per Isaiah 5.

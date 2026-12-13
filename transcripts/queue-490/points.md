@@ -1,0 +1,106 @@
+# Notable Points — Sealing the Gate of the Fullness
+Speaker: Apostle Borngreat Clement · Uploaded 28 July 2025 · Preaching 26:19 – 02:19:15
+
+## Points
+- **No permanent victory for part-time Christians** — After a fireful meeting, prayer should rise, not fall: if you prayed at forty percent before the encounter, pray at eighty percent after the miracle, else there is a puncture in the spirit and the result slips away.
+- **Satan comes at the gate** — Matthew 3:17 announced Jesus as the beloved Son, and immediately Matthew 4:3 brought the tempter: "If thou be the Son of God." Every encounter and victory has a gate where the enemy tries to rob what was received.
+- **Sealing the gate of the fullness** — The theme: seal the gate of the fullness or miracle so the month is entered at a higher level; do not rate God's miraculous by physical money, for the things seen are temporal (2 Corinthians 4:18).
+- **Spiritual benchmarks** — Some people's benchmark is sixty thousand or two thousand: money above it leaves within days until the familiar level returns. The benchmark can be broken by learning to seal, retain and sustain miracles.
+- **Elijah after Carmel** — The praise of men must not be permitted in; Elijah's heavy encounter at Mount Carmel was followed by Jezebel making him run. The miracle was the atmosphere of siege, not merely the killing.
+- **Do not announce at the gate of introduction** — Friends with more energy than you can terminate what God is bringing if the news is everywhere before the egg is even in the frying pan.
+- **The earth given to men** — Psalm 24:1 and Psalm 115:16: God measured the earth, but legally gave it to the sons of men, so territories are possessed at gates and every gate has an altar servicing it; Jericho's spies passed the physical gate undetected.
+- **Separation and demarcation** — Joseph settled Jacob in Goshen, separate from the Egyptians; church parking was demarcated by faith for the same reason. Be a wise virgin who seals the miracle at the gate of receiving, not a foolish one.
+- **Sustain it into a pattern** — Genesis 15:8-17: every miracle must be sustained and turned into a good pattern, yearly, monthly, weekly, daily, hourly; evil patterns in families were sustained the same way.
+- **Known before formation** — Jeremiah 1:5: God knew Jeremiah before forming him in the belly; ordination is not age, and Moses writing Genesis about Abraham shows a message can be downloaded long after the events it explains.
+- **Out with great substance** — Genesis 15:14 and Psalm 105:37-38: Israel came out with silver and gold, none feeble, none diseased, poor or dependent; the golden calf and the restrained tabernacle donations prove the wealth.
+- **God is already pleased** — Matthew 3:17: do not join the choir or give money to please God; serve and give as a mature son taking care of the Father's house, following the One in whom God is pleased.
+- **In Christ, secured** — 2 Corinthians 5:17 and Hebrews 11:6: inside Christ, God is pleased with the One you are inside, as a civilian inside a military vehicle passes the checkpoint; faith is a person, Jesus, not nineteen steps.
+- **Versatility, not cultural limitation** — An apostolic anointing limited by culture cannot go beyond a point; sing in Igbo, sing outside, sing in French, and be supernaturally intelligent to flow with the Holy Ghost.
+- **Arrival mentality kills** — David brought Goliath down at seventeen, yet sat at the balcony when kings go to war and saw Uriah's wife. At every gate of success, increase the prayer atmosphere so the result repeats and grows.
+- **Transmissions in body parts** — Elisha's strength was in his eyes, Joshua's in his feet (Joshua 1:3), Moses' and Samson's in the hand (Exodus 4:2); the new creation has the totality of the Spirit's operation and can operate from any frequency.
+- **Sonship is responsibility** — Once inside Him who pleased God, stop trying to please God; a son washes his father's car because it is his father's house, not to earn approval.
+- **Jesus did not fast, He was suspended** — Matthew 4:2: hunger came only afterward, so Jesus, Moses and Elijah were suspended in an atmosphere. Fasting for the believer is abstinence from comfort while eating the word and digesting it in prayer, lest there be rhema obesity.
+- **Supernatural is super plus natural** — The widow's oil, the multiplying bread and water turned to wine at Cana all needed a natural entity on earth; there is no supernatural without natural entities.
+- **Melchizedek priesthood** — 1 Peter 2:9: a chosen generation and royal priesthood, not the expired Aaronic system; religion cannot cage a believer who is in Christ.
+- **Temptation attacks sonship** — Matthew 4:3 repeats Genesis 3, "Did God say?": the devil picks what God said and twists it. Your title and salary are not his problem; that you are a son is.
+- **Generational blessing can be sustained** — Jacob became Israel (Genesis 32:28) and the Abrahamic covenant pattern ran in the lineage; the finished work of Christ seals a miracle, not seed money taken to redeem what the blood already did.
+- **Retain miracles with fresh mercy** — Relate with God as if you saw nothing yesterday; His mercy is fresh every day, and familiarity after a wonderful meeting is why many cannot sustain anything.
+- **Build up in the Holy Ghost** — Jude 1:20: faith and fire received in a moment are not held long; praying in the Holy Ghost sustains them instead of draining the energy in gossip.
+- **"It is well"** — The Shunammite woman laid her dead baby down, locked the door and shared with nobody; Job was worn down by negative friends. Do not broadcast a miracle to negative voices and draining groups.
+- **Call things that be not** — Romans 4:17: hug the failing child and call him professor, acting out the prophecy rather than joining the condemnation.
+- **Grace escorts the race** — Ecclesiastes 9:11: the race is not to the swift; when the G meets the race it becomes grace, the God factor in the race.
+- **Beware congratulation** — The devil destabilises after congratulation so the result will not repeat; but Revelation 3:7-8 is a door God opened that no man can shut.
+- **Higher prayer after breakthrough** — If sixty percent energy prayed you into breakthrough, use one hundred and twenty percent after it; Proverbs 4:18, the path of the just is as the shining light, and Psalm 103:20 angels hearken to the voice of His word on your lips.
+- **Charge, then speak** — Tongues charge the spirit to receive; then pause and do prophetic speaking, declaring Psalm 23:4, 1 Peter 1:23, 2 Corinthians 1:20, 1 Peter 2:9 and Ecclesiastes 8:4 over your season.
+- **Offensive, not defensive** — Every believer must be on the offensive side, aggressive to be progressive, following up prophecy, prayer and dreams; God will not protect a miracle without your follow-up.
+- **Hell rampages at new vision** — For every new business, career or ministry, hell goes on rampage; silence over an issue is not weakness, and being led by the Holy Spirit keeps you from being carried away as Herod plotted after Jesus' birth.
+- **How to retain fullness: stay hot** — Hebrews 12:29, God is a consuming, not consumed, fire; Leviticus 6:12-13, wood on the altar every morning, not some mornings. Today's heat drives today's devil.
+- **Supernatural mentality** — Possess the mentality that you are more than a conqueror; that is how to stay healthy in the spirit.
+
+## Scripture references
+- Matthew 3:17 — This is my beloved Son, in whom I am well pleased (quoted)
+- Matthew 4:3 — If thou be the Son of God (quoted)
+- 2 Corinthians 4:18 — the things which are seen are temporal (in substance)
+- 1 Kings 18:40 — Elijah slew the prophets of Baal at Kishon (in substance; he said four hundred)
+- 1 Kings 19:2 — Jezebel's threat made Elijah run (in substance)
+- Psalm 24:1 — the earth is the LORD's, and the fulness thereof (in substance)
+- Psalm 115:16 — the earth hath he given to the children of men (quoted)
+- Joshua 2:1 — the two spies sent to Jericho (in substance)
+- Genesis 46:34 — Jacob's family separate in Goshen (in substance)
+- Matthew 25:1-2 — ten virgins, five wise and five foolish (in substance)
+- Genesis 15:8-17 — Abraham's covenant, four hundred years, great substance, smoking furnace (quoted)
+- Jeremiah 1:5 — before I formed thee in the belly I knew thee (quoted)
+- Revelation 12:10 — the accuser of the brethren (in substance)
+- Psalm 105:37-38 — brought forth with silver and gold, none feeble (in substance)
+- Exodus 32:3-4 — gold donated for the calf (in substance)
+- Exodus 36:5-7 — tabernacle donations restrained, more than enough (in substance)
+- 2 Corinthians 5:17 — if any man be in Christ (quoted)
+- Hebrews 11:6 — without faith it is impossible to please him (quoted)
+- Luke 2:41-50 — the boy Jesus stayed behind three days (in substance)
+- Luke 10:38-42 — Jesus in the house of Mary and Martha (in substance)
+- 2 Samuel 11:1-4 — David at the time kings go to war saw Uriah's wife (in substance)
+- Genesis 29:35 — Judah means praise (in substance)
+- 2 Kings 6:18-20 — Elisha blinded and opened the eyes of the company (in substance)
+- 2 Kings 2:9-10 — if thou see me when I am taken from thee (in substance)
+- Joshua 1:3 — every place the sole of your foot shall tread upon (quoted)
+- Exodus 4:2 — what is that in thine hand (quoted)
+- Matthew 4:2 — fasted forty days and forty nights, afterward hungred (quoted)
+- 2 Kings 4:1-7 — the widow's oil multiplied (in substance)
+- Matthew 14:17-20 — the loaves multiplied for the multitude (in substance)
+- John 2:7-9 — water turned to wine at Cana (in substance)
+- 1 Peter 2:9 — a chosen generation, a royal priesthood (quoted)
+- Genesis 3:1 — the serpent's "Did God say?" (in substance)
+- Genesis 32:28 — Jacob's name changed to Israel (in substance)
+- Lamentations 3:22-23 — His mercies are new every morning (in substance)
+- Jude 1:20 — building up yourselves on your most holy faith, praying in the Holy Ghost (quoted)
+- 2 Kings 4:26 — the Shunammite woman's "It is well" (in substance)
+- Job 2:9-10 — Job refused to curse God under pressure (in substance)
+- Romans 4:17 — calling those things which be not as though they were (in substance)
+- Ecclesiastes 9:11 — the race is not to the swift (in substance)
+- Revelation 3:7-8 — he that openeth and no man shutteth (in substance)
+- Proverbs 4:18 — the path of the just is as the shining light (quoted)
+- Psalm 103:20 — angels that excel in strength, hearkening to the voice of his word (quoted)
+- Psalm 23:4 — though I walk through the valley of the shadow of death (in substance)
+- 1 Peter 1:23 — born of incorruptible seed (in substance)
+- 2 Corinthians 1:20 — His word is yea and Amen (in substance)
+- Ecclesiastes 8:4 — where the word of a king is, there is power (quoted)
+- Hebrews 12:29 — our God is a consuming fire (quoted)
+- Leviticus 6:12-13 — the fire upon the altar shall not be put out, wood every morning (quoted)
+- Romans 8:37 — more than conquerors (in substance)
+
+## Key quotes
+- "Sustaining and retaining is the problem of this kingdom."
+- "Satan comes at the gate of every miracle to rob people."
+- "Every blessing of the kingdom comes with a challenge."
+- "Do not try to please God; rather follow the One in whom God has been pleased."
+- "Faith is not a topic, it is not a word; faith is a person."
+- "Every miracle must be sustained and turned into a good pattern."
+- "The supernatural is super plus natural; there cannot be supernatural without natural entities."
+- "Your title is not the problem of the devil; that you are a son is the highest thing that disturbs the devil."
+- "A believer in Christ must learn to retain miracles."
+- "The devil does not believe in congratulating people; he believes in destabilizing people."
+- "God is not going to protect the miracle He gave you without you doing something."
+- "For every new vision that is born, hell will go on rampage."
+- "To be silent over an issue is not weakness."
+- "The heat of today will drive the devil of today."
+- "Possess a supernatural mentality that you are more than a conqueror; that is how to stay healthy in the spirit."

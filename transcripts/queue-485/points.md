@@ -1,0 +1,97 @@
+# Notable Points — The Believer and the Holy Spirit
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 24 July 2025 · Preaching 44:26 – 03:06:09
+
+## Points
+- **As much as they would** — In her brief opening exhortation on John 6:11, read in the King James Version and The Message, what each person received depended on their desire, one basket or fifty; the women were charged to come with big expectations, because heaven gives as much as they would and there is no limitation with the Holy Spirit.
+- **Tongues is not the ending point** — Nobody can say they have gotten everything about the Holy Spirit, because He is God; in this dispensation everybody speaks in tongues and does not bother to know His person, but speaking in tongues is not where it ends.
+- **One, not two** — "The believer and the Holy Spirit" has its "and" only for the sake of English; the believer is one with the Holy Spirit, homogeneous with Him, not standing separate from Him, because He merged with us when He came in.
+- **First manifestation in darkness** — Genesis 1:2 is the first mention of the Spirit, moving in darkness, void and formlessness; it is a typology of the sinner, whose first meeting is with the Holy Spirit bringing conviction, and then the Father spoke light in Genesis 1:3 and creation started.
+- **The same Spirit** — The Spirit of Genesis 1:2 is the same Holy Spirit of John 15:26, proceeding from the Father and equal with Him; fuller teaching on His person was left to the resident pastor the next day.
+- **No man enthrones God** — God has never left His throne, so enthroning and crowning songs concern His highest authority in the believer's heart, the other place He lives, not small man crowning Jesus in heaven.
+- **Truth is a person** — John 14:6: whatever is believed that is not embodied by Jesus is a lie; God is not angry, wicked or punishing with sickness, because Jesus, the very image of the Father in Hebrews 1:3, was none of those.
+- **God's initial plan** — From day one God planned to make His abode in man, a man who is God and a God who is man intricately woven together; He does not live in temples made with human hands or bricks.
+- **A good report, not the promise** — Hebrews 11's hall of fame — Enoch, Abraham, Elijah, Daniel, Deborah, Esther — wrought wonders and obtained a good report through faith, but received not the promise.
+- **The promise is the Spirit** — Galatians 3:14: the blessing of Abraham came on the Gentiles through Christ that we might receive the promise of the Spirit; the old saints walked with Him, but He did not live inside them.
+- **A homeless God finds a home** — Ephesians 1: God centred His love on this dispensation that can carry Him inside; when Jesus shouted "It is finished," the Holy Spirit tore the veil Himself, eager after long homelessness to dwell in people, whom ark, synagogue and temple could not carry.
+- **One spirit** — 1 Corinthians 6:17: he that is joined to the Lord is one spirit, the human spirit merged with His with no demarcation; Abraham looked for a city whose builder is God, and believers, the church of the firstborn with no numbering, are that city.
+- **Jesus' coming was a means to an end** — The Spirit of holiness cannot live in a sinner, so Jesus handled the sin nature and rose to give new life; salvation is not the endpoint, and He promised another Comforter, that it was expedient for Him to go, and power from on high.
+- **Greater works together** — John 14:12 was spoken to the body collectively, not to one individual outdoing Jesus; millions manifesting together do the greater works, and John 21:25 warns against individualistic readings.
+- **God's good gift, your own generator** — Luke 11:13: in giving the Holy Spirit the Father gave everything; the believer no longer taps light from another but has his own generator inside, complete and able to manifest as the occasion demands.
+- **Division of work in the Godhead** — 1 Corinthians 12:1–7: diversities of gifts by the same Spirit, administrations by the same Lord, operations by the same God, as at creation God brought the idea, the Word spoke and the Spirit manifested; the Holy Spirit is in charge of manifestation.
+- **The church of the Holy Spirit** — Emmanuel, God with us, was Jesus' era; this era is the church of the Holy Spirit, God living inside the believer, who needs no mountain or building to speak to a headache or a lump.
+- **Oneness must be built** — Being one with the Spirit does not become automatic in experience; like marriage after the honeymoon, relationship and communication must be built through word study, or a believer of ten years still battles old habits.
+- **God is always speaking** — Like the aerial pole and NTA broadcasting, God always speaks by inspiration; only those who have fine-tuned their spirit in study, worship and continuous walk with Him discern what He is saying.
+- **Changed from glory to glory** — 2 Corinthians 3:18: with open face, a heart not ruled by law, beholding God's glory in the finished work, believers are changed into the same image progressively; a new convert cannot equal a man who has walked consistently with God for twenty years, as Eli and Adam show the place of experience.
+- **Honour fathers** — Fathers are honoured for years of staying with the Holy Ghost; wisdom is knowing your level and capacity, and not copying another man's rest before your own transformation.
+- **No veil** — Moses veiled his face so Israel would not see the glory fade; veils mean deception, from Jacob, Leah and Rachel, and are not needed in this dispensation, where the Holy Ghost gives an open face and twenty-twenty vision like Balaam.
+- **Beholding wins the fight** — Beholding is gazing on a verse held in the heart against salary cuts, sickness and bad news; joy unspeakable held fast wins the good fight of faith, builds tenacity from one hundred to ten million, and makes a believer a compendium of what he looks at.
+- **I know tomorrow** — There is no fear in love; fear means looking at the wrong glass of law, circumstances and Nigeria's economy, while she who has seen her next twenty and thirty years knows tomorrow is better and is not the next to die.
+- **Relationship builds the change** — Studying the word, praying in the spirit, quiet meditation and enjoying His presence change the hot-tempered and depressed into the joyful, as her own testimony of learning to smile after marriage shows; keep beholding, for every glory has a higher glory.
+- **Led, not merely powerful** — Romans 8:14: the mature sons and heirs are those led by the Spirit, moved by His impulses in the Passion Translation wording, not those who merely manifest power and make people fall; He leads by nudging, never by force, which is religion and the devil.
+- **Better than near misses** — Being led prevents the problem from coming at all — parking for one second and missing the accident entirely — rather than near-miss testimonies; you cannot be led if you do not know the voice, and you know the voice by studying.
+- **Jesus submitted to the Spirit** — The highest power is a will aligned with God's will; Jesus said "I and my Father are one" and did what He saw the Father do, speaking, she taught, of the Holy Spirit in Him who conceived Him in Mary, Matthew 1:18, so believers who trust Him to lead can become anything.
+
+## Scripture references
+- John 6:11 — distributed as much as they would (named and quoted)
+- Genesis 1:2 — the Spirit of God moved upon the face of the waters (named and quoted)
+- Genesis 1:3 — let there be light (quoted)
+- John 15:26 — the Spirit of truth which proceedeth from the Father (named and quoted)
+- John 14:6 — I am the way, the truth, and the life (quoted)
+- Hebrews 1:3 — the very image of the Father (named, in substance)
+- Acts 17:24 — dwelleth not in temples made with hands (in substance)
+- Hebrews 11:5 — Enoch translated that he should not see death (named and quoted)
+- Hebrews 11:8 — Abraham called by faith (in substance)
+- Genesis 18:8 — Abraham ate with angels (in substance)
+- 1 Kings 18:38 — Elijah called down fire (in substance)
+- Daniel 6:22 — Daniel in the lions' den (in substance)
+- Hebrews 11:39 — obtained a good report, received not the promise (quoted)
+- Galatians 3:14 — that we might receive the promise of the Spirit (quoted)
+- Ephesians 1:4–6 — God centred His love on us (named, in substance)
+- John 19:30 — it is finished (quoted)
+- Matthew 27:51 — the veil torn (in substance)
+- 1 Corinthians 6:17 — he that is joined unto the Lord is one spirit (named and quoted)
+- Hebrews 11:9–10 — a city whose builder and maker is God (in substance)
+- Hebrews 12:23 — church of the firstborn (in substance)
+- 2 Corinthians 5:21 — righteousness of God in Christ (in substance)
+- John 14:16–18 — another Comforter, not leave you comfortless (in substance)
+- John 16:7 — expedient that I go away (in substance)
+- Luke 24:49 — endued with power from on high (in substance)
+- John 14:12 — greater works than these shall ye do (named and quoted)
+- John 21:25 — books could not contain all Jesus did (in substance)
+- Luke 11:13 — give the Holy Spirit to them that ask Him (named and quoted)
+- 1 Corinthians 12:1–7 — diversities of gifts, administrations and operations (named and quoted)
+- Genesis 1:26 — let us make man (quoted)
+- Matthew 1:23 — Emmanuel, God with us (in substance)
+- 2 Corinthians 3:13–16 — Moses' veil and the veil on the heart (in substance)
+- 2 Corinthians 3:18 — changed into the same image from glory to glory (named and quoted)
+- 1 Samuel 3:8 — Eli recognised God calling Samuel (in substance)
+- Genesis 3:8 — Adam heard the voice of God (in substance)
+- Genesis 30:27 — by reason of experience (quoted)
+- Genesis 29:23–25 — Jacob, Leah and Rachel and the veil (in substance)
+- Numbers 24:3–4 — Balaam, the man whose eyes are open (in substance)
+- 1 Peter 1:8 — joy unspeakable (in substance)
+- 1 Timothy 6:12 — good fight of faith (in substance)
+- Ephesians 6:10 — strong in the Lord (in substance)
+- 1 John 4:18 — there is no fear in love (quoted)
+- Romans 8:14 — as many as are led by the Spirit of God (named and quoted)
+- 2 Corinthians 5:14 — the love of God constrains us (quoted)
+- Hebrews 12:2 — Jesus, the author and the finisher (in substance)
+- John 10:30 — I and my Father are one (quoted)
+- John 5:19 — whatever I see my Father do, that I do (in substance)
+- Matthew 1:18 — Mary found with child of the Holy Ghost (named and quoted)
+
+## Key quotes
+- "We just put that 'and' for the sake of English, because the believer by right is one with the Holy Spirit."
+- "Whatever you believe in that is not embodied by Jesus is a lie."
+- "The initial plan of God was to make His abode in us, to live inside us."
+- "They obtained a good report, but they did not get the promise; the promise is the Holy Spirit."
+- "Jesus' coming was a means to an end; His coming was not the endpoint."
+- "When God gave us the Holy Spirit, He gave us everything we need."
+- "God is always speaking, but it is not everybody who hears Him."
+- "You cannot be born again today and change into a glory that can compare to a man who has consistently walked with God for twenty years."
+- "Wisdom is knowing where you are; know your level, know your capacity."
+- "You are a compendium of what you look at."
+- "If you are full of fear, then you are looking at the wrong glass."
+- "The end goal of the Holy Spirit coming inside us is to lead us."
+- "You cannot be led if you do not know the voice, and you know the voice by studying."
+- "The highest power is when our will can align with the will of God."
