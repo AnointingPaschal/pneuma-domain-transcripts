@@ -1,0 +1,45 @@
+# Corrections / uncertain decodes — Queue 465
+Caption quality poor over singing, chanting, prayer and Pidgin dialogue, and fair over the teaching speech; Nigerian English and Pidgin are misheard throughout. The teaching (00:18:17–02:20:31, with a later recap and aside) was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. Three [unclear] markers remain in the body, at about 00:33:26 and twice in the NDLEA raid place names at about 01:14:48–01:15:02. Significant decodes, rendered by sense unless flagged:
+
+- 00:19:57 — "calaba" decoded as Calabar; the Holy Spirit's rebuke wording at 00:20:31–00:20:37 is reconstructed by sense.
+- 00:22:16–00:22:34 — Place names in the churches-binding-Satan passage were unintelligible and dropped; the intelligible argument is kept.
+- 00:22:51 — "Abara/Agara" decoded as agbara, Yoruba for power; the mountain story pronouns are normalised.
+- 00:23:41 — No name is supplied for "Papa" asking God for power; identity is not guessed.
+- 00:26:06 — Topic wording reconstructed; he gives the topic at 00:26:17–00:26:20 as "the creative force of your tongue".
+- 00:26:55 — The ninety-six percent figure and its negation are restored from his argument and are uncertain.
+- 00:27:52–00:28:49 — Hand-of-God and father's-mouth narrative times and connective wording partly reconstructed.
+- 00:30:21 — His Greek "pseudo" explanation of "idle" in Matthew 12:36 is kept as spoken; standard lexicons give a different word.
+- 00:33:26 — A verb is unintelligible and marked [unclear].
+- 00:35:06 — "bony" decoded as Bonny in the slave-trade illustration.
+- 00:40:01 — The farmer illustration is joined across the chunk boundary by sense.
+- 00:41:10 — Adam's age figure kept as heard.
+- 00:47:53 — "Zuka" decoded as Nsukka, consistent with his University of Nsukka history.
+- 00:50:55–00:52:16 — Dr. Valo and Dr. Paul N names are as captioned and unverified; "University of Shemala" decoded as University of Nsukka.
+- 00:54:07–00:54:39 — Fashion illustration garments rendered by sense; exact items uncertain.
+- 00:57:42–00:58:34 — Travel and camp place names partly unintelligible and omitted rather than guessed.
+- 01:03:36 — Igala prophecy phrase rendered approximately as "let it be well with you".
+- 01:04:25 — "Aaron" spelling is from a garbled caption and is flagged; Sunny, James and hostel details are as heard.
+- 01:06:15 — "Kon" decoded as Kenneth Hagin, uncertain.
+- 01:08:00–01:10:00 — Jogging confrontation Pidgin dialogue rendered by sense; some lines approximate.
+- 01:14:48–01:15:02 — NDLEA raid place names unintelligible, marked [unclear] twice.
+- 01:21:35 — UNN decoded as University of Nigeria, Nsukka, from context.
+- 01:22:20–01:24:39 — Armed-robber and phone-village dialogue reconstructed by sense; "ghost stone" decoded as Cold Stone ice cream.
+- 01:28:17–01:29:23 — Vigilante handshake story reconstructed; a name there is unintelligible and omitted.
+- 01:32:24 — "Faithful" kept as the child's name as captioned; fuel money figures reconstructed.
+- 01:34:15 — The Shunammite woman and Elisha are identified from the narrative; he does not name them there.
+- 01:39:13–01:39:57 — Shiloh 2011 travel details reconstructed; "Bishop" is not named in the captions and no name is supplied in the body.
+- 01:42:59 — "meh" decoded as generator from the 300 KVA context.
+- 01:45:40 — A language phrase is unintelligible and rendered by sense as the language of heaven.
+- 01:45:48 — He cites Psalm 105:15 for words that are Psalm 105:37-38; the true reference is printed and the discrepancy noted.
+- 01:50:12–01:51:36 — Hospital research details and the Greek idle-word explanation partly reconstructed; the core point is retained.
+- 01:52:38–01:59:22 — Garri, masquerade-song, food and dating illustrations rendered by sense; several phrases were unintelligible and are omitted or generalised rather than guessed.
+- 02:00:01 — Drunkard and one-way road illustration at the chunk boundary rendered in complete sentences by sense.
+- 02:02:40 — Deeper Life, GS and Kumuyi decoded from garbled forms, confident in context.
+- 02:04:57 — Two teacher names unintelligible; rendered generically with no names invented.
+- 02:10:00–02:12:05 — Borrowing and relationship Pidgin illustrations rendered by sense; exact lines approximate.
+- 02:13:18 — Course names decoded phonetically as parasitology, intermediary metabolism, oncology and urology.
+- 02:16:14 — Prominent indigenes and cabinet of white chiefs decode approximate.
+- 02:18:03 — Smoking then drugs progression rendered by sense; exact substances uncertain.
+- 02:53:14 — "She can still change the sex while the baby is in the womb" completed from context in the later teaching aside.
+- 02:53:54–02:54:02 — A fragmentary illustration clause in that aside was omitted rather than guessed.
+- Skipped segments (not in the body): announcement and testimony names, baby names, youth-ministry and conference names, and closing decree details are garbled in places but do not affect the teaching.

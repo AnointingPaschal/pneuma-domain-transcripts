@@ -1,0 +1,109 @@
+# Notable Points — Understanding Barriers in the New Season
+Speaker: Apostle Borngreat Clement · Uploaded 26 June 2025 · Preaching 41:04 – 02:04:35
+
+## Points
+- **This is the day I teach** — At HIRAN he came not to prophesy as usual but to tell the mind of God through His word; having Christ's mind does not mean functioning from it automatically, because God's word works by processes.
+- **The hand of God in this season** — After hearing God speak about engaging His hand, he searched 1 Kings 18 and taught on the barriers and characteristics of every new season, anchored on Ecclesiastes 3:1.
+- **The Beginning is a personality** — In Genesis 1:1 the Beginning is God Himself in Christ, the Alpha and Omega, not where God started; Moses wrote from his own encounter, and everything created was for the earth.
+- **The earth has ears and a womb** — "O earth, earth, earth, hear the word of the Lord" shows the earth hears, and there are four wombs: the woman, the earth, the air, and the heart or mind where words are sown as seed.
+- **Anointing is a vector quantity** — It has magnitude and direction; the Florida hurricane illustration and the word spoken in Nigeria heard in America show anointing travelling where it is directed.
+- **You do not pray from earth to heaven** — Answers are within the believer; in Mark 11 the first assignment is desire, and when you pray you believe you have received and you shall have it.
+- **The righteous man defined** — A righteous man is born again and made holy by Christ's price, not a keeper of religious rules; desire and prayer stand on that righteousness, not on performance.
+- **Prayer of agreement** — Two agreeing need no separate faith; the church praying for Peter in Acts 12 had unity without faith and the angel still released him, and Psalm 133 shows anointing flowing down where brethren dwell in unity.
+- **Dinah, Levi and inherited anger** — Simeon and Levi's slaughter of Shechem after circumcision was anti-covenant; anger entered Levi's lineage, Jacob cursed it, it made Moses strike the rock, and Moses later blessed Levi — but blended-in character is worked on by renewing the mind, discipline and discipleship, not only by deliverance.
+- **Excitation energy** — Like an electron jumping orbit under heat and returning to ground state when heat is removed, a believer excited by a service who does not go home to study returns to where he was.
+- **The word must take root** — The hearer in the parable of the sower loses everything under pressure; taking root downward keeps a man out of debt, and divine health, not only healing, is God's will.
+- **Rely on what is written** — The Spirit who authored the book bears witness inside the reader; God has no favourites, and encounter stories do not make men of God higher than other believers.
+- **Desire, imagination, need and want** — Desire must be on ground before prayer and its pictures engaged, as Jacob did with the coloured poles in Genesis 30; God supplies need, not want, and much suffering comes from pursuing wants.
+- **Understanding barriers in the new season** — The formal topic: God attached time to every purpose, time is a by-product of the fall, and seasons and process must be discerned rather than rushed, as even Jesus grew through process to thirty.
+- **Anointed before the Spirit comes** — God anoints a man first as a licence to practise his purpose, and the Spirit comes to service that anointing; Jesus taught at twelve by the anointing and the Spirit came at thirty.
+- **Ask God, do not question God** — In a season, questioning God breeds offence and entitlement; asking Him shows the season. Seeds do not always return as money, and dreams within dreams show believers are deep, not surface.
+- **Life hid with Christ** — The believer's life is hid with Christ in God, so an attacker must get past God and Christ first; Paul survived shipwreck, chains and the oath of forty men because Ephesians, Revelation and Colossians had to be delivered.
+- **Moses' handover note** — Moses, to whom God spoke mouth to mouth, was not born again and pointed Israel to the coming Prophet; believers are more than Moses.
+- **The woman caught in adultery** — The Pharisees released the man and used the woman to test Jesus; Jesus wrote on the ground, each accuser received an alert of his own sin, and God loved the world, not only the church.
+- **Where, not what** — God asked Adam "Where art thou?" because where depicts fellowship; Jesus asked the woman where her accusers were, and He lifted Himself up instead of waiting for people to lift Him.
+- **Encourage yourself** — David encouraged himself; do not build your life around men, build it around God first and He will give you trusted men.
+- **God calls her "woman"** — Whenever God wants to recover anybody He addresses them as woman: Rahab the harlot became "the woman" in Joshua 6, her original purpose restored, and she entered the lineage to David and Jesus.
+- **A spiritual gate detects seasons** — Rahab's visitors were detected from the palace, not the gate; battle at that gate means the enemy is barricading the new season, so rejoice.
+- **Kindness put Rahab in Hebrews 11** — A prostitute entered the faith chapter by one act of kindness while Esau, Isaac's son, is in Hebrews 12 as profane; God watches the heart.
+- **Neither do I condemn thee** — Jesus removed condemnation before saying "sin no more"; today's preaching reverses it and gives people a condemnation demon. You cannot convert whom you condemn.
+- **Agree with God aloud** — Until you say the same thing God says, heaven will not stand on the word for you; voice "no enchantment against me shall prosper" and "I will never be broke."
+- **Your season is not when things work out** — Satan attacks before, during and after the season; destiny helpers must not be attacked through pride and unforgiveness, and the Ananias "Uber concept" shows God sends the nearest assigned person, so do not call people sons or best friends too quickly.
+- **Be intentional** — Bartimaeus shouted despite being silenced, and the other blind man said once he was blind and now he could see; entering your season is about what you can see, not who is preventing you.
+- **Persuaded and more than a conqueror** — Stand firm in the new season despite a wrong past; he had tasted that the Lord is good.
+- **Fight without bitterness** — Embrace every barrier and fight the good fight of faith without wound, hatred or bitterness; heartbreak can signal a marital season, and X must be left behind for Y and Z without owing explanations.
+- **Cast your care and cry** — Keep your information, cast it on the Lord, and permit people to cry and empty out fully, because healing starts after the pouring out.
+
+## Scripture references
+- Philippians 2:5 — let this mind be in you (quoted in substance, reference not named)
+- 1 Kings 18:46 — the hand of the LORD was on Elijah (named, not quoted)
+- Ecclesiastes 3:1 — to every thing there is a season (named and quoted)
+- Genesis 1:1 — in the beginning God created (quoted)
+- Revelation 22:13 — Alpha and Omega, the beginning and the end (quoted in substance)
+- Jeremiah 22:29 — O earth, earth, earth, hear the word of the Lord (quoted; cited as 22:28)
+- Romans 12:2 — renewing of your mind (in substance, reference not named)
+- Mark 11:23-24 — what things soever ye desire, when ye pray (named and quoted)
+- Daniel 10:13 — the prince of Persia (in substance, reference not named)
+- Matthew 18:19 — if two of you shall agree (in substance, reference not named)
+- Acts 12:5 — prayer was made without ceasing for Peter (chapter named)
+- Psalm 133:1-2 — brethren dwell together in unity, oil on Aaron's head (named and quoted)
+- Genesis 34:25 — Simeon and Levi slew the males of Shechem (story recounted)
+- Genesis 49:7 — cursed be their anger (in substance, reference not named)
+- Numbers 20:11 — Moses smote the rock twice (in substance, reference not named)
+- Deuteronomy 33:11 — bless, LORD, his substance, Levi blessed (in substance, reference not named)
+- Matthew 13:21 — hath not root in himself, parable of the sower (in substance, reference not named)
+- Isaiah 37:31 — take root downward (in substance, reference not named)
+- Romans 8:16 — the Spirit beareth witness with our spirit (quoted with wording reversed)
+- Acts 10:34 — God is no respecter of persons (in substance, reference not named)
+- Philippians 4:19 — God shall supply all your need (quoted in substance)
+- Genesis 30:37-39 — Jacob's coloured poles before the flocks (story recounted)
+- 1 Corinthians 15:45 — the last Adam (in substance, reference not named)
+- Acts 10:38 — God anointed Jesus of Nazareth (quoted in substance)
+- Isaiah 61:1 — the Spirit of the Lord is upon me, because He hath anointed me (quoted in substance)
+- Genesis 15:12 — Abraham's deep sleep (in substance, reference not named)
+- Genesis 37:5 — Joseph dreamed a dream (in substance, reference not named)
+- Genesis 41:1 — Pharaoh dreamed (in substance, reference not named)
+- Colossians 3:3 — your life is hid with Christ in God (quoted)
+- Ephesians 6:13 — the evil day (in substance, reference not named)
+- Numbers 12:8 — mouth to mouth with Moses (quoted in substance)
+- Deuteronomy 18:15 — a Prophet shall the LORD raise up (quoted in substance)
+- John 8:7 — he that is without sin cast the first stone (quoted)
+- John 3:16 — God so loved the world (quoted in substance)
+- Ephesians 3:9 — make all men see (quoted in substance)
+- Psalm 46:1 — a very present help in trouble (in substance, reference not named)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Spirit (quoted in substance)
+- 1 Samuel 5:3 — Dagon fallen before the ark (story recounted)
+- Genesis 3:9 — where art thou? (quoted)
+- John 8:10-11 — woman, where are those thine accusers; neither do I condemn thee (quoted)
+- 1 Samuel 30:6 — David encouraged himself (quoted in substance)
+- Joshua 2:1 — Rahab and the two spies (story recounted)
+- Joshua 6:22 — bring out the woman from the harlot's house (chapter named, quoted in substance)
+- Hebrews 11:31 — Rahab in the faith chapter (named in substance)
+- Hebrews 12:16 — Esau a profane person (in substance)
+- Numbers 23:23 — no enchantment against Jacob (quoted in substance, first person)
+- Acts 9:11-17 — Ananias sent to Paul on the street called Straight (story recounted)
+- Mark 10:47-48 — the blind man shouting, inferred as Bartimaeus (in substance, name unclear in captions)
+- John 9:25 — once I was blind, now I see (quoted in substance)
+- Romans 8:37-39 — more than conquerors, nothing separates us (quoted in substance)
+- Psalm 34:8 — taste and see that the LORD is good (quoted in substance)
+- 1 Timothy 6:12 — fight the good fight of faith (quoted in substance)
+- 1 Peter 5:7 — cast all your care upon Him (quoted)
+
+## Key quotes
+- "This is the day I teach, so I hope you are ready for God's word. I am not here to prophesy tonight and do those things you are used to. I came to tell you the mind of God through His word."
+- "Having the mind of Christ does not mean you can function from that mind automatically, because there are processes about this Book."
+- "The Beginning is a personality, not the point where God started."
+- "You do not pray from earth to heaven; the answer is within you, and desire is your first assignment."
+- "Character blended into a life is not only a demon or a curse; it is worked on by renewing the mind, discipline and discipleship."
+- "If you take root downward, you cannot be indebted; you cannot even enter debt."
+- "God supplies all your need, not all your want, and much suffering comes from pursuing wants that are not needs."
+- "God anoints a man before His Spirit comes upon him, because the Spirit comes to service the anointing already deposited inside."
+- "Do not question God in your season; ask Him, and He will show you the season."
+- "Your life is hid with Christ in God, so whoever wants to reach you must first get past God and then past Christ."
+- "Whenever God wants to recover anybody, He addresses them as woman, and their original purpose is restored."
+- "Jesus said, 'Neither do I condemn thee,' before He said, 'Go, and sin no more,' and you cannot convert whom you condemn."
+- "Do not build your life around men; build it around God first, and He will give you trusted men."
+- "Your season is not when things are working out; the battle at the gate means the enemy is barricading your new season."
+- "Entering your season is about what you can see, not about who is preventing you."
+- "Fight the good fight of faith without wound, bitterness or hatred, because the priority is the new season."
+- "Permit people to cry and empty out fully, because healing starts after the pouring out."

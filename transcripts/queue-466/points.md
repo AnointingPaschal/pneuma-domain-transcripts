@@ -1,0 +1,127 @@
+# Notable Points — The Creative Force of Your Tongue
+Speaker: Apostle Borngreat Clement · Uploaded 29 June 2025 · Preaching 17:43 – 01:54:19
+
+## Points
+- **A generation that does not like itself** — People alter noses and bodies and stay depressed over appearance, taking technology to extremity and unbelief; the perilous time was prophesied, the time is far spent, and Iran, America and Revelation are end-time signs before the rapture.
+- **Be ready for the first flight** — Missing his Yola flight for the Askira Uba mission, standing motionless instead of crying or fighting the airline, and taking the last seat on the next flight illustrate readiness: do not go for the second flight, because it costs a lot of time.
+- **Missions and foundation-laying** — Under trees with no instrument, ministers coming by bicycle and bike, a protocol man on a ferry on the River Niger whose engine refused to start, and preaching two hours forty minutes after arriving near ten at night show the season demands equipping afresh.
+- **Master soul winner, master soul builder** — Two things: you win and you build. Winning people from other churches to bring them in is depopulation and repopulation of churches, not evangelism; real evangelism shares Jesus in the yard until people ask to follow you.
+- **Kingdom mentality and discipleship** — The built believer may be sent to another denomination; God is looking for a system to equip the saints for the work of the ministry, so present yourself to be discipled and thoroughly groomed in the mentoring class.
+- **Activate the creator man** — The creator man has depended on the Creator God so long that he escapes the principle of creativity, though God designed him to walk along with the Creator God; even Israel, the Israel of God, has weapons.
+- **Upgrade in the spirit** — If you do not upgrade yourself in the spirit, you will be degraded on earth and become a victim of a wicked man; men ought always to pray, be on fire and be in their realm, like a footballer who always trains to stay informed.
+- **Confession is homologia** — With the heart man believes unto righteousness and with the mouth confession is made unto salvation; confession is not confession of sin but saying the same thing God said, also profession, from which professor comes.
+- **Written is not yet working** — "You shall be the head and not the tail" being written, documented, read, crammed and settled in the spirit does not by itself make it work; it must be confessed, unlike quoting "by his stripes" while complaining of headache and borrowing drugs.
+- **Divine health, not only healing** — The inhabitant of Zion shall not say "I am sick"; healing is provided in God's will, but God's will for the believer is divine health, where he is not sick at all rather than sick trying to be well.
+- **The mouth amplifies the heart** — Out of the abundance of the heart the mouth speaks; the mouth is the final expression and amplifier of the heart, and what is in the heart does not become creativity until the mouth speaks it.
+- **Until your calling becomes evident** — Helen's restaurant meal paid by a stranger confirmed his campus confession "I can never be poor"; Abraham did not know he was a prophet until God introduced him to Abimelech, and until a calling becomes evident a man does not go far.
+- **You are a creator** — God created man in His image and likeness, so the believer has joined the league of creation and is equipped to function in the realm of God; he is God on earth, a lord over poverty, sickness, witches, principalities and powers.
+- **The hand of God and the title** — A prepared "hand of God" sermon was set aside after Apostle Danjuma taught the same in Jos; the message for this service is "The Creative Force of Your Tongue", in brackets your mouth, used synonymously.
+- **A product of speaking** — Your tongue carries the issues of life, and you are a product of what people speak over you or what you speak over yourself, beginning with your name; grow in the spirit to revalidate that name or pick your prophetic destiny and speak in line with it, as the cousin named Samson manifested his name.
+- **Prayer makes the atmosphere hot** — Men ought always to pray because on that fire platform things are altered and go into action; herbalists warm the mouth with alligator pepper, kai-kai or bitter kolanut before speaking, but believers are not permitted to speak anyhow.
+- **Two agents pick up words** — Demons and angelic beings are the two agents in the spirit realm interested in your words; angels hearken to God's word to perform it and withdraw from speech not in line with it, while sixty-nine or seventy per cent of problems are products of what men create with their mouths.
+- **David and Genesis** — David killed Goliath with his mouth, and God did the recreation in Genesis chapter one with His mouth, "And God said, and God said"; form a strong faith in your words and stop talking anyhow.
+- **Test-run in class** — Declaring three weeks running whether the class test would hold, and being right each time, taught him the creative force early; the rain on the roof after the twenty-one days was a sign, and God brought him to this land to drop his medical licence and be an example of wealth and kindness, not to beg.
+- **Encourage yourself** — Like the lizard that appreciates itself after landing, congratulate yourself instead of waiting for envious friends; David encouraged himself, and uniformity in Ankara is not unity.
+- **Season of abandonment** — When men leave you alone it becomes you and your God; Jesus removed condemnation and accusation from the woman caught in adultery before mentioning sin, while preaching sin first glues people to their seats.
+- **The tongue is innocent** — There is no slip of the tongue; the tongue only amplifies what was conceived in the mind, and as a man thinks in his heart so is he, so foolish talk is a calculated heart let loose.
+- **Anti-covenant speech** — Everything in the kingdom of light is activated and accessed by faith, and speaking opposite God's word, "strength no dey my body again" or "I am broke" to impress people, opens a door to the familiar spirit of poverty in the lineage.
+- **Speak what you want to see** — God does not know whether you are joking or serious, so calculate your words in public and private, stop gossiping, and speak faith over a daughter's birthday budget and an Air Force corporal's examination instead of negative confession.
+- **Love shed abroad** — Children of God unsure whether God loves them have heard love made dependent on loving God; His agape is already shed abroad in the heart by the Holy Ghost, and we activate what we carry by speaking.
+- **Create light where you are** — David spoke and angels backed him up; sorrow may last for a night, but believers do not look for light at the end of a tunnel, they are the light of the world and create light where they are.
+- **Leave your life real** — The communication of your faith must become effectual, beginning with thanking God for your shape; fake life, padded bras, lying about being a graduate and lying tributes create trouble, while people God authorised will come for who you are.
+- **Words over land and gossip** — Boys gossiping at a shawarma spot, a lawyer turned farmer through wrong motive, and a man who fenced church land and packed out of the city in the hot afternoon at 1:13 p.m. show that creative words must not be forced out of a man carelessly.
+- **A quiet Christian dies quietly** — Do not be quiet while others create something that will kill you; He has said, so that we may boldly say, and God's power is released through speaking, for the hand of God cannot perform when it is dormant.
+- **Never speak what you would not like** — "I am leaving this marriage" and "let me die and leave you" give household demons access for years; speak "I go nowhere", speak to the car at the filling station, and never in adversity talk what you know you would not like if it happens.
+- **Speak your position, not your condition** — Seated with Christ, created in God's image, as He is so are we, partakers of the divine nature and already overcomers: speak your position until your condition submits, because seen things are temporal and unseen things eternal.
+- **Creator men and work** — Word preachers met from school fired his faith, NYSC shifted from September Batch B to February Batch A by speaking, and John the Baptist in the wilderness with no signboard drew all Jerusalem, as this church has run nine years with no signboard or poster.
+- **God gave Adam work, not a job** — In Adam's work a job was created for Eve; looking for a job God did not bring is why people are jobless, so pick the work, which is in your purpose, and ask the Manufacturer why you were born.
+- **Ask your Manufacturer** — Ask God how He knew you before you were formed in your mother's womb and what you are supposed to do, instead of asking other products; a marketer's account differs from the manufacturer's.
+- **You shall say, you shall decree** — Mark 11 and Job 22 commission saying and decreeing, yet people decree rubbish out of heartbreak, and Satan the accuser of the brethren accuses them of what their own mouths said.
+- **Whatever I hear them say** — God told Moses He would do to Israel whatever He heard them say, though His cloud was around them and they were baptized unto Moses; how much more now that your body is the temple of the Holy Spirit.
+- **Money is my friend** — Do not talk against money; say "I am too rich, money knows my address", and laugh at those who demand proof. Words spoken as a boy to an uncle's wife and to the photocopy woman on campus came to pass years later.
+- **You have what you say** — The spirit realm works independently of joy or sorrow; the law is that you have what you say, while Zechariah's high priest had the filthy garment removed and believers are made the righteousness of God, standing in authority.
+- **Keep speaking to create** — Authority is given though power belongs to God; speaking seems slow because a child does not graduate primary school the day he starts, but if the sky is full of rain it shall empty itself, so keep speaking, not to see but to create.
+- **Idle words give the devil utterance** — Matthew 12:36 is not only judgment after the rapture: speaking death or poverty gives operative activity to the devil, the angel steps back, and your atmosphere is supervised by your speaking, as Jephthah's vow created an atmosphere he could not escape.
+- **Create in excitement carefully** — Declaring caesarean section only, telling coursemates "I am ten years ahead of you", and speaking a future that still brings their calls and tithe show that moments of excitement and anger register things.
+- **Supernatural intelligence and recharge** — Tongues are the language AI cannot understand, producing supernatural intelligence; and like a bank balance falling from fifty million with every payment, utterance releases substance, so recharge by retreat, fasting and prayer.
+- **Pioneer where God graces you** — International ministry is not a biblical rank; the highest ranking of authority is to pioneer a work, even in one local government in Jigawa State, doing the will of God though you have not been to America. Do not kill yourself; keep doing what you are doing.
+
+## Scripture references
+- 2 Timothy 3:1 — perilous times (in substance, reference not named)
+- Revelation — the book named generally, no verse quoted
+- Ephesians 4:12 — equip the saints for the work of the ministry (in substance, reference not named)
+- Hebrews 11:3 — worlds framed by the word of God (named and quoted)
+- Romans 10:10 — heart believes, mouth confesses (named and quoted)
+- 2 Corinthians 4:13 — named among the topic verses, not read
+- Luke 18:1 — men ought always to pray (named as Luke 18:11 in the verse list; quoted in substance later)
+- Matthew 12:36 — every idle word, account in the day of judgment (named and quoted; used again later)
+- Galatians 6:16 — the Israel of God (phrase in substance, reference not named)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (quoted, reference not named; used again later)
+- Deuteronomy 28:13 — head and not the tail (in substance, reference not named)
+- 1 Peter 2:24 — by his stripes healed (in substance, reference not named)
+- Isaiah 33:24 — the inhabitant shall not say, I am sick (in substance, reference not named)
+- Philippians 2:5 — let that mind be in you (in substance, reference not named)
+- Genesis 20:7 — he is a prophet, let him pray for thee (story in substance, reference not named)
+- Genesis 1:26-27 — let us make man in our image (quoted in substance, reference not named; used again later)
+- Proverbs 4:23 — out of it are the issues of life (in substance, reference not named; cf. Proverbs 18:21)
+- Psalm 103:20 — angels hearken to the voice of his word (named and quoted in substance; used again later as "voice of your command")
+- 1 Samuel 17:44-46 — David answers Goliath (mentioned, then quoted in substance, reference not named)
+- 1 Samuel 30:6 — David encouraged himself (in substance, reference not named)
+- John 8:10-11 — where are your accusers, neither do I condemn thee (story in substance, reference not named)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted in substance, reference not named)
+- Nehemiah 8:10 — the joy of the Lord is your strength (in substance, reference not named)
+- Isaiah 41:10 — I will strengthen thee (in substance, reference not named)
+- Romans 5:5 — love of God shed abroad in our hearts (named and quoted in substance)
+- Psalm 30:5 — sorrow may last for a night (in substance, reference not named)
+- Genesis 1:2-3 — darkness, and God said, Let there be light (quoted, reference not named; Genesis 1 mentioned earlier)
+- Matthew 5:14 — ye are the light of the world (quoted, reference not named)
+- Philemon 1:6 — communication of thy faith effectual (book named, quoted in substance)
+- Hebrews 13:5-6 — he hath said, so that we may boldly say (named as Hebrews 13:5, quoted in substance)
+- Psalm 91:11 — angels charge over thee (in substance, reference not named)
+- Hebrews 12:22 — mount Sion, innumerable company of angels (in substance, reference not named)
+- Ephesians 2:6 — seated with Christ in heavenly places (in substance, reference not named)
+- 1 John 4:17 — as he is, so are we in this world (in substance, reference not named)
+- 2 Peter 1:4 — partakers of the divine nature (in substance, reference not named)
+- 2 Corinthians 4:18 — things seen temporal, things not seen eternal (in substance, reference not named)
+- 1 John 5:4 — overcome the world by faith (in substance, reference not named)
+- Matthew 3:5 — Jerusalem went out to John (in substance, reference not named)
+- Genesis 2:15 — Adam put in the garden to dress and keep it (in substance, reference not named)
+- Jeremiah 1:5 — before I formed thee I knew thee (in substance, Jeremiah named)
+- Mark 11:23 — whosoever shall say unto this mountain (chapter named, quoted in substance)
+- Job 22:28 — thou shalt also decree a thing (chapter named, quoted in substance)
+- Revelation 12:10 — accuser of our brethren cast down (in substance, reference not named)
+- Numbers 14:28 — as ye have spoken in mine ears, so will I do (chapter named, quoted in substance)
+- 1 Corinthians 10:2 — baptized unto Moses (in substance, reference not named)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (in substance, reference not named)
+- Zechariah 3:1-5 — Joshua, Satan accusing, filthy garments removed (story in substance, book named)
+- 2 Corinthians 5:21 — made the righteousness of God (in substance, reference not named)
+- Psalm 62:11 — power belongeth unto God (in substance, through his father's sermon, reference not named)
+- Ecclesiastes 11:3 — clouds full of rain empty themselves (in substance, reference not named)
+- Judges 11:30-35 — Jephthah's vow and his daughter (story in substance, reference not named)
+
+## Key quotes
+- "Do not go for the second flight, because it cost me a lot of time."
+- "That is not evangelism. That is what I call the depopulation and repopulation of churches."
+- "I came to activate the creator man in this service."
+- "That means if you do not upgrade yourself in the spirit, you will be degraded on earth."
+- "The Greek rendering here is saying the same thing that God said."
+- "In divine health, you do not look for healing."
+- "There was a spring in my feet as I was going back to the laboratory to pray, because until your calling becomes evident, you do not go far."
+- "You are a product of speaking, whether what people speak over you or what you speak over yourself."
+- "It is not only on earth that we have land agents; in the spirit realm we have two agents, demons and angelic beings, and each of them picks up words."
+- "Everything in the kingdom of light is activated and accessed by faith."
+- "God does not know whether you are joking or you are serious."
+- "We activate what we carry by speaking."
+- "In our realm, we do not look for light at the end of any tunnel; we create light where we are."
+- "Leave it real; they will come for it."
+- "That is why you must be a talking Christian."
+- "Never, in any adversity and condition, talk what you know, if it happens, you will not like."
+- "Speak your position until your condition submits to your position."
+- "God did not give Adam a job; God gave Adam work."
+- "You are asking other products about who you are, but you have not asked your Manufacturer."
+- "Know that you have creative ability."
+- "The law is that you have what you say."
+- "You are not speaking to see; you are speaking to create."
+- "Your atmosphere is supervised by your speaking."
+- "Do not speak what the enemy will use against you."
+- "You are doing the will of God, even though you have not been to America. Do not kill yourself. Keep doing what you are doing."

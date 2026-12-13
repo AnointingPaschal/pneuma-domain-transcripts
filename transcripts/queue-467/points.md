@@ -1,0 +1,141 @@
+# Notable Points — Accessing the Glory from Speaking
+Speaker: Apostle Borngreat Clement · Uploaded 30 June 2025 · Preaching 35:35 – 03:19:51
+
+## Points
+- **Attention is warfare number one** — You can be in church and not pay attention; Satan reminds you of insults, errands and money to take away your attention so you do not benefit from the meeting.
+- **Personal discipline welcomes discipline** — Those who discipline themselves do not reject standard discipline; men who complain about discipline have no personal discipline, and unpreparedness (the media illustration, wives arguing with husbands) is a demonic system.
+- **Three principles of creativity recapped** — Find and search the relevant word before uttering, believe what you have found, and build that belief by meditation until the word takes root downward and strengthens the belief system; nobody believes the whole Bible equally at once.
+- **Meditation has become an occult tool** — Christians do not meditate, so meditation is practised in occult disciplines; if you do not take root in God your belief system is weak and your confession changes when the storm arises.
+- **Utterance gives Satan access** — Even at your sin level Satan has no right in the New Testament to touch you; where he has access is through your utterance, as Peter's denial under pressure showed.
+- **Symptoms of witchcraft** — Negative meditation, ingratitude that forgets all the good people did over one fault, fault-hunting, entitlement, competition and comparison (Paul and Apollos) are symptoms of witchcraft; do not compare men of God, for every man is unique in assignment.
+- **Honour the gift of men** — All God will offer you from heaven is through men; the teaching office is the most neglected of the fivefold because everybody wants to be apostle or prophet, yet God's mind cannot be communicated without the teaching ministry.
+- **Spiritual intelligence exceeds AI** — Jesus gave thanks over five loaves and two fishes and the bread multiplied; Joshua commanded the sun and moon, and Hezekiah's shadow went backward — a searched, believed word uttered in faith is backed by heaven.
+- **Exceedingly abundant provision** — God's nature is to provide beyond the need; exact-amount provision or provision requiring debt is human, and Jesus never borrowed.
+- **Confession accesses glory** — Asking "Lord, anoint me" betrays not knowing you already have it; confessing "I am anointed" accesses the glory, as Moses' rod swallowed the magicians' rods in Pharaoh's palace.
+- **Dominion is male and female** — Genesis 1:27-28 gives dominion to male and female; women will lead nations and companies, and wives should be permitted doctorates.
+- **Honour elders alive** — Communicate your honour to fathers and elders alive, timely and quickly; lavish burials while neglecting the living is antiscriptural, and a proper generational handover (Eli and Samuel; Samuel, Saul and David) carries a mantle.
+- **Wear the glory like a jacket** — Whatever you speak becomes a jacket in the spirit; we wear clothes with our hands but in the spirit we wear things with our mouth, so put on the anointing with your mouth.
+- **Thought creates before speech** — Out of the abundance of the heart the mouth speaks; think on just, pure, good-report things, for as a man thinks in his heart so is he, and there is no true slip of the tongue.
+- **Fermented word, incubated realm** — Scripture must ferment through meditation in the spirit's storage, not merely sit in the brain; crash positive confession from the head produces nothing.
+- **The armour and the powers** — Ephesians 6 is read through truth, righteousness, peace, faith and might: dunamis is mighty power, kratos is glorious power from the glorious atmosphere, and ischus is the might of angelic attendance; meditation, worship and teaching are all aspects of prayer.
+- **Called unto glory, not death** — Believers are not called unto the anointing but unto glory; Jesus took away sin and then brought many sons to glory, the resurrected zoe life of the new creation.
+- **Two conformities** — Do not conform to this world, but be conformed to the image of His Son; beholding as in a mirror transforms you into the image you see, and the glory itself is the light where sun and moon are not needed.
+- **David spoke first** — David called Goliath an uncircumcised Philistine defying the armies of the living God and so pressed into glory; somebody must speak on earth to allow God to step in, and asking in prayer must be done officially and in faith.
+- **Confidence in prayer** — This is the confidence we have in Him: sin is already settled on the cross, the middle wall is broken, warfare is accomplished, and God is not angry with you.
+- **Conscious of backing, not the enemy** — David drew near conscious of the armies of the living God; do not rush to condemn David or Samson, pray without ceasing because Satan does not give up, and do not trust money, which failed in Egypt.
+- **The enemy speaks first** — Goliath cursed David by his gods and threatened his flesh to the fowls; do not stay quiet, gather scriptures like stones, incubate speech in the night season, and never claim sickness with possessive speech.
+- **Seed identity** — Haman fell because Mordecai was of the seed of the Jews; the born again are of incorruptible seed, the earth is given to the children of men, and there is no enchantment against those who know who they are.
+- **In the name of the LORD of hosts** — David used a post-dated cheque on the new-creation account; speak the prosperity mandate to poverty and business, do not be bewitched into foolish loans and collateral, and know the shepherd's voice.
+- **David beyond his generation** — No man in the Bible used the name to kill except David, because he was always in worship on strings; be versatile, kingdom-minded and balanced, and let prophecy have a vehicle, for apostolic teachers teach and do not only demonstrate.
+- **Not by sword** — David would not go with Saul's unproved armour, hasted to meet the Philistine, prevailed with sling and stone with no sword in his hand, and stood on the champion while the Philistines fled; the LORD will provide, by His hand and not yours.
+- **Soak in worship, confess daily** — As the minstrel stirred Elisha, soak in worship until memory cards are labelled in the spirit; you are already married to your Maker, Mary was in the upper room, and the mouth must open daily in confession because the enemy follows up an empty house.
+- **You have the final say** — It was not the stone but David's mouth that killed Goliath; declaration of faith moves God into action, Jehovah is not on earth except through you, and you must speak before Jehovah comes on board.
+
+## Scripture references
+- Ephesians 6:12 — we wrestle not against flesh and blood (announced as the reading, quoted later)
+- Isaiah 37:31 — take root downward (in substance, reference not named)
+- Matthew 26:69-75 — Peter denies Jesus thrice (story in substance)
+- John 18:10 — Peter cuts off Malchus's ear (in substance)
+- 1 Corinthians 3:4-6 — Paul and Apollos compared (in substance)
+- Matthew 10:8 — freely you have received, freely give (quoted in substance)
+- Matthew 14:17-21 — five loaves and two fishes (story in substance)
+- Joshua 10:12-13 — sun stand still over Gibeon (named and quoted in substance)
+- 2 Kings 20:9-11 — Hezekiah's shadow goes backward (in substance; parallel Isaiah 38:8)
+- Ephesians 3:20 — exceedingly abundantly (in substance, used twice)
+- Exodus 4:2-4 — Moses' rod becomes a serpent (in substance)
+- Exodus 4:28-31 — Aaron as witness (in substance)
+- Exodus 7:8-12 — magicians' rods swallowed (in substance)
+- Genesis 1:27-28 — male and female, dominion (quoted in substance)
+- Ecclesiastes 9:5 — the dead know not anything (in substance, reference not named)
+- Galatians 3:27 — put on Christ (in substance)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (named and quoted)
+- 2 Corinthians 12:2-4 — fourteen years, unspeakable things (in substance)
+- 1 Corinthians 13:11 — childish speech put away (in substance)
+- Philippians 4:8 — think on these things (quoted)
+- Proverbs 23:7 — as a man thinketh in his heart (quoted)
+- Ephesians 6:13 — whole armour, withstand and stand (quoted)
+- Ephesians 6:14 — loins girt with truth, breastplate of righteousness (quoted)
+- Ephesians 6:15 — feet shod with the gospel of peace (quoted)
+- Ephesians 6:16 — shield of faith quenches fiery darts (quoted; he first announced this number for verse 12's words)
+- Ephesians 6:10 — strong in the Lord, power of His might (quoted)
+- Hebrews 12:22 — innumerable company of angels (in substance)
+- Colossians 3:3 — life hid in Christ (in substance)
+- John 1:29 — Lamb of God taketh away sin (named and quoted)
+- Hebrews 2:10 — bringing many sons to glory (named and quoted in substance)
+- Romans 12:2 — do not conform to this world (in substance)
+- Romans 8:29 — conformed to the image of His Son (in substance)
+- 2 Corinthians 3:18 — beholding as in a glass, transformed (in substance)
+- Revelation 21:23 — no need of sun or moon, glory is the light (in substance)
+- 1 Samuel 17:26 — uncircumcised Philistine defying the armies of the living God (named and quoted, used again later)
+- Matthew 7:7 — ask, and it shall be given (in substance)
+- Hebrews 11:6 — God rewards diligent seekers (in substance)
+- 1 John 5:14 — this is the confidence we have in Him (named and quoted)
+- Proverbs 28:9 — prayer of a sinner an abomination (in substance)
+- Isaiah 49:15 — mother cannot forget her sucking child (in substance)
+- 1 Samuel 17:40 — staff, five smooth stones, scrip and sling (quoted in substance)
+- John 3:16 — God so loved the world (in substance)
+- Ephesians 2:14 — middle wall of partition broken (in substance)
+- Isaiah 40:1-2 — comfort, warfare accomplished (in substance)
+- 1 Samuel 17:41-42 — David ruddy and of a fair countenance (quoted in substance)
+- Judges 14:20 — Samson's wife given to his companion (in substance)
+- 1 Thessalonians 5:17 — pray without ceasing (in substance)
+- Genesis 47:15 — money failed in Egypt (in substance)
+- 1 Samuel 17:43 — am I a dog, cursed by his gods (quoted)
+- Genesis 1:2-3 — darkness, let there be light (in substance)
+- Psalm 30:5 — weeping for a night, joy in the morning (in substance)
+- 1 Samuel 17:44 — thy flesh to the fowls of the air (quoted)
+- Esther 6:13 — Mordecai of the seed of the Jews (in substance)
+- 1 Peter 1:23 — born of incorruptible seed (in substance)
+- Psalm 115:16 — earth given to the children of men (named and quoted)
+- Numbers 23:23 — no enchantment against Jacob (in substance)
+- 1 Samuel 17:45 — I come to thee in the name of the LORD of hosts (quoted, used repeatedly)
+- Isaiah 45:1 — loins of kings loosed (in substance)
+- Galatians 3:1 — O foolish Galatians, who hath bewitched you (named and quoted)
+- John 10:27 — my sheep hear my voice (in substance)
+- 1 Samuel 17:46 — this day will the LORD deliver thee into mine hand (quoted)
+- 1 Kings 18:36 — LORD God of Abraham, Isaac and Israel (in substance)
+- 1 Samuel 17:47 — the LORD saveth not with sword and spear (quoted)
+- 1 Samuel 17:38-39 — I cannot go with these, I have not proved them (in substance)
+- 1 Samuel 17:48 — David hasted and ran toward the army (quoted in substance)
+- 1 Samuel 17:49 — stone slang, smote the Philistine in the forehead (quoted in substance)
+- 1 Samuel 17:50 — prevailed with sling and stone, no sword in his hand (quoted in substance)
+- Genesis 22:7-8 — God will provide Himself a lamb (in substance)
+- 1 Samuel 17:51 — champion dead, they fled (quoted in substance)
+- 2 Kings 3:15 — bring me a minstrel (in substance, reference not named)
+- Jeremiah 3:14 — I am married unto you (in substance)
+- Isaiah 54:5 — thy Maker is thine husband (in substance)
+- Acts 1:13-14 — Mary with the company in the upper room (in substance)
+- Acts 2:1-4 — Holy Ghost fell, tongues (in substance)
+- Acts 11:26 — called Christians first in Antioch (in substance)
+- Luke 18:1 — men ought always to pray (in substance)
+- Matthew 12:43-45 — unclean spirit returns to the empty house (in substance)
+- 1 John 5:4 — victory that overcometh the world, even our faith (in substance)
+
+## Key quotes
+- "You can be in church and not pay attention."
+- "Satan wants to take away your attention, and he really wants to see that you do not benefit in the meeting tonight."
+- "Those who discipline themselves do not reject standard discipline."
+- "Belief comes by meditation, and while you meditate you are simply taking root downward."
+- "Christians do not meditate, so meditation has become a tool in the occult."
+- "If you do not take root in God, your belief system will be weak."
+- "When the storm arises, your confession will change."
+- "Every battle you face is being released through your utterance."
+- "Even at your sin level, Satan has no right in the New Testament to touch you."
+- "Do not compare men of God. Every man is unique in his assignment."
+- "Every glory is accessible by speaking."
+- "Communicate your honour to them alive, and let it be timely and very quick."
+- "Any time God wants to anoint people, He puts a statement in our mouth."
+- "Whatever you speak becomes a jacket in the spirit. So you can wear the glory of God like a jacket."
+- "We wear clothes in the physical with our hands, but in the spirit realm we wear things with our mouth."
+- "Your mouth is a creative tool that God gave to you to empower God to come on your behalf on the earth."
+- "The glorious power comes from meditation, not from the brain."
+- "Meditation is an aspect of prayer."
+- "The believers are not called unto the anointing; you are called unto glory."
+- "Death cannot be glory. Resurrection is where there is glory."
+- "There must be somebody who will speak on earth to allow God to step in."
+- "Gather scriptures; gather them like stones; heap them; write them down; then you go."
+- "It was not the stone that killed Goliath, but David achieved that with his mouth."
+- "Your victory is tied to your mouth."
+- "Declaration of faith moves God into action."
+- "Never allow the enemy to have the final say. You have the final say."
+- "Jehovah is not on earth; He can only be on earth through you."

@@ -1,0 +1,49 @@
+# Corrections / uncertain decodes — Queue 461
+
+Caption quality poor over the opening worship and the closing ministration, where long stretches collapse to music and applause markers and "Yahweh" is rendered "Yahe", and fair-to-poor over the teaching. Nigerian English is misheard throughout (pulpit as "poop", bridle as "breed", words as "wars", ships as "sheep", helm as "hem", reputation as "repetition", Nsukka as "Usuka", Pneuma as "human", hepatitis B as "appetitis B", Ecobank as "Echo Bank", wholesome, wrath, reckoning and maim all garbled), and scripture readings from the screen, especially 2 Samuel 1, are badly garbled but completable to standard wording. The teaching argument is recoverable sentence by sentence. One [unclear] marker remains in the body. Significant decodes, rendered by sense unless stated:
+
+- 24:42–28:44 — Worship asides ("we don't have option B"; his biological father on dialysis for three or four months) decoded by sense; skipped as worship framing, so no wording is published.
+- 33:20 — "Usuka" rendered Nsukka; "human domain ministry" rendered Pneuma Domain Ministry; "700 a.m." and "900 p.m." rendered 7:00 a.m. and 9:00 p.m.
+- 34:24 — "climb the poop" rendered "climb the pulpit".
+- 36:07 — "Apostle Bry Clement" rendered Apostle Borngreat Clement (skipped celebration, used as speaker evidence only).
+- 36:14 — "pastor Emma Clement" in the skipped celebration; likely Pastor Rhema Clement, flagged and not asserted in the body.
+- 37:21 — "teach us ahead to the streetness standard" rendered "teachers are held to the strictest standard" (Message, James 3:1).
+- 37:53 — "especially with our wars… able to breed the wars we say" rendered "especially with our words… able to bridle the words we say" (Passion rendering, James 3:2).
+- 41:44 — Jesse's sons: the congregation answers "Seven. 10." and he never settles the number; only his question is kept, and no number is asserted.
+- 42:25 — "I will give you 50,000" kept as "fifty thousand"; the currency is not stated.
+- 43:00 — Caption subject "Saul" decoded as Samuel, who thought Jesse's first son was the right person.
+- 44:16 — "But his remaining one, and that one is Adri" rendered "There remains one, and that one is in the field"; the final word is unrecoverable and the sense follows 1 Samuel 16:11.
+- 44:50 — Garbled sentence rendered by sense: God and Samuel settling not to make the same mistake again.
+- 45:39 — "pointed gun at your head several time" kept as spoken, his modernised illustration of Saul pursuing David.
+- 46:59–48:45 — Talents figures kept as spoken, four, two and one, repeated four times, although Matthew 25 says five, two and one; the discrepancy is noted in points.md and scriptures.md.
+- 47:08 — "the text we are dealing with in… school of the supernatural" rendered "the School of the Supernatural"; uncertain.
+- 49:37 — "Pastor Matthew can convince even a wish" rendered "even a witch"; the following noun ("a stadis") is unrecoverable and marked [unclear], the one marker in the body.
+- 52:53 — "antronov aircraft… airbors" rendered Antonov aircraft and Airbus planes.
+- 54:46–55:24 — James 3:3-4 completed to standard King James wording from garbled captions ("beat in us's mouth", "sheep… first wind… small hem").
+- 55:31 — The King James fragment of James 3:5 is garbled; the Message rendering he switched to is quoted in full instead.
+- 58:02 — James 3:6 completed to standard King James wording; 58:29 "throw mud on repetition" rendered "throw mud on reputation".
+- 59:08 — "the Benjamin their president called Trump" decoded as Benjamin Netanyahu calling Trump about eliminating Iran's president; the name is a decode and his "their president" wording is not retained.
+- 01:00:37 — Garbled Message wording of Proverbs 18:21 rendered by sense: "Words kill and words give life; they are either poisonous or fruitful. You choose."
+- 01:02:00 — "bro excellence" rendered "Brother Excellence"; the name's spelling is uncertain.
+- 01:05:05 — "the forces of that street began to appear to us physically" kept as spoken; the meaning is unclear and not guessed further.
+- 01:07:12 — Luke 23 reading rendered to standard Message sense from garbled captions.
+- 01:09:58 — "Pastor Denny" kept as captioned; could be Danny or Dennis.
+- 01:10:02–01:13:42 — The 2 Samuel 1 reading is given in corrected standard King James wording; captions garble names and places throughout.
+- 01:14:33 — "Echo Bank" rendered Ecobank, a sense decode.
+- 01:16:40 — "art to mouth thing" rendered "heart-to-mouth thing"; very uncertain, and the same phrase recurs uncertainly at 01:31:48 and 01:33:04.
+- 01:17:58 and 01:21:24 — Matthew 13:26 and 12:26 miscitations corrected by him to 12:36; the body follows his correction.
+- 01:21:54 — "every word of these sinless words is going to come back to hunt you" rendered "every one of these careless words is going to come back to haunt you".
+- 01:23:47 — An unclear phrase about where the lady was to meet him is omitted; the sentence is kept complete without it.
+- 01:25:27 — "that thing called Tamina" rendered "terminal cancer".
+- 01:30:12 — "about see that are song that you take" rendered "See that song that you sang"; sense uncertain.
+- 01:31:14 — Communion detail in the Joseph Prince testimony rendered by sense; exact wording uncertain.
+- 01:33:49 — Football and construction punchlines unintelligible and omitted, the surrounding teaching kept complete.
+- 01:34:14 — "this thing no click" rendered "it does not click", in the Nigerian sense of not sitting right; wording uncertain.
+- 01:35:19 — "white beast" rendered "wild beasts" (James 3:7 in substance).
+- 01:37:54 — "capacity to heal our body" rendered "capacity to yield our body", following the Romans 6 context; uncertain.
+- 01:38:36 — "The motive of art is expressing word" rendered "The motive of the heart is expressed in words"; uncertain, fitting the premeditated-crime illustration.
+- 01:38:44 — A garbled name, possibly a lawyer present, omitted; the sentence is kept.
+- 01:40:11 — "okuroma" rendered ochyroma, with his gloss "a pattern of thoughts" kept.
+- 01:41:10 — "he open his bowl and say fetch me water from the fridge" kept with "bowl" as captioned; the object is uncertain, the sense clear.
+- 01:42:57 — "Are your words eful?" rendered "helpful"; could be edifying or useful.
+- 01:43:07 — "Psalm 50:4" named with no quotation, and an unintelligible fragment after it omitted; the verse he later prayed was Isaiah 50:4, in the skipped prayer.

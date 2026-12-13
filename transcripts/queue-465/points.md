@@ -1,0 +1,107 @@
+# Notable Points — The Creative Force of Your Tongue: Speak What You Believe
+Speaker: Apostle Borngreat Clement · Uploaded 29 June 2025 · Preaching 00:18:17 – 02:20:31
+
+## Points
+- **Teaching, not prayer** — He begins by teaching rather than praying, warning that anointing without knowledge of the anointing deceives a man; power must sustain a man in ministry, as the prophet who died in debt shows.
+- **The creative force of your tongue** — The announced topic, continued from the first service: every man has a creative ability in his mouth, and most of what happens to people is created not by the devil but by their mouth.
+- **The entrance of the word gives light** — A message God drops may be for the hearer personally; received with humility, the word gains ascendancy and ends walking in darkness.
+- **Every idle word** — Idle words are false, inoperative words; the day of judgment for them is the day you want manifestation, when a seed of idle words cannot produce.
+- **The seed is the word of God** — Every word is a seed planted in the mind; deposited in the heart it makes you conscious, but it must come out of the mouth to create and lift you in life.
+- **What comes out defiles** — A negative word once out does its damage; ninety percent of problems are caused by a man's own utterance and belief system.
+- **God resident in you** — Your body is the temple of the Holy Spirit and greater than Solomon is here, because God did not live inside the patriarchs but lives and talks in the believer, who therefore speaks with His backing.
+- **Speak in one direction** — People who say they have spoken for years with nothing happening counter by noon what they spoke at nine; like a farmer digging up corn, they cut off the root. Learn a quiet session: meditation.
+- **Soul life and zoe life** — The flesh life sustained by blood is soulish life, while Jesus came to give zoe, the very life of God; the human spirit must be tamed and trained by the Holy Spirit beyond gift and anointing.
+- **Rest given and rest found** — Matthew 11:28 rest is salvation given free; verse 29 rest is found by taking the yoke of learning, fighting the good fight of faith and harvesting your redemptive inheritance.
+- **The promised land was occupied** — Milk and honey did not mean empty land: after Joshua died Israel still had to fight, a typology of war in the soul and mind after salvation.
+- **Fear creates outcomes** — Job's problem was what he greatly feared coming upon him; fear and sin-consciousness attract the outcome, while Jesus paid the ransom so the believer is not kidnappable.
+- **Creator man** — On the sixth day God brought in man and handed creating to creator man; say to the mountain, decree a thing and it shall be established, for God does whatever He hears you say.
+- **Evangelism without condemnation** — You cannot convert who you condemn; comparative holiness is the accuser of the brethren at work, and money and wisdom are needed to reach the people Jesus came for.
+- **Frame your world** — Through faith we understand the worlds were framed by the word of God, so frame your world and future; your confession creates an atmosphere that gives your soul rest.
+- **Confess the opposite** — Let the weak say, I am strong; God, who created you in His image, cannot say He is broke, and neither should His image.
+- **It is well** — The Shunammite woman never uttered a negative word over her dead son; what she declared was what God depended upon to restore him, a principle of confession.
+- **He has said, that we may boldly say** — Our saying must be rooted in what God has said; do not say what God did not say, and an unchanging confession changes situations.
+- **Spirit, word and gift of faith** — The spirit of faith believes and therefore speaks and can be imparted; faith also comes by hearing the word, so who you hear matters.
+- **Imitate your Father** — Talk like your Father with abundance language and no lack; He brought Israel out loaded with silver and gold, none feeble among them, so you can never be broke.
+- **Words and the ward** — From his hospital research, patients who spoke in line with life came out of theatre alive against the medical record; people become what they are saying, and demons listen for words in line with sickness.
+- **Atmosphere and consecration** — Every song carries an atmosphere; cultural masquerade music in the shop drives away customers, while worship creates the right atmosphere. Know your consecration and keep principles that guide you.
+- **An organised life** — Do not have a disorganised life; follow principles, including on the road, and let people know you for who you are under the gospel of grace, not condemnation.
+- **Three principles of creativity with the mouth** — Find the written word around the area where you want change, believe the word you have found, and keep saying those words, proclaiming them into being.
+- **Find it by reading** — Read always, underline the verse that keeps drawing you back, copy it into a meditation notebook and repeat it until what was written is in your mouth.
+- **Believe it** — Blessed is she that believed, for there shall be a performance; keep speaking life and not death in sickness until symptoms disappear, and search the scriptures for poor people God changed, like Jabez and Abraham.
+- **Kings and priests** — As kings and priests our words are creative and must be used with caution, for where the word of a king is there is power, and whatever you say is a seed whose harvest you will reap.
+- **Guard your consecration** — Chieftaincy titles, leg chains and other compromises can defy consecration; Satan the accuser and God Himself are both interested in what you say, and your speech empowers God to act.
+- **Speak what you believe** — The summary and later recap: find the word, believe it, keep saying it. In a later aside he adds that you have bargaining power with God, the soul life can exist without God, and the key word in the kingdom is submission of the soulish life to the Holy Ghost.
+
+## Scripture references
+- Hebrews 11:3 — through faith we understand that the worlds were framed by the word of God (named early, quoted and expounded later)
+- 2 Kings 4:1-7 — the prophet who died in debt and the widow's oil (in substance, reference not named)
+- Psalm 119:130 — the entrance of thy words giveth light (named and quoted; used again in substance)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (in substance, reference not named)
+- Matthew 12:36 — every idle word that men shall speak (named and quoted; used again later)
+- Luke 8:11 — the seed is the word of God (named and quoted)
+- Matthew 15:11 — what cometh out of the mouth defiles a man (in substance, reference not named)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Spirit (quoted in substance, reference not named; used again later)
+- Matthew 12:42 — a greater than Solomon is here (in substance, reference not named)
+- Hebrews 13:5-6 — I will never leave thee; He hath said, that we may boldly say (quoted, reference named later in substance)
+- Leviticus 17:11 — the life of the flesh is in the blood (in substance, reference not named)
+- John 10:10 — I am come that they might have life (named and quoted in substance)
+- Matthew 11:28-29 — come unto me and I will give you rest; take my yoke and ye shall find rest (named and quoted)
+- John 3:16-17 — God so loved the world; God sent not His Son to condemn the world (named, in substance)
+- 1 Timothy 6:12 — fight the good fight of faith (in substance, reference not named)
+- Exodus 3:8 — a land flowing with milk and honey (in substance, reference not named)
+- Judges 1:1 — after the death of Joshua, who shall go up first (chapter named, in substance)
+- Job 3:25 — the thing which I greatly feared is come upon me (named and quoted)
+- Matthew 20:28 — to give His life a ransom for many (in substance, reference not named)
+- Genesis 1:27 — God created man in His own image (in substance, reference not named)
+- Mark 11:23 — say unto this mountain, be thou removed (chapter named, quoted in substance)
+- Job 22:28 — thou shalt also decree a thing, and it shall be established (quoted, attributed to Job)
+- Genesis 1:3 — God said, Let there be light (in substance, reference not named)
+- Numbers 14:28 — as ye have spoken in mine ears, so will I do to you (book named, quoted in substance; used again later)
+- Revelation 12:10 — the accuser of our brethren (in substance; used again near the close)
+- 1 Timothy 1:15 — Christ Jesus came to save sinners, of whom I am chief (quoted in substance, reference not named)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (in substance, reference not named; used twice)
+- Hebrews 4:9-11 — there remaineth a rest to the people of God (chapter named, in substance)
+- 1 Corinthians 2:16 — we have the mind of Christ (in substance, reference not named)
+- Genesis 3:16 — thy desire shall be to thy husband (book named, quoted in substance)
+- Joel 3:10 — let the weak say, I am strong (quoted, reference not named)
+- 2 Kings 4:26 — is it well with the child? It is well (story retold in substance, reference not named)
+- 2 Corinthians 4:13 — I believed, therefore have I spoken; we also believe, and therefore speak (named and quoted; used again in substance)
+- Romans 12:3 — God hath dealt to every man the measure of faith (named and quoted in substance)
+- Romans 10:17 — faith cometh by hearing, and hearing by the word of God (named and quoted; used twice)
+- Psalm 116:10 — I believed, therefore have I spoken (in substance through 2 Corinthians 4:13)
+- Ephesians 5:1 — be ye therefore followers, imitators, of God (named and read aloud, Amplified wording in the teaching)
+- Psalm 105:37-38 — He brought them forth with silver and gold, none feeble among them (quoted; he cited Psalm 105:15, the words are verses 37-38)
+- John 5:39 — search the scriptures (quoted in substance, reference not named)
+- Ezekiel 2:2 — the spirit entered into me when He spake unto me (in substance, reference not named)
+- 1 Corinthians 6:17 — he that is joined unto the Lord is one spirit (named and quoted)
+- Romans 8:16 — the Spirit beareth witness with our spirit that we are the children of God (named and quoted)
+- Luke 1:45 — blessed is she that believed, for there shall be a performance (named and quoted)
+- Psalm 118:17 — I shall not die, but live (in substance, reference not named)
+- 1 Chronicles 4:10 — Jabez called on God and God granted him that which he requested (person named, in substance)
+- Genesis 12:1-2 — get thee out; I will make of thee a great nation (in substance, reference not named)
+- Psalm 105:15 — touch not mine anointed, and do my prophets no harm (quoted in substance, reference not named)
+- Revelation 5:10 — made us unto our God kings and priests (named and quoted)
+- Ecclesiastes 8:4 — where the word of a king is, there is power (named and quoted)
+- Genesis 8:22 — while the earth remaineth, seedtime and harvest shall not cease (named and quoted)
+- Galatians 6:7 — whatsoever a man soweth, that shall he also reap (named and quoted)
+- 1 Samuel 17:45 — David and Goliath, glory assessed in speaking (persons named, in substance, deferred to a later sermon)
+
+## Key quotes
+- "You have a creative ability in your mouth."
+- "Your tongue is a creative device."
+- "False words mean words that are inoperative."
+- "The seed is the word of God."
+- "Speak things in one direction, or possibly keep your mouth shut."
+- "We must learn a quiet session. That is what they call meditation."
+- "One rest was given to you free. Another rest, you are the one to respond and find it."
+- "You cannot convert who you condemn."
+- "Frame your world. You can frame your future."
+- "Your confession can create an atmosphere that can give your soul rest."
+- "Do not say what God did not say."
+- "Talk like your father."
+- "Number one: find the word of God around it. Number two: believe the word of God that you have found. Number three: keep saying those words."
+- "As kings and priests in the kingdom of God, our words are creative, and therefore we must use them with caution."
+- "Whatever you say stands as a seed sown, and that is what you will get as your harvest."
+- "God is interested in what you say. What you say is what empowers God to act."
+- "That is our message today: speak what you believe."
+- "The key word in the kingdom is submission."

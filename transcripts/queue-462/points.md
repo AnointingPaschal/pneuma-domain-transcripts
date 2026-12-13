@@ -1,0 +1,93 @@
+# Notable Points — How to Change Your Season: Prayer, Rain and Human Doors
+Speaker: Apostle Borngreat Clement · Uploaded 22 June 2025 · Preaching 00:02 – 01:23:35
+
+## Points
+- **Jericho locked the season** — Israel's season was before them, but Jericho shut its gates and God parted no Red Sea; Joshua opened the locked season by prayer, receiving the strategy on the altar of prayer.
+- **Prayer opens a season** — Prayer is a channel to open your season, so rejecting prayer means comfort with the enemy's work.
+- **Sihon the relative** — Sihon king of the Amorites was Israel's blood relative through Terah; household opposition is not new, and forgetting the good a family did you is a demonic cycle.
+- **Lot cheated Abraham** — Abraham carried Lot, Lot chose the well-watered plain and cheated his uncle, and the green land later burnt; do not cheat people, it cannot sit till evening.
+- **God is deep** — Lot's daughters, Ruth in the genealogy of Jesus, and the gospel of grace show a God too deep for religious condemnation.
+- **Only the road was asked** — Israel asked Sihon only to pass by the king's highway, touching no field, vineyard or well, because God provides.
+- **"Suffer" means allow** — King James English can keep people in religion: "Sihon would not suffer Israel" and "suffer not a witch to live" mean permit, not flog; a Bible name, suit and big Bible do not prove a man cannot cheat you — discernment is needed.
+- **Jealousy, not the road** — Sihon fought Israel at Jahaz out of jealousy when he should have rejoiced at a brother freed from Egypt.
+- **The hater loses his seat** — Because Sihon meant evil, Israel smote him and possessed his land; look at what the hater has and the seat he sits in, for you will take it, and God began with the message of love.
+- **A generation reverses the order** — Lot cheated Abraham over land and the grandchildren took the cities back; nobody cheats your family and goes free.
+- **A great door has adversaries** — A great and effectual door is opened, and there are many adversaries; an open season must still be entered and defended.
+- **Moses entered spiritually** — Moses did not enter the promised land physically, yet appeared there with Elijah before Jesus; heights parents did not reach are still enterable, and weeping endures only for a night.
+- **Do not relax over prophecy** — War with the prophecies gone before you; keep records and videos, make them ringing tones, and work out your prophetic utterance instead of laughing during prophecy.
+- **Prayer gives identity** — Prayer is not only for getting things from God; it gives identity in the realm, the current move of God and your role in it.
+- **Ephraim turned back** — God's warrior turned back in battle because they kept not the covenant and refused to walk in His law; prophecy cannot keep a man who will not walk in the word.
+- **Timing and the authorization code** — Moses ran ahead of timing and cost Israel thirty extra years, 400 becoming 430; the code God put in a man before birth must not be hacked, and family life must also work by timing.
+- **God keeps His own** — Greater is He that is in you; He will not dash your foot, blesses your going out and coming in, and anoints you so the enemy cannot exact upon you.
+- **Love people; allow God** — Favour came through people who bought clothes and shoes unasked; do not struggle, love people, and let people's needs become your priority, as with his own phone, Dr Paul's phone and the Bishop's shoes.
+- **Walk where you already are** — Believers are born into the Spirit and in Christ irreversibly; walk in the Spirit is walking where you already are.
+- **Be vigilant over words** — Keep the words spoken over your life; it is the negative word people remember, and bitterness must not be allowed to settle.
+- **Change the season upward** — The path of the just shines more and more: ten million to twenty and thirty, millionaire to billion to trillion, like an automatic car changing gear.
+- **God restores time** — God restores and compresses lost years, not money, because Satan eats people's time; diligence, study and prayer every twelve hours replace "I cannot kill myself", and through Christ you can do all things.
+- **Number one: prayer** — How to change your season, number one, is through prayer and warring with your prophecy; men ought always to pray, and God impregnates a man with a prayer burden when a season must change.
+- **Prayer bends destiny** — Prayer bends the law of time and season; there are destiny benders in prayer, as Jesus' Gethsemane prayer spared Peter from sifting and diverted betrayal to Judas.
+- **Prayer generates light** — Light is needed to find destiny, and darkness cannot stay around light; on the altar of prayer Scripture reveals answers, as in his Jos student vigils, the woman Satan wanted to kill, and the Spirit taking over prayer.
+- **A sleeping church competes** — When the church sleeps in a territory, all that is heard is competition, comparison and critics; fire must be carried by every believer, not one man hearing God for millions.
+- **Two: engage the rain** — There is a prayer that brings the rain and a prophecy that brings the wind; engaging the rain of the season over a business draws helpers, partners and customers.
+- **Honour the prophet's ministry** — Respect for the ministry of the prophet over your life and covenant affiliation open doors, as a small nation affiliates to a greater one.
+- **Doors are human beings** — Most doors are not iron; they are people. Do not joke with human beings or call the church a scam, for God delivered Paul from forty oath-bound men through a nephew and officers, not by pulling him out supernaturally.
+
+## Scripture references
+- Joshua 6:1 — Jericho straitly shut up (named and quoted)
+- Numbers 21:21 — Israel sent messengers unto Sihon (quoted)
+- Genesis 13:10-12 — Lot chose the well-watered plain (in substance)
+- Genesis 9:20-25 — Noah's wine and the mocking son (in substance)
+- Genesis 19:4-8 — The men of Sodom and Lot's daughters (in substance)
+- Genesis 19:30-38 — Lot's daughters in the cave (in substance; sons named as Moabite and Amorite, Genesis says Moab and Ben-Ammi)
+- Matthew 1:5 — Ruth in the genealogy of Jesus (in substance)
+- Genesis 11:27-31 — Terah, Abraham and Lot (in substance)
+- Numbers 21:22 — Let me pass through thy land (quoted)
+- Numbers 21:23 — Sihon would not suffer Israel to pass; he fought at Jahaz (quoted)
+- Exodus 22:18 — Thou shalt not suffer a witch to live (in substance)
+- Numbers 21:24 — Israel smote him and possessed his land (quoted)
+- Numbers 21:25 — Israel took all these cities (quoted)
+- 1 Corinthians 16:9 — A great door and effectual is opened, and there are many adversaries (quoted)
+- Matthew 17:1-3 — Moses and Elijah appear to Jesus (in substance; venue named as Gethsemane)
+- Psalm 30:5 — Weeping may endure for a night, but joy cometh in the morning (quoted in substance)
+- 1 Timothy 1:18 — War a good warfare by the prophecies (in substance)
+- Psalm 78:9-10 — The children of Ephraim turned back in the day of battle (quoted)
+- Matthew 2:13-14 — The flight into Egypt from Herod (in substance)
+- Exodus 2:11-15 — Moses kills the Egyptian and flees (in substance)
+- Jeremiah 1:5 — Before I formed thee in the belly I knew thee (in substance)
+- Genesis 15:13 — Four hundred years of affliction prophesied (in substance)
+- Exodus 12:40 — Four hundred and thirty years in Egypt (in substance)
+- 2 Corinthians 2:14 — Thanks be to God, which always causeth us to triumph (in substance)
+- Job 14:7 — Hope of a tree cut down, that it will sprout again (in substance; fig-tree phrasing)
+- Proverbs 24:16 — A just man falleth seven times, and riseth up again (in substance)
+- 1 John 4:4 — Greater is he that is in you (in substance)
+- Psalm 91:12 — Lest thou dash thy foot against a stone (in substance)
+- Deuteronomy 28:6 — Blessed when thou comest in and goest out (in substance)
+- Psalm 89:20-22 — I have found David my servant; the enemy shall not exact upon him (in substance)
+- Galatians 5:16 — Walk in the Spirit (in substance)
+- 2 Corinthians 5:17 — If any man be in Christ (in substance)
+- Proverbs 4:18 — The path of the just is as the shining light (in substance)
+- Joel 2:25 — I will restore to you the years that the locust hath eaten (in substance)
+- 2 Timothy 2:15 — Study to shew thyself approved (in substance)
+- Philippians 4:13 — I can do all things through Christ (in substance)
+- Luke 18:1 — Men ought always to pray, and not to faint (quoted)
+- Psalm 41:9 — Mine own familiar friend, which did eat of my bread (in substance; applied by him to Peter)
+- Luke 22:31-32 — Satan hath desired to sift you as wheat, but I have prayed for thee (in substance)
+- John 1:5 — The light shineth in darkness (in substance)
+- Romans 8:26 — The Spirit itself maketh intercession (named)
+- Joel 2:23 — The former rain, and the latter rain (in substance)
+- Acts 23:12-24 — Forty men bound themselves to kill Paul; he is sent away by night (in substance)
+
+## Key quotes
+- "Prayer is one of the channels by which we can open our season."
+- "Don't cheat people, because that thing cannot sit till the evening."
+- "So don't relax over prophetic utterance."
+- "Prayer is not only for getting things from God; there is using prayer to have an identity in the realm."
+- "Failure is not final; a just man falleth seven times, and riseth up again."
+- "Allow God to do things. Love people."
+- "Walk in the Spirit, because you are already there."
+- "Prayer bends the law of time and season."
+- "Men ought always to pray, and not to faint."
+- "There are destiny benders in prayer."
+- "Darkness cannot stay around light."
+- "Most doors are not iron; they are not brass."
+- "God delivers men through men."

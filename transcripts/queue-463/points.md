@@ -1,0 +1,149 @@
+# Notable Points — How to Change Your Season: Prayer, Rain, Seed and Covenant
+Speaker: Apostle Borngreat Clement · Uploaded 23 June 2025 · Preaching 00:55:59 – 03:43:58
+
+## Points
+- **A preservative realm** — There are churches that bury members almost every month, but God has brought this house into a preservative realm; intercessors who decline from prayer must rush back, because a ministry can be lost forever.
+- **Your season is not with God** — Systems work: you can change your season and change your system. They told you religion, but your season is not with God; change your system.
+- **Prophets must not charge for grace** — Undisciplined prophets charging money for the prophetic are wrong; grace comes from revelation of the word, and the prophetic is not for magic or money.
+- **The giving system and the benchmark** — God's system works with abilities on the earth: seed breaks the sacrificial benchmark, as in the Kaduna politician story, fifty thousand against millions, and his own first ten million seed.
+- **The economy of mercy** — Some people God blesses look unqualified, but your opinion cannot change what God wants; God chose a prophet from a village where nobody could say "in Jesus' name", and the little anointing any man carries is by mercy.
+- **What you gather is not enough** — You will need another man on the ground and must submit what you carry to another authority; it is God's system, so be careful when you feel you have arrived.
+- **Do not let discouragers talk you out of harvest** — People discussing church and getting discouraged came after you and have achieved less; Satan is talking you out of your harvest through someone who may not know John 3:16.
+- **The widow's all** — Jesus and the prophet both honoured the widow's "all", not the quantity; bloggers would attack it today, but God honours the heart.
+- **Contend for the faith** — Do not leak a healing through office gossip and church talk; earnestly contend for the faith in this end time.
+- **One versus four hundred** — Not all four hundred prophets were false; some came under the lying spirit's cloud while Micaiah carried the reservoir — the pattern of his lone prophecy in Makurdi.
+- **Do not force yourself on your village** — Jesus rarely went to Nazareth and went where He would be accepted; forcing your anointing on people who do not know your value weakens you to their level.
+- **Grace Himself, not a grace preacher** — Jesus fulfilled Moses rather than abolishing him, dodging traps to keep the timing of His destiny; even demons know their calendar, so believers must wake up in this season.
+- **How to change your season** — The formal slide teaching: God instituted seasons to assist the earth to fulfil its purpose, and every man likewise has seasons that can be changed.
+- **Number one: prayer and warring with prophecy** — War with the prophecy spoken over you and with the written word; on the prayer altar ninety per cent is warring with prophecy.
+- **Know your class of prayer** — David combined prophetic and meditative prayer, Jeremiah interceded, Elijah confronted; not every class of prayer fits the grace you carry.
+- **The sure word of prophecy** — The written word is the sure word: head and not tail, never forsaken, path shining brighter — promises to speak daily over your life.
+- **Calling things that be not** — He spoke his first child's destiny before she arrived; prayer bends things against the law of time and season.
+- **Samson's hidden pain** — The Nazarite life was separated and rejected from childhood, and his wife was given to his best friend; a pastor likewise knows people's stories prophetically yet must not judge them in the physical.
+- **Transformation, not just salvation** — You are born again instantly, but change is gradual: be transformed by the renewing of your mind through teaching.
+- **Information or deformation** — If you lack information you will be deformed; the more informed you are in the spirit, the more deformation is cut off — faith is the binding wire.
+- **Read the Bible alongside prayer** — Daniel studied Jeremiah's seventy years and interceded; Simeon and Anna fasted for the consolation of Israel, because prophecy must be birthed in prayer.
+- **Rest in prayer at home** — Come unto me, all you that are heavy laden: take a sabbatical rest in prayer from your own room; the season of running from prayer centre to prayer centre is over.
+- **Pray for light, and it changes you first** — Kindergarten prayer asks for things, postgraduate prayer asks for light; praying for light changes the pray-er before the situation.
+- **Prophecy brings wind, prayer brings rain** — Ezekiel's prophecy brought wind to the bones, but Elijah still had to pray the rain down after prophesying it.
+- **Engage the rain of the season** — Farmers do not wait for rain before acting; irrigate, activate your season, celebrate others and do not criticise men of God — before criticising a man, beat his result times two.
+- **Rain is the Holy Ghost outpouring** — Acts 14:17's rain is not physical rain but the visit of the Holy Ghost promised in Luke 24:49 and Acts 1:8 and poured out at Pentecost.
+- **Taught by the Holy Ghost** — Paul was not among the twelve yet was taught by revelation, and Jerusalem confirmed it; God raises stones outside the expected channels.
+- **The incorruptible seed** — The seed of greatness in you cannot be killed by people or demons; the thrown-away seed grows again.
+- **Restored time and the root** — Joel's rain restores the years and opens the seed; Jesus the root holds the plant, so keep your eyes on the author and finisher of your faith.
+- **Positional riches** — No money in the bank does not make you poor: positionally rich, seated with Christ, is superior to conditionally empty.
+- **Come under the rain — the moreh** — Change your season by coming under the rain: moreh teachers, apostolic teachers of the end time, open the Bible so revelation changes what a man sees in a forest.
+- **Seed and sacrifice break the benchmark** — Sow morning and evening, cast your bread on many waters; even Simon the sorcerer understood exchange, and no occult giving can lock the key of David.
+- **Impact makes you matter to the land** — Road grading, solar lights and sacrifice make a man untouchable in his city; let the altar know what can come out of you in sacrifice, not noise.
+- **Cars, lands, houses** — His giving grew from cars to lands to houses as the benchmark broke; a Kogi widow's sacrifice and his wife's childhood ten thousand show the same law.
+- **Walk in consciousness of covenant** — Another way to change your season: Abraham rescued Lot, was blessed by Melchizedek, and was protected from Abimelech by covenant, not righteousness.
+- **As He is, so are we** — Joined to the Lord, one spirit, greater is He that is in you; grace is consciousness superior to sin, not licence to continue in it.
+- **Touch not my anointed** — Affiliation to a higher covenant protects: God will never leave nor forsake you, not for your righteousness but for the blood.
+- **God passed Abraham's house** — By covenant God had to pass Abraham's house before Sodom; Sarah laughed and was not punished, because law had not come and Isaac means laughter.
+- **Knowing Him by revelation** — Paul's "that I may know him" is revelation, not studying about God into religion and theology.
+- **Angels outside, Christ inside** — The two angels left for Sodom while God stayed with Abraham; angels do not live inside you, Christ does — give angels command.
+- **Mercy redeems a battered past** — Moab came from Lot's cave, yet Ruth entered the genealogy of Jesus; do not argue with God as Lot argued over Zoar.
+- **Covenant in fire and water** — When you pass through fire and water God is there; covenant showed up at Jericho and against Sihon and has not expired.
+- **The ministry of the prophet changes seasons** — The widows' oil refused to finish, yet a prophet's husband can be anointed and indebted, and Peter had no silver and gold: anointing does not cancel debt.
+- **By a prophet preserved** — Hosea 12:13: brought out by a prophet, preserved by a prophet; believe God and be established, believe His prophets and prosper.
+- **Honour your covering** — Honour the men God gave you and do not fight your covering after deliverance, or you expose yourself to attack and close your season.
+- **Respect the covenant** — Psalm 74:20: disrespecting covenant relationships makes a person partake of dark places; partaking of communion without love is partaking unworthily.
+
+## Scripture references
+- John 3:16 — Reference only, not quoted. The Apostle used it as the example of a basic verse that a gifted discourager may not even know, yet such a person tries to talk a long-time Bible reader out…
+- Mark 12:41-44 — Quoted in substance. Jesus watching what the widow put in would draw bloggers today, the Apostle said, but His point was not the quantity of the offering to brag with
+- 1 Kings 17:8-16 — Quoted in substance. The prophet telling the widow to bring all she had would be attacked by bloggers today, yet God honours the all and the heart, not the quantity
+- Jude 1:3 — Quoted in substance. The Apostle applied contending for the faith to not leaking or defiling a healing through office gossip and church talk
+- 1 Kings 22:6-8 — Quoted in substance. Not all the four hundred prophets were false, the Apostle taught; some were real but came under the cloud of the lying spirit and were used temporarily, while one…
+- Luke 4:24 — Quoted in substance. Jesus rarely went to Nazareth, and the one time He did, they handed Him the cup of doing miracles and He was not fond of them; He went where He would be accepted
+- Matthew 5:28 — Quoted in substance. Admiring a polished woman who is somebody's wife is adultery under Jesus' scheme, because just to think it is to have done it
+- Matthew 5:17 — Quoted in substance. Jesus' teachings were in alliance and fulfilment with Moses; He was not a grace preacher but grace Himself, helping Moses' ministry until the appointed time to bring…
+- Matthew 8:29 — Quoted in substance. The demons know the calendar and that a time will come when they are defeated, yet believers still do not know that Satan has been defeated
+- Genesis 1:14 — Quoted in substance. God instituted seasons in Genesis chapter one and created them to assist the earth to fulfil its purpose
+- 1 Timothy 1:18 — Quoted in substance. The number-one way to change your season is prayer and warring with your prophecy, both the prophecy spoken over you and the written word
+- 1 Thessalonians 5:17 — In meditative prayer, meditating on a one-line verse like "Pray always" produces pages of inspiration bubbling from the spirit within two minutes. The Apostle used it to show how a short…
+- 2 Peter 1:19 — Quoted in substance. The sure word of prophecy Peter talked about is the written word of God, distinct from prophecy spoken over you in meetings and from what God told you personally
+- Deuteronomy 28:13 — Quoted in substance. "You are the head and not the tail" was given as an example of a written prophetic promise that is your prophecy to war with daily
+- Psalm 37:25 — Quoted in substance. The Apostle personalised it — since he was born he has never seen the Lord forsaking anyone — to declare that the hearer will never be forsaken or abandoned
+- Proverbs 4:18 — Quoted in substance. Your path shines as a shining light, shining brighter and brighter
+- Romans 4:17 — Quoted in substance. He spoke his first child's destiny prophetically before she arrived instead of lamenting that time was passing
+- Judges 14:20 — Quoted in substance. Samson's marriage became a problem, and on one occasion his wife was given to his best friend before he arrived
+- Romans 12:2 — Quoted in substance. Salvation is instant, but transformation and change are a gradual process, and the mind is renewed through teaching
+- Daniel 3:17-18 — Quoted in substance. Shadrach, Meshach and Abednego were people of prayer and Daniel's prayer partners
+- Daniel 9:2 — Quoted in substance. Daniel studied the Bible as for an exam and understood by Jeremiah's writings that the captivity was to be seventy years
+- Jeremiah 29:10 — Quoted in substance. The seventy years Daniel read of were God's appointed season for the captivity, and knowing the time moved him to prayer
+- Luke 2:25-26 — Quoted in substance. Simeon and Anna stayed in the temple fasting daily, not for a car or a husband or earthly benefit, but for the consolation of Israel
+- Matthew 11:28 — Quoted in substance. God is their Father too, the Apostle said, and a person can take a sabbatical rest in prayer from his own room and God will hear
+- 1 Samuel 1:10-11 — Quoted in substance. Taking leave to attend to your destiny and meaning business in prayer, just like Hannah in Shiloh, shapes things in the spirit
+- 1 Kings 18:41-46 — Quoted in substance. After telling Ahab of rain, Elijah went back to the mountain to follow up the prophecy, because spirits contend for any utterance
+- Ezekiel 37:7-10 — Quoted in substance. When Ezekiel prophesied, wind came and the bones connected and wore sinews, while God supervised and trained him to speak
+- Acts 14:17 — Named and quoted in parts. What God does in a life is His witness — an example of His wealth, kindness, prosperity, the miraculous and divine health — and the devil attacks that testimony
+- Luke 24:49 — Named and quoted in substance. Jesus told them not to move like others but to tarry until endued with power from on high
+- Acts 1:8 — Quoted in substance; he named it in a form the captions render "act 18". Receiving power after the Holy Ghost comes is part of the tarrying that produced the outpouring
+- Acts 2:1 — Chapter named, quoted in substance. When the day of Pentecost was fully come, the outpouring came as a result of the waiting
+- Galatians 1:11-12 — Quoted in substance. Paul boasted that he was not among the twelve but was taught by the Holy Ghost
+- Galatians 2:9-10 — Quoted in substance. Paul went up by revelation to Jerusalem, presented what was revealed, and Peter and James confirmed by the Spirit that it was God without discouraging him
+- 1 Peter 1:23 — Quoted in substance. The seed of greatness in a believer, born of incorruptible seed, cannot be killed by people, demons or the devil
+- Joel 2:23-25 — Named as "Joel 23-25" and quoted in substance. The former and latter rain carry the Hebrew word moreh, which he read as end-time apostolic teachers opening the Bible, knowledge and…
+- Hebrews 12:2 — Quoted in substance. Jesus is the author and finisher of our faith and the root that holds the plant
+- Ephesians 2:6 — Quoted in substance. Having no money in the bank does not make you poor: positionally you are rich, seated with Christ, though conditionally there is no money in your pocket
+- Ephesians 3:20 — Quoted in substance. God does exceedingly abundantly, so give to Him exceedingly abundantly rather than a partial, symbolic amount
+- Ecclesiastes 11:6 — Quoted in substance. Sow your seed in the morning and in the evening, because you do not know which will prosper
+- Ecclesiastes 11:1 — Quoted in substance. Cast your bread upon many waters, and you will find it after many days
+- Acts 8:18-20 — Quoted in substance. Simon the sorcerer brought money to Peter to obtain the Holy Ghost, showing that seed is so connecting that even a wizard understood exchange
+- Isaiah 22:22 — Quoted in substance. The key of the house of David means no occult giving can lock his vision or his access
+- Matthew 5:45 — Quoted in substance. God sends rain on the wicked and on the righteous alike
+- Genesis 14:14-16 — Quoted in substance. Abraham rescued Lot by covenant relationship when the kings carried him away
+- Genesis 14:19 — Quoted in substance. Melchizedek blessed Abraham of the most high God
+- Genesis 20:3-7 — Quoted in substance. God warned Abimelech in a dream, shut wombs, and called Abraham a prophet who must pray for him, though Abraham had lied that Sarah was his sister
+- Genesis 12:13 — Quoted in substance. Abraham said Sarah was his sister and received dowry, money, land and animals; the Apostle called Sarah used as collateral and a source of wealth
+- James 2:23 — Quoted in substance. Abraham was called the friend of God
+- Genesis 15:6 — Quoted in substance. Abraham believed God, and it was accounted to him as righteousness
+- 1 John 4:17 — As He is, so are we in this world. Christ's blood, the Apostle taught, brought believers to where He is
+- 1 Corinthians 6:17 — He named it in a form the captions render "1 Corinthians 17"; the words are verse 17 of chapter 6. He that is joined unto the Lord is one spirit, qualified by the grace of redemption,…
+- Romans 6:1-2 — Quoted in substance. Shall we continue in sin because of grace? God forbid
+- Psalm 105:15 — Touch not my anointed, and do my prophets no harm. The born-again believer is affiliated to a higher covenant that protects him
+- Hebrews 13:5 — Quoted in substance. "I will never leave you nor forsake you" rests not on personal righteousness but on the blood and covenant provision
+- Genesis 18:1-15 — Chapter named and retold in substance. By covenant terms God had to pass Abraham's house on the way to Sodom and be invited in; the three men ate, asked where Sarah was, and promised a…
+- 1 John 4:4 — Quoted in substance. Greater is He that is in me: the believer is a divinely connected covenant child of God
+- Hebrews 6:18 — Quoted in substance. By two immutable things it is impossible for God to lie
+- Philippians 3:10 — Reference named, quoted in substance. Paul's cry, "that I may know him", is knowing God by revelation
+- Genesis 19:24-26 — Quoted in substance. The two angels landed at Sodom, Lot was at the gate, and the men of Sodom refused even Lot's daughters in their attempt on the angels
+- Genesis 19:36-38 — Quoted in substance. Lot's daughters made him drunk in the cave and bore Moab and Ammon
+- Genesis 19:17-22 — Quoted in substance. Lot argued with the angels over where to flee and chose Zoar, yet ended in the cave God pointed to
+- Matthew 1:5 — Quoted in substance. Ruth, a product of that battered Moabite line, entered the genealogy of Jesus Christ
+- Isaiah 43:2 — Quoted in substance. When you pass through the fire and through the water, God is there
+- Joshua 6:20 — Quoted in substance. When the road was blocked at Jericho, God showed up because of covenant
+- Numbers 21:24 — Chapter named, quoted in substance. God gave Sihon into Israel's hand because of covenant
+- Matthew 24:28 — Quoted in substance, though he attributed it to the book of Revelation; the words are Matthew 24:28, with a parallel in Luke 17:37. Eagles gathering around dead things is abnormal, and…
+- 2 Kings 4:1-7 — Quoted in substance. The second widow's husband was anointed but indebted, and the oil multiplied under the prophet's word
+- Acts 3:6 — Quoted in substance. Peter was anointed yet had no silver and gold for the beggar
+- Hosea 12:13 — Reference given and quoted. By a prophet the Lord brought Israel out of Egypt, and by a prophet was he preserved
+- 2 Chronicles 20:20 — Quoted in substance. Believe in the Lord your God and you shall be established in your profession, but prosperity in that profession is tied to believing His prophets
+- Psalm 74:20 — Reference given and read aloud. Have respect unto the covenant, for the dark places of the earth are full of the habitations of cruelty
+- Psalm 78:9-10 — Reference mentioned only, not read or explained. He named it alongside Psalm 74:20 in the covenant close and drew no separate teaching from it
+- 1 Corinthians 11:27-29 — Quoted in substance. Partaking of the same cup and bread while brother and sister do not love each other is partaking unworthily, an anti-covenant practice
+
+## Key quotes
+- "Your season is not with God; change your system."
+- "You can change your season. You can change your system."
+- "If you decline from prayer, rush back, because you can lose your ministry forever."
+- "God will not change His mind over you, irrespective of whatever you have done."
+- "What you gather is not enough to carry you. You will have need of another man on the ground."
+- "Satan is talking you out of your harvest."
+- "Transformation is not salvation. You get born again instantly, but change is a gradual process."
+- "If you lack information, you will be deformed."
+- "Every prophecy must be birthed on the altar of prayer."
+- "A prophecy sponsors the wind; there is a prayer that brings the rain."
+- "Before you criticise or correct a man, beat his result times two."
+- "That you do not have money in your bank account does not mean you are poor. Positionally you are rich."
+- "Your position is superior to your condition."
+- "You can change your season by coming under the rain, taking advantage of the rain of the season, the moreh."
+- "Knowledge is the key here in the kingdom — revelation."
+- "As He is, so are we in this world."
+- "Grace is awareness and consciousness making a man superior to sin, not a licence for it."
+- "Angels do not live inside you; it is Christ who lives in you."
+- "Do not argue with God."
+- "You can be anointed and still be indebted."
+- "By a prophet the Lord brought Israel out of Egypt, and by a prophet was he preserved."
+- "If you are fighting a man of God, you are closing your season."

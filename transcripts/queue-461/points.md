@@ -1,0 +1,91 @@
+# Notable Points — Power of a Tamed Tongue
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 22 June 2025 · Preaching 31:48 – 01:43:16
+
+## Points
+- **Come expectant** — The church of God is a place of encounter, fellowship and joy; coming without expectation is like a married woman not expecting a child, and routine Sunday attendance is religion.
+- **Your desire pulls the word** — Write your expectation down, and the man of God will climb the pulpit and speak along the line of what you wrote; it is your desire pulling those words out of him.
+- **Power of a tamed tongue** — The announced topic, deliberately positive, though most of the discussion concerns the untamed tongue; the text is James 3:1-11.
+- **Teachers are held to the strictest standard** — Teaching is highly responsible work, and we all fail in many areas, especially with our words.
+- **Bridle your words, control yourself** — Whoever can bridle the words he says is powerful enough to control himself in every way, and that means his character is mature and fully developed.
+- **Words reveal the mind** — Character and actions are a result of the content of the mind, and words are results of the content of the mind; listen to a man for thirty minutes and you know what he has been thinking.
+- **A fool seems wise in silence** — A fool is considered wise when he keeps his mouth shut; well-dressed people often betray themselves the moment they talk.
+- **God looks at the heart** — Samuel judged Jesse's sons by appearance, as Saul had been tall and handsome, but God looks at the intent of the heart; David, forgotten in the field, was the chosen one.
+- **Money sponsors character** — Some are humble only because lack of money is humbling them, not God; money, fame and success sponsor the character that was already in the heart.
+- **God is a good investor** — In the parable of the talents He gave according to what each servant could handle, expects stewardship and profit, and is not a waster of resources; develop the little you have instead of envying another's gift.
+- **Abraham waited twenty-five years** — God chose Abraham knowing he would wait patiently for the promise; the intent of the heart is expressed in words, so a man who talks anyhow reveals what he has been feeding on.
+- **To tame is to put under control** — Every dangerous animal has been tamed by men; a big ship is turned by a small helm and a huge aircraft by a small yoke, and so also is the tongue.
+- **A spark sets a forest on fire** — A word may seem of no account, but it can accomplish nearly anything or destroy it; the Israel and Iran threats show one man's tongue setting a whole country on fire.
+- **The tongue is a fire** — A careless word can ruin the world, turn harmony to chaos, throw mud on reputation and send the whole world up in smoke.
+- **Death and life are in the power of the tongue** — Words kill and words give life; they are either poisonous or fruitful, and you choose.
+- **Confession over a medical report** — Told in 2017 that his hepatitis B result was not good, he told nobody, sang "my lungs, my liver, my kidneys are full of Your glory" for almost a month, and today hepatitis B is nowhere to be found.
+- **Faith does not deny the report** — Faith is not saying "I cannot have it"; if we believe the report of men, the report of God is greater, and somebody has paid the price.
+- **One thief lived, one died, by words** — Beside the King of glory, the opportunity to be saved was seized by one man's tongue and lost by the other's.
+- **Salvation is accessed by the mouth** — As great as salvation is, it cannot be attained by confession of sin or good works, only by confessing with the mouth, believing with the heart unto righteousness.
+- **The Amalekite packaged his own burial** — Hoping to impress David and be rewarded, he claimed he had slain the Lord's anointed, and his own mouth testified against him; believers likewise give evil reports thinking God will be pleased.
+- **Practise right words** — Working in Ecobank he answered requests with "I am too rich" and absence with "I am very strong" before it had entered him, until "I don't have money" left his vocabulary and the confession began to manifest.
+- **Do not own the sickness** — Calling it "my sickness" assigns it to yourself, and it takes a one-room, then a two-room, then a whole flat in the body.
+- **No idle word before God** — Every careless word will come back to haunt you at the time of reckoning; God, a master investor, will not trust a person of negative words with utterance.
+- **Two waters cannot come from one source** — You cannot speak negative words and expect positive results, which is why some prayers seem not to work.
+- **"Cancer cannot kill me"** — A man given one month to die with terminal cancer said those words and had lived over twenty years with it; God gave us this mouth to use it appropriately.
+- **The healing power of the tongue** — A soft answer turns away wrath, grievous words stir up anger, and a wholesome tongue is a tree of life; kind words heal and help, cutting words wound and maim.
+- **A moment to pray is a moment to change things** — Singing "my life is full of Your glory" is more than a song, and no sickness can survive there; communion taken as the blood of Jesus was watched killing cancer cells one after another.
+- **Fill the heart until negative words are impossible** — Out of the abundance of the heart the mouth speaks, consciously or unconsciously, so get filled with God's word until you cannot vomit out negative words.
+- **No man can tame the tongue** — Men have tamed wild beasts, but the tongue is an unruly evil full of deadly poison, blessing God and cursing men made in His image out of the same mouth.
+- **Yield your members** — The first way to tame the tongue is to yield your members as instruments of righteousness unto God; God will not do it for you, and you have the capacity, since the body of sin has been crucified.
+- **Meditate like a ruminant** — Fill the heart and meditate on God's word, chewing it again like goats in the night, until the mouth begins to speak it, because the heart is the issue.
+- **Pull down the stronghold** — The battle God asks us to fight is against the mind; the stronghold is a pattern of thoughts exalting itself against the knowledge of God, and it must be pulled down.
+- **Words shape destiny** — The Apostle in school spoke of future provision and his words went ahead to shape his future; some of the things you pass through are a result of what you said earlier.
+- **Be conscious of your mouth** — Test every word: is it helpful, building others, gracious, giving strength and giving hope?
+
+## Scripture references
+- Psalm 122:1 — I was glad when they said to me, let us go into the house of the Lord (quoted in substance, not named)
+- James 3:1 — be not many masters, knowing we shall receive the greater condemnation (named and quoted, several renderings)
+- James 3:2 — we all fail in many areas, especially with our words; bridle your words and control yourself (named and quoted)
+- Proverbs 17:28 — a fool is considered wise when he keeps his mouth shut (quoted in substance, not named)
+- 1 Samuel 9:2 — Saul taller than everybody from the shoulders upward (in substance, not named)
+- 1 Samuel 16:7 — you look at the physical appearance, but I look at the heart (quoted in substance, not named)
+- 1 Samuel 24:6 — David would not strike the anointed of God (in substance, not named)
+- Genesis 18:19 — he will command his children after him (in substance, applied to David)
+- Matthew 25:14-30 — the parable of the talents (named and retold; four, two and one in his telling)
+- James 3:7 — every animal has been tamed by men (in substance, before the reading)
+- James 3:3 — bits in the horses' mouths turn about their whole body (named and quoted)
+- James 3:4 — great ships turned about with a very small helm (named and quoted)
+- James 3:5 — a word may seem of no account; a spark sets off a forest fire (named and quoted)
+- James 3:6 — the tongue is a fire, a world of iniquity (named and quoted)
+- Proverbs 18:21 — death and life are in the power of the tongue (named and quoted)
+- Psalm 24:1 — the earth is the Lord's, and everything in it (quoted in substance, not named)
+- 1 John 5:9 — if we believe the report of men, the report of God is greater (chapter named, quoted in substance)
+- Luke 23:40-42 — the two thieves beside Jesus (named and quoted)
+- Romans 10:9-10 — confess with your mouth, believe with your heart (named and quoted)
+- 2 Samuel 1:1-16 — the Amalekite's report to David (named and read aloud in full)
+- John 14:6 — Jesus is the way, the truth and the life (quoted in substance, not named)
+- Matthew 12:36 — every careless word will come back to haunt you (named and quoted)
+- James 3:11-12 — two different waters cannot come out of one source (quoted in substance, then read)
+- Proverbs 15:1 — a soft answer turns away wrath (named and quoted)
+- Proverbs 15:4 — a wholesome tongue is a tree of life (named and quoted)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaks (quoted in substance, not named)
+- James 3:8 — the tongue can no man tame (named and quoted)
+- James 3:9 — therewith bless we God and curse we men (quoted)
+- James 3:10 — out of the same mouth proceedeth blessing and cursing (quoted)
+- Romans 6:6-7 — no longer slaves to sin; the body of sin crucified (in substance, not named)
+- Romans 6:12-13 — yield your members as instruments of righteousness (named and quoted)
+- 2 Corinthians 10:4-5 — weapons mighty through God to the pulling down of strong holds (quoted in substance, not named)
+- Ephesians 4:29 — are your words helpful, building others, gracious (named, paraphrased as questions)
+
+## Key quotes
+- "If you come to church without expectation, you are just like a woman who married and is not expecting a child."
+- "If a man cannot control his tongue, he cannot control his character."
+- "Money sponsors character. Fame sponsors character. Success sponsors character."
+- "God is a good investor. He is not a waster of resources."
+- "The intent of the heart is expressed in words, so when you see a man who talks anyhow, you know what the man has been feeding on."
+- "To tame is to put under control."
+- "Death and life are in the power of the tongue. Words kill and words give life; they are either poisonous or fruitful. You choose."
+- "Faith is not denying that those things were there, and faith is not denying the test result. Faith is saying that somebody has paid the price."
+- "You saw a man who orchestrated his own death and packaged his own burial by the words of his mouth."
+- "There is no idle word before God."
+- "Two different waters cannot come out of one source. You cannot be speaking negative and expect positive results."
+- "A moment to pray is a moment to change things."
+- "Get filled with God's word to a point where you cannot vomit out negative words."
+- "God is not going to do it for you. Yield your members as instruments of righteousness."
+- "The battle God asks us to fight is the battle against the mind."
+- "Your words are shaping your destiny."

@@ -1,0 +1,62 @@
+# Corrections / uncertain decodes — Queue 463
+Caption quality poor over singing, chanting, prayer and ministration, and fair over the teaching speech; Nigerian English and Pidgin are misheard throughout. The teaching (00:55:59–03:43:58, intermittent before 01:15:12) was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. No [unclear] markers remain in the body; unintelligible fragments carrying no teaching sentence were dropped, and a number of garbled words inside teaching sentences were rendered by sense as flagged below. Significant decodes, rendered by sense unless flagged:
+
+- 56:10–56:16 — "preservative realm in this way/house" rendered "preservative realm in this house"; exact phrase uncertain.
+- 01:00:20–01:01:18 — Three unintelligible fragments in the prophets-and-money teaching omitted; surrounding sense retained.
+- 01:15:28–01:16:19 — "The system of God work abilities" rendered "works with abilities on the earth"; "not dear me" rendered "not dared God"; both uncertain.
+- 01:17:50 — "buy min shama" at a bar rendered "buy shawarma"; food item uncertain.
+- 01:18:16 — "I gave apolog 10 million": recipient word unintelligible, rendered only "I gave ten million".
+- 01:19:47–01:19:58 — "disregation" rendered "disgrace"; the sentence ending the span ("the little anointing you…") completed minimally as "carry is by His mercy".
+- 01:20:24–01:20:32 — Labour/harvest and discussing-church sentences rendered by sense; wording uncertain.
+- 01:24:33–01:25:37 — Bandit-video geography rendered Kogi boundary and Enugu from context; place names uncertain. "I become a mama village" rendered "a stranger in my own village"; uncertain.
+- 01:29:03–01:33:08 — "Modi/Makodi" rendered Makurdi and "CPM quarters" rendered CBN quarters; village and institution names uncertain.
+- 01:30:24 — "they hand the cap him of doing miracle" rendered "they handed Him the cup of doing miracles"; uncertain.
+- 01:33:33, 01:55:10 — "auction" rendered "unction" in both places.
+- 01:35:37 — "prophetic anointing is a pishoku oil": the unintelligible term dropped, rendered "is an oil".
+- 01:36:45 — Wife's name not captioned; rendered "Pastor Rhema" from known context.
+- 01:37:42 — "Moses say what do you say? They will catch anybody they will bring": identified with Matthew 5:17 fulfilment; a John 8 identification is inference only and is not asserted.
+- 01:43:13–01:48:07 — "reh harvest" rendered "real harvest", "modus of purandi" modus operandi, "melotine" rendered "melodiously"; the last uncertain.
+- 01:50:02 — Auntie "Patana" kept as heard; name uncertain.
+- 01:52:19–01:52:26 — Ex/Dubai illustration clauses reconstructed by sense; some uncertain.
+- 01:54:13–01:57:55 — "breement" dropped; "knowyhood" rendered Nollywood; "She will look like football" unintelligible, rendered "She will be beautiful"; "picked the pace" rendered "picked the face". All uncertain.
+- 01:59:06 — "Nazarene life" corrected to Nazarite life from the Samson context.
+- 02:02:59 — Name heard as "Odog" rendered "Odogwu"; could be another name.
+- 02:03:55–02:04:07 — Sister's lament partly unintelligible; rendered as a complete lament by sense.
+- 02:06:34–02:06:56 — Diary/chest of prophetic dreams and "Salem City" kept as heard; wording and venue uncertain.
+- 02:08:33–02:11:02 — "lock up my who care" rendered "lock up"; Dr Paul Enenche background details (school return, village and boundary names, family) partly garbled and kept only where intelligible; "resouristically" dropped from the prayer-qualities list; "chip things" rendered "shape things".
+- 02:10:09–02:10:38 — Mother/Paul toilet story decodes (dog bark, anus, pulled him back, what was coming out had ceased) rendered by sense.
+- 02:16:11–02:19:55 — Religious kneeling phrase, Elijah/Ahab sentence and farmers guarding their seed rendered by sense; "Benim/Ben" rendered Benny [Hinn] from context; place of the glory meeting dropped.
+- 02:20:23 — "Youness" rendered "Usefulness".
+- 02:21:13–02:23:30 — Jos student story: town and parish names, "madam" address, lintel, the anointing name and suya all uncertain and rendered by sense; "raising stone" rendered "raising stones" without asserting a scripture allusion.
+- 02:24:26 — "the rain is with Jerry" kept as heard; not expanded to a full name.
+- 02:26:36–02:28:36 — Teacher of the "beat his result times two" rule and "enemy don't bring for congratulation" rendered by sense; both uncertain.
+- 02:30:54 — One word in the no-seminary list unintelligible and dropped.
+- 02:32:31–02:38:42 — Transfer-settling sentence, "die of…" incubating-season warning, the missing carrier's name and "enemy have looked again" rendered by sense ("never settled", "die in it", "receive from him", "gained ground again"); all uncertain.
+- 02:36:13–02:36:32 — "Rain bring is suppressed time" rendered "Rain brings restored time" from Joel 2:25; seed anatomy rendered test coat, radicle, plumule, coleoptile.
+- 02:40:00–02:41:53 — Opening mid-illustration (prophetic drive, 580 naira, exchange rate) kept literally; "70 million 35,000 per plot" rendered 70 million only.
+- 02:46:44–02:47:07 — Student/envelope/Wednesday money illustration heavily garbled; figures 240/250 as captioned, one fragment dropped.
+- 02:51:31–02:53:39 — "papaya/Joseph altar", "paposa's altar" rendered "Papa's altar"; the Warri father's name is uncertain. Cheque "five hundred" rendered "five hundred thousand"; unit not clearly stated.
+- 02:54:36–02:54:59 — Dog/tail illustration unintelligible; omitted as a fragment.
+- 02:55:11 — "GS 2 or 3" rendered JSS 2 or 3; "St. Paul a Anglican" rendered St. Paul's Anglican.
+- 02:56:16–03:06:49 — Road-grading, rushing-in, expiry, shoutatizing, seed-benchmark, population, jurisdiction, school-fee, choir/husband quarrel and fasting-demons phrases rendered by sense with generic words where the caption word was unintelligible; each uncertain.
+- 03:00:52–03:04:55 — "go bang", "coers", population figure, "expir", "bits", "climb up" and related illustration words approximate.
+- 03:03:00 — "Ki state" rendered Kogi State from the widow context; plausible, not certain.
+- 03:10:44 — "49 began with Abraham" rendered "Genesis began with Abraham" cautiously; weak.
+- 03:13:15–03:15:44 — "holy goalistic" rendered Holy Ghost; nation name, priests/cancer/Taraba mission details and cola/soup approximate.
+- 03:18:11–03:19:11 — "venison rise", "poured with God", "no jam / don't pier me" rendered by sense ("argued with God", "Do not mock me"); uncertain.
+- 03:20:21 — "six moo… two hillses and a boss" decoded as six MOPOL, two Hiluxes and a bus; vehicle count as captioned.
+- 03:21:44 — Caption "Amorites" corrected to Ammonites per Genesis 19:37–38.
+- 03:22:00 — "Ruth, grandmother of Jesus Christ" replaced with his own later accurate wording, "genealogy of Jesus Christ" (03:27:58).
+- 03:22:32 — Musical keys "C and F" kept as captioned.
+- 03:25:30 — Fire/water sentence breaks off in captions; completed from Isaiah 43:2 sense.
+- 03:27:07 — "bukutu" rendered burukutu, a local brew.
+- 03:29:04 — "third world war… in less than 29 days" kept as captioned; his claim, not verified.
+- 03:29:36 — Eagles and carcass attributed by him to Revelation; printed under Matthew 24:28 with the discrepancy noted.
+- 03:30:24 — "Takas PB was in Rome": name unintelligible; only the clear sense (presidents gathering in Rome, Tinubu there) kept.
+- 03:31:36 — "Tacum… Wukari to Tum" decoded as Takum and the Wukari–Takum road.
+- 03:32:27 — "bulaba" kept as his slang reference to political sloganeering.
+- 03:33:36–03:34:11 — Mammon phrase rendered "no joint account with Abuja pastors" by sense, uncertain; "the rama is pumping" rendered "the rhema is pumping".
+- 03:38:44 — Lawyers who "clam bike" rendered "climb bikes"; "charge and bail" kept.
+- 03:40:14–03:40:28 — Garbled "Ezekiel chapter 2:15" reference dropped rather than invented; core-course word rendered "law" by sense, uncertain.
+- 03:41:26–03:42:59 — "engaging the rain" kept as heard; honour-illustration name dropped and rendered "that man"; "come back to redeem" rendered "come back to Redeem" (RCCG); "rabina" decoded as Ribena.
+- 03:43:06–03:43:45 — Two unintelligible names rendered generically "brother and sister"; "What if that man is Ray?" rendered "real".

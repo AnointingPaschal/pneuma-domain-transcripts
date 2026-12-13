@@ -1,0 +1,128 @@
+# Notable Points — Building Your Spirit
+Speaker: Apostle Borngreat Clement · Uploaded 3 July 2025 · Preaching 29:11 – 02:38:31
+
+## Points
+- **Walk with His instruction** — The Holy Spirit loves a child who walks with His instruction and knows what to do with Him per time, instead of needing to be talked to over and over in the spirit realm.
+- **Revival is daily** — The Holy Spirit is a revivalist who lives in you, so revival is what you do daily as you pray and study; waiting every year for a coming revival is a deception.
+- **Not by might, nor by power** — The foundational readings (Zechariah 4, Ephesians 4:24, 2 Corinthians 4:16) lay the pattern for the night: the work is built by the Spirit, the new man is put on and worn, and the inward man is renewed day by day.
+- **God is at work in you** — God is at work not in heaven or in the church building but in the believer by the Holy Spirit, in whom we live and move and have our being; you are the move of God and cannot wait for a move of God.
+- **I can do all things** — The "all things" are channelled through the anointing; "through Christ" means through the Anointed One, and the anointed ones are the believers themselves.
+- **The fullness already in you** — In the month of fullness, when Jesus stepped into the believer He came in the fullness of God, but its operation may not work in a believer who does not know it is already in him.
+- **The mystery has been unveiled** — "Mystery" means hidden, but Christ has been unveiled and is no longer hidden, so every message should end up with Christ and no veil should again veil the mind.
+- **Building your spirit** — The topic announced for the night: every believer is a construction site, created in Christ Jesus unto good works, with an aspect already built and an ongoing work.
+- **Man is a dual entity** — Every born-again man has an outward man that perishes and an inner man renewed day by day; pay attention so you can understand yourself, your entity.
+- **The outward man from dust** — Genesis 1:26 gives man made in God's image and likeness, while Genesis 2 shows the Lord God forming man of the dust of the ground; the outward man is earthy and subject to perishing, as the mortuary and the skin of young and old show.
+- **God will not build you for you** — Your spirit needs to be built up, and God has already created the stage; many of God's children are still waiting for God to build them instead of beginning practicals every day.
+- **Switch between the two men** — Born again, you have a dual nature, and your ability to switch between the outer man and the inner man will determine your victory; preaching that focuses only on the outward man misses the man who communicates with God.
+- **The inner man is the real you** — The inner man is not seen physically and cannot pass through a pillar, yet he is the major aspect of us that communicates with God; the outward man houses you, it is not you.
+- **Romans 8:16 — two spirits** — "The Spirit itself beareth witness with our spirit": the first Spirit is the Holy Spirit, who cannot be built or improved, and "our spirit" is your human spirit, the inner man, which must be built so you can hear and receive from Him.
+- **A spirit from above** — The second and last Adam is a spirit from heaven, and the inner, spiritual man is from above, created by the Holy Ghost through the breath into the earthy man's nostrils; draw your strength from above and not below.
+- **The life of the flesh is in the blood** — After Adam's fall, blood became the intermediary sustaining the flesh; blood in the laboratory tells doctors what is wrong, and genes, ancestral failure, sickness and mindset are coded in it, so the believer must switch from the blood line to the spirit line.
+- **King and priest at the same time** — As Saul's kingly anointing drove away the witches, the believer is a royal priesthood, priest and king together, with authority over territory so that witchcraft has no permission; knowledge and light make it work.
+- **Designed to hear from the Holy Ghost** — Your human spirit is designed to hear from the Holy Ghost; He does not talk to your soul but to your human spirit, which was activated at the new birth and must be developed like a child is taught to talk.
+- **The human spirit can host spirits** — A man can carry thousands of demons, as Legion did, and not feel it, because the human spirit is designed to host spirits.
+- **Blood has a voice** — Abel's blood cried to God from the ground, and every blood speaks, including the blood of Jesus, which speaks better things against altars and seasons raised by wicked men.
+- **Everything from your body can trace you** — Blood, faecal sample and sputum in the laboratory all talk and leak the secret, because the soul of the flesh is in the blood and the ground itself communicates with God.
+- **Pairing with the Holy Spirit** — The Holy Spirit and your human spirit need a pairing, like a Bluetooth connection, so that when He speaks, your inner man receives it.
+- **Lives, in the plural** — When God breathed into Adam, man became a living soul; the breath brought soulish life and the human spirit, and the believer also carries Zoe life.
+- **Voice requires frequency** — Adam heard the voice of the Lord God in the garden; a voice requires sound, vibration and frequency, and the earth, as a product of God's word, has a communication system.
+- **Practical Christianity** — Paul, the widow's mite and Elijah and the widow all show a practical faith; modern bloggers would accuse Jesus of watching giving and would block Elijah for asking for a widow's last meal.
+- **Through the eternal Spirit** — Jesus offered Himself through the eternal Spirit; every spirit feeds on blood, including the Holy Ghost, and without the Spirit He could not die.
+- **Acts is practical** — From chapter 2 the Holy Ghost lands and moves them every chapter: the lame man raised, Ananias and Sapphira, men full of the Holy Ghost chosen to serve tables, Philip in Samaria, and Stephen committing his spirit as he was stoned.
+- **A man of vision cannot die** — Any visionary man who has a visionary encounter does not die easily; vision preserves life, as Paul beaten yet refusing to die shows.
+- **Life stored in bone** — Elijah raised the dead in the old covenant without being born again, and Elisha's bones raised a dead man; Joseph would not leave his bones in Egypt, because resurrection life is stored in bone.
+- **Not one bone broken** — David prophesied that not one of His bones would be broken; Jesus had already died when the soldiers came, His bones stayed intact, and blood and water gushed from His pierced side.
+- **Jesus your only Lord** — Growth is where you yield to His lordship; like the high priest with bells and rope in the Holy of Holies, Jesus must be the only Lord, and the old shadow and the new fulfilment merge.
+- **Not still bleeding** — He is not still on the cross bleeding; revelation is progressive, and the believer is seated with Christ in heavenly places.
+- **Giving from maturity** — Giving is not fear of the devourer but maturity and responsibility, because the Father's house must be in order and move forward.
+- **Blood and water** — The soldier pierced His side and blood and water gushed out, as a typology of the High Priest confirming remission on the cross.
+- **Sources: earth and Spirit** — Everything that sustains the outward man comes from the earth, and everything about the inward man came from the Spirit of God and can only be sustained by the Spirit of God; if you are not born again you are earthy and open to what is programmed in the ground.
+- **Do not live for a container** — The outward man came from dust to house the inner man, so why live for a house; the builder of the house has more honour than the house, and the real you is more important than the container.
+- **Lamp and candle** — The word is a lamp unto the feet, and the spirit of man is the candle of the Lord; light of Scripture in the human spirit gives direction.
+- **Covenant covering** — Because of Abraham, Lot was saved from Sodom despite their quarrel; God does not know when you quarrel with people, and covenant covering extends to family.
+- **Fed only on the word** — The inward man can only be fed on the word of God for sustenance; your human spirit depends on the word, and yielding to God draws energy from above.
+- **Exercise spirit, renew mind** — Our human spirit needs exercise unto godliness because it has been weakened and needs to be energised; the soul is renewed by the renewing of the mind, while the spirit is exercised.
+- **Number one: studying the word** — Study to show yourself approved unto God, daily, with a jotter for follow-up; apostolic grace teaches in series, and rightly dividing the word is the same formula in Wuhan in China as in this city.
+- **Rooted downward** — David encouraged himself in the Lord because of the root of the word inside; take root downward and do not be a surface Christian.
+- **Changed from glory to glory** — Beholding as in a glass the glory of the Lord, we are changed into the same image by the Spirit; you become what you watch and meditate on.
+- **Put on the new man** — Put on the new man daily like clothes, created in righteousness and true holiness; righteousness is the gift of God in Christ, received at the new birth, not worked out.
+- **Number two: praying in the Holy Ghost** — Building up yourselves on your most holy faith, praying in the Holy Ghost, builds the human spirit and gives a quick charge when faith drops after bad news.
+- **Number three: fasting** — Fasting and prayer build up the human spirit alongside studying the word and praying in the Holy Ghost.
+- **Number four: proclamation** — Declaring and confessing God's word — "Greater is He that is in me than he that is in the world; I am born of incorruptible seed" — exercises your human spirit and connects it to heaven's atmosphere.
+
+## Scripture references
+- Zechariah 4:4-7 — not by might, nor by power, but by my spirit; grace, grace unto it (named and read aloud)
+- Ephesians 4:24 — put on the new man, created in righteousness and true holiness (named and read aloud; used again near the close)
+- 2 Corinthians 4:16 — though our outward man perish, yet the inward man is renewed day by day (named and read aloud, repeated through the teaching)
+- Philippians 2:13 — God is at work in us to do of His good pleasure (quoted in substance, reference not named)
+- Acts 17:28 — in Him we live, and move, and have our being (chapter named, quoted in substance)
+- Philippians 4:13 — I can do all things through Christ (quoted in substance, reference not named)
+- Colossians 2:9 — in Him dwelleth all the fulness of the Godhead bodily (quoted in substance, reference not named)
+- Colossians 1:26-27 — the mystery hidden, now made manifest (book named, alluded to)
+- Ephesians 2:10 — we are His workmanship, created in Christ Jesus unto good works (named and read aloud; used again in substance)
+- Genesis 1:26 — let us make man in our image, after our likeness (named and quoted)
+- Genesis 2:7 — formed man of the dust, breathed into his nostrils, man became a living soul (quoted in parts, repeatedly)
+- 2 Corinthians 4:18 — things seen are temporal, things not seen are eternal (quoted in substance, reference not named)
+- Romans 8:16 — the Spirit itself beareth witness with our spirit (named and quoted repeatedly, including modern and Amplified renderings)
+- 1 Corinthians 15:45-47 — the last Adam a quickening spirit, the second man from heaven (quoted in substance, reference not named)
+- Leviticus 17:11 — the life of the flesh is in the blood (quoted, reference not named at first use)
+- 1 Samuel 28:3 — Saul had put away those with familiar spirits and the wizards (in substance, reference not named)
+- 1 Peter 2:9 — a royal priesthood (quoted in substance, reference not named)
+- Mark 5:9 — my name is Legion, for we are many (in substance, reference not named; used again later)
+- 1 Peter 3:19 — He went and preached unto the spirits in prison (in substance, reference not named)
+- Genesis 4:1 — Adam knew Eve his wife, and she conceived (read aloud)
+- Genesis 4:8-10 — Cain slew Abel; the voice of thy brother's blood crieth unto me from the ground (read aloud)
+- Hebrews 12:24 — the blood of sprinkling, that speaketh better things than that of Abel (in substance, reference not named)
+- Genesis 1:1 — in the beginning God created the heaven and the earth (quoted)
+- Genesis 3:8 — they heard the voice of the LORD God walking in the garden (in substance, reference not named)
+- 1 Corinthians 8:4 — named only, given to pastors wanting to burn a family idol
+- Mark 12:41-44 — the widow's mite (story in substance, reference not named)
+- 1 Kings 17:13-14 — Elijah and the widow's last meal (story in substance, reference not named)
+- Hebrews 9:14 — through the eternal Spirit offered Himself (chapter named, quoted in substance)
+- Acts 3:6-7 — the lame man raised (surveyed in substance)
+- Acts 5:1-5 — Ananias and Sapphira lying to the Holy Ghost (surveyed in substance)
+- Acts 6:3 — men full of the Holy Ghost chosen to serve tables (surveyed in substance)
+- Acts 8:5-8 — Philip in Samaria, miracles (surveyed in substance)
+- Acts 7:59 — Lord Jesus, receive my spirit (Stephen, quoted in substance)
+- Ephesians 3:9 — to make all men see what is the fellowship of the mystery (named and quoted in part)
+- 1 Kings 17:21-22 — Elijah raising the widow's son (in substance, reference not named)
+- 2 Kings 13:21 — a dead man revived on touching Elisha's bones (in substance, reference not named)
+- Genesis 50:25 — Joseph's bones not to be left in Egypt (in substance, reference not named)
+- Psalm 34:20 — He keepeth all his bones, not one of them is broken (read aloud)
+- John 19:34 — a soldier pierced His side, and blood and water came out (quoted, used again later)
+- Ephesians 2:6 — seated with Christ in heavenly places (in substance, reference not named)
+- Romans 8:1-2 — the Spirit of life in Christ Jesus (named as Romans 8:1, quoted in substance)
+- 1 Timothy 4:7-8 — exercise thyself rather unto godliness (quoted in substance, reference not named)
+- Hebrews 3:3 — he who hath builded the house hath more honour than the house (in substance, reference not named)
+- Psalm 119:105 — thy word is a lamp unto my feet (quoted)
+- Proverbs 20:27 — the spirit of man is the candle of the LORD (quoted)
+- Genesis 19:29 — God remembered Abraham, and sent Lot out of the overthrow (in substance, reference not named)
+- Romans 12:2 — be ye transformed by the renewing of your mind (quoted)
+- 2 Timothy 2:15 — study to shew thyself approved unto God, rightly dividing the word of truth (quoted, repeated)
+- 1 Samuel 30:6 — David encouraged himself in the LORD his God (in substance, reference not named)
+- Isaiah 37:31 — take root downward, and bear fruit upward (in substance, reference not named)
+- 2 Corinthians 3:18 — beholding as in a glass the glory of the Lord, changed into the same image from glory to glory (named and quoted)
+- 2 Timothy 3:16 — instruction in righteousness (quoted in substance, reference not named)
+- 2 Corinthians 5:21 — He hath made Him to be sin for us, that we might be made the righteousness of God in Him (quoted)
+- Romans 5:17 — abundance of grace and of the gift of righteousness (quoted)
+- Romans 10 — chapter named only, not quoted or explained
+- Jude 1:20 — building up yourselves on your most holy faith, praying in the Holy Ghost (quoted)
+- 1 John 4:4 — greater is He that is in you, than he that is in the world (quoted in example confession)
+- 1 Peter 1:23 — born again of incorruptible seed (quoted in substance in example confession)
+
+## Key quotes
+- "Revival should be what you do daily."
+- "You are the move of God; you cannot wait for a move of God."
+- "Every believer in Christ Jesus is a construction site."
+- "Man is a dual entity: there is an outward man and there is an inner man."
+- "Your spirit needs to be built up."
+- "The outward man houses you; it is not you."
+- "Your human spirit is designed to hear from the Holy Ghost."
+- "The Holy Spirit does not talk to your soul; He is designed to talk to your human spirit."
+- "Every blood speaks, and the blood of Jesus speaks better things."
+- "Everything about the inward man came from the Spirit of God and can only be sustained by the Spirit of God."
+- "The inward man can only be fed on the word of God for sustenance."
+- "The soul is renewed; the spirit is exercised."
+- "You become what you behold."
+- "Righteousness is a gift, not something you work out."
+- "As you are talking this thing, you are connecting your spirit to that atmosphere."

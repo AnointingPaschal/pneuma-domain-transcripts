@@ -1,0 +1,45 @@
+# Corrections / uncertain decodes — Queue 466
+Caption quality poor over singing and fair over the teaching speech; Nigerian English and Pidgin are misheard throughout. The teaching (17:43–01:54:19) was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. Five [unclear] markers remain in the body; unintelligible fragments carrying no teaching sentence were dropped and are flagged below. Significant decodes, rendered by sense unless flagged:
+
+- 18:35–19:01 — "perilous time" kept as spoken; "watch the real fame" rendered "watch the real thing", uncertain.
+- 19:22–19:45 — Mission geography badly misheard, rendered Askira Uba, Uba in Borno, Michika, Madagali, Gwoza and Maiduguri by sense; "Maiduguri" for "Med Town" is a guess and one route name was dropped as unintelligible.
+- 22:39–22:49 — "Hong", "Gombi junction", "Mubi" and the federal polytechnic in Mubi rendered by sense; "Gombi" uncertain.
+- 23:34–23:45 — Protocol man's name and one mission place unintelligible; rendered without a name, no marker left in the body.
+- 24:18–24:34 — "river ninja" rendered River Niger; "daddy the j is not starting" rendered "Daddy, the engine is not starting", exact noun uncertain.
+- 26:20 — "when is your church TV" rendered "when is your church service"; 26:40 "calendar" kept as spoken, possibly "calling"; 27:06 "equip the sent" rendered "equip the saints" (Ephesians 4:12 sense).
+- 27:34 — "Luke 18:11" kept exactly as captioned in the verse list; the words he later uses are Luke 18:1, noted in points.md and scriptures.md.
+- 30:19–30:36 — "halist" rendered herbalist. The first-person recollection is framed as a wicked man's words because he immediately clarifies "glory to God. Not me"; it is not rendered as his own past.
+- 33:11–33:22 — Headache and borrowing-drugs sentences rendered by sense.
+- 35:40 — "CH cars for people like Bishop O" rendered "people like Bishop Oyedepo"; "CH cars" unintelligible and dropped.
+- 38:33 — "calling become accidental" rendered "calling becomes evident" by sense; exact word uncertain.
+- 40:29 — "Dan Juman in Josh" rendered Apostle Danjuma in Jos.
+- 44:18–44:43 — "habalist" rendered herbalists, "alligator paper" alligator pepper, "kind" kai-kai, "colono" kolanut, all by sense.
+- 44:54–45:20 — Birds and witch passage badly garbled; rendered by overall sense only. Weak spot.
+- 47:50–49:23 — Class-test story professor's name uncertain and not kept; one fragment at 49:13 marked [unclear].
+- 49:25–49:44 — "21st of June", "twenty-one days" and element wording kept as spoken.
+- 50:02–50:36 — Bike, shock absorber, collar bone and clergy headlamp illustration partly garbled, rendered by sense.
+- 50:57–51:09 — Unintelligible fragment omitted; teaching resumes "He is a creative God".
+- 53:02–53:27 — Rain-on-the-hill illustration rendered by sense; place wording uncertain.
+- 55:42–56:11 — Ankara, uniform and cooling-van illustration partly garbled; two [unclear] markers retained there.
+- 01:01:35–01:02:01 — ICAN, ND and HND qualifications of the Air Force corporal rendered by sense; exact sequence uncertain.
+- 01:04:27 — "based on the oak" rendered "based on the law" by sense, uncertain.
+- 01:07:48–01:08:16 — Padded-bra illustration decoded by sense; exact wording uncertain.
+- 01:11:47 — Place or name unintelligible, rendered out.
+- 01:12:13–01:12:30 — Tribute-reading lines partly garbled, rendered by sense; exact quoted lines uncertain.
+- 01:12:58–01:14:04 — Shawarma-spot gossip story is the weakest passage: PCJ, senator and double-lane road, ward councillor and praying in tongues on their heads decoded by sense, and who exactly the gossip targeted is not fully clear.
+- 01:15:02–01:17:15 — Lawyer-turned-farmer place, "white building" buyer, Dyna truck, "rubber" item and "Baraba/Baba" names rendered by sense, each uncertain.
+- 01:18:02 — Songwriter of "a quiet Christian dies quietly" uncertain; 01:18:51 "dominant" rendered "dormant" by sense.
+- 01:20:06–01:20:17 — Cameroon caller and Telegram teaching page passage garbled, rendered by sense.
+- 01:25:47–01:26:08 — Word-of-Faith preacher names: Casey Treat, Frederick Price, Kenneth and Gloria Copeland decoded by sense; first names and one further name unintelligible and marked [unclear] as a cluster.
+- 01:26:13–01:26:50 — NYSC February mobilisation against September Batch B rendered by sense; "Bonnie" rendered Borngreat.
+- 01:27:02–01:28:15 — "in this city", "come to this city" and the printer son's name rendered by sense, uncertain.
+- 01:31:35 — "decreeing out of rubbish walls" rendered "many people are decreeing rubbish"; exact phrase uncertain.
+- 01:34:35 — "egala" rendered Igala, plausible but not certain; 01:34:47 caption cuts at "I met pastor", so his wife is not named there.
+- 01:35:22 — Single initial rendered "Borngreat, Jesus is coming very soon", an inference from the speaker.
+- 01:40:28–01:41:31 — Flat-tummy joke, "enter one atmosphere" and tithe, seed and benchmark lines garbled, rendered by sense.
+- 01:46:11–01:47:03 — Caesarean-section example contradictory in captions, rendered by overall sense; coursemates and test marks rendered by sense.
+- 01:48:12 — Unintelligible phrase omitted, surrounding intelligence point kept.
+- 01:49:34 — Tongues-like phrase put to AI rendered [unclear], the fifth marker.
+- 01:51:42–01:52:20 — Bank figures inconsistent as spoken (fifty million, then forty-six to forty-nine million); kept as spoken to preserve the decreasing-balance point.
+- 01:54:04 — "paroner" rendered "pioneer" by sense.
+- Skipped segments (not in the body): worship lyrics throughout 00:01–17:02, declaration wording at 29:31 and 01:36:20, and the final blessing and first-timers announcement are garbled in places but do not affect the teaching.

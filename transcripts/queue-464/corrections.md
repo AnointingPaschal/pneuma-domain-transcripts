@@ -1,0 +1,88 @@
+# Corrections / uncertain decodes — Queue 464
+Caption quality poor over singing, tongues and prayer, and fair over the teaching speech; Nigerian English and Pidgin are misheard throughout. The teaching (41:04–02:04:35) was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. 30 [unclear] markers remain in the body where speech was truly unintelligible; unintelligible fragments carrying no teaching sentence were dropped and are flagged below. Significant decodes, rendered by sense unless flagged:
+
+- 42:14 "red marrow" → red marker/pen (marking Bible pages). Draft: "marked, whether with red, blue or black."
+- 42:25 "colastic ability" → scholastic ability.
+- 43:26 "immortality" (online viewer from Canada) — name unclear; greeting skipped.
+- 43:45 "Pastor Chama" — name as captioned, unverified; greeting skipped.
+- 44:03 "CCM prayer" — kept as captioned.
+- 44:45 "Global Flame Ministry" and "Apostle Daniel" — as captioned, unverified names.
+- 47:51 "dethron your enemy" → Deuteronomy (joke on pronunciation).
+- 49:15 "first p wine" → first palm wine (libation).
+- 50:41 "Jerry" → Jeremiah.
+- 53:35 hurricane name "[unclear]"; 53:38 "hurricane Bhari, hurricane Tinibbo" → Buhari, Tinubu (joke names).
+- 54:11 "don't carry pinch out of your house" → "do not carry a pin out of your house."
+- 54:50 "spoke the word in [Nigeria]" — place supplied from context ("America heard me"); caption truncated.
+- 55:27–55:34 prayer-through-heaven passage garbled; decoded to sense, wording approximate.
+- 56:53 "coppers" → corps members; 56:59 "Udi"; 57:02 "rural roen" → rural rugged (rural evangelism outreach). Place/date kept as captioned.
+- 57:36 journey destination "tuba" — [unclear] in draft.
+- 57:51 "need corner in prayer" → koinonia in prayer (fits "deep fellowship" gloss).
+- 58:00 "jump 2K" → "jump me 2K" (borrow ₦2,000, Nigerian Pidgin).
+- 58:22 "take higher Oh Lord" → "Take me higher, O Lord" (prayer-labour illustration).
+- 59:57 "I went my sermon" → "back to my sermon."
+- 1:00:47 "your day is ident…" — [unclear] in draft ("your [unclear] is identified").
+- 1:01:40 games list: "short put" → shot put.
+- 1:03:41 "dinner" → Dinah (throughout); 1:03:53 "12 welves" → twelve [unclear]; "17 palm trees" kept as captioned.
+- 1:04:08 "house of bro" → house of Jacob (context).
+- 1:04:36 "tabool to the tube" → taboo to the Jews.
+- 1:05:00 "draw somebody minga" — garbled; rendered to sense without the unclear word.
+- 1:05:09 "thank God there was no [unclear]" — missing noun (possibly a garment/medicine); left [unclear].
+- 1:05:17 "this how we ebo go" — garbled aside, omitted.
+- 1:06:13 "practised anti-covenant Levite" → Levi practised anti-covenant.
+- 1:08:25–1:08:47 money-raising aside garbled/omitted.
+- 1:09:27 "excitator energy" → excitation energy; "orbiter/orital" → orbit/orbital level; 1:09:50 "the lecture" → the electron.
+- 01:11:13–01:11:18 "healing is in the will of God, but divine health is the will of God" — captions give no negation or qualifier (e.g. "perfect will"); transcribed as heard.
+- 01:11:38 "I never rapture" — unintelligible verb, marked [unclear].
+- 01:11:56 "Bishop Abioye of Living Faith" — caption "bishop abio"; decoded as Abioye (Living Faith).
+- 01:12:50–01:12:55 herbalist/herb sentence — "negative faith" phrase partly garbled; one word marked [unclear].
+- 01:14:22 "prophet from around Zimbabwe and London" — caption "Zimbabangu"; decoded as Zimbabwe, uncertain.
+- 01:15:21 "six years" — caption "CCAs"; decoded from context (six days vs six years).
+- 01:16:32 "the next [unclear]" — a title/word before "that will submit to the leadership of a certain deity" is unintelligible.
+- 01:16:53 "Chimamanda" — caption "chimanda"; decoded as a Chimamanda-type figure, uncertain.
+- 01:17:23–01:17:39 names of daughters carrying father's name ("Tom… Stephen, the two go together") — names unintelligible, marked [unclear] twice.
+- 01:20:52 "Witches practise it" — caption "which is practice it"; decoded from context, uncertain.
+- 01:21:30 "scatter plastic [chairs]" — caption "scatter plastic here"; "[chairs]" supplied.
+- 01:23:12 son's phrase "[unclear] purpose" and 01:23:18 "Just [unclear]" (caption "jailbreak") — unintelligible.
+- 01:23:36 Moses captivity numbers (390 / 10 / extra 30) transcribed exactly as captioned; not corrected.
+- 01:24:16 "real purpose" — caption "rich purpose"; decoded as real.
+- 01:27:11 destination in kidnapping illustration — unintelligible, marked [unclear].
+- 01:28:04 "This is HIRAN; I am not here to preach [lightly]" — caption "is he ran. I'm not here to preach"; decoded from context, uncertain.
+- 01:29:16 "Cain and Abel" — caption "King Kabel"; decoded from Genesis context.
+- 01:31:03 "Satan was behind it" — caption "Tata was behind it"; decoded as Satan, uncertain.
+- 01:32:00 "pride and [unclear]" — caption "gariousness"; second word unintelligible.
+- 01:32:04 "keep your mouth shut" — caption "keep your B short"; decoded from context, uncertain. "Taking root downward" from caption "taking road downward".
+- 01:33:37 handover patient phrase "you were this at [unclear]" — unintelligible.
+- 01:35:26 "that is where we got the [unclear]" — caption "vision of bokems"; unintelligible.
+- 01:35:56 "they are made up of soil; He was writing them" — caption garbled; rendered to nearest sense.
+- 01:37:55 "Go over to You, Lord" and 01:38:05 "[unclear] your name will make that place catch fire" — partly garbled; one [unclear] retained.
+- Opening lines 01:10:00–01:10:42 begin mid-illustration (creditor/police); "go to [unclear]" place name unintelligible.
+- 01:40:32–54 fragment before "woman" — unrecoverable; omitted except sense.
+- 01:41:17 "The Rehab day it's not a prostitute… at tool" → decoded "not a prostitute like the ones we have today" (sense from following anecdote).
+- 01:42:14 "men at the palace who were not guiding physical gate" → "not guarding the physical gate."
+- 01:43:06–11 law preachers "and they lead because they always talk many things" — approximate.
+- 01:43:27–50 mock fancy-preaching quotation ("pedestra of the celestia… ecclesicia corn") — reconstructed as "pedestal of the celestial worship… calibration in the ecclesia"; wording uncertain, point (empty high-sounding talk vs preaching Jesus) clear.
+- 01:44:07 "will have K leg ahead" — Nigerian idiom kept as-is (will go crooked/have problems).
+- 01:45:43 "her original purpose was repent" → "was restored."
+- 01:45:51 "Simon" → Salmon (Matthew 1:5); preacher's genealogy omits Boaz (Salmon→Obed) — kept as preached.
+- 01:46:41–44 caption "Jacob name came in chapter 12… profane person" → decoded Esau (Hebrews 12:16); preacher may have misspoken Jacob.
+- 01:47:15 "God watch the heart of men to lick them" → "to lift them."
+- 01:48:09 "affirm the purpose homology" → homologia (confession/agreement).
+- 01:48:30 "arrow from 1200… 19 level 999 demons" — numbers approximate as captioned.
+- 01:50:11 "Stop this collocal" → [unclear] (possibly "stop this cold shoulder / local [mentality]").
+- 01:51:14 "6:00 a.m. 4 p.m." — times as captioned, sense unclear (when he received Sunday's message).
+- 01:51:36–40 Ronaldo "he not clear on that doubt last three weeks at age 40 in a single match" → "cleared that doubt…"; match details not verified, kept as illustration.
+- 01:51:57–01:52:13 Coke incident: "forest" → shares/stock; "Kakula" → Coca-Cola; figures ("shaking for more than 2 months") as preached.
+- 01:53:07 "look into the ar of your mind" → [unclear] ("archives"?).
+- 01:53:39–47 prophet names garbled → [unclear] placeholders.
+- 01:54:54 "Uber boat" → "Uber concept."
+- 01:55:03 "my roomie from UNNYC" → "my roomie from university" (institution unclear).
+- 01:55:59–01:56:29 abroad/elder-brother anecdote heavily garbled ("finished in P… Ze faithful… I never even owed much meaning I saw he didn't play just abroad") — only recoverable sense kept, marked [unclear].
+- 01:57:04 "That's where the real [unclear] is" — noun unrecoverable.
+- 01:57:56 "Black said no" → Bartimaeus (blind man who shouted); name not in captions — inference from 01:58:01–10, flagged.
+- 01:59:58 "nor this Roman" → list in Romans 8 truncated by preacher/captions; marked [unclear].
+- 02:01:05 "Om… ducky team… Galatasare" → Osimhen, Turkish team, Galatasaray; "private to bring him" → "paid to bring him."
+- 02:02:22 "About 17 verse my mood" → [unclear] status-caption wording.
+- 02:03:29 "Dr. Ochuku's principle" → name uncertain, marked [unclear].
+- 02:03:45 "sometime you cancel it when people begin to cry" → counselling sense reconstructed.
+- 02:04:12 "if you should circle that cry" → "suppress that cry."
+- 02:04:33 "child is doing Riasa head of the choir" → [unclear]; video ends here.

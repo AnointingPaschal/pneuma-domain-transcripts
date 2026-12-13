@@ -1,0 +1,47 @@
+# Corrections / uncertain decodes — Queue 467
+Caption quality poor over singing, chanting, prayer in tongues and fast idiomatic Nigerian English/Pidgin, and fair over slower teaching speech. The teaching (35:35–03:19:51, with ministration breaks removed) was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. 18 [unclear] markers remain in the body, mostly in the 01:20–02:00 span. Significant decodes, rendered by sense unless flagged:
+
+- 00:04 — "proverb 23 verse 828" decoded as Proverbs 23:18 from the quotation; skipped opening prayer. 01:49 "Apostle Paul great clement" decoded as Apostle Borngreat Clement.
+- 35:54 — "You are a real warfare yourself" decoded as "You are in a real warfare yourself."
+- 36:38–36:45 — Media/sound illustration wording uncertain, kept close to source.
+- 37:55 — "humble yourself to be under [unclear] twenty-four hours per day"; the key word is unintelligible, possibly "tutelage". Weak; check audio before quoting.
+- ~40:31 — Occult groups captioned garbled, decoded as Eckankar, AMORC and the Grail Message; plausible, not certain.
+- ~41:54–42:14 — Deceased senior minister anecdote partly garbled, rendered conservatively.
+- ~44:03 — "Marco's here" decoded as Malchus's ear (John 18:10).
+- ~45:24–45:34 — "lost your dad" decoded from context; destination name unintelligible and rendered generically.
+- ~47:26–47:32 — Comparison example's trailing clause unintelligible; left as incomplete quoted speech.
+- ~54:58–55:11 — AI assistant name "Ella" and phrase "Libra" as captioned; junction name unintelligible and omitted.
+- ~56:34–56:57 — Scientists' 45/15-minute figures and Hezekiah's "fifteen minutes" (scripture says ten degrees) kept as spoken; anecdote unverified.
+- ~57:48–58:28 — Benin archbishop building, "New Domain" flooring, cement figures and names "Gina Isaac", "Andrew", "Ibrahim Bello" as captioned; spellings uncertain.
+- ~01:00:50 — "talks in line with bongrit" decoded as "talks in line with Borngreat".
+- ~01:03:29 — "awa" rendered "serpent".
+- ~01:05:41 — "wrong epico" unintelligible; rendered "the wrong epic caught up with them". Weak.
+- ~01:10:08 — A doctor's name unintelligible and omitted.
+- ~01:11:50–01:13:16 — Red-oil jerrican story: prices, auntie's exact words and one clause garbled; rendered conservatively, numbers as captioned.
+- ~01:15:32–01:17:41 — Two generational fathers story: names garbled and omitted, mantle details uncertain, "pit" decoded as pulpit.
+- 01:21 — "Don't be garous" decoded as "garrulous" from context.
+- 01:24:40 — "73 Adam Road" kept as captioned; "Mummy [unclear]" name unintelligible.
+- 01:25:31 — Wall gecko encounter reconstructed from garbled captions; sense clear, exact words weak.
+- 01:27:29, 01:30:40, 01:41:55, 01:43:22, 01:45:25, 01:45:55, 01:47:56, 01:51:19, 01:52:24, 01:52:34, 01:54–01:56, 01:58 — [unclear] markers retained where a word or clause could not be recovered (phone source, local-language terms, place names, fragments around the David introduction and the language aside; no ethnic label asserted).
+- 01:31:00 — He announces "Ephesians 6:16" but quotes verse 12; the body and lists print the true references.
+- 01:32:44–01:37:38 — Greek terms reconstructed: "katus/ktos" as kratos, "discourse/iscos" as ischus; only three of the four classes of power are named in this span.
+- 01:33:42 — Phone memory "photocom 520 gig" decoded as inbuilt 512 gig; "LeBron [unclear]" name-check uncertain.
+- 01:34:41 — Prayer/worship Greek forms rendered proseuchomai and proskuneo; exact forms he used are uncertain.
+- 01:48:22 — GOD/DOG wordplay kept as captioned.
+- 01:53:58 — "Andrew" as captioned, unverified.
+- 02:02:12 — A name in the confidence passage unintelligible and omitted.
+- 02:05:21 — Coinages decoded demon-centred, Satan-centred, witchcraft-centred, bill-centred, Christ-centred; the middle forms are uncertain.
+- 02:14:13 — "Ogun kill you" libation decoded from "oun"; the deity name is probable, not certain.
+- 02:16:48 — "hooper in Hebrew" unclear, rendered as power/unction from context.
+- 02:24:00 — Psalm 115:16 certain from wording; a possible Psalm 24 allusion was not retained.
+- 02:29:15–02:32:38 — Calabar hotel anecdote: place names, euphemism and an apostle's name unclear; rendered euphemistically without names.
+- 02:40:21 — Instrumentalists in ungodly places: names, places and a smoke/cancer phrase unintelligible; only the clear general point retained. Weak.
+- 02:44:47 — Fry/steam/air-dry/refrigerate in glory metaphor kept as heard; one verb unclear.
+- 02:46:59–02:47:18 — "some seers" and vision "hijacked" probable, weak.
+- 02:56:44 — Gate/DSS/intelligence illustration garbled and compressed to the clear "not by sword" point. Weak.
+- 02:57:53 — Sling versus village catapult and garment analogy garbled; only the rolled/released sling retained. Weak.
+- 03:02:22 — Elisha/minstrel identification is inference from "bring me a minstrel" wording (2 Kings 3:15).
+- 03:03:43–03:08:38 — Wife/biscuit dialogue and auntie consecration details partly Pidgin and garbled; sense retained, exact words weak.
+- 03:15:00 — "Loaded" singer's name unclear and omitted. Weak.
+- 03:18:21 — "Stone here is the law of Moses; speak as a New Testament preacher" typology kept as heard, compressed.
+- Skipped segments (not in the body): worship lyrics, led confessions, individual prophecies and ministration details, testimony, announcements and the closing blessing are garbled in places but do not affect the teaching.
