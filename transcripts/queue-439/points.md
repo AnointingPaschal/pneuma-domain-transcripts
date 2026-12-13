@@ -1,0 +1,114 @@
+# Notable Points — Light Affliction: What to Avoid During Affliction
+Speaker: Apostle Borngreat Clement · Uploaded 2 June 2025 · Preaching 00:00:00 – 01:50:35
+
+## Points
+- **Words can build a system against you** — God gives mercy when you say sorry, but careless words can be used by demons to build a system that drains your energy in repairs and keeps the church on the defence instead of the attack.
+- **Men are God's earthly system of advantage** — Heaven's advantage is through Christ and earth's advantage is through men, so get a father figure, relate well, and do not claim you have no concern with men, because bad character can condemn twenty years of success in two minutes.
+- **Call affliction light** — Paul called it "our light affliction": put "light" in front of the sack letter and every evil report, because heaven and angels respond to what you call it, while crying and magnifying it folds their wings.
+- **It is only for a moment** — Weeping may endure for a night but joy comes in the morning, and from Genesis to Revelation the Bible says "it came to pass," because no problem came to stay.
+- **Focus on the weight of glory** — Persecution and attack signal a coming weight of glory that the enemy senses first, so plan and budget in expectation rather than surrendering to despair.
+- **Satan works by small effort and addiction** — Like mechanical advantage, Satan puts in little effort for a big load: betting, alcohol, drugs and sex are aimed less at immediate killing than at addiction, which expands his other businesses and keeps a person dependent.
+- **Apply the word, do not only study it** — Faith must be applied in the hospital, the home and the moment of need; if your faith is not yet working for healing, take the drug rather than die pretending, and grow until it works.
+- **Count it all joy** — The first reaction to affliction either equips the devil by magnifying it or equips heaven by joy, and Joseph's joy in Potiphar's house and prison preserved the interpretation that unforgiveness would have killed.
+- **First-timers are fought; consult** — The first professor, millionaire or breakthrough person in a lineage is fought by status-quo forces, so consultation is vital, as Jesus consulted Moses and Elijah on the mountain before doing what He had never done on earth as man.
+- **Born into glory** — Hebrews 2:10 speaks of bringing many sons unto glory; the glorified Jesus who passed through shut doors and ate with His disciples, not only the baby in the manger, is the believer's beginning.
+- **Desire is a prayer point** — God does exceedingly abundantly above what we think, as the ram desired on Saturday arrived at Sunday's baby dedication within twelve hours, and gurus focus on a realm until the future opens to them.
+- **Supernatural intelligence** — Moses stretched a rod and the sea parted, Joshua commanded the sun and moon, and Joseph foresaw famine and stored grain for seven years; as AI is promoted, do not forget SI, the wisdom of God above the wisdom of this world and of the ages.
+- **Ministry is backing** — When you can no longer pray or remember a verse, there is a backing; ministry is not anointing or gift but backing, and the forex daughter who obeyed a warning was preserved when the market crashed.
+- **Many afflictions, delivered from them all** — Psalm 34:19 says many, not some, and with the Lord they become testimony; leave bitterness, fulfil your calling, hope again like the cut-down tree, and rejoice like Habakkuk though the fig tree does not bloom.
+- **Do not join other people's battles** — Hannah answered Eli respectfully though she had cause for bitterness; do not spread "rabies" in church or family by joining a fight you do not understand.
+- **Angels hearken to the word** — Angels are messengers around you, not living in you; the Holy Spirit lives in you. Speaking God's word increases angelic activity, while negative confession speaks the demons' language and draws them to your atmosphere.
+- **Man's role in affliction** — See it as light, know it is for a moment, focus on the coming glory, and refuse bitterness, because bitterness makes a sufferer troublesome to helpers, like the man at the pool who told Jesus, "I have nobody to help me."
+- **Inherited stories poison** — Faith comes by hearing, and hearing family stories of land and wrongs across generations can poison a man into hating relatives and blocking his own wealth; ask God for a new heart and walk in love.
+- **God's first role: exemption by covenant** — Israel was exempted in Egypt not by that day's prayer but by the Abrahamic covenant made beforehand, sealed by blood, so that none of Egypt's diseases were meant to touch God's children.
+- **Holy because of who you host** — There is no "holy communion" phrase in the Bible; you are the holy vessel, as Mount Sinai became holy because God stood there, and consecration then maintains the atmosphere He gave free of charge.
+- **Righteousness is imparted, not performed** — All our righteousnesses are as filthy rags and men go about to establish their own, but Christ is made unto us righteousness, and the believer confesses, "I am the righteousness of God in Christ Jesus."
+- **Jesus came for Israel; rejection redirected** — Jesus said He came only for the lost sheep of Israel, His own received Him not, and that rejection opened the door to the Gentiles, like late-hired labourers and street guests at the wedding feast receiving the same as the first invited.
+- **Grace at the last moment** — The thief on the cross did no restitution, baptism or further good work, yet received paradise, and Ruth the Moabitess from Lot's line entered the genealogy of Jesus, so no background puts a person beyond hope.
+- **God's second role: excursion** — God may not exempt you from the fire but goes on excursion into it with you, as with Shadrach, Meshach and Abednego, who were not burned while the soldiers who threw them in died; in all these things we are more than conquerors.
+- **The school of God** — God preserves through water and then fire, opposite to human logic; a husband may die despite prayer and expense, yet you did not die, because God kept you alive for the next season.
+- **Grace is a teacher, not licence** — Titus 2:11–12 shows grace teaching men to deny ungodliness; preaching law makes men violate it, as Moses the professor of law struck the rock, while the gospel upgrades parents and pastors to reach a faster generation.
+- **Christ in you** — Moses at 120 had undimmed eyes because he was made a god to Pharaoh; the divinity in the believer is Christ, not merely Jesus in you, and communion faith must rise to that God-kind reality.
+- **Avoid negative words about God** — In affliction do not say, "Oh God, why me?" but boldly say what He has said, because He has said it so that we may boldly say it.
+- **Avoid self-condemnation** — Confess past-tense reality, "I am the righteousness of God in Christ Jesus; my sins have been forgiven," and Satan is disarmed, while condemnation invites sickness and loss.
+- **Stay free of offence and keep joy** — Hannah gave her only child Samuel back without knowing if she would conceive again, yet her heart rejoiced, her horn was exalted and her mouth enlarged over her enemies, because she rejoiced in God's salvation.
+- **The dinner that became a laboratory** — The Last Supper was a dinner Jesus turned into teaching, taking bread as His body broken and, after eating, the cup as the blood of the New Testament for remission of sins, and affliction bows when that cup is raised.
+
+## Scripture references
+- Numbers 23:19 — "God is not a man" (quoted in substance)
+- Philippians 4:13 — "I can do all things through Christ" (quoted in substance)
+- 2 Corinthians 4:17 — "our light affliction, which is but for a moment" (quoted, repeated as the core text)
+- Romans 4:17 — calling things that be not as though they were (quoted in substance)
+- James 1:2 — count it all joy in diverse temptations (quoted in substance)
+- Matthew 17:1-3 — the Transfiguration, Moses and Elias appearing (narrated)
+- Exodus 34:28 — Moses forty days on the mount (alluded)
+- 1 Kings 19:8 — Elijah forty days in the strength of that meat (alluded)
+- Deuteronomy 34:6 — no man knows Moses' sepulchre (alluded)
+- 2 Kings 2:11 — Elijah taken up by a whirlwind (alluded)
+- Luke 22:31-32 — Satan desired to sift Peter, Jesus prayed for him (quoted in substance)
+- Hebrews 2:10 — bringing many sons unto glory (named and quoted)
+- John 20:26-29 — Thomas and the risen Jesus through shut doors (narrated)
+- Luke 24:41-43 — the risen Jesus eating fish and honeycomb (narrated)
+- Ephesians 3:20 — exceedingly abundantly above all that we ask or think (quoted in substance)
+- Exodus 14:16 — Moses lifting the rod over the sea (alluded)
+- Joshua 10:12-14 — sun and moon standing still over Aijalon (cited as Joshua 10, verse named from 14)
+- Genesis 41:47-49 — Joseph gathering grain in the seven plenteous years (narrated)
+- 1 Corinthians 2:6-7 — wisdom of this world and the hidden wisdom of God (book named, paraphrased)
+- Psalm 30:5 — weeping for a night, joy in the morning (named and quoted)
+- Psalm 34:19 — many afflictions of the righteous, delivered out of them all (named and quoted)
+- Job 14:7 — hope for a tree cut down, sprouting again (quoted in substance)
+- Habakkuk 3:17-18 — though the fig tree does not blossom, yet rejoice (quoted in substance)
+- 1 Samuel 1:15-17 — Hannah answering Eli (narrated)
+- 1 Corinthians 6:19 — your body the temple of the Holy Ghost (quoted in substance)
+- Psalm 103:20 — angels hearkening to the voice of His word (named and quoted in substance)
+- Deuteronomy 28:13 — the head and not the tail (quoted in substance)
+- John 5:6-7 — the man at the pool: "I have no man" (narrated and quoted in substance)
+- Romans 10:17 — faith cometh by hearing (quoted in substance)
+- Genesis 12:3 — in thee shall all families of the earth be blessed (chapter cited as Genesis 15, wording from Genesis 12)
+- Exodus 12:13 — the blood as a token, the plague passing over (narrated)
+- Exodus 15:26 — none of the diseases of Egypt put upon thee (quoted in substance)
+- 1 Kings 18:36-37 — Elijah calling on the God of Abraham, Isaac and Israel (narrated)
+- Matthew 15:24 — sent only to the lost sheep of Israel (quoted)
+- Matthew 8:10 — faith not found in Israel (quoted in substance)
+- Exodus 19:12-13 — bounds about Mount Sinai, death for touching it (narrated)
+- Isaiah 64:6 — all our righteousnesses as filthy rags (named and quoted in substance)
+- Romans 10:3 — going about to establish their own righteousness (chapter named, quoted in substance)
+- 2 Corinthians 5:21 — made the righteousness of God in Him (cited, later confessed)
+- 1 Corinthians 1:30 — Christ made unto us righteousness (cited in a list, reference corrected — see notes)
+- Romans 1:4 — declared to be the Son of God with power (cited in a list as heard)
+- Romans 5:17 — reign in life by Jesus Christ (cited in a list)
+- Isaiah 54:17 — no weapon formed against thee shall prosper (cited in a list)
+- Isaiah 54:13 — children taught of the Lord, great peace (cited in a list as heard)
+- John 1:11-12 — His own received Him not; as many as received Him (named and quoted)
+- Matthew 20:9-10 — eleventh-hour labourers receiving a penny (narrated)
+- Matthew 22:9-10 — wedding guests gathered from the highways (narrated)
+- Luke 23:42-43 — the thief: "today shalt thou be with me in paradise" (narrated)
+- Ruth 1:16 — Ruth cleaving to Naomi (alluded in typology)
+- Matthew 1:5 — Ruth in the genealogy of Jesus (chapter named)
+- Genesis 19:37-38 — Moab and Ammon born to Lot's daughters (narrated)
+- Hebrews 12:2 — looking unto Jesus (quoted in substance)
+- Romans 8:37 — more than conquerors through Him that loved us (quoted in substance)
+- Daniel 3:25-27 — the fourth in the fire, clothes unburned (narrated)
+- Isaiah 43:2 — through waters and fire, "I will be with thee" (quoted in substance)
+- Numbers 20:8-12 — speak to the rock; Moses smote it and was barred (alluded)
+- Titus 2:11-12 — grace teaching us to deny ungodliness (reference corrected — see notes)
+- Deuteronomy 34:7 — Moses 120, eye not dim, natural force not abated (quoted in substance)
+- Exodus 7:1 — "I have made thee a god to Pharaoh" (chapter named and quoted)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted in part)
+- Colossians 3:4 — Christ, who is our life (quoted in part)
+- Hebrews 13:5-6 — He hath said, so that we may boldly say (chapter named, quoted in substance)
+- 1 Samuel 2:1 — Hannah's heart rejoicing, horn exalted, mouth enlarged (chapter named and quoted)
+- 2 Corinthians 2:14 — thanks be to God, who always causes us to triumph (quoted in substance)
+- Luke 22:19-20 — bread as His body and the cup of the new testament in His blood (quoted in substance)
+
+## Key quotes
+- "God's system of advantage on earth is men, and man's system of advantage around heaven is Christ."
+- "Make every affliction or evil day a light thing."
+- "Ministry is not anointing. It is not gift. It is backing."
+- "As you are promoting AI, do not forget SI, supernatural intelligence."
+- "You are holy, not because you can do good things; you are holy because of who you are hosting."
+- "Every rejection is a redirection."
+- "Once you are born again, you do not walk by coincidence; you walk by the Spirit."
+- "You enter the fire, but you know what? God loves excursion."
+- "In your affliction, know how you talk."
+- "Stay free of offence and maintain a joyous atmosphere."

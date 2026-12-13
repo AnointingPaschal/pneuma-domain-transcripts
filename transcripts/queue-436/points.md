@@ -1,0 +1,123 @@
+# Notable Points — The Fight of Faith: Dealing with Affliction or the Evil Day
+Speaker: Apostle Borngreat Clement · Uploaded 1 June 2025 · Preaching 01:36:27 – 04:35:03
+
+## Points
+- **Give God attention in this season** — The calendar of God has changed, the church remains the best institution on earth radiating God's glory, and the gospel must not be relegated while preachers preach what they feel is the gospel.
+- **Righteousness revealed in the gospel** — Inside the gospel, not in preaching sin, the righteousness of God is revealed from faith to faith; righteousness is a gift Jesus paid for, not first a way of living, and missing it produces legalism and sin-conscious, timid believers.
+- **The gospel is the power** — The gospel itself is the power of God unto salvation, an all-encompassing soteria including deliverance and healing, so its preacher does not need to ask for a separate power.
+- **Born again is a call unto trouble** — Trouble and the evil day come whether a person is good or bad; what is being passed through is not rejection from heaven but a call for the audacity and authority within to speak, and the church failed to teach how to handle that day.
+- **Brotherly love and the fake lion** — Envy and competition have replaced the bond of earlier revival days, and the devil only fakes being a lion for the real lions, the believers, who must not run from him.
+- **Spiritual birthday and believing in men** — On 1 June 2007 Pastor John first gave the young corper a microphone in a Methodist church; he learned the people's language, served where God showed him three months ahead, and still honours John and Bright, because until you love the people God sent you to, your mission cannot be fulfilled.
+- **Eyes of understanding** — God already opened the eyes of the understanding, and they are closed again by laziness, bitterness, envy, competition, unbelief and unforgiveness, not primarily by Satan; a born-again child of God was not meant to be blind.
+- **Value encounters** — God has visited many who do not take it seriously or write down encounters, remembering only insults; enemy-focused prayer that treats Herod as still alive gathers multitudes but changes nothing.
+- **Righteousness is a gift received** — By the abundance of grace and the gift of righteousness believers reign in life; Jesus was made sin so they might be made the righteousness of God in Him, singular, a nature, not plural righteousnesses of rules, and confessing I am righteous builds faith by hearing.
+- **Giving and the fight of faith** — Tithing and kingdom promotion require the good fight of faith, fought from the finished work of Christ, for the born-again person is born into victory and faith is the victory that overcomes the world.
+- **Sonship provokes the tempter** — The heavenly announcement, This is my beloved Son, is what Satan raged against; he attacks sonship in marriages, families and workplaces, and the tempter begins where God's word stopped, asking, If thou be the Son of God.
+- **Fasting and dispensation** — Jesus' forty days were a suspension in the spirit realm, while fasting properly abstains from what is available; each era has its own battles, from Babalola's day to phones, codeine and Ghana loud, and needs its own God-given wisdom and consecration.
+- **The Holy Ghost speaks to the human spirit** — Spirit talks to spirit through conscience, and conscience is serviced by knowledge and the renewing of the mind; Paul's good conscience changed when higher knowledge came, and a weaker brother must be supplied knowledge, not condemned.
+- **Actors do not die** — Like film actors, believers stand up again at the end while the bosses who acted for Satan are defeated; purpose is higher than love, and men in the name of love must not talk a person out of assignment as Peter tried with Jesus.
+- **The whole armour for the evil day** — The armour is at the believer's disposal for the emergency evil day; faith and the spirit, not bottles of oil, are the answer, and there is no supernatural without natural assistance, as the boy's lunch box shows.
+- **Many afflictions, delivered out of them all** — The righteous face many afflictions, but Jesus was afflicted in all their affliction and carried them, so the affliction He already took shall not rise up the second time against another.
+- **Continue as you received** — As Christ was received by grace through faith, so walk in Him, not returning to law; count trials all joy, study to show yourself approved, and do not isolate, for no temptation is beyond ability.
+- **Do not let affliction wound the soul** — The end goal of Satan is a wound and scar in the mind; offence, bitterness and a wrong mindset keep a person in one spot, and in all these things believers are more than conquerors through Christ.
+- **Two kinds of warfare** — War against principalities and powers is already won in Jesus' name, by the blood and by faith, but the stronghold of the mind is not cast out like a demon; it requires discipleship and renewing the mind through teaching.
+- **Religion, stinginess and mindset** — Believers reject unbelieving helpers God brought while using unbelievers' products, demand silence instead of rejoicing, and preach sin from minds full of it; preaching the gospel of what Jesus did to sin is the cure.
+- **Wounded generals and speaking to the mountain** — Eli, though God had stopped talking to him, helped Samuel hear God, so wounded generals must not be abandoned; speak to the mountain, decree a thing, and grow into dominion and God's image through the word.
+- **Raising and sending sons** — A father sends sons like Pastor Dennis in his place and backs them in the spirit rather than exposing himself everywhere; seasons and associations must be recognised, and men in their season assisted, not envied.
+- **The name of Jesus and standing** — Before they call, God answers, whoever calls on the name of the Lord shall be saved, and all done in word or deed must be done in that name; like Ephraim's children, believers must not turn back in the day of battle.
+- **Heroes faced adversity** — Abraham and Sarah, Daniel, the three Hebrew men, Samson, David, Jeremiah, Elijah, Joseph and Daniel's companions all faced adversity before vindication; Bible stories read in minutes took years, and no hero was exempt.
+- **Honour, money and business wisdom** — Borrow vessels by opening accounts in several banks and preparing for supply, honour people and allow correction as a car owner allows a driver, hate poverty and give rather than only pray, and do not call things vanity while enjoying better things.
+- **Making many rich** — Paul's commission, as poor yet making many rich, is claimed for raising sons who came poor and now own cars and build houses through consistency; the apostolic grace must not be joked with.
+- **Esther, Cyrus and courage** — Esther the slave girl became queen by courage and a faith-pumping uncle because God was looking for a vacancy to raise a seed to rebuild Jerusalem's broken wall against Sanballat and Tobiah.
+- **Light affliction, eternal weight** — See every affliction as light, know it is only for a moment, and consider the exceeding eternal weight of glory it produces; keep your eyes on Jesus like Peter should have, and do not sink by watching the storm.
+- **Exemption and excursion** — By the blood some houses in Egypt were exempted, and at another level God goes into the lions' den and the fire with His servant; He is an ever-present help in trouble and passes through the waters and fire with His people, though He did not bring the affliction.
+- **Stand therefore** — Having done all to stand, stand; the church must be trained to face the devil with a victor's and more-than-conqueror mindset, not to talk opposition, lose, and wish others to fail.
+- **God sustains more than He provides** — For forty years clothes did not wax old, feet did not swell, shoes grew with growing legs, and Israel lacked nothing under cloud and fire; His sustainability while waiting for the harvest is the real miracle, and with the anointing now within, how much more.
+
+## Scripture references
+- Romans 1:17 — righteousness of God revealed from faith to faith (named and quoted)
+- Romans 1:16 — the gospel is the power of God unto salvation (named and quoted)
+- 1 Peter 5:8 — the adversary as a roaring lion (quoted in substance)
+- Ephesians 1:18 — the eyes of your understanding (quoted in substance)
+- Acts 12:23 — Herod eaten of worms (quoted in substance)
+- Romans 5:17 — abundance of grace and gift of righteousness (named and quoted)
+- Romans 10:17 — faith cometh by hearing (named and quoted)
+- 2 Corinthians 5:21 — made the righteousness of God in Him (named and quoted)
+- Isaiah 64:6 — righteousnesses as filthy rags, by contrast (named)
+- Genesis 1:26-28 — image, likeness and dominion (quoted in substance)
+- 1 John 5:4 — faith is the victory that overcometh the world (quoted in substance)
+- 1 Timothy 6:12 — fight the good fight of faith (named and quoted)
+- Ephesians 6:11 — put on the whole armour of God (quoted in substance)
+- Ephesians 6:13-14 — withstand in the evil day and stand (named and quoted)
+- Matthew 3:17 — This is my beloved Son (quoted; named as Matthew 3 verse 35 or thereabout)
+- John 1:11-12 — power to become the sons of God (named and quoted in substance)
+- Matthew 4:1-3 — led into the wilderness; If thou be the Son of God (quoted)
+- Psalm 23:6 — surely goodness and mercy (quoted in substance)
+- 2 Peter 3:8 — one day as a thousand years (quoted in substance)
+- Colossians 1:25 — minister according to the dispensation (quoted in substance)
+- Romans 8:16 — the Spirit beareth witness with our spirit (named and quoted)
+- Acts 24:16 — a conscience void of offence (quoted in substance)
+- Romans 14:2-3 — not despising or judging over eating (quoted in substance)
+- Luke 4:13 — the devil departed for a season (quoted in substance)
+- Matthew 16:22-23 — Peter rebuked over the cross (quoted in substance)
+- Mark 4:14-15 — Satan comes for the word sown (quoted in substance)
+- John 6:9 — the lad's loaves and fishes (quoted in substance)
+- Psalm 34:19 — many are the afflictions of the righteous (named and quoted)
+- Isaiah 63:9 — in all their affliction He was afflicted (quoted; once mis-said as 63:3)
+- Nahum 1:9 — affliction shall not rise up the second time (named and quoted)
+- Ephesians 2:8 — saved by grace through faith (quoted in substance)
+- Colossians 2:6 — as ye have received Christ, so walk in Him (named and quoted)
+- James 1:2 — count it all joy in trials (quoted in substance)
+- 1 Corinthians 10:13 — no temptation beyond ability (quoted in substance)
+- 2 Timothy 2:15 — study to show thyself approved (quoted in substance)
+- Romans 8:37 — more than conquerors through Him (quoted in substance)
+- Ephesians 6:12 — principalities and powers (quoted in substance)
+- 2 Corinthians 6:14 — unequal yoke with unbelievers (quoted in substance)
+- Habakkuk 2:20 — the Lord in His holy temple (quoted in substance)
+- Proverbs 23:7 — as he thinketh in his heart (quoted in substance)
+- 1 Samuel 3:10 — Samuel called, Eli instructing (quoted in substance)
+- Mark 11:23 — say unto this mountain (quoted in substance)
+- Job 22:28 — thou shalt decree a thing (quoted in substance)
+- Isaiah 65:24 — before they call, I will answer (quoted in substance)
+- Romans 10:13 — whosoever shall call upon the name of the Lord (quoted in substance)
+- Colossians 3:17 — do all in the name of Jesus (named)
+- Psalm 78:9 — Ephraim turned back in battle (named)
+- Genesis 21:1-2 — Isaac born to Abraham and Sarah (quoted in substance)
+- Daniel 6:22 — God shut the lions' mouths (quoted in substance)
+- Daniel 3:16-17 — God able to deliver from the furnace (quoted in substance)
+- Judges 16:28 — Samson named among heroes (quoted in substance)
+- 2 Kings 4:3 — borrow vessels (quoted in substance)
+- Jeremiah 20:9 — word as burning fire in his bones (quoted in substance)
+- 1 Kings 18:37 — Elijah's prayer and fire (quoted in substance)
+- 2 Corinthians 6:10 — as poor, yet making many rich (quoted in substance)
+- Genesis 41:41 — Joseph set over Egypt (quoted in substance)
+- Daniel 1:8 — Daniel purposed in his heart (quoted in substance)
+- Esther 2:17 — Esther made queen (quoted in substance)
+- Nehemiah 2:19 — Sanballat and Tobiah mock the rebuilding (quoted in substance)
+- Ezra 1:1-4 — Cyrus's decree to rebuild (quoted in substance)
+- Ecclesiastes 1:2 — vanity of vanities (quoted in substance)
+- 2 Corinthians 4:17 — light affliction, eternal weight of glory (named and quoted; first said 4:7, corrected)
+- Matthew 14:29-31 — Peter sinking (quoted in substance)
+- Exodus 12:12-13 — blood on the houses, exemption (quoted in substance)
+- Psalm 46:1 — ever-present help in trouble (quoted in substance)
+- Isaiah 43:2 — through the waters and the fire (quoted in substance)
+- Deuteronomy 8:4 — raiment waxed not old, foot swelled not (named and quoted)
+- Jude 1:3 — earnestly contend for the faith (quoted in substance)
+- Nehemiah 9:21 — forty years sustained, lacked nothing (named and quoted)
+- Deuteronomy 29:5 — clothes and shoe not waxen old (named and quoted)
+- Exodus 13:21-22 — pillar of cloud and fire (quoted in substance)
+- Psalm 105:37 — brought forth with silver and gold, none feeble (quoted; reference guessed as Psalm 105 or thereabout)
+
+## Key quotes
+- "Righteousness is a gift; it is not what you do."
+- "The gospel itself is the power of God unto salvation."
+- "Until you love the people God has sent you to, your mission cannot be fulfilled."
+- "Learn to believe in men."
+- "No matter how you pray, the evil day comes for every child of God."
+- "There is no supernatural without natural assistance."
+- "Do not allow affliction to create a wound in your soul."
+- "When you have developed a wrong mindset, it is not subject to a demon, and it is not simply a demon that you cast out."
+- "Actors do not die."
+- "See every problem as a light affliction."
+- "God is interested in sustaining you more than in provision for you."
+- "His sustainability is the real miracle."

@@ -1,0 +1,33 @@
+# Corrections / uncertain decodes — Queue 431
+Caption quality fair over speech, poor over singing, Pidgin, names and places, with Nigerian English misheard throughout. The teaching was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. Eleven [unclear] markers remain in the body. Significant decodes, rendered by sense unless flagged:
+
+- 00:00:01 — Opening words mid-sentence; rendered from the following clause about regretting in five or ten years.
+- About 00:17 — "a Lorine" decoded as Ilorin, paired with Lagos as relocation options; plausible, not certain.
+- About 04:13 — "topology and yourological nonsense" decoded as tautology and religious nonsense.
+- About 05:24–05:31 — Garbled aside; only the clear "without my permission" portion kept, possible illustration lost.
+- About 06:15 — "Elijah the mosquito bite" kept as heard, likely a joke on the Tishbite.
+- About 08:37 — Choir song lines reconstructed; exact song wording uncertain.
+- About 12:31 — Jezebel's father decoded as a Baal worshipper; exact words uncertain.
+- About 15:23 — "fifty-nine trucks" kept as heard, then fifty tippers and fifty trailers; the first number may be fifty throughout.
+- About 18:16 — "the throne is a ram" decoded as a realm.
+- About 21:54 — A name in the hand-up illustration unintelligible; rendered generically as a man.
+- About 26:52–27:22 — Garbled segment on burial and cancer pictures decoded to its clear sense; exact phrases uncertain.
+- About 32:47 — A friend's name and title unintelligible; rendered "a reverend doctor [unclear]".
+- About 34:28 — "ion" decoded as zoe, eternal life, from context.
+- About 35:45 — "Equinui" decoded as Ekwensu, the Igbo name for the devil, with [unclear] retained.
+- About 35:47 — The object of "power and authority" is cut off; Luke 10:19 inferred and flagged, not asserted as named.
+- About 38:29 — "white wind" decoded as whirlwind; "chariot of" completed from 2 Kings 2:11.
+- About 42:57 — A name in "as [unclear] would say" unintelligible; marked [unclear].
+- About 49:06 — "courage is a advice" unclear; rendered "courage is [unclear]".
+- About 52:15–52:32 — Archbishop Benson Idahosa and Eleganza illustration abandoned unfinished; what Eleganza manufactured is [unclear].
+- About 53:48 — Names in "a gospel according to [unclear]" unintelligible; marked [unclear].
+- About 55:05 — A place or church name unintelligible; marked [unclear] rather than guessed.
+- About 55:56–56:20 — Elder Mathias's name as heard; the house-teaching place names are [unclear].
+- About 56:34 — "pastor bung" rendered Pastor Bung, taken as his familiar short name; spelling as heard.
+- About 59:22–59:42 — Camp, three hundred thousand and sacrifice segment partly unclear; kept cautiously with [unclear] and no invented detail.
+- Place names near the end (Oku, Uhodo, OP junction, Adobalai, Uguay, Total Roundabout, Denbo Roundabout, Salem city, Aku) are phonetic from the captions and unverified; one community name is truncated to "N" in the captions and kept as "N" rather than guessed.
+- About 01:04:17 — Catholic charismatic and Pentecostal aside partly unintelligible; rendered conservatively.
+- About 01:06:50 — "I will kill you before I leave" wording as captioned, final word supplied from context; worth audio verification.
+- About 01:07:19 — "May your career take you" rendered "May He take you" from the preceding sentence; flagged.
+- About 01:09:56–01:10:10 — Closing Anglican church story partly unintelligible and cut off by the end of the recording; rendered to its clear sense only.
+- His father's death is dated Sunday 6 June at 5:30 p.m. when he was eleven; the year is not stated in the captions.

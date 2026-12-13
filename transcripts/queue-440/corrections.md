@@ -1,0 +1,37 @@
+# Corrections / uncertain decodes — Queue 440
+Caption quality fair over speech, poor over singing, Pidgin and names, with Nigerian English misheard throughout; captions begin only at 15:00 and stop mid-sentence at 01:12:54. The teaching was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. Four [unclear] markers remain in the body (two at 46:33–46:56, one at 47:55, one at 01:06:42). Significant decodes, rendered by sense unless flagged:
+
+- 44:12–44:14 — "a minister will equip and come" decoded as "a minister will prepare and come"; "equip" may be literal.
+- 44:27 — "the nonentity useless bagger devil" decoded as "the nonentity, useless beggar devil".
+- 45:28–45:32 — Garbled fragment, meaning not recoverable; omitted as an incomplete line.
+- 45:47–45:50 — "fierce of things that speak in tongue" decoded as "fierce in the things of God and speak in tongues"; exact wording uncertain.
+- 46:33–46:56 — Company and person names in the COVID food-bank story unintelligible (possibly a food company boss); rendered with [unclear] placeholders, the exchange itself clear.
+- 47:25 — "Bishop Jeff" kept as captioned; could be a mis-hearing of another bishop's name, not corrected without evidence.
+- 47:55–48:03 — "a meo gas f" business rendered "a [unclear] gas business"; the six-months and sell-your-land sense is clear.
+- 48:28 — "No temperature" rendered "with no tension"; exact word uncertain.
+- 48:32 — "any prej" decoded as "any pledge".
+- 49:14–49:18 — Village-sand rush rendered in sense; exact wording uncertain.
+- 50:06–50:08 — "30 years they've not dim light for one second" rendered "for thirty years, have not had their light dim for one second".
+- 52:36 — "people like Tony" name as heard, unverified.
+- 52:52 — "hallot" decoded as "harlot".
+- 53:42–54:01 — "Friday V / night vG" decoded as "Friday vigil / night vigil" from context.
+- 55:00–55:24 — Emergency and phone fragments unintelligible as complete sentences; dropped except "you will never remember one verse".
+- 55:52 — "touch my lover" rendered "touch my Lover" (God); could be literal.
+- 57:23–57:26 — "God will punish you until you not even know you're bearing to church" rendered in sense; exact wording uncertain.
+- 58:02–58:07 — Shawarma illustration rendered in sense from Pidgin.
+- 58:25–58:35 — "glo business… bails of okinka" decoded as clothes business and bales of okirika; "glo" may be a brand or shop name.
+- 58:39–58:42 — "salt not the day" rendered "the salt was not there" (Pidgin "salt no dey").
+- 59:39–01:00:04 — The "big baba" is unnamed; the sentence crossing the chunk join is completed as "In fact, the wife was the owner of the calling" from the lone captioned word "calling" at 01:00:00, and the woman/glory referent at 01:00:04 is rendered as heard.
+- 01:00:13–01:00:22 — Samuel and Eli retelling compressed and partly garbled; decoded to sense, wording reconstructed.
+- 01:01:01–01:01:07 — "exemption and excursion" kept as captioned; "excursion" may be a mis-hearing (for example "extraction") and is flagged rather than changed.
+- 01:02:26–01:02:44 — Shop illustration figures (fifteen, two thousand, quarter to four, fifty-something thousand) decoded from garbled numbers; exact figures uncertain, sense clear.
+- 01:03:44 — "carrying BB cross" decoded as "carrying a big cross".
+- 01:06:29–01:06:34 — Phone negation uncertain; decoded as the resident pastor may take/call his phone concerning the baby.
+- 01:06:42 — "Shanahan" hospital name as captioned, marked [unclear], not verified.
+- 01:06:50–01:06:55 — "Sophia" clause unintelligible; dropped, keeping the complete thoughts around it.
+- 01:07:20–01:07:27, 01:10:07–01:10:14 — Fragmentary asides dropped; only the complete clause "There is this witchcraft in the church" kept from the second.
+- 01:07:29–01:08:00 — Vigilante and night-driving passage, including "double traffic" for hazard lights and the Pidgin brake lines, decoded to sense.
+- 01:08:48–01:09:02 — "oracle… ventric code… devalidate" decoded as "auricle and the ventricle… invalidate"; "auricle" is a guess from the anatomy pairing.
+- 01:09:06–01:09:38 — Oxygen and frequencies passage partly garbled; connective wording reconstructed.
+- 01:10:40–01:10:57 — Discharge and Enugu referral sequence compressed; who exactly was discharged or referred is slightly unclear, rendered as heard.
+- 01:12:46–01:12:54 — Final dog clause completed by inference from the stray-dog contrast, since the captions stop mid-sentence.

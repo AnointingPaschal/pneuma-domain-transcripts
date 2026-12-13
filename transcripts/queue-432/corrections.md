@@ -1,0 +1,40 @@
+# Corrections / uncertain decodes — Queue 432
+Caption quality fair over speech, poor over singing, Pidgin, names and place names, with Nigerian English misheard throughout. The teaching was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. Forty-five [unclear] markers remain in the body, concentrated in the Odo community story, the king anecdote and the names of men of God met. Significant decodes, rendered by sense unless flagged:
+
+- 24:54 / 26:46 — "E no go better for religion" decoded from garbled Pidgin; sense confident.
+- 27:21–27:27 — Young men tying a goat to themselves on their bikes; exact image wording uncertain, sense clear.
+- 28:46 — "I was bathing this morning" decoded from "betting"; probable.
+- 29:58–30:07 — Sister exchange rendered as a rhetorical rebuke; exact syntax uncertain.
+- 32:43–32:47 — Papa Hagin, Daddy Kumuyi and Apostle Danjuma decoded from "Papa Hagen… daddy Kumu, Apostle Danuma"; Kumuyi probable.
+- 34:18 — "Canoes" decoded from "Keno"; confident in sense.
+- 35:40 — Land relinquished "in maturity"; possibly "by mutuality/agreement".
+- 36:27 — "Knowledge has puffed up" decoded from "knowledge have fused", from 1 Corinthians 8:1.
+- 37:36 — "Goliath of Gath" decoded from "Goliath of God"; confident.
+- 40:43–40:52 — Village businessman story rendered in sense; exact wording uncertain.
+- 42:51–42:54 — "Go to a cult: Satan initiates children in primary school" decoded from garble.
+- 44:39–44:56 — WAEC decoded from "WK" in the nine-As exam context; confident.
+- 45:53–47:47 — Herbalists, beautiful car and cult decodes; the group burning churches in the North is left unnamed as unclear.
+- 50:18–50:24, 53:26–53:32 — Place and school names (Joy International School, Techview Academy) uncertain, rendered generically or as heard.
+- 54:51–55:29 — David Mark education story: WAEC, NCE, direct entry into sandwich programme decoded; lineage detail rendered in sense.
+- 56:40–01:01:18 — Community and place names largely unrecoverable: Ugani [unclear], Isuzu [unclear], Nsukka territory decoded from "usuka", the Odo shrine and river names marked [unclear]; the Odo speech is partly Pidgin and kept with markers.
+- 01:02:21–01:02:28 — Counselling collar passage rendered in sense.
+- 01:05:55 — "Blessing" decoded from "venison"; uncertain.
+- 01:09:09–01:09:44 — Herbalists locked in a cell and Yorubas/Hausas decoded; moderately confident.
+- 01:10:08–01:14:11 — King anecdote: title, hotel place, greeting, governor's office, pusher and Bishop's name all partly unclear and marked [unclear]; the lizard-and-alligator saying is kept.
+- 01:15:48–01:18:10 — Partner and bag passage, Baba isolation passage and casket wording rendered in sense with markers; CAN and PFN decoded from "K and PF".
+- 01:20:28 — Secret and element-of-faith sentence reconstructed at the chunk join; the cobra sentence was completed across the join from the captions.
+- 01:21:04 — "Giving them 200" kept literal; unit unclear.
+- 01:25:45–01:26:52 — Old man dialogue and buses indicating church reconstructed.
+- 01:31:06–01:31:24 — Two-thousand-naira jump illustration; token wording marked [unclear].
+- 01:35:12–01:35:25 — "Reigning/trending" decoded from "rain"; "I reign in Christ" confident in sense.
+- 01:40:13–01:40:44 — Nsukka decoded from "Usuka"; phone thief sequence reconstructed.
+- 01:42:19–01:43:50 — Village names rendered XYZ; the priest who sent the coaster-bus text is marked [unclear].
+- 01:48:03–01:49:53 — Closing clause and "kill Shammah" wording marked [unclear]; see notes on the Shammah/Benaiah conflation.
+- 01:51:17–01:51:52 — Subscription money origin and banner machine place marked [unclear].
+- 01:53:03–01:55:09 — Names of men of God met left [unclear] and not guessed: Dr Paul, Apostle Dan, Dr John, Apostle Roman and the "John 202" Bible school.
+- 01:57:29–01:58:52 — Salary, fees and envelope figures reconstructed; WAEC decoded from "wife"; society phrase marked [unclear].
+- 02:00:57–02:01:18 — Igboland street passage badly garbled; decoded conservatively, insult wording omitted.
+- 02:04:34–02:05:06 — Domain, Catholic and Pentecostal bank names uncertain; the Faith Foundation name before it was unintelligible and omitted.
+- 02:11:17–02:18:57 — Dr John's surname marked [unclear]; second daddy generalised; "Angel of global flame" kept as heard; "Pastor Dei" decoded as Pastor Adeboye from the Redemption Camp, Papa and forty-day fast context, flagged here because the captions do not spell the name.
+- 02:23:51 — Driver story: building site, "I heard" and "May the Lord bless you" decoded; the Archbishop is unnamed in the captions and not named.
+- 02:27:34–02:29:22 — Gospel-of-grace Pidgin, Bohr theory and helicopter soaring illustration decoded conservatively.

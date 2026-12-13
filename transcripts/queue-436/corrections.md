@@ -1,0 +1,40 @@
+# Corrections / uncertain decodes — Queue 436
+Caption quality fair over speech, poor over singing, Pidgin and names, with Nigerian English misheard throughout. The teaching was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. Twenty-three [unclear] markers remain in the body. Significant decodes, rendered by sense unless flagged:
+
+- 01:36:48 — "erading" decoded as "radiating" (church radiating God's glory); plausible, not certain.
+- 01:40:20 — "capancing" decoded as "all-encompassing" (soteria); sense clear, exact word uncertain.
+- 01:41:15, 01:42:23 — "petting those prophecies" and the camp director quote kept as heard; verbs uncertain.
+- 01:44:47 — Early-80s revival apostle's name unintelligible; marked [unclear], not guessed.
+- 01:46:00 — "His building is not my focus" decoded with negation from context; captions lack the negation.
+- 01:49:12–01:50:03 — Place reached in 35 minutes [unclear]; "IPOP" decoded as IPOB; Pidgin song lines rendered in sense.
+- 01:50:52–01:55:31 — Village/local government names, Pastor John's surname, Bright's full name, town names and the SUV contact name unintelligible; marked [unclear] or rendered generically. "Society for Family Health" and Glo line kept as captioned/decoded.
+- 01:54:32–01:58:01 — "give him night" decoded as give him a knighthood; "agriculture church" as Anglican church; "jangatic" as gigantic.
+- 02:09:19, 02:10:29 — Code-of-conduct objection and "do a bad thing" rendered by sense.
+- 02:13:25 — "Ibrahim Tow" in the skipped political aside possibly Ibrahim Traoré; not asserted.
+- 02:15:33, 02:16:12, 02:19:06 — "grandson of Apostle Kur", "Exagu" and "welcome to EU land" uncertain; all in skipped segments.
+- 02:20:24 — "55 notary" unintelligible; giving-cars sense rendered without the number. "Costa" decoded as Coaster bus.
+- 02:27:17 — Reference spoken as "Matthew 3 verse 35 or thereabout"; quoted words are Matthew 3:17. True reference kept.
+- 02:30:52 — South African prophetess's name uncertain; rendered without a name.
+- 02:38:48 — Babalola fast figures heard as "9030"; rendered generally as "those fasts" without asserting figures.
+- 02:39:00 — Drug names partly uncertain; only codeine and Ghana loud retained.
+- 02:42:45 — Daughter's name "Faithful" kept as heard; may be a nickname.
+- 02:43:24 — "Kinkuma" decoded as Kathryn Kuhlman from context (crusades, evangelist husband, anointing); high confidence, flagged.
+- 02:48:36, 02:51:28, 02:53:42 — Nigerian film high-priest effect [unclear]; prophet's name rendered generically; lunch-box line partly [unclear].
+- 03:00:13 — Reference mis-said as "Isaiah 63:3" while quoting Isaiah 63:9. True reference kept.
+- 03:00:59–03:02:25 — Children's conduct line, "Mummy" name, fowl illustration details partly [unclear].
+- 03:05:39 — "Napak" decoded as NAFDAC.
+- 03:15:19 onwards — "car" decoded as "scar" throughout the wound teaching.
+- 03:17:13 — "invaluable proof" decoded as "infallible proof".
+- 03:20:50–03:22:31 — Food/company examples, "marine kingdom" and a priests/sisters fragment decoded or omitted by sense.
+- 03:27:45–03:29:13 — "Bamenda in Cameroon" probable; guest-minister meeting details garbled and omitted.
+- 03:34:28–03:37:27 — Scar/fire and bishop/university approval stories reconstructed in substance, not verbatim.
+- 03:41:10–03:48:17 — Enugu governor's name decoded as Mbah, probable; bank names (GTBank, UBA, Access, Fidelity, Union Bank, First Bank, OPay) decoded; BMW advert price as heard.
+- 03:53:26–03:56:27 — Daniel castration anatomy heavily garbled; the preacher's claim and pain point kept without uncertain anatomical detail. 2020 helper story kept only in its clear point.
+- 03:59:43 — "more than a conqueror" decoded from a mishearing; context supports it.
+- 04:01:22–04:02:08 — Name joke, Pastor Jo/Chris names and church place uncertain.
+- 04:05:40–04:08:09 — Phone-alert line, Isuikwuato [unclear] and a crusade fragment rendered by sense or dropped.
+- 04:11:47–04:13:06 — Plaza name [unclear]; Mike fragment kept only in clear sense; "pastor Emma" decoded as Pastor Rhema.
+- 04:18:25–04:21:55 — "excursion/escort" is his coined term for God accompanying through trouble; PFN and CAN decoded with [unclear]; "PA" event unintelligible.
+- 04:26:58–04:30:43 — Kaduna [unclear] for buying Bibles; child's name unintelligible; "become a Tanzanian" kept as heard with [unclear], meaning unclear.
+- 04:35:01 — "one mockery" fragment uncertain, kept with [unclear].
+- Skipped-segment names (announcements, testimonies, drama) are approximate in the worker notes and do not affect the teaching text.

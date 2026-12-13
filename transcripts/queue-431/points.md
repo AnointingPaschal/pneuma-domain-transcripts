@@ -1,0 +1,89 @@
+# Notable Points — Operating in Conquering Faith: Courage
+Speaker: Apostle Borngreat Clement · Uploaded 22 May 2025 · Preaching 00:00:00 – 01:10:10
+
+## Points
+- **Patience in the place God opened** — The first years of the ministry had barriers of every kind, but relocating would only have met the same problem elsewhere; a stream God has opened must not be abandoned, because the place will become a ground where people run to.
+- **Elijah knew why he was born** — Israel credited Baal with rain and fertility, so Elijah, without consulting heaven, locked heaven for three and a half years; James mentions it casually, but in 1 Kings he acted from the consciousness of his wiring.
+- **Use the name of Jesus fast** — In an emergency, stop the long "God of Abraham, Isaac and Jacob" formula; its summary is the name of Jesus, and God's people are rapid response agents in the realm of the spirit.
+- **"Before whom I stand"** — Elijah, not born again and under animal blood, knew he stood in God's presence and spoke "according to my word," and the elements responded; New Testament believers, in whom God lives, must stop begging God to come and asking the God of Elijah to send fire.
+- **He lives in you** — Jesus promised never to leave nor forsake His own, so singing "as I come into your presence" shows no consciousness that He already lives inside the believer.
+- **Trace the entry point** — Ahab witnessed the killing of Baal's prophets and said nothing; Jezebel reacted because Baal was her dynasty and altar by which she had penetrated Israel, so the entry point must be traced and dealt with.
+- **A rumour can move a prophet** — Jezebel never met Elijah face to face; her message activated the picture already in his mind from supervising the prophets' deaths, and he ran, because faith and fear both begin with thought and end with action.
+- **The waking dream is superior** — What you see in a sleeping dream must be answered with a superior waking imagination: picture the trucks, the tippers, the trailers and the wedding, instead of running to a prophet who will name a spiritual husband.
+- **Fast for fellowship, not for problems** — It is not by power nor by might; fasting when all is normal is when you hear God, while problem-driven fasting makes you see the problem throughout.
+- **The throne is in your heart** — The throne is not a chair in the sky but a realm, now in the believer's heart, and it can be moved from one location to another.
+- **Delete the past picture with a future picture** — The past is gone but its picture remains; you cannot erase it by force, so create the picture of the future in the same mind until it superimposes itself on the past, for as a man thinketh in his heart, so is he.
+- **Conquering faith, living faith** — The just shall live by faith, and the path of the just shines brighter and brighter, but tonight's subject is faith that conquers situations, not only saving or daily-living faith.
+- **Equip the saints** — Time is short and the rapture may take place at any moment, so the saints must be equipped to do the work of ministry and each man must be responsible for his own growth.
+- **God gives, He does not take** — John 10:10 is Jesus' disclaimer: He came to give life, while the thief steals, kills and destroys, so no death should be laid at God's door and victory starts from settling this verse.
+- **A settled verse makes you stand** — On the ground of the zoe life in the believer, the devil can be commanded out of child, home, business and future, and he must legally check out; God's people are not begging.
+- **Appear to your Ahab** — Obadiah was used to Elijah being carried away by the wind, yet Elijah kept his word and showed himself to Ahab; if you do not appear to the Ahab of your family, nothing will happen, because appearance carries the atmosphere of your realm.
+- **What you see determines your result** — The young prophets saw a whirlwind, but only Elisha saw the chariot; what you see in this kingdom is what determines your result.
+- **Courage drives faith** — You can have faith without courage, but it takes courage to drive the faith you possess; many see things coming by the Spirit yet keep them to themselves because they cannot voice or change them.
+- **Favour of the Lord** — Proverbs 18:22 reads favour "of" the Lord, not "from" the Lord, and "thing" is a translator's insertion; a wife found is good, and a husband should correct his home from that verse.
+- **Faith begins with thought, ends in action** — Choosing a car's colour, price and auction before any money was physically present is how a project of any size is sparked, because as he thinketh in his heart, so is he.
+- **Nine years in the forest** — The church site was thick forest nine years ago and most members left for fear of kidnapping, yet nobody has been kidnapped and people travel to 4:00 a.m. Gym-Tonguing, because this is how faith should rise.
+- **Negative faith and positive faith** — Evil news builds a negative faith and equips you with the enemy's power, while faith cometh by hearing the word of God, so be careful what you hear and read.
+- **"Too much money"** — Three months meditating on Ephesians 3:20 in Jos, holding "able" and "exceeding abundantly," produced a personal light: money God gives will be too much money, and a light handled practically becomes your gospel.
+- **Children of faith** — Young Victor, taught that believers can heal the sick, prayed for his father and brought Elder Mathias into the church; children who have eaten so much of God will manifest in their time.
+- **Water at the gate** — David's three mighty men broke through the Philistines for water from the well by the gate, because the water of exploits is not taken at home and no promised land is empty of giants.
+- **Knowledge drives men** — Do not allow anointing to drive you without knowledge, because you will jam rock; an evil forest nobody enters can become a prayer camp for the man who knows what he knows.
+- **God works with strategy, not masses** — David did not select the three men; courage brought them out, and one daring individual with the structure of Ephesians 6 makes the difference where protest without structure fails.
+- **Cut it from the root** — If a family or city limit is fighting you, go to its seat and break the protocol there, as the charismatic lady fasted to break what no woman had broken before her.
+- **Until God takes you** — A preacher who has not been taken by God tries to preserve his life; what you believe before you start ministry determines whether fear or faith runs in you.
+- **Christ in you cannot be contaminated** — Jesus touched the leper and the leper was cleansed rather than Jesus becoming leprous, and He lives in the believer, so shrines and attacks cannot enter him.
+
+## Scripture references
+- James 5:17 — named and quoted (Elijah prayed and it did not rain three years and six months)
+- 1 Kings 17:1 — read and quoted (before whom I stand; according to my word)
+- Exodus 3:6 — quoted in substance (the God of Abraham, Isaac and Jacob formula)
+- Hebrews 13:5 — quoted (I will never leave thee, nor forsake thee)
+- 1 Kings 18:40 — quoted in substance (the prophets of Baal slain at Kishon)
+- 1 Kings 19:2 — read and quoted (Jezebel's messenger and threat)
+- Zechariah 4:6 — quoted in substance (not by power nor by might)
+- Matthew 14:25 — quoted in substance (Jesus walking on the sea)
+- Genesis 1:2 — quoted in substance (darkness on the deep; the Spirit over the waters)
+- Exodus 14:21–22 — quoted in substance (Moses stretched out his hand; waters a wall)
+- Joshua 3:15–17 — quoted in substance (Jordan stood in a heap; Israel passed on dry ground)
+- Exodus 17:11–12 — quoted in substance (Aaron and Hur stayed up Moses' hands)
+- Proverbs 23:7 — quoted (as he thinketh in his heart, so is he)
+- Habakkuk 2:4 — quoted (the just shall live by his faith)
+- Proverbs 4:18 — quoted in substance (the path of the just shineth more and more)
+- Ephesians 4:12 — quoted in substance (perfecting of the saints for the work of the ministry)
+- John 10:10 — named and quoted (the thief steals, kills and destroys; I came to give life)
+- John 8:7 — quoted in substance (let him first cast a stone)
+- Ephesians 3:20 — named and quoted (able to do exceeding abundantly; too much money)
+- Philippians 4:19 — named and quoted in substance (my God shall supply all your need)
+- Luke 10:19 — quoted in substance (I give unto you power over all the power of the enemy)
+- Romans 4:17 — quoted in substance (calleth those things which be not as though they were)
+- 1 Kings 18:15 — quoted in substance (I will surely shew myself unto him to day)
+- 2 Kings 2:11 — quoted in substance (chariot of fire; Elijah went up by a whirlwind)
+- Hebrews 13:8 — named and quoted (Jesus Christ the same yesterday, and to day, and for ever)
+- Proverbs 18:22 — quoted (whoso findeth a wife findeth a good thing, and obtaineth favour of the LORD)
+- 1 John 4:4 — quoted in substance (ye are of God, little children)
+- John 1:6 — quoted in substance (there was a man sent from God)
+- Genesis 1:26–27 — quoted in substance (man in God's image and likeness)
+- 2 Samuel 23:15–17 — read and quoted (David longed for water; the three mighty men brake through)
+- Romans 10:17 — quoted in substance (faith cometh by hearing)
+- Philippians 3:10 — quoted in substance (that I may know him, and the power of his resurrection)
+- Ephesians 6:13–17 — named and quoted in substance (having done all, to stand; breastplate of righteousness; sword of the Spirit)
+- Matthew 8:2–3 — quoted in substance (Jesus touched the leper and he was cleansed)
+
+## Key quotes
+- "Once you realise why He keeps you on earth, calling on Him that way is a waste of time."
+- "All that 'God of Abraham, Isaac and Jacob' — the summary of it is the name of Jesus. Use it fast."
+- "Your problem is not that you are not born again; you do not know what it means to be born again."
+- "The dream you have while you are awake is superior to the one you have while you are sleeping."
+- "I don't fast because of a problem; I fast for fellowship."
+- "The throne is not a chair; the throne is a realm."
+- "Faith begins with thought and ends with action."
+- "The future picture will superimpose itself on the picture of the past."
+- "God does not take; God gives."
+- "If you do not appear to your Ahab, nothing will happen."
+- "What you see in this kingdom is what determines your result."
+- "You can have faith without courage, but it takes courage to drive the faith you possess."
+- "No promised land is empty of giants."
+- "Do not allow anointing to drive you without knowledge, because you will jam rock."
+- "God doesn't work with masses. God works with strategy."
+- "Until God takes you, you can't preach for Him."
+- "What you believe before you start ministry is what determines whether fear or faith runs in you."

@@ -1,0 +1,87 @@
+# Notable Points — Elements of Conquering Faith: Speed, Secrecy and Surprise
+Speaker: Apostle Borngreat Clement · Uploaded 26 May 2025 · Preaching 00:58:29 – 03:09:09
+
+## Points
+- **Different kinds of meetings** — God is multifaceted, so do not judge a meeting by your own church setting or despise unfamiliar food because you have eaten one thing for fifteen years.
+- **All things are possible to him that believeth** — Luke 1:37 brought him into possibilities, and Mark 9:23 co-opted him in; belief has departments and units inside a general belief in Jesus, and believers differ in what they can actually believe.
+- **Create your own belief system** — God is not the author of confusion, so instead of fighting another man's belief system, build your own, including life and immortality; the young man who entered the forest nine years ago is here today.
+- **Ministry discipline and humility** — He drove back for a counsellee who had come from Port Harcourt, gave him the ministry equation in thirty minutes and dropped him at the park; packaging that cannot commit to such things cannot be blessed the same way.
+- **Faith and imagination** — See and bathe the baby, see the school, the matriculation and the wedding before they happen; Genesis 11:6 shows imagination is a creative tool, but jealousy, unforgiveness, competition and rumour pollute the mind where it works.
+- **What you cannot see, God cannot confirm** — Revelation is stronger than a dream of the night, and the picture held in the mind governs what faith can produce.
+- **Angels have charge over you** — God has spoken Psalm 91:11, so believe it, form your life around it and stop worrying; he has no security, dog or gun, yet no one can come near his gate.
+- **Believe to see** — In the old covenant they saw to believe, as at the Red Sea; in the New Testament we believe to see, and that is the summary of the gospel.
+- **No holy day** — True worshippers worship in spirit and in truth (John 4:23); Saturday, Sunday and Friday are all days, Rome shifted worship to Sunday, and in Dubai the churches meet on Friday.
+- **Christ the standard** — Moses' handover note in Deuteronomy 18:15 and the voice at the transfiguration in Matthew 17:5 both say hear Him only; Christ, author and finisher of faith, is the standard, and preaching without Him is religious bondage.
+- **Elements of conquering faith** — From 1 John 5:4, this is the victory that overcomes the world, even our faith; faith needs courage and taking challenges, as Eleazar and Shammah did, and bitterness from the past makes a man harsh on innocent helpers, as at Bethesda.
+- **Faith has no definition** — Hebrews 11:1 is not a definition of faith, the Bible was not originally chapters and verses, and faith is practical like money.
+- **Element one: speed** — David hasted and ran toward the Philistine (1 Samuel 17:48); faith begins in thought and ends in speedy action, because if you quench the zeal the season will pass, as Gideon, Nehemiah and David's respect for order and loyalty show.
+- **Timing and seasons** — Gifts and calling are without repentance, but there is timing; marital and ministry seasons rotate, land and competition must be read rightly, and the path of the just shines brighter and brighter (Proverbs 4:18) with no used to be.
+- **Saul's armour and five stones** — Men's suggestions can be too heavy to carry; stick to your own catapult, and five smooth stones speak of multiplication and grace, with stones reserved for spiritual children who would kill the other giants.
+- **Respond speedily to God's word** — Speed of acceptability matters, pride makes visiting ministers despise small beginnings, and David waited behind the soldiers in order before he put his hand in his bag (1 Samuel 17:49).
+- **Do not run from the enemy** — David came in the name of the LORD of hosts (1 Samuel 17:45) and spoke back instead of crying; a waiting period is not a wasting period, because God trained him ahead and preparation met opportunity.
+- **Create the picture in advance** — David declared the outcome to Goliath's hearing (1 Samuel 17:46); talk to the mountain about God, not to God about the mountain, for as a man thinks in his heart so is he, and out of the abundance of the heart the mouth speaks.
+- **Bold as a lion** — Christ in you, Moses made a god to Pharaoh, and the righteous bold as a lion: believers are born of the Lion of the tribe of Judah and must not be fearful, seated with Christ in heavenly places and crying Abba, Father.
+- **The battle is the LORD's** — The LORD saves not with sword and spear (1 Samuel 17:47), and an enemy delivered into your hand is crushed, not pampered; the children of Ephraim turned back in the day of battle (Psalm 78:9), so do not drop your equipment.
+- **Element two: secrecy** — Even animals hide by colour and strike from secret; there is a secret behind every anointing, and Samson told his out to Delilah in the valley of Sorek and they shaved his head.
+- **Seven locks, seven things** — Samson's consecration and seven locks are a typology of the seven things the Lamb receives in Revelation 5:12; his head was not cut off, his hair grew again, and God is the God of the second chance.
+- **Letting out the secret invites attack** — Incubation is not Facebook exposure; military and undercover men keep strategy secret, animals hide to strike, and talking too much leaks the water like broken cisterns (Jeremiah 2:13), a GeePee tank with holes.
+- **Element three: surprise** — Combine secrecy with speed and surprise in doing things; David did not tell the army, his daughter's marriage was kept secret, and prophets must not follow politicians.
+- **Seasons of hiding** — Moses was hidden beyond three months and Jesus was hidden in Egypt, but later Jesus stood in Jerusalem and said, I am he, without running; understand the dimension of these things.
+
+## Scripture references
+- Luke 1:37 — with God nothing shall be impossible (named and quoted)
+- Mark 9:23 — all things are possible to him that believeth (quoted)
+- 1 Corinthians 14:33 — God is not the author of confusion (quoted in substance)
+- 2 Timothy 1:10 — life and immortality brought to light (quoted in substance)
+- Genesis 11:6 — nothing restrained from them which they imagined to do (named as Genesis 11 and quoted)
+- Psalm 91:11 — He shall give His angels charge over thee (quoted)
+- John 4:23 — true worshippers worship in spirit and in truth (named as John chapter 4 and quoted)
+- Deuteronomy 18:15 — a Prophet from among thy brethren, hear Him (quoted)
+- Hebrews 12:2 — author and finisher of faith (quoted in substance)
+- Matthew 17:5 — this is my beloved Son, in whom I am well pleased; hear ye him (quoted)
+- 1 John 5:4 — this is the victory that overcometh the world, even our faith (quoted)
+- Hebrews 11:1 — faith is the substance of things hoped for (named in discussion)
+- 1 Samuel 17:48 — David hasted and ran toward the army (named and quoted)
+- Romans 11:29 — gifts and calling without repentance (quoted in substance)
+- Nehemiah 2:17 — come, let us build up the wall of Jerusalem (quoted in substance)
+- Proverbs 4:18 — path of the just shining brighter and brighter (named and quoted)
+- 1 Samuel 17:39 — I cannot go with these, for I have not proved them (quoted in substance)
+- 1 Samuel 17:40 — five smooth stones out of the brook (named and quoted)
+- 1 Samuel 17:49 — David put his hand in his bag (quoted)
+- 1 Samuel 17:45 — I come to thee in the name of the LORD of hosts (quoted)
+- 1 Corinthians 15:19 — of all men most miserable (quoted in substance)
+- Genesis 2:24 — a man shall cleave unto his wife (quoted in substance)
+- 1 Samuel 17:41–44 — the Philistine drew near, disdained David, cursed him by his gods and threatened his flesh (quoted)
+- 1 Kings 19:2 — Jezebel's oath against Elijah (quoted in substance)
+- 1 Samuel 17:46 — this day will the LORD deliver thee into my hand (quoted)
+- Mark 11:23 — say to the mountain (quoted in substance)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted in substance)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (quoted in substance)
+- Romans 4:17 — calling those things which be not as though they were (quoted in substance)
+- Hebrews 13:5–6 — I will never leave thee; the Lord is my helper (quoted)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted in substance)
+- Exodus 7:1 — I have made thee a god to Pharaoh (quoted in substance)
+- Proverbs 28:1 — the righteous are bold as a lion (quoted)
+- 1 Samuel 17:34 — David slew the lion keeping his father's sheep (quoted in substance)
+- 1 John 1:1, 1:3, 1:8 — heard, seen and handled; fellowship with the Father; if we say we have no sin (quoted in substance)
+- Luke 2:52 — Jesus increased in wisdom and stature (quoted in substance)
+- Ephesians 2:6 — seated together in heavenly places in Christ Jesus (quoted in substance)
+- Romans 8:15 — Spirit of adoption, Abba, Father (quoted in substance)
+- 1 Samuel 17:47 — the battle is the LORD's (quoted)
+- Psalm 78:9 — children of Ephraim turned back in the day of battle (quoted)
+- Judges 16:4–6 — Samson loved Delilah in the valley of Sorek (named and quoted)
+- Revelation 5:12 — power, riches, wisdom, strength, honour, glory and blessing (quoted in substance)
+- Judges 16:22 — his hair began to grow again (quoted in substance)
+- Jeremiah 2:13 — broken cisterns that can hold no water (named and quoted)
+- Exodus 2:2 — Moses hidden three months (quoted in substance)
+- Matthew 2:13 — flee into Egypt with the young child (quoted in substance)
+- John 18:5 — I am he (quoted in substance)
+
+## Key quotes
+- "We believe to see in the new, and in the old they saw to believe."
+- "Faith begins with thought and ends up in action, so the action must be speedy, because if you quench the zeal and the fire, that season will pass."
+- "A waiting period is not a wasting period."
+- "There is a secret behind every anointing."
+- "When you let out the secret behind every anointing, you will have issues."
+- "You must combine secrecy with speed and surprise in doing things."
+- "You must understand the dimension of these things."
