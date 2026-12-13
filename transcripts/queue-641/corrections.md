@@ -1,0 +1,32 @@
+# Corrections / uncertain decodes — Queue 641
+Caption quality: poor in singing, tongues and fast speech; fair in slower teaching; several anecdotes, names and figures badly garbled. Significant decodes below; uncertain items flagged, never silently guessed.
+
+- 00:00–08:51 opening prayer is largely "foreign speech" in the captions (praying in tongues); not recoverable and not teaching. Repeated "[laughter]" markers during fervent prayer are almost certainly caption misreads of shouting/fervent prayer.
+- 09:45–29:16 prayer section: "turn it to answer/fire" rendered by sense as "turn it into prayer"; "great mother of red doors" (15:52) = "great month of great doors"; "souling and building" = "soul winning and building". All inside skipped prayer.
+- 31:08 prayer leader says "Psalms 4 verse 8" then misstates "Psalm 8 verse 4"; the text read is Psalm 4:8. Skipped prayer section.
+- 51:35 "team of the morning" — rendered "theme of the morning" by context.
+- 52:08–52:16 good-warfare/prayer-system wording garbled; rendered to his evident meaning.
+- 52:54–53:00 "all his word align to you" — rendered "all His words align for you; if you are able to put it together, it becomes a reality to you".
+- 55:05–55:11 "not by the problem you are passing through that was around the door" — sense preserved, exact wording uncertain.
+- 55:37–55:49 "kind of door I follow in ministry… loafing" passage fragmentary; rendered by sense.
+- 55:49 and 58:20 "You will sleep where I wake up" (both times) — rendered "You will sleep well and wake up well" from the contentment point he immediately develops; exact wording low–moderate confidence, worth an audio check.
+- 56:26 "We can understand for the one you have first" — rendered "Be grateful for the one you have first" from context.
+- 57:02 "You are not indeped" — rendered "you are not indebted, with people saying you must bring the money or else they will jail you".
+- 58:39–58:58 practical-door/Macedonia confirmation wording fragmentary; rendered by sense.
+- 59:03 "telling me this beacon" — land-survey beacon, kept. 59:14 John's words rendered "This is the pastor I told you about".
+- 59:24–59:54 land encounter: 1.6 million figure and mountains clear; "Tony owner" — surname unintelligible, rendered "Tony" only; "three months plus later, it came to pass" supplied to complete the sentence.
+- 59:56–59:58 trailing "Holy Ghost fire / enemy Holy Ghost fire" fragment unintelligible and cut off; omitted, teaching continues at 01:00:00.
+- 01:01:09 pastor's name unintelligible — rendered "a pastor who came yesterday".
+- 01:02:20 "uncausy and orderliness" — rendered "discourtesy and disorderliness"; driving anecdote partly lost, rendered generally.
+- 01:03:57–01:04:22 programme/daddy anecdote: names and ending unintelligible; rendered in faithful outline only.
+- 01:06:50–01:06:57 "respect rapture / global flame" — one [unclear] retained at "his gate or his [unclear]".
+- 01:07:34 "Dennis", 01:11:03 and 01:15:20 "Kalista", 01:25:56 "Mummy Yogi" — names as heard, uncertain. 01:11:07 "human domain" = Pneuma Domain; 01:11:47 "Homer bus" = Hummer bus; Coaster bus kept.
+- 01:10:35–01:10:42 black-suit believer anecdote partly lost; rendered by sense.
+- 01:12:52–01:13:18 place names lost, rendered generally; "Dr. Paul" kept as heard (presumably Dr Paul Enenche, not asserted). 01:13:40 "in the MG" = "in the ministry"; "ponering" = pioneering.
+- 01:15:04–01:18:18 sister's story: institution, fellowship details, bus destination and several clauses lost; rendered in outline with complete sentences, core teaching preserved. Indonesia/Australia/Europe outcome kept as captioned.
+- 01:18:27–01:19:35 pastor/workers'-meeting anecdote and "offices of election" wording partly lost.
+- 01:20:34–01:21:49 drama team, Gideon/wire and standby preachers — details partly lost.
+- 01:22:06–01:24:12 David anecdote, "Daddy encouraged me", lawyer/company/entrepreneurship, Living Faith and "Christ…" (Christ Embassy supplied), financial-grace remarks — several clauses uncertain, rendered in outline.
+- 01:24:47–01:25:44 humility/girl anecdote largely unintelligible; heavily compressed to intelligible points.
+- 01:26:25 "Give me back my child's heart" — possible Matthew 18:3 allusion, not listed as a quotation.
+- 01:26:32–01:27:10 third-person "I listen to Apostle Borngreat yesterday night" passage reconstructed; read as the Apostle re-listening to his own message (see notes.md speaker evidence).

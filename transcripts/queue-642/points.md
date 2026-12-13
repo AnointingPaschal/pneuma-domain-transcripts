@@ -1,0 +1,111 @@
+# Notable Points — The Mission to Rehoboth
+Speaker: Apostle Borngreat Clement · Uploaded 2 February 2026 · Preaching 39:53 – 02:34:55
+
+## Points
+- **Ministry is work and attention to heaven** — The purpose of the church is to express the love of God in practical terms, and ministry is work, discipline and consciousness, working in the light of heaven's template by the consecration tapped into through revelation; he announces a little teaching while praying prophetically, reading Genesis 26 in a month of great open doors.
+- **In Your light we see light** — We excel in the kingdom of light by light: in heaven's atmosphere of light we access light, revelation calms emotional urges toward disobedience, and the soul, the interface between spiritual and physical atmospheres, must be renewed daily, looking not at things seen but unseen.
+- **Transformation is your work** — Romans 12:2 commands the believer not to conform but to be transformed; God supplies the material, and Joshua 1:8 shows meditation inside the book, for what is in the heart extends to the mouth and a man obtains his own success rather than waiting for God to hand it to him.
+- **Hear your own shepherd** — The sheep assigned to a minister hear his voice; if you do not understand a minister he has no calling for you, so do not become his critic, for out of the abundance of the heart the mouth speaks and there is no mere slip of the tongue.
+- **Tattoos, Leviticus and the new creation** — Leviticus was written to the biological, Orthodox Jew, not to the new-creation believer, so do not fight a pastor over a tattoo, even one bearing John 3:16; God Himself says He has graven His people on His palms, and the gospel must not be replaced by personal experience.
+- **Only two ministries** — Scripture knows the ministry of the word and the ministry of reconciliation, not invented deliverance or prayer ministries: signs follow every believer, men ought always to pray, and prayer and deliverance are every believer's mandate.
+- **Genesis 26: do not go down to Egypt** — In a second famine Isaac went to Abimelech at Gerar and was heading for Egypt, repeating Abraham's mistake, but God positioned him to hear the instruction to sojourn in the land, promising to be with him, bless him, perform the oath to Abraham and multiply his seed as the stars.
+- **Genesis 15: fear not, I am thy shield** — God came to Abram in a vision as his shield and exceeding great reward, yet Abram bargained over the child he lacked and Eliezer the steward who would be his heir; believers must learn to hear and receive, for prayer is dialogue, not monologue.
+- **Do not guide God's word** — At the gate Beautiful Peter said, "Silver and gold have I none; but such as I have give I thee," and the ankle received strength: the anointing and the word know their target, so do not try to guide God's word with your own hand.
+- **Every believer a visionary** — Joel 2:28 makes every Holy-Spirit-filled child of God a visionary who dreams and sees, and faith comes by hearing; yet many dreams are only a multitude of daily business, self-generated from media, gossip and bitterness, not attacks or encounters.
+- **Abraham the astrologer** — God brought Abraham forth and told him to look toward heaven because Abraham was an idol-worshipping astrologer from Mesopotamia, used to stars; God speaks to a man in his own background, field and language.
+- **The heavens declare the glory of God** — Psalm 19's plural "heavens" shows heaven is not one, and the physical sky declares God's glory; songs must be meditated on and tested against Scripture, for many songs a man sings do not agree with the original word.
+- **Solomon's wives and rest** — Solomon marrying wives from target kingdoms was in his time the highest wisdom, preventing war, and is a typology of Christ's finished work and rest; Christ opened His arms beyond Israel, and whoever comes into Christ, Chinese, Greek, Scythian or Igbo, becomes a new creation.
+- **Energy in created things** — Whatever God creates carries His energy, which is why men worship trees, seas and stones, corrupted after the fall; God used stars for Abraham because that was his background, giving him, in the Apostle's word, "expo," an area of concentration, so interpretation was quick.
+- **The Magi and the mystery** — The Magi, stargazers, saw Jesus' abnormal star, bowed, worshipped and brought gifts; the mystery hidden from ages is now unveiled, Christ in you, the hope of glory, and Paul counted education and every gain as dung beside knowing Christ.
+- **Righteousness by grace** — Abraham the idol worshipper was located by grace; he believed in the LORD and it was counted to him for righteousness, singular, because he saw Christ, the seed to come through his lineage, not because of anything good he had done.
+- **Christ made unto us** — Of God we are in Christ Jesus, who is made unto us wisdom, righteousness, sanctification and redemption, already and in the past tense; sanctification is not self-effort, and a chosen, bought generation dares exploits because it is chosen, not to become chosen.
+- **The Mission to Rehoboth announced** — Romans 4:16 makes the promise sure to all the seed because it is of faith, that it might be by grace; his topic is "The Mission to Rehoboth," God creating a room in the spirit where the same person, house and bed remain, yet oppression stops and effortless changes appear.
+- **Law, flesh and grace** — Romans 6, 7 and 8 set three laws at work, God's law, the law of the flesh and the law of the spirit of life in Christ; condemnation preaching creates the consciousness of the sin it attacks, so a man must decide between law and grace.
+- **The land is Christ** — Genesis 15:7's land to inherit is not physical land but Christ, the privilege that Christ would come through Abraham; Abraham and Moses were dangerous prophets without "thus says the Lord" or calling names, and a genuine prophet may not look like one.
+- **Obey the written word first** — God repeats to Isaac the same star-and-seed word given to Abraham, and Jesus' word to heal the sick, lay hands and raise the dead still stands; obedience starts from the written word, not from waiting for a room appearance, and whoever can obey Scripture can obey his pastor.
+- **A father's atmosphere repeats** — Isaac repeated Abraham's sister lie over Rebekah, as Abraham had lied over Sarah; be careful what you say about biological and spiritual fathers' errors, pray to escape them and key in positively, for a genuine father wants his children greater than himself.
+- **Affliction shall not rise the second time** — Sarah was seized, but Rebekah was not, an improvement because Isaac is Abraham's seed; Abimelech saw Isaac sporting with Rebekah, and the king's word of protection followed, for where the word of a king is, there is power.
+- **Kings and priests command, not beg** — Revelation 1:6 and 5:10 and 1 Peter 2:9 make believers kings, priests, a chosen generation and royal priesthood, so do not beg the devil for what God gave you; command him to leave your home and he will leave.
+- **Isaac sowed in that land** — Once fear was removed Isaac settled and sowed, reaping a hundredfold the same year; do not stay idle waiting to travel, redeem the time, and look not at things seen but beyond present circumstances.
+- **Four levels of prosperity** — Genesis 26:13 gives the levels: the man waxed great, went forward, grew, and became very great, until he had flocks, herds and a great store of servants and the Philistines envied him; flocks are business centres, herds are staff, and servants are regional and international managers.
+- **The stopped wells** — The Philistines stopped and filled with earth all the wells Abraham's servants had dug, and this is where the sermon proper begins: a generation on mission to Rehoboth must redeem what the enemy filled up in the fathers' generation, improving where the fathers failed instead of fighting on social media.
+- **Much mightier than we** — Abimelech sent Isaac away because "thou art much mightier than we"; enemies recognise the prosperity and might before believers do, as the blessing on Obed-edom reached the palace, and believers in union with Christ, given power and authority, are the mighty ones on earth.
+- **The Holy Ghost never went back** — When the day of Pentecost was fully come the Holy Ghost came and never returned; stop inviting Him as if He were absent and learn partnership with the indwelling Spirit.
+- **Serving and humility** — The grandmother and choir and the toilet-building illustration teach serving and humility in the house of God, for greatness in this kingdom is found in lowly service, not in titles.
+- **Dig again, keep the names** — Isaac dug again the wells of Abraham's days and called them by the names his father had called them, maintaining the nomenclature and ordinances of the kingdom instead of inventing names Jesus never used, like "near-success syndrome" or "the spirit of rising and falling."
+- **Servants dig in the valley** — Isaac's servants, not Isaac, dug in the valley and found a well of springing water; the mandate of the vision is in the hands of those under him, whose duty is to execute while the father instructs, and the herdmen of Gerar strove with them.
+- **Judah breaks the chain** — Judges 1 shows Judah, praise, going up first and Adoni-bezek confessing what he did to seventy kings; when praise is in your mouth you break the chain, but murmuring and complaining mean you have left Judah.
+- **Five points of the mission** — Freely you have received, freely give, and whether in pretence or in truth let the gospel be preached; the mission to Rehoboth, to be preached fully next week, is following the mandate of the fathers, preparing to meet the enemy of your lineage, confronting and enforcing the lineage victory, securing a large room in the Spirit, and naming every encounter for more visitation.
+- **Counselling and consecration** — Pastors must know when their consecration wants to grow and train people who can sit and hear; he deliberately stopped sitting for counselling all last year so his ear could hear for the next generation, for the cure is in the gospel, not in scholastic knowledge, and life is spiritual.
+
+## Scripture references
+- Psalm 36:9 — "in thy light shall we see light" (quoted in substance)
+- 2 Corinthians 4:18 — we look not at the things which are seen (quoted in substance, Paul named; used again later)
+- Romans 12:2 — be not conformed, be transformed by the renewing of your mind (named, quoted in substance)
+- Joshua 1:8 — this book of the law shall not depart out of thy mouth; meditate therein (named, captioned "Joshua 18", quoted)
+- Matthew 12:34 — out of the abundance of the heart the mouth speaketh (quoted in substance)
+- John 10:27 — my sheep hear my voice (in substance)
+- Leviticus 19:28 — the tattoo prohibition (book named, in substance)
+- John 3:16 — named as the gospel text tattooed on a pastor's skin (named only)
+- Mark 16:17 — these signs shall follow them that believe; cast out devils (quoted)
+- Luke 18:1 — men ought always to pray (named, quoted in substance)
+- 2 Corinthians 5:18-19 — the ministry of reconciliation (named with discrepancy as "One Corinthians chapter 5", in substance)
+- Isaiah 49:16 — graven upon the palms of my hands (quoted in substance)
+- Genesis 26:1-4 — famine, Gerar, go not down into Egypt, sojourn, seed as stars (named and quoted; verses 3-4 repeated later)
+- Genesis 26:10 — what is this thou hast done unto us (named by verse, quoted in part; repeated later)
+- Genesis 15:1-5 — fear not Abram, Eliezer, thine own bowels, look toward heaven (named and quoted; verse 5 expounded at length later)
+- Acts 3:1-7 — Peter and John, the gate Beautiful, silver and gold have I none (named, quoted in substance)
+- Joel 2:28 — sons and daughters shall prophesy, dream dreams, see visions (named, quoted in substance)
+- Romans 10:17 — faith cometh by hearing (quoted in substance)
+- Ecclesiastes 5:3 — a dream cometh through the multitude of business (quoted in substance)
+- Psalm 19:1 — the heavens declare the glory of God (named and quoted)
+- Hebrews 12:22 — ye are come unto mount Sion (in substance)
+- 1 Kings 11:3 — Solomon's wives (in substance, not named)
+- Colossians 3:11 — neither Greek nor Jew, barbarian, Scythian (in substance)
+- Galatians 3:28 — neither Jew nor Greek, all one in Christ Jesus (in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (in substance)
+- Matthew 2:11 — the wise men fell down, worshipped him and presented gifts (in substance)
+- Colossians 1:26-27 — the mystery hid from ages, Christ in you, the hope of glory (in substance)
+- 1 Corinthians 2:2 — I determined not to know any thing save Jesus Christ (in substance)
+- Philippians 3:8 — I count all things but loss, and do count them but dung (in substance)
+- Genesis 15:6 — he believed in the LORD; and he counted it to him for righteousness (quoted, repeated)
+- 1 Corinthians 1:30 — Christ Jesus, who of God is made unto us wisdom, righteousness, sanctification and redemption (named and quoted)
+- 1 Peter 2:9 — a chosen generation, a royal priesthood (in substance, later named and quoted)
+- Romans 4:16 — it is of faith, that it might be by grace (named and quoted)
+- Genesis 26:22 — Rehoboth: now the LORD hath made room for us (in substance, topic named; previewed again at the close)
+- Romans 7:19 — the good that I would I do not (in substance; Romans 6, 7 and 8 named)
+- Romans 8:2 — the law of the Spirit of life in Christ Jesus (in substance)
+- Genesis 15:7 — I am the LORD that brought thee out of Ur of the Chaldees, to give thee this land (quoted)
+- Genesis 20:7 — he is a prophet, and he shall pray for thee (in substance)
+- Genesis 20:17-18 — Abraham prayed and God healed Abimelech's house (in substance)
+- Hebrews 12:2 — looking unto Jesus the author and finisher of our faith (in substance)
+- Genesis 26:5-7 — Abraham obeyed my voice; Isaac dwelt in Gerar; she is my sister (quoted)
+- Matthew 10:8 — heal the sick, raise the dead; freely ye have received, freely give (in substance, quoted again at the close)
+- Hebrews 13:17 — obey them that have the rule over you (in substance)
+- Nahum 1:9 — affliction shall not rise up the second time (in substance)
+- Genesis 26:8-11 — Abimelech saw Isaac sporting with Rebekah; he that toucheth this man shall surely be put to death (quoted)
+- Ecclesiastes 8:4 — where the word of a king is, there is power (named, quoted in substance)
+- Revelation 1:6 — hath made us kings and priests unto God (named, quoted in substance)
+- Revelation 5:10 — hast made us unto our God kings and priests (named)
+- Genesis 26:12-14 — Isaac sowed and reaped a hundredfold; waxed great; flocks, herds and servants; the Philistines envied him (quoted)
+- Luke 10:19 — I give unto you power to tread on serpents and scorpions (in substance)
+- Acts 2:1 — when the day of Pentecost was fully come (in substance)
+- 2 Samuel 6:11-12 — the LORD blessed Obed-edom and all his household (in substance)
+- Genesis 26:15-16 — the Philistines stopped the wells; go from us, for thou art much mightier than we (quoted)
+- Genesis 26:18-20 — Isaac digged again the wells and called them by his father's names; springing water; the herdmen strove (quoted)
+- Judges 1:1-7 — Judah shall go up; Adoni-bezek and the seventy kings (quoted and in substance)
+- Philippians 1:18 — whether in pretence or in truth, Christ is preached (in substance, Paul named)
+
+## Key quotes
+- "Ministry is work. Ministry is attention to heaven. Ministry is discipline."
+- "We excel in the kingdom of light by light."
+- "That is why you do not preach your experience; your experience cannot replace the gospel."
+- "The gospel is simple, so, so simple."
+- "Any grace you do not have, do not criticise."
+- "A father's atmosphere is an atmosphere."
+- "You do not beg the devil; you command him."
+- "Anyone who will have a genuine mission to Rehoboth must be that generation that will look out for where the fathers failed and go and improve it."
+- "He did not come and introduce his own thing. He maintained the nomenclature of the kingdom; he followed the ordinances."
+- "When you start murmuring and complaining, you have left Judah."
+- "There is a cure in the gospel."
+- "Life is spiritual."

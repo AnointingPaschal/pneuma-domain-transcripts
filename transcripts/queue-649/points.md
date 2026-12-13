@@ -1,0 +1,90 @@
+# Notable Points — Breaking the Chain of Poverty, Part Two
+Speaker: Apostle Borngreat Clement · Uploaded 8 February 2026 · Preaching 02:40:02 – 04:00:38
+
+## Points
+- **Part two begins** — Last week, in part one, he dealt with the dangers of poverty and the benefit of wealth; now, in the second service, he continues Breaking the Yoke of Poverty, part two, because poverty is one of the things that makes believers compromise their faith fast.
+- **A Pentecostal scam** — Some brethren feel poverty should be a lifestyle, quote Scripture publicly to talk against wealth, and kneel down privately to ask God for an open door; that is a scam, for God is a God of prosperity who wishes above all things that thou mayest prosper, and Deuteronomy 8:18 gives power, wisdom, to get wealth.
+- **Prosperity spreads the cities** — God is not against greatness, and Zechariah 1:17 says through prosperity His cities shall be spread abroad, because it takes money and data to propagate the kingdom; prosperity is only wrong if it takes your heart from God, and a rich man can have a mind full of God.
+- **The poor wise man forgotten** — Ecclesiastes 9:14-15 again: the poor wise man delivered the besieged city yet no man remembered him, because poverty leaves wisdom unrecognised and people run from a poor man; wisdom must be joined with wealth.
+- **More than conquerors now** — Believers are more than conquerors through Christ who died, already now and not only after the rapture, as he argued with a professor; historical prophecies about fathers and gates illustrate that what is spoken over a life must be entered, not postponed.
+- **Company determines prosperity** — Lot also had flocks because he was with Abraham, and John the Baptist's trouble came from leaving his place; if Lot prospered in Abraham's company, much more should the believer prosper in Christ, for he that is joined to the Lord is one spirit, an associate of the God realm.
+- **Principle one: the new covenant** — The first principle of building wealth is to take advantage of the new covenant: though He was rich, yet for your sakes He became poor, that ye through His poverty might be rich; 'was rich' is past tense because you now are the rich, an exchange like parents selling property or taking loans for their children's schooling.
+- **The testator must die** — Hebrews 9 teaches that until the testator dies the word is not effective, so grace became operative from the death of Jesus; the old arrangement rested on animal blood, the new covenant on His own blood, shed for abundance.
+- **Jesus was not a poor man** — Jesus slept in the ship on a first-class couch, men cast lots for His garments because they were worth casting for, Mary and Martha hosted Him with the twelve and followers, and He fed five thousand; the poor-Jesus picture was the redemption journey done for you, and following the Bread of Life, your kitchen should not lack bread.
+- **The value and voice of blood** — The life of every animal is in the blood, blood carries the ordinances of life and speaks, and occult interest is in blood, not flesh; the blood of Jesus speaketh better things than the blood of Abel, whose blood called God and reported his murder, as blood samples in a laboratory report malaria or sugar.
+- **Ye are gods** — As He is, so are we in this world; God said, 'Ye are gods, and all of you are children of the most High,' and Jesus said the Scripture cannot be broken, so godship is formed by the light of revelation, not by having a form of godliness while denying the power.
+- **Christ the end of the law** — 'If thou canst believe' belonged to men under Moses, but Christ is the end of the law to those who walk by faith, and the believer lives from the finished work, not from striving under the old arrangement.
+- **A mother births destiny** — The army general who recited Psalm 91 in an ambush and saw rebels flee as from a vast army was prayed into his destiny by his mother from infancy, her diary revealing each child's future; a mother must birth her children spiritually, and a wife should build an altar for her husband instead of fighting him in the flesh, putting her own name where Israel stands: 'O God of Abraham, Isaac and Linda.'
+- **Handkerchiefs from Paul** — Acts 19:11-12: handkerchiefs and aprons from Paul's body healed the sick because body contact carries intelligence and power though the cloth has none; if hospital blood tests are believed, this should be believed.
+- **Knowledge, not formula** — Paul asks, 'Know ye not?' and John writes that you may know, because born-again people already believe and are born with faith; ignorance is what deals with believers, so study to show yourself approved and pray Ephesians 1:17 for the Spirit of wisdom and revelation, instead of wanting a formula instead of reading.
+- **Educated demons** — The sons of Sceva met an educated demon who stripped seven men naked, saying, 'Jesus I know, and Paul I know'; demons are at different levels and formula objects will not deal with all of them, for inside nakedness makes outside nakedness.
+- **Faith cometh by hearing** — Romans 10:17: faith cometh by hearing, and hearing by the word of God, not by economic news; faith is exercised and built by what you continually hear, so guard your hearing and your borrowing, for loan apps and borrowing to eat keep a man in poverty.
+- **Christ is a realm** — Jesus is the way, the truth and the life, the door and access, while Christ is a room or realm, not a surname; if any man be in Christ, he is in a place birthed by Jesus' suffering, and inside Christ is consciousness of no lack.
+- **Names of God are operations** — Jehovah Nissi, Jehovah Rapha and Elohim are names from manifestations, dimensions or operations of God, and believers should call Him by the operation they want; the believer's body is now His temple, and after the rapture He becomes our temple.
+- **In the beginning** — John 1:1 says 'was the Word' because the Word is now in believers, with the same workability of the Logos; Genesis 1:1's 'beginning' is a personality, inside God, not an era, and inside Christ is no lack.
+- **Trapping angels** — Abraham trapped the three angels with shade, water for their feet, a killed calf, pepper soup and bread; kindness, charity, prayer and benevolence trap angels, and the activation must continue after assistance comes, for ministry must have its own template and originality, not imitation.
+- **Taste and mentality** — David paid for the threshing floor and would not offer what cost him nothing, and bread and wine were carried to Saul, teaching a mentality of cost, taste and giving; a poverty mentality cannot flow with a prosperity anointing, so do not visit without carrying something.
+- **Three things Jesus became** — Jesus became poor that you might be rich, was made a curse that you might come into the blessing of Abraham, and was made sin that you might be called the righteousness of God; Himself took our infirmities, and to suffer again what He suffered is double jeopardy, like still swallowing bitter chloroquine after He tasted vinegar.
+- **Communion, not Holy Communion** — Jesus preached communion practically in John 6, 'Any man that eateth my flesh and drinketh my blood,' and members left because God is strange; 'holy' is a church addition, for the Bible says communion, taken by holy people whom Christ made holy, the veil open and believers walking with open face.
+- **Power, authority and the represented seat** — As He is, so am I; He gave power and authority, and like a commissioner representing the governor, the representative sits on the governor's seat; that is how they entered the forest ten years ago and turned it into a city with no signboard, and John the Baptist, with no signboard or packaging, drew whole Jerusalem despite calling them a generation of vipers, so do not lose your consecration.
+- **The application of life** — The gospel is announcing your benefit: Calvary handled it, and you cannot suffer what Calvary handled; blood sprinkling is kindergarten level, but the postgraduate level is the application of Zoe life, looking into a situation and confessing the life of God inside until the problem shrinks, as Paul shook off the viper in Acts 28 and did not drop dead, for greater is he that is in you than he that is in the world.
+
+## Scripture references
+- 3 John 1:2 — I wish above all things that thou mayest prosper (quoted in substance)
+- Deuteronomy 8:18 — it is he that giveth thee power to get wealth (named and quoted)
+- Zechariah 1:17 — my cities through prosperity shall yet be spread abroad (named and quoted)
+- Ecclesiastes 9:14-15 — the poor wise man delivered the city and was forgotten (quoted)
+- Romans 8:37 — more than conquerors through him that loved us (quoted in substance)
+- Genesis 13:5 — Lot also had flocks (quoted in substance)
+- 1 Corinthians 6:17 — he that is joined unto the Lord is one spirit (quoted)
+- 2 Corinthians 8:9 — though he was rich, yet for your sakes he became poor, that ye through his poverty might be rich (quoted repeatedly)
+- Hebrews 9:16-17 — where a testament is, there must also of necessity be the death of the testator (named in substance)
+- Leviticus 17:11 — the life of the flesh is in the blood (quoted in substance)
+- 1 John 4:17 — as he is, so are we in this world (quoted)
+- Psalm 82:6 — ye are gods, and all of you are children of the most High (quoted)
+- John 10:34-35 — are ye not gods; the scripture cannot be broken (quoted)
+- 2 Timothy 3:5 — having a form of godliness, but denying the power thereof (quoted in substance)
+- Romans 10:4 — Christ is the end of the law (quoted in substance)
+- Hebrews 12:24 — the blood of sprinkling, that speaketh better things than that of Abel (quoted in substance)
+- Genesis 4:10 — the voice of thy brother's blood crieth unto me (quoted; spoken of as Genesis chapter 3)
+- Psalm 91:1 — he that dwelleth in the secret place of the most High (recited in the general's story, in substance)
+- Acts 19:11-12 — handkerchiefs and aprons from Paul's body healed the sick (quoted in substance)
+- Matthew 8:17 — himself took our infirmities (quoted in substance, from Isaiah 53:4)
+- 1 John 5:13 — I write that you may know (quoted in substance)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (quoted in substance)
+- Ephesians 1:17 — the spirit of wisdom and revelation in the knowledge of him (quoted in substance)
+- Acts 19:13-16 — Jesus I know, and Paul I know; the sons of Sceva stripped naked (quoted in substance)
+- 2 Chronicles 16:9 — the eyes of the LORD run to and fro throughout the whole earth (quoted in substance)
+- Psalm 139:7 — whither shall I go from thy spirit (quoted in substance)
+- Romans 10:17 — faith cometh by hearing, and hearing by the word of God (named and quoted)
+- John 14:6 — I am the way, the truth, and the life (quoted)
+- 2 Corinthians 5:17 — if any man be in Christ (quoted in substance)
+- Exodus 17:15 — Jehovah Nissi (named in substance)
+- Exodus 15:26 — Jehovah Rapha (named in substance)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (quoted in substance)
+- John 1:1 — in the beginning was the Word (quoted)
+- Genesis 1:1 — in the beginning God created the heaven and the earth (quoted)
+- Genesis 18:1-8 — Abraham receives the three men (quoted in substance)
+- 2 Samuel 24:24 — David will not offer what costs him nothing (quoted in substance)
+- 1 Samuel 16:20 — bread and wine carried to Saul (quoted in substance)
+- Galatians 3:13-14 — made a curse for us, that the blessing of Abraham might come (quoted in substance)
+- 2 Corinthians 5:21 — made sin for us, that we might be made the righteousness of God (quoted in substance)
+- John 6:53-56 — eat my flesh and drink my blood (named chapter and quoted)
+- Matthew 3:5-7 — Jerusalem went out to John; generation of vipers (quoted in substance)
+- Acts 28:3-6 — Paul and the viper (named as Apostle Paul 28, in substance)
+- 1 John 4:4 — greater is he that is in you, than he that is in the world (quoted in substance)
+
+## Key quotes
+- "Poverty is one of the things that makes believers compromise their faith fast."
+- "They quote Scripture publicly to talk against wealth, and they kneel down privately to ask God for an open door. That is a scam."
+- "God is not against prosperity, but it is only wrong if prosperity will take your heart from God."
+- "Through prosperity His cities shall be spread abroad."
+- "Though He was rich, yet for your sakes He became poor, that ye through His poverty might be rich."
+- "A mother did not only birth a child physically; she also birthed him spiritually."
+- "Ignorance is what deals with believers."
+- "Faith cometh by hearing, and hearing by the word of God."
+- "Christ is a room, a realm, not a surname."
+- "Inside Christ is consciousness of no lack."
+- "A poverty mentality cannot flow with a prosperity anointing."
+- "The gospel is announcing your benefit: Calvary handled it, and you cannot suffer what Calvary handled."
+- "Greater is he that is in you than he that is in the world."

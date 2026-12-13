@@ -1,0 +1,31 @@
+# Corrections / uncertain decodes — Queue 648
+Caption quality: very poor over worship and tongues (unintelligible fragments, nothing guessed); fair-to-poor in the teaching, with Nigerian English names, places and figures badly misheard. Every sentence was decoded by sense; 21 [unclear] remain where truly unintelligible, mostly proper names.
+
+- 11:34 "human domain" = Pneuma Domain (confident, standard mishearing; skipped prayer).
+- 17:10 "eventually" = "effectual" in 1 Corinthians 16:9 (skipped prayer).
+- 24:23 reference garbled as 1 Corinthians 1:4; verse read matches 1:24 (skipped prayer).
+- 39:37 "more wisdom upon a set man" = "more wisdom upon God's servant" (probable; skipped prayer).
+- 53:16 Announced "Genesis 13 verse number four" but Genesis 13:5 is quoted and expounded throughout; kept as announced, flagged as a possible mis-citation or caption mishear.
+- 54:10 "Pastor Bungry is now a demon" decoded "Pastor Borngreat is now a demon" from context.
+- 54:36 "flocks company" completed to the standard Genesis 13:5 wording.
+- 55:02 "Abraham on two reason in practical" decoded "for two reasons in practical terms"; the two reasons are never enumerated.
+- 56:29 A name in the same-womb twins illustration is unintelligible; marked [unclear]. A daughter's name rendered "Faithful" (56:58) is a probable decode, uncertain.
+- 57:45–58:59 Hotel, area and nightlife names partly unintelligible; [unclear] retained; "Barak Junction" decoded "Barrack Junction"; "This is your man" decoded "This is your land" (uncertain).
+- 59:06 "brethren misleading living faith entirely" kept close to captions; sense uncertain.
+- 59:37 "Grace of feminist" decoded "grace of firmness" (skipped impartation declaration).
+- 01:00:36, 01:01:35, 01:03:17 ("sination"), 01:03:57, 01:07:27, 01:08:27, 01:08:44 (spiritual father's name), 01:09:02, 01:09:15 — unintelligible words or names; [unclear] retained, never guessed.
+- 01:02:02 Wife/husband-phone illustration partly garbled; reconstructed to complete sentences, sense approximate.
+- 01:02:31 "take them to shine" decoded "to a shrine" (child dedication context).
+- 01:05:08 "necimously" decoded "anonymously".
+- 01:06:19 "8 million spent in four days" — currency unstated in captions, presumably naira equivalent; kept as spoken.
+- 01:06:54 Barber illustration: "$45 converted… almost $60,000" decoded "barbered with almost 60,000 naira"; "bright style" kept as spoken.
+- 01:13:21 "Don't cut small from your predecessor" decoded "Do not cut yourself off from your predecessor" (sense clear, exact verb uncertain).
+- 01:15:10 "wish your father is dang" decoded Dangote (plausible, not certain).
+- 01:16:14 "Sambisa / Baysa" decoded Sambisa Forest / Bayelsa (sound-alike joke).
+- 01:16:46–01:18:50 Dr Paul anecdote: surname, roles and place names garbled; kept generic or [unclear], no identity invented; "Global Flame" kept as heard.
+- 01:21:54 "auction of God" decoded "unction of God".
+- 01:25:20–01:26:07 Office-immunity illustration: one noun [unclear]; "do char" decoded "do charms"; "anti-govern covenant" decoded "anti-covenant".
+- 01:27:08 Madness-junction names partly [unclear]; "meniccus/cocus… cerospinal fluid" decoded meningitis / coccus bacteria / cerebrospinal fluid.
+- 01:31:00 "moving around like full knees" idiom lost; [unclear] retained.
+- 01:33:26 "storm of blood" kept as heard; meaning unexplained.
+- 01:34:58 Biting/buying aside unintelligible; skipped as prophetic aside, not teaching.

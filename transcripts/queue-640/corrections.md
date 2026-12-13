@@ -1,0 +1,39 @@
+# Corrections / uncertain decodes — Queue 640
+Caption quality: fair in the teaching passages, poor in singing, fast and shouted passages and in names, places and figures. Nigerian English and Pidgin are misheard throughout. Every sentence was decoded by sense; the significant uncertain decodes are listed below. [unclear] count in the body: 0. Nothing below was silently guessed: wholly unintelligible fragments were rendered by clear sense or dropped where they carried no recoverable meaning, as noted.
+
+- 42:32 "Ecclesiastes 19:14 to 18" — Ecclesiastes has twelve chapters and the quotation confirms chapter 9; rendered Ecclesiastes 9:14-18. Verses 14-16 are the ones read aloud.
+- 43:56–44:00 a word in "embrace religion … as against the system of God" is unintelligible and dropped; sense kept.
+- 44:16 "power to get well" — rendered "power to get wealth" (Deuteronomy 8:18).
+- 45:34–47:12 Kaduna flight illustration: "Kadona/Kona" decoded as Kaduna; hotel, 7 a.m. flight moved to 3:45 p.m., 405,000 against 300,000, about 700,000 total, kept as heard. Airline name, departure city and some details unintelligible and rendered by sense without inventing names.
+- 47:52–47:57 gospel musicians' names unintelligible; rendered without names rather than guessing. Port Harcourt and Jos decoded from context; 16 million per private-jet trip as heard.
+- 49:22–49:38 pride passage partly garbled; decoded by sense.
+- 51:20–51:32 "Sulivan Chinu / Chim Avenue" decoded as Sullivan Chime / Chime Avenue (former Enugu governor); high confidence from context, flagged.
+- 52:51–54:26 successive governors, AC and Glass Cathedral passages partly garbled; names not given in captions and not supplied; figures and the cathedral point kept by sense.
+- 55:11–55:23 "rock" decoded as "rug" laid before he comes downstairs; uncertain furnishing word.
+- 56:06 "Accuse not a servant" is a stray line from Proverbs 30:10 read by mistake before correcting to Proverbs 22:9; not taught on and omitted.
+- 58:03–58:44 key, kitchen and freezer stinginess lines partly garbled; decoded by sense (never wanting a locked key; matched each other in that aspect).
+- 59:31–59:44 "throw it off", Middle Belt and "one of your god is food" wording uncertain; rendered by sense as his stand on feeding visitors and food as a god where he comes from.
+- 01:00:22–01:00:30 "not through right ping" decoded "not through fighting"; "we don't use God, we use love" decoded "we do not use a gun; we use love"; both uncertain.
+- 01:02:15–01:02:44 stingy-pastor anecdote: place name and some words unintelligible; decoded conservatively without the place name.
+- 01:05:22–01:05:46 Ecclesiastes reading caption-garbled; restored to standard Ecclesiastes 9:14-15 wording.
+- 01:09:12–01:11:46 motor-park owner, Zenith bank, American man and campus story names/details partly unintelligible; rendered by sense without guessed names.
+- 01:12:20–01:12:27 "winchmen" decoded "winch-man spirit"; "put to a wizard" decoded "turned into a wizard".
+- 01:14:04–01:16:19 names "Tony", "Admore" police station, borehole, batcher and "Kalista" street spellings uncertain; kept as heard or by sense.
+- 01:17:22–01:18:38 child deliverance anecdote and white-visitors ending partly unintelligible; decoded minimally by sense.
+- 01:25:21–01:26:34 town name and Benin City lines partly unintelligible; rendered by sense.
+- 01:28:17–01:30:46 GDP figures as spoken: Africa 2.7 trillion, Canada 2.6 trillion and about 44 million people, Japan 4.7 trillion (caption "47 trillion", he says double Africa), America 27 trillion, Germany 4.7 trillion; kept as his spoken claims, not corrected.
+- 01:33:47 caption "Clement is gone" uncertain in context and not used for speaker identification; name omitted there.
+- 01:34:23 "system where you can be poor" decoded by sense as a system where you cannot be poor, from the contrast with Africa; flag for audio check.
+- 01:41:31–01:41:47 a politician's name called by the congregation is unintelligible and not guessed; rendered generically.
+- 01:46:47 civil-service mentality line decoded by sense.
+- 01:53:38–01:53:48 "new every moment" is his paraphrase of Lamentations 3:22-23 ("new every morning"), kept as his illustration and listed as paraphrase.
+- 01:56:57–01:57:02 caption assigns "redeeming the time" to Ephesians 5:17; standard text has it in verse 16, with verse 17 on understanding the will of the Lord; both given in standard wording.
+- 02:00:08–02:00:53 Christ Embassy hug ("hulk", "frontal attack") and "know your mubin" decoded by sense as a frontal hug and knowing your consecration.
+- 02:06:15–02:08:14 pharmacy advice, wife's suitors and her father's wealth partly garbled; only the clear sense kept.
+- 02:10:03–02:12:35 grandmother, childhood food names and the malleability food illustration largely unintelligible; sense (simple childhood food, eating on the floor, dough turned and softened) kept without invented food names.
+- 02:17:09–02:17:40 disciplined saving of 15,000 in three months and university decoded by sense; exact words uncertain.
+- 02:21:46 "rush into queso" decoded as rush into a court case; probable.
+- 02:29:58 "Bon didn't come to Africa" decoded as Bonnke did not come to Africa empty-handed, completed across the chunk join at 02:30:00.
+- 02:31:03 "Zechariah 11:17" corrected by the preacher himself to Zechariah 1:17 at 02:31:59; rendered 1:17. The wrong text first read (Zechariah 1:7) is omitted as reading confusion.
+- 02:33:51–02:34:13 "Joanna the wife of chooser" decoded as Joanna, wife of Chuza, Herod's business manager; one unintelligible word dropped.
+- Skipped-segment scriptures (Psalm 107:1, Proverbs 23:18, Isaiah 60:11, 2 Thessalonians 3:2, Psalm 105:24 named as "105:4", Numbers 6:24-26) were used in prayer, worship or benediction, not teaching, and are therefore not in the scriptures list; the Psalm 105 verse-number mismatch is noted here for completeness.

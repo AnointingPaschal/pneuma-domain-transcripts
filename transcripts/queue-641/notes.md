@@ -1,0 +1,26 @@
+# Notes — Great Open Doors: A Door Opened of the Lord (Queue 641)
+- Video: GFV9e0C6yIQ · Uploaded 2 February 2026 · Duration 01:28:39 (5319s) · Title as uploaded: "DAY 1 FEBURARY GYMTONGUING WITH APOSTLE BORNGREAT CLEMENT" · https://www.youtube.com/watch?v=GFV9e0C6yIQ
+- Speaker: Apostle Borngreat Clement. Evidence: the uploaded title; the prayer leader before the teaching leads thanksgiving for Apostle Borngreat Clement in the third person (40:57), showing he is not yet the one speaking; the teacher then says he declared the month's theme in "the first service yesterday" (52:44), speaks of "my members" (01:05:07), recounts gaining his first member on the first day he viewed the Salem City land ten years ago and an earlier encounter about ministry land (58:58–59:56), and speaks as founder of the January project, standby preachers and workers' meeting discipline. At 01:26:32 he speaks in the third person about listening to "Apostle Borngreat" the night before; read in context as re-listening to his own message so the anointing can form his human spirit (see corrections.md). References to "Daddy" and "what I learned from Apostle" are to his own spiritual father.
+- Teaching start: 00:51:23 — "Second Corinthians chapter 2 verse number 12. It is a serious month, and I want us to see one or two verses as we pray in line with the theme of the morning." Everything before is opening prayer, worship singing and led intercessory prayer points.
+- Teaching end: about 01:27:26 — "Who is blessed this morning? I am blessed." After that only led declaration and prayer over doors, prophetic declarations and a closing assignment announcement to the end of the captions (01:28:34).
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality is poor in singing, tongues and fast speech, fair in slower teaching, and poor in several anecdotes, names and figures. Body words: 5247. [unclear] count: 1.
+
+## Skipped segments (not transcribed)
+- 00:00–08:51 — opening prayer, largely tongues and unintelligible in the captions.
+- 08:54–09:45, 13:11–13:43, 24:48–26:00, 29:20–31:06, 39:14–40:57, 44:47–46:45, 49:35–51:19 — worship and praise singing, including thanksgiving for February.
+- 09:45–29:16 — led intercessory prayer points with call-and-response: thanksgiving for great open doors; wisdom to keep in step with the Holy Spirit; grace and wisdom for PDM members' discipline and consecration; more intercessors stirred up; focus on soul winning and soul building; God's help over ministers globally. Scriptures read only as prayer anchors (Psalm 136:1, Ephesians 1:18, James 1:5, Acts 12:5, Mark 16:15-16, 2 Chronicles 20:4) are not teaching scriptures and are not in the scriptures list.
+- 31:06–49:35 — further led intercessory prayer: peace over Nigeria, labourers among Nigerian youths, shattering evil systems against Nigeria, thanksgiving and mighty supply and a fruitful season for the Apostle. Prayer-anchor scriptures (Psalm 4:8, Luke 10:2, Isaiah 25:7, 1 Timothy 2:1, Philippians 1:19 with 4:19 echoed, Acts 14:17) are likewise not teaching scriptures.
+- 53:25–54:22 — media-team correction aside (Corinthians projected as Chronicles; ministry as teamwork); general talk, not teaching.
+- 57:15–58:03 — led prayer point for great open doors, with congregational praying.
+- 01:00:42–01:01:08 and 01:09:23–01:09:37 — sung repetitions; the spoken scripture quotation and teaching point are kept once.
+- 01:07:42–01:07:47 — brief prophetic declaration; 01:14:55–01:15:03 — "I love Jesus" call-and-response; 01:21:52–01:22:05 — led repeat declaration of 1 Corinthians 16:9.
+- 01:27:27–01:28:34 (end) — closing led declaration and prayer over doors of favour, blessings, encounters and lifting, prophetic declarations and announcement.
+- Throughout: audience "amen/yes sir/hallelujah", applause, laughter and call-and-response removed; only the preacher's words kept.
+
+## Gaps and uncertainties
+- The teaching occupies only about the last 36 minutes of an 88-minute Gym-Tonguing recording; the first 51 minutes are prayer and worship, which is why the body is shorter than the duration suggests.
+- Join at 01:00 checked: the Holy Spirit revealing things (end of the 30–60 minute span) flows directly into "You can enjoy this aspect of His ministry" (01:00:00).
+- 1 [unclear] marker remains: what he approaches besides "his gate" (01:06:55).
+- Several anecdotes are badly garbled in the captions and are rendered as complete sentences in faithful outline only: the programme and daddy anecdote (01:03:57–01:04:22), the sister's story (01:15:04–01:18:18), the David and financial-grace passage (01:22:06–01:24:12) and the humility anecdote (01:24:47–01:25:44). Names as heard (Tony, Dennis, Kalista, Mummy Yogi, Dr. Paul) are flagged in corrections.md.
+- Revelation chapter 3 is named only to be distinguished from 1 Corinthians 16:9; no verse is specified, so the scriptures entry uses Revelation 3:8, the chapter's open-door verse, and says so. "Give me back my child's heart" (01:26:25) is a possible Matthew 18:3 allusion, not quoted as scripture, and is not counted as a used scripture.
+- The display title is derived from the teaching theme (great open doors; a door opened of the Lord), as the uploaded title is service boilerplate.

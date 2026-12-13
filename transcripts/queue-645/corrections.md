@@ -1,0 +1,124 @@
+# Corrections / uncertain decodes — Queue 645
+Caption quality: fair in the teaching passages, poor in singing, fast and shouted passages and in names, places and figures. Nigerian English and Pidgin are misheard throughout, with two short caption gaps (about 41:31-41:39 and 01:14:36-01:14:53) bridged by sense. Every sentence was decoded by sense; the significant uncertain decodes are listed below. [unclear] count in the body: 10. Nothing below was silently guessed: wholly unintelligible fragments were marked [unclear] or dropped where they carried no recoverable meaning, as noted.
+
+- ~20:18–20:21 "the God that gave them real is now B" rendered "the God who gave them rain is now Baal" (sense from context).
+- ~21:17–21:19 "giving you Johnny Mercy" rendered "journey mercies".
+- ~22:19–22:28 "I'm taking my time to do a serious because the teaching miss thing" rendered "I am taking my time to do a serious teaching, missing some things, so that you can have understanding why Elijah's emphasis is on the rain" — wording uncertain, sense clear.
+- ~23:40–23:44 "let's go to [place]" — place name unintelligible; left as [unclear] in the text.
+- ~24:24 / theme line: "let the servant stay" (captions also "stren the servant") — consistent throughout.
+- ~25:25–25:32 Deeper Life illustration: captions "You hear me? I'm trying to emphasize on holiness and righteousness. I will preach Christ and go my way" rendered with negation ("I am not trying to emphasise holiness and righteousness; I will preach Christ and go my way") by sense of the paragraph (he does not change his message per audience). Flag: negation inferred.
+- ~26:25–26:27 "christologologist" rendered "Christologist" (his coined self-description).
+- ~26:41–26:55 figures: hall "getting to 11 million", his funds "about 600,000" on return — kept as spoken; currency unstated (presumably naira).
+- ~27:25–27:35 "failed by raven" = fed by ravens; "Zarapath" = Zarephath.
+- ~27:48–27:56 place names "Baya/Baysa… Abak" rendered "Bayelsa… Abakaliki" — plausible Nigerian locations, NOT certain. Flagged: may prefer [unclear] or keep with flag.
+- ~28:01 "frying of aar" rendered "frying of akara"; "what raven was bringing was chicken" kept as spoken.
+- ~28:21 "Noadiah" = Obadiah (1 Kings 18); ~28:28 "moose" = mules.
+- ~29:25 "with your BC" = with your BSc; shoe-making illustration kept.
+- ~30:10 "We're in Salem city" — dropped; rendered only "our environment here is a valley system" (place name uncertain).
+- ~30:51–30:57 "man camel" = Mount Carmel; "beating point" = meeting point; "deception he gave" kept (he means Elijah drew them onto his ground).
+- ~32:09 reference "Galatians 3 4:1" garbled — content is Galatians 3:1 + 3:3 (see scriptures).
+- ~32:52 "Some of you were hit too small" rendered "when you are hit, too small, your confession changes" — sense: a small hit changes confession.
+- ~33:02 "our God is a traveler" rendered by Daniel 3 sense ("our God is able to deliver us"); "Nep" = Nebuchadnezzar.
+- ~33:45 "giving expert to Colossian church" rendered "giving exposition to the Colossian church".
+- ~34:03–34:16 "agabal zone" = agape zone; "filio" = phileo; "agger petroleia" rendered "agape through emotions" (wording uncertain); "holocat Christian… not have cast" left as two [unclear] in the text.
+- ~34:34 "channel your ag through the failure" = channel your agape through phileo.
+- ~35:03 "when you do your wife" rendered "when you touch your wife"; ~35:35 "leave the prayer set to her" rendered "leave the prayer, attend to her"; ~35:45 "I can't pay for you" kept as spoken, sense uncertain.
+- ~37:46 "DMG building" — in skipped exhortation; not decoded.
+- ~39:52 "on the Abra" — cut off at span end; left to next span.
+
+- 40:03 "something is stinging you" rendered "the Lord is stirring you" by sense; uncertain.
+- 41:03–41:16 garbled ("this battle we climbing up the mountain… I don't serve the god of the valley") rendered by sense; speaker attribution of the quoted resolve (God/Elijah) unclear in captions.
+- 41:31–41:39 caption gap (no lines); sentence bridged.
+- 41:41 "not agreeing to the temp" rendered "not agreeing to the terms"; uncertain.
+- 41:55 "Balam services the god of the mountain. When Bala came" rendered Balaam served/climbed mountain to set altar (cf. Numbers 22–23 high places); "Bala" = Balaam.
+- 42:10 "in nine they serve the god of the sea" rendered "in Nineveh"; uncertain (could be a place-name mishear).
+- 43:51 "Dr. Chuku" name uncertain (skipped prophecy segment).
+- 46:52 "take note where my team come from" rendered "take note where my teaching comes from"; uncertain.
+- 48:30–48:35 skipped healing segment names/place garbled (see above).
+- 50:14 "proition" = brook Kishon (1 Kings 18:40).
+- 51:59–52:10 "prophetic advantage… cash out before you" rendered by sense; illustration compressed.
+- 52:24 "camel" = Carmel throughout (place of prayer); "camel conscious" = Carmel-conscious.
+- 53:56 "rodment" = rudiments; 54:01 "physical prophet or bear" = prophets of Baal. "Ba/Bed/B" throughout = Baal.
+- 54:38 "four bar of water / four gallon" rendered as spoken (barrels/gallons); scriptural detail differs, kept his words.
+- 55:17 "conjured the elements… four baron" rendered barrels representing four winds; his wording kept in sense.
+- 56:01–56:09 singing illustration garbled ("use that song first… small small for God") rendered by sense.
+- 58:59 "throne of an angel of the Lord told John" split into Hebrews 4:16 + Revelation 4:1 by sense; caption conflates.
+- 59:05 "come up either/Ederah" = "come up hither" (Rev 4:1).
+- 59:33 "Don't Allah stay like that and in December" rendered "don't allow it to stay like that until December"; uncertain.
+- 60:24 "fasting in the ODA" rendered "fasting in the other year" (i.e. previous year-end); uncertain.
+- 60:39 "roashana… rash oana" = Rosh Hashanah. His calendar claims (August end of old year, Israel five months in) rendered as spoken, not verified.
+- 61:17–61:35 general/Israeli soldiers guarding story: "time of general" (name missing in captions), "Niger state… still dirty today" rendered "still there today"; names/details uncertain, kept vague as captions allow.
+- 62:01 "betting position" throughout = "birthing position" (context: hospital birthing positions, birthing tub "bing tub", travail). Applied consistently, including 74:13 "bing posture" and 74:30 "betting position".
+- 63:38 "lie down in muary" = mortuary.
+- 64:04 "king of bride" = king of pride.
+- 64:49 "talk to the you in you" kept as spoken (self-talk).
+- 66:41–66:47 Psalm 34:5 rendering ("faces were brightened… illumination that come time you go to the altar") by sense.
+- 67:23 "closure" kept as spoken (seclusion/closed place sense).
+- 68:17 "steel worship" rendered "still worship"; uncertain.
+- 68:37 "What a power them up" rendered "What a power."
+- 69:07 "four prophets of B" rendered "prophets of Baal" (number likely mishear; 450 in text — not inserted).
+- 71:23 "who come home 11:12 to drink tea" illustration garbled; rendered minimally, uncertain.
+- 71:32 "a buns a" rendered "I am on a fast" by sense; 71:42 "piece of gran" = piece of groundnut (Nigerian English); uncertain but plausible.
+- 73:41–73:47 "servant took mercy to the king that are your child" rendered without final clause; garbled.
+- 74:36–74:53 caption gap (~17s, no lines) between "fight the manifestation of those things" and fasting illustration; bridged.
+- 75:59–76:17 Ibadan pastor illustration names garbled: "ministry of Oli Johnson. Pastor Olson in a badon… brother Martin Johnson… pastor B" — rendered without uncertain proper names except "a pastor in Ibadan", "Brother Martin", "Pastor B"; do not publish guessed names. "Nigerian television authority" kept in sense as early Nigerian television.
+- 76:57 "CCM prayer / CCM watch" kept as spoken (ministry prayer programme name, expansion unknown). "Jim Ponging/Jim Tonkin/gym-tonguing" rendered gym-tonguing (ministry term per context).
+- 77:29–77:40 "make a proof of your training and ministry. Blame religion. I treat all those religious church out there. That church thing don't expire" rendered by sense ("has expired"); uncertain.
+- 78:03 "where the Lord can be tamed" kept as spoken; sense uncertain (possibly "obtained/attained").
+- 78:11 "went to Jesus" = went to Jezreel; 78:24 "entrance of Jess" = Jezreel.
+- 78:33 "Philip at Ao" = Philip at Azotus (Acts 8:40).
+- 78:40 "transportation system was wed" rendered "was the whirlwind"; "white wind" throughout = whirlwind.
+- 78:53 "mocking Elisha" kept as spoken (sons of prophets); scriptural mocking scene is 2 Kings 2:23, kept his conflation without correction in body.
+- 79:00 "carry mountain" rendered "carry the mantle" by sense; uncertain.
+- 79:25 "call it opu" — local-language word for whirlwind unintelligible in captions; rendered "[unclear]" (sole [unclear] in the text).
+- Numbers/figures kept as spoken: ten million/five hundred thousand illustration, thirty-two years of Tuesday prayer teaching, three hours ahead, ten years following, seven days fast announcement, six months army training.
+
+[unclear] count in the text: 5.
+- 01:22:46–01:22:55 "second Bible device… head frame" — rendered by sense as seeing his second phone for the first time after 40-plus minutes; exact words uncertain, no [unclear] used.
+- 01:23:34 "enter circle" / 01:23:40 "that moment you be taking like this" — rendered by sense (a place in the realm; phone was there unseen); uncertain.
+- 01:24:05–01:24:08 place they drove the cow from — caption broken ("all the way from they drove the car from"); place omitted, no [unclear] used.
+- 01:26:48 "prayer bring utterliness"; 01:26:52 "prayer pale and tame and colonize your body"; 01:26:57 "spiritual installation and constellation of the ordinances" — rendered "orderliness", "tames and colonises your body", and kept "installation and constellation of the ordinances" as spoken; first two uncertain.
+- 01:27:33 "for the Lord God important" — likely "for the Lord God omnipotent" (Revelation 19:6 phrase) in a hallelujah-song aside; omitted with the aside.
+- 01:29:46 "pastor Fedina" / 01:30:14 "honorable barister federan" — name of the Honourable Barrister uncertain; rendered "Honourable Barrister [unclear]" twice (2 of the 5).
+- 01:29:55 "doing his master in UN" — university name uncertain (possibly UNN/UNIBEN or similar); rendered "doing his master's degree" with institution omitted.
+- 01:30:03 "I was in Robert" — place (possibly a shop/area name) uncertain; rendered "I was somewhere".
+- 01:35:40 "my daughter. Okay. Chuku Lillian or Elen" — name uncertain; rendered "my daughter [unclear]" (1 of the 5).
+- 01:35:55 "no ker" — rendered "no keke" (tricycle) by sense.
+- 01:36:13 "they using a certain cell meeting" / 01:36:19 "first fruit of a city called Akai" — rendered by sense; Achaia is a region, preacher said "city", kept as spoken.
+- 01:37:18 "we're renting it to the ministry of the saint" — rendered "we are given to the ministry of the saints"; uncertain.
+- 01:37:42 "the pasadening brethren" — rendered "the backslidden brethren" by sense; uncertain.
+- 01:38:13 "they don't go to mandala" — place/word uncertain; rendered "they do not go anywhere".
+- 01:40:52 "Tony and Mommy Yogi" — names of a couple likened to Aquila and Priscilla; uncertain, omitted from the text (Aquila and Priscilla kept).
+- 01:42:15 "he said I will no longer see you except at the feet of Jesus" — kept as spoken; cf. Acts 20:25.
+- 01:43:22 "we didn't know AI is your man" — name of his connection uncertain; rendered "[unclear] is your man" (1 of the 5).
+- 01:43:31 "you from madame state mica" — state of origin uncertain; rendered "you are from [unclear] State" (1 of the 5).
+- 01:43:44 "canceling don't start" — garbled; omitted, sense kept (colleague called, case dropped, still call for prayers).
+- 01:44:22 "Alexander the great de" — likely "Alexander the coppersmith did me much evil" (2 Timothy 4:14); rendered "mentioned Alexander by name" only, surname/deed not asserted.
+- 01:45:14 "live in divine" (cut off) — rendered "live in divine health" from the terminal-case illustration that follows; fairly confident but flagged.
+- 01:45:27 "doctor say he can't reach London" — kept as spoken (possibly a place/hospital name misheard); uncertain.
+- 01:47:52 "he is the one the head park divide… you don't even divine have" — rendered by sense (he is the head; carried Jesus' church; no divine head); uncertain.
+- Figures kept as spoken: fifteen companies (01:29:36), two thousand / "2K" begging messages (01:25:48), five hundred monthly for pastor's birthday (01:24:46), twenty-one good things/one bad (01:32:09), church twelve on 14 February (01:34:36), terminal case thirty-three years / thirty-something years / twenty-four hours (01:45:22–01:45:38).
+
+- 01:50:03 "He opened his mouth and Peter spake saying openly" rendered as Mark 8:32 standard wording ("he spake that saying openly").
+- 01:51:02 "When you become uninstructive" rendered "unteachable" (sense: uncorrectable/uninstructible).
+- 01:51:14 caption "Matthew chapter 10:14" — verse number not retained in the text; when he returns to the chapter he reads 10:1, and 10:14 (shake off dust) does not fit the point. Flagged.
+- 01:51:23 "onto we come to we remain" rendered "This is how we came, and this is how we will remain" (Nigerian idiom for refusing change); exact wording uncertain.
+- 01:51:58–01:52:06 "it's been 90 years or 30 years... They work know they give you money. They call of God, you don't pass 5 years" rendered "nine years, or thirty years... The work now gives you money, and you have passed the five years you agreed on." Figures/wording uncertain.
+- 01:52:30 "Dion killed him" rendered "a lion killed him" (1 Kings 13:24).
+- 01:52:36 "The old prophet that will kill us, we will never make them to take advice" rendered "The old prophets who will kill us — we will never take advice from them."
+- 01:53:32 "That is no method of calling sweet me" rendered "That method of calling sweet me" (Pidgin: I love that method).
+- 01:54:14 "taken from the bottom" rendered "taken from Paul's body" (Acts 19:12).
+- 01:54:47–01:54:57 "overhearing spiritual diarrhea... Pudging... you ate 19 soup" rendered over-hearing causing spiritual diarrhoea/purging, nineteen kinds of soup; figure as captioned.
+- 01:55:07 "it will sit on your own originality" kept as spoken (sense: stifle/kill originality).
+- 01:55:16 "manifesting rubbish on the pit" rendered "on the pulpit."
+- 01:56:35–01:56:42 "why will I stand up the Bible says sit down it's I'm standing" rendered as an objector quoting "sit down" scripture back at the Holy Spirit while he stands to minister; exact exchange uncertain.
+- 01:56:44–01:57:00 armed-robber passage: "one arm rubber / big aram robber" = armed robber; "Why did you say I damage grace so that at least?" line dropped as unintelligible meta; "go to Arena Hill and be insulting us" — place/platform unintelligible, rendered "go to [unclear] and insult us." Sole [unclear] in the text.
+- 01:57:16–01:57:49 "message is trying. I declare it as a kid... what is a meal? Call those in the east" rendered akpu throughout (eastern Nigerian food, spoils/warming loses nutrient, cook small) — confident by sense, but the food name is a decode, not captioned.
+- 01:58:44–01:58:53 "You will be on the road to do the tenor or in the morning, but you will struggle" — middle clause unintelligible; the text keeps the sense (1960 vision in this era; you will struggle) without the garbled clause.
+- 02:00:13 "experience the reign of what? Renewal" rendered "experience the realm of renewal."
+- 02:01:29 "Pastor Dave" as captioned; name uncertain.
+- 02:01:36–02:01:45 "that woman police that you said this your sister from Ben that have 11 mark... You want her for me" rendered "that sister from Benin who has tribal marks... You put her over me?" — details (Benin, tribal marks) are decodes, flagged.
+- 02:02:00 "don't break ground" rendered "don't break ranks"; 02:01:50 "breaking rams" likewise ranks.
+- 02:03:03–02:03:10 "my son from celebrate pastoring" rendered "my son who is pastoring"; "Apostle Daniel" as captioned, unverified.
+- 02:03:49–02:04:03 point six "those who are betting... betting things that are not God. Inventing here and there" kept as "betting on things that are not God, inventing here and there" — headword uncertain (possibly begging/baiting/inventing schemes); context is money/material-things consciousness (02:04:13). Flagged; do not silently change.
+- 02:10:13 host church "Newman Ministry International" as captioned, in skipped closing only.

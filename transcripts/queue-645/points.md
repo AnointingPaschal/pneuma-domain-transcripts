@@ -1,0 +1,153 @@
+# Notable Points — Let the King Go and Let the Servant Stay
+Speaker: Apostle Borngreat Clement · Uploaded 5 February 2026 · Preaching 00:17:02 – 02:05:40
+
+## Points
+- **Part two: let the king go, let the servant stay** — Tonight is part two of the message, opened with a recap reading of 1 Kings 18:40-46 for those joining online and those present last week, because God's word is received a little here and a little there.
+- **Israel forgot, and Baal took the credit for rain** — Israel forgot all God did for their ancestors, documented in Deuteronomy and Exodus, and ascribed rain to Baal, just as believers today quit church over one offence and credit their own teaching, anointing, preparedness and length of prayer for journey mercies God gave even before they were born again.
+- **Elijah was raised against the Baal system** — Jezebel's father was priest of Baal, Ahab's marriage brought the idol to national fame, and God raised Elijah specifically against Ahab, Jezebel's worship and that system; he locked heaven for three and a half years so Baal could bring rain if he was truly god of fertility.
+- **Know your calling** — Many pastors trod the earth before him, but he knows what God called him to do, so he is not moved by competition, posters and signboards that massage ego, or ready-made crowds in churches where a man was born and became a reverend; his own work started from scratch where churches already existed, and men have sat under them for ten years.
+- **Unveil the power of Christ** — God raised him to unveil the power of Christ to his generation, an unapologetic Christologist who will not change his message to fit a class of people, as he would still preach Christ if Deeper Life invited him; prosperity and relevance are in understanding the voice of your assignment.
+- **Provision without fundraising** — Returning from a January journey with about six hundred thousand, he fixed the hall for getting to eleven million with no fundraising, because he sought first to understand purpose rather than anointing; Elijah likewise was fed by ravens, by an angel and by the widow of Zarephath, the same God giving chicken by raven and akara by widow in different locations.
+- **Elijah eager to meet the king** — Obadiah, seeking grass for Ahab's mules, donkeys and horses in the national search, met Elijah, who said tell the king I will show myself to him today, for if God is God He will prove who is the real owner of the land.
+- **Either God or my flesh** — The day you say either God sees me through or I use my brain or flesh is the beginning of deliverance and intentionality, when with your BSc you can learn shoe-making and the king of ego goes home so servanthood can stand.
+- **Do not fight in the valley** — The fire contest was on Mount Carmel, Elijah's retreat, altar and meeting point with God, while Baal was a god of the valley of farming and irrigation, so his prophets were led onto Elijah's domain; know your stronghold and do not fight the enemy in the valley.
+- **Prayer in the spirit** — That which is born of the flesh is flesh and that which is born of the Spirit is spirit, so prayer and worship in spirit and in truth are rendered through the spirit you were born into, not in the flesh where the devil is master.
+- **Begun in the Spirit, not perfected by the flesh** — Paul asked the bewitched Galatians why a journey begun in the Spirit should end in the flesh; whatever the Spirit began, the Spirit should complete, and that is walking in the kingdom with results and tangible proof.
+- **Firm confession and the atmosphere of love** — Shadrach, Meshach and Abednego made up their minds even if God chose not to answer, and Paul was fully persuaded nothing could separate him from the love of God, which is God's atmosphere; your life is hid with Christ in God, God is love, agape is expressed through phileo and emotion, He that sitteth in the heavens shall laugh, and a wife is not a knife.
+- **Before whom I stand** — Elijah, not born again, lived conscious that God watched him, while believers with Christ inside are conscious of demons and frustration; walking in the consciousness of the Greater One inside is prayer, calm and without shouting.
+- **One man against hundreds** — Elijah alone faced four hundred and fifty prophets of Baal, as Micaiah stood alone against four hundred prophets who spoke one prophecy; one man with the anointing, the living God, truth, revelation and encounter outweighs numbers, and Carmel held a pile-up of the anointing from Elijah's repeated commitment there.
+- **The Word is energy** — The entrance of Thy words giveth light, and that light is an energy of God already moving by the Word in the hearer.
+- **Gods of mountain and sea** — Baal was not god of the mountain, Balaam climbed a mountain to set an altar, and there are gods of the sea; the flesh profiteth nothing, so defeat began when Baal's prophets agreed to change venue.
+- **The Holy Spirit is a Person** — He is not for falling down, which is religious and church perception; He is a Person who lives in us.
+- **Demonstration up, killing down** — The king could witness the demonstration of power, but Elijah brought Baal's prophets down to the brook Kishon to slaughter them where their altar was, so his own altar would not be defiled, and none could escape.
+- **Prophesy, then climb** — You can prophesy in the valley but must not follow up the prophecy there; climb to your mountain, the spiritual realm, your room or hotel room of isolation, for a physical mountain has no anointing except as a place cut off from distraction.
+- **A sound of abundance of rain** — Elijah only heard a sound, not yet rain, and sent Ahab, fond of eating and drinking and palace protocol, up to eat and drink, while he went back up Carmel instead of rushing to town with posters about a slaying anointing, because the spirit behind Baal's prophets does not die and would cancel the rain.
+- **Carmel speed** — A Carmel-conscious man, Carmel being the place of prayer, receives speed to outrun his enemies however many they are, as Elijah outran Ahab.
+- **Sacrifice of scarce water and the little cloud** — Elijah poured four barrels of scarce water, representing the four winds, keeping none to drink, and fire licked it up, so he expected only a tiny cloud; the servant saw the little cloud at first and felt it was not enough for his master.
+- **Start small** — Do not wait for ten million to give, or perfection to sing; the widow's mite was all she had and from her heart, so join the choir and use your small, small, small for God and grow from there.
+- **The king is flesh and pride** — As taught last week, the king must go or rain will not come, because protocol, pride and laziness take away the things you said you would do at the beginning of the year; the servant must stay.
+- **Come up hither** — If you fall into the flesh, run back to the mountain and come boldly to the throne; John already in the Spirit was invited to another realm, so read another chapter of your January book, take a new idea and execute, as he fasts November to December and executes from January while others fast into Easter and August meeting.
+- **Train before the warfront** — No soldier trains on the warfront but for it, with six months of training, so do fasting and planning in the previous year and execute from January 1; he uses Israel's calendar, Rosh Hashanah in September, making them five months into their new year and ahead in technology, agriculture and security.
+- **The birthing position** — Elijah cast himself down and put his face between his knees, his birthing position; prayer postures are a consciousness fixed on the end result, seeing money signed and healing walked in, ahead of the devil who has the symptoms, rather than seeing yourself lying in the mortuary.
+- **Talk to the you in you** — Keeping the servant is telling yourself to stay and be patient, as the Lord said to my lord and David encouraged himself in the Lord; speak encouragement to yourself and yourself will obey.
+- **Look toward the sea** — The servant was sent to look toward the sea, the source of rain by evaporation, as a point of contact; look up to God, looking unto Jesus, not to men, when the solution is at God's level, and faces that look to Him are brightened and not ashamed.
+- **Formation is not on social media** — The widow's mite and the little cloud matter to heaven, prayer in your room need not be public, and Jesus climbed a mountain alone before teaching and healing; your manifestation can be on media, but what formed it did not begin there.
+- **Kingly authority, then service** — Before Satan demonstrate kingly authority, for Christ made us kings and priests, but in worship and kingdom service let the king of pride go so you can serve, because greatness comes through service.
+- **Mercy higher than judgment** — In the old covenant judgment was higher than mercy, fire melted stones and judgment arrested Baal's prophets, while in the new covenant judgment has been replaced by mercy and grace through Jesus; mercy spared Ahab though he deserved slaughter.
+- **The king does not go easily** — Ahab did not leave at the first word and needed a second hearing at the seventh time and the little cloud like a man's hand, as the fasting flesh keeps asking for tea and a piece of groundnut and knees shake and pain, which is the price of fasting; discipline subdues the flesh.
+- **War a good warfare** — Keep your human spirit soaked in God's Word for joy and encouragement, and concerning prophecies gone ahead of you, do not sleep waiting for manifestation but take your birthing position and war a good warfare, because the king in you fights manifestation.
+- **Addicted to prayer** — An Ibadan pastor's church taught prayer every Tuesday non-stop for thirty-two years, members arriving three hours ahead and addicted to prayer; some here are addicted to CCM prayer and have graduated from gym-tonguing to CCM watch, while others still struggle after ten years.
+- **Systematic training** — Revival is not shaking the head and invoking a spirit that has nothing to do with the Holy Ghost, but a systematic system of training in teaching, a little here and a little there, unto permanent victory.
+- **Whirlwind transport** — The hand of the Lord made Elijah gird his loins and outrun Ahab to Jezreel, disappearing to appear as Philip did at Azotus; Obadiah knew the whirlwind was his common way, the sons of the prophets saw only the whirlwind, but Elisha saw the fire and chariot and could carry the mantle.
+- **What to do if you are expecting the rain** — The topic is restated: point one, let the king go and let the servant stay, with point two to come next week; the servants are the good wishes, desires and potentials God deposited in you, which kings came to fight.
+- **Service is the mark of greatness** — Last week: service is the mark of greatness, the disciple cannot be greater than his master, and the way of a champion is in service, from 1 Corinthians 9:19.
+- **Not ministering by intellect** — He did not see his second phone for forty-something minutes because he had left in the spirit and only just come down; some preach and scream with nothing coming out because their intellect is still alive.
+- **Preparation and honour** — His people prepared a cow and gifts for their pastor's birthday, saving from March, while others wished money would fall from heaven; get out of wishing, plan your life, keep five hundred monthly for your pastor's birthday, for there is no great door on earth without honour.
+- **The king will not labour** — The king in you does not want to labour, learn a handwork, serve or struggle, and sends begging messages for two thousand to every contact; that king must go so the potential in you can labour.
+- **Grace and the altar of prayer** — A grace person prays the more, because prayer keeps grace fresh and the atmosphere alive, brings orderliness, tames and colonises the body, and sustains spiritual hunger and thirst; negative sound, rumour and gossip must be killed.
+- **Palace pleasure and serving in position** — The king desires palace comfort, pleasantries and gifts instead of working out things, but kingdom service is sweet as a professor or a businessman with fifteen companies whose servants know he is in church, as with the Honourable Barrister whose driver, cook and classmates are in church and who brings them by vehicle.
+- **Appreciation and batches of gifting** — Not appreciating what people give is worse than witchcraft; Elijah's servant made him bend six more times over a small cloud, but God releases gifting in batches, from glory to glory and grace to grace, unlike the man who buried his talent.
+- **Pride, unforgiveness and royal priesthood** — Kingly people will not serve, one offence cancels their labour, and they emphasise one bad thing against twenty-one good until they are alone and depressed; yet 1 Peter 2:9 royal priesthood must be balanced, for half-taught new creation people cannot sit under a pastor or fast and feel they have arrived, while a local government chairman serves at communion and uses his position for God.
+- **Number four: the model is service** — 1 Corinthians 16:15, the house of Stephanas addicted themselves to the ministry of the saints, sweeping, mopping and ushering, as his daughter comes bouncing for five o'clock morning prayer without car, bicycle or keke.
+- **Submit yourselves to such** — Verse 16, submit to kingdom service and let the servant stay to the end of your age; a pastor cleaning and arranging before members is not a taboo, great men are humble, and whoever cannot serve is useless to the kingdom, a time bomb who will fight the church, as backslidden brethren discourage others and work for Satan.
+- **They supplied what was lacking** — Stephanas, Fortunatus and Achaicus supplied what Corinth lacked, refreshed Paul's spirit and theirs, and must be acknowledged, so award nights for hardworking workers, as in Christ Embassy, are biblical, and a workers' dinner is coming for those serving in units.
+- **Church in the house and Paul in chains** — Aquila and Priscilla had the church in their house, a home cell, while people who read only Psalms, Jeremiah and Ezekiel for enemies to die cannot understand New Testament church structure; the holy kiss is greeting, and Paul wrote his salutation, Anathema Maranatha, grace and love in chains, bound for Jerusalem, living in a rented house under house arrest in Acts 28.
+- **Honour upon the anointed** — Detained and insulted last January in the highest police station in the nation, he was apologised to once his connection was known, prayed for officers who still call him, and learned not to do wickedness to every man; Paul likewise mentioned Alexander by name because the devil uses men to stop God's work.
+- **Number five: God rewards service, not title** — The blessing of apostolic work comes in rendering the service, not in the title of bishop, fundraising and following politicians; one reward is divine health, as a man with a terminal case for thirty-three years lived thirty-something years eating garri and soup, and God blesses the water, drink and work of the hand of the one who serves Him.
+- **Kings to let go, number one: unteachable** — The unteachable child of God will always be unusable, for God cannot use those He cannot teach; Peter interrupted and rebuked Jesus in Mark 8, savouring things of men, denied Him, went fishing in John 21 with the members Jesus gathered, yet Jesus still committed the church to him, unlike deliberate stubbornness, eye service and manipulation requiring genuine repentance; workers who come late or not at all and will not contribute hide behind a website called God understands.
+- **Controlling people and the millstone** — Peter carried Jesus aside to rebuke Him, as people today will not let the pastor finish, advise everybody and want to control pastor and wife, which is witchcraft; such a gifted person should start a ministry rather than partner with Satan, and must not be a stumbling block, as of a stone tied to the neck and drowning in the sea.
+- **Number two: programme God cannot interrupt** — Some have determined what they will do and tell God this is how we came and how we will remain, interrupting every move and questioning appointments; many agreed to work five years before answering the call and are at nine or thirty years, discouraging young ministers, as the old prophet talked the young prophet out of his consecration and a lion killed him.
+- **Interrupted and yielded** — Jesus called the twelve from their professions in Matthew 10 and gave them power, and they yielded; Elijah threw his cloak on farming Elisha without a speech, the voice recorded in the cloak giving him the detail, for your cloak can record the supernatural.
+- **Handkerchiefs, signs and over-hearing** — Handkerchiefs and aprons from Paul healed the sick without intelligence, while intelligent temples of the Holy Spirit cannot heal through disobedience, pride and religion; these signs shall follow them that believe, but over-hearing seventeen men of God in a month causes spiritual diarrhoea and sits on your originality.
+- **Budget God into your life** — God uses people He has the right to interrupt, so let Him interrupt comfort and sleep, pray first when woken and learn why later, instead of quoting sit-down scripture back at the Holy Ghost while covering armed robbery with I celebrate grace; the message is like akpu, best eaten fresh and not kept till tomorrow.
+- **Number three: Mount of Transfiguration test** — Peter, James and John followed Jesus up the mountain in Mark 9 and saw what He transfigured into first-hand, while at Gethsemane they slept; Elisha saw Elijah, chariot and whirlwind and was never the same, and costly followership that family and society insult is how the evidence and mantle are received.
+- **Number four: break the ranks** — Joshua 1 shows ranking, God to Joshua, Joshua to captains, captains to people; do not skip HOD, head of pastors, Pastor Dave and resident pastor to reach daddy, but respect leaders your pastor appointed because of your pastor.
+- **Number five: not heavenly minded** — Those not heavenly minded, who think they will live on earth forever and failed the Transfiguration and Gethsemane tests, must be let go, including pastors who broke out in rebellion; his pastoring son encourages him by followership, as he follows Apostle Daniel, for fatherhood is obedience, not money, fame, popularity or ranking.
+- **Number six: betting on things that are not God** — Those betting on things that are not God, inventing here and there, money- and material-things-conscious, must be let go out of your life this year.
+- **Number seven: enemies of the cross** — Philippians 3:18-19, brethren who hate the gospel of grace, wear a cross but fight what came out of the cross, whose God is their belly and who mind earthly things, must be let go; our citizenship is in heaven, so the mind must be on things above.
+- **Summary** — What to do next when you are expecting the rain: let the king go, and let his servant stay.
+
+## Scripture references
+- Isaiah 28:10 — a little here and a little there (quoted in substance; used again later for systematic training)
+- 1 Kings 18:40-46 — prophets of Baal slain at Kishon, Ahab sent to eat and drink, Elijah on Carmel, servant sent seven times, little cloud, great rain, hand of the Lord (named and read; returned to throughout)
+- 1 Kings 17:4-9 — ravens commanded to feed Elijah, widow of Zarephath commanded to feed him (quoted in substance; angel feeding blended in, strictly 1 Kings 19:5-8)
+- 1 Kings 18:12-16 — Obadiah seeking grass, Elijah to show himself to Ahab, fear the Spirit would carry him away (quoted in substance)
+- 1 Kings 18:21 — if the Lord be God, follow him, if Baal, then follow him (quoted in substance)
+- 1 Kings 18:19 — four hundred and fifty prophets of Baal (quoted in substance; four hundred also said)
+- John 3:6 — that which is born of the flesh is flesh, that which is born of the Spirit is spirit (named and quoted)
+- John 4:24 — worship in spirit and in truth (chapter named, quoted in substance)
+- Galatians 3:1 — O foolish Galatians, who hath bewitched you (quoted; captioned reference garbled)
+- Galatians 3:3 — having begun in the Spirit, are ye now made perfect by the flesh (quoted)
+- Daniel 3:16-18 — God is able, and if not, we will not serve thy gods (quoted in substance)
+- Romans 8:38-39 — nothing shall separate us from the love of God (quoted in substance)
+- Colossians 3:3 — your life is hid with Christ in God (book named, quoted in substance)
+- 1 John 4:8 — God is love (named and quoted; he said 4:10)
+- Psalm 2:4 — He that sitteth in the heavens shall laugh (quoted in substance)
+- 1 Kings 17:1 — God, before whom I stand (quoted in substance)
+- 1 John 4:4 — greater is he that is in you (quoted in substance)
+- 1 Kings 22:6-8 — four hundred prophets and Micaiah alone (quoted in substance from the chapter)
+- Psalm 119:130 — the entrance of Thy words giveth light (quoted in substance)
+- John 6:63 — the flesh profiteth nothing (quoted in substance)
+- 1 Kings 18:30-38 — altar, water poured, fire licked up sacrifice and water (quoted in substance)
+- Mark 12:41-44 — the widow's mite, all she had (quoted in substance; also Luke 21:1-4)
+- Hebrews 4:16 — come boldly to the throne (quoted in substance)
+- Revelation 4:1 — come up hither (named and quoted)
+- Psalm 110:1 — the Lord said to my lord (quoted in substance)
+- 1 Samuel 30:6 — David encouraged himself in the Lord (quoted)
+- Hebrews 12:2 — looking unto Jesus (quoted in substance)
+- Psalm 34:5 — they looked unto him and were lightened, faces not ashamed (quoted in substance)
+- Revelation 1:6 — made us kings and priests unto God (quoted in substance)
+- James 2:13 — mercy rejoiceth against judgment (quoted in substance)
+- 1 Timothy 1:18 — war a good warfare concerning the prophecies gone before (quoted in substance, Paul to Timothy named)
+- Acts 8:39-40 — Philip found at Azotus (quoted in substance)
+- 2 Kings 2:11-12 — chariot of fire, whirlwind, my father, my father (quoted in substance)
+- Matthew 10:24 — disciple not greater than his master (quoted in substance; Luke 6:40 the same)
+- 1 Corinthians 9:19 — made servant unto all (named, not read)
+- 2 Corinthians 3:18 — from glory to glory (quoted in substance)
+- Matthew 25:18 — buried his lord's money, the talent (quoted in substance from the parable)
+- 1 Peter 2:9 — chosen generation, royal priesthood (named, quoted in part)
+- 1 Corinthians 16:15-24 — house of Stephanas addicted to ministry of the saints, submit, supplied lack, refreshed spirit, Aquila and Priscilla, holy kiss, salutation, Anathema Maranatha, grace and love (named and read verse by verse)
+- Acts 20:25 — shall see my face no more (quoted in substance)
+- Acts 28:30-31 — Paul in his own hired house (chapter named, quoted in substance)
+- 2 Timothy 4:14 — Alexander did me much evil (quoted in substance, name only)
+- Exodus 23:25 — bless thy bread and thy water, with work of hand as Deuteronomy 28:12 (quoted in substance)
+- Mark 8:31-33 — Son of man must suffer, Peter rebuked him, get thee behind me, Satan (named 31-32, quoted through 33)
+- John 21:3 — Peter went fishing after denying Jesus, church recommitted to him (chapter named, quoted in substance)
+- Matthew 18:6 — millstone, drowned in the sea, stumbling block (quoted in substance)
+- 1 Kings 13:20-24 — old prophet, young prophet ate, lion killed him (quoted in substance)
+- Matthew 10:1 — twelve called and given power (chapter named, verse read)
+- 1 Kings 19:16-19 — anoint Elisha, cloak cast upon him (quoted in substance)
+- Acts 19:12 — handkerchiefs and aprons from Paul healed the sick (quoted in substance)
+- Mark 16:17 — these signs shall follow them that believe (quoted in substance)
+- Mark 9:2-5 — Transfiguration, Moses and Elias, three tabernacles (named 2-4, read through 5)
+- Matthew 26:40-41 — disciples sleeping at Gethsemane (quoted in substance, unnamed)
+- Joshua 1:10-11 — Joshua commanded the officers of the people (cited as 1:9-15, officers explained)
+- Philippians 3:18-20 — enemies of the cross, God their belly, citizenship in heaven (18-19 named and quoted, 20 in substance)
+
+## Key quotes
+- "Let the king go, and let the servant stay."
+- "You do not hear God's word and pick it up at once."
+- "God raised me to unveil the power of Christ to my generation."
+- "Do not change your message to fit into the class of people."
+- "The day you wake up and say, either God sees me through or I use my brain or my flesh, that is the beginning of your deliverance."
+- "Whatever the Spirit began, the Spirit should complete it."
+- "You can prophesy in the valley, but don't follow up the prophecy in the valley."
+- "Your mountain is the spiritual realm."
+- "Start from where you are. Small, small, small."
+- "Your formation is not on media."
+- "Mercy is higher than judgment."
+- "The king doesn't go easily. There has to be a second hearing."
+- "Service is a mark of greatness."
+- "The way of a champion is in service."
+- "Get out of wishing and plan your life."
+- "Prayer brings orderliness."
+- "God does not give you the fullness of His gifting at once; He releases it in batches."
+- "You can be addicted to kingdom service."
+- "Great men are humble."
+- "God rewards service and not title."
+- "The child of God who is unteachable will always be unusable."
+- "God cannot use those He cannot teach."
+- "God will always use the people he has given the right to interrupt."
+- "Your cloak can record the supernatural."
+- "In your churches, don't break ranks."
+- "So in summary tonight, what to do next: when you are expecting the rain, let the king go, and let his servant stay."
