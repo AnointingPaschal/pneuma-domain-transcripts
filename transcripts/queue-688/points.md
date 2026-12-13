@@ -1,0 +1,89 @@
+# Notable Points — The Structure of the Spirit Realm: Thrones, Principalities and the Classes of Power
+Speaker: Apostle Borngreat Clement · Uploaded 6 April 2026 · Preaching 22:04 – 02:11:38
+
+## Points
+- **Response and the law of the Spirit** — Non-response kills what the minister carries; even Jesus could do no miracle in Nazareth, Mark 6:5, while openness and hunger pull the blessing and show in response.
+- **Word over prophecy and healing** — He rebukes coming only for a prophetic word or healing; the teaching of the Word is what loads a man and changes his realm.
+- **The spirit-realm series** — Continuing from Sunday, he teaches the structure of the spiritual realms so hearers understand why things happen on earth as they are orchestrated in the spirit.
+- **With God before creation** — Psalm 90:1-2: before God brought forth anything on earth we were already with Him, from God in the pre-Adamic era.
+- **The man of Genesis 1:26** — Other creatures were called men, but this man was made to carry God's image and likeness, Genesis 1:26-27.
+- **Territorial princes and mammon** — Aba's shoe and clothes trade, Onitsha Market millionaires who never enjoy their money, and hotel-building patterns show a prince in a territory given to a system that can absorb a man.
+- **Four structures** — Colossians 1:15-16: thrones, dominions, principalities and powers are the structures of the spirit realm; a throne is a system, not a seat, and Satan set up a parallel government.
+- **Foundation forces** — The Baba illustration: village and foundation forces can partner against a minister or a family, and discernment refuses mere resignation when they strike.
+- **Levels and kingdom financing** — Dorcas, Acts 9:36-42: her garments and good works made people cry to Peter; be a financier of the kingdom, over-committed to the realms.
+- **Local church connection** — God made the local church a unit where a man connects to the kingdom structure, rather than running after online prophets.
+- **Darkness structure versus kingdom structure** — Ephesians 6:10-12 starts with principalities; Colossians 1 starts with thrones, and Ephesians 6:10 carries about four classes of power: ischus, kratos, dunamis and might.
+- **Thrones are elders** — Revelation 4:4 and 5:5: the twenty-four elders were never human, they are creatures and custodians of wisdom and God's secret, superior to angels; some unrecognised men on earth are thrones affiliated to them.
+- **Principalities scan territories** — They study a people's resources and habits — Onitsha and Asaba, Calabar, Igala land — and manage the territory accordingly; ministry under attack can be a sign of a genuine call.
+- **God's kingdom order** — Supreme God, then the man in Christ next to God, then angels, then living creatures and elders; we are not a mate to the devil.
+- **Absorb and release** — Heaven is a place of energy: every creature around God absorbs light and gives it out, Psalm 119:130, and a believer who does not preach or evangelise breaks that law.
+- **Cut off from source** — Lucifer and Adam absorbed light and became darkness when they cut off, Genesis 2:7; the last Adam, 1 Corinthians 15:45-47, is now seated inside the believer.
+- **Life producing light** — John 1:4-5 with 2 Peter 1:4: God's nature in us produces illumination in the spirit, channelled to the soul for transformation.
+- **Katalambano, to seize** — Darkness comprehended it not means darkness cannot seize the light; if the devil is taking things from you, you disconnected from the source, and resource is reconnecting to the source.
+- **Every product and its source** — Fish from water, birds from air, man from God, Genesis 1:20-21; disconnecting cools a man like a pot removed from fire, and Adam naming the animals, Genesis 2:19-20, was unchallenged while connected.
+- **Demons and civilisation** — Demons take a territory's names and language, as Legion borrowed Roman language, Mark 5:9; demons are interested in men, principalities in territory.
+- **Prophets compromised** — Seed-money and special impartation weaken prophets until condemnation silences them; the gift of righteousness and no-condemnation zone, Romans 5:17 and 8:1, must be thoroughly known.
+- **Gifts without repentance** — Romans 11:29: a fallen man's gift has not gone; Paul and Peter were restored, so balance the schools of thought and tell yourself the truth.
+- **Truth making free** — John 8:32: setting free is the new birth, making free is area by area as truth is hosted, so remain humble and studying until the rapture.
+- **Fallen angels and Nephilim** — 2 Corinthians 11:14 and Genesis 6:1-4: fallen angels appear as men and angels of light and hide in darkness of mind or place.
+- **World powers and signs** — Daniel's four world powers, America last before the rapture and no fifth; signs should draw believers to Scripture and closeness to home, not fear.
+- **Content perfected, container learning** — Ephesians 4:11-12: perfecting the saints is continuous; stop hunting for offence and focus on the perfect God perfecting you.
+- **Entering the prophetic** — Brief teaching inside the ministration: he enters the prophetic through worship, his spiritual father through tongues, and the choir must be filtered; natural character follows a man into his gifting.
+- **Peter speaking, Spirit falling** — Acts 10:44: teach a little and the Holy Ghost falls, then return to teaching, rather than a ministration tacked onto a sermon.
+- **Thought realm** — Genesis 18, Jeremiah 29:11 and 1 Corinthians 2:16: in the spirit there is no voice, only thought connecting to thought, and the mind of Christ lets us function there.
+- **Called to teach** — A man with no teacher is stubborn; church members coming is the pastor coming, and God must be obeyed over men.
+- **Angels and dominion** — Hebrews 1 named for angels; God gave the earth to the sons of men, Psalm 115:16, so like a landlord He cannot force entry with a spare key.
+- **Advocate, not condemnation** — 1 John 2:1: after a mistake obtain mercy instantly, for condemnation is the devil's weapon and the moment arrows enter.
+- **Light of your generation** — Matthew 5:14: the last Adam took the earth back and handed it to the believer, whose stirring in the Word makes angelic beings hearken to his command.
+- **Speak when charged** — Know your frequency; speak when stirred, not when uncharged, and the word will not fall.
+- **Power calling and classes of power** — In the later ministration: he is called to unveil power through teaching, manifestation and encounters, seventeen channels with three handled that night, and the series of five classes of power has just moved out of dunamis into kratos.
+
+## Scripture references
+- Mark 6:5 — no mighty work in Nazareth (in substance)
+- Psalm 90:1-2 — our dwelling place in all generations (named, in substance)
+- Genesis 1:26-27 — man in our image and likeness (named and quoted in substance)
+- Colossians 1:15-16 — thrones, dominions, principalities, powers (named and read)
+- Acts 9:36-42 — Dorcas raised by Peter (in substance)
+- Ephesians 6:10-12 — strong in the Lord, wrestle against principalities (named and quoted)
+- Revelation 4:4 — twenty-four elders on seats round the throne (in substance)
+- Revelation 5:5 — an elder points to the worthy Lion (in substance)
+- Revelation 7:17 — the Lamb in the midst of the throne (named, not quoted)
+- Psalm 119:130 — entrance of thy words giveth light (in substance)
+- Genesis 2:7 — God breathed into Adam (in substance)
+- 1 Corinthians 15:45-47 — first Adam and last Adam (in substance)
+- John 1:4-5 — life was the light of men, darkness comprehended it not (named and quoted)
+- 2 Peter 1:4 — partakers of the divine nature (in substance)
+- Genesis 1:20-21 — waters bring forth fish, fowl fly above the earth (in substance; chapter number inaudible)
+- Genesis 2:19-20 — Adam naming the animals (in substance)
+- Mark 5:9 — my name is Legion (in substance)
+- Romans 5:17 — gift of righteousness (in substance)
+- Romans 8:1 — no condemnation (in substance)
+- Romans 11:29 — gifts and calling without repentance (in substance)
+- John 8:32 — truth shall make you free (quoted)
+- 2 Corinthians 11:14 — Satan transformed into an angel of light (in substance; attributed to Jesus)
+- Genesis 6:1-4 — sons of God, daughters of men, giants (in substance)
+- Daniel 7:17 — four kings or kingdoms (in substance as four horns/world powers; reference discrepancy noted)
+- Ephesians 4:11-12 — perfecting of the saints (named, in substance)
+- Acts 10:44 — Holy Ghost fell while Peter spoke (in substance)
+- Genesis 18:1-8 — Abraham receives the Lord and angels (named chapter, retold; intercession also retold)
+- Jeremiah 29:11 — thoughts that I think toward you (in substance)
+- 1 Corinthians 2:16 — mind of Christ (in substance)
+- Hebrews 1 — angels (chapter named only, no verse quoted)
+- Psalm 115:16 — earth given to the sons of men (in substance)
+- 1 John 2:1 — advocate with the Father (in substance)
+- Matthew 5:14 — light of the world (in substance)
+
+## Key quotes
+- "It is a law of the Spirit: when you come full of yourself, it kills what the minister carries, but openness and hunger pull the blessing."
+- "If you do not know the structure of the spiritual realms, you will not really know what is going on on earth."
+- "A throne is not a seat; thrones are a dimension of elders in the spirit, custodians of wisdom and the secret of God."
+- "We are not a mate to the devil, for we are created in the image and likeness of God."
+- "Every product relates to its source: the source of the fish is the water, the source of the bird is the air, and the source of man is God."
+- "Darkness cannot seize the light; if the devil is taking things from you, you have disconnected from the source."
+- "Demons are interested in men, while principalities are interested in territory."
+- "Making you free is different from setting you free: each area of truth you welcome and host liberates that area."
+- "There is a content inside me that is perfected by Christ, but there is a container still learning what is on the inside."
+- "God cannot force you to be good, because the earth has He given to the sons of men."
+- "I am the light of my community, I am the light of my family, and I am the light of my generation."
+- "You must know your frequency; when you are stirred, that is when you speak."
+- "I am called to unveil the power, through teaching, through manifestation and through encounters."

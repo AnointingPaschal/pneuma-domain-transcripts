@@ -1,0 +1,42 @@
+# Corrections / uncertain decodes — Queue 681
+
+Caption quality is fair to good through the teaching (19:31–01:20:05) and fragmentary in the worship segments, which are skipped. Nigerian English and Pidgin are misheard in places; significant decodes are listed below, rendered by sense, kept as spoken, or flagged uncertain. Two [unclear] markers remain in the body.
+
+- 17:44 "Pastor Emma Clement" — almost certainly Pastor Rhema Clement misheard; in a skipped greeting, not published as a name.
+- 18:42 Topic wording "faith to receive miracle" kept as spoken in notes; display title adds the article.
+- 19:54 "it is not meat" rendered "it is not meet" (Matthew 15:26); 20:23 "her daughter was faithful" restored to "was made whole from that very hour".
+- 20:28–20:44 Garbled exposition rendered by sense: "Jesus said that healing is the children's bread"; the word healing is inferred from context.
+- 21:17 Sentence completed "the day we received Him"; completion inferred.
+- 22:47 "Before I came into this understanding" — she may have said "before I came into this church"; flagged.
+- 23:04 "tightening" decoded "tithing"; 23:26 "first 24" decoded 1 Peter 2:24, confirmed by the reading.
+- 24:35 "bring your facts" kept as captioned; could be "bring your faith".
+- 25:04 "how He sees me in Christ" rendered by sense from "how he kept me in Christ".
+- 26:19 Cheque of twenty thousand or fifty thousand; currency not stated and not added.
+- 26:55 "show them pepper" kept as spoken (Nigerian expression).
+- 27:40 "purity complex" decoded "inferiority complex" by sense.
+- 29:28 "Debt" decoded "death" (Romans 6:23 sense).
+- 29:58–30:00 Join completed: "Let this be what gives you audacity."
+- 30:25 "I was rearing an ar" rendered "I was really in that place at some point" by sense.
+- 30:55 "scooies" rendered "school fees"; phonetic guess, flagged.
+- 35:48–35:53 Charms and staff illustration garbled in captions, rendered by sense.
+- 39:31 "came asu… top up" rendered "came as you are… came to show up"; both phrases uncertain.
+- 40:20 Unclear word dropped: "Then we become like this — it is pride."
+- 42:08–42:13 Crazy-looking to the world passage rendered by sense.
+- 45:00 "corrooro… nim doain" rendered "Pneuma Domain is a blessed family"; first word unintelligible and dropped.
+- 45:43 "Sister Kalista" name spelling as captioned, unverified.
+- 47:03, 47:09, 54:09 Ziz, Jeruel and Tekoa restored to standard 2 Chronicles 20 wording.
+- 50:42 "Let his mind be in you" kept as spoken (Philippians 2:5 in substance).
+- 54:09 2 Chronicles 20:20 read in a modern paraphrase, kept as spoken, not converted.
+- 56:22 "Sit and chop bread" kept as spoken (Pidgin for eat).
+- 59:39 Garbled tail after the Ephesians 1:3 allusion dropped as an unintelligible fragment.
+- 01:02:10 "DMG building" kept as captioned; venue initials unverified.
+- 01:02:15 Programme name unintelligible, rendered [unclear].
+- 01:05:47 "doctors of the Lord" corrected to "doctors of the law" (Luke 5:17); 01:06:09 "py" decoded "palsy"; 01:06:38 "fate" decoded "faith".
+- 01:09:36 "go and sew run so your shoe comm" decoded "go and sow, run until your shoe comes off"; uncertain.
+- 01:10:27 "tonight" kept as spoken although elsewhere she says "this morning".
+- 01:14:04 "Ephesians chapter 4" rejoice quotation is Philippians 4:4; true reference kept, discrepancy noted, wrong book name not published in the body.
+- 01:14:12 "Habacook 31 17-18" decoded Habakkuk 3:17–18.
+- 01:16:25 Sarah named with Mary's "how will this be?" wording (Luke 1:34); kept as spoken.
+- 01:17:25 "It's not ibu" unintelligible, rendered [unclear]; not guessed.
+- 01:19:59–01:20:01 "In the old, the woman with the issue of blood had that unwavering faith" — opening fragment dropped, sentence completed by sense.
+- 01:20:03 "He did not have doubt" kept as captioned before "She did not have doubt in her heart"; possible mishearing, no basis to change.

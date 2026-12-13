@@ -1,0 +1,139 @@
+# Notable Points — Turning Situations Around with Prophetic Utterance
+Speaker: Apostle Borngreat Clement · Uploaded 30 March 2026 · Preaching 53:33 – 02:53:35
+
+## Points
+- **Connecting in His presence** — Coming into His presence is not the believer's problem; the problem is how to connect while in the presence, without preconceived notions of how God must speak or act.
+- **You are the miracle force** — Attitude and positioning determine receiving; God does not bow to an entitlement mentality, and worship connects the heart to Him.
+- **The siege reading begins** — 2 Kings 6:29 opens a long reading: Samaria besieged by the Arameans, no movement, and people driven to eating their own children.
+- **Fight for the prophecy** — 1 Timothy 1:18 in substance: every prophecy attracts warfare, and knowledge of God's word and Christ's finished work lessens the fight and makes it a good fight.
+- **Your response is the miracle** — 2 Kings 6:30, the king tearing his clothes over sackcloth: God has done it on the cross, but He needs a corresponding action from the hearer.
+- **One word keeps working** — Isaiah 55:11 in substance: a single word from a prophet in Kaduna kept working for years across houses and cars, because the word from heaven does not return void.
+- **Faith deactivated by men** — Shifting attention from the written word to a rich uncle, complaints and dependence on people weakens faith; take your mind off human beings and depend solely on God.
+- **The God factor** — Esther became queen in a strange land by a God factor on her life, not by makeup or beauty; there is a God factor in the life of everybody.
+- **The king threatens Elisha** — 2 Kings 6:31-33: the king swore Elisha's head would not remain on him, yet Elisha picked up the messenger's coming by prophetic radar before he arrived, and the blame was carried to the Lord.
+- **Elisha spoke under tension** — 2 Kings 7:1, the central thesis: who spoke to him? No Lord spoke to him; hearing only the king's threat and seeing his head off, a genuine born prophet opened his mouth out of fear, and heaven accredited his voice.
+- **Do not talk carelessly to an angry prophet** — 2 Kings 7:2: the officer's windows-in-heaven reply was not wrong, but Elisha was still under the threat, so the man fell victim and would see but not eat.
+- **A prophet's word carries weight** — Illustrated by spoken words stopping bikes and buses and by provision for Helen Jack: we are friends of the Holy Spirit, with experiential knowledge of Him, and God must teach a prophetic language of the Spirit.
+- **Turning situations around** — The topic announced at 01:20:15: turning situations around with prophetic utterance, without laying on of hands, intentionally under the new covenant rather than under tension.
+- **Extension and authority** — Exodus 7:1, Moses made a god to Pharaoh and Aaron his prophet: a man can extend what he has to others, and authority is strengthened by light carried, submission to another authority, and frequency of use.
+- **The twelve and seventy pattern** — Numbers 11, Exodus 15:27, the twelve disciples, the seventy sent, and seventy years in Babylon form an apostolic template of distribution of the Spirit.
+- **Four leprous men** — 2 Kings 7:3-4: rejected under the leper law of Leviticus 13:45-46 (cited as Exodus 31), yet men have no business with lepers while God has business with lepers, and God did not make them leprous.
+- **Jesus touched lepers** — Matthew 8:2-3 and Luke 17:12-14 in substance: leprosy did not enter Him; He defied the law that rejected them, linked to salvation.
+- **Why sit here until we die?** — The lepers weighed the famine city, sitting still, and falling to the Syrians; God needed a human agent, not an angel, and their obedience fulfilled the prophecy.
+- **The Lord made them hear** — 2 Kings 7:5-7: the Lord amplified the lepers' steps so the Syrians heard chariots and horses and fled in the twilight; when you arise over a situation, the enemy leaves.
+- **Jesus in Genesis** — Genesis 1:1 is the Father, while "the Lord God" of Genesis 2:7 shows Jesus already present; ministers who cannot see Jesus in the Old Testament do not know Him in the New.
+- **Confess the Lord Jesus** — Romans 10:8-9 and 10:17: a person is born again by confessing the Lord Jesus, not by confessing sin, and faith comes by hearing, so you become what you hear.
+- **Teaching retains people** — Anybody can preach, but few teach; anointing and gifts bring people, while a teaching ministry retains them, and a generation that celebrates men without history is warned against.
+- **Keep following God** — The T. L. Osborn and LaDonna illustration: keep following God, and years later, when light comes, you will know what you were doing.
+- **The lepers enter the camp** — 2 Kings 7:7-9: they ate, drank, carried silver, gold and raiment and hid it, then said, "We do not well: this day is a day of good tidings," for breakthrough removed bitterness toward the town that rejected them.
+- **Good tidings must be shared** — Why keep the good tidings to yourself? People are tired of your story and waiting for your glory, so share the finished work of Christ without waiting.
+- **Economic knowledge after a miracle** — 2 Kings 7:10-16: the porter, the king's suspicion of an ambush, the five horses sent to verify, garments cast away to Jordan, and fine flour sold for a shekel exactly as Elisha had spoken.
+- **Doubting kills prophecy** — Both parts of 2 Kings 7:1-2 were fulfilled, abundance and the doubting lord seeing but not partaking; any time God brings His word and you doubt it, you die spiritually.
+- **Interpretations belong to God** — Genesis 40:8: Joseph first ascribed interpretation to God, then said tell it to me, because God on earth is God in you.
+- **Ye are gods** — Psalm 82:6-7 and 1 John 4:4: believers who do not know who they are die like ordinary men, so scripture must settle in them and pastors should live in faith, not fear.
+- **The lord trodden in the gate** — 2 Kings 7:17: the doubting lord could not control the masses, who went for their food themselves rather than leaving provision under human control.
+- **Save, plan, and be the resource** — James 1:25, Matthew 14:19 and Psalm 23:5: the lepers hid something before sharing, the Bible is the perfect law of liberty full of wisdom, Jesus the source needs no multiplication, and the disciples are the resources through whom supply flows.
+- **A prodigal father** — Luke 15:11-32 retold: there is nothing like the prodigal son in the text; it was a prodigal, extravagant father, and religious people dislike celebration.
+- **Rejoice means repeat the joy** — Habakkuk 2:20 is the religious objection of silence, but Philippians 4:4 commands rejoicing always, and Psalm 100:1 a joyful noise.
+- **Rahab restored** — Joshua 6 and Matthew 1:5-6: prophetic utterance restored the harlot Rahab to a woman in Israel and in the lineage of David and Jesus, for encounter removes rejection and a past does not disqualify.
+- **For the last, least and lost** — Deuteronomy 28:13, Luke 19:10 and John 3:17: Jesus makes the least the head, came for the last, the least and the lost, and was sent not to condemn the world but that the world through Him might be saved.
+- **Joseph and the passworded dream** — In brief teaching inside the later ministration: Joseph began dreaming at home without bitterness, checked the prisoners early, said only God interprets, was forgotten two years, and God passworded a further dream so Joseph had to be introduced at all cost; his ministry grew from dreaming only to dreaming, interpreting and making others dream.
+- **God is not a policeman** — Jesus watched where the offering was counted, and that is how the widow's mite of Mark 12:41-44 is known; respect God with your offering.
+
+## Scripture references
+- 2 Kings 6:29 — we boiled my son and ate him (named and read)
+- 1 Timothy 1:18 — fight a good fight concerning the prophecies (in substance; cf. 1 Timothy 6:12)
+- 2 Kings 6:30 — the king tore his clothes, sackcloth underneath (named and read)
+- Isaiah 55:11 — my word shall not return unto me void (in substance)
+- Esther 2:17 — Esther made queen instead of Vashti (book named, no verse; narrowed to the verse he used in substance)
+- 2 Kings 6:31 — if the head of Elisha remains on him today (named and read)
+- 2 Kings 6:32 — son of a murderer sent to take away my head (named and read)
+- 2 Kings 6:33 — this calamity is from the Lord, why wait any longer (named and read)
+- 2 Kings 7:1 — tomorrow about this time, flour for a shekel (named and read)
+- 2 Kings 7:2 — windows in heaven; see with thine eyes, not eat (named and read)
+- Exodus 7:1 — made thee a god to Pharaoh, Aaron thy prophet (in substance)
+- Numbers 11:16-17 — take of the spirit upon thee, put it upon seventy elders (in substance)
+- Numbers 11:25-27 — Eldad and Medad prophesied in the camp (in substance)
+- Exodus 15:27 — twelve wells and seventy palm trees at Elim (in substance)
+- Matthew 10:2 — the names of the twelve apostles (in substance)
+- Luke 10:1 — seventy others sent two and two (in substance)
+- Jeremiah 25:11 — these nations shall serve Babylon seventy years (in substance)
+- Jeremiah 29:10 — after seventy years at Babylon I will visit you (in substance)
+- 2 Kings 7:3 — four leprous men at the gate (named and quoted)
+- Leviticus 13:45-46 — the leper shall dwell alone without the camp (in substance; he cited Exodus 31)
+- Matthew 8:2-3 — Jesus touched the leper and cleansed him (in substance)
+- Luke 17:12-14 — ten lepers met Him and were cleansed (in substance, conflated with Matthew 8)
+- 2 Kings 7:4 — if we enter the city, if we sit still, if we fall to the Syrians (named and quoted)
+- 2 Kings 7:5 — arose in the twilight, no man in the camp (named and quoted)
+- 2 Kings 7:6 — the Lord made the Syrians hear chariots and horses (named and quoted)
+- Genesis 1:1 — in the beginning God (named and quoted in part)
+- Genesis 2:7 — the Lord God formed man of the dust (named and quoted in part)
+- Romans 10:8-9 — confess with thy mouth the Lord Jesus (named and quoted)
+- Romans 10:17 — faith cometh by hearing (in substance)
+- 2 Kings 7:7 — they arose and fled in the twilight (named and quoted)
+- 2 Kings 7:8 — entered one tent, ate and drank, hid silver and gold (named and read)
+- 2 Kings 7:9 — we do not well, this day is a day of good tidings (named and read)
+- 2 Kings 7:10 — called to the porter of the city (named and read)
+- 2 Kings 7:11 — told it to the king's house within (named and read)
+- 2 Kings 7:12 — the king suspected an ambush (named and read)
+- 2 Kings 7:13 — let some take five of the horses that remain (named and read)
+- 2 Kings 7:14-15 — garments and vessels cast away to Jordan (named and read in substance)
+- 2 Kings 7:16 — a measure of fine flour sold for a shekel (named and read)
+- Genesis 40:6-8 — Joseph saw them sad; interpretations belong to God (in substance)
+- Psalm 82:6-7 — ye are gods, but ye shall die like men (in substance)
+- 1 John 4:4 — greater is he that is in you (in substance)
+- 2 Kings 7:17 — the people trod upon him in the gate, and he died (named and read)
+- James 1:25 — the perfect law of liberty (in substance)
+- Matthew 14:19 — He brake the loaves and gave to the disciples (in substance)
+- Psalm 23:5 — my cup runneth over (in substance)
+- Luke 15:11-32 — a certain man had two sons (retold in substance)
+- Habakkuk 2:20 — the Lord is in his holy temple, keep silence (in substance)
+- Philippians 4:4 — rejoice in the Lord alway (quoted)
+- Psalm 100:1 — make a joyful noise unto the Lord (in substance)
+- Joshua 6:17 — only Rahab the harlot shall live (in substance; chapter named)
+- Joshua 6:25 — Joshua saved Rahab the harlot alive (in substance; chapter named)
+- Matthew 1:5-6 — Boaz, Obed, Jesse, David the king (in substance)
+- Acts 9:1-2 — Saul breathing threatenings against the disciples (in substance)
+- Luke 19:10 — to seek and to save that which was lost (in substance)
+- Deuteronomy 28:13 — the head, and not the tail (in substance)
+- John 3:16-17 — God so loved the world; sent not to condemn (verse 17 named and quoted, verse 16 contrasted)
+- Genesis 37:5-8 — Joseph dreamed, and his brethren hated him (in substance)
+- Genesis 40:14 — think on me when it shall be well with thee (in substance)
+- Genesis 40:23-41:1 — the butler forgot him; after two full years Pharaoh dreamed (in substance)
+- Genesis 41:8 — none could interpret Pharaoh's dream (in substance)
+- Genesis 41:14 — they brought Joseph hastily out of the dungeon (in substance)
+- Mark 12:41-44 — the widow cast in two mites, all her living (in substance)
+
+## Key quotes
+- "Coming into His presence is not the problem of the believer. The problem is how to connect while in the presence."
+- "You are the miracle force, and your attitude and how you present yourself, or position yourself, determine how you are going to receive from Him."
+- "For every prophecy that comes, there is a warfare that comes from the devil."
+- "The miracle you are looking for is your response. God has done it on the cross, but He needs a corresponding action from you."
+- "Once the word comes from heaven, it does not return unto Him void."
+- "Some of you deactivated that faith because you shifted your attention from the written word of God to your uncle who is rich."
+- "There is a God factor in the life of everybody."
+- "You have weakened your faith by depending on men, by complaining about people."
+- "When the prophet is angry, do not talk to him anyhow."
+- "We are friends of the Holy Spirit. We are not just calling His name for nothing. We have experiential knowledge of Him."
+- "A man in the office of a prophet, whatever he is saying is recognised as God speaking."
+- "Demons do not listen to nomenclature; they listen to authority."
+- "Your authority is strengthened by the amount of light you carry, by another authority you have submitted to, and by the frequency with which you use it."
+- "You cannot receive power and keep it on the shelf."
+- "Men have no business with lepers, but God has business with lepers."
+- "God did not make them leprous; situation and condition made your family to be the way it is."
+- "Anointing brings people and gifts to your ministry, but it is a teaching ministry that retains them."
+- "You did not get born again by confessing sin."
+- "Faith comes by hearing; you become what you hear."
+- "Don't struggle to do what the Lord can make happen for you."
+- "When you arise over that situation is when the enemy leaves."
+- "Keep following God. Years later, when light comes, you will know what you were doing."
+- "We do not well: this day is a day of good tidings."
+- "People are tired of your story; they are waiting for your glory."
+- "Why keep the good tidings to yourself? You have got to share the finished work of Christ."
+- "The disciples are the resources; He is the source."
+- "There is nothing like the prodigal son. It was a prodigal father."
+- "Rejoice means repeat the joy."
+- "Any time God brings His word and you doubt it, you die spiritually."
+- "Jesus did not come for good people. He came for the last, the least and the lost."
+- "When he started this ministry at home, when his brothers were jealous, he had no interpretation; he could only dream. But now the ministry had grown to both dreaming and interpretation, and to making others dream."
+- "God is not a policeman."

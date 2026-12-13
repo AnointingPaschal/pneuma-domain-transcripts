@@ -1,0 +1,127 @@
+# Notable Points — The Spirit Realm: Delivered from the Power of Darkness
+Speaker: Apostle Borngreat Clement · Uploaded 5 April 2026 · Preaching 43:20 – 02:48:14
+
+## Points
+- **Love under attack** — Society is already hostile and the love of God is under attack, though love, faith and hope abide forever, 1 Corinthians 13:13; brothers fighting over nothing is a demonic system and a symptom of the end time, even in the church.
+- **Resurrection lived daily** — He does not preach Easter as one Sunday a year: the life Jesus bought must be lived and talked about daily, not celebrated one day and replaced the next Sunday by tithe, demons and enemies.
+- **The spirit realm announced** — Today's subject is the spirit realm itself, to be continued in the second service: the spirit is an atmosphere, and every man is subject to it.
+- **Not neutral** — The spirit realm is not neutral; it is either the divine realm, the kingdom of light, or the demonic system, the kingdom of darkness, and men on earth are victims of whichever realm occupies them.
+- **Redemption enforced daily** — The redemptive work of Christ cannot be compared to anything, and the believer is meant to operate with victory and enforce it every day, not one Sunday in a year.
+- **Knowledge is freedom** — The knowledge of God in this kingdom is your freedom, and your genuine liberty does not come from outside the word of God.
+- **Demons blend with civilisation** — Demons are subject to the civilisation of every era: Legion was the language of the Roman Empire, Mark 5:9, though the demons themselves are as old as Satan's rebellion, and they partner with each civilisation because they are not licensed to operate on earth except through a man who is.
+- **Angels, not demonology** — Angels are God's support structure for the dominion mandate and the welfare of His children, yet the church studies demonology, knows demons' names and symptoms, and still cannot cast them out permanently.
+- **Authority from knowledge** — Your knowledge of who you are decides whether you look stupid, dramatic or defeated before demons, for Jesus gave authority, Luke 10:19, and there is no deliverance higher than the word of God.
+- **Life and light of men** — In Him was life, and that life was the light of men, John 1:4; men are meant to function in the light, light cannot come until it has been taught, and faith comes by hearing, Romans 10:17.
+- **Why, not how** — The church asks how Jesus died, with crucifixes and Holy Week drama, but God asked Adam only "Where are you?", Genesis 3:9; asking why He died takes you deep — He died that I may be saved and that I may have life.
+- **Easter status hypocrisy** — Posting nails and resurrection on your status for four days while living wickedly is fake love and idol worship; the life of God is to be lived daily, and nobody will tell you this truth except Borngreat Clement.
+- **Caption gap** — No captions were supplied for about 58:40–01:05:39, so that span is missing from this record and nothing has been invented for it.
+- **New creation and the proposal** — You are more than the man who was in that garden, for you were born a new creation, 2 Corinthians 5:17; "Let us make man in our image, after our likeness," Genesis 1:26-27, was a proposal in the spirit realm, and the man created there was not first on the earth realm.
+- **Original lion** — A caged zoo lion is fed by your gate fee while nobody gives you money to eat, which shows something is wrong with your dominion mandate, for you are the original lion of the tribe of Judah, Revelation 5:5, and your life should be a money magnet.
+- **Lion nature, not goat** — As a product of the Lion of the tribe of Judah your life cannot reject favour, but if the devil makes a believer a goat he runs from big lions and comes online only to find what to use against the preaching.
+- **Two conformities** — There is a permitted conformity, conformed to the image of His Son, Romans 8:29, and a forbidden one, conformed to this world, Romans 12:2; let the word of Christ dwell in you richly, Colossians 3:16, and be transformed by the renewing of your mind.
+- **Image, then likeness** — Genesis 1:26 was the proposal in God's heart and "after our likeness" is a process; in Genesis 1:27 man was created in His image, male and female, nowhere yet on earth but found in God, with the female later brought out from the male.
+- **Righteousness confessed daily** — "I am the righteousness of God in Christ Jesus," 2 Corinthians 5:21, is a daily confession that sweeps the heart, for a visionless generation must have a dream and a vision, which is the only way God builds.
+- **Schooling in the cool of the day** — God came to Adam in the cool of the day, Genesis 3:8, schooling him, and interaction produces likeness and function; the method is unchanged, beholding as in a mirror, 2 Corinthians 3:18, beholding the word rather than men or demons.
+- **Love and submission in marriage** — Husbands are to love their wives, Ephesians 5:25, and wives to submit, Ephesians 5:22; if submission has dropped, love has reduced, so service the love and submission becomes easy.
+- **Born a spirit** — God is a Spirit and must be worshipped in spirit and in truth, John 4:24; that which is born of the Spirit is spirit, John 3:6, and he that is joined to the Lord is one spirit, 1 Corinthians 6:17 — the spirit class, associates of the God kind.
+- **Senior by existence** — The old serpent, Revelation 12:9, is senior only by earth arrival, while believers are senior by existence, for Christ has become our wisdom, 1 Corinthians 1:30, and as He is, so are we in this world, 1 John 4:17.
+- **In Christ is a realm** — If any man be in Christ he is a new creature, 2 Corinthians 5:17, and "in Christ" is itself a spirit realm where the body gradually recognises authority and sickness cannot stay.
+- **Naming as class work** — Adam naming the animals, Genesis 2:19-20, was class work after schooling, and the names matched God's heart because transformation had taken place; Jesus is the second and last Adam, 1 Corinthians 15:45, who gives birth to us in the spirit.
+- **Created man into formed man** — The created man of Genesis 1:26-27 was introduced into the formed man of Genesis 2:7 when God breathed into his nostrils, and the product was a living soul.
+- **One-man representation** — That soul came alive operating at God's frequency, then was corrupted by Satan's deception; by one man's disobedience sin entered and by another man's obedience righteousness came, Romans 5:19, so Jesus came as the second and last Adam under the law of one-man representation.
+- **Soul catching up** — Believing makes a man a new creation instantly with authority in the spirit, while the soul and mind catch up through repeated hearing, Romans 10:17, and the washing of water by the word, Ephesians 5:26.
+- **Serpent lifted up** — As Moses lifted up the serpent in the wilderness, Numbers 21:8-9, so must the Son of man be lifted up, John 3:14-15; looking up to Jesus activates here what happened there, and freedom is Jesus, not suffering or fasting as bragging.
+- **Flesh and spirit switching** — The believer must learn not to switch between flesh and spirit like NEPA and generator, and resurrection reality is not ceremony, for the crowds at Pentecost were not the measure of the hundred and twenty.
+- **Value system and honour** — Cars and possessions must not set a man's value, and parents are to be honoured rather than accused by witchcraft prophecies.
+- **Inheritance in the light** — The Father has made us meet to be partakers of the inheritance of the saints in light, Colossians 1:12, read in the King James and in The Passion Translation; the inheritance is in the light, which is God's word, not in the Central Bank or the White House, and outside the light there is no inheritance.
+- **Principalities from principles** — A principality is birthed from principles consistently followed, as Abraham walked with God in principle until his lineage entered the platform of the God of Abraham, Isaac and Jacob, Exodus 3:6.
+- **Living in the light** — By His stripes I am healed, Isaiah 53:5, and He will never leave me nor forsake me, Hebrews 13:5, are verses become reality; living in the light is living from the word out, not culture bringing the word in.
+- **Path of the just** — The path of the just is as the shining light, that shineth more and more unto the perfect day, Proverbs 4:18, so one shining in kratos-dimension immunity and invisibility cannot be seen by blind witches or go down below where he is.
+- **Acquainted with the realm** — We are born into the spirit and must become acquainted with that place by fellowship and feeding, as a baby learns the household and newcomers learn the pastors.
+- **Body language of faith** — In nothing terrified by your adversaries, Philippians 1:28, read in the King James and The Passion Translation: your body language in the first ten seconds after bad news sends a signal to the enemy, terror meaning empty of the word and boldness meaning loaded with faith, as strikers probe a defender for a loophole.
+- **Continue in second service** — He will continue in the second service on the spirit realm and the divine realm, reading through Colossians, teaching not about demons and the other camp but about our light realm: when you know about your realm, the demon will run away.
+- **Hath delivered us** — Colossians 1:12-13: victory begins with tenses, for "hath delivered" is past tense, "us" is plural, and "power of darkness" is singular, so Paul is dealing with Satan himself, not a list of demons and witches; a demon troubling you is like a junior student trying to kneel down a senior.
+- **Functionaries of the kingdom** — Believers are born and sent as functionaries, "Go ye into all the world," Mark 16:15, and functionality increases as you behold His face as in a mirror, 2 Corinthians 3:18, because the function realm is the likeness realm.
+- **Angel rolled the stone for disciples** — The angel rolled away the stone, Matthew 28:2, not for Jesus, who had already left, but for the disciples coming to look at the napkin, John 20:7; He ate fish with them, Luke 24:42-43, and came through the closed door, John 20:19, because He had become the door, John 14:6 and John 10:9.
+- **Law of identification** — I am crucified with Christ, Galatians 2:20; we died, were buried and rose together with Him, Romans 6:4-8, though not physically present, as a man is classified by another's act, so Jesus took our sin by identification that we might be free.
+- **We have redemption** — In whom we have redemption through His blood, even the forgiveness of sins, Colossians 1:14, read also in The Passion Translation: the key word is "have," sins are cancelled though the mind remembers, and if God cancelled it the mind must not hold it.
+- **Firstborn is heirship** — He is the image of the invisible God, the firstborn of every creature, Colossians 1:15, and firstborn is functionality and heirship, not birth order, for we are the church of the firstborn, Hebrews 12:23, and the head and not the tail, Deuteronomy 28:13.
+- **John had money, Peter was broke** — Jesus entrusted His mother to John, John 19:26-27, because John always had money, while Peter said "Silver and gold have I none," Acts 3:6, speaking in the singular because John beside him had money; title without money is useless.
+- **Created by Him and for Him** — By Him were all things created, visible and invisible, thrones, dominions, principalities and powers, Colossians 1:16, including Lucifer; the spirit realm is the unseen one, believers have powers in their own realm beside the powers of darkness, and what was created for Him was created for me, for as He is so am I, 1 John 4:17.
+- **Lamb in the midst of the throne** — The Lamb which is in the midst of the throne shall feed them and lead them to living fountains of waters, Revelation 7:17, so the throne is not a seat but a place one can enter.
+- **Command healing because it is written** — In brief teaching inside the later ministration: have confidence to pronounce healing because "Heal the sick," Matthew 10:8, is written, with no vision needed first, and word of knowledge comes ahead of vision through discernment.
+- **God called us, I am sent here** — It is God that called us, as with the leprous men who said "if we perish, we perish," 2 Kings 7:4, so do not suffer under a human system; everybody is sent, so start that shop honourably, be confident in your God, and step into that realm today.
+
+## Scripture references
+- 1 Corinthians 13:13 — love, faith and hope abide forever (quoted in substance)
+- Mark 5:9 — Legion, "we are many" (quoted in substance; Luke 8:30 parallel)
+- Luke 10:19 — I give unto you power, which is authority (quoted in substance)
+- John 1:4 — in Him was life, and the life was the light of men (quoted)
+- Romans 10:17 — faith cometh by hearing (quoted)
+- Genesis 3:9 — "Where are you?" (quoted)
+- 2 Corinthians 5:17 — born a new creation; if any man be in Christ (quoted in substance)
+- Genesis 1:26-27 — let us make man in our image, after our likeness; male and female created He them (named and quoted)
+- Revelation 5:5 — the Lion of the tribe of Judah (in substance)
+- Romans 8:29 — conformed to the image of His Son (in substance)
+- Romans 12:2 — be not conformed to this world; transformed by the renewing of your mind (quoted in substance)
+- Colossians 3:16 — let the word of Christ dwell in you richly (quoted)
+- 2 Corinthians 5:21 — the righteousness of God in Christ Jesus (in substance)
+- Genesis 3:8 — God coming in the cool of the day (in substance)
+- 2 Corinthians 3:18 — beholding as in a mirror (in substance)
+- Ephesians 5:25 — husbands, love your wives (in substance)
+- Ephesians 5:22 — wives, submit yourselves (implied, in substance)
+- John 4:24 — God is a Spirit, worship in spirit and in truth (named as John chapter 4 and quoted)
+- John 3:6 — born of the Spirit is spirit (in substance)
+- 1 Corinthians 6:17 — joined to the Lord is one spirit (quoted)
+- Revelation 12:9 — the old serpent (in substance)
+- 1 Corinthians 1:30 — Christ has become our wisdom (in substance)
+- 1 John 4:17 — as He is, so are we in this world (quoted in substance)
+- Genesis 2:19-20 — Adam naming the animals (in substance)
+- 1 Corinthians 15:45 — the last Adam (in substance)
+- Genesis 2:7 — formed man of dust, breathed, living soul (quoted in substance)
+- Romans 5:19 — by one man's disobedience, by another man's obedience (in substance; sin entered, Romans 5:12)
+- Ephesians 5:26 — the washing of water by the word (in substance)
+- Numbers 21:8-9 — the serpent lifted on a pole (in substance)
+- John 3:14-15 — as Moses lifted up the serpent, so must the Son of man be lifted up (named as John chapter 3 and quoted)
+- Colossians 1:12-13 — partakers of the inheritance of the saints in light; hath delivered us from the power of darkness (named and quoted, also in The Passion Translation)
+- Exodus 3:6 — God of Abraham, Isaac and Jacob (in substance)
+- Isaiah 53:5 — by His stripes I am healed (in substance; 1 Peter 2:24 parallel)
+- Hebrews 13:5 — He will never leave me nor forsake me (in substance; Deuteronomy 31:6 parallel)
+- Proverbs 4:18 — the path of the just is as the shining light (quoted)
+- Philippians 1:28 — in nothing terrified by your adversaries (named and quoted, also in The Passion Translation)
+- Mark 16:15 — go ye into all the world (in substance)
+- Matthew 28:2 — the angel rolled away the stone (in substance)
+- John 20:7 — the napkin in the tomb (in substance)
+- Luke 24:42-43 — Jesus ate fish with the disciples (in substance)
+- John 20:19 — Jesus came through the closed door (in substance; also verse 26)
+- John 14:6 — I am the way, the truth and the life (quoted in substance, conflated with the door)
+- John 10:9 — I am the door (in substance)
+- Galatians 2:20 — I am crucified with Christ (quoted)
+- Romans 6:4-8 — buried and dead with Christ, and risen with Him (in substance)
+- Colossians 1:14 — in whom we have redemption through His blood (named and quoted, also in The Passion Translation)
+- Colossians 1:15 — image of the invisible God, firstborn of every creature (named and quoted, also in The Passion Translation)
+- Hebrews 12:23 — the church of the firstborn (named)
+- Deuteronomy 28:13 — the head and not the tail (in substance)
+- John 19:26-27 — Jesus entrusted His mother to John (in substance)
+- Acts 3:6 — silver and gold have I none (quoted)
+- Colossians 1:16 — by Him were all things created, thrones, dominions, principalities, powers (named and quoted)
+- Revelation 7:17 — the Lamb in the midst of the throne shall feed them (quoted in substance)
+- Matthew 10:8 — heal the sick (in substance)
+- 2 Kings 7:4 — if we perish, we perish (in substance)
+
+## Key quotes
+- "The spirit realm is not neutral."
+- "The knowledge of the word of God in you is your genuine liberty, your genuine freedom."
+- "There is no deliverance that is higher than the word of God."
+- "The life Jesus bought for us should be lived daily and should be talked about daily."
+- "When you get to know who you are, your life will begin to move on the real agenda of God."
+- "Have a dream. Have a vision. That is the only way God builds."
+- "If submission has dropped, love has reduced."
+- "In Christ is a spirit realm."
+- "Freedom is Jesus, not suffering."
+- "The inheritance is in the light."
+- "When you know about your realm, he will run away."
+- "Your victory began with tenses in the Scriptures."
+- "If God cancelled it, your mind must not hold it."
+- "Firstborn is functionality and heirship, not birth order."
+- "I am sent here; I am not sent here to clap hands for people."

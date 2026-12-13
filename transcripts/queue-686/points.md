@@ -1,0 +1,81 @@
+# Notable Points — The Spirit Realm: Born of the Spirit
+Speaker: Apostle Borngreat Clement · Uploaded 5 April 2026 · Preaching 49:01 – 01:44:37
+
+## Points
+- **Mingling in worship** — Participating in worship mingles the believer into the layer of the anointing, and the anointing mingles into his life; his own life with God is simple, not twelve or thirteen hours of striving in the bush.
+- **A non-striving foundation** — Andrew Wommack, Papa Hagin, Pastor Chris Oyakhilome and others taught him that life becomes easy the day you know God has done everything He needs to do in Christ, with Jesus as focus and standard instead of self-work and encounters.
+- **Genuine brotherhood** — Kudenda Mountain in Kaduna, squatting with Pastor Ambrose and Bro Matthias, and refusing to sleep in Kakuri while their brother was on the mountain, contrast with the fake life and fake fellowship he says he met in the East.
+- **Seeking God** — A monastery retreat, meeting Father Mbaka in the forest, gala and La Casera, and a calling that fellowships with divine beings more than human beings yet remains humble.
+- **Angels in the house** — An angel picked up his wife's phone and called Sophia when the baby was stranded, and his wife's snake dream leads into his subject: the spirit realm, where he says he lives.
+- **Resurrection life daily** — Jesus died, was buried and resurrected, but resurrection life is to be lived daily, not reduced to a regulated Easter ceremony and greetings.
+- **Apostolic new order** — At NYSC camp, five birds dropped dead at one released stone, Numbers 23:19 was called, and he was commissioned to show the apostolic new order, with order and timing: over fourteen years passed before his ordination as an apostle.
+- **Separated callings** — AK had scripture for everything and Pastor John was an administrator who knew where he belonged; men separate your calling, and his is the supernatural.
+- **God provides in strange ways** — Transport money stolen, only one hundred dollars left that bike men refused, then a lady from Port Harcourt gave a five thousand naira seed wrapped in an exercise book; God has always provided for him in a strange way.
+- **Faith carried to man** — Strange visitations cease when faith is carried to man, government or church, which then becomes a limitation; God raising one person in a family is a sign everybody can be big.
+- **Provision in Abuja** — Needing dollars for travel, a taxi driver brought an unsolicited envelope of three thousand five hundred dollars, and God told him that anywhere he is, He knows he is there.
+- **Look up by what is written** — Do not lose hope in the written Word or envy another person's manifestation; you look up to Him by what is written: head and not tail, and supply of all your needs.
+- **The stone was not rolled for Him** — The angel rolled the stone for those who would come and confirm He was not there; closed or open, the risen Jesus passes through, ate with the disciples and met them in the boat.
+- **Hearing without struggle** — He does not fast to hear God; on the mountain God speaks in minutes, and as his son knows his father's voice without struggling, God's sheep hear His voice, still small or audible.
+- **Persecution and names written** — Anglicans persecuted the young work while Roman Catholics had mercy; Paul named Alexander who harmed him and Clement who was kind to him, so he does not hide names.
+- **The eye of faith** — Forest land nobody wanted became the church site, a tormenting lawyer's hoe could not take it, and when he comes into a place its value changes because heaven is there.
+- **Consecration of utterance** — He does not quarrel because anything he says in the spirit heaven will execute; a past word about a man leaving the city in the afternoon was fulfilled a year and four months later, and that man is now his best friend.
+- **The invisible controls the physical** — The spirit realm is an atmosphere; life is spiritual, every natural structure came from the spirit, and even witchcraft is sold in grades to move a neighbour's yam, a little technology compared with ours.
+- **Aaron's rod and Jeremiah's almond** — Aaron's rod bore almonds in under twenty-four hours, proving the hand of God, and Jeremiah's almond tree meant the Babylon captivity would last above seventy years, so God's people should marry, buy land and build houses.
+- **Defining and transition moments** — Destiny is missed in the transition season and the comfort zone; leave a place, a ministry or a marriage when there is peace, not in bitterness and rebellion, or the bitterness will wound the fresh work.
+- **Daniel, Simeon and Anna** — Defining moments are discerned from a consistent lifetime altar of prayer: Daniel read Jeremiah's timing, and Simeon and Anna prayed in the Messiah's arrival, so prayer can birth a generation for children and grandchildren.
+- **A gracious God** — Hearing God is not difficult; the church presents a religious, tyrant god who responds only to your work, but you have not met a gracious God.
+- **Benjamin and double jeopardy** — Everything was on hold until Benjamin showed up, Joseph wept and gave Benjamin five portions: Joseph is a typology of Jesus and Benjamin is the new creation, so the believer must not suffer again what Jesus already suffered.
+- **Already blessed** — Mothering Sunday once a year, carrying crosses and mother's-soup religion all redo afresh what Jesus has done; Ephesians 1:3 is past tense, already blessed in Christ.
+- **His own, then as many** — Jesus came to His own, the Jews, for the lost sheep of Israel; after their rejection, as many as received Him became sons, so know what was told to the Jew and what was told to the Gentile.
+- **Christ the end of the law** — The law given through Moses was not for Gentiles; keeping it is travelling to Abuja by road with kidnapping and ransom, while Christ already bought the flight ticket.
+- **Grace and humility** — A former governor, neighbourhood teenagers and packaging: God gives grace to the humble and checks the heart at every layer of grace, so present yourself well but grow into it.
+- **Born into the spirit realm** — God is a Spirit, John 4:24, and that which is born of the Spirit is spirit, John 3:6: the day you were born again you entered the same phase with God, automatically, with no eleven steps to being in the spirit.
+- **In Christ is the realm** — If any man be in Christ he is a new creation, because Christ's environment is spiritual and does not permit sickness, failure or fear; the realm has layers, corridors and departments, as John was in the spirit of vision and revelation.
+- **Acquainted with the environment** — You do not walk in and out of the spirit, you live there permanently, like his daughter growing acquainted with the rooms of the house; reading and meditating on the testimonies of men like Ezekiel by the river Chebar transports you into encounters.
+- **Transported into the future** — A vision four and a half years earlier of Reverend Tom and Pastor Chris laying hands on him came to pass at the Lagos ISM, where he was Pastor Chris's guest; the recording cuts off mid-sentence during that account.
+
+## Scripture references
+- Numbers 23:19 — God is not a man, that he should lie (reference named in the encounter, text not quoted aloud)
+- Deuteronomy 28:13 — the head and not the tail (in substance)
+- Philippians 4:19 — supply all your need (in substance)
+- Matthew 28:2 — the angel rolled back the stone (in substance)
+- John 20:19 — Jesus stood in the midst, the doors being shut (in substance)
+- Luke 24:42-43 — He took the fish and honeycomb and ate before them (in substance)
+- John 21:4-6 — Jesus meets the disciples in the boat (in substance)
+- John 10:27 — My sheep hear My voice (in substance)
+- 2 Timothy 4:14 — Alexander did me much evil (in substance)
+- Philippians 4:3 — Clement also, fellow labourer (in substance)
+- Numbers 17:8 — Aaron's rod budded and yielded almonds (in substance)
+- Jeremiah 1:11-12 — I see a rod of an almond tree (in substance)
+- Jeremiah 29:5-10 — build, marry, seek the city's peace; seventy years in Babylon (in substance)
+- Daniel 6:10 — Daniel prayed toward Jerusalem as aforetime (in substance)
+- Daniel 9:2 — Daniel understood Jeremiah's seventy years by books (in substance)
+- Luke 2:25-32 — Simeon waiting for the consolation of Israel (in substance)
+- Luke 2:36-38 — Anna served God with fastings and prayers night and day (in substance)
+- Genesis 43:29-34 — Joseph weeps over Benjamin; Benjamin's mess five times as much (in substance)
+- Ephesians 1:3 — blessed us with all spiritual blessings in Christ (named and quoted)
+- John 1:11 — He came unto His own (in substance)
+- Matthew 15:24 — sent to the lost sheep of the house of Israel (in substance)
+- John 1:12 — as many as received Him became sons of God (in substance)
+- Romans 10:4 — Christ is the end of the law (in substance)
+- James 4:6 — God giveth grace unto the humble (in substance; compare 1 Peter 5:5)
+- John 4:24 — God is a Spirit (chapter named, quoted in substance)
+- John 3:6 — born of the Spirit is spirit (named and quoted)
+- John 3:16 — God so loved the world, He gave His only begotten Son (in substance)
+- 1 Corinthians 6:17 — joined unto the Lord is one spirit (reference named and requested, text not quoted)
+- 2 Corinthians 5:17 — if any man be in Christ, a new creature (in substance)
+- Revelation 1:10 — I was in the Spirit on the Lord's day (book named, in substance)
+- Ezekiel 1:3 — Ezekiel by the river Chebar (in substance)
+
+## Key quotes
+- "Life becomes easy the day you know that God has done everything He needs to do in Christ."
+- "Resurrection life should be lived daily."
+- "There is an order to this thing."
+- "God has always provided in a strange way."
+- "The stone was not rolled for Him; Jesus did not need the stone to come out."
+- "The spirit realm is an atmosphere, and the invisible controls the physical."
+- "Prayer is not only used for getting things from God; you can birth a generation."
+- "Jesus suffered for you, so you are not supposed to carry it again."
+- "Religion keeps you in bondage."
+- "Automatically, you become spirit."
+- "You cannot come to the spirit; you live there permanently."

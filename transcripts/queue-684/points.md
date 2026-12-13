@@ -1,0 +1,101 @@
+# Notable Points — Beyond Dunamis: Kratos, the Power of Control and Immunity
+Speaker: Apostle Borngreat Clement · Uploaded 2 April 2026 · Preaching 42:32 – 02:42:35
+
+## Points
+- **A dimension of power** — Tonight he studies a dimension of power: there are five classes the Lord asked him to bring to their understanding, and dunamis, received at the new birth, is popular and the church is comfortable with it, but on its own it does not have much to do for you beyond the experience of the miraculous.
+- **Servant, friend, disciple, witness** — The journey begins as a servant, then Jesus upgraded the disciples to friends, John 15:15, for a servant does not know what his master does; then discipleship, then witness, which required power from on high, Luke 24:49 and Acts 1:8.
+- **A witness manifests the kingdom** — A witness in the Greek is not an eyewitness in court but one who practically manifests the kingdom, and doing comes before teaching, Acts 1:1, so believers should not be theoretical teachers.
+- **Prophet as archive** — A prophet's goal is not merely foretelling but being the archive of the memory of the Spirit, as Moses retained the tabernacle details and reproduced them accurately.
+- **Sodium and chlorine** — Sodium alone is a poison and chlorine alone is a poison, but together they become edible salt; dunamis likewise needs the other ingredients of power, kratos, ischus and the rest, working together, and today his concern is kratos.
+- **Ephesians 1:19 unpacked** — One verse carries dunamis, energeia, ischus and kratos; Paul received these dimensions by revelation and encounter, unlike Peter in the upper room, and reading the Bible only in English keeps a believer from growing.
+- **Encounters guided by the word** — Moses met the angel of God's presence, not God directly, Acts 7:30, and called the angel God from his experience; every supernatural encounter must be guided and balanced by the written word.
+- **Stephen full of faith and power** — Acts 6:8-10, Stephen's power is dunamis, and with energy in expressing it he did wonders and could not be resisted; Philip likewise, and believers can do miracles once born again.
+- **Phileo and agape** — John 21:15-17, Jesus' first two "love" to Peter are phileo, soulish love, and the third is agape; soul ties, as with Amnon and Tamar and Jonathan and David, are bonds only God's grace breaks, while Romans 5:5 brings God's love in by the Holy Ghost, the conveyor of the anointing, Acts 10:38.
+- **No more anointing** — 1 John 5:13, many keep praying for what they already have; Elisha's double portion, 2 Kings 2:9-10, was the firstborn's position, and impartation must be hosted, magnified and grown or it goes dormant.
+- **Faith by hearing** — Romans 10:17, Stephen was studious and full of faith this way; faith pulls the minister and turns situations, while building hearing on news and fear is the opposite.
+- **Nicodemus members** — John 19:38-39, Nicodemus and Joseph buried Jesus when Peter was absent; friends denying you is biblical, not strange.
+- **Beyond dunamis** — The new creation man is more than a man, equipped with all classes of power beyond dunamis: kratos and episkiazo, the overshadowing of Mary, Luke 1:35, as God took Adam's bone from his side without incision, Genesis 2:21-23.
+- **Fasting and atmosphere** — Fasting means abstinence; Moses and Jesus were suspended in an angelic atmosphere and lost consciousness of humanity, Matthew 4:2, and Daniel carried a cooked atmosphere into the lions' den so the lions took on his experience.
+- **Protect your atmosphere** — Environment and energy attract; a man must guard what he listens to and who counsels him, for higher energy in a wrong vessel has counselled many pastors into ruin.
+- **Where Enoch and Elijah went** — Genesis 5:24 and John 3:13: they were taken to Paradise and kept in Abraham's bosom, Luke 16:22-23, for only the born-again new creation have been to heaven; "Ye are gods," Psalm 82:6.
+- **Kratos is immunity and invisibility** — Psalm 91:1, the shadow of the Almighty is God's glory and radiation; revelation light engulfs the believer, John 1:4, the incorruptible seed makes him invisible to the enemy, 1 Peter 1:23, and kratos is like amniotic fluid absorbing shock, Ephesians 5:26.
+- **The generator and the bulb** — The movement of the generator's parts is dunamis and the shining of the bulb is kratos, producing a shadow; Peter meditated on Psalm 91 until his shadow healed the sick, Acts 5:15, and Paul's handkerchiefs healed in his absence, Acts 19:11-12.
+- **Arise, shine** — Isaiah 60:1, dunamis activity powers the light of kratos automatically, like a generator connected to a bulb.
+- **Stir yourself** — Luke 18:1, men ought always to pray not because of the devil but to keep their own realm on fire, like oil kept boiling; God cannot stir you, you must stir yourself.
+- **Healing before Calvary** — Isaiah 53:5 and 1 Peter 2:24, healing began at the flogging before the cross, and Elisha did not touch Naaman, 2 Kings 5:10-14; begin healing from home before a crusade.
+- **Receiving the prophet** — Matthew 10:40-41, receive the man first, not only the gift, and the prophet's reward follows; Matthew 5:14, light of the world, not light of the church, so go to the streets and villages.
+- **Receiving and seizing** — Lambano and katalambano, receiving and seizing hold; awareness is reality, 1 John 5:13, and Jehovah Shammah, Ezekiel 48:35, is the God who is already there, so travel is imagined as already arrived.
+- **Three classes in one verse** — Ephesians 6:10, strong is dunamis, power is kratos, might is ischus; do not stay comfortable with tongues and dunamis alone, for kratos is the engine of control that can bring a territory under its experience.
+- **Daniel and Hebrews 11** — Hebrews 11:3, 11:4 and 11:33, who through faith subdued kingdoms and stopped the mouths of lions describes Daniel; with kratos a believer can stop evil in ministry and business and stop Satan's operation in a location.
+- **Hid with Christ** — Psalm 91 is about kratos and Colossians 3:3, life hid with Christ in God, so the devil would have to defeat God and the Son to access the believer; fellowship is in the light, 1 John 1:7.
+- **Proportion of faith** — Romans 12:6, we prophesy and do the miraculous according to the proportion of faith, so in summary work on your faith: study the word, listen to messages, wake up and meditate, and as dunamis is stirred the kratos will begin to come up.
+
+## Scripture references
+- John 15:15 — henceforth not servants but friends (quoted)
+- Acts 13:1 — prophets and teachers in the church (in substance; he said Jerusalem church, the text says Antioch)
+- Luke 24:49 — tarry until endued with power from on high (in substance)
+- Acts 1:8 — ye shall receive power and be witnesses (quoted)
+- Acts 1:1 — all Jesus began to do and teach (in substance)
+- Ephesians 1:19 — exceeding greatness of his power, dunamis, energeia, ischus, kratos (named and quoted)
+- Acts 7:30 — angel of the Lord in the wilderness of Mount Sinai (quoted in substance)
+- Acts 7:1-2 — Stephen before the high priest, God of glory appeared to Abraham (quoted)
+- Acts 6:8-10 — Stephen full of faith and power, wonders, not resisted (quoted)
+- John 1:12 — power to become the sons of God (in substance)
+- John 21:15-17 — do you love me, phileo and agape (quoted in substance)
+- 2 Samuel 13:1-2 — Amnon loved Tamar (in substance)
+- 1 Samuel 18:1-3 — Jonathan loved David as his own soul (in substance)
+- Romans 5:5 — love of God shed abroad by the Holy Ghost (quoted)
+- Acts 10:38 — anointed Jesus with the Holy Ghost and with power (quoted)
+- 1 John 5:13 — that ye may know ye have eternal life (quoted in substance)
+- 2 Kings 2:9-10 — Elisha's double portion, a hard thing (in substance)
+- Romans 10:17 — faith cometh by hearing (quoted)
+- John 19:38-39 — Nicodemus and Joseph bury Jesus (in substance)
+- Luke 1:35 — the Holy Ghost shall overshadow thee, episkiazo (in substance)
+- Genesis 2:21-23 — rib taken from Adam's side (in substance)
+- Matthew 4:2 — Jesus hungry after forty days (in substance)
+- 1 Corinthians 13:9 — we know in part, prophesy in part (in substance)
+- Daniel 6:22-24 — Daniel unhurt, accusers devoured (in substance)
+- Genesis 5:24 — Enoch walked with God and God took him (in substance)
+- 2 Kings 2:11 — Elijah taken up (in substance)
+- John 3:13 — no man hath ascended to heaven but the Son of man (in substance)
+- Luke 16:22-23 — Abraham's bosom (in substance)
+- John 14:9 — he that hath seen me hath seen the Father (in substance; he said Nathanael, the text says Philip)
+- Psalm 82:6 — ye are gods (quoted in substance)
+- Psalm 91:1 — dwelleth in the secret place, shadow of the Almighty (quoted)
+- 1 Peter 1:23 — born again, not of corruptible seed (in substance)
+- John 1:4 — in him was life, and the life was the light of men (in substance)
+- Ephesians 5:26 — washing of water by the word (in substance)
+- Acts 5:15 — Peter's shadow healing the sick (in substance)
+- Acts 19:11-12 — handkerchiefs and aprons from Paul (in substance)
+- Isaiah 60:1 — arise, shine, for thy light is come (quoted in substance)
+- Luke 18:1 — men ought always to pray (in substance)
+- Isaiah 53:5 — with his stripes we are healed (in substance)
+- 1 Peter 2:24 — by whose stripes ye were healed (in substance)
+- 2 Kings 5:10-14 — Naaman dips and is cleansed (in substance)
+- Matthew 10:40-41 — receiving a prophet, a prophet's reward (in substance)
+- Matthew 5:14 — ye are the light of the world (in substance)
+- Ezekiel 48:35 — Jehovah Shammah, the Lord is there (name only)
+- Ephesians 6:10 — be strong in the Lord, dunamis, kratos, ischus (quoted)
+- Hebrews 11:3 — worlds framed by the word of God (quoted)
+- Hebrews 11:4 — Abel's more excellent sacrifice (quoted)
+- Hebrews 11:33 — subdued kingdoms, stopped the mouths of lions (quoted)
+- 1 John 1:7 — walk in the light as he is in the light (in substance)
+- Colossians 3:3 — life hid with Christ in God (in substance, cited as Colossians 3)
+- Romans 12:6 — prophesy according to the proportion of faith (quoted)
+
+## Key quotes
+- "Dunamis on its own does not have much to do for you other than giving you that experience of the miraculous."
+- "A witness is one who practically manifests the kingdom."
+- "If you keep reading your Bible only in English, you will never grow spiritually."
+- "Every supernatural encounter must be guided and balanced by the written word."
+- "There is no more anointing portion to ask for."
+- "A new creation man is more than a man; he is a man equipped with all classes of power beyond dunamis."
+- "Kratos is the power of immunity and invisibility."
+- "The movement of the parts of the generator is dunamis, and the shining of the bulb is kratos."
+- "Men ought always to pray, not because of the devil, but to keep their own realm on fire."
+- "God cannot stir you; you must stir yourself."
+- "Receive the man first, and the prophet's reward will follow."
+- "You are the light of the world, not the light of the church."
+- "Kratos is the engine of control of power."
+- "Your life is hid with Christ in God, so the devil would have to defeat God and the Son to access you."
+- "Work on your faith: study the word, listen to messages, wake up and meditate, and the kratos will begin to come up."

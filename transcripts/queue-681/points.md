@@ -1,0 +1,93 @@
+# Notable Points — Faith to Receive a Miracle
+Speaker: Guest minister (name not stated in the captions) · Uploaded 29 March 2026 · Preaching 19:31 – 01:20:05
+
+## Points
+- **Forerunner teaching** — A woman minister, not named in the captions, serves as forerunner before the Healing Streams ministration, preparing hearts so that when Apostle comes the people understand how to follow; her given topic is faith to receive miracle.
+- **Children's bread** — Matthew 15:26–28: healing is the children's bread, belonging to the children, the sons of the house, so the believer does not beg for it or merely manage sickness.
+- **Life in abundance** — John 10:10 in substance: the life of God deposited in believers contains no sickness, for God cannot be sick, broke or tired, and believers are seated far above sickness and everything not of God.
+- **Ye were healed** — 1 Peter 2:24 is past tense, not will be or may be healed: God always sees the believer healed, present sickness is highly illegal, and feeling otherwise means the verse has not been held in consciousness.
+- **God does not give sickness** — The first thing to note: God does not give sickness to train, teach or punish, because Christ bore our sins in His own body; what God does, He does for His name's sake, as with Moses and Israel, and the penalty of sin, death, was borne by Christ.
+- **Do not beg God** — The second thing to note: you do not have to beg God for healing; from her Roman Catholic background she learned simply to ask, as a child asks a mother rather than begging her.
+- **Mission accomplished, faith bridges the gap** — Isaiah 61:1 was Jesus' mission and vision statement, His job description, and He accomplished it; faith bridges the gap between His accomplishing it and our enjoying it, so believers can sit at the table already prepared in the presence of enemies, Psalm 23:5 in substance.
+- **No part in redemption** — 1 Corinthians 1:26–30: God chose the foolish and weak so no flesh glories, and Christ is made unto us wisdom, righteousness, sanctification and redemption; we contributed nothing, so as we began by faith we must continue, not by works, holiness-performance, prayer or fasting.
+- **Milk and meat** — Hebrews 5:12–14 in substance is about maturity in handling the word, not a call to stop having faith and start striving; Philippians 3:3, we are the circumcision born of the Spirit and boast not in ourselves, for it is a gift of grace.
+- **Stand still and see** — 2 Chronicles 20:15–17: the battle is not yours but God's; set yourselves, stand still, and see the salvation of the Lord with the eye of faith, for God will not see it for you.
+- **Anxiety blocks seeing** — Philippians 4:6–7: be anxious for nothing and bring needs to God, for chaos and the doctor's report clouding the mind stop a person seeing; let His mind be in you, Philippians 2:5 in substance.
+- **Fear opens the hedge** — Joshua 6 in substance: God used fear, the devil's own weapon, against Jericho; God has built a wall of fire around us, Zechariah 2:5, and fear opens the hedge for the snake, Ecclesiastes 10:8, both in substance.
+- **Believe and be established** — 2 Chronicles 20:20, read in a modern paraphrase, and verse 24: believe firmly in God and your lives will be firm; Judah kept their part and the multitude were dead bodies, none escaped.
+- **Sit and receive the bread** — In the second service believers come not to fight or punish devils but as children seated to receive the children's bread — healing of body, account, mind and heart.
+- **God provided the faith too** — Ephesians 2:8, Galatians 2:20, Romans 10:17 and Philippians 2:13, all in substance: by grace through faith, the faith of Jesus Christ, faith coming by hearing, and God working in us to will and to do; our part is only to yield.
+- **Faith is active currency** — Romans 5:5 and Hebrews 10:23 in substance: faith is not passive but active, sees the end from the beginning, and in the spirit realm faith is the currency, for we are already blessed with all spiritual blessings, Ephesians 1:3 in substance.
+- **Word not mixed with faith** — Blessings are not seen because the received word has not been mixed with faith; faith is our partnership with divinity to bring to pass what has been promised, and the life we now live is by the faith of the Son of God, Galatians 2:20.
+- **Pray according to His will** — 1 John 5:14–15 in substance, from our mother in the Lord: prayers outside God's will are why answers have not been received.
+- **What kind of faith receives?** — As God's love has characteristics, 1 Corinthians 13, so the God kind of faith that receives has characteristics by which one can tell whether one truly has faith.
+- **1. Faith takes action** — Luke 5:17–20, the roof-breaking faith of the men who brought the man with the palsy, and Mark 5:28 and 34: thy faith hath made thee whole; faith without works is dead, James 2 in substance, and even coming to the meeting in belief is an action of faith.
+- **2. Faith founded on God's word** — John 6:63, God's words are spirit and life; the word is the greatest agent of deliverance and keeps a person delivered as they study and outgrow the yoke, with Hebrews 11:3, Matthew 8:8–9, 13 and Acts 3:16 listed to read.
+- **3. Faith mixed with thanksgiving** — Jesus gave thanks over the bread and it multiplied; rejoice and again I say rejoice, Philippians 4:4, with Habakkuk 3:17–18, Psalm 34:1 and 1 Thessalonians 5:18 listed, the same thanksgiving faith that brought down Jericho's walls.
+- **4. Faith void of anxiety** — Philippians 4:6–7 again and Matthew 6:27 in substance: worrying adds no year to life, draws a person from God's presence, and faith and worry cannot be mixed, so choose faith.
+- **5. Faith does not reason** — Do not ask how will this be like Sarah; the One who promises is able and also willing, wants us above all to prosper in body, and illness is not our lot.
+- **6. Faith knows God is faithful and able** — Ephesians 3:20, exceeding abundantly, never merely enough but always more than enough, and Romans 3:4 in substance: let every man be a liar, God is true; He is faithful because He is faithful.
+- **7. Faith is unwavering** — Ephesians 4:14, not tossed to and fro by every wind of doctrine or ten thousand steps imposed before God will heal; the woman with the issue of blood had that unwavering faith and did not have doubt in her heart.
+
+## Scripture references
+- Matthew 15:26–28 — children's bread cast to dogs, great is thy faith (named and read; used again later in substance)
+- John 10:10 — life, and life in abundance (in substance)
+- Ephesians 1:20–21 — seated at God's right hand, far above (in substance, with Ephesians 2:6)
+- 1 Peter 2:24 — by whose stripes ye were healed (named and read)
+- Exodus 32:11–12 — Moses reasoning with God over Israel (alluded to, not named)
+- Romans 6:23 — the penalty of sin is death (in substance)
+- Isaiah 61:1 — anointed to preach, heal, proclaim liberty (named and read)
+- Psalm 23:5 — table prepared in the presence of enemies (in substance)
+- 1 Corinthians 1:26–30 — foolish and weak chosen, Christ made unto us wisdom (named as 26–28, read to 30)
+- Hebrews 5:12–14 — milk and strong meat (in substance)
+- Philippians 3:3 — we are the circumcision (named, paraphrased)
+- 2 Chronicles 20:15–17 — battle is not yours, stand still and see (named and read)
+- Philippians 4:6–7 — be careful for nothing, peace of God (named, paraphrased; used twice)
+- Philippians 2:5 — let this mind be in you (in substance, as spoken)
+- Joshua 6:20 — walls of Jericho fell down flat (in substance)
+- Zechariah 2:5 — wall of fire round about (in substance)
+- Ecclesiastes 10:8 — whoso breaketh an hedge, a serpent shall bite him (in substance)
+- 2 Chronicles 20:20 — believe in the Lord and be established (read in modern paraphrase)
+- 2 Chronicles 20:21 — appointed singers unto the Lord (fragment read)
+- 2 Chronicles 20:24 — multitude were dead bodies, none escaped (named and read)
+- Ephesians 2:8 — by grace through faith (in substance)
+- Galatians 2:20 — faith of the Son of God (in substance early, named and read later)
+- Romans 10:17 — faith cometh by hearing (in substance)
+- Philippians 2:13 — God worketh in you to will and to do (in substance)
+- Romans 5:5 — hope maketh not ashamed (in substance, spoken of faith)
+- Hebrews 10:23 — he is faithful that promised (in substance)
+- Ephesians 1:3 — blessed with all spiritual blessings (in substance)
+- 1 John 5:14–15 — ask according to his will, he heareth us (in substance)
+- 1 Corinthians 13:4 — charity suffereth long and is kind (chapter named, quoted in substance)
+- Hebrews 4:2 — word not mixed with faith (named only, set aside)
+- Luke 5:17–20 — power of the Lord present to heal, roof opened (named as 17–26, verses 17–20 read)
+- James 2:17 — faith without works is dead (in substance, with verse 26)
+- Mark 5:28 — touch his clothes, be whole (named and read)
+- Mark 5:34 — thy faith hath made thee whole (named and read)
+- John 6:63 — words are spirit and life (named and read)
+- Hebrews 11:3 — worlds framed by the word of God (listed only)
+- Matthew 8:8–9 — speak the word only (listed only, with verse 13)
+- Matthew 8:13 — as thou hast believed, so be it done (listed only)
+- Acts 3:16 — faith in his name made strong (listed only)
+- Matthew 14:19 — Jesus gave thanks and brake the loaves (in substance)
+- Philippians 4:4 — rejoice in the Lord alway (quoted; misnamed as Ephesians chapter 4)
+- Habakkuk 3:17–18 — yet I will rejoice in the Lord (listed only)
+- Psalm 34:1 — bless the Lord at all times (listed only)
+- 1 Thessalonians 5:18 — in every thing give thanks (listed only)
+- Matthew 6:27 — taking thought adds no cubit (in substance)
+- Luke 1:34 — how shall this be (in substance, with Sarah alluded to)
+- 3 John 1:2 — above all, prosper and be in health (in substance)
+- Ephesians 3:20 — exceeding abundantly above all we ask (named, quoted in part)
+- Romans 3:4 — let God be true, every man a liar (in substance)
+- Ephesians 4:14 — not tossed to and fro by every wind of doctrine (named, quoted in substance)
+
+## Key quotes
+- "Jesus said that healing is the children's bread."
+- "The second thing I want us to note is that you don't have to beg God for healing."
+- "You have to be unwavering in your faith."
+- "Faith is not passive. Faith is active."
+- "In the spirit realm, faith is the currency."
+- "Faith is our partnership with divinity to bring to pass that which has been promised."
+- "You cannot mix faith and worry; that healing will not happen."
+- "He is faithful because He is faithful."
+- "She did not have doubt in her heart."
