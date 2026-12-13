@@ -1,0 +1,98 @@
+# Corrections / uncertain decodes — Queue 448
+Caption quality fair over speech, poor over singing, Pidgin, names and places, with Nigerian English misheard throughout. The teaching was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. Eleven [unclear] markers remain in the body. Significant decodes, rendered by sense unless flagged:
+
+- 26:08–26:10 (skipped range) — "I'm on the pit correcting you" heard; likely "I'm on the pulpit correcting you".
+- 35:40–35:46 (skipped range) — "I came in the in an office tonight that somebody activity of hell around a family will be broken tonight"; sense is he came in a certain office/anointing for a family's bondage to be broken; exact wording uncertain.
+- 35:53–36:17 (skipped range) — heavily garbled passage about secrecy, "imponation" (possibly a place/people name), "build your house... live on your own", and "no church in the whole world is anointed as the race called the Igbos, but yet they suffer so much... priesthood... dent/challenge"; several words unrecoverable, which is a further reason this pre-teaching rebuke was not drafted.
+- 39:05–39:11 — "I beg you if you are still in those orthodox churches but this is on Monday, a lot of you come from various background": the clause rendered [unclear] in the draft; "but this is on Monday" may be a day/meeting reference or a mishearing. "Those guys are dead long ago" (39:11) is clear in wording; referent (orthodox founders/leaders) is implied.
+- 39:14–39:16 — "this is when you if you don't know who you are in Christ" decoded as "This is why you must know who you are in Christ"; wording reconstructed for completeness, sense tentative.
+- 39:19–39:26 — "in my mentoring class I was almost had broken" decoded "almost heartbroken"; "somebody asked me a question that took my class was messed up on Wednesday" decoded "asked me a question that messed up my class on Wednesday".
+- 39:34 — "Somebody attitude should not determine" has no audible object; draft supplies "you" ("Somebody's attitude should not determine you"). Flagged as supplied.
+- 39:37–39:47 — "If you don't understand gospel in this end time and is the way people live their life that is trying to be your concern, you are gone": decoded with minimal grammar repair; sense is clear.
+- 40:00 opening mid-sentence ("to pick it at once? No") — omitted as fragment; draft starts at first complete sentence.
+- 41:16 "Methodist Church of Nigeria in Ubu" decoded Umuahia — place name uncertain.
+- 42:11 "Barister Fedan" decoded Barrister Ferdinand — name uncertain.
+- 43:30 "gameies" decoded gimmicks; 43:33 "call it me" decoded call it ministry.
+- 44:57 "Jackie saw vision" — kept as heard; identity/meaning unclear.
+- 45:52 "brad" decoded brand (car/lifestyle) — uncertain.
+- 50:55 "pastor po in Lagos" decoded Pastor Paul — name uncertain.
+- 53:34 "fadagitis" decoded fatherlessness — coinage uncertain.
+- 54:15 "full cow" gesture description — smoothed out.
+- 55:47 "if you don't call my life in next 30 seconds I will punish you internally" — unintelligible direct address, skipped.
+- 59:27 "wisdom/perception of Isaiah" kept as preacher's attribution though 2 Samuel writer is not Isaiah; 59:41 Amos reference unclear.
+- 01:00:43 "Orioqua" decoded Oriokwa (masquerade) — spelling uncertain; 01:01:07 masquerade names garbled, smoothed.
+- 01:02:55 "anontosphere" decoded atmosphere (his coinage possibly "anointosphere") — uncertain.
+- 01:03:58 "spiritual laziness enough" kept.
+- 01:05:06 Kogi/UNN/Nsukka/Reverend Sam details partly garbled; "I screwed in un" decoded "you schooled in UNN".
+- 01:05:58 "get a Buddha" decoded get a bulldozer; 01:06:03 farm/wall passage partly garbled, smoothed.
+- 01:08:13 "people in immigrants" decoded people in diaspora; 01:08:35 "BS" decoded tars (road); "corpets" decoded bumps.
+- 01:10:47-01:10:56 bishop/big shop pun kept as decoded; "canon" kept (could be cannon pun).
+- 01:11:52-01:12:24 Igala ("gala") passage garbled in places; decoded Igala people/man, witches, slippers/bait — details uncertain.
+- 01:15:50 "wast jam" decoded WAEC and JAMB; 01:15:44 "much" decoded money.
+- 01:17:48 Greek terms decoded psuche, anastrophe, bios, zoe; 01:18:04 "K life / mog" decoded chay life.
+- 01:19:12 "did move caution for 14 years" decoded laboured fourteen years; 01:19:57 "mole god" kept as heard, uncertain (possibly a named idol).
+- 01:20:01 opening mid-sentence; "he burned 13 children" decoded "he had thirteen children" (context Jacob/Dinah from 01:23:22). Antecedent in earlier chunk.
+- 01:20:22 "condrum/condom" decoded coven (repeated 01:21:17).
+- 01:23:37 "national accent" decoded national anthem; "betting" decoded birthing.
+- 01:25:43 "pursuing me" decoded post-UTME (Nigerian admission screening after JAMB).
+- 01:29:30 "snake is broken" in skipped declaration, not used.
+- 01:30:19 "boss had promised copas" decoded "bus I had promised to buy... fifty-six vehicles" — vehicle count/context uncertain.
+- 01:30:38 "atmos" decoded atmospheres; sentence fragmentary.
+- 01:32:54 "maintain your sors and fire for your wers" decoded sawdust/firewood with [unclear] retained.
+- 01:33:00 "holy comparison is in competition" retained as decoded.
+- 01:37:25 "arap of your spirit / commercial measure" decoded commensurate measure of faith in your spirit.
+- 01:38:50 "an error of pain" decoded "an era of pain" (repeated).
+- 01:39:26 "No is easy / have skin" decoded scheme.
+- 01:39:40 palm wine (caption pine/brown wine); "chop her" retained as his Pidgin.
+- 01:40:55 James 1:14 echo uncertain.
+- 01:42:04 Nsukka/Enugu, bonnet/engine hot; "matras" decoded mattress (landing place image).
+- 01:44:10 "baba" retained.
+- 01:47:14 "ebo mentality" decoded Igbo mentality.
+- 01:48:13 "8 days fast otic" decoded occultic people fast; 01:48:22 "alotic realm" occultic realm; "lick the secret" leak.
+- 01:51:37 friend name garbled ("named with head") omitted, no name invented; HIV needle/surgery stories merged as captioned, details uncertain.
+- 01:53:05-01:53:45 campus girlfriend/cultist/exam paper passage largely garbled; rendered core with [unclear].
+- 01:54:50 "one party joy see me on Tuesday... activate your womb... Sam" retained, referents unclear.
+- 01:58:44 "pros" decoded prose; claim prose read down-up is his explanation, retained as taught.
+- 01:59:57 chunk ends mid-sentence, [unclear] tail.
+- 02:01:44-02:02:00 "pick donor... reverend... ona": decoded Dona (person) and Onitsha (car market); names/place uncertain.
+- 02:02:49-02:03:00 Dona entering car; name spelling uncertain.
+- 02:03:46-02:03:49 drink given; specific drink unclear, generalised.
+- 02:04:10 "56 million away": decoded five or six million short; amount uncertain.
+- 02:04:36 "suka": decoded Nsukka; uncertain.
+- 02:05:05 time "7:4 something": rendered seven-something.
+- 02:06:40-02:06:49 stretching amounts sequence partially garbled; rendered 500k/800k/1.6m as heard.
+- 02:08:58-02:09:17 "doctor of fallen angel... cobra from China/India": kept close to captions; "cobra" possibly a charm/object name, uncertain.
+- 02:10:23-02:10:36 man of God with birthday cars, place "KA", bishop identity: name/place [unclear]; not guessed (could be a well-known bishop/Pastor Chris circle).
+- 02:11:10-02:11:19 "burn the Buddhasarus church... fem lazarus": decoded Femi Lazarus's church burnt, Pastor Chris wired money; "pastor priest" decoded Pastor Chris from context.
+- 02:12:10-02:12:20 village/local government names garbled: [unclear] for place; date 1 June 2007 kept.
+- 02:16:03 "student in jaws in redeem": decoded Jos, Redeemed (RCCG); uncertain.
+- 02:16:35-02:16:49 ATM amounts: pressed 10,000, account 1,000-something; "press 40" fragment omitted as incoherent.
+- 02:16:55 marriage list origin "manara": omitted/[unclear] sense; wife's place not named.
+- 02:17:45-02:18:12 venerable's name and "voc": name [unclear]; Anglican kept.
+- 02:20:38 "BC friend": kept as heard.
+- 02:21:24 "Abukqua": place [unclear].
+- 02:22:03 "Anra": traditional wedding place [unclear].
+- 02:25:43 individual prophecy name skipped entirely.
+- 02:33:35-02:33:41 critics' words about Borngreat/forest: partly [unclear].
+- 02:35:02 "dropped to Ki... BM": decoded drove to Kogi, BMW; uncertain.
+- 02:39:55-02:39:58 cut off mid-illustration; final phrase marked [unclear].
+- 02:40:01 "fermented" and "go rak everything" — opening words unintelligible; draft keeps the sentence frame with one [unclear]. The daddy/mummy school analogy's exact logic is uncertain; rendered literally.
+- 02:40:17 "now that you are single go to some length" — rendered "while you are single, to go to some lengths for God"; "for God" is inferred from context.
+- 02:40:24–02:40:36 "God is I'm still in incubation... you will talk with your mouth shut... hide yourself in a generation... keep few weakness around you" — "weakness" decoded as "witnesses"; pronoun in "talk with your mouth shut" uncertain.
+- 02:40:43–02:40:50 "I walk in F1... road safety training school at 2D close to obagu" — place names unintelligible and omitted; only "road safety training school" kept.
+- 02:41:18 "I'm going to Tuka now" — destination unintelligible, rendered [unclear] (second [unclear] in draft). 02:41:45 "drove the car to IKEA" — place name unintelligible, omitted ("where I had fellowship").
+- 02:42:02 "waiting sp for this car" — Pidgin decoded as "What was spoilt in this car?"
+- 02:42:05 "left Catholic to judge me here" — decoded as "left the Catholic Church to join me here" ("join" fits context; "judge" is the literal caption).
+- 02:43:24 "What to fight?" — rendered "What war have you fought?"
+- 02:44:33 "If I drop license" — unintelligible object; clause dropped, keeping "I am not going for any civil service work; this is what I do."
+- 02:50:38 "Anra governor" — decoded as Anambra governor. 02:50:53–02:50:56 "sincerity because I was highly high I saw a real jam clash" — unintelligible, omitted.
+- 02:51:04–02:51:11 masquerade/chief "once in 21 years" — kept as heard; exact idiom uncertain.
+- 03:13:29 "Reverend call it chairman anointing" — kept as "chairman anointing"; who "Reverend" is not stated in this span.
+- 03:15:02–03:15:07 "Why you not go no point of contact? Why is they collect cow and goat?" — rendered "Why do they collect cow and goat?"; first clause unintelligible.
+- 03:18:14 "See walk towards that killer" — omitted as unintelligible/individual direction; exhortation kept from "Peter is not James."
+- 03:21:43 "brother Mati" — name kept as heard ("Brother Mati"); may be Matthew, not assumed. "the guy was sleeping with him" rendered "the brother I was staying with" (shared room); "breasting my neck" rendered "pressing my neck"; "he said be I will not pray read your Bible" rendered "he said he would not pray for me; I should read my Bible and keep eating."
+- 03:22:21 "some people don't they eat charm inside them" — rendered "some people have eaten charm, and the charm is inside them."
+- 39:54–40:02 — Sentence crossing the first join completed as "What sermon will you preach in this end time that you expect somebody, or the whole world, to pick it at once? No."
+- 01:19:57–01:20:01 — Join completed as "that god closed his mouth" before the thirteen children.
+- 01:59:54–02:00:02 — "bearing precious seed, taking that seed you'll be weeping" completed at the join into the offering-versus-sacrifice teaching.
+- 02:39:55–02:40:04 — "my madness was highly fermented, because in that season you prayed" completed at the join; "fermented" is as captioned.

@@ -1,0 +1,108 @@
+# Notable Points — Avoiding Foolishness in the Kingdom
+Speaker: Apostle Borngreat Clement · Uploaded 8 June 2025 · Preaching 01:08:48 – 03:46:04
+
+## Points
+- **Serve and God will cause men to honour you** — NYSC brought him to Enugu State and generations of corps members still come around the ministry; a generation that celebrates the dead and not the living must learn to celebrate people while they are alive.
+- **Keep history and relationships** — Foolishness makes a man forget what God did and break relationships, so that in ten years he has had seventeen friends and none standing; Pastor John Olodo, met on 1 June 2007, gave a young corps member his church and must never be forgotten.
+- **Practical Christianity** — In the village of the green snake and the market-square festival, God protected and vindicated a young corps member; Christianity is practical, not theory, and the anointing must not be wasted strengthening an enemy.
+- **Honour your roots and service your root** — He bought Pastor John cars and still owes one more, because the fellowship and church that raised a man must not be forgotten; wedding reception and dowry teaching, and the mania-versus-malaria illustration, press the same honour of roots.
+- **Key into ministration** — Speaking in tongues while spiritual things happen supplies the Spirit of Jesus (Philippians 1:19), so a believer receives instead of merely watching; understand spirit atmosphere and boundaries and do not interfere.
+- **Avoiding foolishness in the kingdom** — The formal topic, named at 01:39 and again at 01:47: O foolish Galatians, who has bewitched you; foolishness is returning to law after Christ crucified.
+- **Heir, child, servant** — Galatians 4:1-3: the heir while a child differs nothing from a servant though lord of all, under tutors until the father's appointed time.
+- **Already loved** — Galatians 2:20 and John 3:16: loved is past tense; God gave one gift, Jesus, to the world, with righteousness packaged inside it, and the love of God is shed abroad by the Holy Ghost (Romans 5:5).
+- **Do not frustrate grace** — Galatians 2:21: if righteousness came by law Christ died in vain; choose God's righteousness received by faith over self-righteousness by performance, for Romans 5:17 says the gift of righteousness is received.
+- **The glorified Jesus** — Not a baby Jesus or merely adult Jesus, but the risen Jesus who entered to the disciples, ate, and ascended contrary to gravity; before Abraham was, He is, and He alone is the way to the Father.
+- **Righteousness is a gift** — Every day he must preach righteousness because it is foundation; any Christian who knows he is God's righteousness not by effort is feared by Satan, while self-righteousness is imperfect and inconsistent.
+- **Blood speaks** — The Lamb slain from the foundation of the world, Abel's blood crying, and the blood of sprinkling speaking better things: every spirit is blood-sensitive, and if the Son sets you free you are free indeed.
+- **Stop speaking against the anointed** — Point one: Numbers 12, Miriam and Aaron spoke against Moses and the Lord heard it; attitude and arguments against a differently wired minister count as touching the anointed, and ministry is backing beyond anointing.
+- **Backing, not effort** — Pastor Chris calmed down when he met the God who owns the commission; have an anointing to prosper your members before receiving from them, and know your own wiring and template.
+- **Obey God's instruction promptly** — Point two: James 1:22, the blessing is in the doing; the widow's cloth gift, priest-and-king identity, and Saul in 1 Samuel 13 show that disobeying instruction costs a kingdom.
+- **Priest and king** — Revelation 1:6, Revelation 5:10 and 1 Peter 2:9: royalty and priesthood combined by Jesus; the priest prays and studies, the king decrees, seated far above with Christ.
+- **Never leave nor forsake** — Hebrews 13:5 and Isaiah 49:15: sleep well, God works while you sleep and will not forget you; life is for glory and honour (Psalm 8), not shame.
+- **Do not easily yield to provocation** — Point three: Satan provoked David to number Israel (1 Chronicles 21:1; 2 Samuel 24:1); the devil is a timetable keeper, so keep a fellowship lifestyle and perfect peace instead of panic prayer and fasting.
+- **Fight from victory** — The good fight of faith is fought from victory; partnership and lineage protect, as Lot was saved because of Abraham and the jailer's house because of the jailer; in all these things we are more than conquerors.
+- **Victory by faith** — 1 John 5:4: this is the victory that overcomes the world, even our faith; you won before you were born and nobody should intimidate you.
+- **Relationships without foolishness** — He that finds a wife: do not be deceived by social-media relationship coaches, most of them divorced; a man called baby constantly begins to behave like a child (Galatians 4:1).
+- **Unholy comparison** — Psalm 73:3 and 73:22: envying the prosperity of the wicked and comparing minister to minister is foolishness; know the graces and offices, for every template is unique.
+- **Do not charge God foolishly** — Job 1:22: in hardship do not accuse the God who should fight for you; give thanks in every situation, keep quiet and worship, and remember covenant songs that brought him out of poverty in Jos.
+- **Do not use and dump people** — See people in the image and likeness of God, maintain relationships, and have a good heart and value system, as his Redeem Sunday-school and Rainbow Parish history taught him.
+- **Unfruitful questions** — Stop asking unnecessary questions to show Bible knowledge; contention makes a man doubt God's voice until he re-doubts himself and pushes the voice out.
+
+## Scripture references
+- Galatians 2:9 — The Apostle said generations of corps members still come around the ministry and he cannot stop rendering the right hand of fellowship (quoted in substance)
+- Luke 19:13 — Speaking of Pastor John Olodo, who gave him a church as a young corps member, he said a man must occupy till Jesus comes (quoted in substance)
+- Philippians 1:19 — The Apostle taught that as believers speak in tongues while spiritual things are happening, they supply the Spirit of Jesus Christ (named and quoted in substance)
+- Galatians 4:1-3 — He read that the heir, while a child, differs nothing from a servant though he is lord of all, and is under tutors and governors until the father's appointed time (quoted)
+- Galatians 3:1 — The Apostle taught that Paul called the Galatians foolish because witchcraft-like religious teaching had bewitched them away from Christ evidently set forth crucified (quoted)
+- Galatians 2:17-19 — He read Paul's argument that seeking justification by Christ does not make Christ the minister of sin, and that rebuilding what was destroyed makes a man a transgressor (quoted)
+- Galatians 2:20 — The Apostle stressed that Christ lives in the believer and that the Son of God loved him, in the past tense, and gave Himself for him (quoted)
+- John 3:16 — He taught that God's love is already past tense, shown in giving His only begotten Son (named and quoted)
+- Romans 5:5 — The love of God is shed abroad in believers' hearts by the Holy Ghost, bringing them into the love arena (named and quoted in substance)
+- Galatians 2:21 — The Apostle taught that men frustrate the grace of God by going back to legalism and to what they once vomited out (quoted)
+- Romans 5:17 — Death reigned through one man's offence, but those who receive abundance of grace and the gift of righteousness reign in life by Jesus Christ (named and quoted in substance)
+- John 14:6 — Jesus is the singular gift and the only access to the Father (quoted in substance)
+- John 8:58 — Against those bragging about father Abraham, Jesus declared that before Abraham was, He is (quoted in substance)
+- Luke 24:36-43 — The Jesus he serves is the glorified Jesus after the resurrection, who stood in the midst of the disciples and ate before them (quoted in substance)
+- Acts 1:9-11 — Jesus was taken up while the disciples watched, going contrary to gravity until He disappeared from their sight (quoted in substance)
+- Isaiah 60:4 — The Apostle used the promise of sons and daughters coming from afar for people abroad sending support and help coming from afar (quoted in substance)
+- Acts 4:31 — After the apostles were told not to use Jesus' name, they prayed and the place where they were assembled was shaken (quoted in substance)
+- 2 Kings 5:26 — Elisha told Gehazi that his spirit went with him when he collected gifts from Naaman (quoted in substance)
+- Hebrews 9:14 — Christ through the eternal Spirit offered Himself without spot to God (quoted in substance)
+- Revelation 13:8 — The Lamb was slain from the foundation of the world, before heaven and earth (quoted in substance)
+- Genesis 3:21 — God made coats of skins and clothed Adam, slaying an animal so its skin covered him (quoted in substance)
+- Genesis 4:10 — Abel's blood cried to God from the ground after Cain killed him (quoted in substance)
+- Hebrews 12:24 — Believers have come to the blood of sprinkling that speaks better things than the blood of Abel (quoted in substance)
+- John 8:36 — If the Son sets a man free, he is free indeed (quoted in substance)
+- Numbers 12:1-8 — The Apostle taught from Miriam and Aaron speaking against Moses that God hears gossip and arguments against the anointed (quoted)
+- Luke 19:5 — Jesus told Zacchaeus to come down and went to his house, simple and available (quoted in substance)
+- Proverbs 4:18 — The path of the just is as a shining light that shines more and more (quoted in substance)
+- Psalm 105:15 — Touching the anointed includes attitude, comments and arguments against a differently wired minister (quoted in substance)
+- Malachi 3:6 — God does not change, so His hearing has not changed either (quoted in substance)
+- Matthew 12:25 — A kingdom divided against itself is brought to desolation (quoted in substance)
+- James 1:22 — The blessing is in doing the word, not merely hearing it (named and quoted in substance)
+- Matthew 26:13 — What the woman did in pouring perfume on Jesus is told wherever the gospel is preached (quoted in substance)
+- Psalm 50:10 — The cattle upon a thousand hills are God's, so a car or money cannot impress Him (quoted in substance)
+- Numbers 20:28 — Aaron's priestly garment was removed and he died, showing the garment had been his shield (quoted in substance)
+- Revelation 1:6 — Christ has made believers priests and kings unto God without seminary (named and quoted in substance)
+- Revelation 5:10 — Believers are made a kingdom of priests and kings who shall reign on the earth (named and quoted in substance)
+- 1 Peter 2:9 — Believers are a chosen generation and a royal priesthood (quoted in substance)
+- 1 Samuel 13:13-14 — Saul did foolishly and did not keep God's commandment, so his kingdom would not continue (named and quoted)
+- Ephesians 2:6 — Believers are seated with Christ in heavenly places (quoted in substance)
+- Ephesians 1:21 — Christ is far above all principality and power, and the believer is seated with Him there (quoted in substance)
+- Hebrews 13:5 — God will never leave nor forsake His own (quoted in substance)
+- Isaiah 49:15 — Even if a mother could forget her sucking child, God will not forget His own (quoted in substance)
+- Psalm 8:4-5 — God is mindful of man and has crowned him with glory and honour (named and quoted in substance)
+- 2 Samuel 24:1 — The anger of the Lord was kindled and David was moved to number Israel, wanting to know his war strength (named and quoted)
+- Isaiah 26:3 — God keeps in perfect peace the man whose mind is stayed on Him (quoted in substance)
+- 1 Timothy 6:12 — The fight of faith is a good fight fought from victory, not a fight to become victorious (quoted in substance)
+- 1 Chronicles 21:1 — Satan stood up against Israel and provoked David to number Israel (named and quoted)
+- 2 Timothy 1:10 — Christ has abolished death and brought life and immortality to light through the gospel (quoted in substance)
+- Genesis 19:29 — Because of Abraham, Lot was saved when God destroyed the cities of the plain (quoted in substance)
+- Acts 16:31-34 — Because of the jailer, his relatives were saved when Paul and Silas came to his house (quoted in substance)
+- Romans 8:37 — In all these things believers are more than conquerors through Him that loved them (quoted)
+- 1 John 5:4 — This is the victory that overcomes the world, even our faith (quoted)
+- Proverbs 18:22 — The Bible says he that finds a wife finds a good thing; it does not say she that finds a husband (quoted in part)
+- Psalm 73:3 — Asaph was envious at the foolish when he saw the prosperity of the wicked (named and quoted)
+- Psalm 73:22 — Asaph confessed he was foolish and ignorant, as a beast before God (named and quoted)
+- Job 1:22 — In all his loss Job did not sin nor charge God foolishly (named and quoted)
+- 1 Thessalonians 5:18 — In every situation the believer gives God thanks (quoted in substance)
+- Job 38:4 — God asked Job where he was when the foundations of the earth were laid (quoted in substance)
+- Job 41:1 — God asked whether Job could draw out Leviathan with a hook, showing a depth older than Genesis in some spirit dimension (quoted in substance)
+- Genesis 1:26-27 — People must be seen in the image and likeness of God (quoted in substance)
+- Job 2:10 — The reference was named as the congregation stood to declare refusal to be foolish Christians, without the verse being expounded there (named)
+- 2 Corinthians 1:20 — The example of asking what difference there is between amen and amen was an unfruitful question asked only to show knowledge (quoted in substance)
+
+## Key quotes
+- "When you serve, God will cause men to honour you."
+- "Foolishness makes us easily forget what God did at a time."
+- "Christianity is practical."
+- "God is not trying to love you because of today's good work; He already loved you before you were born."
+- "If righteousness came by the law, then Christ is dead in vain."
+- "Any Christian who knows that he is the righteousness of God, not by his effort, Satan fears them."
+- "Ministry is backing beyond anointing."
+- "The blessing is in the doing, not merely in the hearing."
+- "The battle will not stop coming, but when it shows up, rejoice, because in all these things we are more than conquerors."
+- "This is the victory that overcometh the world, even our faith."
+- "Unholy comparison is foolishness in the kingdom."
+- "In hardship, do not accuse the God who should fight for you."
+- "Stop asking unnecessary questions; ask questions that will bring glory to God."

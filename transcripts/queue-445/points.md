@@ -1,0 +1,95 @@
+# Notable Points — Avoid Foolishness in the Kingdom
+Speaker: Apostle Borngreat Clement · Uploaded 8 June 2025 · Preaching 00:22:36 – 02:21:16
+
+## Points
+- **Avoid foolishness in the kingdom** — From 1 Corinthians 1:30, the message of the first service: people get foolish at the very point where they are to succeed, beginning with silence in God's presence, as if church were a shrine where you fear the herbalist.
+- **Christ is the access** — But of Him are ye in Christ Jesus: you cannot access Christ without Him, and you are in Him because of Jesus, His sacrifices, suffering, death, humiliation and pains on the cross.
+- **The devil recruits your mind** — People who come to church only to carry reports and judge who is a man of God have been recruited by the devil against themselves, because there is a future he wants to damage through foolishness.
+- **Do not judge another man's calling** — To the counsellee asking whether a popular Lagos man of God is really called: assume Satan called him, yet see the length Satan has taken him, feeding the poor; do not put your pastor in trouble with such foolishness.
+- **A deposit can coexist with foolishness** — Elisha died of sickness, yet his bones raised a corpse thrown into his grave, and his anointing destroyed the children who mocked his bald head; power misused in the wrong channel is foolishness.
+- **The living and the dead** — Honour the dead at burial, then focus on the living and the future; lingering sorrow invites the devil's next strike.
+- **Do not stop until heaven says stop** — King Joash struck the ground three times with Elisha's arrows and stopped, so he received only three victories; wisdom around the anointed decides the measure.
+- **Proverbs and Ecclesiastes** — Solomon wrote Proverbs in youthful wisdom and Ecclesiastes in mature regret over gathering women and money; do not use vanity upon vanity to excuse poverty, but trust God for one clean car.
+- **Fame is not sin** — Jesus returned in the power of the Spirit and His fame went abroad, so ministry popularity is not inherently evil.
+- **Grow out of childish speech** — When I was a child, I talked like a child: speak at the level of light received, and keep studying to show yourself approved, rightly dividing the word.
+- **Meditation produces faith** — Romans 10:17 split into parts: faith comes, and hearing must be of God's word, not discouragement; a mind stayed on God is kept in perfect peace, and Psalm 119:9 gives the practical how of purity.
+- **The seed battle** — God dwells in unapproachable light, yet through the devil's foolishness in crucifying the King of glory, Jesus entered the earth; since Genesis 3:15 Satan monitors the seed, corrupting the line through giants until Noah, and demons do not die, so flogging spirits is foolishness.
+- **Spirits do not die** — You are light and a spirit; he that is born of the spirit is spirit, and knowing this removes the thought of death.
+- **Territory and lineage** — Balaam saw the shout of the King among Israel; Abraham the star worshipper was located by grace and shown the stars; Terah settled on the way, so do not stop where your father stopped.
+- **Pay the price for a generation** — For the joy ahead Jesus endured the cross; somebody must break poverty in the lineage instead of leaving the same suffering to the children.
+- **O foolish Galatians** — Preaching against foolishness is scriptural; people begin in the Spirit and revert to the flesh, and much church witchcraft is birthed by foolishness.
+- **Not three wise men** — The magi were many astrologers following a star to worship a King; three is inferred from three gifts, and taking their eyes off the star for human means connected them to Herod.
+- **The corrupted soul** — God breathed and man became a living soul; at the fall the soul was corrupted, thinking good and evil together, so God's programme is renewing of the mind and the higher law of agape love that casts out fear and covers sins.
+- **Environment matters** — A serene, expensive environment resets the brain and lets the Holy Ghost speak ideas; sitting at home, the idea scatters first.
+- **Territorial men** — Goliath of Gath and Adoni-Bezek were named by their territories; God spoke to Abraham of land and a nation, while selfish individualism divides believers into atoms.
+- **Spiritual detectors** — Jericho's soldiers missed the disguised spies at the gate, but the spiritual detector alerted the king; territories monitor what enters them.
+- **Foolishness to avoid, named** — Speaking against the anointed of the Lord, disobeying God's instruction, easily yielding to Satan's provocation, unholy comparison, and charging foolishly in a difficult situation, as Job refused to do.
+- **Incorruptible seed** — Born again not of corruptible seed but of incorruptible, believers live in incorruptibility; greater is He that is in you, and Christ in you needs no object to represent Him.
+- **Wrestle the spirit, not the person** — We wrestle not against flesh and blood; deal with the spirit behind the hater first, and avoid comparing ministers, for Paul planted, Apollos watered, and God gave the increase.
+- **Avoid foolish questions** — Show-off questions that cannot heal the sick are kingdom foolishness; be a Berean Christian, check the Bible yourself, and accept correction, for nobody is above foolishness.
+- **Run from evil** — Herod's plot sent Jesus fleeing to Egypt, the enemy's headquarters, like hiding opposite the police station; stock up the word before the evil day.
+- **Partnership with the Holy Ghost** — In the teaching woven through the ministration: the Holy Ghost is a personality, more than tongues and falling, and flows through stretched hands as God empowered Moses' rod.
+- **Impartation without repentance** — The gift and calling of God are without repentance; when the seventy elders prophesied, and Eldad and Medad at home, Moses wished all God's people prophesied, because God, not man, called the meeting.
+- **Management of the anointing** — A spiritual father may store up oil before giving it out, so do not pick offence at delay; there is a technology in the calling for piling up and accumulating oil, as those who afflict people also take time to prepare.
+
+## Scripture references
+- 1 Corinthians 1:30 — but of Him are ye in Christ Jesus (named and quoted in part)
+- 2 Kings 13:20-21 — Elisha's bones raise the dead man (quoted in substance)
+- 2 Kings 2:23-24 — children mock Elisha's bald head (quoted in substance)
+- Ecclesiastes 9:5 — the living and the dead (quoted in substance)
+- 2 Kings 13:18-19 — Joash strikes the ground three times (quoted in substance)
+- Ecclesiastes 1:2 — vanity upon vanity (quoted)
+- Luke 4:14 — Jesus' fame went abroad (quoted in substance)
+- 1 Corinthians 13:11 — when I was a child, I talked like a child (quoted in substance)
+- 2 Timothy 2:15 — study to show yourself approved (named and quoted)
+- Romans 10:17 — faith cometh by hearing (quoted)
+- Isaiah 26:3 — kept in perfect peace (quoted in substance)
+- Psalm 119:9 — how can a young man stay clean and pure (quoted in substance)
+- John 3:16 — whoever believes has everlasting life (mentioned and quoted in substance)
+- 1 Timothy 6:16 — light unapproachable (quoted in substance)
+- 1 Corinthians 2:8 — had they known, they would not have crucified the King of glory (quoted in substance)
+- Genesis 3:15 — the seed of the woman and the serpent (quoted in substance)
+- Galatians 3:16 — the seed of Abraham is Christ (quoted in substance)
+- Genesis 6:4 — giants and the sons of God (quoted in substance)
+- 2 Samuel 21:20 — the giant with six fingers and six toes (quoted in substance)
+- John 3:6 — born of the flesh, born of the spirit (quoted)
+- Numbers 23:21 — the shout of the King among them (quoted in substance)
+- Genesis 15:5 — count the stars (quoted in substance)
+- Ezekiel 47:3 — measuring a thousand cubits (quoted in substance)
+- Genesis 11:31 — Terah settles on the way (quoted in substance)
+- Hebrews 12:2 — for the joy ahead He endured the cross; looking unto Jesus (quoted in substance)
+- Galatians 3:1 — O foolish Galatians (quoted; reference named as chapter 4)
+- Matthew 2:11 — gold, frankincense and myrrh (quoted in substance)
+- Genesis 2:7 — God breathed, man became a living soul (quoted in substance)
+- Romans 7:19 — the good I would, I do not (quoted in substance)
+- Romans 12:2 — renewing of the mind (quoted in substance)
+- 1 John 4:18 — perfect love casteth out fear (quoted in substance)
+- 1 Peter 4:8 — love covereth a multitude of sins (quoted in substance)
+- Exodus 3:2 — the burning bush not consumed (quoted in substance)
+- 1 Samuel 17:8 — Goliath: give me a man (quoted in substance)
+- Judges 1:6 — Adoni-Bezek (quoted in substance)
+- Genesis 12:7 — I will give you that land (quoted in substance)
+- Joshua 2:2 — the spies detected in Jericho (quoted in substance)
+- 1 Kings 11:3 — Solomon's seven hundred wives (quoted in substance)
+- Colossians 1:27 — Christ in you (quoted in substance)
+- 1 Peter 1:23 — born again of incorruptible seed (quoted)
+- 1 John 4:4 — greater is He that is in you (quoted in substance)
+- Hebrews 5:12 — by now you ought to be teachers (quoted in substance)
+- Ephesians 6:12 — we wrestle not against flesh and blood (quoted in substance)
+- 1 Corinthians 3:6 — I planted, Apollos watered, God gave the increase (quoted in substance)
+- Job 1:22 — Job did not charge God foolishly (quoted in substance)
+- Titus 3:9 — avoid foolish questions (quoted in substance)
+- Genesis 20:2 — Abraham and Abimelech (quoted in substance)
+- Genesis 26:7 — Isaac and Abimelech (quoted in substance)
+- Exodus 14:16 — Moses stretches out the rod (quoted in substance)
+- Romans 11:29 — the gift and calling of God without repentance (quoted)
+- Numbers 11:29 — would God that all prophesied (quoted in substance)
+
+## Key quotes
+- "Avoid foolishness in the kingdom."
+- "When you do not apply wisdom, definitely you cannot avoid foolishness."
+- "The first law of the spirit is that spirits do not die."
+- "Demons do not die. You need wisdom."
+- "Environment matters."
+- "Even as a man of God, we must learn to avoid the foolishness of unholy comparison."
+- "To avoid foolishness, study the word."

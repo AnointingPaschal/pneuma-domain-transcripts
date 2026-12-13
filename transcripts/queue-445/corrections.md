@@ -1,0 +1,91 @@
+# Corrections / uncertain decodes — Queue 445
+Caption quality fair over speech, poor over singing, Pidgin, names and places, with Nigerian English misheard throughout. The teaching was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. Twelve [unclear] markers remain in the body. Significant decodes, rendered by sense unless flagged:
+
+- 20:29 (skipped range) "Let's make welcome to main voice" — probably introducing the choir/lead singer; unintelligible name, in skipped worship anyway.
+- 23:05–23:09 "It's only shine... afraid of the harbalist" — decoded as "It is only at a shrine that you are silent because you are afraid of the herbalist." Confident in sense.
+- 24:06–24:10 "They don't do this thing in the mocks" — decoded "mosques". Confident.
+- 24:10–24:15 "a minister in Ki state" — decoded "Kogi State" (most likely; could be another state name). Flagged uncertain.
+- 24:52–24:55 "the world is now time three more wicked" — decoded "three times more wicked".
+- 25:01–25:04 "the end time revel..." — decoded "end-time revelation" (word cut off in captions).
+- 25:10–25:15 "put my phone on record to trap those wisdom" — kept as "trap that wisdom" (his idiom for capturing it).
+- 26:21–26:24 "message is not um demon demonentric" — decoded "demon-centric".
+- 27:11–27:14 "you just wasted your money, your time and your insert time" — decoded "your insecticide". Confident in context.
+- 27:21–27:27 "these are tool of the table and you can decide to avoid it" — decoded "these are tools on the table". Uncertain wording, sense clear.
+- 27:42–27:46 "expert in guiding us from face to face" — decoded "phase to phase" (could be "faith to faith"). Uncertain.
+- 29:49–29:54 "foolishness several cancelling" — decoded as transition "Several people come for counselling." Uncertain; possibly "several counselling [sessions]".
+- 29:56–29:58 chunk ends mid-sentence: "this man of God in Lagos that they is he really a man of" — draft completes as "is he really a man of God?" for sentence completeness; next chunk should confirm/continue.
+- 23:25–23:31 "I will give you some point before second service around then I finish the seven point" — decoded as giving some points in first service, finishing seven points (presumably in second service); exact distribution uncertain.
+- [30:03] "kill under the canopy" decoded "came under the canopy" — uncertain.
+- [32:57-33:03] place name "Alona/Op" omitted, decoded as seeing afar.
+- [33:23] "janganti" = gigantic.
+- [34:24-26] "indeped to the internet" decoded indebted; last words unclear.
+- [35:59-36:01] "excessiveness" context around video/impressing unclear.
+- [36:52] "glute off" omitted, man running after them.
+- [39:55-40:18] media pastor ego dialogue heavily garbled; rendered sense, wording uncertain.
+- [41:57-42:05] car stopping/plug trouble — marked [unclear] in draft for one phrase.
+- [44:48-45:40] Friday trip, watches, bumps/bombs, 8+8 min — decoded as bumps; destination/purpose unclear.
+- [49:51-50:23] music artistes names (Barang Joshua etc.) omitted as unidentifiable; [50:39] "David or Lamido" rendered secular artiste generically.
+- [51:22] "mob neova" = mop/cleanse before sleep, uncertain.
+- [52:49-54] plastic chair song lines unintelligible, skipped as singing.
+- [53:27] "napak" decoded police, uncertain.
+- [54:14] "barister will put his meeting" decoded a pastor puts meeting; name unclear.
+- [55:19] "bunker" omitted.
+- [56:44] "yawagas" = arose, uncertain.
+- [58:27-36] land inheritance by women/relative — sense retained, exact wording uncertain.
+- [59:52] "koboko service" retained as heard (flogging spirits).
+- 01:00:25–01:00:27 “your best the devil and enemies” — decoded as “your best friends, the devil and enemies”; wording uncertain, sense clear (won't preach about devil/enemies).
+- 01:04:28–01:04:38 Terah passage (“planned cava… heavy bomber harvest”) — garbled; rendered as carrying heavy burden and settling, with [unclear] retained.
+- 01:05:11 “congress will come on board” — unintelligible; [unclear] retained.
+- 01:08:27 “white garment sabotarian” — decoded as white-garment sabbatarians (Aladura-type); plausible, not certain.
+- 01:09:48 “anointing of Oro” — dropped as unintelligible aside.
+- 01:12:32 “73 road”, 01:13:09 car-noise aside — retained best-effort; place detail uncertain.
+- 01:14:53–01:15:09 Niger Delta water-baby / “mommy after God” — decoded as mummy-water god; custom description is preacher's claim.
+- 01:15:19 “me lesson” — decoded as Mary Slessor (Calabar twins context); high confidence.
+- 01:16:08–01:16:11 “noob lodge” — rendered as lodge in standard hotel; 01:16:34 “falling mo” name dropped; 01:17:50 “behoo boys / do j” — decoded agbero boys, [unclear] retained.
+- 01:18:58–01:19:08 Fela lyric “suffer suffer for hell” — rendered “suffer for earth, joy for heaven” (known Fela line sense); caption says hell.
+- 01:20:08 corn-seller place “Odeno” — [unclear] retained.
+- 01:20:57–01:21:01 star “from Sooto/forest” — rendered “from the east”; original word uncertain.
+- 01:22:09–01:22:12 masquerade names (“ebo mas / gala mas”) — dropped as unintelligible; 01:22:16–01:22:30 coloniser/tax passage compressed, names uncertain.
+- 01:22:36–01:23:02 road/river names (Alona road, mean road, Adani) — mostly [unclear] retained; Adani kept as captioned.
+- 01:23:33 place “Odin” and 01:25:10–01:25:21 bishop/commission names (“Bong… gar”) — dropped/[unclear].
+- 01:26:20–01:26:43 Aminu Kano / Major Kaduna examples — names as captioned, historical accuracy not verified; 01:26:39 place before Major Kaduna [unclear].
+- 01:27:36–01:27:46 “Fedinand of Zion / Congrat Zion” — rendered Ferdinand/conqueror of Zion; uncertain.
+- 01:29:38 “the marubus” — dropped; rendered as spiritual detector detected them.
+- 01:30:01–01:30:21 — opening is mid-story from previous chunk; "peing spiritually" decoded as "peeping spiritually"; "if it's dictator they would have hold them" sense approximate.
+- 01:30:32–01:30:43 — "where I can't bury his own charm" decoded as telling them where he buried his charm; "178 something" year kept as spoken, exact year unclear.
+- 01:30:50–01:31:03 — "beyond abu before sermon… on your check anointing… they carry proud they carry m" decoded as beyond a sermon / title / anointing on your cheque; "carry power" for "carry proud" is a best decode.
+- 01:31:06–01:31:11 — "match me leg" decoded as "match your leg" (step on your foot in passing); approximate.
+- 01:34:29–01:34:57 — Abuja GPS anecdote: names/places partly garbled ("brati miss his way we born full", "this man liberated a proto"); rendered only the intelligible sense (hotel in sight, Pastor Jonah calling, resorting to the Holy Ghost). "Compass" decoded as "compound."
+- 01:36:39–01:37:12 — property story: "dash the template of land" decoded as dash/give the plots of land; "he picked my heart" kept as spoken sense (discerned his intention); exact transaction details unclear.
+- 01:38:30–01:38:39 — country names "Boka / Adobala / Aanda" are unintelligible/illustrative; rendered generically as going to a country/palace for a wife, without inventing names.
+- 01:42:26–01:43:12 — restaurant illustration: "miss a booy and draw", "pudging", "fake" decoded as mixing foods, purging, fork; portion/idol-food sense approximate.
+- 01:43:23–01:44:23 — fork/fingers wordplay ("that f… five", "original F") decoded as fork = five fingers typology; some repeated fragments compressed to complete sentences only.
+- 01:45:42–01:46:17 — shrine-resurrection story: "they have become…", "killing f on the road", "carry conc" decoded as killing a fowl, carrying concrete; "grass don't fall" = grass has overgrown.
+- 01:46:34–01:46:45 — "my tiana broke down with the in front of the shrine… the shan know me" decoded as vehicle broke down in front of shrine; shrine knows me. Vehicle type unclear.
+- 01:48:42–01:48:49 — "first sound" decoded as fetch sand (prayer ground); stroke healings as spoken.
+- 01:50:09–01:51:19 — water demonstration numbers/contract ("each bottle 55k") kept as illustration; surrounding interaction skipped (see above), so exact sequence is not asserted.
+- 01:51:57–01:52:15 — child's name heard as "cheesy" in captions; rendered generically as "our child" rather than asserting a name spelling.
+- 01:52:47–01:53:16 — "fathers they will carry kid against me… carry my name put online I will pray you to death" partly unclear; only the clear police-vs-spirit teaching rendered.
+- 01:54:49–01:55:22 — provocation illustration: "bos fight", "my brother Mariam" decoded as bus stop fighting/shouting and brother marrying; approximate.
+- 01:55:39–01:56:03 — contract/secretary illustration and "spare" decoded as spell; some dialogue reconstructed to complete sentences from clear sense.
+- 01:57:24–01:57:37 — drinks illustration: "aromatic shap… squadron" decoded as aromatic schnapps and Squadron (gin); combo sense clear, brands approximate.
+- 01:58:37–01:59:23 — "shaker/ganduka/Kano/DSS prison in Ku" wordplay largely unintelligible; rendered only intelligible Nigeria/shaker point; "Kuje" is a best decode for "Ku" and should be verified before quoting.
+- 01:59:58 — final fragment "I see I shack Kenyon" unintelligible and cut off by chunk end; omitted.
+- 02:01:16–02:01:39 Pastor Michael leg/shoe/dream-mentoring passage: "high santos you wear the shoe there's no air compos" — decoded as high shoes/no air; exact wording and dream-meeting detail uncertain, sense preserved.
+- 02:01:58 "Number F" — read as "Number five" (point in a list; earlier points outside span). Could be a lettered point.
+- 02:02:31–02:02:51 garbled question example: "difference between e… rem… Potter means when you get admission to UN[ N?] and you want to pay your school fees… meaning of potter" — likely "portal" (university admission/school-fees portal) joke; too garbled to render faithfully, omitted from draft, general point kept.
+- 02:03:53–02:04:18 "my leg" = Abimelech (confident from context); closing joke about preaching father's sin garbled, rendered generally.
+- 02:04:35 "if you stock up your…" read as "if you do not stock up for… the evil day" from following clause.
+- 02:05:04–02:05:22 police-station illustration in Pidgin ("you just they chops… drone pick up out") — sense clear, exact lines reconstructed.
+- 02:06:35 "25 gifts… that wedding" — analogy numbers uncertain.
+- 02:07:14 "perian" = Berean (confident).
+- 02:10:58 "enter her realm", 02:11:50 "envelope of the power", 02:12:56 "picking people's body" — his phrases, kept as decoded; exact verbs uncertain.
+- 02:15:43 "carry placer" = carried placards (protest), inferred.
+- 02:16:14–02:16:38 Pidgin dialogue (Joshua/Moses "don't give them… me carry…") — rendered in sense only.
+- 02:16:38–02:18:11 Warri anecdote skipped; names/places ("MS", "C bombs"?) unintelligible in places.
+- 02:19:37 "I said La" — unclear exclamation, omitted.
+- 02:20:18–02:20:27 "wait until all year is 10 when you are close concept… management of the anointing and not checking you" — decoded as pile up oil / management of the anointing from context 02:20:33 onward.
+- 02:20:36 "Bunny face" — likely a name/title for spiritual father, unintelligible; omitted, "my spiritual father" kept.
+- 02:20:53 "technology in our old kindred" — read as "in our calling"; uncertain.
+- 02:21:25 "Hmon… Modiah", 02:21:50 "modakayiah" = Haman / Mordecai (confident).
+- 02:22:08–02:22:23 local-government prophecy details vague in captions; skipped as prophecy regardless.

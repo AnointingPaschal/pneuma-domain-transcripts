@@ -1,0 +1,96 @@
+# Notable Points — Doing the Supernatural
+Speaker: Apostle Borngreat Clement · Uploaded 5 June 2025 · Preaching 00:40:50 – 01:58:08
+
+## Points
+- **Apostolic witness is not travel** — One template of apostolic ministry is not the big title or travelling the world; a witness to the end of the earth can be achieved on your knees in your secret room, in writing, and travelling daily in the spirit realm.
+- **The supply of the Spirit** — From Philippians 1:19, believers can supply the Spirit of Jesus Christ to a territory, to converts and to a business, as water tankers supply homes; Paul's "salvation" there is rescue from prison through the church's prayer and supply, not being born again again.
+- **Thought is a gate** — You cannot be greater than your thought, and everything around you manifests incubated thought; spirits knock at the gate of the heart and do not force entry, as even Jesus knocks rather than breaking in.
+- **John 10:10 is a take-off point** — The devil comes to steal, kill and destroy, but God has one nature, giving; that verse is a T-junction in the spirit where every believer can take off.
+- **Acknowledge only the good** — Faith becomes effectual by acknowledging every good thing in you, trapping good thoughts and flushing evil ones, instead of letting the devil focus you on what God has not yet done.
+- **Asking and thinking at one frequency** — Ephesians 3:20's "ask or think" puts audible prayer and silent thought at the same frequency, so you can think things into being and talk things into being.
+- **Evangelism is rescue and war** — Salvation is salvage: rescuing people from the dominion of darkness into the kingdom of His dear Son, prepared on your knees longer than you talk on the street, because God speaks Spirit, not a human language.
+- **Power is for kingdom promotion** — God anointed Jesus with the Holy Ghost and power to go about doing good and healing the oppressed; power is not tongues and noise, and a believer is born for kingdom promotion daily.
+- **Simplicity, not steps** — His histopathology training taught him carefulness, and the supernatural is simple: Jesus stopped His convoy for Zacchaeus in the fig tree, and nineteen steps and portals will leave a believer waiting fifteen years to raise the dead.
+- **Super plus natural** — Every miracle joins the super realm to an existing natural thing: the widow's oil, the boy's lunch, the river Jesus walked on, and the body the Spirit touches.
+- **Signs follow believers** — These signs follow those who believe, not only apostles, pastors and evangelists; even demons believe and tremble, so a child of God should not find believing difficult.
+- **Doing before teaching** — Acts 1:1 records all that Jesus began both to do and teach, and John 14:12 promises greater works; the king asked Gehazi to tell all that Elisha did, because the people of old believed in the doing.
+- **I can do all things** — Paul said "I can do," not "I can talk or teach," through Christ who strengthens him with divine energy, not muscle; any message not centred on Christ and His finished work is not the gospel.
+- **Live by principles, not miracles** — The highest miracle is salvation, and the righteous live by faith and by the principles of God, not by chasing fake prophets.
+- **First medium: the word of God** — He sent His word and healed them; healing comes by hearing, teaching and speaking the word, over airwaves and phones, not only by laying on of hands.
+- **The Word is a personality** — In the beginning was the Word, the Word became flesh, and "beginning" is a personality, not a time; in God, God created the heavens and the earth.
+- **Settled in heaven, transported by faith** — God's word is settled in heaven, in your spirit, but contention on earth means somebody must believe and pull it down; faith is the vehicle that transports it from spirit to natural.
+- **Elisha's bones** — Elisha died of sickness yet his bones raised the dead, because revelation in the spirit can still leave a man a victim if he does not roll it out by faith; experiential knowledge cannot be taken away overnight.
+- **The word pierces and cuts** — Hebrews 4:12's word is quick, powerful and sharper than a surgical blade, discerning the heart and cutting growths, chains and situations out of people; there is a compulsory asunder in the ministry of the word.
+- **Second medium: the name of Jesus** — The name is not a church cliché and must not be called in vain; give it a value system and sacredness, as in the bus-tyre story, rather than joking with it.
+- **Saved by calling on the name** — Whosoever calls on the name of the Lord shall be saved, and that salvation is deliverance from sickness and affliction; praying in the name invokes a personality that follows the name into action.
+- **Peter's three "I"s** — Peter said "look on us" with John, but "silver and gold have I none" alone, because the supernatural answers by the light a person carries; the devil's five "I will"s brought demotion, so be careful the kind of "I" you use.
+- **The sons of Sceva** — Borrowed formulas fail: seven priests' sons using the name without firsthand knowledge were stripped and bound by one demon, because they were empty inside.
+- **Use the name now** — Jesus Christ of Nazareth is an earth-zoned name; after the rapture neither the name nor the blood will be needed in His presence, so use it now to do the supernatural.
+- **Faith in His name** — His name through faith in His name made the lame man strong, and this is teachable; ministers who only perform and keep followers dependent are practising a kind of witchcraft.
+- **Third medium: the ministry of the Holy Spirit** — Those who yearn for His person, not power, fame or healing, are absorbed into His realm until the "you-ness" melts; land, gifts and provision follow a man surrendered to the Spirit.
+- **Guard what you watch** — TikTok poisoning videos plant fear-memory in the soul that overrides the promise that deadly things shall not harm you; be careful what you watch, for out of the heart are the issues of life, and faith comes by seeing and hearing.
+
+## Scripture references
+- Acts 1:8 — you shall be witnesses to Me to the end of the earth (quoted in substance)
+- Philippians 1:19 — this shall turn to my salvation through your prayer and the supply of the Spirit of Jesus Christ (named and quoted)
+- Proverbs 23:7 — as a man thinks in his heart, so is he (quoted in substance)
+- Revelation 3:20 — I stand at the door and knock (quoted in substance)
+- John 10:10 — the thief comes to steal, kill and destroy; I came that they may have life (named and quoted)
+- Philemon 1:6 — the communication of your faith becomes effectual by acknowledging every good thing in you (quoted)
+- Ephesians 3:20 — able to do exceedingly abundantly above all we ask or think (named and quoted)
+- Colossians 1:13 — delivered from the dominion of darkness into the kingdom of His dear Son (quoted in substance)
+- Acts 10:38 — God anointed Jesus of Nazareth with the Holy Ghost and power, doing good and healing the oppressed (quoted)
+- Luke 19:1-5 — Zacchaeus climbs the fig tree to see Jesus (retold in substance)
+- 2 Kings 4:1-7 — the widow's oil multiplied (retold in substance)
+- John 6:9-13 — the boy's loaves and fish feed the multitude (retold in substance)
+- Matthew 14:25-27 — Jesus walks on the water (retold in substance)
+- John 6:63 — the words are spirit and life (quoted in substance)
+- Mark 16:17 — these signs shall follow them that believe (quoted)
+- James 2:19 — the demons also believe, and tremble (quoted; he said "Satan", see corrections)
+- Acts 1:1 — all that Jesus began both to do and teach (quoted)
+- John 14:12 — greater works than these shall you do (named, quoted in substance)
+- 2 Kings 8:4 — the king asks Gehazi to tell all Elisha did (retold in substance)
+- Philippians 4:13 — I can do all things through Christ who strengthens me (named and quoted)
+- Romans 1:17 — the righteous shall live by faith (quoted)
+- Psalm 107:20 — He sent His word and healed them (named and quoted)
+- John 1:1 — in the beginning was the Word, and the Word was God (quoted)
+- John 1:3 — all things were made by Him (quoted in substance)
+- John 1:14 — the Word was made flesh (quoted)
+- Revelation 1:8 — I am the beginning and the end (quoted in substance)
+- Genesis 1:1 — in the beginning God created the heaven and the earth (quoted in substance)
+- Psalm 119:89 — forever, O Lord, Your word is settled in heaven (quoted)
+- Isaiah 53:5 — by His stripes we are healed (quoted in substance)
+- Mark 16:18 — lay hands on the sick; deadly things shall not harm them (quoted in substance)
+- 2 Kings 13:20-21 — a dead man revives touching Elisha's bones (retold in substance)
+- Jeremiah 1:12 — I will hasten My word to perform it (named and quoted)
+- Hebrews 11:6 — without faith it is impossible to please God (quoted in substance)
+- 1 Corinthians 12:1 — concerning spiritual gifts, I do not want you ignorant (quoted in substance)
+- Hebrews 4:12 — the word of God is quick, powerful and sharper than a two-edged sword (named and quoted in part)
+- Matthew 19:6 — what God has joined, let not man put asunder (quoted in substance)
+- Psalm 107:16 — He has broken the gates of brass and cut the bars of iron asunder (quoted in substance)
+- Acts 2:21 — whosoever shall call on the name of the Lord shall be saved (named and quoted)
+- Exodus 20:7 — do not take the name of the Lord in vain (quoted in substance)
+- Acts 2:38 — repent and be baptised in the name of Jesus Christ (quoted)
+- Acts 3:6 — silver and gold have I none; in the name of Jesus Christ of Nazareth rise up and walk (named and quoted)
+- Isaiah 14:12-15 — the devil's five "I will"s and his fall (quoted in substance)
+- Acts 19:13-16 — the seven sons of Sceva and the evil spirit (retold in substance)
+- Judges 15:15-16 — Samson slays with the jawbone of an ass (retold in substance; he said three thousand, see corrections)
+- Acts 3:16 — His name through faith in His name made this man strong (quoted in part)
+- Ephesians 5:30 — members of His body, of His flesh and of His bones (quoted in substance)
+- Proverbs 4:23 — out of the heart are the issues of life (quoted in part)
+- Romans 10:17 — faith comes by hearing (quoted in substance, with his addition "seeing and hearing")
+
+## Key quotes
+- "You can achieve that on your knees in your secret room, if that is the mandate God gave to you."
+- "You cannot be greater than your thought."
+- "The devil will not force you to sleep when you are to pray."
+- "You can think things into being, and you can talk things into being."
+- "The real beauty of evangelism is not going to talk Jesus; the technology behind the working is prayer."
+- "I do not like criticising the supernatural; I do it daily, because the aim of God is for practice."
+- "A believer is not meant to live by miracle; the highest miracle is your salvation."
+- "Any message you hear that does not centre on Christ and His finished work is never the gospel."
+- "You can have a revelation of the word in your spirit and yet be a victim of what you have in your spirit."
+- "It is your experiential knowledge of God; no matter how you describe it, people cannot take it from you overnight."
+- "The name of Jesus is not a church cliché."
+- "The supernatural answers to you by the light you carry."
+- "Be careful what you watch, for out of it are the issues of your life."

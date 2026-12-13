@@ -1,0 +1,35 @@
+# Corrections / uncertain decodes — Queue 443
+Caption quality poor-to-moderate over speech and near-total failure over worship (chunks 01–03 render extended singing as repeated "Heat"), with Nigerian English, Pidgin, names and place names badly misheard throughout. The teaching was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. Twenty [unclear] markers remain in the body. Significant decodes, rendered by sense unless flagged:
+
+- 00:46 — Opening prayer (skipped): captioned "Ecclesiastes 3:23:8" but the quotation is Proverbs 23:18; reference garbled or misspoken, segment skipped either way.
+- 44:38 — "if you're in a gala" unintelligible; rendered [unclear].
+- 45:03 — "forc… pedestri" decoded "force… pedestal" by sense.
+- 48:10 — Caption "higher apostolic network" rendered "Higher Realm Apostolic Network" from the video title.
+- 52:32–52:35 — "sotia… soo" decoded soteria / sozo.
+- 53:22–53:26 — Igbo/Hebrew lines garbled; sense kept with [unclear] on the Hebrew clause.
+- 54:28 — "watch man you" decoded "watch Manchester United" (likely, flagged).
+- 57:40 — "Nth" decoded UNTH (University of Nigeria Teaching Hospital, Enugu); flagged.
+- 58:55–59:57 — CSF/fish-bone demonstration heavily garbled; stage interaction omitted, surrounding teaching kept.
+- 1:01:03 — "make this thing men pass world" kept with [unclear]. 1:02:20 — "join us in pretence" garbled, kept with [unclear].
+- 1:04:55–1:05:03 — James 2:19: he said "Satan also believed and he trembled"; the text says demons/devils believe and tremble. Body renders the standard wording; discrepancy flagged here.
+- 1:06:50 — "Pastor Po in Lagos": name uncertain, rendered Pastor [unclear], not guessed. 1:07:08 — "Mod Benu" decoded Makurdi, Benue State.
+- 1:07:29–1:09:54 — Dream-encounter anecdote names and details garbled (Aunty Sophie, Mummy [unclear], pastors from [unclear]); core teaching clear, [unclear]s retained.
+- 1:12:27 — Captioned "33 minutes on each point" decoded "three minutes" from the 5:00 deadline; flagged.
+- 1:14:48 — Captioned "Genesis 1:15" is a mishear of Genesis 1:1, as the quotation shows.
+- 1:17:15 — Figures 132,000 and 200,000 kept as spoken, currency unstated.
+- 01:22:40 — "more than MR can" rendered "more than an MRI can"; "He say he designed the heart" rendered "it discerns the heart" (Hebrews 4:12 sense). 01:24:17 — "fibroma" rendered "fibroids", "lungs" rendered "lumps" by sense.
+- 01:27:56 — "around the suka" rendered "around Nsukka" (uncertain place name).
+- 01:28:51 — "bishop go servant" rendered "Bishop Oyedepo, God's servant": the bus-tyre story with his wife shouting "Jesus" is the well-known Oyedepo story, so the name is an inference from the story, flagged.
+- 01:30:40 — "global flame" kept as "Global Flame", his spiritual father's ministry as captioned.
+- 01:31:09–01:32:15 — Power-bank/token anecdote partly garbled, one [unclear] retained; "black one" rendered "big one" by sense.
+- 01:33:10 — "Greek word on" rendered "onoma". 01:33:31 — "1 millionm" rendered "one million", currency unstated.
+- 01:36:26 — "seven sons of Ka" decoded seven sons of Sceva (Acts 19); he inserts his own name into the demon's speech as illustration, framing kept clear. "epicisoric realm" rendered "epicentral realm" (uncertain coinage).
+- 01:38:34 — Samson ratio kept as spoken, 1:3,000; Judges 15:15-16 records one thousand men. Discrepancy flagged, figure not silently changed.
+- 01:39:17 — "Jesus of Oimbo" rendered "Jesus of Oyingbo" (uncertain).
+- 01:43:18–01:44:14 — Names decoded: Benny Hinn, Pastor Chris Oyakhilome, Pastor David Ibiyeomie of Salvation Ministries, Kenneth Hagin; the Hagin name is an inference from a garbled caption, flagged.
+- 01:46:20–01:49:22 — Land stories: "almost six million", "84 plot of land in milk and honey estate" and a 50,000 cheque kept as spoken, currency unstated; "Onia" rendered Onitsha (uncertain); estate location [unclear].
+- 01:50:37 — "Lord, I'm muted to your spirit" kept as captioned (possibly "married/moulded", uncertain).
+- 01:51:23–01:51:43 — "crusade in Minato", Venezuela, "okria in dela state" rendered Okrika in Delta State with [unclear]; place names uncertain.
+- 01:54:37 — "EW Kenyon… advanced Bible study course" decoded E. W. Kenyon, Advanced Bible Study Course; "two more will disappear" rendered "tumours will disappear".
+- 01:56:03 — "Jenz" decoded Gen Z.
+- 01:58:06 — Romans 10:17 quoted with his addition "seeing and hearing"; kept as spoken.

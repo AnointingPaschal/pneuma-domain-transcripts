@@ -1,0 +1,92 @@
+# Notable Points — It Is Enough: A Part-Time Christian Cannot Face a Full-Time Devil
+Speaker: Apostle Borngreat Clement · Uploaded 9 June 2025 · Preaching 00:38:56 – 03:22:46
+
+## Points
+- **A gentle Christian cannot stand a wicked devil** — The teaching opens with its thesis: a gentle Christian cannot stand a wicked devil in this end time, and believers must understand the calendar, where we are, and know who they are in Christ.
+- **Believing is personal** — Even God coming to earth in Jesus was not believed by His own people, so no end-time sermon will be picked up by the whole world at once; somebody's attitude must not determine the believer, and the days of religion are over.
+- **A full-time devil, part-time Christians** — The devil is not part-time; it is only Christians who are part-time, hot today and down tomorrow, channelling their burden and their questions against God to their pastors.
+- **Hear God for yourself** — God's gift and calling are without repentance, so manifestation does not prove a calling; if Balaam's donkey could hear God, a man made in God's image, who even after the fall heard God's voice in the garden, should hear Him and not depend on others.
+- **God follows protocol** — Jesus was born of a woman and borrowed Peter's boat: God partners with man, and a minister who references no father, boasting that he is a god on earth, has shifted from alignment into fatherlessness.
+- **Jacob's rod became a staff** — Jacob wrestled, his hip was put out of joint, and he leaned on a staff; only a scarred, leaned-on life transfers to the next generation, for there is no star and no general without a scar.
+- **It is enough** — The topic is announced within the twenty-one days programme: from 2 Samuel 24:16, God Himself said to the destroying angel, "It is enough," and until a believer declares enough, situations linger.
+- **God has no evil in Him** — "The Lord repented of the evil" and "an evil spirit from the Lord" are old-covenant perceptions from when Satan masqueraded under cover; Jesus unmasked him in John 10:10 as the thief who steals, kills and destroys, while Jesus came only to give life in fullness.
+- **Study the life Jesus gives** — The life of John 10:10, in the fullness of John 1:16 and the light of John 1:4, must be studied in its kinds — psuche, bios, anastrophe and zoe — for the breath of Genesis 2:7 is chay, but the new creation carries zoe, the very life of God.
+- **Jacob in Laban's house** — The covenanted Jacob laboured fourteen years under Laban, whose god was not the God of Israel, and a negative energy closed mouths and wombs; he had thirteen children and named only one, while Joseph's dream set the thirteenth as the constellation in the middle, a type of Jesus.
+- **Take root downward** — The remnant roots downward before fruiting upward; training, fasting and hidden seasons come before manifestation, and a believer must not despise the rooting years.
+- **Habit gives the devil a landing place** — The devil accesses a life only through the deposit of habit and lust; discipline removes his landing place so the prince of this world finds nothing in you, David finishes Goliath with Goliath's own sword, and an emptied house must be filled with God's nature or seven worse spirits return.
+- **Point one: the night is over** — From Psalm 30:5, weeping may endure for a night but joy cometh in the morning; men ought always to pray, fasting and prayer were not abolished by redemption, and even occult men fast, as the forty who swore to kill Paul show.
+- **Point two: right and time to take the inheritance** — From Ezekiel 21:27, God overturns, overturns, overturns until he come whose right it is; it is the believer's right and time to take the inheritance.
+- **Point three: the captivity of Zion turned** — Psalm 126 read in reverse shows what turned the captivity: they that sow in tears reap in joy, and he that goeth forth weeping, bearing precious seed, returns with rejoicing; an offering you do not feel is an offering, but a sacrifice you feel activates the atmosphere.
+- **Seeing enlarges faith** — God brought Abraham out to see the stars to enlarge his heart; Jesus taught in cities and villages, so no posting is to be despised, and Philippians 4:19 over a marriage list taught him God is more than enough.
+- **Point four: sonship reality, not slavery mentality** — From Luke 15:17, the prodigal came to himself; the father is the truly prodigal one who ran with a ring and a party, while the elder brother's works mentality sits in the church; success is the son's birthright.
+- **Hid with Christ in God** — The secret place of Psalm 91:1 is, in the New Testament, Christ Himself, and the believer's life is hid with Christ in God, a file in a folder called Christ inside God, too protected to fear.
+- **Endurance in the word** — Paul taught two years in the school of Tyrannus and through the night when Eutychus fell and was raised; today's two-hour programme never starts the car, for faith is radical, and the single should go to lengths for God while there is no eye service in the kingdom.
+- **Know your power point** — Jesus spoke to the fig tree, Joshua commanded the sun and moon to stand still, and every man has a power point: Joshua's on his feet, Moses' in the rod, Samson's in his hair; know yours.
+- **Believe to see** — The old covenant saw to believe; the New Testament believes to see, rejoicing when the word is spoken and not only after it comes to pass; point five is deferred, to be continued.
+- **Family anointing and point of contact** — In a teaching interlude during ministration, the family or chairman anointing reaches a member wherever he is, as the Holy Ghost fell while Peter was yet speaking; a goat at a diabolic altar is a point of contact, but Jesus on the cross is the believer's.
+- **Peter is not James** — James was killed and Peter was arrested but came out, so a believer must tell himself, "Peter is not James"; there is an escape tonight, and another man's end is not your end.
+- **Eat the word** — Do not just be a churchgoer attending a ceremony; some people have eaten charm, so believers must eat God's word, for a part-time Christian cannot face a full-time wicked devil — that is the slogan tonight.
+
+## Scripture references
+- John 1:11 — He came to His own and they never believed in Him (quoted in substance, reference not named)
+- Romans 11:29 — God's gift and calling without repentance (quoted in substance, reference not named)
+- Numbers 22:28 — Balaam's donkey speaks (he named Numbers 23–24; the donkey is in chapter 22)
+- Genesis 1:26-27 — man in the image and likeness of God (quoted in substance, reference not named)
+- Genesis 3:8 — Adam heard the voice of the Lord God in the garden (quoted in substance, reference not named)
+- Galatians 4:4 — born of a woman (quoted in substance, reference not named)
+- Luke 5:3 — Jesus borrowed Peter's boat (quoted in substance, reference not named)
+- Exodus 7:1 — Moses made a god to Pharaoh (named)
+- Genesis 32:24-26 — Jacob wrestles, hip out of joint (quoted in substance, reference not named)
+- Hebrews 11:21 — Jacob leaned on his staff (quoted in substance, reference not named)
+- 2 Samuel 24:16 — "It is enough," the destroying angel stayed (named and quoted)
+- 1 Samuel 16:14 — an evil spirit from the Lord (quoted in substance, reference not named)
+- John 10:10 — the thief steals, kills and destroys; Jesus gives life (named and quoted)
+- John 10:1 — the thief breaks in, not by the door (quoted in substance, attributed by him to Paul)
+- Genesis 2:7 — the breath of life, chay (named)
+- Genesis 31:41 — Jacob's fourteen years in Laban's house (quoted in substance, reference not named)
+- Genesis 37:9-10 — Joseph's dream of sun, moon and stars (quoted in substance, reference not named)
+- Isaiah 37:31 — take root downward, bear fruit upward (quoted in substance, reference not named)
+- Genesis 1:2-3 — darkness on the deep before "let there be" (quoted in substance, reference not named)
+- John 1:16 — of His fullness have we all received (named and quoted)
+- John 1:4 — in Him was life, and the life was the light of men (quoted)
+- John 14:30 — the prince of this world has nothing in Jesus (quoted)
+- 1 Samuel 17:51 — David finished Goliath with Goliath's sword (quoted in substance, reference not named)
+- Matthew 12:43-45 — the unclean spirit returns with seven worse (quoted in substance, reference not named)
+- Psalm 30:5 — weeping for a night, joy in the morning (named and quoted)
+- Luke 18:1 — men ought always to pray (quoted in substance, reference not named)
+- Acts 23:12-13 — forty men bound by oath to kill Paul (quoted in substance, reference not named)
+- Ezekiel 21:27 — overturn, overturn, overturn (named and quoted)
+- Psalm 126:1-6 — captivity turned; sow in tears, reap in joy (named and quoted, read in reverse)
+- Genesis 15:5 — Abraham brought out to see the stars (quoted in substance, reference not named)
+- Matthew 9:35 — Jesus taught in cities and villages (quoted in substance, reference not named)
+- Philippians 4:19 — God supplies, more than enough (named)
+- Luke 15:17 — he came to himself (named and quoted in part)
+- Psalm 91:1 — the secret place of the Most High (named and quoted)
+- 2 Corinthians 5:17 — if any man be in Christ (quoted in substance, reference not named)
+- Colossians 3:3 — life hid with Christ in God (chapter named, quoted in substance)
+- Acts 19:9-10 — the school of Tyrannus (quoted in substance, reference not named)
+- Acts 20:9-12 — Eutychus falls and is raised (quoted in substance, reference not named)
+- Matthew 21:19 — Jesus speaks to the fig tree (quoted in substance, reference not named)
+- Joshua 10:12 — sun and moon stand still (named and quoted in substance)
+- Joshua 1:3 — every place the sole of the foot treads (alluded to)
+- Exodus 4:17 — Moses' rod (alluded to)
+- Judges 16:17 — Samson's hair (alluded to)
+- Acts 10:44 — while Peter was yet speaking (quoted in substance, reference not named)
+- Acts 12:2 — James killed (alluded to)
+- Acts 12:6-7 — Peter arrested and brought out (alluded to)
+
+## Key quotes
+- "A gentle Christian cannot stand a wicked devil in this end time."
+- "The devil is not a part-time devil; it is only Christians that are part-time Christians."
+- "To believe is a personal thing, and it is a system of God."
+- "There is no general without a scar."
+- "Until you declare it is enough over any situation, it will linger."
+- "God is not a killer; the thief comes to steal, to kill and to destroy, and Jesus came to give life."
+- "Take root downward before the shoot comes up."
+- "If it is a sacrifice, that is what activates the atmosphere."
+- "They that sow in tears shall reap in joy."
+- "No more slavery mentality, but sonship reality has come."
+- "The old covenant saw to believe; the New Testament believes to see."
+- "Peter is not James; there is an escape tonight."
+- "Eat the word; do not just be a churchgoer."
+- "A part-time Christian cannot face a full-time wicked devil."
