@@ -1,0 +1,39 @@
+# Corrections / uncertain decodes — Queue 660
+Caption quality: poor for Nigerian English, Pidgin and Greek terms; kainos appears as cyenos, kindness, cayenne and kanos, sperma is kept as the preacher's own term, and several names and illustration details are unintelligible. Every sentence was decoded by sense from context and the preacher's own definitions; 18 [unclear] markers remain where no confident decode was possible.
+
+- 00:00 "cyenos" rendered kainos, defined by the preacher as the unheard-of being and new species of being; the same decode is used throughout.
+- 02:27, 07:34, 19:55 incomplete or unintelligible clauses marked [unclear].
+- 05:56–06:16 daughter and auntie illustration: names and roles partly garbled, rendered sense-faithfully.
+- 10:28 "epicle you" rendered with the standard Luke 1:35 wording, overshadow.
+- 10:47–11:00 five/sixth dimensions of power: dunamis and exousia clear, ischus and kratos tentative, sixth term unintelligible and marked [unclear]. The same list at 58:20–58:29 has two unintelligible Greek terms marked [unclear], and at 01:32:00 only dunamis is clear in the Ephesians 1:19 list, so it is rendered generally. None of these terms was guessed.
+- 11:31–11:40 Pastor Emma vehicle word and village name garbled; vehicle marked [unclear], village name dropped.
+- 13:03 "dog with raven" rendered dog with rabies.
+- 24:03–24:50 perfume names garbled and marked [unclear] where name-like.
+- 27:37 garbled perception line rendered by sense.
+- 30:27 Numbers reference: he cited verse 20, the words quoted are Numbers 14:28; true reference kept.
+- 31:22 pastor's name unintelligible, marked [unclear]; 32:20–32:42 hostel anecdote rendered by sense without invented specifics.
+- 36:07–36:13 NYSC number garbled and marked [unclear]; Enugu State is clear.
+- 37:56 and 38:33–38:35 missing objects marked [unclear].
+- 41:27 "ominous" rendered omnipresent from context; confident.
+- 42:09–42:11 comparing-anointings phrase uncertain, sense preserved.
+- 44:14 he cited 2 Peter 1 verse 4 for words in 2 Peter 1:2; true reference kept.
+- 48:44 "unworn" spelling play kept as spoken sense.
+- 49:04 schoolmate name unintelligible and omitted, sense kept.
+- 53:55 Holy Ghost "entered the wall" kept as spoken; possibly room or hall.
+- 55:07 he said Micah chapter 6; the words quoted are Micah 3:8; true reference kept.
+- 55:49 transformer sign wording uncertain, rendered by sense.
+- 56:47 "seven emission bottles" rendered seven emission channels from context.
+- 58:32 "anacazu" rendered anagkazo, the compelling force, from his own definition.
+- 01:00:10 building and prayer acronyms uncertain and rendered generally.
+- 01:04:24 "a pico arrested him" rendered exousia arrested him from context; moderately confident.
+- 01:09:49 "Gary" rendered garri, confirmed by the soaking-garri parable that follows.
+- 01:13:31 rainmaker settlement items (palm wine, kolanut, cash, yam, fowl) moderately confident.
+- 01:14:49 place name unintelligible, marked [unclear].
+- 01:20:12 "narrow loaded" kept as narrow and loaded; 01:20:22 "Peace Park" kept as a place name, uncertain.
+- 01:21:40 "fifteen frogs in the sky" kept as captioned, an illustrative utterance.
+- 01:21:48 "in Josh" rendered in Jos; plausible, not certain.
+- 01:23:41 coaster-bus route names unintelligible and omitted, sentence kept complete.
+- 01:25:41 meeting or place name unintelligible and omitted.
+- 01:27:36 "CYANOS" rendered koinonos (partner, associate) from the partners and joint-heirs teaching; moderately confident.
+- 01:34:34, 01:35:42, 01:37:29, 01:38:02, 01:38:53 wording uncertain in places, rendered by sense with unintelligible fragments omitted so every sentence stays complete.
+- Caption gaps (39:02–40:32, 01:17:12–01:17:43, 01:18:36–01:19:37, 01:25:45–01:26:21, 01:29:07–01:29:54, 01:32:28–01:33:19): nothing invented; standard wording supplied only for verses audibly being read (Joshua 10, 1 Samuel 3:19, Deuteronomy 32:49).

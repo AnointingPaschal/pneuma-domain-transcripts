@@ -1,0 +1,46 @@
+# Corrections / uncertain decodes — Queue 661
+Caption quality: poor in singing, fast and shouted passages, and in names and figures; fair in slower teaching passages. Nigerian English and Pidgin are misheard throughout. Every sentence was decoded by sense; the significant uncertain decodes are listed below. [unclear] count in the body: 2. Nothing below was silently guessed: wholly unintelligible fragments were marked [unclear] or dropped where they carried no recoverable meaning, as noted.
+
+- 00:12–53:47 — no teaching; caption quality in praise and worship singing is fragmentary and largely unintelligible, but all of it is skipped opening prayer, praise, worship and prayer for the word, so no decode decisions were needed. The opening prayer's echo of Philippians 4:6 (00:20), the praise song's echo of Psalm 136 (02:28) and the prayer echo of Acts 17:28 (52:42) occur outside teaching and are not listed as scriptures used.
+- 54:24–54:44 war, bomb, Enugu and treasury passage rendered by sense; "develop the whole of Enugu state" rendered destroy, "inspire by the enemy" rendered inspired.
+- 55:52 "embodened" — emboldened. 56:01–56:26 hypocrite and public-versus-private prosperity passage heavily garbled, rendered by sense; "contradictate" rendered contradicts itself.
+- 56:29–56:42 trekking illustration: caption breaks off at "by the time I arrive here service is…"; the missing ending is marked [unclear] and not asserted.
+- 56:48 "you came in your bank" — rendered by whatever means of mobility you used; the exact word is uncertain, possibly bike.
+- 57:12 "great powerworks" — great bulwarks, Ecclesiastes 9:14 standard wording.
+- 58:53–59:25 business-ideas passage: Pidgin decoded; "when the companies happen" rendered when the company is established.
+- 59:40 "whatever you can do, if it's in your hand to do it, do it" — kept at Proverbs 3:27 as quoted in substance; it could alternatively echo Ecclesiastes 9:10, and no reference was named.
+- 01:01:16 "born great" immediately self-corrected in captions to "born rich"; the correction is followed. 01:01:44 "jagon" — jargon.
+- 01:03:44 "take you Duke" — take you deep. 01:04:07 "Adam Kilo" dropped as garble.
+- 01:04:48–01:04:58 BMW "about 87 million" kept as spoken, currency unstated; "love be and messages" rendered love BMWs and Mercedes, uncertain.
+- 01:05:38–01:06:15 generational-curse and "enemy fall die" crowd passage rendered by sense; "pull crap" rendered pull a crowd.
+- 01:07:35–01:08:32 dream discipline: "five spoon not take them like that" rendered five spoons, not a full plate; "download" for eating heavily kept in sense.
+- 01:09:01 "neper wire" — NEPA wire. 01:09:44–01:10:12 marriage and Holy Spirit feminine-attribute Pidgin decoded conservatively; exact wording uncertain.
+- 01:10:43–01:13:00 Abuja story: "rounding up my program" kept as spoken and not asserted to be a service year; pension in the thirty-six states, Lagos shortlisting, 15,000 and nine days kept as spoken though geography is garbled; room-sharing and money-cutting lines rendered by sense.
+- 01:12:29–01:12:37 construction-site food purchase garbled; rendered went to buy food there, detail uncertain.
+- 01:15:37–01:15:45 buffet dialogue garbled; one [unclear] retained. 01:16:12–01:16:26 waking and breakfast times rendered by sense, times uncertain.
+- 01:17:23 "Genesis 36" — Genesis 3:6, from the woman-saw context at 01:18:43. "Three" is tree throughout 01:18:54–01:19:50. 01:19:50 "dash you apple" kept as gift you a Chinese apple.
+- 01:20:00–01:20:06 opening of the span is mid-illustration, apples in the fridge and free food; exact food and drink words uncertain, sense kept, join checked.
+- 01:20:58 earring figure "50 billion" kept as captioned, likely hyperbole, currency unstated. 01:21:15–01:21:31 shawarma and chilled Coke illustration rendered by sense; "15 guys" kept as captioned.
+- 01:21:54–01:22:41 campus illustration: "roundabout" hairstyle kept as spoken, exact referent uncertain; "tear rubber car" kept as brand-new car in Nigerian English.
+- 01:23:48–01:24:16 body-fixing illustration rendered by sense; the sister called to stand is captioned "Kalisa/Kissa", name uncertain and rendered generically as a sister.
+- 01:26:05–01:26:27 "this yarn" kept as talk or story in Nigerian Pidgin. 01:26:39 "Berian Christian" — Berean Christians, an allusion not listed as a scripture used.
+- 01:28:48 skipped-testimony name "Professor Mosim Maduba" and Christ Church uncertain, not rendered. 01:31:37 "hungry Clement" — Borngreat Clement, in skipped testimony, used as speaker evidence.
+- 01:34:14–01:34:26 "length" — Lent; the town name captioned "Ezanne/Asani" is uncertain and rendered generically. 01:37:29 "a natives" rendered a native doctor; 01:37:44 "habist" rendered atheist by sense.
+- 01:39:33 "so that I will become a scent" — so that I would become a saint, by sense. 01:40:19 and 01:42:51 "cause" — curse, Galatians 3:13 standard wording.
+- 01:41:28 "denature sin out of him" kept as spoken. 01:42:43 "youthfully to the direction" rendered yield to the direction of the Holy Spirit.
+- 01:43:35 "might come upon Donatus" — might come on the Gentiles, Galatians 3:14 standard wording.
+- 01:44:29–01:44:54 market-women illustration: goods total 5,000 and gift figures kept as captioned, currency unstated. 01:46:04 "somebody from a hall man" rendered somebody from afar, uncertain.
+- 01:47:50 "DMG building" kept as captioned; the initials are not expanded. 01:48:36–01:49:57 money-giving, building, boxers, T-shirt and perfume application rendered by sense; figures 100,000, 200,000 and perfume under 50,000 kept as captioned.
+- 01:50:15 "people that of king are no longer peaceful" rendered the dead are no longer left in peace, by sense from the burial illustration, uncertain. 01:50:30 "plan for this barrier in London" rendered plan for this burial in London.
+- 01:50:54–01:51:07 grace list names badly garbled; only clear names, Pastor Chris and Pastor Jerry, are kept and the rest rendered generically as apostles, bishops and pastors, with no surnames added.
+- 01:51:52 "created and off in another nation" rendered created an office for him in another nation; the Charles and Queen illustration is historically loose and kept as his illustration.
+- 01:54:24 "Two kings cannot rule to death. So he existed the earth" rendered two kings cannot rule together, so he exited the earth. 01:54:38 "two egos" rendered two Igwes, Igbo traditional rulers, by context.
+- 01:56:58–01:58:23 sons' story: "cheaper in ona" rendered Onitsha, "Kenata/Kenyatta" rendered Kenyatta market, and "rock" rendered rug bought for the building, all uncertain but plausible; Andrew and Gideon are clear. The rain line captioned with "Gideon" is rendered "us", uncertain.
+- 01:59:00 "something 4,000 up" rendered 4K camera, from the 1080 contrast. 02:00:48 Christ Embassy and global-prayer line garbled; only the clear sense, that people will locate the place, is rendered.
+- 02:01:57 "in tooth male and female by tongue did not swallow any of them" rendered male and female, the python did not swallow any of them; python is a sense decode, uncertain. 02:02:18 "bend his head to sleep" kept as spoken, whose head is unclear.
+- 02:02:38–02:03:05 Pastor Chris watching and recommendation testimony garbled; only the recoverable sense is rendered and the details are flagged weak. 02:03:14 "preach never they trend yet" rendered preaching has never trended yet, but God is trending also.
+- 02:04:21 "cava" rendered cassava farm; the spirit-realm clause is garbled and rendered loosely. 02:05:14–02:05:18 "that's not the ways of the law" rendered that is not the way of the Lord, uncertain; "m" rendered malt drink, a sense decode, uncertain.
+- 02:10:03 "I hear passion translation" rendered I have the Passion Translation. 02:10:45 "Let's hear from the Americans" kept as spoken before The Message reading.
+- 02:11:54 "habal… habalist" — herbalist. 02:12:06 "My Bible talk I write Bible" rendered my Bible talks, I did not write the Bible, I am only reading it.
+- 02:13:47 "anacaso" — anagkazo, the Greek for compel in Luke 14:23. 02:14:27 evangelism and money line rendered by sense, the final clause dropped as unintelligible. 02:14:50 final teaching line caption is garbled and rendered what Jesus' death has done, very uncertain; it leads into the skipped confession.
+- Names and figures kept as spoken throughout: Enugu, Ukraine, Plateau State, Lagos, Abuja, 15,000, nine days, 87 million, thirteen followers, hundred-plus dreams, ten years in the forest, twenty-something trips over almost two years, forty days of rain. None was independently verified.

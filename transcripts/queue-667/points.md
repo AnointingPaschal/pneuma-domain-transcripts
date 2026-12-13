@@ -1,0 +1,86 @@
+# Notable Points — Merciful and Gracious: The Mercy of God
+Speaker: Pastor Rhema Clement · Uploaded 8 March 2026 · Preaching 01:19:57 – 03:01:55
+
+## Points
+- **Crucified with Christ** — The opening reading, Galatians 2:20, declares the believer crucified with Christ and living by the faith of the Son of God, who loved us and gave Himself for us; somebody has already died for you.
+- **God's complimentary card** — Exodus 34:5-6 is the place where God introduced Himself to Moses, proclaiming Himself merciful and gracious, longsuffering and abundant in goodness and truth — not terrible, angry or wicked.
+- **What mercy means** — Mercy is God's unwavering, loyal and active love: lovingkindness, steadfast love and faithfulness. In the New Testament grace largely replaces the word mercy because something happened that transformed mercy into grace.
+- **Mercy is who He is** — Mercy is who God is and grace is what He does; when He extends His mercy to a person, we call it grace. His nature does not change with our feelings or conduct.
+- **The mercy seat hosted His presence** — In Leviticus 16 God appears in the cloud upon the mercy seat and speaks from there. Only a person who understands mercy can carry God's presence, and nobody who carries it deserves it.
+- **Prayer as incense** — The censer and sweet incense of Leviticus 16:12-13 picture the believer's prayer and tongues as incense before God, a sweet-smelling savour at which declarations come to pass.
+- **Blood on the mercy seat** — Blood was sprinkled seven times on and before the mercy seat, and the goat of the sin offering was killed likewise. As long as there was blood on that mercy seat, God's presence remained there, depending on the high priest and the blood, not on Israel.
+- **A shadow, not the image** — Hebrews 9:25 and 10:1-4 teach that the law was a shadow and yearly animal sacrifices could never perfect the worshippers or take away sins; God ordained them as a typology pointing to Jesus.
+- **David understood mercy** — David cried, save me for thy mercies' sake, and when given three options after numbering Israel he chose to fall into God's hand rather than the hand of men, because he knew God is merciful.
+- **Samson understood mercy** — Samson's hair grew again while the Philistines assumed God had abandoned him. He did not beg as one who deserved his condition; he prayed, remember me and strengthen me only this once, and killed more in his death than in his life.
+- **No mercy in the law** — An eye for an eye left no room for mercy, and the law mediated by an angel could not show mercy as the Father does. Do not tell people they deserve what is happening to them, and do not preach condemnation over them.
+- **Blessed, not condemned** — Psalm 32:1-2 blesses the man whose transgression is forgiven, whose sin is covered and to whom the Lord imputes not iniquity. Appropriate the mercy; do not merely beg God to have mercy.
+- **Jesus bled seven times** — Jesus bled from two hands, two feet, His side, His head and the flogging — seven places — fulfilling the sevenfold sprinkling of Leviticus 16:14 while He was still alive, then died as the sin offering of verse 15.
+- **In Christ is a location** — Jesus took His blood to the heavenly holy of holies. The mercy seat was a location, and today in Christ is a location opened by Jesus, where God was reconciling the world unto Himself and where all things in heaven and earth are gathered together in one.
+- **Come to Mount Sion** — Hebrews 12:22 says believers have come to Mount Sion, the heavenly Jerusalem and an innumerable company of angels. The cherubim on the mercy seat represent angels, so angelic presence accompanies carriers of God's presence.
+- **He will never leave you** — Hebrews 13:5 frees the character from greed and covetousness because He has said, I will never leave thee nor forsake thee. The blood of a goat trapped God's presence for one year; the blood of Jesus has trapped it with believers for eternity.
+- **Consciousness activates it** — It is not enough to have knowledge; be conscious of it. You activate the presence by consciousness and meditation, not by feelings or goose pimples, choosing to believe His word above circumstances.
+- **Do not pray for the presence** — Moses prayed in Exodus 33:15 that God's presence would go with them before the mercy seat was made; afterwards he did not need to. Do not pray for that presence — activate it, and do not wait for anybody to hype you.
+- **Words do not die** — David pronounced the fourfold judgment on himself before Nathan, and words spoken over homes, spouses, children and lineages hang in the atmosphere. A prophet's word with laying on of hands can impart a gift, and negative words likewise follow a man until countered at the mercy seat.
+- **A blessed man cannot be cursed** — Balaam could not curse Israel because the Lord had blessed them, and Ephesians 1:3 says believers are blessed. Be conscious of the family you belong to in Christ, not of hereditary disease or family patterns.
+- **Mercy cannot change a man** — Mercy is one hundred percent on God's part, so mercy alone does not transform a man; under the Old Testament people remained sinners because God was withdrawing on a prophetic cheque, the sacrifice still to come.
+- **Grace is solidified mercy** — After Jesus came, mercy solidified into grace — more than unmerited favour, the solidified mercy of God in a person who can be encountered. Grace steps into people and brings transformation, continually, not once only.
+- **Obtain mercy, find grace** — At the throne of grace mercy and grace have merged; you obtain mercy, find grace and find everything you need, and you are transformed as you activate consciousness of that throne.
+- **Born again and the Holy Spirit** — The Holy Spirit is a gift given to those who are born again. Romans 10:9 joins believing in the heart that God raised Jesus from the dead with confessing Him Lord with the mouth; then the believer simply opens the heart and receives the Holy Spirit, praying in the spirit as the major thing and in the understanding also.
+
+## Scripture references
+- Galatians 2:20 — crucified with Christ, Christ liveth in me (named and read)
+- Exodus 34:5-6 — the LORD God, merciful and gracious (named and quoted)
+- Leviticus 16:2 — I will appear in the cloud upon the mercy seat (named and quoted)
+- Leviticus 16:12-15 — censer, incense, blood sprinkled seven times, goat of the sin offering (named and quoted)
+- Revelation 8:3-4 — prayer as incense before God (book named, wording in substance)
+- Genesis 27:25 — venison brought to Isaac before the blessing (alluded to, not named)
+- Hebrews 9:25 — not offer Himself often (named and quoted)
+- Hebrews 10:1 — shadow of good things to come (named and quoted)
+- Hebrews 10:2 — no more conscience of sins (named and quoted)
+- Hebrews 10:4 — blood of bulls and goats cannot take away sins (named and quoted)
+- Psalm 6:4 — save me for thy mercies' sake (quoted; reference garbled in captions)
+- 2 Samuel 24:14 — fall into the hand of the LORD, for His mercies are great (in substance)
+- Exodus 21:24 — eye for eye, tooth for tooth (quoted in substance, not named)
+- Galatians 3:19 — law ordained by angels (in substance, not named)
+- Judges 16:28 — remember me, strengthen me only this once (named and quoted)
+- Judges 16:29-30 — Samson pushed the pillars down (quoted in part)
+- Psalm 32:1-2 — blessed whose transgression is forgiven (named and quoted)
+- John 20:17 — touch me not, I ascend to my Father (quoted in substance, not named)
+- John 14:2-3 — in my Father's house are many mansions (named and quoted)
+- 2 Corinthians 5:17 — if any man be in Christ, a new creature (quoted in substance)
+- 2 Corinthians 5:19 — God was in Christ, reconciling the world (named and quoted)
+- Ephesians 1:10 — gather together in one all things in Christ (named and read)
+- Hebrews 12:22 — come unto Mount Sion and innumerable angels (named and read)
+- Hebrews 13:5 — I will never leave thee nor forsake thee (named, first mislabelled verse 6, then corrected)
+- Colossians 2:10 — complete in Him (in substance, not named)
+- Hebrews 6:18 — two immutable things, impossible for God to lie (in substance, not named)
+- John 14:9 — he that hath seen me hath seen the Father (paraphrased and applied, not named)
+- Exodus 33:15 — if thy presence go not with me (in substance, not named)
+- 2 Samuel 12:6-7 — fourfold restoration; thou art the man (retold in substance)
+- 1 Timothy 4:14 — gift given by prophecy with laying on of hands (in substance, not named)
+- Numbers 23:20 — He hath blessed, and I cannot reverse it (retold in substance)
+- Ephesians 1:3 — blessed with all spiritual blessings (named)
+- 1 Peter 1:23 — born again of incorruptible seed (in substance, not named)
+- Hebrews 4:16 — obtain mercy and find grace at the throne of grace (in substance, not named)
+- 1 Corinthians 14:15 — pray with the spirit and with the understanding also (quoted in substance)
+- Romans 10:9 — confess with thy mouth, believe in thine heart (chapter named, verse quoted)
+
+## Key quotes
+- "He did not say terrible. He did not say angry. He did not say wicked. He said merciful and gracious."
+- "Mercy is who God is; grace is what He does."
+- "If you do not understand mercy, you will not be able to carry the presence of God."
+- "There is nobody who carries God's presence who deserves it."
+- "As long as there was blood on that mercy seat, the presence of God remained there."
+- "Only God can show mercy, and we His children too can show mercy, because His DNA is in us."
+- "The mercy seat was a typology; Jesus is the fulfilment."
+- "It is not enough to have the knowledge, but to be conscious of it."
+- "You activate it by consciousness."
+- "Whether I feel Him or not, He is there."
+- "I choose to believe His word above my circumstances."
+- "Do not pray for that presence. Activate it."
+- "Words do not die. They follow a man."
+- "A blessed man cannot be cursed, but a cursed man can become blessed."
+- "Mercy cannot change a man, because mercy is one hundred percent on the part of God."
+- "Grace is more than unmerited favour; grace is the solidified mercy of God."
+- "Anytime you have an encounter with grace, there is a transformation that takes place on the inside."
+- "The Holy Spirit is a gift given to those who are born again."

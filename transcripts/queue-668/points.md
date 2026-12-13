@@ -1,0 +1,117 @@
+# Notable Points — Cooperating with the Spirit of Obedience
+Speaker: Guest minister (name not stated in the captions) · Uploaded 9 March 2026 · Preaching 30:17 – 02:05:57
+
+## Points
+- **The year of mighty supplies** — God has given His word for the year, the year of mighty supplies, and mighty supply depends on your own desires; as Israel gathered manna according to their eating, so God has released supply like an open cheque, and the question is what you are writing on it.
+- **Cooperating with the spirit of obedience** — The word for the year will take day-by-day promptings and instructions of the Holy Ghost, coming in time, for the congregation to witness abundance and mighty supply; that spirit of obedience is all God wants from us this year.
+- **Whatever He tells you, do it** — At the wedding in Cana the servants were told to fetch water when the wine had finished, which does not align with common sense; no matter how crazy or absurd an instruction looks, do it, for there lies mighty supply and breakthrough.
+- **Become the word** — The end point of every instruction from God is not merely to hear it but to become it, the word becoming flesh and reality in our lives; God told Abraham he was a father of many nations intending him actually to become fruitful and multiply.
+- **A new heart and a new spirit** — Ezekiel 36:26-27 speaks of the new creation, our dispensation: God takes away the stony, unmalleable heart and gives a heart of flesh that bends, turns and stops when God says so, whereas the old dispensation argued with instruction and turned forty days into forty years.
+- **Reasoning leads to paralysis** — Trying to reason out an instruction from heaven is risky; once a person begins asking whether it is really true and how it will be, the initial energy and propensity to obey drain away, because natural reasoning says there is no way out.
+- **Obedience ends in blessing** — Deuteronomy 28:1-2 shows blessings coming on and overtaking the one who hearkens diligently; God is full by Himself and cannot add to or reduce Himself, so whatever He says is not for Himself but for us.
+- **Wholly God's making** — The new heart and new spirit are God's making with none of our input; even conviction under the gospel was the Holy Ghost's operation, releasing faith, and the change happens instantly and unfelt, an Old Testament prophecy become New Testament reality.
+- **Not by power, not by might** — Trying to function in the New Testament by legality and the arm of flesh fails woefully, which is why many Christians struggle to be godly; obedience is by God's Spirit, not by human struggle.
+- **Two spirits at work** — Ephesians 2:1-2 shows a spirit working in the children of disobedience, propelling unbelievers into what they cannot stop, even a professor caught stealing university property; saints equally have the spirit of obedience at work among them.
+- **The vessel cleansed first** — As temple utensils were sprinkled with blood before being anointed with oil, the vessel must be cleansed by the blood before the Holy Ghost, in His personality of holiness, can reside in it; a girl who was not born again yet claimed the Holy Ghost possessed her was caught by that sequence.
+- **Do not call a believer unholy** — The mountain became holy simply at God's presence, and God did more for us; you dare not call a believer unholy in whom the Holy Ghost, the Sanctifier of the saints, is residing.
+- **Blood that could finish it** — The blood of bulls and goats could not sanctify man, so Old Testament saints reached paradise only; Jesus, a sinless man dying for man, shed His blood, led captivity captive and carried Abraham and the Old Testament saints to heaven.
+- **He causes you to walk** — In Ezekiel 36:27 it is God who causes the believer to walk in His statutes, not self-will or determination; that force enables the new creation to live in constant obedience, and obeying His commandments is the only proof that we love Him.
+- **Power to carry out instruction** — The Holy Ghost carries the believer to do what God wants, and through Christ, the Anointed One and His anointing within, he can carry out any instruction; without Jesus we can do nothing, which is why the Enabler was given.
+- **Morning promises that failed** — Newly born again, he lined up his "I will nots" every morning and came back by evening with the very things he promised not to do, until he learned renewal of the mind and the Holy Ghost as the powerhouse and Enabler within.
+- **Full of power** — Micah in the Old Testament, not in our class or realm, declared himself full of power by the Spirit of the Lord; believers should be bolder, yielding themselves every morning — "Holy Ghost, carry me; I surrender" — and speaking their realm, for grace has been poured into their lips.
+- **The fallen man cannot obey** — Romans 8:5-8 shows the carnal mind as enmity against God, not subject to His law and unable to please Him; as the age closes Satan multiplies atrocities because his time is short, and God equally multiplies His own activities.
+- **Light that convicts** — The believer shining as light convicts children of disobedience, whether where bribes are normal at the university or where a fasting man on a bus in Britain demanded a woman stop eating because the aroma disturbed him; Satan wants to dictate how believers must live.
+- **God supplies the willingness** — Philippians 2:13 says God works in us both to will and to do of His good pleasure; God never violates or coerces the will as Satan does, but persuades — choose life — so there is no room for disobedience in the believer's life.
+- **Willful submission to the flesh** — Disobedience in a believer is willful submission to the flesh, as when the Holy Ghost says the food eaten is enough and the person still angles for a takeaway; Philippians 4:13, all things in line with God's purpose, means no limitation in enablement to obey.
+- **Yielded every morning** — Members must be yielded as instruments of righteousness unto obedience, not unrighteousness, and the day must be programmed by speaking before leaving the house, as occultic men cast their spells at night; applications of Scripture are written down as confessions and spoken by name — I am the head and not the tail.
+- **It is our turn now** — A man of God put his own name where the Bible says Jesus did, and cancelled the rich young ruler and put his name there; they have finished their dispensation, and it is our own turn now.
+- **Pressure means something ahead** — When Satan pressures a believer to go contrary to God's instruction, something is ahead, for demons notice frequent angelic traffic around a life and try to scatter it by offence.
+- **Bring the body under** — The body is not born again until the rapture and its cravings never align with God's instruction, so like Paul we put the body under and walk in the Spirit, and the stomach that declares a riot on a fasting day is told it is not in charge.
+- **Ridiculous and risky instructions** — God's instructions often do not make sense to the natural mind and are risky: Abraham at seventy-five leaving his kindred for a land God would show him, and the widow of Zarephath making a cake first from her last meal, after which meal and oil did not fail.
+- **Start small** — A 2:1 graduate told to fry akara inside his own school obeyed, added pap and foodstuff, and now has chains of restaurants; God tests humility to start small, for though the beginning was small, the latter end greatly increases.
+- **Empty containers** — The widow in 2 Kings 4 was told to gather empty containers and pour her small cruse of oil behind a shut door; that foolish-looking instruction was her deliverance and her lifting.
+- **Places that looked wrong** — The Bishop was irritated at being brought to thick forest before God said in thanksgiving, "This is the place"; our father in the Lord was sent from a booming campus fellowship to a headquarters of sacrifices, and look at what God has done through that obedience.
+- **Always obeyed** — Philippians 2:12 emphasises "as ye have always obeyed"; the problem is not hearing from God but willingness to do what He says, for it is in the doing that the blessing is downloaded.
+- **Escape a seared conscience** — Romans 1:28 and 1 Timothy 4:1-2 warn of a reprobate mind and conscience seared with a hot iron, seen in end-time deception; aligning with obedience keeps a tender conscience responsive to God, while repeated disobedience hardens it and can lead to death.
+- **Perpetual wellness** — Jeremiah 7:23-24 promises that obedience makes it well with us and moves life and business forward, while disobedience always takes a person backward; God does not want His people to carry last as the world shifts.
+- **Taught to profit** — Isaiah 48:17 says God teaches us to profit, and every instruction of heaven is for profit; told to stop waiting for money and fix his wedding date, he shared the cards and money was everywhere, for a civil-service mindset must not paralyse a child of the kingdom.
+- **Ask Him questions** — The Father knows our need, but if we assume, God will assume; it is what is placed on His table that He attends to, so learn to ask God what He is saying about marriage, home and study, knowing how He wired you rather than copying how others jack.
+- **Compliance** — Obedience is simple compliance with every instruction God gives, being on the move at God's command as Abraham was, taking the first step so subsequent instructions come; if the first is ignored, nothing more is heard until the last one is obeyed.
+- **Absolute surrenderedness** — Obedience is following God sheepishly, as sheep follow the shepherd without a stick, unlike stubborn goats; it is those who follow God who are made, as Abraham followed and became father of us all, the father of faith.
+- **Even to the point of death** — Obedience is submission to God's will even to death, as Jesus became obedient unto the death of the cross; Esther's "if I perish, I perish" and the three Hebrew boys before the king show a surrender God must answer, as early Christians sang while lions and fire killed them rather than recant.
+- **Never argue with instruction** — Settle it once and for all that God can never be wrong or make a mistake; obedient people do not complain or argue but simply obey the last order, for too much analysis of divine instruction leads to paralysis.
+- **Doing the ridiculous** — Obedience is doing the ridiculous to access the miraculous; God's wisdom is foolishness to this world but to believers the power of God, as water was fetched for wine at Cana and Peter cast the net in the daytime at Jesus' word.
+- **Instructions we do not like** — God often tells us things that are not convenient, waking us to pray when sleep is sweetest, or telling us to relocate or change business; He has already moved ahead waiting for the response, as the Bishop delaying in Kaduna grew strange ailments until he took a night bus to Lagos, and our father obeyed the move from campus.
+- **Subject to higher authority** — Obedience runs in two realms, to God and to spiritual authority, for Romans 13:1-2 shows the powers that be are ordained of God; a pastor who obeyed his authority's order to take the next flight escaped gunmen who came for him that day.
+- **Start with the one you see** — Obeying the unit leader placed over you matters as much as obeying the Apostle, for John says we cannot love God unseen while refusing love to people we see; God is practical, and the Bishop was preserved from a planned plane crash because his spiritual father came and laid hands on him.
+- **Final marching order** — He waits for his father in the Lord's final marching order before moving, for Hebrews 13:17 says those who rule watch for our souls and must give account with joy; refusing submission opens fronts for Satan and sickness.
+- **Benefits of obedience** — The test of obedience is the ladder to enlargement, as God tested Abraham; obedience attracts divine presence, for Jesus' Father was always with Him as He obeyed, and it creates a platform for friendship and intimacy with God, who would not hide His plans from Abraham His friend; what God does for one, He does for another.
+
+## Scripture references
+- Exodus 16:16-18 — gather according to your eating (quoted in substance)
+- John 2:5 — whatever He tells you to do, do it (quoted in substance)
+- John 1:14 — the word becoming flesh (quoted in substance)
+- Genesis 17:5 — I have made you a father of many nations (quoted in substance)
+- Ezekiel 36:25-27 — clean water, new heart, new spirit, cause you to walk (named and quoted)
+- Numbers 14:33-34 — forty days became forty years (quoted in substance)
+- Deuteronomy 28:1-2 — blessings shall come on thee and overtake thee (named and quoted)
+- Zechariah 4:6 — not by power, not by might, but by my Spirit (quoted in substance)
+- Ephesians 2:1-2 — spirit that now worketh in the children of disobedience (named and quoted)
+- Hebrews 10:4 — impossible for the blood of bulls and goats (quoted in substance)
+- Ephesians 4:8 — He led captivity captive (quoted in substance)
+- John 14:15 — if you love me, obey my commandments (quoted in substance)
+- Acts 1:8 — ye shall receive power, after that the Holy Ghost is come upon you (quoted in substance)
+- Philippians 4:13 — I can do all things through Christ which strengtheneth me (named and quoted)
+- John 15:5 — without me ye can do nothing (quoted in substance)
+- Micah 3:8 — I am full of power by the Spirit of the Lord (quoted in substance)
+- Psalm 45:2 — grace has been poured into our lips (quoted in substance)
+- Romans 8:5-8 — carnal mind is enmity against God (named and quoted)
+- Philippians 2:15 — shining as light in the midst of darkness (quoted in substance)
+- Philippians 2:13 — God worketh in you both to will and to do (named and quoted)
+- Deuteronomy 30:19 — choose life, that it may be well with you (quoted in substance)
+- Romans 6:13 — yield your members as instruments of righteousness (quoted in substance)
+- Romans 6:16 — servants to whom ye yield yourselves to obey (quoted in substance)
+- Deuteronomy 28:13 — the head and not the tail (quoted in substance)
+- Matthew 19:21 — the rich young ruler (quoted in substance)
+- 1 Corinthians 9:27 — I put my body under (named and quoted in substance)
+- Galatians 5:16 — walk in the Spirit, and ye shall not fulfil the lust of the flesh (named and quoted)
+- Genesis 12:1-4 — leave your father's house and kindred (quoted in substance)
+- 1 Kings 17:14 — barrel of meal shall not waste, cruse of oil shall not fail (quoted in substance)
+- Job 8:7 — though thy beginning was small, yet thy latter end should greatly increase (quoted in substance)
+- 2 Kings 4:1-7 — the widow's cruse of oil and empty containers (named, story retold)
+- Philippians 2:12 — as ye have always obeyed (named and quoted)
+- Romans 1:28 — God gave them over to a reprobate mind (named and quoted)
+- 1 Timothy 4:1-2 — depart from the faith, conscience seared with a hot iron (named and quoted)
+- Jeremiah 7:23-24 — obey my voice, that it may be well unto you (named and quoted)
+- Isaiah 48:17 — I am the Lord thy God which teacheth thee to profit (named and quoted)
+- Matthew 6:32 — your heavenly Father knows you have need of these things (quoted in substance)
+- Psalm 100:3 — we are the sheep of His pasture (quoted in substance)
+- John 10:27 — My sheep hear my voice, and they follow me (quoted in substance)
+- Matthew 4:19 — follow me, and I will make you (quoted in substance)
+- Romans 4:16 — Abraham, the father of us all (quoted in substance)
+- Philippians 2:8 — obedient unto death, even the death of the cross (named and quoted)
+- Esther 4:16 — if I perish, I perish (quoted in substance)
+- Daniel 3:16-18 — our God is able to deliver us, but if not (quoted in substance)
+- 1 Corinthians 1:23-24 — foolishness to the world, to believers the power of God (quoted in substance)
+- Luke 5:4-6 — cast the net on this side (quoted in substance)
+- Romans 13:1-2 — let every soul be subject unto the higher powers (named and quoted)
+- 1 John 4:20 — love God unseen, refuse love to people seen (quoted in substance)
+- Hebrews 13:17 — obey them that have the rule over you (named and quoted)
+- Genesis 22:1 — God tested Abraham (quoted in substance)
+- John 8:29 — My Father is with me, for I do always those things that please Him (named, paraphrased)
+- Genesis 18:17-19 — shall I hide from Abraham my friend (quoted in substance)
+
+## Key quotes
+- "A mighty supply depends upon your own desires."
+- "No matter how crazy it looks, no matter how absurd it looks, whatever He tells you to do, do it."
+- "The end point of every instruction of God is not just for us to hear, but for us to become the word."
+- "Trying to reason out an instruction from heaven is very risky. It will always lead to paralysis."
+- "Anytime God speaks and we obey, it will end up in blessing."
+- "You dare not call a believer unholy in whom the Holy Ghost is residing."
+- "So the essence of the spirit of obedience is to empower us — empower us to do whatever God wants us to do."
+- "The problem of disobedience in the life of a believer is just willful submission to the flesh."
+- "If the first one is ignored, you will never hear anything from Him until you obey the last one."
+- "Obedient people don't complain. They don't argue with God. They simply obey the last order."
+- "Obedience is doing the ridiculous to access the miraculous."
+- "The test of obedience is the ladder to every man's enlargement."
+- "What God does for one, He does for another."

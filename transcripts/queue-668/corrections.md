@@ -1,0 +1,36 @@
+# Corrections / uncertain decodes — Queue 668
+Caption quality: poor in singing, fast and shouted passages, and in names, places and figures; fair in slower teaching passages. Nigerian English and Pidgin are misheard throughout. Every sentence was decoded by sense; the significant uncertain decodes are listed below. [unclear] count in the body: 0. Nothing below was silently guessed: wholly unintelligible fragments were omitted where they carried no recoverable meaning, and uncertain names and places were rendered generically, as noted.
+
+- 00:11–30:16 — no teaching; caption quality in praise and worship singing is fragmentary and largely unintelligible, but all of it is skipped prayer, worship and appreciation, so no decode decisions were needed. 29:09–29:15 "the grace upon my father was upon the planet" is garbled in the skipped prayer; speaker evidence does not depend on it.
+- 30:59–31:04 family sizes: a family of five is described in captions as "father and three children"; only the family sizes, which carry the point, are rendered.
+- 31:52 "many are loading" after "mighty supply of marriages" — unintelligible, possibly "many are longing"; omitted as a fragment, no teaching content lost.
+- 32:14 "we must in to that prophecy" — decoded "we must key into that prophecy", a common Nigerian church idiom.
+- 33:20 "day to day programmings of the Holy Ghost" — decoded "day-to-day promptings of the Holy Ghost"; "promptings" is a decode by sense.
+- 33:35–34:47 Cana: captions attribute "whatever He tells you to do, do it" to Jesus and garble the servants' expectation; rendered neutrally by sense. See notes.md.
+- 35:37 "God does not speak to bamboo our mind" — decoded "merely to bombard our mind"; sense preserved.
+- 38:28–38:45 the draining of initial energy and propensity to obey — decoded by sense.
+- 41:28 "will fail wy" — will fail woefully. 41:35 "struggling to be god" — struggling to be godly. 43:04 "get into your school / a spirit, man" — get into your spirit man.
+- 46:07–46:32 Liberian sisters illustration partly garbled; rendered conservatively, core point clear. 48:12 "if a believer is not holy enough, the Holy Ghost will not come in" kept as spoken; it is the rhetorical lead into not calling a believer unholy.
+- 49:22 "tempted with nature of sin" — tainted with the nature of sin. 49:29–49:51 aside unintelligible, omitted.
+- 54:15–54:35 the mindset "coming from system" — rendered generically; the system is not named and not guessed. 54:57 "GP tank" unintelligible; rendered by sense.
+- 56:41 and 62:03 university name garbled ("UNA"/"UNM") — rendered "the university", not guessed. 56:46 "whole de" possibly "dean"; rendered professor only.
+- 58:18 "My son always tell me" — decoded as the preacher's own morning practice. 58:29 "that intro, let the ocean of God carry you" kept as a song reference.
+- 62:08 "absorbed" — absurd. 62:20 "some bread" — some brethren. 63:04 "Now me place you on fast" — "Now, did I place you on a fast?" 64:01 the woman's reply partly garbled, rendered by sense.
+- 65:47 "Philippians 4:30" in captions between repetitions of "no room at all" — treated as a garbled anticipatory reference to Philippians 4:13 read at 67:00; not duplicated.
+- 66:44 "possibility of catches" — possibility of a takeaway, home delivery. 68:42 witchcraft birds wording decoded by sense. 69:03 "only speak when you have eaten very well" kept as spoken.
+- 01:10:12–01:10:40 angelic traffic opening partly garbled; sense preserved. 01:12:01 stomach riot and tongues joke reconstructed by sense.
+- 01:16:21 "when we're living faith" — when we were in Living Faith. 01:16:43–01:17:40 akara, akara joint, pap and 2:1 degree decoded from Nigerian context with confidence.
+- 01:20:02–01:22:03 Bishop land story and father-in-the-Lord campus move: place names unintelligible, rendered generically without inventing locations; the Bishop is not named in the captions and not named in the body. "My hand not dead in God I beg" decoded as Pidgin, "my hand is not in this, God, I beg".
+- 01:25:26 Facebook anecdote: the "mommy" addressee is uncertain; sense clear. 01:27:34 "not groomious" — not grievous; they groom you. 01:29:38 "carry less" — carry last, Nigerian idiom, probable.
+- 01:31:15 "content of your P" — content of your purse, probable. 01:31:45 regional youth renewal conference location and church town unintelligible; places omitted rather than guessed.
+- 01:36:32 "as a commission… domain" decoded as the Pneuma Domain commission; wording approximate. 01:37:15 the Living Faith man who lost his assignment: name and role unintelligible, omitted.
+- 01:38:28 the girl and the "don't go out" prophecy: Pidgin decoded, details approximate; no prophecy is delivered in the recording itself. 01:39:32 "jack" retained as Nigerian campus slang for intensive reading.
+- 01:40:11 daughter and Pharmacy illustration partly garbled; clear sense only rendered. 01:42:04 sheep and goats contrast decoded by sense. 01:42:40 "peing yam" — peeling yam. 01:43:03 final word unintelligible, omitted. 01:44:49 fragment between the Daniel 3 point and its repeat omitted.
+- 01:45:57 the flammable substance rubbed on early Christians: sense clear, exact word uncertain. 01:46:22–01:47:39 riot anecdote: names and place not given; "those guys give them immediately" decoded as killed the two boys immediately from context, and kept faithful to his telling.
+- 01:49:56 "in this part of life we don't make mistake" kept as heard; possibly "realm/side of life".
+- 01:54:54 "move from Yugu" — decoded Enugu; city name uncertain. 01:55:29–01:56:27 Bishop Kaduna-to-Lagos story: "strange amen" — strange ailments; "leaving Banana for Bishop Abu" decoded "leaving Kaduna for Bishop Abioye", the name uncertain; "that lady" — that leading. Timeline details as the preacher told them.
+- 01:58:00 "Acts 13 — Romans 13 rather" self-correction kept. 01:59:05 Living Faith pastor story: country unnamed in captions, kept unnamed. 02:00:22 "obey a person" decoded "obey Apostle". 02:00:26 "Paul said was John the Blo said" decoded as John, 1 John 4:20 by sense.
+- 02:00:59–02:01:48 plane story: planned crash to finish the Bishop and "visual father" for spiritual father decoded by sense; neither man named in the captions.
+- 02:03:56 "ladder to every man's enrollment" — decoded "enlargement"; enrolment or enthronement possible, flagged here.
+- 02:04:52 John 8:29 paraphrased by the preacher as "My Father loves me because I obey His word"; rendered as he said it, true reference kept.
+- 02:10:24 "Archbishop Benosa… Benson" — Archbishop Benson Idahosa, in the skipped healing segment.

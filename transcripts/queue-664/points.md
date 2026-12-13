@@ -1,0 +1,97 @@
+# Notable Points — Scarlet, Sin, Shame and Sonship
+Speaker: Apostle Borngreat Clement · Uploaded 2 March 2026 · Preaching 38:27 – 02:33:34
+
+## Points
+- **Scarlet washed white** — Isaiah 1:18 opens the message: sins as scarlet shall be white as snow, and red like crimson shall be as wool.
+- **The scarlet worm** — Psalm 22:6, "But I am a worm," is not a parasitic worm but the scarlet worm of Israel, squeezed for red dye and turning white after about three days.
+- **A picture of Christ** — The worm on the tree pictures Jesus shedding His blood on the cross and rising on the third day, when scarlet turns to snow.
+- **Entrance of the word** — The word must enter the spirit like medicine or seed before it gives light; activity and condemnation without gospel light cannot change people.
+- **The scarlet robe** — Soldiers stripped Jesus and put a scarlet robe on Him in mockery; He bore nakedness and shame so believers are clothed.
+- **Bring out the scarlet** — Like Rahab's cord, the scarlet must be hung out in obedience instead of buried in shame, and it becomes the sign of household salvation.
+- **Forgiven all trespasses** — Colossians 2 teaches burial and rising with Christ and forgiveness of all, not some, trespasses.
+- **The law nailed** — The handwriting of ordinances against us was blotted out, taken out of the way and nailed to the cross; the law was never the believer's friend.
+- **Satan spoiled** — Christ spoiled principalities and powers, made an open show of them and stripped their authority to accuse; Satan is destroyed, disgraced, dethroned and disarmed.
+- **"Who told you?"** — Genesis 3:11 exposes the "who" voice of shame and condemnation in the mind, forming a stronghold of perception against identity.
+- **Deception exposed** — Deception makes a person present a false covering; identity in Christ and the Father's voice break the stranger's voice.
+- **Exceedingly abundantly** — The Father's capacity governs asking; knowledge of how big the Father is shapes prayer.
+- **Topic announced** — Scarlet, sin, shame and sonship: scarlet came through sin, shame is falling short of glory, and sonship is God's answer.
+- **Shame fractures identity** — Romans 3:23 shows all sinned and came short of glory; shame is anything fracturing man's identity.
+- **New thing, not former things** — Isaiah 43 calls believers to forget former things because God does a new thing in redemption.
+- **Adam disobeyed deliberately** — Eve was deceived, Adam was not; by one man's disobedience many were made sinners.
+- **Fig leaves** — Fig leaves are hypocrisy and religion, a form of godliness with no result; Jesus cursed the fig tree and cleansed the temple.
+- **Hiding and fear** — Adam hid and was afraid; hiding and fear are products of sin, nakedness and shame.
+- **Renewed mind** — Romans 12:2 transformation silences the unrenewed mind's "who" voice through daily fellowship and meditation.
+- **Greater is He in you** — Light does not depend on title; greater is He in the believer than he that is in the world.
+- **Endure shame** — Jesus endured the cross and despised the shame for the joy set before Him; strength is enduring shame while results speak.
+- **Kainos new creation** — In Christ the believer is a new species with no past; old things have passed away and all things have become new.
+- **Armour and return** — Helmet, breastplate and gospel shoes equip wounded generals to return to the field where they were wounded.
+- **People leaving proves nothing** — Many left Jesus though He was perfect, so departure is not proof of sin in the one left.
+- **Sonship overwhelms shame** — God's response to shame is sonship, overwhelming the shame problem with love based on John 3:16.
+- **Rahab's wisdom** — Rahab hid the spies, sent pursuers away and hung the scarlet line; spiritual sensitivity picks things up in advance.
+- **Goat versus Lamb** — Tamar's pledge and Samson's goat contrast the price of immorality with the Lamb of redemption; operate in the Lamb dimension.
+- **Rahab in the genealogy** — Salmon begat Boaz of Rahab, and the line runs through Ruth, Jesse and David; no lineage is too bad for Jesus.
+- **Village investigation rebuked** — Eastern Nigeria marriage investigation and church hypocrisy contradict scripture; God brings unstoppable marriages from unlikely houses.
+- **His own marriage** — Married twelve years, his wife was first in her lineage to marry a pastor and came from a herbalist's house.
+- **Four scarlet grandmothers** — Tamar, Rahab, Ruth and Bathsheba stand in the line, yet God did not reject that line in redemption.
+- **Rahab saved and honoured** — Joshua saved Rahab's household, Matthew names her in the genealogy and Hebrews 11 places her in the hall of faith.
+- **Only you can stop you** — What people say cannot stop the love of God in your life; the scarlet turned to snow and Rahab entered sonship.
+
+## Scripture references
+- Isaiah 1:18 — sins as scarlet white as snow (quoted)
+- Psalm 22:1-6 — "But I am a worm," the scarlet worm (quoted)
+- Psalm 119:130 — entrance of thy words giveth light (quoted)
+- Matthew 27:27-28 — stripped Him and put a scarlet robe on Him (quoted)
+- Joshua 2:18 — bind the scarlet line in the window (in substance)
+- Colossians 2:12-15 — forgiven all trespasses, ordinances nailed, powers spoiled (quoted)
+- Genesis 3:6-11 — fig leaves, hiding, fear, "Who told thee?" (quoted)
+- Jeremiah 51:20 — thou art my battle axe (in substance)
+- John 10:27 — my sheep hear my voice (quoted)
+- Genesis 27:22 — Jacob in Esau's place, identity (in substance)
+- Ephesians 3:20 — exceedingly abundantly (in substance)
+- Revelation 1:13-14 — hairs white like wool, as white as snow (quoted)
+- Romans 3:23 — all have sinned, come short of glory (quoted)
+- Isaiah 43:18-19 — remember not former things, new thing (in substance)
+- 1 Timothy 2:14 — woman deceived, not Adam (in substance)
+- Romans 5:19 — by one man's disobedience (in substance)
+- Matthew 21:18-19 — fig tree cursed (in substance)
+- John 10:5 — voice of a stranger they will not follow (in substance)
+- Romans 12:2 — transformed by renewing of mind (quoted)
+- 1 John 4:4 — greater is He in you (in substance)
+- Matthew 7:2 — same measure measured back (in substance)
+- Hebrews 12:2 — endured cross, despising shame (in substance)
+- Matthew 12:43-45 — devil returns to empty house (in substance)
+- 2 Corinthians 5:17 — new creation, kainos (quoted)
+- Ephesians 6:13-15 — helmet, breastplate, gospel shoes (in substance)
+- John 6:66 — many went back from Jesus (in substance)
+- John 3:16 — God's love giving His Son (in substance)
+- Job 14:7-9 — tree buds at scent of water (in substance)
+- Deuteronomy 28:13 — head not tail (in substance)
+- Haggai 2:9 — glory of latter house greater (in substance)
+- Joshua 2:3-8 — Rahab hides the spies (quoted)
+- Jeremiah 29:11 — thoughts of peace, expected end (in substance)
+- Genesis 38:17-18 — Tamar's pledge for the goat (in substance)
+- Judges 15:1 — Samson's kid goat (in substance)
+- Matthew 1:1-2 — generation of Jesus Christ (quoted)
+- Matthew 1:5-6 — Salmon, Boaz of Rahab, Ruth, Jesse, David (quoted)
+- Joshua 6:22-23 — bring out the harlot's household (in substance)
+- Joshua 6:25 — Rahab saved alive (in substance)
+- Colossians 3:11 — Christ is all and in all (in substance)
+- Genesis 19:37 — Moab and Ruth's line (in substance)
+- Matthew 5:11-12 — rejoice when persecuted (in substance)
+- Hebrews 11:31 — by faith the harlot Rahab perished not (quoted)
+
+## Key quotes
+- "Though your sins be as scarlet, they shall be as white as snow."
+- "Jesus bore nakedness and shame so that the believer is clothed."
+- "The law was never your friend; it was nailed to the cross."
+- "Satan has been destroyed, disgraced, dethroned and disarmed."
+- "Shame is anything that fractures a man's identity and makes him fall short of glory."
+- "You cannot hide from God behind fig leaves."
+- "God's response to shame is sonship."
+- "Sonship overwhelms the shame problem with love."
+- "In Christ you are a new species with no past."
+- "People leaving you is not proof of sin in you."
+- "There is no goat of God; redemption is by the Lamb of God."
+- "No lineage is too bad for Jesus."
+- "What people say cannot stop the love of God in your life; it is only you who can stop you."
+- "The scarlet turned to snow, and she entered into sonship."

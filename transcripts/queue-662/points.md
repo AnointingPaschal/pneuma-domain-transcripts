@@ -1,0 +1,89 @@
+# Notable Points — Breaking the Barrier of Poverty
+Speaker: Apostle Borngreat Clement · Uploaded 1 March 2026 · Preaching 00:08 – 02:27:52
+
+## Points
+- **Rounding up the topic** — The first service was a serious dimension, and he is still dealing with breaking the barrier of poverty, rounding up that topic today; do not feel big in His presence, for some of the things done here he had done before in Jos, in the Monday meeting and the twelve o'clock prayer chain.
+- **Service is a seed** — If you serve a governor as a personal assistant, you are not far from being a governor, because you are sowing a seed, and that seed must be there first; David playing the harp for Saul was a presidential appointment, and Jesse sending bread and wine bought the throne David later sat on.
+- **Responsibility inherits** — Do not run from services in your family; continue sending to your parents as the poor child while others pretend, and it will not be long before you inherit something their money cannot buy.
+- **Honour after humble service** — Jonah Jang, governor of Plateau State, remained head usher and served communion as a worker, and only at the close did the prophet say, give honour to whom honour is due, as the sirens mounted for the governor leaving.
+- **Do not condemn people** — Anything you hear, you condemn politicians and sinners, yet on your own street you cannot evangelise; take territory apart from prayer by landed property, and do not drive a Prado while your ministry ground is still under rent, for packaging without ground is poverty thinking.
+- **Principle one: the new covenant** — The number one way to deal with poverty, or harness wealth, is sticking to what Jesus did in the new covenant; only with the mindset that Jesus paid a price do you have your starting point, otherwise foundational forces will attack you and any money will be wasted in a few months.
+- **He became poor** — Second Corinthians 8:9: for you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sakes He became poor, that you through His poverty might be rich; visualisation gives birth, as hunger is created by hearing of food, and the hearing realm must be fed with this settled position.
+- **Reign, do not chase reigning things** — Do not go for cars and house designs that reign, because after six months another design comes; those who receive abundance of grace and the gift of righteousness reign in life, and chasing reigning things only produces competition and discontent.
+- **Three exchanges** — Jesus became sin so you can become righteous, became a curse so you can become a blessing, and became poor so through His poverty you might be rich; take the position of the new covenant and settle it in your mental realm before physical assets.
+- **Principle two: rich in wisdom** — You need to be rich in wisdom and understanding, for if you are poor in wisdom and money comes, you will still be poor; Christ is made unto us wisdom, righteousness, sanctification and redemption, and in the New Testament righteousness is a being, not a doing.
+- **Accumulated anointing** — Paul's aprons and handkerchiefs and Peter's shadow healed the sick, and Elisha's bones raised a dead man, because anointing accumulates; the hundred and twenty in the upper room were the last people who waited to be touched, and after that it was action.
+- **Solomon asked for wisdom** — Solomon offered a thousand offerings, never prayed for prosperity, and asked for an understanding heart, and wealth came with understanding; ask God for wisdom more than money, and in your waiting period study, read books and attend seminars.
+- **Determination and extra oil** — At Nigerian Breweries in Kaduna he researched raw water beyond his posting until the manager wanted to keep him; the ten virgins' problem was not virginity but no extra oil, and extra oil is extra study and extra questions.
+- **Discipline from fathers** — John Martins put discipline into him at school and in Gym-Tonguing; he is like Moses, first inside a system and then sent back with a rod, and did not drop from anywhere when fought in town.
+- **Wisdom detects and draws** — Solomon's wisdom detected the true mother between the two women and travelled until the Queen of Sheba came; David inquired over the three-year famine and learned Saul had killed the Gibeonites, for asking questions makes a man stand out.
+- **Honouring and receiving** — There are meetings where you humble yourself and hide so you can receive; do not let gift deceive you, for Satan was anointed and God did not take it back, and posture of heart is required to receive from fathers.
+- **Business wisdom, not capital** — It is not capital and it is not land; there is a wisdom on how to go about business, shifting with the times, improving packaging, and refusing loans for cars to impress people while you could buy land on the outskirts.
+- **Stop impressing men** — A moderate Corolla is enough; how can you wear a plot of land on your wrist because you want to impress a generation, and while you drive to impress, think of the next generation and stop impressing men.
+- **Wise as serpents** — The church needs to be wise and sensitive in evangelism, reading the people you will evangelise and studying your field, for training money is never in vain and telling some people your title makes them hide information.
+- **Do not hate God's children** — Do not hate anybody who is a child of God, because your threat cannot stop their rising; fathers with discipleship instead of condemnation would have rescued many ministers this nation rejects.
+- **Seated with Christ** — Against level-nine and level-two-hundred-and-twenty-two fire jargon, the believer is seated with Christ in heavenly places; do not pursue New Testament blessing without maturity of heart, for by wisdom kings reign and princes decree justice.
+- **Collect at a father's exit** — When you see fathers going, collect something and do not be careless; do not rebel, do not expose your father's nakedness, honour your parents, and do not inherit your parents' battles.
+- **Delayed judgment** — Because sentence against an evil work is not executed speedily, hearts are set to do evil, but delayed judgment is only waiting for its timing; the Duncan-Williams and Idahosa story shows a son sent back to his father, for nobody who rebels goes free.
+- **Study to show yourself approved** — Study is not for the Bible alone but for your career and academics; discipline your phone, read Proverbs as consultants do for banks and oil companies, and remember you do not need money, money needs you.
+- **Money pursues the unintimidated** — Money, as a small-g god, pursues those not intimidated by its amount and runs from those who pursue it; if hearing that somebody gave a billion annoys you, money will never come your way.
+- **Do not condemn artistes** — Davido's unavailable lyric is your life hid in Christ, and Tuface's who God has blessed, no man can curse, is no enchantment or divination; the church must be intelligent and see the opportunity of a soul instead of condemning.
+- **Academic and spiritual battles** — PhD defences, professors' papers sent to dead assessors, and charms in prayer show battles in every sphere; do not pursue money or be intimidated by it, but seek wisdom and understanding and love and serve people.
+- **A shepherd's heart** — The little boy on an errand and the JAMB girl splashed with dust tested his pastoral heart; depression comes where people do not feel loved, so touch God and do not wait to be touched.
+- **Principle three: the law of value** — Understand and practise the law that governs value: first fruit is not only money brought to church, the seventh year can be agreed free with God, preachers are paid salaries, and small consistent partnership, buying and giving books, and seeking first the kingdom bring true riches.
+- **Anacazo: compel** — Jesus sent them to the highways to compel men to come in; some seasons you do not wait for miracles, you compel and pull them, compelling souls into the kingdom.
+- **Communion simply** — Leave sin consciousness at communion, for holy was added by religion to make it forbidding; He is the bread of life, this is my body broken for you, do this in remembrance of me, and this is my blood given for the remission of sins.
+
+## Scripture references
+- 1 Samuel 16:23 — David's harp refreshing Saul (in substance)
+- 1 Samuel 16:20 — Jesse's bread and wine sent to Saul (in substance)
+- Romans 13:7 — honour to whom honour is due (in substance, inside illustration)
+- 2 Corinthians 8:9 — though He was rich, yet for your sakes He became poor (quoted, named)
+- Romans 5:17 — receive abundance of grace and reign in life (in substance)
+- 2 Corinthians 5:21 — made sin for us, that we might be made righteous (in substance)
+- Galatians 3:13 — became a curse, that we become a blessing (in substance; blessing cf. 3:14)
+- 1 Corinthians 1:30 — Christ made unto us wisdom (quoted; first misnamed 2 Corinthians 1:13, self-corrected)
+- 2 Corinthians 5:17 — if any man be in Christ, a new creature (in substance)
+- Acts 19:11-12 — handkerchiefs and aprons from Paul's body (in substance)
+- Acts 5:15 — Peter's shadow healing the sick (in substance)
+- 2 Kings 13:20-21 — the dead man revived at Elisha's bones (in substance)
+- 2 Kings 2:12 — the chariot of Israel (in substance; cf. 2 Kings 13:14)
+- Acts 1:15 — the hundred and twenty in the upper room (in substance)
+- 1 Kings 3:9-13 — Solomon's understanding heart, riches added (in substance)
+- Matthew 25:4 — the wise virgins' extra oil (in substance)
+- 2 Samuel 21:1 — David inquiring over the famine and the Gibeonites (in substance)
+- 1 Kings 3:25-27 — Solomon's judgment between the two women (in substance)
+- 1 Kings 10:1 — the Queen of Sheba hearing Solomon's wisdom (in substance)
+- Ezekiel 28:14 — Satan was anointed (in substance)
+- Matthew 10:16 — wise as serpents (in substance)
+- Ephesians 2:6 — seated with Christ in heavenly places (in substance)
+- Proverbs 8:15 — by me kings reign (named, then quoted)
+- Luke 15:20 — the prodigal son returning (in substance, label)
+- Genesis 9:22-23 — exposing a father's nakedness (in substance)
+- Exodus 20:12 — honour your parents (in substance; cf. Ephesians 6:2)
+- Ecclesiastes 8:11 — sentence against an evil work not executed speedily (quoted, reference given as 8:11)
+- Matthew 26:56 — the disciples fleeing (in substance)
+- John 19:38 — Joseph of Arimathea asking for the body (in substance)
+- 2 Timothy 2:15 — study to show yourself approved (in substance)
+- Colossians 3:3 — your life is hid in Christ (in substance, via lyric)
+- Numbers 23:23 — no enchantment or divination (in substance, via lyric)
+- Matthew 6:33 — seek first the kingdom (in substance)
+- Luke 14:23 — compel them to come in, anacazo (in substance)
+- 1 Corinthians 11:29 — not discerning the Lord's body (in substance)
+- John 6:35 — the bread of life (in substance)
+- Luke 22:19 — this is my body, do this in remembrance of me (quoted; cf. 1 Corinthians 11:24)
+- Matthew 26:28 — this is my blood for the remission of sins (quoted)
+
+## Key quotes
+- "If you are poor in wisdom and money comes, you will still be poor."
+- "Witches are not your problem; your problem is that you are not going for wisdom."
+- "Catch the spirit first; it will bring the fine cars."
+- "Packaging is good, but make sure Christ is the foundation before you package."
+- "There are meetings where you humble yourself and hide, so that you can receive."
+- "Do not let gift deceive you."
+- "It is not capital, it is not land; there is a wisdom on how to go about business."
+- "How can you wear a plot of land on your wristband because you want to impress a generation?"
+- "Do not pursue New Testament blessing without maturity of the heart."
+- "You do not need money; money needs you."
+- "Money, as a god, seems to pursue those who are not intimidated by its amount."
+- "Do not hate anybody who is a child of God, because your threat cannot stop their rising."

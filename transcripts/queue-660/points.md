@@ -1,0 +1,103 @@
+# Notable Points — Kainos: The New Creation Born of God's Seed
+Speaker: Apostle Borngreat Clement · Uploaded 26 February 2026 · Preaching 00:00 – 01:39:08
+
+## Points
+- **Kainos, a new species of being** — By Scripture the believer is kainos, the unheard-of being and new species of being, and at that moment his record was formatted instantly.
+- **No lineage curse remains** — If any man be in Christ he is a new creature, all things have passed away, and God remembers his sins and iniquities no more, so telling a new creation of a curse in his lineage is an abuse of knowledge.
+- **Behold is your assignment** — "All things are passed away" is God's assignment, while "behold, all things are become new" is the believer's assignment through meditation and imagination.
+- **Know no man after the flesh** — The believer is not to be traced to natural lineage, just as Christ is not traced to Joseph or Mary, for he was a pure breed.
+- **Hearing God internally** — God presses His thought into the believer's thought, and synchronisation makes the internal voice louder; a mind filled with Bible pictures gives the Holy Spirit material to communicate with.
+- **Born of the incorruptible seed** — Believers are born again not of corruptible seed but of incorruptible, by the word of God; the seed is the sperma of God, so God's DNA, nature, power and glory are embedded in them forever.
+- **The Word made flesh** — All things were made by the Word and the Word was made flesh, so the believer is a product of the Word, as Mary conceived when the Holy Ghost came upon her and the power of the Highest overshadowed her.
+- **No more waiting generation** — The one hundred and twenty waited in the upper room, but the Holy Ghost is now inside the believer, so this is not a waiting generation.
+- **Partakers of the divine nature** — Peter knew this DNA, for believers are partakers of the divine nature and carry Christ in them, the hope of expansion in school, business and influence.
+- **Christ in you, not only with you** — "Lo, I am with you alway" was spoken before the death and resurrection; now He is in us, so He is with us because He is in us, and he that is joined unto the Lord is one spirit.
+- **The seed is the word of God** — Carrying God's DNA, the believer's speaking releases rivers of living water, for this was spoken of the Spirit; words of healing vitalise sick cells and are never empty or ordinary.
+- **God honours what you speak** — As ye have spoken in mine ears, so will I do to you; even under the old covenant God established spoken words, so negative confession must not counter prayer, and the believer must talk as a king and priest.
+- **Chosen to bring forth fruit** — Ye have not chosen me, but I have chosen you, that ye should go and bring forth fruit; even numbers in a life are not coincidence and are to be meditated on.
+- **A mouth and wisdom adversaries cannot resist** — God gives a mouth and wisdom which adversaries cannot gainsay nor resist, so declarations of provision, healing and safe travel carry the authority of the new creation.
+- **Coached to be independent** — The goal of the Apostle's ministry is not to be a superman acting for people but to coach them to become useful with what God embedded in them, independent of him and dependent on God.
+- **God carries, and is carried** — Believers are God's carriers; no man carries a demon inside him, for Satan is not omnipresent, but God lives in billions at the same time, so competing with your brother is competing with the God he carries.
+- **Grace and peace multiplied through knowledge** — Anointing does not increase, but grace and peace multiply through knowledge; teaching brings a man to God's realm and operational base, while anointing, healing and prophecy only bring him to God's help.
+- **Eye hath not seen** — The kainos creature is unheard-of, unpredictable and unworn, a creature Satan has no knowledge of and cannot predict or harm as he pleases.
+- **Greater is He that is in you** — Born of God's incorruptible seed, sickness and corruption cannot corrupt the believer, and greater is He that is in him than he that is in the world.
+- **Demonstration of the Spirit and of power** — The kingdom of God is not in word but in power, and preaching is not with enticing words of man's wisdom but in demonstration of the Spirit and of power.
+- **Power belongs to God, zoned to the new creation** — Once God has spoken and twice we have heard that power belongs to God, and that old-covenant power has been zoned to the new creation, endued with power from on high when the Holy Ghost came upon them at Pentecost.
+- **Full of power by the Spirit** — Micah said, "I am full of power by the Spirit of the Lord," and if that was the old covenant, this generation does not lack power; consciousness of it is the need.
+- **Channels of power** — Blowing, speaking and other channels communicate spirit and life, for where the word of a king is, there is power; the church has known mainly dunamis and exousia and must step into the other realms, including the compelling force that compels men to come.
+- **Engraved on the palms of His hands** — God has engraved His people on the palms of His hands, so His fingerprint is all over them.
+- **From milk to strong meat** — As babes desire the sincere milk of the word, but strong meat belongs to the mature who by reason of use have exercised their senses; the believer must drop the feeding bottle and become a controller of territory.
+- **Joshua commanded the elements** — Joshua was not born again, yet by anointing received through service he commanded the sun to stand still over Gibeon and the moon over Aijalon; every battle and every blessing is unique, so do not copy another, but stop the pattern in your own family.
+- **Creative utterance** — A woman can create by utterance rather than wait in despair, positioning herself wisely as Ruth did, without copying Ruth's act literally, for the creative ability is in the new creation.
+- **None of Samuel's words fell** — Samuel grew and the Lord let none of his words fall to the ground; even a little boy's words were honoured in the old covenant, challenging the new creation to know they can do it.
+- **Begotten with the word of truth** — Of His own will He begat us with the word of truth, so believers are associates of God's kind, partners and joint heirs with Christ, in charge on behalf of heaven.
+- **Do not look backward** — Moses, Samuel and Joshua were power eruptions who were not born again, and that generation looked forward to this day, so it is confusion for the new creation to look backward desiring to be another Elijah.
+- **Power is boosted by use** — Lay hands on the sick and declare them healed, expect testimony, and repeat it; skill in power comes by repeated use, for strong meat belongs to those who by reason of use have exercised their senses.
+- **The exceeding greatness of His power** — Ephesians 1:19 speaks of the exceeding greatness of God's power to us-ward who believe, with dunamis as the reference point received at the new birth, the creative and miracle power promised when the Holy Ghost came upon them.
+- **Test-run on your own altar** — A minister must test-run on his own altar before an external invitation, for these are orders of the spirit, and the believer can do all things through Christ that strengtheneth him.
+
+## Scripture references
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted)
+- Hebrews 8:12 — their sins and iniquities will I remember no more (quoted; also Hebrews 10:17)
+- 2 Corinthians 5:16 — henceforth know we no man after the flesh (quoted)
+- Jeremiah 1:5 — before I formed thee in the belly I knew thee (quoted in substance, blended with Jeremiah 29:11)
+- Jeremiah 29:11 — I know the thoughts that I think toward you (quoted in substance)
+- Proverbs 4:23 — keep thy heart with all diligence (quoted in substance)
+- 1 Peter 1:23 — born again, not of corruptible seed, but of incorruptible (quoted, repeated)
+- Genesis 1:1 — in the beginning God created the heaven and the earth (named)
+- John 1:3 — all things were made by him (quoted)
+- John 1:14 — the Word was made flesh (quoted)
+- Luke 1:35 — the Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee (quoted, with Luke 1:28, 31, 34)
+- Acts 17:28 — in him we live, and move, and have our being (quoted)
+- John 6:7 — two hundred pennyworth of bread is not sufficient (quoted in substance, feeding of the five thousand)
+- 2 Peter 1:4 — partakers of the divine nature (quoted)
+- Colossians 1:27 — Christ in you, the hope of glory (adapted by the preacher as "hope of expansion", not cited by him)
+- 2 Corinthians 4:18 — we look not at the things which are seen (quoted in substance)
+- Matthew 28:20 — lo, I am with you alway (quoted, with Matthew 28:19)
+- 1 Corinthians 6:17 — he that is joined unto the Lord is one spirit (quoted)
+- Luke 8:11 — the seed is the word of God (quoted, read aloud)
+- John 7:38-39 — rivers of living water; this spake he of the Spirit (quoted)
+- Numbers 14:28 — as ye have spoken in mine ears, so will I do to you (quoted; he cited verse 20)
+- John 15:16 — ye have not chosen me, but I have chosen you (quoted)
+- Luke 21:15 — I will give you a mouth and wisdom (quoted)
+- 1 Corinthians 3:6-7 — Paul planted, Apollos watered, God gave the increase (quoted in substance)
+- 2 Peter 1:2 — grace and peace be multiplied through the knowledge of God (quoted)
+- 1 Corinthians 2:9 — eye hath not seen, nor ear heard (quoted)
+- 1 John 4:4 — greater is he that is in you (quoted)
+- 1 Corinthians 2:4 — not with enticing words, but in demonstration of the Spirit and of power (quoted)
+- 1 Corinthians 4:20 — the kingdom of God is not in word, but in power (quoted)
+- John 3:6 — that which is born of the Spirit is spirit (quoted in substance)
+- John 6:63 — the words that I speak unto you, they are spirit, and they are life (quoted)
+- Psalm 62:11 — power belongeth unto God (quoted)
+- Luke 24:49 — tarry until ye be endued with power from on high (quoted)
+- Acts 1:8 — ye shall receive power, after that the Holy Ghost is come upon you (quoted)
+- Acts 2:1-3 — the day of Pentecost, rushing mighty wind, cloven tongues sat upon each (quoted in substance)
+- Micah 3:8 — I am full of power by the Spirit of the LORD (quoted; he said chapter 6)
+- Genesis 2:7 — God breathed into his nostrils the breath of life (quoted in substance)
+- Ecclesiastes 8:4 — where the word of a king is, there is power (quoted)
+- Luke 14:23 — compel them to come in (quoted in substance, compelling force)
+- Isaiah 49:16 — I have graven thee upon the palms of my hands (quoted in substance)
+- 1 Peter 2:2 — as newborn babes, desire the sincere milk of the word (quoted)
+- Hebrews 5:14 — strong meat belongeth to them that are of full age (quoted)
+- Joshua 10:12-13 — sun, stand thou still upon Gibeon (quoted, read aloud)
+- Ruth 3:7 — Ruth came softly and laid her down at Boaz's feet (named as a sample, not to be copied literally)
+- 1 Samuel 3:19 — the LORD let none of his words fall to the ground (quoted, read aloud)
+- James 1:18 — of his own will begat he us with the word of truth (quoted)
+- Deuteronomy 32:49-50 — get thee up into this mountain Abarim (quoted, read aloud)
+- 1 Peter 1:12 — things the angels desire to look into (quoted in substance)
+- James 5:14-15 — let them pray over him, anointing him with oil (quoted in substance)
+- Ephesians 1:19 — the exceeding greatness of his power to us-ward who believe (quoted)
+- Philippians 4:13 — I can do all things through Christ which strengtheneth me (quoted)
+
+## Key quotes
+- "By Scripture you are kainos, the unheard-of being, the new species of being."
+- "All things are passed away is His assignment; behold, all things are become new is your assignment."
+- "Telling a new creation that there is a curse in his lineage is an abuse of knowledge."
+- "The goal of my ministry is to coach you to become useful with what God has embedded in you."
+- "You should be able to be independent of me and dependent on God."
+- "When you start competing with your brother, you are competing with the God that you carry."
+- "Anointing does not increase, but grace and peace multiply through knowledge."
+- "Teaching brings you to God's realm; anointing only brings you to God's help."
+- "Every one of your battles is unique, and every one of your blessings is unique."
+- "Skill in power comes by repeated use, not by bragging."
+- "You must test-run on your own altar before you go for an external invitation."
