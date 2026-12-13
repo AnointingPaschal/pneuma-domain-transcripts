@@ -1,0 +1,46 @@
+# Corrections / uncertain decodes — Queue 636
+Caption quality: fair in steady teaching, poor in fast, shouted, sung and illustrative passages and in names, places and figures. Nigerian English and Pidgin are misheard throughout. Every sentence was decoded by sense; the significant uncertain decodes are listed below. [unclear] count in the body: 51, concentrated between 01:20 and 02:00 and after 02:40. Nothing below was silently guessed: bracketed words are supplied by clear context, and wholly unintelligible fragments were marked [unclear] or dropped where they carried no recoverable meaning.
+
+- 47:09 "a father of faith, Papa" — not named in the captions; left unnamed, not guessed.
+- 49:32–49:42 faith-movement names decoded as Frederick K. C. Price, Charles Capps (uncertain; captioned "Charles CS John") and Kenneth and Gloria Copeland. Capps is flagged.
+- 50:16 "manifestation is elrogated" rendered "elongated" by sense; 50:59 "Apostle Daniel Mosu" rendered "Apostle Daniel" with the surname dropped as uncertain.
+- 52:03 "wife of daddy Dosa" decoded as the wife of Daddy Idahosa, approaching ninety; plausible by sense, flagged as a decode.
+- 52:55 "prouche" decoded as Greek *proseuche* (prayer); 01:11:15 "Hamatia" decoded as Greek *hamartia*.
+- 53:13–53:15 God's servant in Kaduna — name unintelligible, rendered generically with no name guessed.
+- 53:24–53:51 "Minubu/Inub" decoded as Enugu (Enugu–Abuja flight after driving in from Kogi State); figures kept as heard: 700,000 total, 300,000 and 405,000 flights, "almost a million naira". Hotel and flight times at 54:01 are rendered by sense.
+- 56:50–58:04 bus and church-beginning anecdotes — names garbled ("Abel" and others kept out); only the clear sense is retained.
+- 58:50 "we have life and immortality" — a possible 2 Timothy 1:10 allusion, too tentative to list as a used scripture.
+- 01:01:43–01:04:16 Kaduna ministry account, Edo State medical-doctor son, pharmacist decode, $1,000 and contrary phone call — rendered by sense; the big figure named aloud is left unnamed as in the captions.
+- 01:06:03 "assess" decoded as Access Bank; "Domain Bank" kept as his joke. 01:12:20 "ojoro-ness of the Almighty" kept as Nigerian Pidgin for divine favouritism, not standardised away.
+- 01:14:09–01:14:48 division anecdote — "in my house" uncertain, figures 49 ÷ 12 and 36 kept as heard, "picked his pen" by sense.
+- 01:16:10 he estimated "Hebrew 10:36 or 37"; the quoted words are Hebrews 10:38 and the true reference is kept.
+- 01:17:40 "pote 406" decoded as Peugeot 406; 01:19:06 "kilogj" decoded as kilojoules; salary and hours figures kept as heard.
+- 01:20:05 "to for pray is to be formed" rendered "to pray is to be formed" by sense.
+- 01:22:43 studio illustration and 01:23:01 "witches went for a kind of power they called hypnotism" rendered by sense.
+- 01:24:39–01:27:06 pre-wedding picture, caller anecdote and practical-teaching illustration partly [unclear].
+- 01:28:29 "burial of the gospel" rendered "the burden of the gospel"; 01:30:19 choir item [unclear].
+- 01:31:41 "Deliverance from the Kingdom of Darkness, Emanuel only" rendered Emmanuel Eni, the known author of that title; flagged as a decode.
+- 01:32:00–01:36:15 several names and places [unclear], including the stream-with-a-basket illustration, a place rendered [unclear] with Living Faith retained as named, and "GS1" kept as spoken.
+- 01:39:26 captions read "Isaiah 46:3" but the matching quotation at 01:45:01 is Isaiah 46:10; 46:10 is rendered both times.
+- 01:40:30 attire word [unclear] (possibly aso-ebi); 01:42:06–01:44:19 doctor, restaurant and prophet-visit stories partly [unclear], with 35 kilometres and 13 years kept as captioned.
+- 01:46:28 children's names and schools — first name [unclear], Zoe, Oxford and Cambridge kept as captioned.
+- 01:49:48 "integration" rendered "inauguration" by sense; 01:50:00 anniversary names (Mommy Faith, Pastor Deo, King Naomi) kept as captioned and all uncertain; "Apostle Kur" rendered Apostle [unclear]; Eliezer restored from "leazar".
+- 01:51:09–01:55:18 overcrowding, harvest-platform, woman and car, Bishop and Mama meeting stories partly [unclear]; "Yakilomi" and "W. J. Smith" kept as captioned, spellings uncertain; Pidgin exchange at 01:55:18 kept partly as spoken.
+- 01:57:30 "Etopia Aine" rendered Ethiopian Airlines; 01:57:57–01:58:08 prophet and wife names [unclear].
+- 01:59:42 "Judah" kept as spoken for Judas in the oil illustration.
+- 02:00:52–02:04:13 architect, big ministers, brother caged in religion, "president of Biafra land" and text-replying passages rendered by sense; referents not named intelligibly and kept generic.
+- 02:05:08 spiritual father's name captioned "apostle Daniel Mosa gassu" — rendered "Apostle Daniel [unclear]"; surname not guessed.
+- 02:08:58 "Mark 4:3" treated as Mark 4:35-39 from the narration; discrepancy flagged.
+- 02:13:11 "born of God… I overcome" listed under 1 John 5:4, also echoing 1 John 4:4; 02:13:36 nation and verb unintelligible, rendered generically.
+- 02:15:35–02:22:07 Pastor CJ status post and played marriage clip rendered as his framing; ages differ in retellings (49 years, then 40 years in the clip) and both are kept as spoken.
+- 02:19:44 and 02:19:49 two culture names [unclear]; 02:20:07 southern Africa and 02:20:23 Indonesia/India place names as captioned.
+- 02:24:37 cars count "58 / Ford Explorer" kept as spoken; 02:24:45–02:29:27 trustee, Dunamis Abuja, Dr. Paul, Jos, land and Kaduna roommate stories heavily garbled and sense-rendered, with "Pastor Chris" at 02:26:25 flagged as an identification.
+- 02:30:12–02:31:14 secondary-school group and college clinic renovation sense-rendered; 02:31:59 closing-time and dedication announcement aside kept briefly as his words.
+- 02:35:37 book title "Word War" spelled W-O-R-D W-A-R as captioned.
+- 02:36:06 Matthew reference for the fourth point unidentifiable from the captions ("Matthew chapter 6 no no or whatever"); no verse invented.
+- 02:38:32 comparison unintelligible, rendered generically; 02:39:02–02:42:58 Jos convert illustration, the threatening man, a head-on collision and a ranking shown by God — names and several words [unclear], sense retained.
+- 02:43:03 "another thread, number five" kept as spoken sense; it may be "another trait/type" of faith.
+- 02:44:10 he cited "Acts 12:11" for the church's prayer; that prayer is Acts 12:5 and the true reference is kept. Stephen, named in the retelling, was killed in Acts 7, not Acts 12.
+- 02:44:28 "assess bank" decoded as Access Bank; 02:45:31 "fifteen billion USD" kept as heard, recipient word uncertain; 02:46:04 "one born grace" possibly a Borngreat self-reference, rendered with [unclear] and not relied on for identification.
+- 02:47:33–02:48:15 free-school and orphans passage — direction of school-fees payment, time reference and several joins [unclear] or sense-rendered; figures and the heart of the exhortation are clear.
+- Names in skipped segments (baby and family names, Pastor Moses, Pastor Emma, Sophia, places and dates in prophecies) are as heard in the captions, were not verified, and do not appear in the teaching body.

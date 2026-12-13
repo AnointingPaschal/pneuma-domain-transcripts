@@ -1,0 +1,35 @@
+# Corrections / uncertain decodes — Queue 637
+Caption quality: fair for the spoken teaching, very poor during singing (long [singing]/[music] stretches and garbled lyrics, all skipped). Nigerian English and Pidgin are misheard in places; the text below was decoded sentence by sentence, with [unclear] only where truly unintelligible (3 in the body).
+
+- 00:02 — "Apostle Bri claim it" decoded as Apostle Borngreat Clement (high confidence; skipped opening).
+- 32:22 — Series title captions vary "exercising/excising redemption" against the defined term "enforce" (33:35, 37:35, 45:12); rendered "enforcing redemption" throughout. Flagged: the series title as announced is not certain.
+- 33:35 — Definition of enforce garbled ("to set or compelling observation of") and abandoned; rendered by sense, "to compel the observance of it." Weak.
+- 34:16 — Mazda model name unrecoverable ("space boss" rendered "space bus").
+- 34:38 — "Oh, don't give me cow" decoded as Pidgin "Boss don give me car"; the place he left is unrecoverable and rendered "where I was."
+- 36:07 — Tail of "God, You make me come here" unrecoverable.
+- 37:02 — "throw them into dealer" rendered "throw them away." Weak.
+- 40:35–41:14 — Judicial-precedent illustration (thief, broken head, hospital bill) garbled; sense-rendering, details uncertain.
+- 41:26 — "None barren in the land" identified as Exodus 23:26 by wording; he may have blended Deuteronomy 7:14.
+- 42:45–43:26 — Astronomy illustration (asteroids, magnetic field) scientifically loose as spoken; kept as his illustration, lightly decoded.
+- 43:45 — He is himself unsure of the psalm number ("Psalm 104, I think it is 104"); content matches Psalm 104:6-9.
+- 45:28 — "within a token" rendered "at the same time" (concurrently point). Weak.
+- 48:58 — He first said 1 Corinthians 6:19, then corrected himself to 6:17; the true reference is kept.
+- 50:30 — "the word we are is a word of identity" kept as captioned; uncertain.
+- 51:49 — A third identity item after NIN and BVN (possibly TIN) unrecoverable; rendered "even this other thing."
+- 52:10 — Place name where the boys went unrecoverable; omitted.
+- 56:10 — "I check out not" may allude to Psalm 118:17; not certain, so not listed as a scripture used.
+- 57:21 — "legal experience" rendered "legal existence," his repeated term.
+- 59:59–01:00:21 — Join across chunks: caption "hand" decoded as "ant," continuing the Billy Graham maze illustration from 59:31 ("you cannot communicate to the ant because he does not understand your language… become the ant and lead the ant out of that trap").
+- 01:03:59 — Dub-copy place name unintelligible (possibly Onitsha); kept [unclear]. "dump" decoded as "dub."
+- 01:05:03 — "upstream" rendered "downstream" by sense. Flagged.
+- 01:06:17 — Number of "in Him" occurrences unintelligible; rendered "so many times."
+- 01:10:46 — "ourity" decoded "our humanity" from context.
+- 01:13:44 — Film title unintelligible; kept [unclear]. The spirit-calling story is decoded by sense, some lines garbled.
+- 01:15:11 — "the white you" decoded "the wild you" by sense.
+- 01:18:00 — "certification" in the topic list decoded "sanctification" by sense.
+- 01:18:11 — "standing on Potters and Rams" unintelligible; rendered by sense, "not solid."
+- 01:19:26 — "My father will [unclear] the rest in my mentorship class"; verb kept [unclear].
+- 01:21:05 — "use queen" decoded "use quickened."
+- 01:22:05 — "go to mass" decoded "go to Mars" (gravity/astronaut context).
+- 01:24:57 — "No this and no peace" (twice) unintelligible, possibly "no distance"; omitted, the seated point kept from clear lines.
+- 01:28:50 — "epilanomi" rendered epilambanomai. Flagged.

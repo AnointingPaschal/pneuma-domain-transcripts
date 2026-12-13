@@ -1,0 +1,88 @@
+# Notable Points — Experiencing Renewal
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 18 January 2026 · Preaching 31:04 – 01:41:08
+
+## Points
+- **Main text: dry bones live** — Ezekiel 37:1-10 is read together as the foundation: bones covered with sinews, flesh and skin, breath from the four winds, and an exceeding great army standing on their feet; the life in the word activates the life already in the hearer (John 6:63).
+- **A year of sudden mighty supply, a month of renewal** — The topic is named "Experiencing Renewal": the father has laid the foundation that the house will experience renewal in every facet and aspect of life.
+- **Creation and recreation** — Genesis 1:1-5: between verse 1 and verse 2 lie millions, indeed billions, of years of a pre-Adamic world not in God's image that brought destruction; from verse 3 God was recreating, revitalising and reforming, and Psalm 104:30 shows God Himself engages in renewal and process.
+- **In God before creation** — Psalm 90:1: we were in God even before the creation of the entire universe, so renewal in our lives is very important.
+- **Man is tripartite** — The real man is a spirit, he has a soul, and spirit and soul live in the body; the body was formed from dust and God's breath, His ruach, erupted into man so that spirit and body together formed the soul (Genesis 2:7; 1 Thessalonians 5:23).
+- **The spirit recreated perfect** — At the new birth the spirit is regenerated and re-engineered by the word into a new creature (2 Corinthians 5:17), exactly as God is, atom for atom, with God's capabilities (1 John 4:17); man is created in spirit and formed in body (Genesis 1:26), and joined to the Lord is one spirit (1 Corinthians 6:17).
+- **The soul needs renewal** — The soul's will decides, for whatever has your will has you and to whom you yield you become a slave (Romans 6:16); with emotion and mind — intellect, imagination and remembrance — the soul is intermediary between the perfect spirit and the body, and it is the soul that must be renewed.
+- **Filled again means refreshed** — Acts 2:1-4 and Acts 4:31: the second filling was not the Holy Ghost coming down again, for He has never gone back to heaven since Pentecost; they were renewed and refreshed, and Ephesians 5:18 means be being continually filled, activating in the soul what has happened in the spirit.
+- **What renewal is** — Renewal is being made new, brought back to default setting, made fresh and strong again, given a new appearance and restored to original state; spiritually, it is to function in the perfect will of God at all times (Isaiah 40:31; Psalm 103:5).
+- **The real you is your spirit** — Nothing that has touched body or mind has touched the recreated spirit, loaded with God's abilities; if God be for us, who can be against us, and greater is He that is in you, so connect to the Spirit within for eruption and quickening (Romans 8:31; 1 John 4:4).
+- **The eagle's renewal** — At about thirty or thirty-five years the eagle flies to the highest mountain, breaks off beak, claws and talons on the rock, sheds its feathers and waits forty days and beyond until all is renewed and it can fly and live for more decades; believers likewise must do the things that renew their strength.
+- **Principle one: be born again** — No renewal without being born again and a practical relationship with Christ (John 3:5-6); Christ has done His part in making the new creation, and our part is to behold what He has done (2 Corinthians 5:17).
+- **Principle two: fellowship with the Holy Spirit** — Consistent fellowship, koinonia, is more than prayer though prayer is part of it (2 Corinthians 13:14); Jesus was transfigured while praying (Luke 9:29), men ought always to pray and not faint (Luke 18:1), and Jesus rose early to a solitary place to pray (Mark 1:35), so use the 6 a.m. watch and both personal and corporate prayer.
+- **Principle three: consciousness of the indwelling presence** — Christ in you is the manifestation of the glory (Colossians 1:26-27); greater is He in you (1 John 4:4), the above-only condition is yours (Deuteronomy 28:13), the righteous rises again (Proverbs 24:16), and the best God created you for is yet to manifest (Ephesians 2:10; 1 Peter 2:9), for He will never leave you (Hebrews 13:5), upholds you (Isaiah 41:10), and in Him we live and move (Acts 17:28).
+- **Principle four: condition your mind with the word** — The word of His grace builds up (Acts 20:32) and renews the mind (Romans 12:2); God and His word are one (John 1:1-3), He upholds all things by the word of His power (Hebrews 1:3; 11:3), and the appropriated word is made flesh and manifested (John 1:14), as in the promises of Psalm 91:1-10, meditation day and night (Joshua 1:8), and none lacking their mate (Isaiah 34:16).
+- **Set a realistic goal and a viable vision** — Write the vision and make it plain (Habakkuk 2:2-3), spelt out long-term and short-term with the Holy Spirit; Paul pressed toward the mark (Philippians 3:13-14), while the traveller at the motor park who boards any vehicle gets nowhere.
+- **Forget the past** — Forgetting and pressing ahead are Paul's one thing (Philippians 3:13-14); holding a brother in unforgiveness, animosity, envy or jealousy stops both of you moving, so put the past behind, walk in love, and forge ahead to renewal and manifestation.
+- **Confess the word, not your situation** — Acknowledge the good things in you in Christ and they will manifest, but not until confessed (Philemon 1:6); death and life are in the power of the tongue (Proverbs 18:21), words are objects in the spirit, and Jesus said a man shall have what he saith, so say more than you pray (Mark 11:23).
+- **The tongue steers the life** — The little member can set on fire the course of nature, as rudder and bit steer ship and horse (James 3:3-6); fill the heart with the word, not movies, news and social media, and keep speaking it like repeated cuts felling a tree, confessing supply according to His riches, not Nigeria's economy (Philippians 4:19).
+- **Priesthood, encounters and covering** — Function in priesthood and consecration (Revelation 5:10; 1:6), have genuine encounters, and be under prophetic and fatherly covering, properly socketed into the fatherhood of Apostle Borngreat Clement, for the evil day will come to everyone and the uncovered head is lost in the day of war; be properly covered and submitted to God Himself.
+
+## Scripture references
+- John 6:63 — the words Jesus speaks are spirit and life (quoted in substance)
+- Ezekiel 37:1-10 — dry bones, sinews, flesh, skin, breath, exceeding great army (main text, read aloud)
+- Genesis 1:1-5 — creation, formless earth, light divided from darkness (read aloud; pre-Adamic exposition of verses 1-2)
+- Psalm 104:30 — "thou renewest the face of the earth" (quoted)
+- Psalm 90:1 — "our dwelling place in all generations" (verses 1-2 announced, verse 1 read)
+- Genesis 2:7 — formed of dust, breath of life, living soul (quoted)
+- 1 Thessalonians 5:23 — whole spirit, soul and body preserved blameless (quoted in substance)
+- 2 Corinthians 5:17 — new creature, all things become new (cited as 1 Corinthians 5:17; used twice)
+- 1 John 4:17 — "as he is, so are we in this world" (quoted in part)
+- Genesis 1:26 — "Let us make man in our image" (captioned as 1:20)
+- 1 Corinthians 6:17 — joined to the Lord, one spirit (quoted in substance)
+- Romans 6:16 — to whom you yield, his slave you become (quoted in substance)
+- Acts 2:1-4 — Pentecost, rushing mighty wind, filled with the Holy Ghost (read aloud)
+- Acts 4:31 — place shaken, all filled, spoke with boldness (read aloud)
+- Ephesians 5:18 — be filled with the Spirit (quoted; first mis-said as 4:18, other renderings quoted)
+- Isaiah 40:31 — wait upon the Lord, renew strength, mount up as eagles (quoted; echoed in substance later)
+- Psalm 103:5 — youth renewed like the eagle's (quoted twice; first mis-said as Psalm 105)
+- Romans 8:31 — "If God be for us, who can be against us?" (quoted in substance)
+- 1 John 4:4 — greater is he that is in you (quoted in substance, used twice)
+- John 3:5-6 — born of water and of the Spirit (named and quoted; John 3:3 paraphrased)
+- 2 Corinthians 13:14 — communion of the Holy Ghost (named and quoted)
+- Luke 9:29 — countenance altered while praying (named and quoted)
+- Luke 18:1 — men ought always to pray, and not to faint (named and quoted)
+- Mark 1:35 — rising early, solitary place, prayed (named, quoted in substance)
+- Colossians 1:26-27 — Christ in you, the hope of glory (named and quoted)
+- Deuteronomy 28:13 — above only, head and not tail (quoted in substance)
+- Proverbs 24:16 — righteous falls seven times and rises again (quoted in substance)
+- Ephesians 2:10 — his workmanship created in Christ Jesus (quoted in substance)
+- 1 Peter 2:9 — show forth his praises (quoted in substance)
+- Hebrews 13:5 — never leave thee nor forsake thee (named and quoted)
+- Isaiah 41:10 — uphold thee with the right hand of my righteousness (quoted in substance)
+- Acts 17:28 — in him we live, move and have our being (named and quoted)
+- Philippians 4:19 — supply all your need according to his riches (quoted in substance, used twice)
+- Acts 20:32 — word of his grace, able to build you up (named and quoted)
+- Romans 12:2 — transformed by the renewing of your mind (named and quoted)
+- John 1:1-3 — in the beginning was the Word (named and read)
+- Hebrews 1:3 — upholding all things by the word of his power (named and read; echoed in substance later)
+- Hebrews 11:3 — worlds framed by the word of God (named and read)
+- John 1:14 — the Word was made flesh (named and quoted, echoed later)
+- Psalm 91:1-10 — secret place, refuge, no evil befall thee (read aloud; read to verse 16 at home)
+- Joshua 1:8 — meditate day and night, good success (named and quoted)
+- Isaiah 34:16 — none shall lack her mate (quoted in substance)
+- Habakkuk 2:2-3 — write the vision, make it plain (named, quoted in part)
+- Philippians 3:13-14 — forgetting behind, pressing toward the mark (named and read, used twice)
+- Philemon 1:6 — acknowledging every good thing in you in Christ (quoted)
+- Proverbs 18:21 — death and life in the power of the tongue (named and quoted, used twice; second use captioned 18:20)
+- Mark 11:23 — he shall have whatsoever he saith (named and quoted)
+- James 3:3-6 — bit, rudder, little member, course of nature (chapter named, quoted in substance)
+- Revelation 5:10 — kings and priests (named only)
+- Revelation 1:6 — kings and priests unto God (named only)
+- Matthew 23:9 — call no man father (quoted in substance)
+
+## Key quotes
+- "God himself engages in renewal. Everything he does is perfect, but in the process you find out that God himself also engages in process, and that process brings about renewal."
+- "The spirit is perfect as God, but the soul needs a renewal."
+- "To function in the perfect will of God at all times is spiritual renewal."
+- "The real you is your spirit. The real you is not your body. The real you is not your mind. The real you is the spirit that is loaded with God."
+- "Christ in you is not merely the hope of glory; Christ in you is the manifestation of the glory."
+- "If you do not put the past behind you, you cannot move forward."
+- "Confess the word, not your situation or circumstance."
+- "He will not supply according to the economy of Nigeria. He will supply according to His riches in glory by Christ Jesus."
+- "Be properly covered and submitted to God Himself."

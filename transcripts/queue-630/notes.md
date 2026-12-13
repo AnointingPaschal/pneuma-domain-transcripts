@@ -1,0 +1,20 @@
+# Notes — Be Yielded to the Leading of the Holy Spirit (Queue 630)
+- Video: ivAKh5clkrI · Uploaded 16 January 2026 · Duration 01:09:32 (4172s) · Title as uploaded: "THURSDAY HIGHER REALM APOSTOLIC NETWORK (HIRAN) WIYH APOSTLE BORNGREAT CLEMENT" · https://www.youtube.com/watch?v=ivAKh5clkrI
+- Speaker: a female minister of Pneuma Domain Ministry whose name is not stated in the captions — not Apostle Borngreat Clement, despite the uploaded title. Evidence: she says she is standing on the grace upon "my father Apostle Borngreat Clement and that of my mother Pastor [Rhema?] Clement" (27:45–27:53; caption reads "pastor Emma Clement", very likely Rhema misheard, in the skipped greeting and not asserted); the congregation answers her "Yes ma'am" and "No ma'am" throughout (28:25, 31:45, 40:24, 41:18, 46:55, 53:16, 58:01); she speaks of "our father" and "our man of God" in the third person (28:50, 32:12, 33:41) and says "our father has taught us a lot about the human spirit" (52:23). No personal name is given anywhere in the captions, so none is assumed.
+- Teaching start: 28:32 — "The topic for today is: be yielded to the leading of the Holy Spirit." Everything before is opening prayer, choir praise and worship, thanksgiving prayer, greetings and seating.
+- Teaching end: not reached in the captions. The captions end mid-sentence at 01:02:04 ("And that's the right thing or the wise thing to be…") while she is still teaching; the last complete sentence is "Praise the Lord. Hallelujah." at 01:01:59–01:02:02. About 7½ minutes of the 01:09:32 recording (01:02:04–01:09:32) have no captions in the source provided, so the closing of the teaching, and any prayer or ministration after it, are not covered and nothing has been invented for them.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality is fair in the teaching passages and poor in the sung passages and in names; the consecration clause around 29:23–29:43 and the heavenly-places illustration around 33:49 are the weakest. Body words: 4535. [unclear] count: 2.
+
+## Skipped segments (not transcribed)
+- 00:00–02:32 — opening prayer and exhortation to lay expectations and pray, closing with welcoming the choir.
+- 02:32–27:17 approx — choir praise and worship singing ("Hallelujah, you are the mighty God, the great I am"; "As I bow before your glory"; "To the king who sits on the throne"; "Beautiful king, excellent God").
+- 27:17–28:31 approx — thanksgiving prayer, standing on the grace of Apostle Borngreat Clement and his wife, welcome and seating.
+- 01:02:02–01:09:32 — not skipped by choice: the captions end at 01:02:04, so this closing portion of the recording is uncovered (see teaching end above).
+- Throughout: audience "amen/yes ma'am/no ma'am/hallelujah", applause and congregation responses removed; only the preacher's words kept.
+
+## Gaps and uncertainties
+- The teaching is one continuous message from 28:32 to the caption break at 01:02:04, with no ministration, prophecy, led prayer or singing inside it; the join at 40:00 (Philippians 2:5 exposition into the mind being transformed) and the join at 01:00 (telling the Holy Spirit "I need a way out" into "That is just it") were checked for continuity.
+- 2 [unclear] markers remain: the consecration clause (29:23–29:43) and a cut clause in the heavenly-places illustration (33:49).
+- Philippians 2:5-11 was announced but only verses 5-10 were read before she returned to verse 5, so the scriptures page carries verses 5-10; Ezekiel 47:3-5 was read in a modern rendering (ankle-deep, knee-deep, waist-deep) after she asked for another version, and is completed to standard wording in the body.
+- John 15:5 is used twice (34:48 and 58:27) and merged into one scriptures entry; Romans 7:19 and 7:23-24 were named together and are listed as two entries rather than the whole of verses 19-24.
+- The speaker's name, and whether the final uncaptioned minutes contain more teaching, prayer or ministration, need an audio check before this entry is treated as the complete message.

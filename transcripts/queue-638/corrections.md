@@ -1,0 +1,49 @@
+# Corrections / uncertain decodes — Queue 638
+Caption quality: poor in fast, shouted and sung passages and in names and figures, fair in much of the teaching; Nigerian English and Pidgin are misheard throughout. Captions begin at 07:10 in worship. Every sentence was decoded by sense; the significant uncertain decodes are listed below. [unclear] count in the body: 47, concentrated in about 40:00–01:19:59. Nothing below was silently guessed: bracketed words are supplied by clear context, and wholly unintelligible fragments were either marked [unclear] or dropped where they carried no recoverable meaning.
+
+- 24:25–24:33 "the word checking from the book of first Corinthian the Bible use a Greek word" — garbled; rendered by sense (checking the word; the Bible uses a Greek word) and the unclear "first Corinthian" fragment dropped. The Greek word is never clearly captioned there; he later uses hamartia for sin.
+- 25:01–25:04 "this side of eternity is not the jurution of God any long" — decoded "is no longer the jurisdiction of God."
+- 25:28–25:31 "for your anointing to stay in response" — decoded "to stir in response"; uncertain.
+- 25:45–25:47 "That consciousness in three weeks you will shift" — kept as spoken; sense uncertain.
+- 28:23 "He committed hammer" — decoded hamartia, confirmed at 29:23.
+- 28:57–29:00 "Heresy 541 is no longer 101. It has gone higher." — kept as spoken; evidently a joking course-code reference, figures unverified.
+- 29:39 "my son Dr. Fran" — name spelling uncertain; in a trimmed aside.
+- 30:19–30:23 "tradition have made the word of God" — completion "of none effect" supplied from Mark 7:13; the caption breaks off.
+- 30:57 and 31:06 archery lines — decoded as shooting and wiring arrows; "wire" kept as spoken.
+- 31:35–31:38 "on the school I was able to pollute our man" — decoded "in school, they were able to pollute our mind."
+- 33:43–34:01 "Adam was stealing the ground… famine implement" — decoded "tilling the ground… farming implements," confirmed by what follows.
+- 34:39 "a god called Onyx" — rendered Oannes, the fish-human god, by sense; the spoken name is uncertain and could be Dagon. Flagged for audio check.
+- 35:48–35:54 "the office of no and theatic dimension of the prophetic" — decoded "the office of the seer and the prophetic dimension"; very uncertain.
+- 36:41 "I was in the road" — decoded "I was in the office," matching the office setting that follows; uncertain.
+- 37:38 "going to go on seven days" — completed as seven days' fasting by sense; "fasting" is not in the caption.
+- 38:31 "no motility" — kept; evidently a semen-analysis result.
+- 39:09–39:17 closing clause of the childbearing illustration — largely garbled; only the intelligible sense kept and the garbled tail dropped at the join into the skipped declaration.
+- About 40:03 and 44:20 recurring term captioned "malinga / my linger" — unintelligible, rendered [unclear] both times; not guessed.
+- About 40:21–40:48 scan finding, a senior prophet's route from Delta, and the P.A. exchange — partly garbled, rendered by sense with [unclear] markers; names not given.
+- About 44:30–45:00 a Bishop's name, twins lost in a medical centre, and a little-girl usher's name — names unintelligible, rendered [unclear]. "Voice from the womb of fraternity" decoded "womb of eternity" by sense.
+- About 46:13, 48:18 ("synergy for prayer must be repued," possibly repaired or restored), 49:50–49:53, 50:20 ("covering you and your potry," possibly poultry) and 52:53 — rendered by sense or [unclear].
+- About 51:37–51:43 garbled lead-in before the Sunday baby-girl story — omitted as unintelligible; about 51:56 the baby girl's name is not intelligible and no name was invented.
+- About 55:51–55:53 "righteousness is not did and done yet" — kept with [unclear].
+- About 57:34–58:46 scarlet-worm natural-history claims (insect, teeth, dye, third-day white covering, farmers) rendered as he taught them; factual accuracy not verified. A place name at about 58:59 rendered [unclear].
+- About 01:00:11 "stocked up with revelation," 01:01:05–01:01:09 bank and company facility illustration, and 01:02:00 slide wording — rendered by sense.
+- About 01:04:40–01:05:14 almond-tree figures (twelve years to size, forty-plus years to fruit) kept as spoken; not verified. The almond material is merged by him with captivity and buying-land material; see notes.md.
+- About 01:08:01–01:08:17 "Dr Mrs [unclear]," a daughter about to get married, lonely and stranded — names and details partly [unclear].
+- About 01:10:01 "vision of sin" — likely "vision of" something else; rendered [unclear]. About 01:11:08–01:11:38 agape and phileo passage is the weakest decode in that span; rendered by apparent sense and flagged for audio check.
+- About 01:12:06–01:12:42 maternity details and "Jesus was born in Niger Foundation" — decoded by sense as born in a manger, competing for space with animals, with [unclear] where unrecoverable.
+- About 01:13:14 and 01:13:56 place and goat type partly [unclear]; about 01:14:35 "put up in Metama" decoded Maitama, the Abuja district, by sense. Dollar figures kept as captioned, including a slight inconsistency in his own telling (five million naira converted to $3,250, then $3,220).
+- About 01:17:52–01:18:57 marital illustration kept faithfully, including his repeated joking phrase "Rape him. Lock the door. Rape him. If he beats you, call me; I will call the police," the soup and mandrakes application, and "Do likewise to Andrew" (name as captioned). Not softened silently; flagged here so the wording is a visible decision.
+- About 01:19:39–01:20:13 "Reverend Victor Mark in Kano," NYSC and corpers' conference, cassette story — name as captioned, unverified. The join was closed as the cassette played until everybody in the yard, even the landlord, knew the song.
+- 01:22:58–01:24:40 "pastor de / baba" rendered Pastor Adeboye from the RCCG "Daddy," covenant-song and interview context; plausible but not certain from captions alone. Flagged for audio check.
+- 01:25:46–01:26:02 names in the song (Rama, Faithful, Chizzy, Pleasant) — spelling uncertain; an unclear phrase dropped.
+- 01:27:32 "Ojaku family" — surname uncertain, kept as heard.
+- 01:30:07–01:32:40 figures kept as captioned: United Nigeria ₦300,000, business class ₦405,000, total ₦700,000 by his rounding; "elephant" decoded envelope; car gift "Corona" kept as heard (possibly Corolla).
+- 01:36:46 "Benda in Cameroon" rendered Bamenda; trip figure captioned "67 million" rendered six or seven million naira as the more plausible reading. Flagged.
+- 01:40:22 and 01:41:41 "Jerry" prayers — rendered "Jerry" only, no surname supplied. 01:41:29 "Apostle Daniel," his father, as heard.
+- 01:43:25 and 01:44:20 song and hymn lines uncertain; rendered by sense.
+- 01:46:47 "malinga" rendered mad man from context; 01:47:14 a line about slapping in the spirit kept as heard, sense unclear.
+- 01:47:46 "technospiritual" is his coinage, kept. 01:48:04 "eat quack" uncertain. 01:49:55 "absolute spirit" rendered Absalom spirit by sense; flagged.
+- 01:50:17 "Salem City" as heard; 01:51:35 "58 cars in 8/9 years" as heard; 01:53:44 Anglican church figures (₦20-something thousand needed, ₦40,000 given, Golf car) as heard.
+- 01:58:28 "filio" rendered phileo. 01:59:01 an unclear bishop's name omitted and the line rendered by sense, "prayer is thanksgiving"; flagged.
+- 02:00:00 opening clause captioned "Reading first" — unintelligible and dropped at the join; the fifty-nine-billion-dollars figure kept as captioned, and "jam" kept as his word for filling stadiums and for clashing with Satan.
+- 02:01:27 "they send me test" — "test" decoded text. 02:01:35–02:01:45 wardrobe aside to somebody at the back — unrecoverable and dropped rather than guessed. 02:01:48 "kicking forth" kept close to the captions, uncertain.
+- 02:01:58–02:02:00 decoded as the believer smiling at people who offend him, consistent with what follows. 02:02:07 "Lost" decoded lust. 02:02:24 "know that you are off" kept as spoken.

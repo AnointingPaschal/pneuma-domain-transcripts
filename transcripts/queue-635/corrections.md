@@ -1,0 +1,33 @@
+# Corrections / uncertain decodes — Queue 635
+Caption quality: fair in the teaching passages, poor in fast, shouted and sung passages and in names and figures. Nigerian English is misheard throughout ("walls" for words, "assessing" for accessing, "greed" for grew, "seniors" for sinews, "dry boss" for dry bones, "world" for word in the closing ministration). Every sentence was decoded by sense; the significant uncertain decodes are listed below. [unclear] count in the body: 2, both in the shop illustration at 01:06:53–01:07:53. There is a caption gap with no captions at all from 01:19:14 to 01:26:07, covering the Hebrews 1:3 reading and exposition; it is marked in the body and nothing was invented for it. Nothing below was silently guessed: bracketed words are supplied by clear context, and wholly unintelligible fragments were either marked [unclear] or dropped where they carried no recoverable meaning.
+
+- 28:56 caption "Apostle Bry Clement" — decoded Apostle Borngreat Clement, matching the uploaded title; in the skipped introduction.
+- 29:09 "He is not even absent" — possibly "He is not even present"; materially ambiguous for whether the Apostle is physically present. Flagged in notes.md, not resolved; in the skipped introduction.
+- 30:50 "Pastor Clement", celebrated as the teacher's own mother — kept as heard; almost certainly Pastor Rhema Clement. In skipped pre-teaching talk.
+- 35:03 "Hanm Apostolic Network" — decoded HIRAN Apostolic Network, per the uploaded title; in skipped greetings.
+- 37:06 "walls" — decoded "words" ("that person's words will change").
+- 40:53–41:06 "assessing inheritance" — decoded "accessing" the inheritance.
+- 41:17 and 44:29 other translations of Acts 20:32 ("our rights in Christ"; "I entrust you into God's hand and to the message of His grace") — versions not identified by name in the captions and not named in the body.
+- 42:25 "unmarited" — decoded "unmerited favour" (Amplified Acts 20:32).
+- 46:16 "fet people" — rendered "torment people" by sense; 46:24 "enter their shelf, their shell rather" — rendered "enter into their shell".
+- 47:54 "in this year of mighty supply" — kept as heard; apparently the church's year theme, repeated in the closing declarations.
+- 49:06 "so mightily greed" — decoded "so mightily grew" (Acts 19:20).
+- 52:24 "when it pies up" — decoded "piles up"; 53:28–53:41 and 55:05–55:17 Isaiah 55:10 wording restored to standard ("bud", "sower", "out of my mouth", "cause the earth to bud").
+- 01:03:50 "set the scripture and pick that vest" — decoded "search the Scripture and pick that verse that pertains to us"; "transact" kept as spoken, her idiom throughout.
+- 01:04:12 unintelligible fragment between "giving the word of God legs" and "giving it energy" — dropped, sentence completed from surrounding sense.
+- 01:06:53 "Pastor Bri" — a pastor's name not recoverable from the captions; rendered "Pastor [unclear]". Flagged for audio check.
+- 01:07:45 "daughter of Apostle Bred Clement, the one that has conquered the land of…" — decoded "daughter of Apostle Borngreat Clement, the one that has conquered the land of [unclear]"; the land name is cut off and unintelligible. Flagged for audio check.
+- 01:15:23 "head and not the" — quotation completed to standard wording "head and not the tail" (Deuteronomy 28:13).
+- 01:16:20 "after recreation" — decoded "after creation" (Genesis 1:31 context); 01:17:14 "use imagination to bring between two people" — rendered "bring division between two people" by sense.
+- 01:19:14–01:26:07 caption gap — Hebrews 1:3 was named at 01:19:08 for the "sustainer" point; its reading and exposition are missing from the source and were not invented.
+- 01:27:54 "But adventure you lose it" — decoded "But per adventure you lose it", a Nigerian English idiom.
+- 01:30:00 opening words of the span garbled — rendered by sense, "The walls around you in your home have ears".
+- 01:30:50 "seniors" — decoded "sinews"; 01:30:21 "dry boss" — decoded "dry bones" (Ezekiel 37).
+- 01:31:42–01:34:29 Pastor Chris story — "wayward daughter" (caption "weward"), mother/pastor genders tangled in the captions and rendered neutrally, "Mummy, I am sorry" decoded by sense from a garbled caption; "was it last week?" kept as her spoken uncertainty.
+- 01:35:20 ripe plantain illustration — decoded by sense; the point (what you eat manifests) is clear.
+- 01:44:39–01:45:49 several Mark 11:23 renderings partly garbled — rendered in substance; the Message Bible wording ("go jump in the lake… no shuffling or shilly-shallying", caption "shilling shing") is approximated from the captions.
+- 01:46:00 "mountain lawyer disappear" — decoded "'Mountain, disappear'".
+- 01:52:46 "started to sing" — decoded "started to sink"; 01:52:50 "So God saved me" — decoded "Lord, save me"; 01:53:09 "waves turning between beneath his feet / lost his nerves" — decoded "waves churning beneath his feet / lost his nerve".
+- 01:55:43 Hebrews 6:18 completed to standard wording where the caption trails off.
+- Repeated readings merged once each without losing content: Acts 20:32 in three renderings, Colossians 3:16 and Acts 19:20 each stated twice, Hebrews 11:3 read in three translations, Ezekiel 37 read in stages with verse 2 repeated.
+- Skipped-segment garbles not affecting the body include tongues rendered as nonsense, "Peter exalted" for "be thou exalted" (28:26, 02:23:49), "I cause that affliction" for "I curse that affliction" (02:15:51), "a weak need" for "weak knees" (02:18:36), and "Apostle Bong Clement" for Apostle Borngreat Clement (02:25:10).

@@ -1,0 +1,83 @@
+# Notable Points — The Efficacy of God's Word
+Speaker: Daughter of Apostle Borngreat Clement (name not stated in the captions) · Uploaded 22 January 2026 · Preaching 35:10 – 01:58:07
+
+## Points
+- **The efficacy of God's word** — Efficacy is the ability to produce the desired or expected result; the word of God is power, the gospel is the power of God unto salvation, and because God is the I AM THAT I AM who cannot be changed, moved or affected, His word cannot change.
+- **Commended to the word of His grace** — From Acts 20:32, Paul commends believers to God and to the word of His grace, not to legalities of "do this to get this"; it is the finished work of Christ, everything needed already paid for, bought and embedded in the life He gave, for the life is in the blood.
+- **Built up and given an inheritance** — That word builds up and never destroys, brings in what is missing, removes what is not meant to be, and gives the rightful inheritance and rights in Christ among the sanctified; healing is the children's bread, so believers should enjoy divine health and not partake of common afflictions.
+- **Not every verse is the word of His grace** — Isaiah 59:1-2, about iniquities separating man from God, was before Jesus died and is not present truth; believers have been reconciled, the wall of partition is destroyed, and he that is joined to the Lord is one spirit.
+- **Place the word on the situation** — Let the word of Christ dwell in you richly; carry the word and place it on the situation, say to the mountain be removed and do not doubt, keep watching the word and not the situation, and so mightily will the word grow and prevail.
+- **Read further: justified freely** — Romans 3:23 is in the Bible but is not the word of His grace; read the verse before and after until the real meaning comes, for Romans 3:24 says we are justified freely by His grace, so speak righteousness over a born-again loved one instead of complaining, while character conforming remains a process.
+- **The word cannot return void** — Isaiah 55:9-11: like rain that must drop and cannot hang in the air, God's word drops with an assignment, waters the earth, and cannot come back void; people may fail and you may fail yourself, but the written word of God does not fail, so hold on to it tenaciously.
+- **Voice the word: potential and kinetic** — The written word is potential energy; speaking it puts it in motion as kinetic energy. It is not enough to carry Bibles and meditate; search the Scripture, pick the verse that pertains to you, carry it and transact with it, giving the word legs, energy and direction.
+- **Speak your inheritance** — By His stripes I am healed, so sickness is a taboo in my body; He became poor that I might be rich, so I am not meant to be poor; my God shall supply all my needs; the Lord is my shepherd, I shall not want, even over a project with no money at hand.
+- **The word must pile up and grow** — What took our father where he is today is the word he has been speaking for years; do not envy any man, for God is not partial. Bring the word in today, tomorrow and next tomorrow, talking, eating and meditating, until it grows and prevails; do not stop speaking until manifestation, for when you stop, manifestation can cease.
+- **In the world, not of the world** — At her shop, amid complaints of no sales, she declares that she is the daughter of Apostle Borngreat Clement and rejects anything working against sales, and sales come in; the word for today alone is not enough, for today's speaking helps tomorrow.
+- **The word is creative** — Hebrews 11:3 and John 1:1-6, 14: the worlds were framed by the word of God, God said let there be light and light appeared as an object, and the Word was made flesh; engage imagination, speak the word enough, talk it until it becomes flesh and materialises, even to create a new organ.
+- **Speak to see, and speak positively** — We believe to see and speak to see; we do not wait to see before we speak. Do not confess a child coming last, but speak head and not tail; God made everything good, so you are good and wonderful, with no inferiority complex, and creative ability must never be used to destroy or divide.
+- **The word is a sustainer** — Hebrews 1:3 is named for this point, though its exposition falls in a gap in the source; Colossians 1:17 shows all things holding together in Him, and believers as His ambassadors and custodians of the word hold things together by speaking it, for God and angels will not speak it for us.
+- **The word is a restorer** — Ezekiel 37: everything created has ears, the dry bones heard the word and came together bone to bone, breath entered and they stood an exceeding great army; anything lost, including destiny, can be restored by the Creator, for He watches over His word to perform it.
+- **Keep confessing, like the mother in the Pastor Chris story** — A mother who complained that her daughter was bad was told to write and confess, "My daughter is a good girl; my daughter is coming back home"; in three weeks the word entered her, she prayed, and three days later the daughter knocked, knelt and said, "Mummy, I am sorry."
+- **Engage the word, do not doubt** — Romans 8:11 and John 6:63: taking in the word, which is spirit and life, activates what is already in your spirit. Talk the fruit of the Spirit instead of the habit, for we have what we speak; speak to the mountain of poverty, health challenge or opposition with no trace of doubt, for doubt aborts God's work.
+- **Peter sank when he saw the wind** — Matthew 14:26-31: Peter walked while his eyes were on Jesus and sank when he saw the boisterous wind, but afterwards the wind ceased, for the things which are seen are temporal; do not feed affliction strength, keep focus on the word, and cry "Lord, save me" rather than pretend all is well.
+- **A sure anchor, translated into the Son's kingdom** — Hebrews 6:18-19: hope is an anchor of the soul, sure and steadfast, and it is impossible for God to lie. Colossians 1:13: delivered from the power of darkness and translated into the kingdom of His dear Son, not left on the fence; the name of the Lord is a strong tower, so remain there, work out your own salvation, and do not quit, for people quit when they lose consciousness of God's word.
+
+## Scripture references
+- Romans 1:16 — the gospel is the power of God unto salvation (quoted in substance)
+- Exodus 3:14 — "I AM THAT I AM" (quoted in substance)
+- Acts 20:32 — commended to God and to the word of His grace, able to build up and give an inheritance (named and read in three renderings; core text)
+- Leviticus 17:11 — the life is in the blood (quoted in substance)
+- Hebrews 4:12 — the word of God is active and alive (quoted in substance)
+- Matthew 15:26 — healing is the children's bread (quoted in substance)
+- Isaiah 59:1-2 — iniquities have separated between you and your God (quoted; taught as not the word of His grace, pre-cross)
+- 2 Corinthians 5:18-19 — reconciled to God, given the ministry of reconciliation (quoted in substance)
+- Ephesians 2:14 — the wall of partition destroyed (quoted in substance)
+- 1 Corinthians 6:17 — he that is joined to the Lord is one spirit (quoted in substance)
+- Colossians 3:16 — let the word of Christ dwell in you richly (quoted in substance, twice)
+- Mark 11:23 — say to this mountain, be removed, and do not doubt (quoted in substance, then named and read in several renderings)
+- Acts 19:20 — so mightily grew the word of God and prevailed (quoted, more than once)
+- Romans 3:23 — all have sinned and come short of the glory of God (named and read; taught as not present truth)
+- Romans 3:24 — justified freely by His grace (read as the next verse)
+- Isaiah 55:9-11 — My word shall not return unto Me void (named and read; verse 10 also in another translation; returned to after singing)
+- Isaiah 53:5 — by His stripes I am healed (quoted in substance)
+- 2 Corinthians 8:9 — He became poor that through His poverty I might be rich (quoted in substance)
+- Philippians 4:19 — my God shall supply all your needs (quoted)
+- Psalm 23:1 — the Lord is my shepherd, I shall not want (named and quoted)
+- John 17:14-16 — in the world but not of this world (quoted in substance)
+- Hebrews 11:3 — the worlds were framed by the word of God (named and read in three translations)
+- Genesis 1:3 — God said, Let there be light, and there was light (quoted in substance)
+- John 1:1-6 — in the beginning was the Word, all things were made by Him (named and read)
+- John 1:14 — the Word was made flesh and dwelt among us (named, quoted in part)
+- Deuteronomy 28:13 — the head and not the tail (quoted in substance)
+- Genesis 1:31 — God saw everything He made, and it was good (quoted in substance)
+- Hebrews 1:3 — named for the word as sustainer; reading and exposition fall in a source gap, 01:19:14–01:26:07 (named only)
+- Colossians 1:17 — in Him all things hold together (named, read in the Amplified)
+- 2 Corinthians 5:20 — we are His ambassadors (quoted in substance)
+- Ezekiel 37:1-14 — prophesy upon these bones, O ye dry bones, hear the word of the Lord (announced and read in stages)
+- Jeremiah 1:12 — I watch over My word to perform it (quoted in substance)
+- Romans 8:11 — the Spirit who raised Jesus gives life to mortal bodies (named, read in the Amplified)
+- John 6:63 — the words I speak are spirit and life (quoted in substance)
+- Galatians 5:22-23 — the fruit of the Spirit, including temperance (quoted in substance)
+- Nehemiah 8:10 — the joy of the Lord is my strength (quoted in substance)
+- Mark 9:23 — all things are possible to him that believes (quoted in substance)
+- Jeremiah 32:27 — nothing is too hard for God (quoted in substance)
+- Matthew 14:26-31 — Peter walks on the water, sees the wind and sinks (named and read; verses 30-31 also in another rendering)
+- 2 Corinthians 4:18 — we look not at the things which are seen, for they are temporal (quoted in substance)
+- Psalm 46:1 — ever-present help in time of trouble (quoted in substance)
+- Hebrews 6:18-19 — impossible for God to lie; hope as an anchor of the soul (read)
+- Colossians 1:13 — delivered from the power of darkness, translated into the kingdom of His dear Son (named, read in three renderings)
+- Proverbs 18:10 — the name of the Lord is a strong tower (quoted in substance)
+- Philippians 2:12 — work out your own salvation with fear and trembling (quoted in substance)
+
+## Key quotes
+- "God is the unchangeable Changer: He cannot be changed, but He can change situations."
+- "The word of God cannot fail, so we need to hold on to the word of God tenaciously."
+- "Potential energy is the written word; for that power to become kinetic, we need to put it in motion."
+- "When you pick that verse and begin to speak the word of God, you are giving the word of God legs."
+- "Do not envy any man that has gone far, and do not say that God is partial, because God is not partial."
+- "We believe to see. We speak to see; we do not wait to see before we speak."
+- "The word we do not speak cannot work; we are the custodians of the word."
+- "Anything lost can be restored by the word of God."
+- "When He says, He performs; He watches over His word to perform it."
+- "Doubt aborts God's work already engaged."
+- "What makes people quit is when they lose consciousness of God's word."

@@ -1,0 +1,36 @@
+# Corrections / uncertain decodes — Queue 632
+Caption quality is fair in the teaching and poor in worship, tongues, shouted declarations and names. Nigerian English is misheard throughout; the teaching line is recoverable sentence by sentence. Significant decodes, rendered by sense unless stated:
+
+- 00:50 — "OPEN YOUR MOUTH W AND I WILL FEEL IT" decoded as Psalm 81:10, "Open your mouth wide and I will fill it" (skipped opening prayer).
+- 06:27–12:37 — no caption text at all; treated as continued worship/music, nothing rendered.
+- 22:31–22:57 — Jude 1:20 and 1 Corinthians 14:4 decoded inside led prayer; skipped with that segment.
+- 24:48–28:36 — "Apostle Bong/Bry Clement" = Apostle Borngreat Clement; "Pastor Rama Clement" = Pastor Rhema Clement; "pastor Matias" = Pastor Mathias (surname not stated); "pastor Samuel Shij" = Pastor Samuel, surname unclear and not rendered. "I had to sock it in" = "I had to soak it in."
+- 30:08–30:23 — appreciation names uncertain ("Pastor Okuku David", "Barrister Sylvanus Ibu"); skipped segment, not rendered in the body.
+- 33:25–34:37 — "sinners/sins" in the Ezekiel 37 reading decoded as "sinews"; verse 10's truncated "exceeding great" completed to "exceeding great army" from the standard wording.
+- 35:39–35:44 — "sudden mighty supply SNS": initials unclear, possibly SMS; words kept, initials dropped.
+- 37:53–38:34 — pre-Adamic exposition garbled; rendered by sense, no specific agent named for the destruction.
+- 40:19–40:22 — Psalm 90 reading garbled; verse 1 given in standard wording only, verse 2 announced but not read.
+- 41:04 — "thropotide being" decoded as "tripartite being" (confident by context).
+- 42:24–42:32 — "is ru an eruption" decoded as "His ruach, an eruption, came from God into the man"; plausible, not certain.
+- 43:20–43:46 — "reineered" decoded as "re-engineered". Speaker says "1 Corinthians chapter 5 verse 17"; true reference 2 Corinthians 5:17, used in body and noted.
+- 44:50 — caption "GENESIS 1:20" for "Let us make man in our image"; true reference Genesis 1:26, used in body and noted.
+- 46:04–47:15 — soul said to have five components, only will, emotion and mind named; kept exactly as spoken.
+- 50:12–50:19 — claim that the original Greek of Acts 4:31 means renewed/refreshed kept as the preacher's teaching claim, not verified.
+- 51:45 — "debatory" decoded as "debauchery". 51:57 — "Papa Hagen" decoded as "Papa Hagin" (Kenneth Hagin), spelling by sense.
+- 53:38–53:50 — definition numbering loose; kept as spoken without renumbering.
+- 57:09–57:15 — "You are created and not the form place" rendered "You are created, and not formed only; you are created" by sense of his created/formed distinction. Weak.
+- 58:24–58:27 — "regreted human spirit" decoded as "regenerated human spirit". 58:36–58:40 — "Apostle Paul Clement" in skipped declaration, almost certainly Apostle Borngreat Clement misheard.
+- 59:01–01:02:43 — "egos/ego" decoded as "eagle" throughout (confident, Psalm 103:5 context); eagle figures kept as spoken. Incomplete clause at the 60:00 join dropped.
+- 01:05:09–01:05:20 — koinonia gloss "communion, communication, transportation, advocacy, standby" kept as captioned; "transportation" is doubtful, possibly "participation". Flagged, not silently changed.
+- 01:10:02 — "still backbone" rendered "steel backbone" by sense; uncertain. 01:12:42 — "eyeball the devil" kept as captioned; idiom uncertain.
+- 01:20:34–01:22:32 — mistaken Psalm 90 start corrected by the preacher to Psalm 91; congregational reading lines interleaved, verses given once in order in standard wording.
+- 01:23:22–01:23:40 — "meos / Remma / epignosis / epicnosis" decoded as logos, rhema, epignosis by sense (standard teaching terms).
+- 01:23:57–01:24:10 — numbering kept as spoken (number five twice, then number seven); "we entered the year since September, in our November Gym-Tonguing conference" (caption "Jim Tonging") kept as spoken, sense not fully clear.
+- 01:28:14–01:29:06 — holding-a-brother illustration stage directions partly garbled, rendered by sense; one [unclear] remains at 01:29:04 ("rub your neck very well when you get [unclear]").
+- 01:29:55–01:30:05 — "Filimon 16" at the join decoded as Philemon 1:6; reference supplied in the body opening line.
+- 01:34:00–01:34:44 — "dural surgeon" rendered "neurosurgeon"; "Dr. Paul Young, the man with the largest church in the world" rendered "Dr. Paul Yonggi Cho" by identification from the description, not clearly audible — flagged for verification. "On anastasia" rendered "under anaesthesia". The story's scientific claim is the preacher's, not verified.
+- 01:35:14 — captions render "Proverbs 18:20"; wording quoted is 18:21, used in body and noted.
+- 01:35:32–01:35:41 — "reed controls the ship and the bead" rendered by James 3 sense as rudder and bit.
+- 01:36:06–01:37:56 — tree-cutting illustration reconstructed by sense; "spreads" rendered "press", "importance" rendered "ability", both by sense.
+- 01:38:21–01:38:30 — point numbering genuinely uncertain in his own words ("number seven, or number eight, whatever number it is"); kept exactly.
+- 01:39:41–01:40:42 — "properly sated/soed/sucketted" rendered "properly socketed" throughout, the house usage the sense requires.

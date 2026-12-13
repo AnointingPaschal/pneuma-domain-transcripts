@@ -1,0 +1,92 @@
+# Corrections / uncertain decodes — Queue 639
+Caption quality: fair in the teaching passages, poor in singing, fast and shouted passages and in names, places and figures. Nigerian English and Pidgin are misheard throughout. Every sentence was decoded by sense; the significant uncertain decodes are listed below. [unclear] count in the body: 2. Nothing below was silently guessed: wholly unintelligible fragments were marked [unclear] or dropped where they carried no recoverable meaning, as noted.
+
+- None affecting teaching, since there is no teaching text. Caption quality in the singing is poor and fragmentary (especially 12:47–24:17 and 44:36–49:58), with obvious mishearings ("the door" for "the throne", "we willship" for "we worship", "motherless"/"marome"/"my roots" in choruses), but all of it is skipped worship, so no decode decisions were needed.
+- 01:45–01:47 prayer line captioned "THERE SHALL BE A CHURCH. THERE SHALL BE A CHURCH IN YOUR PRESENCE TODAY" is likely "there shall be a change" — noted for completeness only; skipped segment.
+- 01:07:56 "I don't think you have only one mos in this town" — rendered "only one mosque in this town" (sense: shrines and churches everywhere in eastern Nigeria).
+- 01:08:34 "such critic for the last two months" — rendered "such a greeting"; uncertain word.
+- 01:08:42 "everybody is on the door for genuine love" — rendered by sense "everybody is in need of genuine love"; exact phrase uncertain.
+- 01:11:39 "defy people" — rendered "defame people" (also 01:16:51 "defy their mind" → "defame their minds"); sense-based.
+- 01:11:46–01:11:57 "It was the money that going to give you the favor you are looking for… If you start looking for favor from men, it will continue to rapture" — rendered "It is not money that is going to give you the favour you are looking for; you will still look for more. If you start looking for favour from men, it will continue…" Negation and the "rapture" word are uncertain; sense (seeking favour from men = signing in for poverty) is clear from context.
+- 01:13:29 "born into a wedding home… in that wedding life" — rendered "wealthy home / wealthy life"; sense-based.
+- 01:16:08 "The walls of wise men are high more than the cry of him that ruleth among fools" — completed to standard Ecclesiastes 9:17 wording ("heard in quiet").
+- 01:16:18 "one sinner destroyth you" — completed to Ecclesiastes 9:18 ("destroyeth much good").
+- 01:17:10 "But the church is evil" — rendered as anticipated objection "But you say, that church is evil"; uncertain framing.
+- 01:18:28 "use bro to steal in the office" — rendered "use a biro to steal in the office" (Nigerian English for pen; altering figures). Confident by sense.
+- 01:19:01 "You give him one N. You meet the one N." — rendered "You give him one naira, and you will meet the one naira" (i.e. intact); exact point uncertain.
+- 01:19:08 "I want to take conflicts" and 01:19:15–01:19:19 "granded corn… do it like a B and take… abandon and go for conflict and collect it on credit" — rendered cornflakes vs ground corn collected on credit; the middle phrase ("do it like a B") dropped as unintelligible, sense preserved. Uncertain.
+- 01:19:52 "abi perfume" — rendered "Aboki perfume" (cheap street perfume); uncertain.
+- 01:20:03–01:20:09 perfume-consciousness lines partly garbled ("per p per p…") — rendered by sense ("something they will sense about you. It is a consciousness"); dropped unintelligible repetition rather than marking [unclear].
+- 01:22:12 "your local airport, you are not noisy" — rendered "you will not be a novice"; sense-based.
+- 01:24:34 "not to immediate families" (phone calls) — dropped; unclear whether "not even immediate family" or similar. Draft keeps only the clear sense.
+- 01:24:36 "When I design, I will pick your call once" — rendered without "when I design/decide"; uncertain word dropped.
+- 01:27:41 "I promise God that in rapture my problem is your time" — reordered/rendered by sense with the following clear lines (promise that no meeting lacks a sermon; problem is time before second service); "in rapture" dropped as uncertain.
+- 01:28:05 "looking for this J… the J was in the office" — rendered "jotter" (preacher's notebook); plausible but uncertain.
+- 01:28:37 "looking for who where where to get relevant location" — rendered "looking for where to get relevance, in a location that does not involve you"; sense-based.
+- 01:29:06 "get to a noo, get to our back" (tailor travelling to learn) — place names unintelligible; rendered generically "get to another place" rather than guessing town names. Assembler may mark [unclear] here if preferred.
+- 01:29:45 "Chm did not come" — name/word unintelligible; rendered "This one did not come, that one is not coming" by sense.
+- No [unclear] markers were left in the draft; the two genuinely unintelligible spots above (01:29:06 place names, 01:29:45) were rendered by sense and are flagged here.
+- 01:31:20 "When I get to oba" — rendered "when I get to the market"; a place/market name (possibly "Oba") is unclear.
+- 01:34:18 "1 Corinthians 1:20" — see Scripture 2 above; wording is 1:30.
+- 01:36:44 "Barak junction" — junction name unclear; rendered "at the junction".
+- 01:36:49 "mobile shine" — rendered "mobile shop" by sense (selling from the car boot).
+- 01:37:34–01:38:28 Sister Modesta passage is badly captioned (friend's name "O and O", "Matthew will be coming", "didn't look at me I'm walking like her"); rendered by clear sense only (shoe/"dash me" begging vs receiving wisdom; Shalom Secondary School; salary 18,000 → 22,000 naira; told to resign and sell; now in business talking millions). Name rendered "Modesta" as captioned.
+- 01:39:32 "Bishop Poed" — rendered "Bishop Oyedepo" (prosperity teaching fought by the church); strongly implied but not certain from captions alone.
+- 01:39:52–01:40:46 travel story: "wrote Kadona" = road to Kaduna; "Enobu" = Enugu; figures kept as captioned (405,000 beside 300,000, "making it 700,000" — arithmetic as spoken, not corrected).
+- 01:41:49 "vanity. Please choose your vanity well. Stop some rubbish." — undecodable in context; omitted (see skipped).
+- 01:42:01–01:42:15 "She's into business. Started with a shop... it's two now" — subject is presumably Modesta continuing; kept without naming, as captioned.
+- 01:43:18 "When I lay hand on you and I give you cancer" — rendered "give you counsel" (context: counselling, more than money); "cancer" is a caption mishear.
+- 01:43:33–01:44:11 bakery passage: "ina" = Nsukka (also "Usuka" 01:44:18); "demon bread" rendered "old bread" by sense (firewood-baked, no modern bread); "limbs all the way from Eida in Kogi state" rendered "loaves all the way from Idah in Kogi State" (Idah is a Kogi town; spelling uncertain).
+- 01:44:15–01:44:41 competitive-spirit/shuttle passage garbled ("thank God confess plenty hotel in Usuka", "sold all their father's land to an immo people", "only one UNM"); rendered by sense: many hotels in Nsukka, land sold to strangers to buy shuttle buses, 1,000+ shuttles against one UNN, business crumbled. "UNN" = University of Nigeria, Nsukka.
+- 01:45:31–01:45:37 branch cities captioned "asabah... inu... bin... lo" (possibly Asaba, Enugu, Benin, Lokoja) — not guessed; rendered "branches everywhere".
+- 01:45:50 "You were in ma'am another shop" — garbled, omitted.
+- 01:46:43–01:47:06 accountant passage garbled ("I can't bling her paper", "I show did you write application"); rendered by sense (IMT graduate, application/interview for formality, taken on as a child of God). IMT kept as captioned.
+- 01:48:20 "crusade in Anyanga in Kogi state... my mom's village" — rendered "Ayangba, in Kogi State" (Ayangba is a Kogi town); spelling uncertain.
+- 01:49:27–01:49:35 "you they sell aam that's allam" — rendered "selling akara" by sense (small roadside trade with no registered business name); uncertain.
+- 01:51:21 "an ebo mind man is le by the name money" — rendered "an Igbo man's mind is led by the name money".
+- 01:52:54–01:53:29 "Walk and Pay" kept as captioned (a local business/park name; possibly "Work and Pay" — captions alternate "walk and pay"/"work and pay"). Assembler may standardise.
+- 01:54:27–01:54:46 resident-pastor typing passage ("See him see him see him... I still line just the first two line") rendered by sense: long typed message, still on the first two lines/points.
+- 01:55:36–01:56:04 EFCC whistle-blower illustration kept as spoken, including "street number 26" and "at home by 9:00 p.m." (illustrative details, not a real report).
+- 01:57:13–01:57:29 "They s his laptop... let me unwie for you people... number what in Africa number something in Nigeria" — rendered "seized his laptop", "put on the Wi-Fi", "number one in Africa, number something in Nigeria"; the exact ranking/field is not recoverable from captions and was not invented. The son is not named in this span; draft does not name him.
+- 01:58:42–01:59:17 boyfriend/heartbreak passage: pronoun confusion in captions ("when come your first time of coming is not boyfriend you were coming from"); rendered by sense contrasting the man who came for value with those distracted by relationships.
+- 02:03:38 "Yahe" in skipped declaration — probably "Yahweh"; in skipped range, not in draft.
+- 02:05:37 "he never apply preaches touch him" — rendered "He never applied it. I do not know what they did to him"; middle words undecodable.
+- 02:06:12–02:06:21 "I SOME CAME TO FIGHT MY FATHER" — rendered "I came to fight what fought my father" by sense.
+- 02:07:11–02:08:02 domineering-mother passage: "doineering/dominered" = domineering/domineered; "averted a dominion mandate" rendered "perverted the dominion mandate"; "in the pal / going to be par" = beer parlour. Kept as his teaching illustration, in his voice.
+- 02:08:49–02:09:58 zinc story: "beer palot/pal" = beer parlour; "forces that c him not to succeed" rendered "forces that caused him not to succeed"; "clear my father clear ground more than three four times" rendered "clear my father's ground more than three or four times" — exact sense (clearing land to build) uncertain; "he saw those zinc to sort family problem" rendered "he sold those zinc sheets to sort out a family problem". Span ends mid-story.
+- 02:10:32: "school of health in Ki state" — rendered Kogi State (family/village context and later Kogi mention at 02:27:04 support this; still a decode).
+- 02:10:45–02:10:49: finished "'92, whatever he started a job 1990... started working as a DA" — years as spoken are internally inconsistent (finished 1992 / job 1990); kept as spoken with "or whatever"; "DA" unclear, rendered by the following sentence as health officer.
+- 02:11:20–02:11:23: "Mommy where's my l" — rendered "Mummy, where is my food?" from following line; exact word uncertain.
+- 02:11:35: "You are already ced" — rendered "You are already cursed."
+- 02:12:26–02:12:28: "Three years ago I bought him home boss" — unintelligible item (possibly a bus/vehicle); kept as "I bought him a [unclear]" — 1 [unclear].
+- 02:12:55: "you went to you in medical" — rendered "You read medicine?" uncertain.
+- 02:13:14: "see your enlightenment in his palace" — rendered "See your enlargement in this palace" (picture enlargement); uncertain.
+- 02:14:24–02:14:33: "popsy momsy where there is money devotion nothing from age 11 my father died at oi he couldn't have even her life it would have been but is it meant to sell" — badly garbled; rendered in sense (no money/devotion story; father died when he was eleven) and the unintelligible tail omitted rather than guessed.
+- 02:14:55: "I'm not an ebo man" — rendered "I am not an Igbo man" (marriage-cost context); uncertain.
+- 02:14:59–02:15:02: names "Kingsley", "Udogu" as captioned; spelling unverified.
+- 02:17:36–02:17:51: father's Lagos job loss sequence ("the other brother chairman he couldn't go back again... He resigned. He not G. They pull him to Kaduna") — rendered in sense; details uncertain.
+- 02:18:07: "how can they carry his father's prophecy" — rendered "property" (palm-tree/court context).
+- 02:19:48–02:20:08: "very jo yet no money. Me and no if I come back home I day. Hi. Yes. because I know how they got in spiritual" — rendered in sense (father jovial yet no money; he knows how they got in spiritually); exact words uncertain.
+- 02:20:55–02:21:04: sentence breaks off ("they didn't know how I went to... It was my NYC") — completed in sense as "how I went to school"; NYSC for caption "NYC", corper cap at 02:21:22.
+- 02:21:30: "I climb a chatter bite" — rendered "climbed a charter bike."
+- 02:22:06–02:22:21: auntie's church remark ("don't don't wash pastor your papa... it was the cactus and") — partly unintelligible; kept as "do not wash [unclear], pastor, your papa" — 1 [unclear]; "cactus" possibly "catechist", omitted as unintelligible rather than guessed.
+- 02:22:49: "I didn't know how I cross to get to cement" — rendered "how I crossed to get to where I was staying"; place word uncertain.
+- 02:24:13–02:24:15: "people who ordinance is why you are born now" — rendered in sense ("people who were there for you"); ordinances of prosperity follows at 02:24:28.
+- 02:25:05: "myself and Romati" — friend's name unintelligible; rendered "myself and my friend" to avoid inventing a name. "Dave Adamawa" (02:25:11) and "Apostle Daniel" (02:25:16, no surname in captions) kept as captioned; spellings unverified.
+- 02:25:26–02:25:34: "after four years they under ma when they see that the lord choosing misbehave nothing of fire spirit" — rendered in sense (Lord's Chosen; nothing of fire and spirit); uncertain.
+- 02:26:44–02:26:51: "professor adbe... commissioner of health enable state" — name unintelligible, rendered "a professor"; "enable state" rendered Enugu State (paired with Kogi at 02:27:04); both uncertain.
+- 02:28:58–02:29:35: village anecdote names/words garbled ("house in Okay", "that prof... Maxwell", "mery will come", Pidgin exchange) — rendered in sense without invented names; the Germany/wine exchange kept in sense.
+- 02:30:40: "Abraham" (younger brother, also 02:37:09) as captioned.
+- 02:31:18: "One hand that's how I got that house" — "one hand" omitted as unintelligible filler.
+- 02:32:11: "this embgo a seed is now out" — rendered "this embargo, a seed, is now out to break it down."
+- 02:33:18: "the other man that my father sold his zinc to that have be p still alive" — rendered in sense.
+- 02:33:46: "we bought m" — rendered "we bought malt" (elders' visit context); uncertain.
+- 02:34:06: "Clement Gay House" — rendered "Clement built a house."
+- 02:35:57–02:36:05: chairman's message ("even if you give him adore that all those fist stationation") — rendered "even if you give him a filling station"; uncertain decode.
+- 02:37:17–02:37:24: "mug have not finished her investigation" — rendered "The investigation has not finished" (jocular); subject word uncertain. 02:37:34 "my father's pas" — rendered "bicycle" from context.
+- 02:37:46–02:38:05: Pidgin "I know they die" rendered "I no dey die" (kept in his voice); "two King cannot be go to lake and take it" rendered "two kings cannot be in one place. Go to a land and take it"; "don't put her here" rendered "do not put it here."
+- 02:38:20: "pastor de" / "papa" — rendered Pastor Adeboye (Redeemed context); name decode, flagged.
+- 02:39:14–02:39:16: "they will be so born" — omitted as unintelligible; sentence completed in sense.
+- 02:42:20: "Chim tongen 4:00 a.m." — programme name uncertain (Gym-Tonguing in church context); announcements skipped anyway.
+- 02:43:49: "verified date for Sudan is planning a heavy meeting in Abuja" — senior minister's name/title unintelligible; not guessed. Announcements skipped.
+- 02:44:36: "DMT building every Thursday" as captioned; expansion unknown. Announcements skipped.

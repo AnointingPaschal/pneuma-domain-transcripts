@@ -1,0 +1,82 @@
+# Notable Points — The Becoming Process: Righteousness and Speaking Dominion
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 18 January 2026 · Preaching 1:12:24 – 02:51:29
+
+## Points
+- **God came for a change of position** — He left His position, came to His own and was not recognised by the very people sacrificing to Him; we were down and He came to bring us up, seated with Christ in heavenly places, so heaven is no longer the issue — reigning on earth is.
+- **Righteousness is a gift** — E. W. Kenyon: the ability to stand before the Father without guilt, inferiority or condemnation. It is not about actions; the moment you receive Christ you have received righteousness, and those who receive abundance of grace and the gift of righteousness reign in life (Romans 5:17).
+- **Man's standards are not God's standard** — Prison for stealing, countries permitting gay marriage, men wearing skirts, and Paul's holy kiss are human and cultural standards. God's standard of righteousness is Christ Jesus, nothing more and nothing less (Romans 5:21); Jesus is the only way, the truth and the life.
+- **Being before manifestation** — The new birth is a realm of being and a realm of manifestation: if you are not a doctor or an engineer you cannot practise, for you have no licence. In the realm of the righteous there is a becoming and there is a manifestation.
+- **The new creature defined** — 2 Corinthians 5:17 states the new creature in Christ; verse 21 defines it: made the righteousness of God in Him. Jesus prepared thirty years for three and a half years of manifestation; creation waits for sons to manifest (Romans 8:19), but receiving Him gives power to become sons first (John 1:12).
+- **Nature defines actions** — Your actions do not define you; who you are defines your actions, as Nollywood roles made actors known by a nature. Do not ask an unrighteous man to live holy, and do not condemn people for dress or appearance; lead them to Christ and pray for their becoming.
+- **Born by declaration** — Justified freely by grace (Romans 3:24-26) and begotten of God's own will with the word of truth (James 1:18), not of blood or the will of man (John 1:13). Our system of birth defines who we are; children are taught of the Lord (Isaiah 54:13) and trained by the Spirit's leadings, not force (Proverbs 22:6).
+- **Consciousness of identity** — Born of God, we are not mere mortals, yet men die like mere men for lack of consciousness (Psalm 82:6-7). Righteousness and dominion are two different things; a righteous man can still fail without consciousness, renewing of the mind (Romans 12:2) and exchange of information.
+- **Life hid with Christ** — Old things passed away is the old nature, not debts or the soul's stored information; the rich man in hell kept his identity (Luke 16). In Christ we live and move (Acts 17:28), and our life is hid with Christ in God (Colossians 3:3), so the believer is the danger on the street.
+- **After becoming, manifestation by speaking** — The righteousness of faith speaks (Romans 10:6); a closed mouth is a closed destiny. With the heart man believes unto righteousness and with the mouth confession is made unto salvation — soteria, wealth, health, preservation (Romans 10:10) — coming out from under the god of this world (2 Corinthians 4:4), as Paul's instant "Lord" showed.
+- **Keep saying it** — God manifested by repeated speaking, not one blanket word; full clouds eventually rain (Ecclesiastes 11:3), and stopping stops the manifestation. Words are spirit and life (John 6:63) and carry blessing or curse for generations.
+- **Words are pictures** — God said "Let there be light" and saw it (Genesis 1:3-4); Habakkuk watched to see what God would say (Habakkuk 2:1). Jezebel's message made Elijah flee because he saw the picture behind the words (1 Kings 19:2-3); never speak without aligning the picture in your heart, for God does beyond what we ask or imagine (Ephesians 3:20).
+- **Exact representation and witnessed authority** — The Son is the express image of the Father (Hebrews 1:3), and sons are His exact representation. Speaking establishes dominion (Genesis 1:26-28); a king is never coronated in secret, heaven and earth bear record (1 John 5:7-8), and the demons challenged the unwitnessed sons of Sceva (Acts 19:15). We believe, hence we speak; a man can only say what he has believed.
+
+## Scripture references
+- John 1:10-11 — He came to His own and they knew Him not (quoted in substance)
+- Ephesians 2:6 — seated with Christ in heavenly places (quoted in substance)
+- Romans 5:17 — abundance of grace and the gift of righteousness reign in life (quoted in substance, then named and quoted)
+- Romans 16:16 — greet one another with an holy kiss (quoted phrase, reference not named)
+- Romans 5:21 — grace reign through righteousness unto eternal life (named and quoted)
+- John 14:6 — the way, the truth and the life (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, a new creature (named and quoted)
+- John 21:25 — the world could not contain the books (quoted in substance)
+- Acts 11:26 — disciples called Christians first in Antioch (quoted in substance)
+- Obadiah 1:21 — saviours shall come up on Mount Zion (quoted in substance)
+- 2 Corinthians 5:21 — made the righteousness of God in Him (named by verse and quoted)
+- Romans 8:19 — earnest expectation of the creature (named and quoted)
+- John 1:12 — power to become the sons of God (named and quoted)
+- Numbers 23:19 — God is not a man, that He should lie (quoted in substance)
+- Matthew 12:36 — every idle word accounted for (quoted in substance)
+- Romans 3:24-26 — justified freely by His grace (named and quoted)
+- James 1:18 — of His own will begat He us with the word of truth (named and quoted)
+- John 1:13 — not of blood, nor of the will of man, but of God (quoted in substance)
+- Isaiah 54:13 — thy children shall be taught of the Lord (quoted in substance)
+- Proverbs 22:6 — train up a child in the way he should go (quoted in substance)
+- Psalm 82:6-7 — ye are gods, but ye shall die like men (quoted in substance, attributed by him to David)
+- Romans 12:18 — live peaceably with all men, if it be possible (quoted in substance)
+- Romans 7:15-19 — the good that I would I do not (quoted in substance)
+- Romans 12:2 — transformed by the renewing of your mind (named and quoted)
+- Luke 16:23-24 — the rich man and Lazarus in hell (quoted in substance)
+- Acts 17:28 — in Him we live, and move, and have our being (quoted in substance)
+- Colossians 3:3 — your life is hid with Christ in God (quoted)
+- Romans 10:6 — the righteousness which is of faith speaketh (named and quoted in part)
+- Romans 10:8-9 — the word is nigh thee; confess with thy mouth (quoted)
+- Romans 10:10 — with the heart believeth, with the mouth confession (named and quoted)
+- 2 Corinthians 4:4 — the god of this world (named, quoted in substance)
+- Acts 9:3-5 — Saul struck by light, "Who art thou, Lord?" (quoted in substance)
+- Luke 21:15 — a mouth and wisdom adversaries cannot resist (quoted in substance)
+- Ecclesiastes 11:3 — clouds full of rain empty themselves (quoted in part)
+- John 6:63 — the words I speak are spirit and life (quoted in substance)
+- Matthew 3:17 — This is my beloved Son (quoted in substance)
+- Genesis 1:3-4 — Let there be light; God saw the light (named and quoted)
+- Habakkuk 2:1 — watch to see what He will say (named and quoted in part)
+- 1 Kings 19:2-3 — Jezebel's message; Elijah went for his life (named and quoted)
+- Revelation 19:13 — His name is called The Word of God (quoted in substance)
+- Hebrews 1:3 — the express image of His person (named and quoted, also in other renderings)
+- John 14:9 — he that hath seen Me hath seen the Father (quoted in substance)
+- Ephesians 3:20 — able to do exceeding abundantly above all we ask or think (quoted in substance)
+- Genesis 1:26-28 — let them have dominion; be fruitful and subdue (named and quoted)
+- 1 John 5:7-8 — three that bear record in heaven and in earth (quoted in substance)
+- Acts 19:15 — Jesus I know, and Paul I know; but who are ye? (quoted in substance)
+- 2 Corinthians 4:13 — I believed, and therefore have I spoken (quoted in substance)
+
+## Key quotes
+- "Heaven is not an issue. If you are in Christ, you are already in heaven."
+- "The moment you receive Christ, you have received righteousness."
+- "Your actions do not define you. Your personality defines your actions."
+- "What you have not become, you cannot manifest."
+- "Our system of birth defines who we are."
+- "You die like mere men because you are not conscious of who you are."
+- "After your becoming comes your manifestation."
+- "A closed mouth is a closed destiny."
+- "Pictures are the reality of words."
+- "Never speak without aligning it with the picture you want to see."
+- "Speaking is the realm that establishes your dominion."
+- "A king is never coronated in secret."
+- "Every authority must be witnessed."
+- "A man can only say what he has believed."

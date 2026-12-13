@@ -1,0 +1,31 @@
+# Corrections / uncertain decodes — Queue 634
+Caption quality: moderate in the teaching passages, poor in fast, shouted, sung and ministration passages and in names and figures. Nigerian English is misheard throughout ("Borngreat" as "Bong", "big screen" as "big scream", "curse" as "cost", "warfare" as "welfare", "debt" as "depth", "indict" as "indicate"). Every sentence was decoded by sense; the significant uncertain decodes are listed below. [unclear] count in the body: 6. Nothing below was silently guessed: bracketed words are supplied by clear context, and wholly unintelligible fragments were either marked [unclear] or dropped where they carried no recoverable meaning.
+
+- 02:28 "apostas clement" decoded "Apostle Clement" (skipped opening); 56:45, 57:22, 02:04:21 and 02:25:26 "Apostle Bong Clement / Apostle Bong" decoded Apostle Borngreat Clement (skipped segments, speaker evidence only).
+- 57:24 "Pastor Emma Clement" — almost certainly Pastor Rhema Clement misheard; in skipped celebration, not in the body. Flagged for audio check. 59:36 resident pastor's name captioned "Pastor Choke Samuel" is uncertain and not published.
+- 01:00:30 "oil of our father, Apostle Bong Cleven" decoded "oil of our father, Apostle Borngreat Clement"; in skipped opening prayer, speaker evidence only.
+- 01:02:20 "religious pestic" decoded "religious perspective"; 01:03:20 "desert the land" decoded "desecrate the land" from the reading; 01:05:13 "Adam ate from the govern" decoded "in the garden", his speculation kept as spoken.
+- 01:06:25 "into domination" kept as spoken; the sense may be "damnation". Flagged.
+- 01:07:32 "John Gil Lake" decoded John G. Lake; the specimen-from-the-lab story is rendered as told and its historical accuracy was not verified.
+- 01:09:22 "religious dragon" uncertain — rendered "religious things". Possibly "religious jargon". Flagged.
+- 01:09:33 "Arbishop Benosa" decoded Archbishop Benson Idahosa from the "benefit of his death" message; flagged as a decode.
+- 01:13:28 "the cost and the guilts" decoded "the curse and the guilt"; 01:14:46 a word before "that guilt" was dropped as uncertain.
+- 01:18:01 "consciousness of death" rendered "consciousness of condemnation and guilt"; the exact noun is uncertain. Flagged.
+- 01:19:06 "blood of the poo and goats" decoded "blood of bulls and goats"; 01:19:48 "keeping you bad" decoded "keeping you bound".
+- 01:21:01–01:21:06 "the highest killer on the earth, the Muslim, the highest harvest in your village" — "harvest" rendered "herbalist" by sense; "the Muslim" kept as captioned but could be a mishear. Flagged for audio check before quoting that phrase.
+- 01:23:16 "our weekend is for reading God's word" kept as captioned; the sense is uncertain. Flagged.
+- 01:24:05 "and you see the ring" unintelligible — omitted and flagged here; 01:25:31 "a higher oultic blood" rendered "a higher blood" only, the middle word unintelligible.
+- 01:27:00 "I miss any darkness around you" rendered "I dismiss any darkness around you"; the verb is uncertain.
+- 01:27:29 "Mascul used to pursue you" decoded "the masquerade used to pursue you" from the dream-pursuit context; flagged as a decode.
+- 01:30:45–01:30:57 sacrifice list — "not a cow sacrifice, not a chicken sacrifice" are phonetic best decodes and a third item was dropped as unintelligible rather than guessed.
+- 01:38:01 "you shouldn't eat egg" — unintelligible law example, rendered [unclear]; no food law was guessed.
+- 01:39:03–01:39:21 Leviticus 22:10 appears to be a wrong-verse display the teacher then corrected to Deuteronomy 22:9; the sequence is kept as spoken.
+- 01:40:00 "wear sink" decoded "silk"; 01:41:30 "wound and linear" decoded "woollen and linen" from Deuteronomy 22:11; 01:41:45 "mistressing" decoded "menstruating", exact law unnamed.
+- 01:44:30 "traveling from east to Lagos" kept alongside the clearer Enugu-to-Lagos comparison; the first phrase may be "from the east".
+- 01:48:32 the name of who said "the war is over" is unintelligible — rendered [unclear]; no name guessed.
+- 01:49:51 "what has been paid for should not be preached about" rendered by sense "should not be treated as still owing"; wording uncertain, meaning clear from context.
+- 01:50:31 "walking ped as lion" rendered "walking [unclear] as a lion"; 01:51:03 and 02:09:41 poison substance names in suicide illustrations are unintelligible — rendered [unclear], no substance guessed.
+- 01:56:33 signpost place name unintelligible — rendered [unclear]; 01:57:09 and 01:59:02 "kaboko" decoded "koboko" (whip).
+- 02:00:02 "section of the cross" rendered "Stations of the Cross" by sense from the Easter-penance context; uncertain. 02:00:36 "die on count with condemnation" rendered "die under condemnation"; uncertain.
+- 02:06:30 caption "Galatians chapter one verse 20 again" rendered "Colossians chapter one, verse twenty again" — the following reading is Colossians 1:20 and he names Colossians 1:20 clearly at 02:07:48; either caption mishearing or preacher misstatement. Flagged, not silently certain.
+- Isaiah 53:5 and Colossians 1:20 big-screen readings follow a modern translation; wording was reconstructed from captions and is close but not guaranteed verbatim.

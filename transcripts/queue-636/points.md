@@ -1,0 +1,97 @@
+# Notable Points — Kinds of Faith That Get Results
+Speaker: Apostle Borngreat Clement · Uploaded 25 January 2026 · Preaching 46:39 – 02:48:50
+
+## Points
+- **Not every faith produces results** — The subject of faith was pioneered in this generation by a father of faith and carried by the faith movement, but there is a kind of faith that makes prayer work and brings results, and another kind that does not.
+- **Sit and listen before impartation** — No impartation works until a man has sat down to listen to that man over and over; deliberate, repeated listening, even at one o'clock in the morning, is how a grace is caught.
+- **Half information in the media age** — This is the media age, and a generation fed on half information must be educated, or it will fight its own lifting and call poverty spirituality.
+- **Comfortable with poverty** — Christians fight prosperity teaching while comfortable with poverty, yet God remembers those who helped a man years ago and gives grace to remember and repay them.
+- **Life and immortality must be obeyed** — A word that the church has life and immortality does not work for a man who still obeys contrary phone calls from village people; believing a word and obeying another voice can still end in death.
+- **Do not fight who is leaving** — John the Baptist promoted Jesus as the Lamb of God and his disciples left instantly; a kingdom man does not fight who is leaving or coming, because the sustaining voice in a place is enough.
+- **Prayer is a banking system** — To pray is to be formed and to deposit into a heavenly account, with withdrawals and even a joint account with heaven; men ought always to pray because the devil has not retired.
+- **Hebrews 11:1 is not a definition** — Faith as the substance of things hoped for and the evidence of things not seen continues the chapter 10 discussion that the just shall live by faith; substance is like a seed-sowing receipt, and evidence is a memory space or picture in the heart.
+- **Righteousness is a nature** — Abraham believed God and it was counted to him for righteousness; sin is missing the mark of God's glory, Jesus who knew no sin was made sin to terminate that system, and the new creation lives by the law of the Spirit of life.
+- **Pride drains spiritual energy** — A form of godliness without power leaves a man ten years with no growth, because pride, malice and quarrels drain what worship and study restore; humble yourself under the mighty hand of God and maintain your joy.
+- **Guard the heart and the secret place** — Guard your heart diligently, for Christ in you is a treasure more precious than money; do not be led by social media, but rush for space with God in the secret place of the Most High.
+- **Every office teaches** — Apostles, prophets, evangelists, pastors and teachers means pastors who are teachers; only teaching permanently transports the impartation of an office to disciples, and Aaron and Hur held up Moses' hand without dropping it.
+- **Fight the good fight of faith** — Discouragement, familiarity and isolation are the devil's strategy, even Jesus asked for another method in Gethsemane, and a unique grace or open door, not eloquence alone, explains some people's access.
+- **Truth above fact** — By His stripes you were healed, so faith says "I am not sick" while pain is still a fact; Lazarus shows righteousness alone is one department, and a balanced life needs every dimension of faith.
+- **One: faith that celebrates answers in advance** — Isaiah 46:10, declaring the end from the beginning, is God's character, so thank God for the graduation, the wedding and the house-warming before they appear, and do not counter-confess after prayer by one o'clock.
+- **Bartimaeus, Abraham and Peter** — Blind Bartimaeus shouted his miracle ahead of time, Abraham called things that be not as though they were and named Sarah for the promise, and Peter walked on water until he looked at the wind; celebrate in advance and keep your eyes on the word.
+- **The heart decides the reward** — The Shunammite woman served without asking until the prophet asked what could be done for her, while Judas knew the price of the oil and Gehazi saw the worth of the clothes; covetousness in ministry reveals where the heart is.
+- **Followership and vanity** — People in ministry whose whole concern is cars, travel and buildings have let Satan fix their heart on vanity; that deviation, not the pastor, is the real attack against their faith.
+- **Two: faith that talks back to challenges** — David spoke back to Goliath before he acted, Jesus rebuked the wind at the root and said "Peace, be still," and no weapon formed against you shall prosper when prayer starts at the root.
+- **Be still and know** — Psalm 46:10 stillness is God's language; like still water it shows your identity, a calm mind in the storm means victory already, and "I shall live, and not die" is spoken back to every thought of death.
+- **Born of incorruptible seed** — Being born again of incorruptible seed by the word of God which lives for ever means sickness cannot corrupt or stay, the one born of God overcomes, and the believer is born of the Lion of the tribe of Judah.
+- **Originality, responsibility and intimacy** — Do not copy another man's grace or destroy dangerous men of God; take responsibility, leave religion for intimacy, and let your own stream and assignment make you fruitful.
+- **Three: faith that gets the attention of heaven** — Shadrach, Meshach and Abednego brought God into trouble, David came in the name of the Lord, and Andrew's word about the lad's loaves brought heaven's attention; bite more than you can chew and God will chew the rest.
+- **Speak heaven's vocabulary** — You cannot speak earthly language and get heaven's attention; the inhabitant shall not say "I am sick," for the devil wants your words to establish fact while God wants His words to establish reality in a word war.
+- **Four: faith that does not accept no or delay** — Faith in one direction is yes; do not let the sun go down on anger, confess "I fear no evil" before the feeling changes, and refuse delay as a final answer.
+- **Five: faith that obeys God's instruction** — Peter toiled all night in Luke 5 until he obeyed "Launch out into the deep"; after prayer, if God says sow a seed or go and say sorry, obedience is what brings the answer.
+- **Six: faith that prays and keeps praying** — When Peter was taken, the church deposited prayer without ceasing until angels released him; keep praying, for men ought always to pray, and a heart for orphans and free schooling shows what the supply is for.
+
+## Scripture references
+- John 1:29 — The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of (quoted in substance)
+- Luke 18:1 — And he spake a parable unto them to this end, that men ought always to pray, and not to faint; (quoted in substance)
+- Hebrews 11:1 — Now faith is the substance of things hoped for, the evidence of things not seen. (named/quoted)
+- Romans 4:3 — For what saith the scripture? Abraham believed God, and it was counted unto him for righteousness. (quoted in substance)
+- Psalm 130:3 — If thou, LORD, shouldest mark iniquities, O Lord, who shall stand? (quoted in substance)
+- 2 Corinthians 5:21 — For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him. (quoted in substance)
+- Romans 8:2 — For the law of the Spirit of life in Christ Jesus hath made me free from the law of sin and death. (quoted in substance)
+- Romans 4:18 — Who against hope believed in hope, that he might become the father of many nations; according to that which wa (quoted in substance)
+- Hebrews 10:38 — Now the just shall live by faith: but if any man draw back, my soul shall have no pleasure in him. (quoted in substance)
+- 2 Timothy 3:5 — Having a form of godliness, but denying the power thereof: from such turn away. (quoted in substance)
+- 1 Peter 5:6 — Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time: (quoted in substance)
+- Proverbs 4:23 — Keep thy heart with all diligence; for out of it are the issues of life. (quoted in substance)
+- Colossians 1:27 — To whom God would make known what is the riches of the glory of this mystery among the Gentiles; which is Chri (quoted in substance)
+- Ephesians 4:11 — And he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers; (named/quoted)
+- Exodus 17:12 — But Moses’ hands were heavy; and they took a stone, and put it under him, and he sat thereon; and Aaron and Hu (quoted in substance)
+- 1 Timothy 6:12 — Fight the good fight of faith, lay hold on eternal life, whereunto thou art also called, and hast professed a  (quoted in substance)
+- Matthew 26:39 — And he went a little further, and fell on his face, and prayed, saying, O my Father, if it be possible, let th (quoted in substance)
+- Psalm 91:1 — He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty. (quoted in substance)
+- Titus 2:11 — For the grace of God that bringeth salvation hath appeared to all men, (quoted in substance)
+- Romans 14:4 — Who art thou that judgest another man’s servant? to his own master he standeth or falleth. Yea, he shall be ho (quoted in substance)
+- Isaiah 53:5 — But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace wa (quoted in substance)
+- Luke 16:20-22 — And there was a certain beggar named Lazarus, which was laid at his gate, full of sores, (quoted in substance)
+- Isaiah 46:10 — Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My coun (named/quoted)
+- Mark 10:47-52 — And when he heard that it was Jesus of Nazareth, he began to cry out, and say, Jesus, thou Son of David, have  (quoted in substance)
+- Romans 4:17 — (As it is written, I have made thee a father of many nations,) before him whom he believed, even God, who quic (quoted in substance)
+- Genesis 17:15 — And God said unto Abraham, As for Sarai thy wife, thou shalt not call her name Sarai, but Sarah shall her name (quoted in substance)
+- Genesis 18:10-14 — And he said, I will certainly return unto thee according to the time of life; and, lo, Sarah thy wife shall ha (quoted in substance)
+- Matthew 14:28-31 — And Peter answered him and said, Lord, if it be thou, bid me come unto thee on the water. (quoted in substance)
+- Ecclesiastes 11:3 — If the clouds be full of rain, they empty themselves upon the earth: and if the tree fall toward the south, or (quoted in substance)
+- 2 Kings 4:8-17 — And it fell on a day, that Elisha passed to Shunem, where was a great woman; and she constrained him to eat br (quoted in substance)
+- John 12:4-6 — Then saith one of his disciples, Judas Iscariot, Simon’s son, which should betray him, (quoted in substance)
+- 2 Kings 5:20-27 — But Gehazi, the servant of Elisha the man of God, said, Behold, my master hath spared Naaman this Syrian, in n (quoted in substance)
+- 1 Samuel 17:45 — Then said David to the Philistine, Thou comest to me with a sword, and with a spear, and with a shield: but I  (quoted in substance)
+- Mark 4:35-39 — And the same day, when the even was come, he saith unto them, Let us pass over unto the other side. (quoted in substance)
+- Isaiah 54:17 — No weapon that is formed against thee shall prosper; and every tongue that shall rise against thee in judgment (named/quoted)
+- Psalm 46:10 — Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth. (named/quoted)
+- Psalm 118:17 — I shall not die, but live, and declare the works of the LORD . (named/quoted)
+- 1 Peter 1:23 — Being born again, not of corruptible seed, but of incorruptible, by the word of God, which liveth and abideth  (named/quoted)
+- 1 John 5:4 — For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even ou (quoted in substance)
+- Revelation 5:5 — And one of the elders saith unto me, Weep not: behold, the Lion of the tribe of Juda, the Root of David, hath  (quoted in substance)
+- Daniel 3:16-18 — Shadrach, Meshach, and Abed-nego, answered and said to the king, O Nebuchadnezzar, we are not careful to answe (quoted in substance)
+- John 6:5-9 — When Jesus then lifted up his eyes, and saw a great company come unto him, he saith unto Philip, Whence shall  (quoted in substance)
+- Isaiah 33:24 — And the inhabitant shall not say, I am sick: the people that dwell therein shall be forgiven their iniquity. (quoted in substance)
+- Ephesians 4:26 — Be ye angry, and sin not: let not the sun go down upon your wrath: (quoted in substance)
+- Psalm 23:4 — Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy r (quoted in substance)
+- Luke 5:4-6 — Now when he had left speaking, he said unto Simon, Launch out into the deep, and let down your nets for a drau (quoted in substance)
+- Acts 12:5 — Peter therefore was kept in prison: but prayer was made without ceasing of the church unto God for him. (quoted in substance)
+
+## Key quotes
+- "There is a kind of faith that makes your prayer work."
+- "No impartation works for you until you have sat down to listen to that man over and over."
+- "To pray is to be formed."
+- "You are the usher of your destiny."
+- "Guard the door of your heart this year."
+- "Faith that celebrates answers in advance declares the end from the beginning."
+- "Some of you pray in the morning, from morning to twelve, and then by one o'clock you use your mouth and confess what counters all the effort in prayer."
+- "When challenges speak, speak back and stabilise your stand this year."
+- "Stillness is a language of God in the spirit."
+- "I shall live, and not die."
+- "Do not bite what you can chew; bite more than what you can chew, and God will chew the rest for you."
+- "You cannot speak earthly language and get the attention of heaven."
+- "Faith that does not accept no or delay for an answer keeps its direction towards yes."
+- "Peter toiled all the night, and the instruction from the Lord brought answers."
+- "Faith that prays and keeps praying, praying right without ceasing."
