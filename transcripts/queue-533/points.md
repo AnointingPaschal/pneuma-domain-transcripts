@@ -1,0 +1,114 @@
+# Notable Points — Remaining in Victory: The Whole Armour of God
+Speaker: Apostle Borngreat Clement · Uploaded 22 September 2025 · Preaching 32:25 – 02:56:54
+
+## Points
+- **The solution for remaining in victory** — After some Mondays on warfare and the areas the enemy attacks, the Apostle brings the solution from Ephesians 6:10: attention itself is one of the ways to win the battle, and a generation that will not pay attention wants one man who has suffered to be the solution for them.
+- **Deception is the devil's one power** — The devil has been defeated by redemption and has no power of his own; his remaining tool is deception, the wiles or methodeia of Ephesians 6:11. Paul said wrestling, not fight, because the defeated devil keeps wrestling to make believers feel he is powerful so they give up.
+- **Dominion and the human host** — Every spirit is meant to succeed on earth provided it is hosted by a man, because the territory of the earth was given to man in the dominion mandate (Genesis 1:26). Even after the fall a deposit of dominion remained, seen in a man taming a bigger elephant and bushmen robbing tigers of an impala.
+- **Teaching gives permanent victory** — Objects and methods may work because a spirit is hosted, but teaching roots a man in the whole armour, mentioned twice in Ephesians 6, which is the whole body of revelation fetched daily, not a cutlass or koboko.
+- **Voice the gospel** — Everything in the kingdom works when it is validated by voicing it; a closed mouth is a closed destiny. The believer confesses that he is rich, victorious, not sickable and superior to Satan and disease, because greater is He that is in him (1 John 4:4) and the born of God overcomes the world (1 John 5:4).
+- **Morality is not the gospel** — The gospel is the dining table, not the kitchen of rules; morality preaching and condemnation re-dig past sins, while the gospel itself is the power of God unto salvation (Romans 1:16) and warms the heart with joy.
+- **Four things close the door of utterance** — Fear of bloggers, media and public opinion; an unfed spirit without audacity of faith; poverty and fear of losing tithe; and the darkness of ignorance. Paul asked for utterance (Ephesians 6:19) because the supply of the Spirit (Philippians 1:19) gives boldness, which is consciousness of what Christ has done (Hebrews 4:16).
+- **Shame over the past** — Paul recounted his zealous past without shame, and the gifts and calling of God are without repentance (Romans 11:29), so a mistake does not disqualify a man from preaching. There is healing in the testimony of your scar.
+- **Follow on to know** — Knowing God requires consistent following on (Hosea 6:3), in study and in prayer at consistent watches, fervent, faith-born and love-guarded. Hosea's marriage pictures God repeatedly retrieving covenant Israel, and the latter rain is moreh, teachers after God's heart (Jeremiah 3:15), not soothsayers whose vague words break relationships; a word that leaves malice in the yard was never God, whose nature is love and peace.
+- **The belt of truth** — The armour is the whole embodiment of truth from God's realm; without it a believer is tossed by every wind of doctrine (Ephesians 4:14). Buy the truth and sell it not (Proverbs 23:23): jot it, meditate on it, study to show yourself approved (2 Timothy 2:15), and confess by His stripes I am healed (Isaiah 53:5) without changing the confession.
+- **The breastplate of righteousness** — Righteousness is singular, not the plural righteousnesses that are filthy rags (Isaiah 64:6), and not rules and regulations. It is a gift received (Romans 5:17), a constitution and makeup — made righteous as Jesus was made sin (2 Corinthians 5:21) — and the nature of God, right standing before God. There is therefore now no condemnation (Romans 8:1).
+- **Righteousness-consciousness** — Gather the tablets — 1 Corinthians 1:30, Isaiah 54:13, Isaiah 54:17, Romans 10:1-4, Romans 5:17 and 2 Corinthians 5:21 — and swallow them until the eyes open. Sin-consciousness gives the devil access; the believer has come to Mount Zion (Hebrews 12:22) and comes boldly to the throne of grace.
+- **The dropped stones** — In John 8 the man escaped and only the woman was held, because the law does not favour women; her accusers were guilty of the same nature in a different format. The stones were the law, the letter that kills (2 Corinthians 3:6), replaced by a heart of flesh (Ezekiel 36:26) and by Christ roasted like the Passover lamb, whose aroma draws people.
+- **Once saved and the same Jesus** — Jesus Christ is the same yesterday, today and forever (Hebrews 13:8), so the blood that saved in one year is the same in another; past, today and tomorrow are paid for, and there is no condemnation.
+- **Weapon three: the gospel of peace** — Peace is shalom commanded as Jesus spoke to the storm, "Peace, be still" (Mark 4:39), and to the demon, "Hold thy peace" (Mark 1:25). It is spoken to the body, sickness, poverty and inanimate things, because the gospel is preached to every creature (Mark 16:15) and all things were commissioned to hear Him (Matthew 17:5).
+- **The helmet of salvation** — The doctrine of salvation is worn on the mind: a new creature (2 Corinthians 5:17), a renewed mind, members trained to hear God's voice (John 10:27), and Christ in you (Colossians 1:26-27), the believer a mobile temple carrying His life against principalities.
+- **Saturate territory with prayer** — Ananias was sent to the street called Straight (Acts 9:11) because the atmosphere of Damascus had been saturated; persecution scattered Philip to Samaria and disciples to Antioch, spreading the gospel.
+- **Handling warfare: rhema and prophetic word from others** — A rhema word is a specific assignment, as in the Macedonia call (Acts 16:9). God also sends a prophetic word through others, even children, out of whose mouths He ordains strength (Psalm 8:2), and humility receives it instead of mocking, gossip and bitterness, which is the cholesterol in the body.
+- **Weapons three to seven** — The name of Jesus, the blood of Jesus applied by walking in the light (1 John 1:7), the leading of the Spirit (John 3:8; Psalm 23:3-4), holy living that gives no place to the devil (Ephesians 4:27) because grace teaches us to deny ungodliness (Titus 2:11-12), and prayer that mobilises angels and the spirits of just men made perfect (Hebrews 12:23).
+- **Unity against principalities** — Daniel knew the issue was the watchers, gathered his companions, and the answer came (Daniel 2:17-19). Principalities are not fought alone but in unity and group prayer, and pride that will not come down to receive what another carries will not be blessed.
+
+## Scripture references
+- Ephesians 6:10-20 — the whole armour, wrestling, belt, breastplate, gospel of peace, helmet and utterance (announced, read and expounded throughout)
+- Genesis 1:26 — let them have dominion (quoted)
+- 1 John 4:4 — greater is he that is in you (quoted in substance)
+- 1 John 5:4 — whatsoever is born of God overcometh the world (quoted in substance)
+- Proverbs 4:18 — the path of the just shineth brighter (quoted in substance)
+- Philippians 1:19 — the supply of the Spirit of Jesus Christ (named and expounded)
+- Hebrews 4:16 — come boldly unto the throne of grace (quoted in substance)
+- Acts 26:9-11 — Paul's zealous past before his conversion (narrated in substance)
+- Romans 11:29 — the gifts and calling of God are without repentance (quoted in substance)
+- 2 Corinthians 11:24-25 — Paul's stripes and shipwrecks (alluded to)
+- Romans 1:16 — the gospel is the power of God unto salvation (quoted)
+- Hosea 6:3 — then shall we know, if we follow on to know the LORD (quoted repeatedly)
+- John 4:16-18 — the Samaritan woman's five husbands (narrated in substance)
+- Hosea 1:2-3 — Hosea takes a wife of whoredoms (narrated in substance)
+- Luke 2:34 — this child is set for the fall and rising again of many (quoted in substance)
+- Jeremiah 3:15 — pastors after mine heart (quoted in substance as teachers)
+- Ephesians 4:14 — tossed to and fro by every wind of doctrine (quoted in substance)
+- 2 Timothy 2:15 — study to shew thyself approved unto God (quoted in substance)
+- Isaiah 53:5 — with his stripes we are healed (quoted in substance)
+- Psalm 27:1 — the LORD is my light and my salvation (quoted in substance)
+- Proverbs 23:23 — buy the truth, and sell it not (quoted)
+- Isaiah 64:6 — all our righteousnesses are as filthy rags (quoted in substance)
+- Matthew 6:33 — seek ye first the kingdom of God, and his righteousness (quoted in substance)
+- Romans 8:1 — there is therefore now no condemnation (quoted)
+- 2 Corinthians 5:21 — made the righteousness of God in him (quoted repeatedly)
+- Galatians 2:20 — I am crucified with Christ (quoted in substance)
+- Romans 8:32 — spared not his own Son (quoted in substance)
+- Romans 5:8 — while we were yet sinners, Christ died for us (quoted in substance)
+- 1 Corinthians 1:30 — Christ Jesus, who of God is made unto us righteousness (named in a reference list)
+- Isaiah 54:13 — all thy children shall be taught of the LORD (named in a reference list)
+- Isaiah 54:17 — no weapon that is formed against thee shall prosper (named in a reference list)
+- Romans 10:1-4 — going about to establish their own righteousness (named and expounded)
+- Romans 5:17 — the gift of righteousness shall reign in life (quoted)
+- John 6:28-29 — this is the work of God, that ye believe (quoted in substance)
+- Hebrews 12:22 — ye are come unto mount Sion (quoted in substance)
+- Matthew 13:22 — the seed among thorns and the entangled heart (in substance)
+- John 8:3-11 — the woman taken in adultery (narrated and expounded)
+- Ezekiel 36:26 — a new heart also will I give you (quoted in substance)
+- 2 Corinthians 3:6 — the letter killeth, but the spirit giveth life (quoted)
+- Exodus 12:8-11 — the Passover lamb roasted and eaten in haste (narrated; preacher said Exodus chapter 7)
+- Isaiah 52:14 — his visage was so marred (alluded to)
+- Isaiah 52:7 — how beautiful upon the mountains are the feet (quoted in substance)
+- Hebrews 13:8 — Jesus Christ the same yesterday, and to day, and for ever (quoted in substance)
+- 1 Corinthians 11:5-6 — the woman praying with her head uncovered (expounded in substance)
+- 2 Timothy 3:5 — having a form of godliness, but denying the power thereof (quoted in substance)
+- Mark 4:39 — Peace, be still (quoted)
+- Mark 1:25 — Hold thy peace, and come out of him (quoted in substance)
+- 1 Peter 5:8 — your adversary the devil walketh about (quoted)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted in substance)
+- Ephesians 5:2 — walk in love (quoted in substance)
+- John 10:27 — my sheep hear my voice (quoted in substance)
+- 1 Corinthians 1:9 — the fellowship of his Son Jesus Christ (alluded to)
+- Colossians 1:26-27 — Christ in you, the hope of glory (quoted in substance)
+- Matthew 28:20 — lo, I am with you alway (quoted in substance)
+- Acts 2:1-4 — the day of Pentecost fully come (narrated in substance)
+- John 10:10 — I am come that they might have life (quoted in substance)
+- Acts 17:23 — TO THE UNKNOWN GOD (narrated in substance)
+- Acts 14:12 — they called Barnabas, Jupiter; and Paul, Mercurius (narrated, merged with Athens in speech)
+- Acts 8:5-8 — Philip went down to Samaria (narrated in substance)
+- Acts 11:19-21 — they came to Antioch, preaching the Lord Jesus (narrated in substance)
+- Acts 9:11 — enquire in the house of Judas for one called Saul (narrated in substance)
+- Romans 10:16-17 — faith cometh by hearing (named and quoted in substance)
+- Acts 16:9 — come over into Macedonia, and help us (alluded to)
+- Psalm 8:2 — out of the mouth of babes and sucklings (quoted in substance)
+- Mark 16:15 — preach the gospel to every creature (quoted in substance)
+- Matthew 17:5 — this is my beloved Son, in whom I am well pleased; hear ye him (quoted in substance)
+- 1 John 1:7 — the blood of Jesus Christ his Son cleanseth us from all sin (quoted in substance, cited as First John)
+- John 3:8 — the wind bloweth where it listeth (quoted)
+- Psalm 23:3-4 — he leadeth me in the paths of righteousness (quoted in substance)
+- Ephesians 4:27 — neither give place to the devil (quoted)
+- Genesis 25:33 — Esau sold his birthright unto Jacob (alluded to)
+- Titus 2:11-12 — the grace of God that bringeth salvation hath appeared (quoted in substance)
+- Hebrews 12:23 — the spirits of just men made perfect (quoted in substance)
+- Matthew 17:3 — Moses and Elias talking with him (alluded to)
+- Daniel 2:17-19 — Daniel made the thing known to his companions (narrated in substance)
+
+## Key quotes
+- "Your attention is one of the ways you win the battle."
+- "Every spirit is meant to succeed on the earth, provided it is hosted by a man."
+- "A closed mouth is a closed destiny."
+- "The gospel itself is the power of God. If you need power, get the gospel out."
+- "Boldness is consciousness of what Christ has done."
+- "If after you receive a prophecy it makes you frown your face and you no longer greet anybody, it was never God."
+- "Buy it and sell it not. Sell it not means do not turn it off when you are required to use it."
+- "Righteousness is a gift, a constitution, and the nature of God."
+- "There is therefore now no condemnation."
+- "The gospel of grace is not a licence to sin."
+- "We do not fight principalities alone. We fight them in unity."

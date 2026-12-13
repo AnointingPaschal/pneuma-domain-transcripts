@@ -1,0 +1,83 @@
+# Notable Points — The Burden for the Cities
+Speaker: Apostle Borngreat Clement · Uploaded 21 September 2025 · Preaching 27:50 – 02:19:18
+
+## Points
+- **Come to God spiritually, not religiously** — Religion is walking into God's presence looking at what He can do; God is not trying to do anything for you, He has already done it. Church is for more light to shine on what He has done, so believers identify it and lay claim on it — that laying claim is the fight of faith (1 Timothy 6:12). A man who does not know John 3:16 will not get heaven's approval to take a nation; study to show yourself approved (2 Timothy 2:15), because you determine where God takes you to.
+- **Called unto fellowship** — God is faithful, by whom ye were called unto the fellowship of His Son (1 Corinthians 1:9): every child of God has a calling unto His purpose, not a life of sitting and waiting daily for provision. Fellowship is interaction with His purpose, and prayer comes to God as father, friend and lord. Breaking fallow ground (Hosea 10:12) was the language of the season, confirmed for him by Living Faith's Shiloh theme, "Breaking New Ground," and an open heaven over the mandate.
+- **The burden for the cities** — The topic is announced from Habakkuk 3:1-3, a prayer born of burden: revive Thy work in the midst of the years. Many prayers go unanswered because believers do not approach their work with God from the burden dimension. The body of Christ is one, jointly knitted together (Ephesians 4:16), so nobody should fight one another; join hands in unity to fight the common enemy, the devil.
+- **Prophets carried burden for nations** — Isaiah 19:1, "The burden of Egypt," and Isaiah 21:1, "The burden of the desert of the sea," show one man facing a nation on his knees, not waiting for people to sow seed. Burden is received and transacted in the place of prayer: burden is the currency of exchange on the altar of prayer. Do not pray without burden, and do not carry a burden without prayer.
+- **Blessed already, so carry burden** — Ephesians 1:3 is past tense: who hath blessed us. Do not shout amen for what God has already done; carry burden for the blessings already given, for the business, the leadership seat, the children and the career, and the burden will make you seek the original, check the books and do the work well.
+- **You are a city, you are a nation** — "I will make you a great nation" (Genesis 12:2) is humanity before geography: when the person is great, the place partakes of his greatness. God so loved the world (John 3:16) means He loved humanity, and humanity then impacts the world system around them. Glorious things are spoken of thee, O city of God (Psalm 87:3), and of Rahab, Babylon, Philistia, Tyre and Ethiopia it is said, "this man was born there" (Psalm 87:4): the city is the man born in that location.
+- **Burden has a room** — The highest transaction in the kingdom is possessing a burden; the highest God can do is raise a man or woman who will nurture burden for territories. Burden is cooked on the altar of prayer, as in the 6 a.m. watch and the 130-day fast. A burden can lift without being resolved, so every burden must be attended to in prayer, and a burden for people kneeling to images of cement and rod stands against "Thou shalt have no other gods before me" (Exodus 20:3).
+- **The burden of burdens: discipling converts** — Beyond winning souls is raising them, illustrated by Callista, who caught fire, started campus fellowship work and went on to IMT, and by the simple John 3:16 teaching that unveiled Jesus. God's timing is not our time: the day and hour knoweth no man (Matthew 24:36), Adam died the day he ate (Genesis 2:17) yet lived 930 years (Genesis 5:5), because one day is with the Lord as a thousand years (2 Peter 3:8), and nation rising against nation (Matthew 24:7) marks the season.
+- **Either burden comes, or you create it** — Do not just sit down without a burden. You look at any city, see how beautiful it is, check what is not going well there in line with the kingdom, and that becomes your burden; you take it for Jesus. Spectacular encounters have kept people in one spot: Dr T. L. Osborn and Benny Hinn did not wait for an angel to send them to Nigeria or Uganda; they looked at the nations and took them for Jesus.
+- **Burden, not gossip** — Nehemiah was pregnant with a burden for Jerusalem's wall while others gossiped about its collapse. Habakkuk picked up a burden (Habakkuk 3:2) and approached it from his watch: "I will stand upon my watch" (Habakkuk 2:1). Prayer must become a personal watch, a standing habit where burden is worked with, transferable and on the go; God never sleeps nor slumbers (Psalm 121:4), so while I am sleeping, He is working — that is faith.
+- **"To where I will show you"** — Abraham was sent to a land God would show him (Genesis 12:1); no village bears that name, because that place is attached to your faith and your leg, and can be your book, London, your career or your family. Burden is God's commonest language, and it is to be taken to the Lord and left there (Psalm 55:22), pushed to the watch and not carried home.
+- **Philip took Samaria by burden** — God did not call Philip and no angel appeared; persecution scattered the church (Acts 8:1-3), Philip went down to the city of Samaria (Acts 8:5) and preached Christ, and miracles were wrought (Acts 8:5-8). Build up yourselves on your most holy faith (Jude 1:20); greater is He that is in me (1 John 4:4); if you believe, you will see the glory of God (John 11:40). When the manna ceases (Joshua 5:12), there is still the supply of the Spirit (Philippians 1:19).
+- **Faithful men, not gifted experts** — Philip and Stephen were among the seven chosen men (Acts 6:3-5), and even Jesus met the toughness of the Samaria system in the Samaritan woman's argument (John 4:19-20). Commit ministry things not to gifted men, who do not last, but to faithful men (2 Timothy 2:2), as David picked rejected men and trained their hearts until they refused to leave him (1 Samuel 22:1-2). Pray for one another (James 5:16) instead of pushing men away for weakness, and when experts see a bigger offer they leave, while faithful men whose hand has become strong do not.
+- **Every man has a territory** — They that were scattered abroad went everywhere preaching (Acts 8:4), and Saul could not make havoc in Ananias' territory, because Ananias had colonised it by prayer; God ordered Ananias like an Uber to the street called Straight (Acts 9:10-17). Every promised land has giants and occupants already there (Numbers 13:28-33), so take a business territory with a consciousness of ownership, because you will contend.
+- **Mercy and grace produce glory** — Read Exodus 33: the ingredients are mercy and grace (Exodus 33:19), and what produces glory does not carry the word "glory." Solomon's dedication spoke of the sure mercies of David (2 Chronicles 6:42), and then glory landed (2 Chronicles 7:1-3); a choir seeking the glory of His presence should sing songs carrying mercy.
+- **Stay in the place of burden** — Simeon and Anna carried a burden to see the consolation of Israel, and the burden drove them into the temple without invitation (Luke 2:25-38). The children of Ephraim, armed and carrying bows, turned back in the day of battle (Psalm 78:9), though Moses' blessing made them warriors (Deuteronomy 33:17): the enemy's highest attack is keeping people from picking up burden and calling. Taking territory is not by assumption or seminar; the result is in staying in the place of burden.
+
+## Scripture references
+- 1 Timothy 6:12 — the fight of faith (phrase, in substance)
+- John 3:16 — named, then quoted in part; God loved humanity
+- 2 Timothy 2:15 — study to show yourself approved (quoted in substance)
+- 1 Corinthians 1:9 — called unto the fellowship of His Son (named and quoted)
+- Hosea 10:12 — break up your fallow ground (phrase, in substance)
+- Habakkuk 3:1-3 — revive Thy work in the midst of the years (named and read)
+- Ephesians 4:16 — the body jointly knitted together (in substance)
+- Isaiah 19:1 — the burden of Egypt (named and quoted)
+- Isaiah 21:1 — the burden of the desert of the sea (named and quoted, twice)
+- Ephesians 1:3 — who hath blessed us (named and quoted in part)
+- Genesis 12:1-2 — to a land I will show you; I will make you a great nation (quoted in substance)
+- Psalm 87:3-5 — glorious things spoken of the city of God; this man was born there (quoted)
+- Isaiah 18:1 — "burden of Ethiopia" (phrase only; see notes on the discrepancy)
+- Exodus 20:3 — thou shalt have no other gods before me (quoted in substance)
+- Matthew 24:36 — of that day and hour knoweth no man (in substance)
+- Genesis 2:17 — in the day thou eatest thereof thou shalt surely die (in substance)
+- Genesis 5:5 — Adam lived 930 years (in substance)
+- 2 Peter 3:8 — one day as a thousand years (Peter named, quoted in substance)
+- Matthew 24:7 — nation shall rise against nation (in substance)
+- Nehemiah 1:3-4 — burden for Jerusalem's broken wall (in substance)
+- Habakkuk 2:1 — I will stand upon my watch (quoted in part)
+- 1 Kings 13:15-19 — the old prophet made the young prophet eat (in substance)
+- Genesis 31:41 — Jacob's twenty-one years with Laban, as spoken (in substance)
+- Psalm 121:4 — He shall neither slumber nor sleep (in substance)
+- Psalm 55:22 — take your burden to the Lord and leave it there (in substance, via the song)
+- Acts 8:1-8 — persecution, scattering, Philip in Samaria (named and quoted in part)
+- Jude 1:20 — building up yourselves on your most holy faith (named and quoted in part)
+- 1 John 4:4 — greater is He that is in me (quoted in part)
+- John 11:40 — if you believe, you will see the glory of God (in substance)
+- Joshua 5:12 — the manna ceased (in substance)
+- Philippians 1:19 — the supply of the Spirit (named and quoted in part)
+- Acts 6:3-5 — the seven chosen men, Philip and Stephen among them (in substance)
+- John 4:19-20 — the Samaritan woman's argument (in substance)
+- 2 Timothy 2:2 — commit to faithful men (in substance)
+- 1 Samuel 22:1-2 — David's rejected men who became mighty (in substance)
+- James 5:16 — pray for one another (phrase, in substance)
+- 2 Timothy 4:7 — fought a good fight of faith (phrase, in substance)
+- Acts 9:10-17 — Ananias, the street called Straight, Saul's eyes opened (in substance)
+- Numbers 13:28-33 — giants and occupants in the promised land (in substance)
+- Exodus 33:19 — mercy and grace as ingredients of glory (chapter named)
+- 2 Chronicles 6:42 — the sure mercies of David (in substance)
+- 2 Chronicles 7:1-3 — glory filled the house at the dedication (in substance)
+- Luke 2:25-38 — Simeon and Anna, burden for the consolation of Israel (in substance)
+- Psalm 78:9 — Ephraim turned back in the day of battle (named, quoted in substance)
+- Deuteronomy 33:17 — Moses' blessing of Ephraim the warrior (in substance, reference not named)
+
+## Key quotes
+- "You do not come to God religiously; you come to God spiritually."
+- "God is not trying to do anything for you. He has already done it."
+- "You determine where God takes you to."
+- "Burden is the currency of exchange on the altar of prayer."
+- "Do not pray without burden, and do not carry a burden without prayer."
+- "When I am great, the nation I find myself in will partake of my greatness."
+- "The highest transaction that we can carry out in the kingdom is possessing a burden."
+- "Either burden comes, or you create it."
+- "You look at any city, and you look at how beautiful it is, but check what is not going well there in line with the kingdom. That can become your burden."
+- "Spectacular encounters have kept people in one spot."
+- "While I am sleeping, God is working."
+- "Commit things to faithful men."
+- "Every promised land is not void of giants; there are already occupants who are already there."
+- "Taking territory is not by assumption. The result is in staying in the place of burden."

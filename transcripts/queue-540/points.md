@@ -1,0 +1,81 @@
+# Notable Points — Proseuche in the Kingdom: Prayer in the Kingdom
+Speaker: Apostle Borngreat Clement · Uploaded 2 October 2025 · Preaching 27:08 – 01:58:15
+
+## Points
+- **Do not wait for people** — The teaching opens on the mentality that makes some poor: waiting for people in life. Nobody was born from the same womb at the same time, and in the womb of heaven nobody gave his life to Christ at the same second; even twins and triplets come out one first. Consciousness built around men more than around God must give way to consciousness of God.
+- **The teaching office cannot be faked** — An evangelistic or prophetic title, prophecy and vision can be faked, but not the teaching grace; come in without it and you disgrace yourself. Young ministers must know the boundary and jurisdiction of their calling, because the gift first grows the minister and then the people, and God draws the minister to ninety percent fellowship with Him rather than ninety percent with people, else ministry declines and people say God has withdrawn.
+- **God does not withdraw the gift** — "I will never leave you nor forsake you" (Hebrews 13:5). A gift stops being sharpened when the man refuses to sharpen it and the cares of this world (Matthew 13:22) choke him; believing God withdrew it lets the devil blame the last sin. Hence the economy of mercy, and sharpening the gifting daily.
+- **Stir up the gift; iron sharpens iron** — Paul does not send Timothy for another laying on of hands; God has already invested inwardly, so stir up the gift (2 Timothy 1:6) by studying, meditating and sharing. Keep friends who sharpen you as well as friends you sharpen (Proverbs 27:17), for growth, destiny, assignment, season and consecration determine association.
+- **Acts 6 and the apostolic template** — The daily ministration the Grecians murmured over was the sharing of food and love feasts (Acts 6:1). Philip the deacon, filled with the Holy Ghost to share food, went to Samaria with no ordination or seminary (Acts 8:5); manifest the office instead of seeking it, and refer where God has not called you. Number one in apostolic grace is the word (Acts 6:2), and even serving tables required honest report, the Holy Ghost and wisdom (Acts 6:3).
+- **Fall into God's hand** — David refused the hands of men and chose God's hand (2 Samuel 24:12-14), and mercy was activated. Table your matter honestly before God, then believe you receive (Mark 11:24) and come boldly to the throne of grace (Hebrews 4:16) instead of assuming.
+- **Prayer and the ministry of the word** — The two core ingredients an apostolic church depends on (Acts 6:4), not crowd size or signs. Paul taught daily in the school of Tyrannus (Acts 19:9-10); a short sermon cannot stand against a devil who quotes Scripture. The devil can stand what is written, the sleeping logos, but not what God says and you speak out as rhema (Matthew 4:1-11); say to the mountain, do not talk about it (Mark 11:23), and lift the rod yourself as Moses did (Exodus 14:16).
+- **Proseuche in the kingdom** — The announced topic: prayer, bringing what is inside you out, birthed and rooted in revelation of God's word. Matthew 4:4 emphasises the word every man needs and Luke 18:1 emphasises prayer; prayer is in the jurisdiction of men, God does not pray, and answers were already packaged in Christ in redemption. Coming empty, carrying only the vocabulary of circumstances and your own righteousness like the Pharisee and the rich young ruler, is not prayer.
+- **Guard the gift from collaboration** — When a developed man is not sensitive, the prince of the power of the air (Ephesians 2:2) leaves the gift working for crowds while co-opting the generation into materialism, bargaining through popularity, fame and competition. Make disciples instead (Matthew 28:19), pastor yourself in the school of the Spirit daily, and break down before the Master like the alabaster box (Matthew 26:7), through purpose and talent rather than everyone holding a microphone.
+- **Unction, results and corresponding action** — Prayer meetings are scanty while Sunday crowds are full, and unction cannot be faked like a drunkard's stupor. Moses at a hundred and twenty had undimmed eyes (Deuteronomy 34:7), yet do not drop glasses or drugs prematurely: complete manifestation must meet corresponding action, and faith must gauge the tank full.
+- **Take responsibility in prayer** — For Peter the brethren prayed and he came out (Acts 12:5); Paul and Silas had no brethren praying, prayed and sang at midnight, and the earthquake came (Acts 16:25-26). Intercession is seed and burden is kingdom currency; witches love prayer without the word, and word and prayer are Siamese twins. Eutychus fell during Paul's word vigil (Acts 20:9-11); the apostolic pattern is the word vigil as much as the prayer vigil.
+- **Three protocols of prayer** — Access (Hebrews 4:16; Jeremiah 33:3), interaction, and manifestation. Jesus is the access (John 14:6); pray in His name, signing in and out. Interaction is hearing God in communion as David heard (Psalm 110:1), meditative prayer confessing the word (Psalm 23:1,4; 1 Corinthians 1:9; 1 Peter 1:23; 1 John 1:7), and Psalm 47 read aloud: the Psalms launch you, against the "prayer pharmacists" prescribing a psalm for morning, afternoon and midnight. True results carry no sorrow (Proverbs 10:22), and truth in prayer refuses shrine settlements (1 Kings 18:21).
+- **Purpose one: communion and intimacy** — Called unto the fellowship of His Son (1 Corinthians 1:9), the heart answers "Seek ye my face" (Psalm 27:8); prayer is dialogue, not monologue. Stamina is a means, not the end, and what He says in prayer is what you boldly say back (Hebrews 13:5). Christ is in the believer (Colossians 1:27), so communication is established quietly, without noise or a third party.
+- **Purpose two: worship, honour and adoration** — As the elders bow in heaven (Revelation 4:10-11) and Psalm 95:6 names, prayer is full of thanksgiving: Jesus fed the five thousand with thanksgiving (John 6:11) and raised Lazarus thanking the Father who always hears Him (John 11:41-42), generating fire in private. Public shouting without private intimacy is packaging; consecration, not pomp, carries weight, and adoration confesses we are beautifully made, His workmanship (Psalm 139:14; Ephesians 2:10). Reading Ezekiel, Isaiah and Habakkuk 2 charges the prophetic eye, as the eagle's eye becomes like the sun it beholds.
+- **Purpose three: legislation and instigation** — Do not fight people in the flesh in their realm; Elijah drew Baal's prophets to the mountain, his realm, and defeated them there (1 Kings 18), so carry matters into the realm of the spirit, stay in love, and refuse bitterness. Prayer enforces God's will over people and territory: say to this mountain and do not doubt (Mark 11:23). Four more purposes were deferred to the next week, beginning with commanding results, for prayer is for commanding results, not for show.
+
+## Scripture references
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (quoted twice; returned to for boldly saying)
+- Matthew 13:22 — the cares of this world choke the word (in substance)
+- 2 Timothy 1:6 — stir up the gift of God (quoted; wording echoed 1 Timothy 4:14)
+- Proverbs 27:17 — iron sharpeneth iron (quoted)
+- Acts 6:1 — murmuring over widows in the daily ministration (expounded)
+- Acts 8:5 — Philip went down to Samaria (narrated in substance)
+- Acts 6:2 — not reason to leave the word of God and serve tables (quoted)
+- Acts 6:3 — seven men of honest report, full of the Holy Ghost and wisdom (quoted)
+- 2 Samuel 24:12-14 — David's three options (narrated in substance, with his paraphrase)
+- Mark 11:24 — when ye pray, believe that ye receive (quoted)
+- Hebrews 4:16 — come boldly unto the throne of grace (quoted)
+- Acts 6:4 — continually to prayer and the ministry of the word (quoted)
+- Acts 19:9-10 — school of Tyrannus (narrated; three years said for two)
+- Matthew 4:1-11 — the temptation; it is written (narrated in substance)
+- Mark 11:23 — say unto this mountain (quoted)
+- Exodus 14:16 — lift up thy rod and divide the sea (in substance)
+- Matthew 4:4 — man shall not live by bread alone (named and quoted)
+- Luke 18:1 — men ought always to pray, and not to faint (named and quoted)
+- Ephesians 2:2 — prince of the power of the air (in substance)
+- Matthew 28:19 — teach all nations, make disciples (in substance)
+- Matthew 26:7 — alabaster box broken before the Master (in substance)
+- Deuteronomy 34:7 — Moses a hundred and twenty, eye not dim (in substance)
+- Acts 12:5 — prayer made for Peter (narrated in substance)
+- Acts 16:25-26 — Paul and Silas prayed and sang; earthquake (narrated in substance)
+- Acts 20:9-11 — Eutychus fell and was revived (narrated in substance)
+- John 14:6 — I am the way, the truth and the life (quoted)
+- Psalm 110:1 — the Lord said unto my Lord (in substance)
+- Psalm 23:1 — the Lord is my shepherd, I shall not want (in substance, model prayer)
+- 1 Corinthians 1:9 — called unto the fellowship of his Son (quoted)
+- 1 Peter 1:23 — born again of incorruptible seed (in substance, model prayer)
+- Psalm 23:4 — I will fear no evil in the valley (in substance, model prayer)
+- 1 John 1:7 — walk in the light; fellowship (in substance, model prayer)
+- Psalm 47:5-9 — God gone up with a shout; sing praises with understanding (read aloud)
+- Proverbs 10:22 — blessing of the Lord maketh rich, addeth no sorrow (in substance)
+- 1 Kings 18:21 — if the Lord be God, follow him; if Baal, follow him (in substance; Elijah on the mountain narrated later)
+- Jeremiah 33:3 — call unto me (in substance)
+- Psalm 27:8 — seek ye my face; thy face, Lord, will I seek (quoted)
+- Colossians 1:27 — Christ in you (in substance)
+- Revelation 4:10-11 — elders fall down and worship (in substance)
+- Psalm 95:6 — come, let us worship and bow down (named)
+- John 6:11 — Jesus gave thanks and distributed the loaves (in substance)
+- John 11:41-42 — Father, I thank thee that thou hast heard me (in substance)
+- Psalm 139:14 — fearfully and wonderfully made (in substance)
+- Ephesians 2:10 — his workmanship, created in Christ Jesus (in substance)
+
+## Key quotes
+- "Why some of you are poor is because of the mentality that there are people you wait for in life."
+- "You can fake an evangelistic title, a prophetic title, and fake prophecy and vision, but not the teaching grace."
+- "God does not withdraw the gift from any man; a gift only stops being sharpened when the man refuses to sharpen it."
+- "Iron sharpens iron, so keep friends who sharpen you as well as friends you sharpen."
+- "Prayer and the ministry of the word are the two core ingredients an apostolic church depends on."
+- "The devil can stand what is written, but he cannot stand what God says and what you speak out."
+- "Jesus did not say talk about the mountain; He said say to the mountain."
+- "Prayer is in the jurisdiction of men, and answers were already packaged in Christ in redemption."
+- "You cannot come to the altar of prayer without the word, or it is mere religious recitation."
+- "Word and prayer are Siamese twins; separating them is dangerous."
+- "Prayer is dialogue, not monologue: God speaks first, and the heart answers."
+- "A minister who shouts too much in public has no private intimacy with God."
+- "Do not fight people in the flesh in their realm; carry them into the realm of the spirit."
+- "Prayer is for commanding results. That is the purpose. It is not for show."

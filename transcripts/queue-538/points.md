@@ -1,0 +1,106 @@
+# Notable Points — Dealing with the Samaria System
+Speaker: Apostle Borngreat Clement · Uploaded 29 September 2025 · Preaching 16:39 – 02:40:20
+
+## Points
+- **The gospel is God's power unto salvation** — Salvation, soteria or sozo, is deliverance, healing and provision, the total package of man's well-being, not only receiving the life of God. Every gathering is unto the gospel, and every serving role should expect that power to operate in every facet of life. The serpent of the garden is now a dragon in the world, so a man contends from the bedrock of the gospel, not from halfway revelation.
+- **No promised land is empty** — Israel entered a Canaan already occupied, and Judah still had to go up although God had delivered the land into his hand. Everything God assigns requires a fight, and prophecy must be followed by positioning for execution. Every territory is taken on the altar of prayer; it cannot be taken with grammar and money.
+- **How Samaria came to be** — Israel spared nations, romanced with the gods of the land, and made league with inhabitants God had warned against. Mixed multitude from Egypt, Rahab joining Israel, and intermarriage produced a crossbreeding between the original Jew and the non-Jew. A Samaritan is therefore neither fully one thing nor the other, and the system is that mixture carried into the mind.
+- **Mixture in worship** — Israel forsook the Lord and served Baal and Ashtaroth, and Samaria became a place of high places where men are loyal to different gods. There is nothing in the church that is not also found outside it in counterfeit form: divination for the word of knowledge, witchcraft for the working of miracles, and testimonies among witches and herbalists. A present condition is temporary, for weeping may endure for a night but joy cometh in the morning.
+- **Already equipped** — Believers were equipped at the new birth, are the salt of the earth, and already carry power and authority to cast out devils and heal the sick. The Samaria system makes people believe unscriptural news and wait for God to do what He has already authorised them to do. The gospel is simple; it is the Samaria system that makes people believe prayer here and there is what brings testimony.
+- **Philip, not title** — Philip the evangelist, an ordinary food-sharer without ordination, turned Samaria upside down, while Philip the apostle in the Gospels repeatedly sounded discouraging. The power that demolishes satanic hierarchy is the simplicity of the gospel. If thou canst believe, all things are possible, whatever a man's title or years in ministry.
+- **Characteristics of Samaria** — It is a place of occultic and idolatrous worship where people sacrifice and grow poorer, suspicious and unable to love themselves or others. It is witchcraft influence and control, seen even in homes where control is confused with love. It is intellectual argument of Scripture against reality, where everybody wants a gift of correction while sickness, poverty and chains remain in the same church.
+- **Resistance to Jesus and to prophecy** — The Samaritan woman argued with her Creator at the well, referencing culture and tradition, as Christians still enforce osu and freeborn discrimination and mix law and grace. Samaria hindered Jesus from being received and resists healing, the prophetic and deliverance. It despises prophecy, as the lord in Elisha's day doubted and saw the plenty without eating of it; unbelieving believers handcuff miracles.
+- **The believer's true identity** — The body is the temple of the Holy Spirit, believers are ambassadors and citizens of heaven, partakers of the divine nature, and victors through faith. Christianity is not religion; it is the very life of divinity revealed through humanity. Satan does not have power, but his scheme is very strong, and his attacks come at harvest time, so patience, peace and love must disarm him.
+- **Effects: famine and impatience** — Samaria creates famine and scarcity and kills revival, as Baal worship brought sore famine until Elijah shut and then opened heaven by the seed principle. The principle of God is small to big, but the Samaria system wants a man big at once, feeding Yahoo Yahoo impatience and contempt for apprenticeship. Nothing big starts big; the principle is little by little, and a nurtured seed turns a man into a giant.
+- **Besieged minds and constant war** — Benhadad besieged Samaria again and again, and the system likewise exposes men to various wars and besieges the mindset, so the young reason under tradition and couples rule their homes by rules. People who follow the familiar system are always in war, quarrelling with family, neighbours and themselves. Addiction is not only alcohol; the highest addiction of the end time is the phone in the hand.
+- **The cure begins with Philip and Christ** — Persecution scattered ordinary believers into Judea and Samaria, and they went everywhere preaching the word, not title or doctrine. Philip went down and preached Christ, and the people gave heed with one accord, unclean spirits came out and the lame were healed. Study to show yourself approved instead of running to altars and prescriptions; it is enough that Jesus died, and He died for me.
+- **Solution one: the Jehu approach** — Jehu came to Samaria aggressively and brutally and slew all that remained of Ahab, wasting enemies and sparing nothing. In Judges, sparing remnants led Israel into idolatry, so this season some things must no longer be spared or tolerated. Jehu is the only oil Samaria cannot stand, even in the old covenant.
+- **Solution two: apostolic approach and visitation** — Simon bewitched Samaria for a long time, and although Philip preached and baptised, his level could not penetrate Simon until apostles came from Jerusalem. Witchcraft pairs itself to a person like Bluetooth and taps his strength, as Laban tapped Jacob, who had little for his own house while Laban increased. The spirit of witchcraft stops a man seeing greatness in himself while others use his strength for their gain.
+- **Solution three: move down in the power of the Spirit** — The final answer is a holistic, Spirit-powered move down on the situation, as Philip went down to Samaria and as Jesus returned in the power of the Spirit into Galilee and His fame went out. God has never been stagnant, and a believer must not stand in His way in this season. Do not carry language that is not in the Bible, and behave like Berean Christians toward every error that has settled into the system.
+
+## Scripture references
+- Romans 1:16 — For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that… (quoted/named/in substance as explained in scriptures.md)
+- Judges 1:1 — Now after the death of Joshua it came to pass, that the children of Israel asked the LORD, saying, Who… (quoted/named/in substance as explained in scriptures.md)
+- Judges 1:2 — And the LORD said, Judah shall go up: behold, I have delivered the land into his hand. (quoted/named/in substance as explained in scriptures.md)
+- Revelation 12:9 — And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the… (quoted/named/in substance as explained in scriptures.md)
+- 1 Corinthians 12:8-10 — For to one is given by the Spirit the word of wisdom; to another the word of knowledge by the same Spirit; (quoted/named/in substance as explained in scriptures.md)
+- 1 Timothy 6:12 — Fight the good fight of faith, lay hold on eternal life, whereunto thou art also called, and hast… (quoted/named/in substance as explained in scriptures.md)
+- Exodus 12:38 — And a mixed multitude went up also with them; and flocks, and herds, even very much cattle. (quoted/named/in substance as explained in scriptures.md)
+- Joshua 2:18 — Behold, when we come into the land, thou shalt bind this line of scarlet thread in the window which thou… (quoted/named/in substance as explained in scriptures.md)
+- Psalm 30:5 — For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh… (quoted/named/in substance as explained in scriptures.md)
+- Matthew 10:8 — Heal the sick, cleanse the lepers, raise the dead, cast out devils: freely ye have received, freely give. (quoted/named/in substance as explained in scriptures.md)
+- Judges 2:1-2 — And an angel of the LORD came up from Gilgal to Bochim, and said, I made you to go up out of Egypt, and… (quoted/named/in substance as explained in scriptures.md)
+- Judges 2:13 — And they forsook the LORD, and served Baal and Ashtaroth. (quoted/named/in substance as explained in scriptures.md)
+- Ephesians 6:12 — For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers… (quoted/named/in substance as explained in scriptures.md)
+- Philippians 2:13 — For it is God which worketh in you both to will and to do of his good pleasure. (quoted/named/in substance as explained in scriptures.md)
+- Matthew 5:13 — Ye are the salt of the earth: but if the salt have lost his savour, wherewith shall it be salted? it is… (quoted/named/in substance as explained in scriptures.md)
+- Mark 16:15 — And he said unto them, Go ye into all the world, and preach the gospel to every creature. (quoted/named/in substance as explained in scriptures.md)
+- Matthew 28:19 — Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of… (quoted/named/in substance as explained in scriptures.md)
+- Mark 16:17-18 — And these signs shall follow them that believe; In my name shall they cast out devils; they shall speak… (quoted/named/in substance as explained in scriptures.md)
+- Luke 10:19 — Behold, I give unto you power to tread on serpents and scorpions, and over all the power of the enemy: and… (quoted/named/in substance as explained in scriptures.md)
+- 1 Kings 13:32 — For the saying which he cried by the word of the LORD against the altar in Beth-el, and against all the… (quoted/named/in substance as explained in scriptures.md)
+- Acts 21:8-9 — And the next day we that were of Paul’s company departed, and came unto Cæsarea: and we entered into the… (quoted/named/in substance as explained in scriptures.md)
+- John 1:45 — Philip findeth Nathanael, and saith unto him, We have found him, of whom Moses in the law, and the… (quoted/named/in substance as explained in scriptures.md)
+- John 6:5-7 — When Jesus then lifted up his eyes, and saw a great company come unto him, he saith unto Philip, Whence… (quoted/named/in substance as explained in scriptures.md)
+- John 14:8-9 — Philip saith unto him, Lord, shew us the Father, and it sufficeth us. (quoted/named/in substance as explained in scriptures.md)
+- Mark 9:23 — Jesus said unto him, If thou canst believe, all things are possible to him that believeth. (quoted/named/in substance as explained in scriptures.md)
+- Acts 8:40 — But Philip was found at Azotus: and passing through he preached in all the cities, till he came to Cæsarea. (quoted/named/in substance as explained in scriptures.md)
+- John 4:7-9 — There cometh a woman of Samaria to draw water: Jesus saith unto her, Give me to drink. (quoted/named/in substance as explained in scriptures.md)
+- Colossians 3:11 — Where there is neither Greek nor Jew, circumcision nor uncircumcision, Barbarian, Scythian, bond nor free:… (quoted/named/in substance as explained in scriptures.md)
+- Luke 9:51-53 — And it came to pass, when the time was come that he should be received up, he stedfastly set his face to… (quoted/named/in substance as explained in scriptures.md)
+- 1 Corinthians 6:19 — What? know ye not that your body is the temple of the Holy Ghost which is in you, which ye have of God,… (quoted/named/in substance as explained in scriptures.md)
+- 2 Corinthians 5:20 — Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ’s… (quoted/named/in substance as explained in scriptures.md)
+- Philippians 3:20 — For our conversation is in heaven; from whence also we look for the Saviour, the Lord Jesus Christ: (quoted/named/in substance as explained in scriptures.md)
+- 2 Peter 1:4 — Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of… (quoted/named/in substance as explained in scriptures.md)
+- 1 John 5:4 — For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world,… (quoted/named/in substance as explained in scriptures.md)
+- 2 Kings 7:1-2 — Then Elisha said, Hear ye the word of the LORD; Thus saith the LORD, To morrow about this time shall a… (quoted/named/in substance as explained in scriptures.md)
+- Mark 6:5-6 — And he could there do no mighty work, save that he laid his hands upon a few sick folk, and healed them . (quoted/named/in substance as explained in scriptures.md)
+- 1 Kings 16:29 — And in the thirty and eighth year of Asa king of Judah began Ahab the son of Omri to reign over Israel:… (quoted/named/in substance as explained in scriptures.md)
+- 1 Kings 18:2 — And Elijah went to shew himself unto Ahab. And there was a sore famine in Samaria. (quoted/named/in substance as explained in scriptures.md)
+- 1 Kings 18:44 — And it came to pass at the seventh time, that he said, Behold, there ariseth a little cloud out of the… (quoted/named/in substance as explained in scriptures.md)
+- Matthew 17:20 — And Jesus said unto them, Because of your unbelief: for verily I say unto you, If ye have faith as a grain… (quoted/named/in substance as explained in scriptures.md)
+- Matthew 10:10 — Nor scrip for your journey, neither two coats, neither shoes, nor yet staves: for the workman is worthy of… (quoted/named/in substance as explained in scriptures.md)
+- 1 Kings 20:1 — And Ben-hadad the king of Syria gathered all his host together: and there were thirty and two kings with… (quoted/named/in substance as explained in scriptures.md)
+- 2 Kings 6:24 — And it came to pass after this, that Ben-hadad king of Syria gathered all his host, and went up, and… (quoted/named/in substance as explained in scriptures.md)
+- Acts 8:1-3 — And Saul was consenting unto his death. And at that time there was a great persecution against the church… (quoted/named/in substance as explained in scriptures.md)
+- Acts 8:4 — Therefore they that were scattered abroad went every where preaching the word. (quoted/named/in substance as explained in scriptures.md)
+- Acts 8:5 — Then Philip went down to the city of Samaria, and preached Christ unto them. (quoted/named/in substance as explained in scriptures.md)
+- Acts 8:6 — And the people with one accord gave heed unto those things which Philip spake, hearing and seeing the… (quoted/named/in substance as explained in scriptures.md)
+- 2 Timothy 2:15 — Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the… (quoted/named/in substance as explained in scriptures.md)
+- John 4:18 — For thou hast had five husbands; and he whom thou now hast is not thy husband: in that saidst thou truly. (quoted/named/in substance as explained in scriptures.md)
+- Acts 8:7 — For unclean spirits, crying with loud voice, came out of many that were possessed with them: and many… (quoted/named/in substance as explained in scriptures.md)
+- Joshua 1:5 — There shall not any man be able to stand before thee all the days of thy life: as I was with Moses, so I… (quoted/named/in substance as explained in scriptures.md)
+- 2 Kings 10:1 — And Ahab had seventy sons in Samaria. And Jehu wrote letters, and sent to Samaria, unto the rulers of… (quoted/named/in substance as explained in scriptures.md)
+- 2 Kings 10:12 — And he arose and departed, and came to Samaria. And as he was at the shearing house in the way, (quoted/named/in substance as explained in scriptures.md)
+- 2 Kings 10:17 — And when he came to Samaria, he slew all that remained unto Ahab in Samaria, till he had destroyed him,… (quoted/named/in substance as explained in scriptures.md)
+- Acts 8:9 — But there was a certain man, called Simon, which beforetime in the same city used sorcery, and bewitched… (quoted/named/in substance as explained in scriptures.md)
+- Genesis 30:30 — For it was little which thou hadst before I came, and it is now increased unto a multitude; and the LORD… (quoted/named/in substance as explained in scriptures.md)
+- Acts 8:10 — To whom they all gave heed, from the least to the greatest, saying, This man is the great power of God. (quoted/named/in substance as explained in scriptures.md)
+- Acts 8:11 — And to him they had regard, because that of long time he had bewitched them with sorceries. (quoted/named/in substance as explained in scriptures.md)
+- Acts 8:12 — But when they believed Philip preaching the things concerning the kingdom of God, and the name of Jesus… (quoted/named/in substance as explained in scriptures.md)
+- Acts 8:14 — Now when the apostles which were at Jerusalem heard that Samaria had received the word of God, they sent… (quoted/named/in substance as explained in scriptures.md)
+- Luke 4:14 — And Jesus returned in the power of the Spirit into Galilee: and there went out a fame of him through all… (quoted/named/in substance as explained in scriptures.md)
+
+## Key quotes
+- "No promised land is empty."
+- "Everything God called you to do requires a fight."
+- "The serpent is no longer a serpent; he is now a dragon."
+- "Every territory is taken on the altar of prayer."
+- "You cannot take a territory with your grammar and money."
+- "A Samaritan is a crossbreeding between the original Jew and the non-Jew."
+- "When you grab the spirit upon the father, the method of the father will submit easily."
+- "Samaria is a place of high places where men are loyal to different gods."
+- "The gospel is simple. It is Samaria system that makes people believe that prayer here and there is what brings testimony."
+- "The power you need to demolish every satanic hierarchy that is high is the simplicity of the gospel."
+- "Christianity is not religion. It is the very life of divinity that is meant to be revealed through humanity."
+- "Satan doesn't have power, but his scheme is very strong."
+- "Don't joke with a genuine prophet; their words are very terrible."
+- "The principle of God is small to big."
+- "Nothing big starts big."
+- "If you must deal with Samaria, believe in the simplicity of the word."
+- "It is enough that Jesus died, and He died for me."
+- "Some seminaries are cemeteries, because people with fire went there and came out dead."
+- "Do not carry language that is not in the Bible."
+- "God has never been stagnant. Do not stand in His way in this season."
+- "Jehu is the only oil Samaria cannot stand, even in the old covenant."
+- "The spirit of witchcraft is that spirit that does not make anybody see greatness in himself. Others will be using your strength for their own gain."

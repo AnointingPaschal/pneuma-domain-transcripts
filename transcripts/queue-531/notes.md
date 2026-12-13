@@ -1,0 +1,27 @@
+# Notes — The Burden for the Cities (Queue 531)
+- Video 07Z9KzXa6RY, uploaded 21 September 2025, duration 02:34:58, title "SUNDAY 1ST SERVICE WITH APOSTLE BORNGREAT CLEMENT", category Sunday Service. The display title is the topic he announced at 34:14, "the burden for the cities", because the video title gives no topic.
+- Speaker: Apostle Borngreat Clement. Evidence: the title names him; he self-identifies at 53:46, "That's why I'm born great… God changed my name to that", and at 01:18:13 a girl in his illustration shouted, "I'm a daughter of Apostle Borngreat"; he is the set man prayed for at 2:20–2:27, speaks of Pneuma Domain, his 6 a.m. prayer and 130-day fast, Callista's campus work, buying the church coaster, starting the church on a 60-by-100 plot, directing Pastor Dave before the second service he will preach, and celebrating his wife Pastor Rhema at the close. No other teacher appears.
+- Teaching start 27:50: "You know, I have come to know God: you do not come to God religiously; you come to God spiritually." Introductory teaching on coming to God spiritually, study, calling and fellowship precedes the topic announcement at 34:14.
+- Teaching end 02:19:18: "Taking territory is not by assumption. If you like, go to a seminar; you will still go, but you will be frustrated. The three years ahead of seminary, you will not want to go, because you have been going, and the result is in staying in the place of burden." An earlier "I am done" at about 02:11:45 is not the end; he recaps and continues, with led prayer at 02:12:31–02:13:18 skipped and teaching resuming at 02:13:19. No teaching follows 02:19:18.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality: worship stretch fragmented; teaching stretches comparatively clear Nigerian English and Pidgin with frequent mishearings of names, places and figures. [unclear] count: 72 (including one [Name unclear]).
+
+## Skipped segments (not transcribed)
+- 0:00–0:11 — Scripture reading aloud before prayer (1 Chronicles 16:8-9 in substance).
+- 0:12–3:18 — Led opening prayer, including prayer for the set man (Acts 3:19 and Proverbs 23:18 in substance inside the prayer).
+- 3:37–23:00 — Worship singing ("Lamb upon the throne", "Mighty warrior", "You are so great").
+- 23:00–26:36 — Worship leading and exhortation over music, with "Precious name" singing; treated as worship exhortation before teaching (the one borderline call: the voice may already be the preacher's).
+- 26:55–27:47 — Opening prayer before the word, then seating and clapping instructions.
+- Declarations and prophecies inside the teaching, skipped with teaching kept around them: 33:59–34:10 and 39:08–39:14 declarations; 44:35–44:37, 45:57–46:00, 47:07–47:20, 49:00–49:02, 50:14–50:32, 01:06:15–01:06:27 and 01:16:35–01:16:37 declarations; 56:14–56:33 and 57:40–57:47 led call-and-response declarations; 01:23:41–01:24:13 declaration over the congregation; 01:27:44–01:27:49 and 01:37:55–01:37:58 brief declarations; 01:40:52–01:41:04 "city taker" chant; 01:43:51–01:44:31 led congregational declaration (his teaching wording kept, repetition omitted); 01:48:47–01:49:08 prophecy to individuals about account details before 6 p.m.; 01:59:44–01:59:46 "I pray for you"; 02:00:27–02:00:49 discernment prophecy over 19 people; 02:02:17–02:02:27 territory declaration.
+- 01:39:09–01:39:56 — Congregational singing, "Take your burden to the Lord and leave it there"; the teaching point around it is kept.
+- 02:09:40–02:09:47 — Congregational singing of the adapted expansion line.
+- 02:12:31–02:13:18 — Led prayer for burden for family, nation and economy.
+- 02:19:19–02:21:37 — Led prayer for burden, with music.
+- 02:21:38–02:22:08 — Announcements and instructions for the second service.
+- 02:22:08–02:34:57 — Ministration, prophecy and declarations to individuals, worship singing, healing and financial-burden declarations, Numbers 6:24-25 benediction in substance, greetings, celebration of Pastor Jude and Pastor Rhema, and first-timers' invitation. No teaching in this stretch.
+- Audience responses throughout (amen, yes sir, applause, congregation repeats and call-and-response answers) removed everywhere; his own "Say amen" kept sparingly.
+
+## Gaps and uncertainties
+- 72 [unclear] markers remain where words, names, places or figures were truly unintelligible; see corrections.md.
+- Isaiah 22:1 was mentioned only as a candidate reference and not read, so it is not listed as used. "Burden of Ethiopia" at 01:00:58 was a phrase with no chapter named; Isaiah 18:1, the Ethiopia oracle, does not open with "burden", and the discrepancy is flagged rather than resolved. Jeremiah 33 was named in passing as an example of referencing, with no verse quoted or explained, so it has no scripture entry. Jude 1:20 was used jokingly to the projectionist Jude. Psalm 87:5 is in substance and may be conflated with verse 4. Moses' blessing of Ephraim was given with no reference; Deuteronomy 33:17 is the identified text, flagged as uncertain.
+- Jacob's years with Laban were given as twenty-one where Genesis 31:41 says twenty, kept as spoken. Figures kept as heard include the 632,000 caterpillar charge, the coaster at about 23 million, cement and land figures, 130-day fast, and nine years connected to Living Faith; names and places kept as heard include Callista Maris, Ibagua, Umakashi, Marvelous Store, General Moyo and Kuje.
+- One unintelligible fragment at 01:54:42–01:54:48 was omitted as incomplete, its sense covered by the surrounding teaching.

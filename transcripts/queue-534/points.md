@@ -1,0 +1,130 @@
+# Notable Points — The Fruitful Heart: Cultivating a Good Heart
+Speaker: Apostle Borngreat Clement · Uploaded 25 September 2025 · Preaching 23:54 – 02:36:34
+
+## Points
+- **Closing the series** — The Apostle draws a curtain on weeks of teaching on cultivating a kingdom heart, turning to the fourth heart in the parable of the sower: the fruitful heart, the good ground of Luke 8:8 and the honest and good heart of Luke 8:15.
+- **The heart God gave** — Ezekiel 36:26 promises a new heart and a new spirit, the stony heart removed and a heart of flesh given; the kingdom investment can only be run by a good heart, and a stony heart cannot run what the heart of flesh is meant to run.
+- **The seed is the word** — Luke 8:11 says the seed is the word of God; most results not seen in the kingdom are not because God cannot do miracles, but because of the condition of the heart receiving the word, and God's instructions are embedded in His word.
+- **No one was born with a good heart** — Nobody was born with a good heart; environment and what a person passes through shape it, and a good heart that is not maintained can go back to fallow ground, so it must be cultivated and guarded with all diligence.
+- **Keeping the word with patience** — The honest and good heart hears the word, keeps it, and brings forth fruit with patience; patience is not a gift of the Spirit but the fruit of the recreated human spirit.
+- **Training the human spirit** — There is a spirit in man, and it is trained by study, meditation, and praying in the Holy Ghost, which edifies and builds the believer; the word is retained by voicing and meditating on it again and again, the way a trained mind keeps malice.
+- **Follow on to know** — The heart is transformed by following on to know the Lord, feeding daily on teaching and the word, rather than by one encounter.
+- **Heart, earth and air are wombs** — The heart is a womb, the soil is a womb, and the air is a womb; what is sown into them is stored and later produced, which is why words, seeds and programming matter.
+- **Belief, not perfection** — Abraham believed God and it was counted to him for righteousness, and David was a man after God's heart, not because either was perfect in character but because of belief and sincerity; no matter what is happening, do not take God out of your equation.
+- **Man cannot change himself** — It is not in a man to direct his steps or change himself; God works in the believer both to will and to do of His good pleasure, and He kept even Abimelech from sinning, so keeping is God's work, not brain or carefulness.
+- **The Holy Spirit causes obedience** — Ezekiel 36:27: God puts His Spirit within and causes His people to walk in His ways; the Spirit is not merely marking steps or checking wrongs, and empowerment comes by yielding — acknowledge Him, communicate with Him, and release faith.
+- **The grace factor** — No matter a man's eloquence or Bible knowledge, there is a factor called grace, and when it is on a man, that man cannot be stopped.
+- **Apostolic men are lovers of prayer** — Teaching and prayer are the core of apostolic ministry; the apostles gave themselves to prayer and the word, and a genuine private altar regulates public speech, so public prayer is brief.
+- **Faith and thanksgiving in prayer** — Believe that you have received, and prayer becomes thanksgiving; Jesus thanked the Father at Lazarus' tomb and over the loaves, and the bread multiplied in the disciples' hands, because God works through our hands.
+- **Moral instruction cannot last** — Self-righteousness and moral instruction cannot sustain holiness; Jacob took the blessing yet struggled because of his heart, and mothers must not divide siblings but can start a new generation.
+- **Liberty under His lordship** — Where the Spirit of the Lord is permitted to be Lord, there is liberty; the steps of the righteous are ordered by the Lord, and submission and covering are not weakness.
+- **The earth is a womb with an ear** — Jeremiah spoke to the earth against Coniah, and what was programmed into the soil held him childless and unprospering; elements can be programmed, so believers must know how to pray and counter what is used against them.
+- **Do not fight a brother's wife** — Those who fight a brother's wife sow a seed early and do not end up a good wife anywhere; do not be in a hurry to talk about where you have not been.
+- **The Lord is in me** — Jeremiah 20:11 is read today as the Lord in the believer as a mighty terrible one; persecutors stumble, do not prevail, are ashamed, do not prosper, and face everlasting confusion, so pity enemies rather than wasting resources cursing the already cursed.
+- **No ready-made good ground** — There is no ready-made ground anywhere; every man's ground was cultivated, by accommodating people and being patient with God, with yourself, and with people, while echoing and stirring the word daily in prayer.
+- **Psalm 51 and blotting** — David's cry to blot out transgressions is histopathology language: tiny tissue is dabbed, not washed, or it is lost; the regenerated spirit is new, but the soul's memories and condemnation are blotted out gradually as God's word comes in, so be patient and refuse comparative holiness.
+- **Settled with God** — David settled with the One he had sinned against, choosing God's punishment over Satan's and men's, because God's mercy would be invoked; men may never forgive, so stop worrying about men.
+- **Truth in the inward parts** — God desires truth in the hidden part, and that truth is the source of wisdom; wisdom is the principal thing and teaches honour and how to stay out of trouble.
+- **Read with dispensation consciousness** — David was not born again when he prayed that God would not take His Holy Spirit from him; the believer already has the Spirit dwelling within, who never leaves, so read the Bible asking to whom and for what purpose it was written.
+- **Teach transgressors in love** — Do not use what you passed through to condemn people; convert them in love and teach them their sins are forgiven, past, present and future.
+- **The rod of correction** — Foolishness is bound in the heart of a child, and the rod that drives it out is doctrinal teaching from God's word; the cleansing water of the word purifies those who stay in the fold and keep drinking.
+- **How to cultivate a good heart, one** — Avoid bitterness and unforgiveness by forgiving in advance, so that when offence comes the wound is not there.
+- **How to cultivate a good heart, two** — Rejoice always and remain in thanksgiving, with genuine brotherly love that checks on one another and covers each other's gaps.
+- **How to cultivate a good heart, three** — Maintain holiness and a good heart and let go of offence; Ahithophel and Absalom, bitter against David, both died by hanging, as did Judas and Haman, and today bitterness hangs shops, destinies and ministries and blocks God's word.
+- **Honesty in work and ministry** — Maintain honesty and integrity in delivery, contracts and administration; it is better to have integrity with ten customers than to pin down ten thousand and lose them all, and Moses needed Jethro's administration so ministry is not built around one man.
+- **Build men quickly** — Freely you have received, so build men quickly and hide nothing, as Paul taught house to house; people then grow and solve others' problems.
+- **God searches the heart** — The heart is deceitful above all things, and only the Lord who searches the heart and tries the reins can know it and give every man according to his ways and the fruit of his doings.
+- **A circumcised, malleable heart** — The self-defensive heart hides from scrutiny and coils around small things to keep the word out; unless the heart is circumcised and yielded, it will never make God's word fruitful.
+- **Sincerity before perfection** — David and Abraham were not perfect in character but sincere in heart, while Samson died with his enemies through pride; it is not perfection God demands first, it is sincerity, and God transforms the sincere heart.
+- **Keep, retain, recite the word** — People with good hearts keep the word in the corridors of the heart and meditate on it again and again, rejoicing in all situations, until it germinates on good soil.
+- **The mirror of the word** — As a man beholds his face in a glass and forgets it when he turns away, so the believer must maintain and meditate on the word to retain its reality when facing his situation.
+- **Fruit at the end** — Harvest happens only at the end of the planting season and no plant starts by bearing fruit; be patient with God, with yourself and with people, become a living epistle whose good works glorify Jesus, and persevere to the end to reap fruit.
+
+## Scripture references
+- Luke 8:8 — other fell on good ground and bore fruit an hundredfold (named and quoted)
+- Ezekiel 36:26 — a new heart and a new spirit, stony heart removed (named and quoted)
+- Luke 8:11 — the seed is the word of God (named and quoted)
+- John 1:14 — the Word made flesh (quoted in substance)
+- Proverbs 4:23 — keep thy heart with all diligence (quoted in substance)
+- Hosea 6:3 — follow on to know the Lord (quoted; reference as spoken garbled)
+- Luke 8:15 — honest and good heart, keep the word, fruit with patience (named and quoted)
+- Galatians 5:22-23 — the fruit of the Spirit (named and quoted in part)
+- Job 32:8 — there is a spirit in man (quoted)
+- 1 Corinthians 14:4 — praying in the Spirit edifies oneself (quoted in substance)
+- Matthew 6:34 — sufficient unto the day is the evil thereof (quoted in substance)
+- John 17:14-16 — in the world but not of the world (quoted in substance)
+- 1 Samuel 13:14 — David, a man after God's own heart (quoted in substance)
+- Isaiah 41:8 — Abraham my friend (quoted in substance)
+- Romans 4:3 — Abraham believed God, counted for righteousness (named and quoted)
+- Psalm 119:130 — the entrance of thy words giveth light (quoted)
+- Jeremiah 10:23 — it is not in man that walketh to direct his steps (named and quoted)
+- Philippians 2:13 — God worketh in you both to will and to do (quoted in substance)
+- Ezekiel 36:27 — I will put my Spirit within you and cause you to walk in my statutes (named and quoted)
+- Genesis 20:6 — God withheld Abimelech from sinning (quoted in substance)
+- Acts 17:28 — in him we live, and move, and have our being (quoted)
+- Acts 6:3-4 — apostles give themselves to prayer and the ministry of the word (quoted in substance)
+- Jeremiah 33:3 — call unto me, and I will answer thee (quoted)
+- Mark 11:24 — believe that ye receive them, and ye shall have them (named and quoted)
+- John 11:41-42 — Father, I thank thee that thou hast heard me (quoted in substance)
+- Matthew 14:19-21 — the loaves blessed, broken and multiplied (quoted in substance)
+- Psalm 37:23 — the steps of a good man are ordered by the Lord (quoted in substance)
+- 2 Corinthians 3:17 — where the Spirit of the Lord is, there is liberty (quoted)
+- 1 Peter 1:23 — born again of incorruptible seed (quoted in substance)
+- Luke 18:1 — men ought always to pray (quoted in substance)
+- Jeremiah 22:28-30 — Coniah cast out, written childless, not prospering (named and quoted)
+- Jeremiah 20:11 — the Lord is with me as a mighty terrible one (named and quoted; first said as 20:23, corrected)
+- Psalm 37:25 — I have not seen the righteous forsaken (quoted in substance)
+- Psalm 121:4 — he that keepeth Israel shall neither slumber nor sleep (quoted in substance)
+- Psalm 23:1 — the Lord is my shepherd, I shall not want (quoted in substance)
+- Psalm 51:1-13 — mercy, blotting out transgressions, clean heart, joy restored, teaching transgressors (named and quoted verse by verse)
+- Colossians 2:14 — blotting out the handwriting of ordinances (quoted)
+- Proverbs 4:7 — wisdom is the principal thing (quoted in substance)
+- Hebrews 13:5 — I will never leave thee, nor forsake thee (quoted in substance)
+- Proverbs 22:15 — foolishness bound in the heart of a child, rod of correction (named and quoted)
+- Psalm 119:9 — cleansing his way by taking heed to the word (quoted in substance)
+- Romans 8:37-39 — more than conquerors, nothing shall separate us (quoted in substance)
+- Matthew 27:5 — Judas hanged himself (quoted in substance)
+- Esther 7:9-10 — Haman hanged on the gallows he prepared for Mordecai (quoted in substance)
+- Matthew 11:2-3 — John in prison asking if Jesus was the one to come (quoted in substance)
+- Jeremiah 17:9-10 — the heart deceitful, the Lord searches the heart (named and quoted)
+- Philippians 4:19 — my God shall supply all your need (quoted in substance)
+- Exodus 18:17-23 — Jethro's counsel on appointing judges (quoted in substance)
+- Acts 20:20 — Paul kept back nothing, teaching house to house (quoted in substance)
+- Deuteronomy 30:6 — the Lord will circumcise thine heart (quoted in substance)
+- Psalm 51:17 — a broken and contrite heart (quoted in substance)
+- Philippians 4:4 — rejoice in the Lord alway, and again I say, rejoice (quoted)
+- James 1:23-25 — beholding his face in a glass, a doer of the work (named and quoted in substance)
+- 2 Corinthians 3:2-3 — living epistles written not with ink but with the Spirit (quoted in substance)
+- Matthew 5:16 — let your light shine, men see your good works and glorify your Father (quoted in substance)
+
+## Key quotes
+- "The kingdom investment can only be run by a good heart."
+- "Most of the results we have not seen in the kingdom are not because God is not able to do miracles."
+- "The instructions of God are embedded in His word."
+- "You are still living in the flesh, but you are not meant to operate in the flesh."
+- "God did not born anybody with a good heart; nobody was born with a good heart."
+- "A good heart that is not maintained can go back to fallow ground."
+- "Patience is not a gift of the Spirit; it is the fruit of the recreated human spirit."
+- "Your heart is a womb. The soil is a womb. The air is a womb."
+- "No matter what is happening to you per time, do not take God out of your equation."
+- "The ability to change yourself is not in you; it is not in a man to change himself."
+- "There is a factor called grace. When it is on a man, you cannot stop that man."
+- "If you talk too much in public, you do not have a private altar."
+- "Moral instruction cannot last forever."
+- "Wherever the Spirit of the Lord is permitted to be the Lord, there is liberty."
+- "Submission is not weakness."
+- "The earth is a womb, and it has an ear."
+- "Don't be in a hurry to talk about where you have not been."
+- "There is no ready-made ground anywhere in the world. Every ground that every man has, they cultivated it."
+- "No heart was born good. The human heart, left to itself, will never produce the God kind of fruit."
+- "When you are reading your Bible, read with a consciousness of dispensation."
+- "Every sin is worth forgiving. If it's worth coming your way, then it's worth forgiving."
+- "Bitter people die by hanging."
+- "People hang their destiny by being bitter."
+- "God's word can no longer come into a bitter heart."
+- "Unless your heart is circumcised, it will never make God's word fruitful in your life."
+- "It is not perfection God demands first. It is sincerity."
+- "To keep the word is to retain it in the corridors of your heart and meditate upon it again and again and again."
+- "Harvest happens only at the end of the planting season. You don't harvest from day one that you plant."
+- "You need patience with God. You need patience with yourself, and you need patience with people."
+- "No plant ever starts with bearing fruit. Therefore, to reap fruit, you must persevere to the end."

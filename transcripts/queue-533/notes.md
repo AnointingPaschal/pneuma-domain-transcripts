@@ -1,0 +1,21 @@
+# Notes — Remaining in Victory: The Whole Armour of God (Queue 533)
+- Video 7yECTKZEcrI, uploaded 22 September 2025, duration 03:06:59, title "HEALING AND PROPHETIC SERVICE WIYH APOSTLE BORNGREAT CLEMENT", category Healing & Prophetic. The display title is derived from the teaching content, remaining in victory through the whole armour of God from Ephesians 6, because the video title gives no topic.
+- Speaker: Apostle Borngreat Clement. Evidence: the title names him; the opening prayer speaker at 03:10 stands "under the grace, the anointing upon my father, Apostle [name garbled]", and the teacher from 32:25 preaches his own Monday warfare series, speaks of "this ministry", the vision of Pneuma Domain to unveil the power of Christ and give life, his medical background, foundation school and Thursday teaching, Domain Voice choir, and at 02:55:18-02:55:21 says "that's Borngreat" of himself. No other teacher appears.
+- Teaching start 32:25: "You can have your seat. Ephesians chapter 6, verse number 10." It follows opening prayer, praise and worship, worship exhortation, thanksgiving and a pre-message prayer.
+- Teaching end 02:56:54: after a "to be continued" pause at 02:55:35, teaching resumes with the weapons recap and unity against principalities, closing that those who will not come down from pride "will not be blessed", before led prayer and ministration for children begin at 02:56:55. No teaching follows.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality: Nigerian English and Pidgin with frequent mishearings of names, places, Greek terms and illustrations; worship and ministration sections fragmentary. [unclear] count: 52.
+
+## Skipped segments (not transcribed)
+- 00:00-03:20 — Opening prayer of thanksgiving and declaration by a speaker ministering under his father the Apostle.
+- 03:30-17:16, 18:04-28:58 and 30:03-31:56 — Praise and worship singing; 17:17-18:03 worship exhortation and 28:59-29:57 thanksgiving exhortation over music; 31:57-32:24 closing prayer before the message.
+- Prophecies and declarations inside the teaching, skipped with teaching kept around them: 53:19-53:45 clay-pot and family deliverance prophecy; 01:10:28-01:10:53 financial declaration to an individual; 02:05:40-02:06:00 declaration over aroma, business and career; 02:18:10-02:18:30 activation declaration over memory and dreams; 02:20:23-02:20:25 brief declaration; 02:30:09-02:30:37 healing and eyes declaration; 02:51:00-02:51:24 led prayer and declaration inside the holy-living point.
+- Led-confession repeats and congregational movement around 46:53-48:34 removed; his teaching statements and own-voice declarations retained.
+- 02:02:06-02:03:53 and 02:28:03-02:28:46 — Congregational songs inside the teaching.
+- 02:16:56-02:17:29 — Recitation of personal bank account numbers, omitted as non-teaching personal identifiers; the teaching point about knowing your account is retained without numbers.
+- 02:56:55-03:06:51 — Led prayer and declarations for children and students, repeat-after-me prayers, oil ministration, individual impartation, closing recovery declarations and first-timer call. Deuteronomy 28:13 and Isaiah 54:13 (cited as Isaiah 61) occur there and are not teaching scriptures, though Isaiah 54:13 was also named in the teaching reference list.
+- Audience responses throughout (amen, applause, congregation repeats and call-and-response answers) removed everywhere.
+
+## Gaps and uncertainties
+- 52 [unclear] markers remain where words, names or places were truly unintelligible; see corrections.md. This is a long service with many illustrations, names and Pidgin asides.
+- Exodus 12 was announced as "Exodus chapter 7" for the Passover lamb; the true reference is kept. Isaiah 54:13 was cited as Isaiah 61 in the closing prayer. Acts 17:23 (Athens) and Acts 14:12 (Lystra) were merged in speech and are kept separate. Jeremiah 3:15 "pastors" was spoken as "teachers". The Samaritan woman illustration's "Jesus came as the seventh" is a sense decode of a garbled caption.
+- Figures and claims kept as spoken include the tigers in the bushmen illustration (African context suggests lions, but he repeats "tiger"), Mama's age given as both seventy-seven and seventy-one, Hosea's wife returning four times, and salary and account figures in illustrations.

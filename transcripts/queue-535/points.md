@@ -1,0 +1,125 @@
+# Notable Points — God's System of Answered Prayers: The Supply of the Spirit
+Speaker: Apostle Borngreat Clement · Uploaded 28 September 2025 · Preaching 13:08 – 02:45:46
+
+## Points
+- **A wave that requires a template** — The worship ministry has shifted, and those rushing into ministry without the template will copy style and nothing will happen. A cloned atmosphere of anointing converts a persecutor, as Saul was knocked down on the Damascus road and rushed to Naioth only to prophesy and forget the evil he came to do (Acts 9:4; 1 Samuel 19:23-24).
+- **Come malleable** — There is no big man in the house of God. Jeremiah 33:1-3 is announced as the text: God came to Jeremiah a second time in prison to talk, not immediately to release him, as though He was not aware of the prison. What is written, head and not tail (Deuteronomy 28:13), is superior to what a man passes through.
+- **Growth, gifts and servicing** — Those who ought to be teachers still desire milk (Hebrews 5:12), because God has a growth system. Gifts and calling are without repentance (Romans 11:29), so a gifted man can work independent of God; the human spirit must be serviced like engine oil or the brand-new car knocks. Put your own name in Acts 10:38 and go about doing good.
+- **Prison does not close the supply** — Joseph's gifting worked in Potiphar's house and prison because his heart was free of bitterness (Genesis 39:21), and Jeremiah produced results in prison. Stay in the "but" of Psalm 34:19, and let the evidence of Christ's death for sinners (Romans 5:8) answer every evidence against you. The king, not Potiphar, sent for Joseph when the word that tried him came (Psalm 105:17-20).
+- **Triumph, gathering and excess love** — God always causes us to triumph (2 Corinthians 2:14); if God be for us, who can be against us (Romans 8:31); persecutors stumble before the mighty terrible One (Jeremiah 20:11). They shall surely gather (Isaiah 54:15), so do not pray against Scripture. Jesus cried forsaken (Matthew 27:46) so believers are accepted in the Beloved (Ephesians 1:6-7): herein is love, not that we loved God, but that He loved us (1 John 4:10).
+- **Grace restores Peter** — Faith comes by hearing (Romans 10:17). Peter went back to fishing (John 21:3) and had denied Jesus as the cock crowed (Matthew 26:75), yet Jesus committed the church to him. The gospel of grace is not attack, and Moses returning with a rod could not be killed by the palace that fed him.
+- **There is a He inside you** — Greater is He that is in you (1 John 4:4). The true husband within is that He; activate the main husband and fake spirit husbands will not come in. Humble yourself and pray (2 Chronicles 7:14), pray always and not faint (Luke 18:1), and believe He will never leave nor forsake you (Hebrews 13:5; Deuteronomy 31:8) even when heaven seems silent.
+- **Patience instead of fake life** — The whole of Jerusalem came to John without a sign (Matthew 3:5); patience turned a forest into a city. Fake eyelashes, fake houses and loans for SUVs to impress juniors are a competitive, fake life. Stay within your means and do not promote yourself beyond the ranking you carry.
+- **God's system of answered prayers** — Jeremiah 33:1-3 is opened as part one: God assures an answer and great and mighty things, but does not answer in the expected form or by immediate release. Peter was released when brethren prayed (Acts 12:5), the physician needs his own oil (Luke 4:23), and Naaman nearly missed his answer through a preconceived format (2 Kings 5:11). Men are one of God's systems of answer.
+- **The answer is the Provider** — God does exceeding abundantly (Ephesians 3:20), rivers flow from the belly (John 7:38), and the filling is the Spirit, not a cup (Ephesians 5:18). A father gives no scorpion for an egg; how much more shall the heavenly Father give the Holy Spirit to them that ask (Luke 11:11-13). God's answer is not things but Himself, as He gave His Son (John 3:16).
+- **The Holy Spirit answers how** — Gabriel greeted Mary (Luke 1:28), promised a son (Luke 1:31), and answered her how with the Holy Ghost overshadowing her (Luke 1:34-35). He is not fire only but a gentle, sweet person; befriending Him with sweet words opens hearing, knowing and doing. The supply comes in the sevenfold operations of Isaiah 11:2, according to calling, wiring and office.
+- **Supply according to office** — Daniel's supply was the fear of the Lord upon the lions (Daniel 6:22); Samson's was might with the jawbone (Judges 15:15), his seven locks picturing what Adam lost (Judges 13:5) and the Lamb regained (Revelation 5:12). Do not fake an office whose battle you cannot survive, and do not jump: ordination follows years of systematic, addicted, complainless following.
+- **Fathers, honour and the sword supplied** — Youth has strength and wisdom, but a season comes when wisdom rises and strength goes, so partner with fathers as catapults and feathers. The causeless curse shall not come (Proverbs 26:2) on those who honour parents and masters. David needed no sword of Saul, because Goliath's own sword was supplied (1 Samuel 17:51).
+- **Fatherhood without erasing the gap** — Paul named Timothy beside himself (Philippians 1:1-2) without making the son greater than the father, and call no man father (Matthew 23:9) was spoken to Pharisees, not against structure. Seed does not help the man of God; Paul had all and abounded (Philippians 4:18), and giving upward affiliates the giver with the rank so his own growth is supplied.
+- **My God shall supply** — Philippians 4:19 is the pile-up of supply on the father's head, released as Isaac blessed after the venison (Genesis 27:4) to the son who steps in. Do not let discouragement weaken you at injury time, for He that began a good work will perform it (Philippians 1:6). God still uses men after His heart (1 Samuel 13:14) and goes to a Zacchaeus house (Luke 19:5) while critics comment.
+- **Corporate prayer supplies the Spirit** — Philippians 1:19: salvation as release from prison comes through your prayer and the supply of the Spirit of Jesus Christ, supplied across distance to people, homes and territories. The dominion mandate (Genesis 1:28) is for man, black or white. Joseph's wisdom made him prime minister (Genesis 41:39); Gehazi merchandised the gift and inherited nothing (2 Kings 5:27).
+- **The promise and the promises** — The promise of my Father (Luke 24:49), singular with the definite article, is the Holy Ghost Himself. The promises of God (2 Corinthians 1:20), plural, are Scripture verses. Vessels in a great house differ in material (2 Timothy 2:20), so man pass man and the humble receive. Simeon and Anna prayed a Messiah in without technology (Luke 2:37).
+- **Suddenly and the system of sound** — Suddenly there came a sound from heaven (Acts 2:2-4): suddenly belongs to God's camp, not only to problems. Sound is heaven's original vibration, and territories affiliated to satanic altars carry another frequency, against Enoch who walked with God and was taken (Genesis 5:24). Behold, all things are become new (2 Corinthians 5:17), seen through the Bible-scope.
+- **The house filled before men** — The sound filled all the house before it sat upon men, so walls, homes, cars and territories carry saturation and weary people are recharged on return, while secular music can fill a home with a wrong atmosphere. Prayer-incense ascends (Revelation 8:3-4), secret-place abiding covers a nation (Psalm 91:1), and handkerchiefs from Paul carried healing (Acts 19:11-12).
+- **Continual filling, not fearful prayer** — Peter raised the lame man (Acts 3:6), then fear came when the fuel went down. Be filled with the Spirit (Ephesians 5:18) and pray always (Luke 18:1). Their fearful prayer named the kings gathered against Christ (Acts 4:26), yet God sent no warrior angels; He filled them again, shook the place, and they spoke (Acts 4:29-31). Man is God's method: there is a Samuel to meet (1 Samuel 16:13).
+- **Generate, fetch, pile up in secret** — Some empty themselves with no source to fetch from because of pride. Believe God and His prophets (2 Chronicles 20:20), work on your belief system, and pile up supply in rejection and secret seasons, as the rejected choir minister, the professorship battle and the herbalist's son illustrate. Mercy is higher than judgment now (1 Kings 18:38): we are interested in converting men, not in their dying.
+- **Samaria preview and shorten the distance** — Samaria is not a town but a system, from Eve questioning her Creator (Genesis 3:6) to the woman at the well (John 4:19), the sorcerer bewitching the town (Acts 8:9) and Philip preaching there (Acts 8:5). The highest God can do between you and your prosperity is shorten the distance between you and the anointed; self-dependence is the problem, and correspondence relationship is not enough.
+
+## Scripture references
+- Acts 9:4 — Saul, Saul, why persecutest thou me (quoted in substance)
+- 1 Samuel 19:23-24 — Saul prophesying at Naioth in Ramah (quoted in substance)
+- Jeremiah 33:1-3 — call unto me, and I will answer thee (named and quoted)
+- Deuteronomy 28:13 — head, and not the tail (quoted in substance)
+- Hebrews 5:12 — ought to be teachers, still desiring milk (quoted in substance)
+- Romans 11:29 — gifts and calling without repentance (named as Romans 11:28-29)
+- Acts 10:38 — anointed with the Holy Ghost and with power (named and personalised)
+- Genesis 39:21 — the Lord was with Joseph in prison (quoted in substance)
+- Psalm 34:19 — many are the afflictions of the righteous, but (quoted in substance)
+- Romans 5:8 — while we were yet sinners (quoted in substance)
+- Psalm 105:17-20 — the word of the Lord tried Joseph (named as Psalm 105)
+- 2 Corinthians 2:14 — always causeth us to triumph (quoted in substance)
+- Romans 8:31 — if God be for us (quoted in substance)
+- Jeremiah 20:11 — the Lord is with me as a mighty terrible one (named)
+- Isaiah 54:15 — surely they shall gather together (quoted in substance)
+- Matthew 27:46 — My God, my God, why hast thou forsaken me (quoted in substance)
+- Ephesians 1:6-7 — accepted in the Beloved (named)
+- 1 John 4:10 — herein is love, not that we loved God (named as 1 John 4, verse 8 asked, verse 10 quoted)
+- Romans 10:17 — faith cometh by hearing (quoted in substance)
+- John 21:3 — Peter returning to fishing (named as John 21, in substance)
+- Matthew 26:75 — Peter denied, the cock crowed (quoted in substance)
+- 1 John 4:4 — greater is he that is in you (named and quoted)
+- 2 Chronicles 7:14 — if my people humble themselves and pray (quoted in substance)
+- Luke 18:1 — men ought always to pray (quoted in substance)
+- Hebrews 13:5 — I will never leave thee (quoted in substance)
+- Deuteronomy 31:8 — he will not fail thee, neither forsake thee (quoted in substance)
+- Matthew 3:5 — Jerusalem and Judea went out to John (quoted in substance)
+- Acts 12:5 — Peter kept in prison, prayer made by the church (quoted in substance)
+- Luke 4:23 — Physician, heal thyself (quoted in substance)
+- 2 Kings 5:11 — Naaman's preconceived format (quoted in substance)
+- Ephesians 3:20 — exceeding abundantly above all we ask (quoted in substance)
+- John 7:38 — out of his belly shall flow rivers (quoted in substance)
+- Ephesians 5:18 — be filled with the Spirit (quoted)
+- Luke 11:11-13 — how much more shall your heavenly Father give the Holy Spirit (quoted)
+- John 3:16 — God so loved the world (quoted)
+- Luke 1:28 — hail, thou that art highly favoured (quoted)
+- Luke 1:31 — thou shalt conceive and bring forth a son (quoted)
+- Luke 1:34-35 — the Holy Ghost shall come upon thee (quoted)
+- Isaiah 11:2 — the sevenfold Spirit resting upon him (named)
+- Daniel 6:22 — God shut the lions' mouths (quoted in substance)
+- Judges 15:15 — Samson and the fresh jawbone (quoted in substance)
+- Judges 13:5 — a Nazarite from the womb (quoted in substance)
+- Revelation 5:12 — worthy is the Lamb to receive power and riches (quoted)
+- Proverbs 26:2 — the causeless curse shall not come (quoted in substance)
+- 1 Samuel 17:51 — David cut off Goliath's head with his own sword (quoted in substance)
+- Philippians 1:1-2 — Paul and Timotheus, servants of Jesus Christ (quoted)
+- Matthew 23:9 — call no man your father upon the earth (quoted in substance)
+- Philippians 4:18 — I have all, and abound (quoted in substance)
+- Philippians 4:19 — my God shall supply all your need (quoted in substance)
+- Genesis 27:4 — Isaac and the venison, that my soul may bless thee (quoted in substance)
+- Philippians 1:6 — he that began a good work (quoted in substance)
+- 1 Samuel 13:14 — a man after God's heart (quoted in substance)
+- Luke 19:5 — Jesus at Zacchaeus' house (quoted in substance)
+- Philippians 1:19 — through your prayer, and the supply of the Spirit (quoted)
+- Genesis 1:28 — the dominion mandate (quoted in substance)
+- Genesis 41:39 — none so discreet and wise as Joseph (quoted in substance)
+- 2 Kings 5:27 — Gehazi inheriting nothing (quoted in substance)
+- Luke 24:49 — the promise of my Father (quoted)
+- 2 Corinthians 1:20 — all the promises of God are yea and Amen (quoted)
+- 2 Timothy 2:20 — vessels of gold, silver, wood and earth (quoted in substance)
+- Luke 2:37 — Anna departing not from the temple (quoted in substance)
+- Acts 2:2-4 — suddenly a sound from heaven filled the house (quoted)
+- Genesis 5:24 — Enoch walked with God (quoted in substance)
+- 2 Corinthians 5:17 — behold, all things are become new (quoted in substance)
+- Revelation 8:3-4 — incense with the prayers of the saints (quoted in substance)
+- Psalm 91:1 — the secret place of the most High (quoted in substance)
+- Acts 19:11-12 — handkerchiefs and aprons from Paul (quoted in substance)
+- Acts 3:6 — Peter raising the lame man (quoted in substance)
+- Acts 4:26 — kings of the earth stood up (quoted)
+- 1 Kings 18:38 — fire fell on Carmel (quoted in substance)
+- 1 Samuel 16:13 — Samuel anointing David (quoted in substance)
+- Acts 4:29-31 — the place was shaken, all filled with the Holy Ghost (quoted)
+- 2 Chronicles 20:20 — believe his prophets (quoted in substance)
+- Genesis 3:6 — Eve in the garden (quoted in substance)
+- John 4:19 — the Samaritan woman at the well (quoted in substance)
+- Acts 8:9 — Simon bewitching Samaria (quoted in substance)
+- Acts 8:5 — Philip preaching Christ in Samaria (quoted in substance)
+
+## Key quotes
+- "What is written is superior to what you pass through."
+- "God has a growth system; a pastor is destined to teach you, not just to love you."
+- "Stay in the but atmosphere."
+- "Herein is love: not that we loved God, but that He loved us."
+- "The gospel of grace is not attack."
+- "There is a He inside you; you are not normal."
+- "God's answer is not things; God's answer is Himself."
+- "The Holy Spirit is God's answer to how."
+- "He is not fire only; He is a person, gentle and sweet."
+- "The supply of the Spirit is based on your wiring and your office, so do not fake it."
+- "Seed does not help the man of God; it is God's system to help the giver grow."
+- "The promise of my Father is the Holy Ghost Himself; the promises are verses."
+- "Suddenly belongs to God's camp, not only to problems."
+- "God filled the house before He filled men."
+- "Man is God's method on earth; there is a Samuel to meet."
+- "We are interested in converting men, not in judgment that they should die."
+- "Samaria is not a town; it is a system."
+- "Shorten the distance between you and the anointed."

@@ -1,0 +1,91 @@
+# Notable Points — The Burden for the Cities
+Speaker: Apostle Borngreat Clement · Uploaded 21 September 2025 · Preaching 25:52 – 02:18:45
+
+## Points
+- **Burden and prayer must go together** — Habakkuk, the intercessor of his generation, is the opening text (Habakkuk 3:1-3). Some pray without burden and there is no answer; some carry burden without praying and are only weighed down and depressed. A burden not expressed or channelled into prayer is another disaster, which is why prayer can look as if it is not working.
+- **Burden is God's native language** — As a sentence in Igala confuses those who cannot interpret it, so God communicates without talking by putting a burden on a person. The goal of the teaching is that believers seek burden and that, when burden comes in a season, it is not wasted.
+- **A city can be a person or a career** — The city is not necessarily Lagos; it can be a human being, a stagnated business or a career, such as a master's degree that has dragged for three or four years. Most burdens are lost through complaint and the blame game: instead of transferring it to a supervisor, an uncle or a dead father, take it to prayer, as Bitcoin must be converted into the currency of a nation before it can be spent.
+- **Write the burden down and set an alarm** — A friend's name appearing in the mind is often a burden to pray, not an invitation to rehearse his school record; the man called Sunday was attacked by armed robbers within two weeks of such a prompting. Write it down, set a phone alarm for the prayer time, and intercede, because the unrenewed mind converts burden into rumour and gossip, even about the choir.
+- **The prophetic template is burden** — Isaiah 19, Isaiah 21 and Isaiah 22:1 show a prophet receiving burdens for nations, not merely calling names to solve problems one on one and become a superstar. The original template is warning, intercession and interpreting God's word to align a generation, and there is a repurposing of the prophetic ministry in this revival.
+- **Egypt, the desert of the sea, and transferred burden** — The burden of Egypt came with the Lord riding on a swift cloud and Egypt's idols moved (Isaiah 19:1); the burden of the desert of the sea can come for a nation (Isaiah 21:1). God can also transfer a burden, as Moses' burden was shared with seventy men (Numbers 11:17), and as church members quietly carry the generator and repairs with their own money.
+- **Rumour is witchcraft; Jonah is the warning** — People no longer carry burden; they carry rumour and desire a brother's or a man of God's fall, which is working for Satan. Jonah carried a burden to Nineveh, the people and animals fasted and repented, God's intended judgement was reversed, and Jonah was annoyed and asked to die (Jonah 3:10). Do not become a weapon formed against yourself by cooperating with those waiting for you to fail (Isaiah 54:17), and answer vision reports with life and immortality (2 Timothy 1:10).
+- **Revive Thy work in the midst of the years** — Habakkuk heard God's speech, was afraid, and prayed for revival (Habakkuk 3:2); desire must be converted into burden for souls before the work starts working. The professor whose husband, the first medical doctor in his local government, was fought carried a burden to raise doctors, pharmacists and nurses instead of fighting her husband's people, and her children emerged; pastors must not convert burden into complaining, and girls are to be prayed into greatness.
+- **Gifting and character** — The gifts of God are without repentance (Romans 11:29, cited as 11:28), so a person carries both a gifting and a character, and unrenewed character will ruin the gifting. Killing character is the believer's jurisdiction; God will not do it for him.
+- **Samaria, a cover of spirituality and flesh** — The woman at the well was spiritual yet came to teach God where men ought to worship (John 4:19-20), and Samaria's origin in First Kings (1 Kings 16:24) is previewed for the next teaching. Burdens dealt with in the flesh instead of on the altar of prayer create great damage, and sitting under a man of God who teaches in series over years is a grace many do not value; putting problems on status instead of reporting to authority is part of the same carelessness.
+- **Glory covering the heavens must reach the earth** — God came from Teman and the Holy One from Mount Paran, His glory covered the heavens and the earth was full of His praise (Habakkuk 3:3). There is a heavenly template to be enacted on earth, from one shop to owning the mall property in ten years, and dreams that are not actualising mean God has impregnated a person with a burden to stand on intercessory ground, fast, and break barriers with an if-I-perish resolve (Esther 4:16).
+- **Brightness, horns and the hiding of power** — Habakkuk then saw brightness as the light, horns coming out of His hand, and there the hiding of His power (Habakkuk 3:4); glory converts into a power dimension, and every glory in a meeting must end in power to heal and deliver. Jesus was anointed with the Holy Ghost and with power (Acts 10:38), against discipleship-only Christianity that leaves people sick and guilty about healing and prophesying.
+- **Practice what you read** — A young man in a Benin Bible study believed for raising the dead, searched house to house, persisted through the night, and raised a dead girl the next day; the problem is reading the Bible without practising it. Theory without practice, whether keyboard or chemistry neutralisation, produces nothing, and a burden that looks as if it died is God testing seriousness and persistence.
+- **The watch and the tower** — Habakkuk stood upon his watch and set himself upon the tower, and was told to write the vision (Habakkuk 2:1-2); in chapter two's system he downloaded chapter three's burden. Friday prayer watches at 6 a.m., 9 a.m., noon, 3 p.m. and 6 p.m. are the house's own watch where things are cooked, while a generation that will not carry burden for its young people, drugs, Yahoo and japa watches the best brains leave and the universities decay.
+- **Simeon and Anna** — Simeon waited for the consolation of Israel and Anna fasted and prayed day and night in the temple, and burden brought both, who did not know each other, into the hall on the day Jesus was presented, without phone or text (Luke 2:25-27; Luke 2:36-38). Every prophecy must be born on the altar of burden, and when people gather in His name God gives everybody graces (Matthew 18:20), so pride over private revelation must be refused.
+- **Seeing is not stopping** — Some foresee an alarm but have no grace to stop it; they must alert those whose utterance is more than seeing. Joseph saw the sun, moon and stars bowing and could not stop it (Genesis 37:9-10); his brothers should have prayed and honoured him instead of converting burden to jealousy, which God converted into sponsorship to Egypt. Sitting under grace without analysing every preacher, and writing encounters in a jotter, keeps a person teachable.
+- **No condemnation; the little cloud** — The entrance of God's word gives light (Psalm 119:130), cleansing is by the washing of water by the word (Ephesians 5:26) and by taking heed according to His word (Psalm 119:9), and there is no condemnation to them in Christ Jesus (Romans 8:1). A little cloud like a man's hand brought Elijah's rain (1 Kings 18:44-45), so the little cloud of an addicted person still coming to church is enough for God to transform him; crying, as with Judas (Matthew 27:3-5) and Saul (1 Samuel 24:16-17), is not repentance, and holy gossip and investigating other ministers instead of investigating one's own poverty is witchcraft.
+- **Back to Habakkuk 1:1** — The burden which Habakkuk the prophet did see is where it began (Habakkuk 1:1); chapter three's glory came from chapter two's watch, and ministries are born of burden, not hatred, competition or rebellion. Paul named those who harmed and helped him, Alexander the coppersmith (2 Timothy 4:14), Demetrius of good report (3 John 1:12) and Clement the fellowlabourer (Philippians 4:3).
+- **Take cities where you are** — Jesus has already commanded, go and teach all nations (Matthew 28:19), so nobody waits ten years for a New York instruction; win souls in the factory, street and campus, and let the glory of God sponsor the gathering of people. Nicodemus and Joseph of Arimathea buried Jesus when the twelve, seventy and multitude fled (John 19:38-39), because secret disciples carry more burden; poverty mocks a believer's prosperity grace as Jesus was mocked as king (Matthew 27:28-29), and the answer is patience, a signboard or no signboard, and a gospel that affects society with schools and hospitals as the missionaries brought.
+- **What a burden is** — A burden is how God offloads what is on His mind for a generation onto a believer's mind to carry it. Fasting done to be seen has its reward already (Matthew 6:16), so burden is borne quietly; the church must tune in to God's burden over a city and over a family, pray the Lord of the harvest to send labourers (Luke 10:2), and remember that a prophet is without honour in his own house (Matthew 13:57). Ministries, companies, businesses and careers are birthed at the altar of burden, and a person cannot criticise those he carries burden for; he loves and greets them until God opens a door.
+- **The lepers' burden** — Four rejected lepers at Samaria's gate risked their lives, found the enemy camp abandoned, and carried burden to tell a starving city, so a nation was delivered by lepers and not soldiers (2 Kings 7:1-9). This is the leper's anointing, the believer's anointing: identify the burden of your people despite rejection, love those who hate and reject you (Matthew 5:44), risk all you have, and be careful for nothing (Philippians 4:6), because when burden is responded to, God amplifies little effort into His own effort.
+- **Easing the burden and positioning** — Dream for God and make God's vision your vision, as Dr. T. L. Osborn taught; the Apostle recounts burden for Botswana and its pula, and other dimensions of God answering through burden. A territory cannot be taken that has not been taken on the knees; positioning for God's burden means laying aside one's own care and vision, carrying His vision, seeing with the eyes of the spirit and stirring up the gift (2 Timothy 1:6).
+- **The priest in the family** — The one who alone loves prayer among siblings is the family's priest and must not convert burden into complaint, especially wives of men in ministry or big business, who are to approach in love lest the anointing they carry work against them. The summary of the sermon is to become a burden bearer and burden carrier in partnership with God on the altar of prayer, converting burden into answers and testimonies.
+
+## Scripture references
+- Habakkuk 3:1-3 — prayer of Habakkuk; revive Thy work; glory covered the heavens (named and quoted)
+- Isaiah 19:1 — the burden of Egypt; swift cloud; idols moved (quoted)
+- Isaiah 21:1 — the burden of the desert of the sea (quoted in substance)
+- Isaiah 22:1 — the burden of the valley of vision (named among burden chapters)
+- Numbers 11:17 — spirit taken from Moses and put on the seventy to bear the burden (narrated in substance)
+- Jonah 3:10 — Nineveh repented and God reversed the judgement; Jonah annoyed (narrated in substance)
+- Isaiah 54:17 — no weapon formed against thee (adapted: do not be a weapon against yourself)
+- 2 Timothy 1:10 — life and immortality (alluded in substance)
+- Romans 11:29 — gifts and calling of God without repentance (cited as Romans 11:28, quoted in substance)
+- John 4:19-20 — Samaritan woman: our fathers worshipped in this mountain (narrated in substance)
+- 1 Kings 16:24 — Omri buys the hill of Samaria (named as First Kings; origin detail unclear)
+- Esther 4:16 — if I perish, I perish (alluded in substance)
+- Habakkuk 3:4 — brightness as light; horns; hiding of His power (quoted)
+- Acts 10:38 — anointed with the Holy Ghost and with power (quoted in substance)
+- Luke 8:52-55 — raising of Jairus's daughter (pattern in the Benin story, not cited)
+- 2 Kings 4:34-35 — Elisha stretches on the child, who sneezes (pattern blended into the same story, not cited)
+- Habakkuk 2:1-2 — stand upon my watch; write the vision (quoted)
+- Luke 2:25-27 — Simeon waiting for the consolation of Israel (narrated in substance)
+- Luke 2:36-38 — Anna fasting and praying day and night (narrated in substance)
+- Matthew 18:20 — gathered in His name (alluded in substance)
+- Genesis 37:9-10 — Joseph's sun, moon and stars dream; Jacob's rebuke (narrated in substance)
+- Psalm 119:130 — entrance of Thy word giveth light (quoted)
+- Luke 10:2 — labourers are few; pray the Lord of the harvest (quoted in substance)
+- 1 Kings 18:44-45 — little cloud like a man's hand; rain over Jezreel (narrated in substance)
+- Ephesians 5:26 — washing of water by the word (quoted in substance)
+- Psalm 119:9 — wherewithal shall a young man cleanse his way (quoted)
+- Romans 8:1 — no condemnation in Christ Jesus (quoted)
+- Matthew 27:3-5 — Judas repented, returned the silver and hanged himself (narrated in substance)
+- 1 Samuel 24:16-17 — Saul weeps and calls David his son (narrated in substance)
+- Habakkuk 1:1 — the burden which Habakkuk the prophet did see (quoted)
+- 2 Timothy 4:14 — Alexander the coppersmith did me much harm (quoted in substance)
+- 3 John 1:12 — Demetrius hath good report (named in substance)
+- Philippians 4:3 — Clement and fellowlabourers in the book of life (named in substance)
+- Matthew 28:19 — go ye therefore and teach all nations (quoted in substance)
+- John 19:38-39 — Nicodemus and Joseph of Arimathea bury Jesus (narrated in substance)
+- Matthew 27:28-29 — scarlet robe and crown of thorns; mocked as king (narrated in substance)
+- Matthew 6:16 — fasting to be seen of men; they have their reward (alluded in substance)
+- John 3:16 — God so loved the world (mentioned)
+- Matthew 13:57 — a prophet is not without honour save in his own country (quoted in substance)
+- 2 Kings 7:1-9 — Elisha's plenty by tomorrow; four lepers at Samaria's gate (named, first as chapter 1 then corrected to chapter 7; narrated)
+- Matthew 5:44 — love your enemies (quoted in substance)
+- Philippians 4:6 — be careful for nothing (quoted in substance)
+- 2 Timothy 1:6 — stir up the gift of God (named as Second Timothy chapter 1, quoted in substance)
+
+## Key quotes
+- "You cannot talk of burden without prayer, and you cannot talk of prayer without burden."
+- "A burden that is not expressed or channelled into prayer is another disaster."
+- "Burden is the native language of God."
+- "Most burdens are lost through complaint in my generation."
+- "People no longer carry burden. What they carry now, even in the church, is rumour."
+- "You are desiring that your brother should fall; it is witchcraft."
+- "This work works with burden; it does not work with desire. Convert the desire to burden and you will see it start working."
+- "If you do not renew your mind, your soul, and discipline yourself, the character will ruin the gifting of God."
+- "Whatever you see in the dream and it is not actualising, God has pregnant you with a burden so that you can stand on intercessory ground."
+- "Your problem is that you read the Bible but you do not practise."
+- "Every prophecy must be born on the altar of burden."
+- "Crying is not a sign of repentance."
+- "Ministries are born out of burden, not out of hatred or competition."
+- "A burden is how God offloads what is on his mind. Whatever is on God's mind for a generation, he offloads it on your own mind to carry it."
+- "You cannot criticise those you carry burden for; you love them."
+- "You cannot take a territory you have not taken on your knees."
+- "Complaint kills things. Keep praying, and as much as possible approach them in love."
