@@ -1,0 +1,124 @@
+# Notable Points — The Classes of Power: Dunamis, Exousia, Ischus and Kratos
+Speaker: Apostle Borngreat Clement · Uploaded 5 June 2026 · Preaching 00:00 – 01:39:13
+
+## Points
+- **Dunamis works with the other classes of power** — Dunamis, the inherent power, relies on exousia (delegated authority), ischus (efficiency and sufficiency) and kratos (glorious power, invisibility and immunity); do not get born again and stop building yourself.
+- **Pray in tongues privately, announce publicly** — Praying always in the Holy Spirit enhances dunamis: pray all night in tongues at home, and in public give commands and announcements instead of shouting at demons for hours.
+- **The devil is defeated and weak** — Jesus gave power to believers, not to Satan (Luke 10:19); any power Satan uses against a believer was handed to him through ignorance and refusal to study (2 Timothy 2:15).
+- **Faith detonates dunamis** — Like dynamite needing a detonator, dunamis is released by faith from the word, and exousia is the switch; a traffic warden with no physical strength stops a tanker by delegated authority.
+- **One gift, not two to chase** — "Power and authority" and "wisdom and revelation" (Ephesians 1:17–18) are one gift described two ways; attend to God's wisdom and understanding and maturity follow.
+- **Fast for fellowship, not for the devil** — Fasting is for koinonia and intimacy with God; wrong teaching produces wrong belief, and wrong belief produces wrong action.
+- **God still speaks to sinners** — Adam, Cain, Belshazzar and Abimelech all heard God after sinning; delete malice and unbelief from the mind's memory space and His sheep hear His voice again (John 10:27).
+- **As He is, so are we** — Demons see Jesus in the believer (1 John 4:17); creation waits for sons, not servants (Romans 8:19), so go as sons to deal with the devil.
+- **Choose God over man's approval** — David chose God's hand because God has mercy (2 Samuel 24:12–14); waiting for man's approval keeps a person inferior all his life.
+- **Signs follow believers** — Authority to cast out devils is already given and the power already came at Pentecost (Mark 16:17–18, Acts 2); prepare for battle before the battle.
+- **Know who you are** — Righteousness of God in Christ, born of incorruptible seed, partaker of the divine nature, citizen of heaven: a carrier of signs and wonders.
+- **Wait for the marching order** — Use three years to know the detail of the calling rather than three minutes to run out; give God back His church (Matthew 16:18) and hold the kingdom He gave you (Luke 12:32).
+- **Reign on earth now** — Kings and priests reign here (Revelation 1:5–6; 5:10; Romans 5:17); there are no demons or dead in heaven to deal with, and now is the acceptable time (2 Corinthians 6:2).
+- **Singing, tongues and meditation keep dunamis** — Make them a lifestyle, mind stayed on the word in perfect peace (Isaiah 26:3), with jotter and pen everywhere to trap what God says, even at bedtime.
+- **The Holy Spirit is the engine** — Dunamis is energised by the Holy Spirit (Acts 1:8); seek His person in daily fellowship, not only His gift and anointing.
+- **Revelation is progressive** — Jesus was the only begotten Son before the cross; now those who receive Him become sons too (John 1:12; 12:24), and now are we the sons of God (1 John 3:2).
+- **Choose your Lord well** — Landlord, judge, bishop and money lender all exercise a lordship; debt that teaches children to lie is satanic bondage.
+- **Ischus and kratos work inside** — Exousia and dunamis work outwardly and dunamis does not choose between believer and non-believer; the power of Ephesians 3:20 works within and is turned on by consciousness.
+- **Laying on of hands is obedience** — Lay hands on the sick and move on; recovering them is not your duty (Mark 16:18). The centurion's faith could say "send the word only" (Matthew 8:8–10).
+- **Delegated authority works through objects** — Paul's handkerchiefs healed the sick (Acts 19:11–12); power is the answer, so let them see evidence instead of much talk.
+- **The life of God preserves** — "I have the life of God in me": preservation in a crash, rest in flight, and Paul's shipwreck and viper (Acts 28:3–5) without bitterness.
+- **Every power we need comes from within** — As Eve came from Adam (Genesis 2:21–22), pull power and creativity out from inside; Christ in you is the hope of glory (Colossians 1:27), so stir the anointing and stop gossip and complaining.
+- **Focus pictures the future** — A planned vision makes you notice what matches it; picture the studio and the coasters instead of listing who did not help you. No government owes you anything.
+- **Dunamis is the bullet, exousia the gun** — Kings exercise rulership backed from within; Satan fears Jesus behind you, as the sons of Sceva learned (Acts 19:13–16), not your self-righteousness.
+- **Strangers hear and come out** — Psalm 18:44–45: sickness, fear and bondage come out of hidden places, and life hid in Christ (Colossians 3:3–4) is preservation no witch can access.
+- **The name of Jesus is a location** — "At the name of Jesus" (Philippians 2:9–10) is where believers live, with His blood and His word as authorities; the righteous run into that strong tower (Proverbs 18:10).
+- **Behold, all things are new** — Growing in exousia means seeing the new creation (2 Corinthians 5:17), no condemnation (Romans 8:1), sins remembered no more (Hebrews 10:17), and a Father who freely gives all things (Romans 8:32) and does not train children with sickness.
+- **Condition is not position** — Sickness is the condition, healed by His stripes is the position (1 Peter 2:24); speak the position, calling things that be not as though they were (Romans 4:17), until the condition is swallowed up.
+- **Born of incorruptible seed** — The word that begat believers (1 Peter 1:23; James 1:18) is the milk they keep eating to grow (1 Peter 2:2); they carry the Father's nature, seated far above principalities and powers (Ephesians 2:6; 1:21).
+- **Saturation, not topical shouting** — Expository study saturates the believer in the word until he is looking for the oppression instead of being oppressed, faces radiant (Psalm 34:5).
+- **The classes summarised** — Dunamis inherent, exousia delegated authority, kratos glorious power and immunity, ischus angelic backup and sufficiency, episkiazo the overshadowing anointing, and anagkazo compelling fire (Luke 14:23).
+
+## Scripture references
+- Luke 10:19 — Quoted in substance.
+- 2 Timothy 2:15 — Quoted in substance.
+- Ephesians 1:17-18 — Quoted in substance, with the reference named.
+- John 14:26 — Quoted in substance.
+- Genesis 3:9 — Quoted in substance.
+- Genesis 4:9-10 — Quoted in substance.
+- Daniel 5:5 — Quoted in substance; the Apostle named Nebuchadnezzar, though the temple-cup feast is Belshazzar's in Daniel 5.
+- Genesis 20:3 — Quoted in substance.
+- John 10:27 — Quoted in substance.
+- 1 John 4:17 — Quoted with the reference named.
+- Romans 8:19 — Quoted in substance.
+- 2 Samuel 24:12-14 — Quoted in substance.
+- Mark 16:17-18 — Quoted in substance.
+- Acts 2:1-4 — Quoted in substance.
+- 2 Corinthians 5:21 — Quoted in substance in the identity confession.
+- 1 Peter 1:23 — Quoted in substance first, then read and expounded.
+- 2 Peter 1:4 — Quoted in substance in the identity confession.
+- Philippians 3:20 — Quoted in substance in the identity confession.
+- 1 John 4:4 — Quoted in substance.
+- Matthew 16:18 — Quoted in substance.
+- Luke 12:32 — Quoted with the reference named.
+- Revelation 1:5-6 — Quoted in substance, with Revelation 1 named.
+- Revelation 5:10 — Quoted with the reference named.
+- Romans 5:17 — Quoted with the reference named.
+- 2 Corinthians 6:2 — Quoted in substance.
+- Colossians 2:9 — Quoted in substance in the confession.
+- Colossians 3:3-4 — Quoted in substance, with Colossians named.
+- Isaiah 26:3 — Quoted with the reference named.
+- Acts 1:8 — Quoted in substance.
+- Romans 11:29 — Quoted in substance.
+- 1 Corinthians 14:18 — Quoted and read aloud.
+- John 1:12 — Quoted in substance.
+- John 12:24 — Quoted in substance.
+- 1 John 3:2 — Quoted in substance, with First John named.
+- Matthew 8:8-10 — Quoted in substance.
+- Acts 19:11-12 — Quoted in substance, with Acts 19 named.
+- Ephesians 3:20 — Quoted in substance, with the reference named.
+- Acts 28:3-5 — Quoted in substance.
+- Genesis 2:21-22 — Quoted in substance.
+- Colossians 1:27 — Quoted in substance.
+- Acts 19:13-16 — Quoted in substance.
+- Psalm 18:44-45 — Quoted and read, with the reference named.
+- Philippians 2:9-10 — Quoted in substance, with Philippians 2:10 named repeatedly.
+- Proverbs 18:10 — Quoted in substance and attributed to Solomon.
+- 2 Corinthians 5:17 — Quoted with the reference named.
+- Romans 8:1 — Quoted in substance.
+- Hebrews 10:17 — Quoted in substance.
+- Romans 8:32 — Quoted in substance.
+- Exodus 7:1 — Quoted in substance, with the reference named.
+- Joshua 6:2 — Quoted in substance, with the reference named.
+- 1 Peter 2:24 — Quoted in substance.
+- Romans 4:17 — Quoted in substance, twice.
+- Hosea 4:6 — Quoted in substance, with the reference named.
+- James 1:18 — Quoted in substance, with the reference named, blended by the Apostle with the closing words of 1 Peter 1:23.
+- 1 Peter 2:2 — Quoted in substance.
+- Luke 8:11 — Quoted with the reference named.
+- Psalm 119:89 — Quoted in substance.
+- Ephesians 2:6 — Quoted in substance.
+- Ephesians 1:21 — Quoted in substance, combined with Ephesians 2:6.
+- Psalm 34:5 — Quoted in substance.
+- Luke 14:23 — Quoted in substance.
+- Luke 10:18 — cited by reference only after exousia was named, with no words quoted or explained; listed here for completeness and not given an entry on the scriptures page.
+
+## Key quotes
+- "Pray more in the Spirit in your private life, so that when you come out publicly, you do announcements."
+- "Jesus said, I give unto you power. He did not say, I give unto Satan."
+- "Wrong teaching produces wrong belief, and wrong belief produces wrong action."
+- "Your faith is what detonates the dunamis."
+- "You do not prepare in battle; you prepare for battle."
+- "It is better you use three years to know the detail of that calling than to use three minutes to run out."
+- "Give him back his church, and then hold your kingdom, because he gave you the kingdom."
+- "The devil is a nobody. You make him somebody by the way you fear him and you walk in ignorance."
+- "Seek his person more than his power and anointing."
+- "Revelation is progressive."
+- "Choose your Lord well."
+- "Power is the answer, my friend; you talk too much. Let them see evidence; they will know who you serve."
+- "Every power we need comes from within us."
+- "Dunamis is the bullet of God, while exousia is His gun."
+- "Satan fears you because of Jesus, not you."
+- "No government owes you anything."
+- "Your condition is not your position."
+- "Speak your position until your condition is swallowed up by your position."
+- "This is no religion; this is reality."
+- "The same word that begat us is the same word we need to eat to grow."
+- "If God cannot be sick, I can never be sick."
+- "Manifestation comes by speaking into being."
+- "Every man has his unique calling."

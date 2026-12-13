@@ -1,0 +1,110 @@
+# Notable Points — Free in His Presence: Bold Without Condemnation
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 24 May 2026 · Preaching 51:52 – 03:01:34
+
+## Points
+- **Free in His presence** — Many believers are not free before God but full of condemnation, a punishment mentality and unworthiness; the teaching goes back to Genesis 3 to find where it started.
+- **Be sure what God told you** — The serpent's "Yea, hath God said?" showed the devil was unsure what God had told Adam and Eve; what God told you was family business, so be sure of it when circumstances, family and friends challenge the path.
+- **Communication affects sight** — Eve saw the tree as good for food only after communicating with the serpent; the words we hear affect how we see things, so guard and guide your ears.
+- **Sin is the origin of inferiority before God** — The sin nature corrupted the Adamic nature, Adam hid and was afraid for the first time, and man began running from the God made for fellowship; shaking when asked to speak for Jesus is not humility but inferiority.
+- **Come boldly** — Hebrews 4:16: come without accusation, condemnation or inferiority, not looking at unworthiness, and see what God can do through you.
+- **It took generations to teach man to fear God** — Cain showed no remorse, answered God with audacity and was preserved by a mark; Lamech took up the same boldness, while believers still confess pre-conversion sins.
+- **The presence of God is the preserver of a man** — Driven from God's face, Cain feared being slain; sealed with the Holy Spirit, the believer is not killable, and danger is leaving God's face.
+- **Abraham ran to meet God** — Genesis 18: an imperfect man who had gone into Hagar and twice given out his wife still related boldly to God, ran to call Him and interceded for Sodom without inferiority.
+- **Asking is a principle** — Jesus would have passed the disciples by on the water if they had not cried out; God expects us to anticipate His coming and simply ask, for asking shows trust and faith.
+- **Nothing is too little for your Father** — Whatsoever we ask the Father in Jesus' name shall be done; Jesus in the boat does not stop the storm, so activate Him by speaking, asking and handing the situation over.
+- **God confides in the man He can boast of** — "Shall I hide from Abraham that thing which I do?" and "I know him, that he will command his children": fathers must sit up and teach their children the ways of the Lord, and God shows us others' weaknesses for intercession, not rumour.
+- **You cannot pray from a condemned heart and get results** — Abraham pleaded with no condemnation; believers who rehearse decades of sin before interceding pray from a condemned heart.
+- **God has always been love** — The devil convinced mankind God is wicked by making them see only the punishment and not the sin; David chose God's hand over man's, knowing God is not wicked.
+- **Justification is greater than forgiveness** — Psalm 32's two generations: forgiven, and the new creation to whom God does not impute sin; remission is washing away, and at the new birth we were justified, declared not guilty with no charge standing.
+- **Sin consciousness keeps a man powerless** — There is no glory and no power in sin consciousness or in preaching sin; the power is in preaching the gospel, and Christ consciousness grows by renewing the mind.
+- **Jesus was both scapegoat and sin offering** — Leviticus 16's two goats meet in Christ: Caiaphas laid the world's sin on Him, and on the cross He died for its punishment, so justification became possible.
+- **Sin died in Jesus** — Delivered for our offences and raised for our justification; when He rose, sin did not rise with Him, and the new creature is not upgraded or merely forgiven but new.
+- **In the kingdom, we win by what we know** — The law exposes sin but cannot declare righteous; God's righteousness is received by faith in Christ's finished work, with no room for boasting, and justified by faith we have peace with God.
+- **Sonship, not fear** — Now are we the sons of God; a son is not afraid of a good father, and the heavenly Father who gives the Holy Spirit to them that ask is better than earthly fathers.
+- **Love begets submission** — In marriage there is no fifty-fifty: each brings his best; the husband's love is mentioned more than the wife's submission, and intentional fathers change the family story as Abraham did.
+- **How to become bold: justification, sonship, the indwelling presence** — The same Spirit that is in God is in the believer, so there is no ground for inferiority; as He is, so have we become.
+- **Legislation requires boldness** — Moses persuaded God over Israel; legislation can only take place when you are bold and free in God's presence, and selfishness that cannot see beyond its nose limits many believers.
+- **Possess the free inheritance** — We received the Spirit of God to know the things freely given to us; only the free can possess them, and the anointing that abides must be used to heal, preach and cast out devils, for demons are still subject to Jesus' name.
+- **Keep a clean conscience** — Disobedience to the Holy Spirit's leading defiles the conscience and destroys boldness; peace comes from knowledge, so where there is no peace, do not panic — legislate.
+
+## Scripture references
+- Genesis 3:8 — God in the cool of the day; Adam hid from His presence
+- Genesis 3:1 — "Yea, hath God said?" — the serpent's question
+- Genesis 3:6-7 — Eve saw, ate and gave to her husband; eyes opened, naked
+- Romans 3:23 — all have sinned and come short of the glory of God (quoted in substance; returned to later)
+- Genesis 3:9-10 — "Where art thou?" — "I was afraid, because I was naked"
+- John 3:19-20 — men loved darkness rather than light (quoted in substance)
+- Hebrews 4:16 — come boldly unto the throne of grace
+- Genesis 4:8-15 — Cain slew Abel, was cursed, feared being slain and was marked
+- Hebrews 13:5 — "I will never leave thee, nor forsake thee" (quoted in substance)
+- Ephesians 1:13 — sealed with the Holy Spirit of promise (referenced in substance)
+- Genesis 4:23-24 — Lamech's boast to Adah and Zillah, seventy and sevenfold
+- Genesis 18:1-3 — the LORD appeared to Abraham at Mamre; he ran to meet them
+- Genesis 16:4 — Abraham went in unto Hagar and she conceived (quoted in substance)
+- Genesis 12:1 — leave thy country and thy kindred (quoted in substance, unreferenced)
+- Mark 6:48 — Jesus walking on the sea would have passed by them (quoted in substance)
+- Matthew 7:7 — ask, and it shall be given you (quoted in substance)
+- John 14:13-14 — whatsoever ye shall ask in my name (quoted in substance, with John 16:23)
+- Matthew 8:23-27 — Jesus asleep in the ship in the storm (quoted in substance)
+- Genesis 18:17-24 — "Shall I hide from Abraham?"; his plea for Sodom
+- Isaiah 41:21 — bring forth your strong reasons (quoted in substance)
+- Leviticus 21:17-23 — the blemished priest shall not approach (quoted in substance)
+- Romans 6:23 — the wages of sin is death
+- 2 Samuel 24:14 — David chose to fall into the hand of the LORD (quoted in substance)
+- Psalm 32:1-2 — blessed is he whose transgression is forgiven; sin not imputed
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature
+- Romans 12:2 — be transformed by the renewing of your mind (quoted in substance)
+- 1 Kings 17:1 — "the God of Israel liveth, before whom I stand" (quoted in substance)
+- Romans 1:16 — the gospel is the power of God unto salvation (quoted in substance)
+- Leviticus 16:7-10 — the two goats, one for the LORD and one the scapegoat (quoted in substance)
+- Ezekiel 18:20 — the soul that sinneth, it shall die (quoted in substance)
+- Hebrews 9:22 — without shedding of blood is no remission (quoted in substance)
+- John 1:29 — behold the Lamb of God, which taketh away the sin of the world
+- Romans 8:33 — who shall lay any thing to the charge of God's elect?
+- Romans 3:24-26 — justified freely by his grace; God just and the justifier (cited as 3:24, read on to v.28)
+- John 11:49-51 — Caiaphas prophesied that Jesus should die for the nation
+- Romans 4:25 — delivered for our offences, raised again for our justification
+- Ephesians 3:14 — I bow my knees unto the Father (quoted in substance, unreferenced)
+- Galatians 6:7 — be not deceived; God is not mocked
+- Psalm 119:130 — the entrance of thy words giveth light (quoted in substance, unreferenced)
+- Romans 3:20-22 — by the deeds of the law no flesh justified; righteousness by faith
+- Romans 5:1 — justified by faith, we have peace with God
+- Galatians 2:20 — I live by the faith of the Son of God
+- 1 John 3:2 — beloved, now are we the sons of God
+- Luke 11:11-13 — how much more shall your heavenly Father give the Holy Spirit (quoted in substance)
+- 1 John 4:17 — as he is, so are we in this world (quoted in substance)
+- Ephesians 5:22-25 — wives submit, husbands love (quoted in substance, unreferenced)
+- John 15:26 — the Spirit of truth, which proceedeth from the Father (quoted in substance, unreferenced)
+- Exodus 32:11-14 — Moses besought the LORD for Israel (read aloud)
+- Matthew 28:19-20 — go ye therefore and teach all nations (quoted in substance, with Mark 16:15)
+- 1 Corinthians 2:12 — the Spirit of God, that we might know the things freely given to us
+- Romans 4:2 — Abraham had nothing to glory of before God (quoted in substance)
+- 1 John 2:20 — ye have an unction from the Holy One (cited, quoted in substance)
+- 1 John 2:27 — the anointing which ye have received abideth in you (cited, quoted in substance)
+- Luke 10:17 — even the devils are subject unto us through thy name (quoted in substance, unreferenced)
+- Romans 5:19 — by one man's disobedience many were made sinners (quoted in substance, unreferenced)
+
+## Key quotes
+- "Sin is the origin of inferiority complex before God."
+- "Our sight is affected by our communication. The words we hear affect how we see things, so you must guard and guide your ears."
+- "You have to be sure what you have heard from God."
+- "It took Satan many generations to teach man how to be afraid of the God that made him, how to run from God."
+- "The presence of God is the preserver of a man."
+- "God expects us to anticipate His coming."
+- "Nothing is too little for Him. If it is affecting you, you have the right to tell your Father."
+- "You cannot pray from a condemned heart and get results."
+- "God has never been bad; it is not now that He started being good. God has always been love, and God has always been good."
+- "Sin consciousness keeps a man powerless. There is no glory in sin consciousness."
+- "There is no power in the preaching of sin; the power is in the preaching of the gospel."
+- "At the new birth, we were not forgiven; we were justified."
+- "Remission is not forgiveness; remission is washing away, blotting away."
+- "In the kingdom, we win by what we know."
+- "Sin is dead. Sin died in Jesus."
+- "It is not an upgraded creature. It is not a forgiven creature. It is a new creature."
+- "A son is not afraid of the father."
+- "Love begets submission. Hardly will submission beget love."
+- "Legislation can only take place when you are bold in God's presence, when you are free. If you are not bold, you cannot legislate."
+- "God cannot use somebody that is bound by sin consciousness, because that consciousness will limit His power."
+- "That shaking is not humility; it is sin consciousness."
+- "What limits a lot of believers is selfishness. They don't see beyond their nose."
+- "If there is no peace, I will not panic; I will legislate."

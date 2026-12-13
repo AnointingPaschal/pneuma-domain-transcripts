@@ -1,0 +1,77 @@
+# Corrections / uncertain decodes — Queue 724
+Caption quality: worship and ministration sections very fragmentary (skipped entirely); teaching sections mostly intelligible Nigerian English, decoded sentence by sentence, with the garbled patches below rendered by sense and flagged. Scripture quotations completed to standard wording where captions dropped clauses. [unclear] used 10 times, only where truly unintelligible.
+
+## Significant decodes / uncertain items
+- 01:18:56 "The problem of evil land is that you claim VIP" → "The problem is that you claim VIP" (the garbled subject phrase was dropped; least certain — some group/place may have been named).
+- 01:18:58 "You are useless around heaven" → kept as "You are useless around heaven" (uncertain; possibly "around here").
+- 01:19:09 "There's something about poor people they don't like worship" → kept "poor people" as captioned (uncertain; context of VIP/too much/too knowing suggests it could have been "proud people").
+- 01:19:19 / 01:19:29 "let him walk" / "God want to walk" → "let Him work" / "God wants to work" (confident: standard Nigerian-English caption confusion of work/walk).
+- 01:19:22 "In Psalm 43 he said be still" → kept "Psalm 43" in the draft as captioned, but "Be still, and know that I am God" is Psalm 46:10; either the speaker misspoke the number or the caption misheard 46 as 43. Parent should decide whether to correct the reference in the body.
+- 01:19:25 "He told he is a God accept worship" → "He is a God who accepts worship" (moderately certain).
+- 01:19:39 "Let him preach" → kept as "Let Him preach" (uncertain; may be another verb).
+- 01:19:43 "I blow 7 hours nonstop. We couldn't scratch efficient" → "I taught seven hours nonstop, and we could not scratch the surface" (least certain along with the first item; "scratch the surface" fits the sense, "taught" is inferred from the Saturday teaching context).
+- 01:19:50 "you see me and be free, release your" → "you see me being free, release yourself" (moderately certain).
+- 01:19:56 "that's when you do video" → "that is when you do vigil" (confident in sense: shouting/disturbing the neighbourhood till daybreak describes an all-night vigil).
+- 01:20:32 "in Karang Kogi" → "in [unclear] Kogi" (place name unrecoverable; least certain).
+- 01:21:09 "our overnowledge" → "our over-knowledge".
+- 01:21:41 "your remnant dump it" → "your remnants, dump it".
+- 01:21:46–01:21:50 "when I got to the pit I sat and I sent for inas he gave me the list of all my song" → "when I got to the pulpit, I sat and I sent for [unclear]; he gave me the list of all my songs" (name unrecoverable).
+- 01:22:31–01:22:36 "there is a siana they were waiting for and the siana escaped" → "there is a Sienna they were waiting for and the Sienna escaped" (vehicle).
+- 01:22:46 "a religious f" → dropped as garble; sense carried by "talking so arrogantly, religiously".
+- 01:22:53–01:23:07 "when you know that God will use you you're in one department you will suffer your life we are called to use God / call anybody to use anybody / he called you to use him" → "when you think God will use you, you are in one department, you will suffer in your life. We are called to use God. He did not call anybody to use anybody; He called you to use Him." (sense certain, exact wording reconstructed).
+- 01:23:33–01:23:38 "sin accelerate his hearing labor here" → "sin accelerates His hearing" ("labor here" dropped as garble).
+- 01:24:05–01:24:12 "the small syllabus they preach they criticize this one is postgraduate. Take it like that. Swallow him" → "the small syllabus they preach, they criticise; this one is postgraduate. Take it like that. Swallow it."
+- 01:25:47–01:25:56 announced references "Exodus chapter 6, we see 14… Luke 22:16… 1 Corinthians 15:11" kept as captioned but all three verse numbers doubtful (see scripture notes).
+- 01:44:50 "He was roasted there with sin on the cross. He was made sin" → kept only "He was made sin on the cross" ("roasted" likely garble).
+- 01:45:00 "Pharaoh B swallowed rescue" → "Pharaoh was swallowed. Enemy gone."
+- 01:45:24–01:45:31 "it's 1 of June. We're cutting off at the last quarter we are doing everything shall be with access" → "it is 1st of June; we are cutting off. In the last quarter, everything shall be with access." (least certain teaching sentence in draft).
+- 01:50:44–01:50:49 "became the pole of the marrow cross mar and the vacancy was there" → "became the pole of the cross, and the vacancy was there".
+- 01:54:33 "Verse 14. He redeemed them" → rendered "Chapter 14, He redeemed them" (context is Exodus 14; caption says "verse").
+- 01:57:16 "he said destalami" → "He said, 'Tetelestai'" (Greek for "it is finished", which he immediately translates).
+- 01:57:26 "my blood that is remitted for your sake" → "my blood that is shed for remission for your sake".
+- 01:59:00–01:59:12 "Abard had God… God came and spoke to Abim" → "Abimelech heard God… God came and spoke to Abimelech".
+- 01:59:47 "You enter fish format" → "You enter the sheep format" (context: sheep realm, Shepherd, goat).
+- 01:59:39 "the crit the criteria is to be a sheep" → "the criteria is to be a sheep".
+- 02:00:02 "three atmosphere of a sheep" -> "three atmospheres of a sheep" (least certain: possibly "attributes").
+- 02:00:04–09 "ship has no whath that's opinion is not the first one" -> reordered sense/no opinion/no weapon list as spoken at 02:00:15–25.
+- 02:00:54 "end up with us" -> "end up weak."
+- 02:02:30 "your malinga didn't stand" -> "your body did not stand" (vulgar slang smoothed; sense certain).
+- 02:03:10–14 "target that phone" -> kept "target that phone" (least certain).
+- 02:04:56–58 "Cautious of your own receipt. Don't be praying in tones" -> "Be conscious of your own receipt. Don't be praying in tongues carelessly."
+- 02:05:42–46 "dim road" x2 -> [unclear] road (least certain; possibly a place/road name).
+- 02:06:24 "he will read you out" -> kept as spoken (possibly "reach you out").
+- 02:08:32 "God have to set darkness came" -> "God had to set darkness. It came…"
+- 02:12:47–48 "host of the detail" -> "host of the Egyptians" (from Exodus 14:24).
+- 02:13:39–43 "tired of anointing and give to" -> "tired of anointing and giving to [unclear]."
+- 02:14:47–52 "buying 9 message BIBLE SAY HE CLOGGED" -> "buying time. The Bible says He clogged…"
+- 02:15:14 "stuck in the B" -> "stuck in the mud."
+- 02:17:20–32 "ENVIRONMENT OF A PROPHET IS PRO… decode in this" -> "anything in the environment of a prophet is prophetic… we decode it in the Spirit."
+- 02:17:39 "the lest it is finished" -> "He said, 'It is finished.'"
+- 02:18:07 "at best he run and carry vinegar" -> "at best, he ran and carried vinegar" (least certain).
+- 02:19:25–27 "pass BK in school CK" -> "pass [unclear] in school."
+- 02:20:33 "they are swallow" -> "they are swallowed" (throughout, grammar regularised).
+- 02:21:03 "Bungry Clement" -> "Borngreat Clement."
+- 02:22:35 "immediately what are covered" -> "immediately, the waters covered them."
+- 02:23:20 "change the law" -> kept "Change the law" (least certain).
+- 02:25:36–39 "holding in Jesus… part the rest" -> "holding is Jesus… part the Red Sea."
+- 02:26:01–03 "they shall comfort a rod" -> Isaiah 11:1 "there shall come forth a rod."
+- 02:27:52 "animatis" / 02:36:27 "ananesis/anameis" -> "anamnesis" (spelled out A-N-A-M-N-E-S-I-S at 02:36:34–40).
+- 02:29:29 "he obtain it once and for all" -> "He obtained it once and for all" (cf. Hebrews 9:12; not listed separately as he does not name it).
+- 02:31:18 "247" -> omitted (unintelligible number before Message Bible reading).
+- 02:32:33 "they will b that hair" -> "they will [unclear] that hair."
+- 02:33:02–02:34:02 Cameroon Pidgin story heavily garbled ("crosser," "tontom/tomtom," "no vest/no vex," "thereon boys") -> rendered in Pidgin sense; [unclear] for the boys' descriptor at 02:34:06. Least certain stretch in span.
+- 02:35:17 "one face safe" -> "once saved."
+- 02:36:54 "the way life" -> "the Zoe life."
+- 02:37:08 "jam sugar diabetes… TFORD… YAKA" -> "jams sugar diabetes… typhoid…" ("yaka" omitted as unintelligible).
+- 02:38:52 "UNWORLDLINESS" -> "unworthily."
+- 02:39:37 "the celestial meaning it is finished" -> "He said, 'It is finished.'"
+- 02:47:51–02:48:00 chapter numbers "in Exodus chapter... in chapter 7... in chapter 6 where I just read chapter 7" -> garbled chapter/verse numbers for the Passover account (Exodus 12); draft names only "Exodus". LEAST CERTAIN as numbers.
+- 02:48:04 "the meat will not remain till then" -> "till morning" (Exodus 12:10 wording).
+- 02:48:11 "they put the blood on the lint" -> "on the lintel".
+- 02:48:14–02:48:22 "the enemy came. You will see the blood and the lint husband and wife quarreling fighting each other. Then they couldn't enter" -> rendered "And the enemy came [unclear], but they could not enter, because the blood stopped them at the gate". The husband-and-wife clause could not be decoded with confidence. LEAST CERTAIN.
+- 02:53:41–02:53:50 "if you want to cook food he will use lighter than men... He used lightning to light anything you want to. That is his lighter" -> rendered as in draft ("use a lighter like men... He uses lightning to light anything He wants to light. That is His lighter").
+- 02:53:55–02:54:02 "the kind of things he used to to create the back of things. He know how to interrupt the universe" -> "the kind of things He uses to create [unclear]. He knows how to interrupt the universe". LEAST CERTAIN middle clause.
+- 02:55:53 "the king TALKED WITH GAZI THE SERMON OF THE MAN OF GOD" -> "the king talked with Gehazi, the servant of the man of God" (2 Kings 8:4).
+- 02:56:27–02:56:29 "TESTIMONIES OF EXPLOIT OUT OF ALL THAT ELIJAH DID" -> "testimonies of exploits out of all that Elisha did" (context is Elisha).
+- 02:56:35–02:56:42 "HE PUT HIS STRENGTH in the MOUTH OF THE SERVANT TO CARRY THE WOMAN'S BODY AT THE SAME TIME THE WOMAN WAS WALKING IT" -> rendered "He put the story in the mouth of the servant to carry the woman's burden at the same time the woman was walking in". LEAST CERTAIN decode in the draft (strength/story, body/burden, walking it/in).
+- Join at 01:59:59–02:00:02: span c ended mid-sentence ("Enter, and if you are going to enter —"); rendered as a complete sentence, "Enter.", before "You will meet the three atmospheres of a sheep."

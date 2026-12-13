@@ -1,0 +1,84 @@
+# Notable Points — Access in the Kingdom
+Speaker: Apostle Borngreat Clement · Uploaded 31 May 2026 · Preaching 03:37 – 02:07:58
+
+## Points
+- **Heal the sick, do not negotiate** — Matthew 10:8 in substance: "Be healed in Jesus' name" is healing; the believer is not a UN agent negotiating for the sick.
+- **What a man wears carries the voice** — Elijah cast his mantle on Elisha (1 Kings 19:19), and Elisha's bones raised a corpse (2 Kings 13:21): clothing, hair and bones carry what God said, with no mouth there to talk.
+- **The law of access** — A man who is already in a realm has what it takes to bring you in; taking oil from a man demands he is not your friend and will not do what you like (1 Kings 19:20–21).
+- **Your blood carries information** — The blood of Jesus speaketh better things (Hebrews 12:24), Abel's blood cried from the ground (Genesis 4:10), and God's breath put voice into Adam's blood system (Genesis 2:7): you are a prophetic being, and your calling is loaded in your bones and blood.
+- **Access to a prophetic anointing is a hard call** — Elisha asked a double portion and had to see Elijah go (2 Kings 2:9–10); prophecy can be taught, the things of the Spirit are caught, and teaching helps what you catch to succeed.
+- **Victim of another man's prayer** — Luke 18:1: men ought always to pray; doctors, lawyers and others pray for cases and business, so the unprayerful may become the answer to another's prayer.
+- **No more mystery to a new creation** — Ephesians 1:7–9 and Colossians 1:26: redemption through His blood, wisdom and prudence abounding, the mystery of His will made known; those in darkness saw great light (Isaiah 9:2).
+- **Receivers, not examiners** — The prophetic flow is killed by slow, examining responses; he is called to preach to receivers, and every calling has a challenge. No entitlement mentality: never make another person the subject of your equation.
+- **Jesus our access, we His access** — John 14:6 and 1 John 4:17: Jesus is our access into the spirit realm and we are His access into the earth realm; God cannot do without us on earth and we cannot do without Him in the spirit.
+- **God created us to use Him** — Philippians 4:13: He did not create you to use you; the tarrying of Luke 24:49 is fulfilled, Christ lives in you, and your duty is to access Him within you and renew your mind until soul and spirit fuse.
+- **Without Him, nothing; without us, nothing on earth** — John 15:5 and Matthew 9:37: the labourers are few, so God takes over the productive believer's case; a crucified man cannot die twice (Galatians 2:20).
+- **Channel one: grace, custodians of graces** — Ephesians 2:18, 1 Corinthians 6:17, Ephesians 3:12 and Romans 5:2: access by one Spirit, boldness and access with confidence, access by faith into this grace. Men carry graces — Ananias for Saul (Acts 9), Elijah's fallen mantle for Elisha, a prophet's "room" for others (1 Kings 19:15–16); Gehazi's rod failed through a corrupt heart (2 Kings 4).
+- **Channel two: principles and pattern of the Spirit** — Honour is the chief principle: the honour you give to men gives you access. The twelve-and-seventy pattern runs through Dinah among Jacob's sons, Elim's wells and palms, Moses' seventy elders, seventy years in Babylon, and Jesus' twelve and seventy; grace without principle and pattern still leaves a man poor.
+- **Channel three: wisdom of season and time** — The three must go together. At the gate of a season do not complain; affliction shall not rise the second time (Nahum 1:9), so speak what you want to see, know what you want out of life, and honour the custodians of the grace you need — including the grandma whose grace carried the family.
+- **Honour men, and speak the right word in season** — It was not face-painting that made Esther queen; honour men rather than struggling unnoticed. The earth is licensed to men (Psalm 115:16), so relate with the men carrying your dimension, with the tongue of the learned (Isaiah 50:4) and a word fitly spoken (Proverbs 25:11): do not talk foolishly before your helper. Closing recap: grace, principles and pattern, honour, humility and respect; bow for mercy after mistakes and do not beat yourself up.
+
+## Scripture references
+- Matthew 10:8 — "Heal the sick" (quoted in substance, unnamed)
+- 1 Kings 19:19 — Elijah cast his mantle upon Elisha (quoted in substance)
+- 2 Kings 13:21 — the corpse revived on Elisha's bones (retold; "thousands of years later" spoken)
+- 1 Kings 19:20–21 — "Let me kiss my father and my mother"; Elisha left his implement (read/alluded)
+- Hebrews 12:24 — the blood of Jesus speaketh better things (quoted in substance)
+- Genesis 4:10 — Abel's blood cried from the ground (quoted in substance)
+- Genesis 2:7 — God breathed into Adam (alluded)
+- 2 Kings 2:9–10 — double portion; "if you see me go" (quoted in substance)
+- Luke 18:1 — men ought always to pray (named, quoted in substance)
+- Ephesians 1:7 — redemption through His blood (read)
+- Ephesians 1:8 — abounded toward us in all wisdom and prudence (read)
+- Ephesians 1:9 — mystery of His will made known (read; quoted in substance again later)
+- Colossians 1:26 — mystery hidden from ages, now made known (quoted in substance, unnamed; probable)
+- Isaiah 9:2 — those in darkness saw great light (quoted in substance)
+- John 14:6 — no man comes to the Father except through Jesus (quoted in substance)
+- 1 John 4:17 — as He is, so are we in this world (named, quoted)
+- Philippians 4:13 — I can do all things through Christ (quoted in substance)
+- Luke 24:49 — tarry in Jerusalem, endued with power (quoted in substance)
+- Genesis 5:24 — Enoch taken (alluded)
+- John 15:5 — without Him you can do nothing (quoted in substance)
+- Matthew 9:37 — harvest plenteous, labourers few (quoted in substance)
+- Galatians 2:20 — crucified with Christ (quoted in substance)
+- Ephesians 2:18 — access by one Spirit unto the Father (quoted)
+- 1 Corinthians 6:17 — joined to the Lord, one spirit (quoted; reference misquoted as "First John 6:17")
+- Ephesians 3:12 — boldness and access with confidence (cited, quoted)
+- Romans 5:2 — access by faith into this grace (cited, quoted; "hope of God" spoken)
+- Acts 9:17–18 — Ananias opens Saul's eyes and baptizes him (narrative allusion)
+- 2 Kings 2:11–13 — whirlwind, chariot of fire, fallen mantle (narrative allusion)
+- 1 Kings 18:12 — Obadiah fears the Spirit will carry Elijah away (narrative allusion)
+- 1 Kings 19:15–16 — Elisha anointed prophet in Elijah's room (read in substance; "king over Egypt" spoken for Israel)
+- 2 Kings 4:29–31 — Gehazi and the rod (narrative allusion)
+- Genesis 30:21 — Dinah among Jacob's sons (narrative allusion)
+- Exodus 15:27 — Elim: twelve wells, seventy palm trees (narrative allusion)
+- Numbers 11:16–17 — seventy elders receive of Moses' spirit (narrative allusion)
+- Jeremiah 29:10 — seventy years in Babylon (narrative allusion)
+- Luke 10:1 — twelve disciples, seventy sent out (narrative allusion)
+- Nahum 1:9 — affliction shall not rise the second time (quoted in substance, unnamed)
+- Esther — grace, not face-painting, made her queen (allusion only, no verse named)
+- Psalm 115:16 — the earth given to the children of men (quoted in substance, unnamed)
+- Isaiah 50:4 — tongue of the learned, word in season (quoted in substance, unnamed)
+- Proverbs 25:11 — a word fitly spoken (named, quoted)
+
+## Key quotes
+- "There is something about the law of access that I am about to teach. A man who is already in a realm has what it takes to bring you in."
+- "Your purpose and your calling in life are loaded up in your bones, in your blood system. Your blood carries information that you do not know."
+- "Prophecy can be taught. The things of the Spirit are caught. But when you catch it, what you are taught will help what you catch to succeed."
+- "If you are not prayerful, you may be a victim of another man's prayer."
+- "There is no more mystery to a new creation. It has been made known."
+- "In the Kingdom there are echoes and there are voices. When God makes you a voice and you turn yourself into an echo, you will suffer financial hardship."
+- "Every calling has a challenge."
+- "Jesus was our access into the spirit realm; the same way, we also became his access into the earth realm."
+- "God didn't create you to use you. He created us to use him."
+- "Every believer has the right of operation of the kingdom, but you cannot do that without access. There is a system of access in the kingdom."
+- "I have no life to spare. I have been crucified with Christ."
+- "Grace is God's system of lifting men."
+- "Every prophet has a room, and every grace has a room."
+- "Jesus has no access on the earth realm without a man. There must be one Ananias."
+- "The honour that you give to men gives you access."
+- "You can have the grace; if you do not have the principle and the pattern, you will still be poor."
+- "The gate of a season is not where you complain; speak what you want to see."
+- "It was not the painting of the face that helped Esther to become a queen."
+- "In a season where you meet your helper, do not talk foolishly."
+- "Men will never forgive your offence. They are even angry that God did not kill you because of your offence."
