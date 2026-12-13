@@ -1,0 +1,109 @@
+# Notable Points — The Kingdom System of Progress
+Speaker: Apostle Borngreat Clement · Uploaded 27 July 2026 · Preaching 00:26:05 – 02:38:10
+
+## Points
+- **Attitude and inconsistency** — Attitude and inconsistency in decision are gates of failure among Christians in this generation; believers lose battles not in the moment of hearing from God but by failing to sustain the instruction, and people stop taking the inconsistent seriously for serious matters — a loss of trust.
+- **Consistency with God** — The secret of victory is consistency with God, not prayer or over-righteousness alone; whether a large alert comes or not, the sermon does not change, for if all things are good God is good and if they are not going well God is still good.
+- **Progress and the unknown son** — Many believers love progress but do not progress because they are not consistent; the world did not know Jesus, so it will not know His sons either, and craving people's recognition shows the Bible has not been read.
+- **Now are we the sons of God** — Sonship is a present reality that not even sin can undo, like a child in soiled pampers who remains his parents' child; when Christ appears in His celestial, resurrected body, believers will be like Him.
+- **Pray always, as a son** — Men ought always to pray — angry, after sin, in the kitchen, in the toilet, anywhere — because confidence rests on being a son whose Father is God, not on performance.
+- **Buried and raised with Him** — When Christ died and was buried, believers were buried and resurrected with Him by identification, carrying a resurrected life superior to Satan, sickness, sin and anything Adamic.
+- **No quiet Christianity** — Jesus affirmed who He was before Pilate, for faith is a response of the human spirit and an affirmation of who you are; sickness dominates where believers are quiet.
+- **Authority over culture and ancestral covenants** — Any grandfather who left no generational wealth has no right to leave generational curses; subscribing to burial-cow, wedding-list and fowl-ritual covenants gives that system a right to afflict you, so loyalty must transfer to the new family in Christ.
+- **The kingdom progress system** — The Father's good pleasure is to give His children the kingdom, yet many born into it are not progressing in it; the Word is the believer's constitution, and as He is, so are we in this world.
+- **Hope, the neglected third** — Faith, hope and love abide forever, yet hope is barely taught; Christ in you is the hope of glory, and that hope concerns the resurrected body in every situation.
+- **The Lord's Prayer fulfilled** — Each line is already fulfilled: the Father now lives in the believer, the kingdom has come within, the will is already done, Jesus is the bread of life and sins are already forgiven.
+- **Accept the shape God moulded** — The builder has more honour than the house and the potter more authority than the clay; peace begins with accepting God's moulding of your body and stature.
+- **Chosen gene, kings and priests** — Believers are God's chosen gene and workmanship, transferred into the kingdom of His dear Son, anointed to go about doing good as Jesus did.
+- **Thoughts, honour and the prophetic** — As a man thinks in his heart so is he, and God's many thoughts carry a template for each season; every child of God is born prophetic, so appreciate one another's grace, for every grace in the kingdom complements each other.
+- **A little lower than Elohim** — Man was made a little lower than Elohim and crowned with glory and honour, higher than angels; stop worshipping angels, for the believer is now a mobile altar.
+- **Washed, not sprinkled** — Jesus loved believers and washed them from their sins in His own blood, defeating Satan as man and giving them His authority as kings and priests who are custodians of life.
+- **Honour, a kingdom ordinance** — Honour is a kingdom token responsible for the ever-rising life: honour the Lord with your substance, honour all men, love the brotherhood, fear God and honour the king, for honour attracts honour and where you sow is not where you reap.
+- **Honour parents and elders** — Honouring father, mother and elders is commanded regardless of their attitude and works for believer and unbeliever alike; insulting elders locks heaven over a person, while no seed of honour is in vain.
+- **Love the fraternity, honour the government** — Christ is the head of the brotherhood, so identify with a brother in trouble; honouring the king and government does not mean worshipping their idols, and visiting police stations and prisons keeps the ministry a voice in the land, for any gospel that cannot affect society is never the gospel.
+- **Point two: rejoice with those who progress** — Learn to see and rejoice with people who progress around you and make their joy your priority; sower and reaper rejoice together, and bitterness over others' marriage, children or progress poisons the heart, which is the engine God needs.
+- **Point three: never fight your liberator** — Avoid partnering with your oppressor to fight your liberator: the people Jesus came to die for rejected Him, and Israel craved Egypt's food and whined against Moses; never get up tomorrow and fight a system that raised you.
+- **Leave without bitterness** — Leave any church or office freely and on good ground, without bitterness and anger, for bitterness will kill you; rebels lie about having been comfortable where they left.
+- **Satisfied in the simplicity of the gospel** — Israel remembered Egypt's cucumbers, melons, leeks, onions and garlic and tired of manna; God can never satisfy a man until the man is satisfied before God, counting his blessings, otherwise men will talk him out of alignment.
+- **Walk in your honour** — Man is a personality of honour, and a man in honour who does not know it perishes like a beast; when you sight the honour God bestowed and walk in it, you will see the hand of God in your life.
+
+## Scripture references
+- Philippians 4:12
+- 1 John 3:1
+- 1 John 4:17
+- 1 John 3:2
+- Luke 18:1
+- 3 John 1:2
+- Romans 6:4
+- Colossians 2:12
+- John 18:36-37
+- Isaiah 53:7
+- Galatians 3:14
+- Galatians 3:29
+- Hebrews 6:17
+- Colossians 2:8
+- Hebrews 4:16
+- Luke 12:32
+- Luke 17:21
+- Matthew 4:17
+- Matthew 6:9-12
+- Colossians 1:27
+- 1 Corinthians 13:13
+- Hebrews 3:3
+- Isaiah 64:8
+- Acts 10:38
+- Ephesians 2:10
+- Genesis 1:26
+- Ecclesiastes 8:4
+- Luke 10:19
+- Romans 8:32
+- John 6:35
+- Colossians 1:13
+- 1 Peter 2:9
+- Proverbs 23:7
+- Jeremiah 29:11
+- Psalm 8:4-5
+- Joel 2:28
+- Exodus 20:26
+- Revelation 1:5-6
+- Revelation 5:10
+- Ephesians 2:2
+- John 5:24
+- John 5:26
+- John 10:10
+- John 3:16
+- Hebrews 12:22
+- Proverbs 3:9
+- 1 Peter 2:17
+- Exodus 20:12
+- Ecclesiastes 11:1
+- Psalm 127:5
+- John 4:36
+- John 1:11
+- Numbers 11:1-6
+- Matthew 10:33
+- Psalm 49:20
+
+## Key quotes
+- "The secret of victory is not prayer, it is not over-righteousness, it is not over-holiness. What is the secret? Consistency with God."
+- "If all things are good, God is good. If all things are not going well, God is still good."
+- "Not even sin can undo your sonship."
+- "You are angry, pray. You commit sin, pray. You are in the kitchen, pray. You are in the toilet, pray. Anywhere you find yourself, pray."
+- "Any grandfather that does not leave generational wealth for me has no right to leave generational curses for me."
+- "The Word of God is my constitution."
+- "Accept the shape God moulded you in. That is when your peace will start."
+- "I was not selected; I am chosen. You are His chosen gene."
+- "Appreciate one another's grace and you will see that grace will be imparted to you."
+- "We are higher than angels. So stop worshipping angels."
+- "We have become an altar. We are now a mobile altar."
+- "Honour attracts honour."
+- "Where you sow is not where you reap."
+- "No seed is in vain."
+- "Any gospel that cannot affect the society is never the gospel."
+- "Make people's joy your priority."
+- "Your heart is the engine God needs."
+- "Avoid partnering with your oppressor to fight your liberator."
+- "Do not leave with bitterness and anger; it will kill you. Leave on good ground."
+- "God can never satisfy a man until a man is satisfied before God."
+- "Make sure you are satisfied in the simplicity of the gospel."
+- "Man is a personality of honour."

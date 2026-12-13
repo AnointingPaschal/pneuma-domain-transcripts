@@ -1,0 +1,138 @@
+# Notable Points — Peace Through the Blood of His Cross and the Hope of the Gospel
+
+Apostle Borngreat Clement · Uploaded 6 August 2026 · Preaching 35:14 – 02:30:01
+
+## Points
+
+- **Continue with Colossians, patiently** — In a critical apostolic season, ministers must emphasise both the word and prayer, and be patient with themselves and with God. You can preach a long sermon without really touching Jesus; God seeks men who focus on Christ.
+- **Be Christocentric** — They looked unto Him, and as He is, so are we: deal with people and situations as Jesus would, carrying the consciousness of Jesus in your approach.
+- **The Colossian church and its troublers** — The church was a product of the Ephesian revival through Epaphras, though Paul never visited Colossae. Two groups troubled it: Gnostic philosophers teaching that matter contains sin, and Jews privately luring believers into legalism, circumcision and the law of Moses — the same pattern as today's controversies over rings and trousers while Christ is left aside.
+- **Paul, an apostle of Jesus Christ** — There is no full stop after Paul; that one phrase previously took meetings. Depth in Scripture introduces Jesus to every generation, while denominational pride — my church is better than your church — is witchcraft.
+- **Correction in love and revelation in fragments** — We know in part and prophesy in part, so no one owns the totality of revelation. Listen to one another, accept correction, and use youthful strength for evangelism, not fighting.
+- **Peace through the blood of His cross** — Colossians 1:20: peace is already made, past tense, through His cross, not your own cross. Religion and self-effort must not try to achieve what Jesus already achieved, and all things — money, healing, prosperity and things in heaven — are reconciled.
+- **Justified: declared not guilty** — Justified is a legal term: justice has prevailed on us. We were genuinely guilty through Adam's one-man representation, as Goliath challenged Israel, but Jesus died our death, the Lamb slain before the foundation of the world, and declared us not guilty.
+- **Hanged on a tree** — The fall came through a tree in Eden, so correction had to be on a tree: Deuteronomy 21 and Galatians 3:13 prophesied the hanging, and Rome's cross was its form. The body of sin has been bought and is no longer a body of sin.
+- **Once for all, one mediator** — Shrines and herbalists need fresh blood monthly by subscription; Christ's blood was shed once and for all, and Hebrews was written to Jews torn between Judaism and Christ. With one mediator, no ancestral spirit can create enmity between you and prosperity, and an ancestor who left no inheritance cannot leave generational curses. The blood's coverage is eternal.
+- **Shalom and praying for the right reason** — Peace is shalom and eirene: deliverance, prosperity and healing. Do not fast and pray to defeat whom God already defeated or to convince God to do what He already did — Dr T. L. Osborn's two prayers God will never answer.
+- **Blood sprinkled in heaven** — Mary was told not to touch Jesus before He ascended; He sprinkled His blood in the heavenly Holy of Holies. Angels do not get people born again; custody of the gospel is with believers who must go and preach.
+- **Eternal redemption and perfection** — Hebrews 9:12: with His own blood He obtained eternal redemption once for all for imperfect people, and His perfect blood has perfected the born-again. Perfection gives right standing and is not rated by character.
+- **Righteousness is a gift** — The kingdom is righteousness, peace and joy in the Holy Ghost. Our righteousnesses are filthy rags; Christ is made unto us wisdom, righteousness, sanctification and redemption. Sanctification is His setting you apart; consecration is your retaining it.
+- **Advocate and divine nature** — If any man sin, we have an advocate with the Father, defeating the accuser. Believers are partakers of the divine nature, not of curses, a new race in Christ.
+- **Presented holy; wear Christ** — Colossians 1:22: He presents you holy and unblameable, not you presenting yourself as religions try. You can wear Christ as clothes; in the spirit we wear things with our mouth, so saying I am poor wears poverty and saying I am rich wears prosperity.
+- **Continue in the faith** — Colossians 1:23: the problem is continuity, not momentary shouting. Do not be moved away from the hope of the gospel to Gnosticism, legalism or a shrine where money dropped connects you like Wi-Fi.
+- **Money is good; love of money is the problem** — The love of money, not money, is the root of all evil. Jesus paid tax with a coin from the first fish Peter caught, obeying the ordinances of the land; knowing the kingdom comes by intimacy with the Holy Spirit.
+- **Rest and the hope of the gospel** — Learn of me and ye shall find rest: the target of God's word is rest and assurance. The hope of the gospel is not a wish ahead of unbelievers but a hope of God in the atmosphere of the gospel that runs the believer on earth.
+- **Faith, hope and love abide** — Much is preached on love and faith, almost nothing on hope, yet these three abide forever. Hope maketh not ashamed: wishes are in the brain and mind, hope is in the heart and spirit, and it will birth faith.
+- **The afflictions of Christ** — Colossians 1:24: His afflictions are all He went through by becoming man, not believers being flogged in church. As a labouring mother's pain is for the baby, the church is the product of His suffering; returning to legalism makes it useless.
+- **Double jeopardy** — Sickness, diabetes and poverty were already taken on the cross and cannot legally be enforced twice by Satan. He was battered so your face cannot be battered, and none of His bones were broken, so none of yours can be.
+- **Christ in you, the hope of glory** — The mystery hid from ages is now manifest: biblical hope is active expectation based on God's word and capacity, not dictionary hope or passive wishes. Desire taken to prayer and believed as received, in Mark 11:24 and Matthew 21:22, is filled across the gap by hope.
+- **Manifestation of the sons of God** — Romans 8: putting on the immortal body, not raising the dead or a school theme. Soul-winning and loving people are manifestation now, but the fuller thing is ahead; shouting revival while people remain sick misses the reality, for by His stripes we were healed.
+- **Hope against hope** — Abraham hoped based on what God told him over age and condition, even through the Isaac test. Hope of eternal life is of the heart and crosses earth into eternity; Paul endured scourging and Agabus's prophecy of binding because of hope.
+- **Hope deferred and hope rooted** — Hope deferred maketh the heart sick, but desire come is a tree of life; hope maketh not ashamed because God's love is shed abroad in our hearts. Believers are already salt and light — salt cannot drink salt — and as He is, so are we.
+- **Law makes guilty** — Joseph shaved before the king; preaching law would make brothers shave. Offend in one point and you are guilty of all, so justification is not a return to legalism.
+- **Anchor of the soul** — Hebrews 6:18–19: by two immutable things, impossible for God to lie, hope is an anchor sure and steadfast entering within the veil. God gave Abraham promise backed by oath to rest his heart; God is not a man that He should lie.
+- **Peace, joy and strength from hope** — In Christ peace, in the world tribulation, be of good cheer; hope stirs joy so His joy remains and yours is full. Hope in the LORD strengthens the heart not to be depressed or derail, and headship is hoped for from God's promise, not a senator's.
+- **All things are mine** — In a brief resumed aside, all things are the believer's, including every demon; the devil is subject and under our jurisdiction, not the believer under Satan.
+
+## Scripture references
+
+- Psalm 34:5
+- 1 John 4:17
+- Colossians 1:20
+- Acts 19:20
+- Colossians 1:27
+- Ephesians 2:6
+- Colossians 3:3
+- Colossians 1:1
+- Proverbs 20:29
+- 1 Corinthians 13:9
+- Romans 5:1
+- Revelation 13:8
+- Deuteronomy 21:22–23
+- Galatians 3:13
+- Romans 6:6
+- 1 Timothy 2:5
+- Romans 10:14
+- John 20:17
+- Hebrews 9:12
+- Romans 14:17
+- Romans 5:17
+- Isaiah 64:6
+- 1 Corinthians 1:30
+- 1 John 2:1
+- 2 Peter 1:4
+- Colossians 1:22
+- Colossians 2:8
+- Galatians 3:27
+- 1 Peter 1:8
+- Colossians 1:23
+- 1 Timothy 6:10
+- Matthew 17:24–27
+- Matthew 11:28–29
+- 1 Corinthians 13:13
+- Romans 5:5
+- 2 Timothy 2:15
+- Colossians 1:24
+- Galatians 3:1
+- Isaiah 53:4–5
+- Isaiah 52:14
+- John 19:36
+- Colossians 1:25–26
+- Mark 11:24
+- Matthew 21:22
+- Proverbs 10:24
+- Romans 8:19–23
+- 1 Peter 2:24
+- Matthew 21:23
+- Acts 1:1
+- John 3:2
+- Romans 4:18
+- Titus 1:2
+- 2 Corinthians 11:24
+- Acts 21:11
+- Proverbs 13:12
+- Matthew 5:13–14
+- John 8:12
+- Genesis 41:14
+- James 2:10
+- Hebrews 6:18–19
+- Numbers 23:19
+- John 16:33
+- John 15:11
+- Deuteronomy 28:13
+- Psalm 31:24
+- 1 Corinthians 3:21–22
+
+## Key quotes
+
+- "You can preach rubbish without really touching Jesus in the whole of your sermon."
+- "Deal with people and deal with situations based on what Jesus would have done if He were here, for as He is, so are we."
+- "'My church is better than your church' — that is nonsense; it is witchcraft."
+- "We know in part, and we prophesy in part. When you know this, you will be open to correction."
+- "He has made peace through the blood of his cross — not your own cross. You were not meant to have a cross."
+- "The death He died was not His death; it was our death. This is the gospel."
+- "God is not trying to answer you; He answered you before you were born."
+- "Be patient with yourself. If you are not patient with yourself, you cannot be patient with people."
+- "Any ancestor who does not leave any inheritance for you is not permitted to leave generational curses for you."
+- "Do not pray for the wrong reason: trying to defeat whom God has already defeated through redemption."
+- "Angels do not get people born again. The custody of the gospel is with us, not angels."
+- "Righteousness is a gift; it is not your works, it is not your effort."
+- "Sanctification is Him: He set you apart. Consecration is now you retaining it."
+- "You can wear Christ the way you wear your clothes. In the realm of the spirit we wear things with our mouth; in the natural, we wear with our hands."
+- "The moment you say, 'I am poor,' you have just worn poverty."
+- "Money is good. It is when the love for it takes your heart from God that there is a problem."
+- "The target of God's word is to give you rest."
+- "Hope is not a wish. Your wishes are in your brain and your mind, but hope is in the spirit. Hope is in the heart."
+- "We are the product of His suffering. All He went through, the rejection and the persecution — we are the result of that suffering."
+- "If you have identified with Jesus, you are to legally tell him that he has no right. Then you can now vitally enforce what He legally purchased."
+- "Wishes are passive desires, while biblical hope is an active expectation."
+- "Bible hope is different from wishes. You are standing on that promise by hope, the hope in the Word of God, not wishes."
+- "Hope gives you rest, hope is your assurance, hope guides your faith system."
+- "Your hope must be alive. That is the security of your faith."
+- "The moment anything you ask God in prayer is anchored on God's Word, it is delivered; it is a thing of the past."
+- "God gave him a promise and backed it up with an oath. He wanted Abraham's heart to be at rest."
+- "Anytime you hear the voice of God over an issue, He is doing that so that your heart will be at rest."
+- "Hope stirs up joy. Hope sparks up joy."
+- "Your hope should not be in man."
+- "In your journey with God, always know that God talks to you for your sake, not His own sake."
+- "The strength not to get depressed, the strength not to derail in the journey of faith, comes from God's Word."

@@ -1,0 +1,95 @@
+# Notable Points — Passing Over to the Other Side of No Limitation
+Speaker: Son of the house standing on behalf of Apostle Borngreat Clement (name not stated in the video) · Uploaded 2 August 2026 · Preaching 18:55 – 01:20:44
+
+## Points
+- **The text and the title** — From Mark 4:35-41, Jesus says, "Let us pass over unto the other side," and the message is passing over to the other side of no limitation.
+- **The other side** — The man of Gadara in Mark 5 was bound, crying and cutting himself, yet on the other side he was delivered, clothed, in his right mind and preaching; the other side is liberation, prosperity, manifestation of God's glory, absolute preservation, fulfilment and gospel preaching.
+- **Glory manifested** — As Jesus manifested His glory to His disciples, believers will manifest and experience the glory of God on the other side.
+- **Absolutely preserved** — Engraved in God's palm, no man can pluck the believer out of His hand; nothing can touch or destroy one so secured.
+- **The gospel is the power** — The gospel does not merely have or contain power; it is the power of God unto salvation, and believers carry that power into society.
+- **Proof producers** — "Witnesses" means proof producers, not merely people who saw what happened but people who produce proof of it; believers are themselves the signs and wonders people see.
+- **Salvation is a total package** — Soteria and sozo carry deliverance, preservation, prosperity, security, redemption, rescue and restoration; salvation is not only forgiveness of sin but prosperity and health for spirit, soul and body.
+- **Evening is not giving-up time** — In Mark 4:35 the evening means tiredness, fatigue and discouragement, yet that is precisely when Jesus says pass over; brace up, because there is hope, the path of the righteous shines brighter and brighter, and joy comes in the morning.
+- **Designed for success** — Believers are God's workmanship, designed above only and not beneath, to suck the breast of kings; present down-ness is not the end.
+- **Jesus in the ship** — There were other ships, but Jesus was in this one; as long as He is in the ship, the boat may shake but it can never sink, for any life Jesus is in cannot go under.
+- **Make Jesus captain** — First make Jesus captain and Lord of your life: saved by grace through faith, born again, confessing with the mouth and believing in the heart.
+- **Designed overcomers** — The Keeper neither slumbers nor sleeps, God is with us through waters and fire, our life is hid with Christ in God, and faith is the victory that overcomes the world; we are designed by factory, by default setting, as overcomers.
+- **Always triumphant** — God always, not sometimes, causes us to triumph in Christ, and creation waits for the manifestation of the sons of God.
+- **Build on the rock** — The same rain, floods and winds beat both houses; the house on the rock, which is Christ and His word, fell not, while the house on sand fell greatly, so build your foundation in the word and eat and devour it.
+- **Supply beyond the economy** — God supplies all need according to His riches in glory by Christ Jesus, not according to the economy of Nigeria or of your country.
+- **The enemy targets your faith** — If you faint in the day of adversity your strength is small; the enemy is not interested in the situation he brings but in your faith, so build spiritual muscle in the word.
+- **Peter walked on the word** — Peter stepped out not on the water but on the word "Come"; the word sustained him, so the question is, what word do you have?
+- **It came to pass** — Whatever looks permanent came not to stay but to pass; limitations have an expiry, believers are unmovable and unstoppable, strengthened with might in the inner man, and God's grace is sufficient.
+- **Pray and do not faint** — Men ought always to pray and not to faint; stay close to the Master and His word when overwhelmed, and do not let anything tamper with your prayer life.
+- **Speak to the mountain** — Say to the mountain, "Be thou removed," not about the mountain; God has not called us to complain in prayer but to proclaim His word, superimposing the truth on the fact until the truth manifests.
+- **Acknowledge every good thing** — Faith becomes effective by acknowledging every good thing in you in Christ Jesus; made in God's image, God is not poor, constrained or limited, and neither are we.
+- **Words are objects** — Death and life are in the power of the tongue; words are not just words, for in the spirit words are objects that manifest, so fill your cloud with the spoken word until it rains.
+- **Kingdom language** — Jesus called the dead Lazarus sleeping and spoke peace to the storm; speak the esoteric, kingdom language of the word, not the language of circumstance, for a great storm signals a great calm.
+- **Knowledge, not faith** — Under the new covenant we live by the faith of the Son of God, and divine power has given all things pertaining to life and godliness through knowledge; the problem of the believer is not faith but knowledge.
+- **Thanksgiving always** — Jesus thanked the Father at Lazarus's grave and over the bread and fish in the face of lack; cultivate a habit of praising and thanking Him always, for what we confess and proclaim will certainly come to pass.
+
+## Scripture references
+- Mark 4:35-41
+- Mark 5:1-20
+- John 2:11
+- Isaiah 49:16
+- John 10:28-29
+- Romans 1:16
+- Acts 1:8
+- 3 John 1:2
+- 1 Thessalonians 5:23
+- Proverbs 4:18
+- Ephesians 2:10
+- Jeremiah 29:11
+- Deuteronomy 28:13
+- Isaiah 60:16
+- Psalm 30:5
+- Ephesians 2:8
+- John 3:3-5
+- Romans 10:9-10
+- Psalm 121:4
+- Isaiah 43:2
+- Colossians 3:3
+- 1 John 5:4
+- Romans 8:19
+- 2 Corinthians 2:14
+- Matthew 7:24-27
+- Philippians 4:19
+- Proverbs 24:10
+- John 1:1-3
+- Hebrews 11:3
+- Hebrews 1:3
+- 2 Timothy 2:15
+- Matthew 14:27-29
+- Psalm 23:4-5
+- 1 Corinthians 15:58
+- Ephesians 3:16
+- 2 Corinthians 12:9-10
+- Luke 18:1
+- Mark 11:23
+- Philemon 1:6
+- Genesis 1:26-27
+- Proverbs 18:21
+- Ecclesiastes 11:3
+- John 11:11-14
+- Galatians 2:20
+- 2 Peter 1:3
+- Philippians 3:10
+- John 11:41-42
+- Matthew 14:19
+
+## Key quotes
+- "The gospel does not have power; the gospel does not contain power, but it is the power, and we are carrying that power to our society."
+- "Witnesses means proof producers: not people who saw what happened, but people who produce proof of what happened."
+- "Salvation is a total package that the Lord has given to us in its fullness and its totality."
+- "Any life that Jesus is in, that life cannot go under."
+- "We are designed by factory, by default setting, as overcomers."
+- "The enemy is not interested in the situation he is bringing against you; he is interested in your faith."
+- "Peter stepped out, not on the water, but on the word that Jesus said: Come."
+- "It came not to stay, but it came to pass."
+- "God has not called us to complain in prayer; He has called us to proclaim His word."
+- "Superimpose the truth on the fact, and the truth will manifest."
+- "Words are not just words. In the spirit, words are objects."
+- "The problem of the believer is not a problem of faith, but a problem of knowledge."
+- "When a great storm comes, know that there is also a great calm."
+- "What we confess, what we proclaim, will certainly come to pass."

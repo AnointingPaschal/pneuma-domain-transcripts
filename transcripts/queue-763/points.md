@@ -1,0 +1,102 @@
+# Notable Points — Reconciled to God: Peace Through the Blood of His Cross
+Speaker: Apostle Borngreat Clement · Uploaded 31 July 2026 · Preaching 00:00 – 01:47:24
+
+## Points
+- **Christ the head, you the church** — He is the head of the body, and the church is the born-again person, not a building, a denomination or a general overseer; the calling cannot be more than the caller, and no calling should be given attention more than the caller.
+- **Pruning by the word** — Remaining in the vine, the water of the word passes through you, washes away wrong character and stabilises you to fit the kingdom; God cannot help you to change your character, you bring your character to His presence.
+- **Why Paul wrote to Colosse** — Epaphras, a product of the Ephesus revival, carried the message home and birthed the Colossian church; philosophy and Jewish law-teachers then threatened that work, so Paul set forth Christ's pre-eminence as Creator of all things.
+- **Complete in Christ** — Your spiritual life cannot be down, though the soul and its mind can be troubled; because you are already complete in Christ, competition and comparison, products of the flesh and the unrenewed mind, have no place.
+- **Renewing the mind** — The soul needs daily, even hourly, renewal by the word; strongholds such as fear of witches live in the mind, and revelation of your reality in Christ quiets those zones and raises faith. Study to show yourself approved, and you will be spared unnecessary shame.
+- **Light beyond your corridor** — Believers are already the light of the world, but their light is often confined to their own domain; except the Lord builds the house, the builder builds in vain, for Jesus must build and maintain the believer, His temple, daily.
+- **Hearing God as a lifestyle** — The Holy Spirit lives in you and supervises His temple, and in Him we live and move and have our being, so hearing God is trained anywhere and anytime, not only kneeling in church.
+- **All fullness in Him** — It pleased the Father that in Christ should all fullness dwell, including your own fullness, and of His fullness have we all received, grace for grace; there is no need to seek other gods or elemental systems.
+- **Peace already made** — Colossians 1:20 is the centre of the class: having made peace through the blood of His cross, He has reconciled all things to Himself. You are a custodian of peace, for peace is a fruit of the Spirit already placed within, to be spoken over the home rather than begged for as though absent.
+- **No more separation** — Justified by faith, we have peace with God and there is no more separation between the believer and the Father; another message that puts an issue between you and your Father, saying God is angry, is not this gospel.
+- **God is not angry with you** — In the old covenant He could be angry, but in the new the blood of His Son calms Him; if He so loved sinners that Christ died for us while we were yet sinners, how much more His children. Present the real God to people, not the God of your stomach, and they will serve and give in love.
+- **No cross of your own** — Paul said, I am crucified with Christ, and never claimed his own cross or grave; believers have no separate cross to carry, for Jesus paid with His. That blood on the cross is not a ritual and not a church thing.
+- **Reconciled to Himself, not to pastors** — He did not reconcile me to you; He reconciled us to Himself, covering body, finances, academics, marriage, even atoms and bacteria, so no man has the power to bring enmity between you and God.
+- **Restored to innocence** — If any man be in Christ, he is a new creature; the blood brought us back to innocence, a new creation with lineage curses turned back.
+- **Who hath, not who shall** — All things are of God, who hath reconciled us to Himself by Jesus Christ: past tense, God did it, and you are out of the equation. This is the grace of God, accepted and not earned by prayer, name, personality or location.
+- **Ministers of reconciliation** — Because He reconciled us, He has given us the ministry of reconciliation: peace ambassadors who speak peace, be still to sickness, finance and situations, urging everyone into His favour.
+- **Alienated, yet reconciled** — Colossians 1:21 exposes who we were, alienated and enemies in the mind by wicked works, yet now reconciled by mercy and grace and not because we were good; that kills holier-than-thou attitudes and doctrinal argument.
+- **The mind is the battleground** — Satan, the prince of the power of the air, regulates the mind with doubt and craving as thoughts; the focus of Christianity should be our mind, renewed daily by the word, for any evil and any good thing crosses through the mind.
+- **Speak back to fear** — I shall live and not die, and He will never leave me nor forsake me: do not be quiet, for a quiet Christian dies quietly. We believe, and therefore we speak, declaring, I know who I am, I have been reconciled.
+- **Just change** — Your problem is that you are trying to change; just change. Rest for the soul comes by learning of Christ and renewing the mind of the soul, where emotion, will, intellect and mind are.
+- **Covenant thinking** — As a man thinketh in his heart, so is he, so think on whatsoever things are just, pure and of good report; meditation, quiet time thinking on Jesus and how He reconciled you, brings encounter, and things die off.
+- **See with the inner eye** — Jacob's encounter left a mark and a new name; see, I have made thee a god to Pharaoh, see, I have given Jericho into your hand, behold, I will do a new thing. This kingdom is all about your inner eye, and poverty stopped with my parents, for with me all things are new.
+- **Receiving, not giving** — He came unto His own and His own received Him not, but as many as received Him became sons of God; the invited despised the feast, so Gentiles were brought in and received what Israel refused. A sinner has no life to give; you receive His own, and Christ in you makes you immune against poverty, disease and witches.
+- **Thoughts before actions** — Evil thoughts and actions separated us from God, and action comes from thoughts, so control the thought by bringing in God's word and scriptural thoughts will produce scriptural actions. If you like, bind till rapture; binding does not chase away character, for character is subject to bringing in information.
+- **Not killable, and light** — Greater is He that is in you, and the Holy Spirit is my connection and my hub; you are the light of the world, and darkness is only absence of light. Substitute yourself into the scripture, seated with Him in heavenly places, and let it soak in for permanent victory.
+- **Born again, and backsliding answered** — Once you receive Jesus, He did not leave you; you left Him in your mind, for your spirit is reconciled while your soul remains to be renewed daily. If you disconnect from Satan, engage God: keep company with brethren, join a unit, serve, and study to show yourself approved.
+- **Honour and humility** — Honour is a token; when you give it, you receive it. Learn to be humble and stay around God's word, for that is where your security is, as the class stops at Colossians 1:21 with Christ in you, the hope of glory still ahead.
+
+## Scripture references
+- Colossians 1:18
+- John 15:1-6
+- Acts 19:20
+- Colossians 1:16-17
+- John 14:1
+- John 14:27
+- Colossians 2:10
+- Romans 12:2
+- 2 Timothy 2:15
+- Acts 26:23
+- Psalm 127:1
+- 1 Corinthians 6:19
+- Acts 17:28
+- Colossians 1:19
+- John 1:16-17
+- Colossians 1:20
+- Psalm 122:6
+- Galatians 5:22-23
+- Mark 4:39
+- Romans 5:1
+- Romans 5:5
+- Romans 14:17
+- John 3:16
+- Romans 5:8
+- Isaiah 40:1-2
+- Galatians 2:20
+- 3 John 1:2
+- 1 Peter 4:11
+- 2 Corinthians 5:17
+- 2 Corinthians 5:18
+- Colossians 1:21
+- Ephesians 2:2-3
+- Psalm 118:17
+- Matthew 9:37
+- Hebrews 13:5
+- 2 Corinthians 4:13
+- Matthew 11:29
+- Proverbs 23:7
+- Philippians 4:8
+- Genesis 32:24-28
+- Exodus 7:1
+- Joshua 6:2
+- Isaiah 43:19
+- Matthew 22:2-10
+- John 1:11-12
+- Matthew 15:24
+- Matthew 15:28
+- Colossians 1:27
+- 1 John 4:4
+- Matthew 5:14
+- Ephesians 2:6
+- Hebrews 12:1
+
+## Key quotes
+- "The calling cannot be more than the caller."
+- "You do not need to compete, because you are already complete."
+- "Angels don't preach the gospel."
+- "I am a custodian of peace."
+- "When you came into Christ, you came into peace."
+- "Present the real God to people. Do not portray the God of your stomach."
+- "He did not reconcile me to you. He reconciled us to Himself."
+- "The blood brought us back to innocence."
+- "Who hath — not who shall. You are out of this equation. He did it for you. This is the grace of God."
+- "Your problem is that you are trying to change. Just change."
+- "A sinner has no life to give; you receive his own."
+- "Poverty stopped with my parents; with me, all things are new."
+- "If you like, bind till rapture; binding does not chase away character. Your character is not subject to binding. It is subject to bringing in information."
+- "Once you receive Jesus, he did not leave you. You left him in your mind."
+- "Learn to be humble. Learn to stay around God's word. That is where your security is."

@@ -1,0 +1,97 @@
+# Notable Points — Put Your Soul in Shape for the Operation of the Spirit
+Speaker: Apostle Borngreat Clement · Uploaded 26 July 2026 · Preaching 01:02:56 – 02:59:12
+
+## Points
+- **Simplicity of the gospel** — The things of the Spirit are not an academic syllabus; Billy Graham confined his ministry to John 3:16, and impact lies in simplicity, not in quoting many verses.
+- **Repetition penetrates the soul** — God has spoken once and twice we have heard; the same topic repeated until understanding comes puts something deep into the soul that survives a demonic encounter the same day.
+- **Great and humble** — Love, honour and respect cannot be taken from a man who has incorporated honouring men; empty packaging drifts away from the Holy Ghost.
+- **The subconscious picks up environment** — Stinginess and other patterns were not born in you; they were programmed by parents and environment, and negative programming can be deprogrammed.
+- **Intentional parenting** — Giving in the children's presence, carrying other people's children, and guarding phone conversations at home give children a consciousness, because children hear and their subconscious minds are being tampered with.
+- **Attention and programming** — When a man of God is intentional about your growth, pay attention; your mind needs a programming, so listen to messages to become, not merely to copy and preach.
+- **Catch the spirit behind the message** — Prophet Kobus's spirit was caught without travelling to South Africa; when you catch the spirit behind a message, you are at another frequency.
+- **Revelation flow** — The spirit of revelation possesses a man so he flows from one verse; this cannot be learned from sermon-preparation rules, it is sought and it comes.
+- **Greed opens the door** — Fraud works with greed; do not be greedy, and do not let praise or familiarity block your path.
+- **Reckon yourself dead** — Addiction is not the believer's nature; from Romans 6, reckon yourself dead to the flesh as the first approach to a corrupted soul.
+- **Change the venue** — Though we walk in the flesh, we do not war after the flesh; Elijah took the contest from Baal's valley to the mountain, because your problem is knowing which environment to bring into the fight.
+- **Tongues with moderation** — Paul thanked God he spoke in tongues more than all, yet corrected misuse before unbelievers; praying in the spirit speaks mysteries to God, then understanding follows.
+- **No familiarity with the Holy Ghost** — The still small voice asked Elijah why he was there, and God had reserved seven thousand; the spirit of prophecy is now on every believer, sons and daughters prophesying.
+- **Weapons mighty through God** — The weapons are not carnal but mighty through God, which he decoded as through words and Scripture; spoken verses pull down strongholds, and we fight from victory, not for victory.
+- **Strongholds are mental images** — Strongholds are ideologies, cultures, traditions and mental pictures programmed into the subconscious by words, trauma and superstition; imagination gives animation to images.
+- **Reply thought with voice** — Do not reply thought with thought; answer the poverty or accident thought aloud with Scripture and shift it to the obedience of Christ, the finished work.
+- **Grace multiplies through knowledge** — There is no big or small Holy Ghost; anointing does not multiply, grace and peace multiply through knowledge of Christ, for grace and truth came by Jesus Christ.
+- **Vision is a guide** — Your thought and what you can see are guides; there is no difference between what you see now and the manifestation except process, and vision battles strongholds.
+- **Covenant Thinking Syllabus** — Philippians 4:8 is a scheme of work for thought: think on true, honest, just, pure, lovely and good-report things, delete bitterness and old memory files, until success becomes your direction.
+- **Balance spirit and mind** — Speaking in tongues gives quick understanding, but spirit without mental capacity, skill, creativity and strategy leaves a man useless on earth; balance the two.
+- **Honour your own** — Do not be religiously stupid about your own children and members; patronise and value your own rather than despising what God has given you.
+- **Near-success syndrome is invented** — The label is not in the Bible; before Goliath could finish Israel there was, in his reversal, near-victory syndrome, so pull down imaginations and call it near-failure instead.
+- **The quick and powerful word** — Hebrews 4:12 is sharper than a surgical blade, dividing soul and spirit and discerning thoughts and intents; quick answers come by submitting to the quick word.
+- **Conformity and renewal** — Do not conform to this world but be transformed by the renewing of your mind; absorbing God's word deprogrammes tradition, culture, fear and doubt.
+- **Gift versus a worded man** — Do not run after gift first; cook the gifting under the word, move from anointing to glory, and learn the law of territory and its custodians.
+- **Marriage and upbringing** — Listen to people with good marriages, look through prayer for the identity of your home, and give each other time to heal, because upbringing is affecting both partners.
+- **End the lineage nonsense** — Traumas can come through parents from their subconscious minds; you are meant to end the pattern of lack in your lineage rather than eat your children's inheritance.
+- **Subconscious, not always a demon** — Some things in deliverance are not a demon talking but subconscious programming, especially around relationships and marriage; an anointing can penetrate the subconscious and pull out those files.
+- **Rejection from the womb** — A mother wanting a male child can programme rejection into a daughter; children born in an atmosphere of love and acceptance carry confidence, so do not programme rejection when you see the baby's sex.
+
+## Scripture references
+- John 3:16
+- Psalm 62:11
+- Colossians 1:1
+- Romans 6:11
+- 2 Corinthians 10:3
+- 1 Corinthians 14:18
+- 1 Corinthians 14:2
+- 1 Corinthians 14:15-17
+- 2 Kings 2:12
+- 1 Kings 18:19-20
+- 1 Kings 19:12-13
+- 1 Kings 19:18
+- Numbers 11:29
+- Joel 2:28
+- 2 Corinthians 10:4
+- Isaiah 54:17
+- Numbers 23:23
+- 3 John 1:2
+- 1 John 4:4
+- 2 Corinthians 10:5
+- Acts 28:3-5
+- 2 Peter 1:2
+- John 1:17
+- 2 Corinthians 8:9
+- Habakkuk 2:2-3
+- Proverbs 23:7
+- Philippians 4:8
+- Isaiah 11:3
+- 1 Samuel 17:50
+- 2 Timothy 4:7
+- Hebrews 4:12
+- Romans 8:29
+- Romans 12:2
+- Romans 6:4
+- Acts 3:6-7
+- Proverbs 13:22
+
+## Key quotes
+- "The things of the Spirit are in the simplicity of the gospel."
+- "When an understanding comes in a subject area, something penetrates into the deep of your soul."
+- "You can be great and humble."
+- "Your subconscious mind picks up the environment."
+- "Your greatness is inside you, but environment can steal it."
+- "The Word of God is not literature; it is deep."
+- "Your mind needs a programming."
+- "We don't die; we only get immortalised."
+- "Though we walk in the flesh, we do not war after the flesh — change the venue."
+- "We fight from victory and not for victory."
+- "Strongholds are not demons; they are ideologies, cultures, traditions and mental pictures."
+- "You don't reply thought with thought; you reply thought with voice."
+- "You must be a talking Christian."
+- "Anointing doesn't multiply; it is only grace that multiplies, through knowledge."
+- "Man has the ability to talk, and God has the ability to do."
+- "Your thought is a guide. What you can see, your vision, is a guide."
+- "There is no difference between what you are seeing now and the manifestation. It is just a process."
+- "Once I am involved, it is already a success."
+- "Motivational speaking is not the gospel."
+- "The church must move from anointing to glory."
+- "You are meant to end nonsense in your lineage."
+- "Deliverance is not using power and shouting."
+- "Once you are pregnant, be in a love mood. Children born in an atmosphere of love and acceptance have this confidence."
+- "This is not psychology; we have the spiritual solution."

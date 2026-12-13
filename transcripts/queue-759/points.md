@@ -1,0 +1,129 @@
+# Notable Points — Cultivating the Womb of Prayer with the Holy Ghost
+Speaker: Apostle Borngreat Clement · Uploaded 25 July 2026 · Preaching 01:47:04 – 04:58:33
+
+## Points
+- **A sound for the season** — The worship ministry of a believer is beyond song; a season orchestrates a sound for God's move, and the Holy Spirit did not come quietly at Pentecost.
+- **Not entertainment** — God raising sons is not for entertainment, and the prophetic comes like a network that sluggish people cannot pick; there is an intelligence in the realm of the spirit.
+- **The announced topic** — Protocol intercession around a prophet connects a person to his spirit for signals; that night's subject was the spiritual womb of a woman under the supervision of the Holy Ghost.
+- **Womb, not song** — The womb of the spirit is not the song or a sweet voice; nightclubs have sweet voices, but the sound of the spirit is produced from the womb.
+- **Prophetic simplicity** — The prophetic is simple; do not criticise a calling you are not called to, and do not take a wife or a woman for granted.
+- **Flesh, soul, spirit** — Prayer and anointing begin in the flesh, pass through the soulish and enter the spiritual, as Hannah's silent burden shows; automatic and manual gears picture the switch.
+- **Lineage and consecration** — Lineage systems and consecration vary by person; do not copy another man's altar online, and you do not need everybody to know you.
+- **Prophet, priest, Ruach** — God's mouth is on the prophet's ear, the priesthood speaks into His ear, and Ruach is a dimension that births the womb, not mere breath; Melchizedek's order is not Aaronic religiosity.
+- **Rahab and the mixed multitude** — Rahab's destiny was a womb for the Messiah though environment turned her, and inherited lineage systems shape what a womb carries until God brings a woman out.
+- **Christ the place** — Christ is a place, a person and a realm; the place by God shown to Moses is where a man stands unharmed, and Genesis is read from that revelation.
+- **Packaging versus visitation** — Pastoral work is not packaging in a closet; compassion, visitation and discernment about whom to meet once and whom to follow guard a spiritual pregnancy.
+- **Heart over lifestyle** — The heart is more important to God than lifestyle; hidden in Christ, a believer is invisible to the enemy and no weapon formed shall prosper.
+- **Incubation and timing** — Leave noise, build capacity before increase and grow by class and season; many pray but miss the timing of the womb, the gate of day, season and year.
+- **Cultivating the womb of prayer** — The formal teaching names four classes of womb and calls women to plant word-seeds at the gate on the altar of prayer before the enemy sows tares.
+- **Loyalty and mentoring** — Fathers mentor beyond the stage; do not rebel to start a ministry, for a truly called son will be commissioned, and under the house logo loyalty must be complete.
+- **Four wombs** — Earth, air, physical and mind are womb systems with mouth, ears and ability to respond; if you grow nothing there, something must grow.
+- **Rebirthing a husband** — A wife carries her husband back into her spiritual womb in prayer rather than fighting his flesh in the flesh, walking in love so God can reveal things.
+- **Angels to and for** — Angels minister to a person with strength and for a person by executing spoken assignments; the second is the priesthood of prayer.
+- **Destinies transacted** — Rebekah's enquiry transacted destinies in the womb; Jacob did not cheat as Esau intended to, and the mind of Christ corrects the soul-mind that stores insults.
+- **Elizabeth, Mary, Jeremiah** — John leaped and was filled from the womb, Jeremiah was separated from the womb, and Gabriel's Hail energised Mary's womb to carry the promised seed.
+- **Jordan and glory** — At Jordan Father, Son and Holy Ghost appear together; the church must move from upper-room noise and anointing to the glory phase, soaked like beans into moi moi.
+- **Wiring and methods** — Joshua crossed without Moses' rod and Jacob's rod became a sceptre; do not force John's method on a differently wired minister.
+- **Time manipulation** — Satan attacks deliverers by manipulating time and chance; quarrel and malice drain the womb, while marrying purpose and walking in joy keeps a woman in touch with heaven.
+- **Spirit, not soul** — The Holy Spirit speaks to the human spirit, not the soul; thought in agreement with the renewed mind is the highest form of prayer.
+- **Altar of prayer** — Cultivate a prayer lifestyle, not prayer points; a positional altar becomes a mobile altar and the believer becomes the altar, keeping the fire burning.
+- **Night instruction** — God instructs the reins at night, but the phone at night blocks the channel; keep it far from the bed and wake with direction.
+- **Meditation** — Meditation is the thinking tank of the spirit: separate daily, digest Scripture until a verse becomes your own, and move from ankle noise to loins glory.
+- **Confession completes the circle** — Tongues break the wall as at Jericho, then the sword of decreed Scripture pins down blessings; continuous confession is the third way to cultivate the womb.
+- **Love covers** — Meditate on one good thing in a husband and love will cover a multitude of sins; take him back to the womb in fasting without manipulation.
+- **Marriage by faith** — Instead of wasting prayer, let the eyes of understanding be enlightened; forefathers escaped genotype, and this thing is by faith, so do not be afraid.
+- **Loyalty as a test** — Pastors preserved by staying in prayer past their flight and a bishop who waited all day show loyalty as a test; it takes wisdom to follow a set man, and do not follow anointing.
+
+## Scripture references
+- Acts 2:1
+- 1 Samuel 1:13
+- Isaiah 11:3
+- Joshua 6:22-23
+- Exodus 12:38
+- 2 Corinthians 5:17
+- Exodus 33:21-23
+- Genesis 1:1
+- Colossians 3:3
+- Isaiah 54:17
+- Genesis 25:23
+- Psalm 5:3
+- Matthew 13:25
+- Numbers 16:32-33
+- Jeremiah 22:29
+- John 12:24
+- Psalm 91:11
+- Hebrews 1:14
+- Matthew 4:11
+- John 3:16
+- Ephesians 6:12
+- 1 Corinthians 2:16
+- Luke 1:15
+- Luke 1:41
+- Jeremiah 1:5
+- Proverbs 23:7
+- Luke 1:28
+- Luke 1:42
+- Psalm 1:1
+- Genesis 3:15
+- Matthew 1:18
+- Matthew 3:16-17
+- 2 Kings 2:14
+- Joshua 3:17
+- Luke 1:35
+- John 14:10
+- Acts 10:38
+- Hebrews 2:10
+- John 2:11
+- Genesis 30:30
+- Genesis 32:25
+- Genesis 32:28
+- Genesis 29:25
+- Genesis 15:13
+- Exodus 2:12
+- Ecclesiastes 9:11
+- Psalm 112:2
+- Acts 15:28
+- Ezekiel 18:20
+- Acts 5:3
+- Acts 3:6
+- Acts 6:4
+- Acts 8:5
+- Acts 13:2
+- Leviticus 6:12
+- Revelation 1:6
+- Revelation 5:10
+- Job 33:14-16
+- Proverbs 18:1
+- 2 Timothy 2:15
+- Joshua 1:8
+- Ezekiel 47:3-5
+- Joshua 6:20
+- 1 Peter 4:8
+- Psalm 16:7
+- Psalm 63:6
+- 1 Peter 5:8
+- Ephesians 1:18
+
+## Key quotes
+- "The worship ministry of a believer is beyond song. There is a sound that the season orchestrates for the move of God on the earth."
+- "There is an intelligence in the realm of the spirit."
+- "That is why the anointing is in layers."
+- "Prayer is meant to start from the flesh before you enter the spirit. Every supernatural thing starts from the flesh."
+- "Ruach is not just a Hebrew word for breath; it is a dimension."
+- "Christ is a place. Christ is a person, and Christ is a realm."
+- "Your heart is more important to God than your lifestyle."
+- "Every womb system has a mouth; they have ears; they have the ability to respond."
+- "If you do not grow anything there, something must grow."
+- "Destinies are transacted in the womb."
+- "You cannot stay in the flesh and fight the flesh; it is a place of the Spirit."
+- "If you miss your incubation season because of popularity, you will be fighting those God is raising in an era."
+- "The church must move from anointing to the glory phase."
+- "One of the attacks Satan gives every deliverer is manipulation of time."
+- "The Holy Spirit does not talk to your soul; the Holy Spirit speaks to your human spirit."
+- "You must have a womb to follow a man."
+- "Cultivate a prayer life. I did not say prayer points or prayer meetings; there must be a lifestyle."
+- "In the New Testament, the altar is a new creation, a believer. You are the altar."
+- "Meditation is the thinking tank of the spirit."
+- "Every verse is for everybody, but it becomes your own through meditation."
+- "You have a womb, woman, other than the physical womb, and that womb carries God."
+- "It takes wisdom to follow a set man. Do not follow anointing."

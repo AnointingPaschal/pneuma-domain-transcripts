@@ -1,0 +1,81 @@
+# Notable Points — Breaking the Limit
+Speaker: Apostle Borngreat Clement · Uploaded 2 August 2026 · Preaching 01:34:25 – 03:45:33
+
+## Points
+- **A responsive spirit** — Coming straight from preaching in another church for his second ministration of the day, he warned against a quiet, retired church: the regenerated human spirit must respond to the word, and that response is what faith is; there is no magic in the kingdom.
+- **Religion, the wicked entity** — Religion is the most wicked entity after the devil himself; when you miss the line of the gospel there is no way your life can go straight, and God is not a magician, for there are principles He has already set in motion.
+- **The original prophetic** — The Calabar vision of a prince married to the land, and the lion and lioness at the university gate, illustrate the original prophetic: it concerns territory and who governs a land, not individual messages for people who only want to shine.
+- **Secret prayer and silent giving** — Genuine prayer that controls the earth realm is secret prayer; give without bragging, honour elders, and do not talk anyhow, for we are snared by the words of our mouth.
+- **Love your wife** — God only asked a husband to love his wife, not to enter the school of trying to understand her; people will never be satisfied with you, so simply love her.
+- **August, month of no limits** — The month was announced as a month of no limits, and the message, "Breaking the limit", was expounded from Matthew 26:6-13, the woman with the alabaster flask.
+- **The confined fragrance** — The oil was expensive and its fragrance was limited inside the flask, its worth known only to the woman, until she broke it over Jesus because she knew His worth; destinies, treasures, talents and careers can likewise be hidden under limitation, and a person can be limited without knowing it.
+- **A limit breaks by intention** — She walked right up to Jesus intentionally; as long as you keep complaining about the family that did not train you and the uncle who did not help you, you are only looking for somebody to hate.
+- **Your alabaster** — Your alabaster can be your talent, your gifting, the grace God put in you, or that business you are intending to do; the oil was restricted in the bottle until, in a lavish act of devotion, she poured out the costly oil.
+- **The offended disciples** — The disciples smelled the expensive fragrance, called it waste and were offended; people are offended by how God is blessing another out of bitterness, and progress and lifting separate people.
+- **Be prophetic about people** — You need the prophetic to know who to meet and who not to meet, who to talk to and who not to talk to; there are men God sends your way who are meant for your lifting, not to be analysed but to be followed.
+- **Why trouble the woman?** — Jesus defended her beautiful act of kindness; people criticise honour given to men of God while never challenging what is spent on shrines, and such talk is the devil's ingredient to make a person destroy himself.
+- **The poor you always have** — Even Jesus knew some people will choose to be poor until the rapture, so you cannot carry all the poor; "the poor you always have" also means the rich you always have, so plan your life and choose.
+- **Limits are meant to be broken** — If they set six months, three years or seven years, the pattern can be broken, as in Nsukka land and in the township hall one man finished, roofed, fenced and handed over to the community; every precious treasure must be broken for the beauty to fill the room.
+- **God is too big to beg** — Buses carry people free, stickers are not sold and ministers have been empowered and given cars, because freely we receive and freely we give; there is a period of incubation, and wanting to arrive on time places a limit on God and on yourself.
+- **The lame and the blind** — In David's days the lame and the blind placed a limit in Jerusalem and told even a king he could not take the city; every city and family has people who cannot see progress and blindfold others.
+- **Something to do** — After the anointing, get something to do, for whatever your hand finds to do, do it; learn handwork, serve as an apprentice, and let the oil meet your effort, because the word cannot work without action.
+- **Point one: generate your own vibes** — Break lineage limits by praying beyond how your father prayed and giving beyond how your parents gave; no conventional man breaks a record, and focus on one thing and let the grace in your life speak.
+- **Jesus returned in power** — Luke 4:13-14 shows Jesus returning in the power of the Spirit after forty days of fasting and prayer, and fame going out through the region; every vibe must be generated on the altar of fasting and prayer.
+- **The voice still in motion** — Psalm 29 shows the voice of the Lord upon the waters; everything God spoke in the beginning is still in motion and is animated by voicing what He said, and incubating His word makes it permeate every fibre of your being.
+- **Covering and respect** — If where you are going is big, you need a covering in real life; do not talk yourself out of covering, be proud of what you have, and do not be stingy or ungrateful toward mantles.
+- **Point two: be deliberate about change** — Joseph wanted himself out of prison and was intentional: interpretation belongs to God, he said, and then, "Tell it to me"; every prison of life is broken by seeking change rather than complaining about a poor father.
+- **Call them by imagination** — As a man thinks in his heart, so is he: hold the picture of your shop, your customers and your next level, and baptise that picture with tongues until it materialises.
+- **Covenant budgeting** — Know your budget and your own rule, as in the estate plan with the seventh year free and the store that closes on Sundays; when you obey God, you meet people.
+- **Uncommon results, uncommon actions** — Zelophehad's daughters demanded their father's inheritance, Moses took it to God, and God changed an Israelite law for women who were not born again; if you are seeking uncommon results, you must do uncommon things, without posters, begging or copy-and-paste ministry.
+- **Point four: let the king go, let the servant stay** — Elijah sent King Ahab to eat and drink while the servant kept looking for the cloud; the sound of abundance of rain cannot be heard by kings, only by a prophet and those ready to serve, and Elisha, who poured water on Elijah's hands, carried the word of the Lord, for it is in service that inheritance comes.
+- **Recognise territory and fathers** — Territories are given to men: respect fathers and custodians of a land, as in Warri and with the Cameroon king who rejoiced that a pastor finally recognised him as owner of the land; relevance is in service anywhere, even in the interiors, and titles must not take you away from where you began with God.
+- **Point five: host every encounter in inquiry** — An encounter is just an opening, so ask God relevant questions, follow it up, keep interceding until you feel the victory within, and respect the gap between what you saw and its timing, for God can show you the future and you must not rush.
+- **Keep a dream book** — Buy a good notebook, not a birthday jotter; you are not prepared for an encounter, and that is why it does not show, for heaven does not want to waste an encounter.
+- **Prophetic alignment** — Your own duty is to be in alignment; put yourself under prophetic alignment so that what God has shown will come to pass.
+
+## Scripture references
+- Ephesians 5:25
+- Matthew 26:6-13
+- Proverbs 6:2
+- Matthew 27:11
+- Genesis 2:24
+- 2 Samuel 5:6
+- 1 Corinthians 14:33
+- Ecclesiastes 9:10
+- Luke 4:13-14
+- Psalm 29:1-3
+- Genesis 1:26-28
+- Genesis 40:8
+- Proverbs 23:7
+- John 3:16
+- Numbers 36:6-11
+- Numbers 27:1-7
+- 1 Kings 18:41-46
+- 2 Kings 3:11
+- Matthew 25:1-13
+- Joshua 5:13-14
+
+## Key quotes
+- "There is no magic in the kingdom."
+- "The most wicked entity after the devil himself is religion."
+- "God is not a magician; there are principles He has already set in motion."
+- "Genuine prayer that controls the earth realm is secret prayer."
+- "You can be limited without knowing."
+- "A limit cannot break until you are intentional."
+- "Your alabaster can be your talent, can be your gifting, can be the grace God put in you."
+- "As long as you hate the realm he has achieved, you will not step into it."
+- "Limits are meant to be broken or exceeded in life."
+- "Every precious treasure must be broken for the beauty to fill the room."
+- "No conventional man breaks a record."
+- "God is too big to beg."
+- "Focus on one thing and let the grace in your life speak; you cannot be everywhere at the same time."
+- "Everything He spoke is still in motion. Animate it by voicing what He said."
+- "Every prison of life is broken by seeking changes."
+- "If you are seeking uncommon results, then you must do uncommon things to get there."
+- "Let the king in you go, and let the servant stay."
+- "It is in service that inheritance comes."
+- "The sound of the abundance of rain cannot be heard by kings. It can only be heard by a prophet and by those who are ready to serve."
+- "An encounter is just an opening. Go with inquiry."
+- "Every encounter must be followed by inquiry, else you miss it."
+- "You are not prepared for an encounter. That is why it does not show. Heaven does not want to waste an encounter."
+- "Put yourself under prophetic alignment, so that what God has shown will come to pass."

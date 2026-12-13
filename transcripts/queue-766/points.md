@@ -1,0 +1,115 @@
+# Notable Points — What to Do with the Anointing
+Speaker: Apostle Borngreat Clement · Uploaded 3 August 2026 · Preaching 00:29:44 – 03:11:34
+
+## Points
+- **The church is not a building** — God has anointed a church to unveil and bring His counsel to pass; it is not a building or a denomination but the born-again people Jesus built, an assembly of gods, children of the Most High.
+- **Liberation by revelation** — Your liberation begins from the light of revelation in your soul and spirit; religion is broken when terminology is understood, and the church must be awakened in that light.
+- **Doctrine is not for argument** — Scripture is given for instruction in righteousness, not for fighting on social media; the body of Christ is one, love keeps us together, and light separates us into our various callings and assignments.
+- **The poor and the rich** — It is the poor masses that make money for the rich, and no man on earth is out to have mercy on the poor; that is one reason you cannot be poor.
+- **Acts 10:38, the Trinity in one verse** — Before the word power, the verse holds God the Father anointing Jesus the Son with the Holy Ghost; at Jordan heaven opened, the Father spoke and the Spirit descended like a dove.
+- **Inferiority complex** — The devil's mission is to make you look down on yourself; be malleable around God's word so anybody can teach you, as Pastor Rhema Clement's message on inferiority complex blessed the preacher himself.
+- **You already have the anointing** — Christ is Christos, the anointing and the Anointed One; if any man be in Christ he is a new creation and a carrier of the anointing, so why ask for what you already have? The devil hides that you have it, then stops you using it.
+- **Saviours on Mount Zion** — Obadiah saw saviours, plural, coming up on Mount Zion; Jesus, Joshua, means Saviour, and God mass-produces sons and saviours for family, business, career and nation, while the church stares at deliverance in verse 17 and misses the deliverers in verse 21.
+- **Bought with a price** — At the new birth God bought and owns the believer, as a keyboard bought for church is consecrated; the price is God's own blood.
+- **Consecration and purpose** — Nazareth, Nazarene and Nazirite all point to being set apart, as Samson was raised against the Philistines and Elijah against Baal worship; nobody is raised without purpose, vision births passion, and you compete with yourself for the purpose you were created for.
+- **God with you, Christ in you** — God was with David and with Joseph, but now Christ is in the believer; how can somebody inside the anointing be praying for anointing? Humility, as with Naaman bathing in the river, receives what pride refuses.
+- **No past record** — God remembers sins no more and keeps no archive of your past; delete the devil's record and live in God's now and future.
+- **Anointing is power for service** — It is an enhancer and booster of the efficacy of grace, not the focus; Jesus should be the focus, and the word of God is fresh and new every morning.
+- **Social media and presence** — A generation pressing phones loses its energy; what water is to the fish, the presence of God is to a believer, and God created His presence before He birthed you into it.
+- **The Lamb slain beforehand** — The Lamb was slain before the foundation of the world and the cross was the acting out of it; lifted up, Jesus drew all judgment to Himself, not merely a crowd.
+- **Source before product** — God spoke to earth before plants, air before birds, water before fish; provision was created before need, so fulfil purpose without competition.
+- **One spirit, partakers of divinity** — He that is joined to the Lord is one spirit, a partaker of the divine nature, called into the koinonia of God's Son; these are our days, not Elijah's, for the prophets of old looked forward to them.
+- **Cloud, not crowd** — Maintain consciousness of the presence; the church pursues crowd and programme while worship meetings become concerts, and repentance is metanoia, a change of mind.
+- **The ark taken** — Israel lost thirty thousand men and the ark was taken because the anointing was no longer respected; the Philistines' god broke before it, and the nursing cows went straight without looking back.
+- **Abinadab's twenty years** — The ark stayed twenty years in Abinadab's house and produced nothing anyone heard of, because he had no value for it; familiarity without value wastes the presence.
+- **David's thirty thousand** — David gathered the same thirty thousand that were lost to bring up the ark of the LORD of hosts who dwells between the cherubims; seeing numbers in Scripture makes a prophet, and the angels of Ezekiel have no reverse gear.
+- **Uzzah and Obed-edom** — The same presence killed Uzzah, who touched it, and blessed Obed-edom's whole household in three months; touch not mine anointed, and who are you to judge another man's servant? Posture and value make the difference.
+- **Valued by outsiders** — The centurion, the Syrophoenician woman and the woman with the issue of blood valued the God of Israel as Israel did not; as many as received Him, to them He gave power, and if believers are silent God will use stones.
+- **Christ in you, the hope of glory** — The mystery hidden from ages is Christ in you; many sons are brought to glory, called to glory and virtue, crowned with glory and honour, every hair numbered.
+- **Consciousness, consecration, use** — Be conscious of the anointing, grieve not the Holy Spirit, and use it: detect your calling by your passion, the burden you cannot rest over, and develop it to solve problems, not to criticise.
+- **Communion made complete** — That evening was a supper, not an announced communion service; Jesus gave both the body and the blood, so make it complete and do not contradict this Scripture.
+- **Respect the prophetic** — You may doubt a prophet, but do not doubt the prophetic; there is an angel of witness and an angel of the anointing, so let the anointing advertise you and do not hide where you are blessed.
+- **Host the anointing** — The voice of the Lord is upon many waters and Sarah bore Isaac past medical finality; now that you know you are anointed, host the anointing, consecrate yourself with it and be intentional about worship.
+
+## Scripture references
+- Psalm 82:6
+- Exodus 30:22-25
+- 2 Timothy 3:16
+- Acts 10:38
+- Matthew 3:16-17
+- 2 Corinthians 5:17
+- Colossians 1:26-27
+- Obadiah 1:21
+- Obadiah 1:17
+- 1 Corinthians 6:20
+- John 1:11-12
+- Genesis 3:5
+- Genesis 1:26-27
+- Judges 13:5
+- 2 Kings 1:10
+- 2 Kings 5:14
+- Hebrews 8:12
+- Psalm 133:1-2
+- 1 Samuel 18:14
+- Genesis 39:2
+- John 14:12
+- John 20:21
+- John 1:16
+- Colossians 2:10
+- Psalm 34:5
+- Psalm 18:44-45
+- Revelation 13:8
+- 1 Corinthians 2:8
+- John 12:32
+- Genesis 1:11
+- 1 Corinthians 6:17
+- 2 Peter 1:4
+- 1 Corinthians 1:9
+- 1 Peter 1:10-12
+- John 14:6
+- Genesis 6:16
+- Exodus 25:10
+- 2 Corinthians 4:18
+- 1 Samuel 4:8-12
+- 1 Samuel 3:18
+- 1 Samuel 5:4
+- 1 Samuel 6:7-12
+- 1 Samuel 7:1-2
+- 2 Samuel 6:1-3
+- 2 Samuel 6:16
+- Ezekiel 1:9
+- 2 Samuel 6:4-12
+- Psalm 105:15
+- Romans 14:4
+- Matthew 8:10
+- Luke 19:40
+- Hebrews 2:10
+- 2 Peter 1:3
+- Revelation 5:12
+- Matthew 10:30
+- Psalm 8:4-5
+- 1 Corinthians 6:19
+- Ephesians 4:30
+- Luke 22:19
+- Matthew 26:28
+- Matthew 10:41
+- Psalm 29:3
+- Genesis 21:1-2
+
+## Key quotes
+- "The church is not a building."
+- "Your liberation begins from the light of revelation in your soul and in your spirit."
+- "Doctrines are good, but doctrines are not given for argument."
+- "The body of Christ is not divided. The body of Christ is one. We are not fighting. We are one."
+- "Light separates men."
+- "It is the poor masses that make money for the rich."
+- "Why are you asking for what you already have?"
+- "If any man be in the Anointed One, he is a new creation."
+- "He makes you look for who you already are. That is how he got the first man."
+- "You are not born again for nothing. There is a purpose for which God raised you in that family."
+- "God is not just with you now, for God is in you. Christ is in you."
+- "What water is to the fish is what the presence of God is to a believer."
+- "Anointing is power for service."
+- "Jesus did not announce a communion service."
+- "Make it complete. Do not contradict this Scripture, because Jesus gave them both."
+- "Now that you know you are anointed, host the anointing. Consecrate yourself with it. Be intentional about worship."
