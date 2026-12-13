@@ -149,16 +149,33 @@ def main():
         assert e["_points"], f"no points for queue {e['queue_no']}"
         assert len(e["_paras"]) > 5, f"transcript too short for queue {e['queue_no']}"
 
-    # ---- unique thumbnails: a frame from inside each message's own video.
-    # User instruction 2026-12-13: "Use different images from the videos for
-    # the thumbnails. Let no post have the same image." Neighbouring uploads
-    # often share one YouTube thumbnail, so thumbs/queue-NNN.jpg (extracted by
-    # site/make_thumbs.py from inside the teaching) is used everywhere a
-    # thumbnail is shown; the YouTube thumbnail is only the fallback when no
-    # local frame exists yet. ----
+    # ---- thumbnails: keep the original YouTube thumbnail when it is
+    # correct/unique; use a frame from inside the video ONLY when the
+    # YouTube thumbnail is the same image as another message's (shared,
+    # e.g. the "MIGHTY SUPPLY 2026" run) or missing/a placeholder.
+    # User instructions 2026-12-13: "Use different images from the videos
+    # for the thumbnails. Let no post have the same image." corrected the
+    # same day: "You'd have left the ones that correct thumbnails just like
+    # these above and only change the ones with same thumbnails." /
+    # "Check other videos that have correct thumbnails from YouTube."
+    # site/make_thumbs.py checks every message, writes thumbs/shared.json
+    # (shared queue numbers) + thumbs/yt-thumb-hashes.json, and extracts
+    # thumbs/queue-NNN.jpg frames for shared/missing queues only. ----
+    try:
+        shared_queues = set(json.load(open(os.path.join(BASE, "thumbs", "shared.json"))))
+    except Exception:
+        shared_queues = set()
+    try:
+        yt_hashes = json.load(open(os.path.join(BASE, "thumbs", "yt-thumb-hashes.json")))
+    except Exception:
+        yt_hashes = {}
     for e in messages:
         e["_yt_thumbnail"] = e["thumbnail"]
-        if os.path.exists(os.path.join(BASE, "thumbs", f"queue-{e['queue_no']:03d}.jpg")):
+        yt_status = yt_hashes.get(e["video_id"], {}).get("status")
+        needs_frame = (e["queue_no"] in shared_queues
+                       or yt_status in ("missing", "placeholder", "error"))
+        if needs_frame and os.path.exists(
+                os.path.join(BASE, "thumbs", f"queue-{e['queue_no']:03d}.jpg")):
             e["thumbnail"] = f"/assets/thumbs/queue-{e['queue_no']:03d}.jpg"
     abs_thumb = lambda e: (T.SITE_URL + e["thumbnail"]) if e["thumbnail"].startswith("/") else e["thumbnail"]
 
@@ -203,10 +220,12 @@ def main():
     assets = os.path.join(DIST, "assets")
     shutil.rmtree(assets, ignore_errors=True)
     shutil.copytree(STATIC, assets)
-    # unique per-message thumbnail frames (see above); only manifest queues ship
+    # local thumbnail frames (see above); only queues actually using one ship
     thumbs_out = os.path.join(assets, "thumbs")
     os.makedirs(thumbs_out, exist_ok=True)
     for e in messages:
+        if not e["thumbnail"].startswith("/assets/thumbs/"):
+            continue
         src = os.path.join(BASE, "thumbs", f"queue-{e['queue_no']:03d}.jpg")
         if os.path.exists(src):
             shutil.copyfile(src, os.path.join(thumbs_out, f"queue-{e['queue_no']:03d}.jpg"))

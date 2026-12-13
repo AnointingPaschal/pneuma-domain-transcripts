@@ -1,28 +1,38 @@
 #!/usr/bin/env python3
-"""Extract a UNIQUE thumbnail frame from inside each message's own video.
+"""Thumbnails: keep the original YouTube thumbnail when it is correct.
 
-User instruction 2026-12-13: "Use different images from the videos for the
-thumbnails. Let no post have the same image." Neighbouring uploads often share
-one YouTube thumbnail (e.g. the whole "MIGHTY SUPPLY 2026" run), so every
-message gets a frame grabbed from inside its teaching instead:
-thumbs/queue-NNN.jpg (640px wide). site/build.py copies these into
-dist/assets/thumbs/ and uses them everywhere a thumbnail is shown, falling
-back to the YouTube thumbnail only when no local frame exists.
+User instructions 2026-12-13: "Use different images from the videos for the
+thumbnails. Let no post have the same image." — corrected the same day:
+"You'd have left the ones that correct thumbnails just like these above and
+only change the ones with same thumbnails." / "Check other videos that have
+correct thumbnails from YouTube."
 
-Timestamp: preaching_start + ~25% of the teaching, plus a per-queue offset
-((queue_no * 7) % 11 minutes) so neighbouring messages differ; clamped inside
-the teaching range. Missing/unparseable teaching times -> 40% of duration.
+So: a message whose YouTube thumbnail is unique keeps that original
+thumbnail. ONLY a message whose YouTube thumbnail is the SAME image as
+another message's (shared/duplicate, e.g. the "MIGHTY SUPPLY 2026" card),
+or whose YouTube thumbnail is missing/a 120px placeholder, gets a unique
+frame grabbed from inside its own teaching: thumbs/queue-NNN.jpg (640px).
 
-Resumable: existing thumbs are skipped. Failures are logged to
-thumbs/failures.json and retried once after a pause. After extraction, md5
-uniqueness is checked across all thumbs; a duplicate hash is re-extracted at
-50%, then 75% of the teaching, until unique or attempts are exhausted.
-A blocked video (YouTube bot-check / 429) is left without a thumb — never
-fake an image; re-run this script later to fill it in.
+This script, in order:
+1. Refreshes thumbs/yt-thumb-hashes.json — md5 + size of
+   https://i.ytimg.com/vi/<video_id>/hqdefault.jpg for every message
+   (cached by video_id; only new/unresolved videos are fetched).
+2. Writes thumbs/shared.json — queue numbers whose YouTube thumbnail is
+   shared with another message. Missing/placeholder queues are reported
+   separately and also need a frame. If a new message duplicates a
+   previously unique thumbnail, BOTH queues land in shared.json and both
+   get frames.
+3. Extracts frames only for shared/missing queues lacking one
+   (preaching_start + ~25% of the teaching, per-queue offset so neighbours
+   differ; resumable; failures logged to thumbs/failures.json, retried
+   once). Md5 uniqueness is checked across the local frames in use;
+   duplicates are re-extracted at 50%, then 75% of the teaching.
+A blocked video is left without a frame — never fake an image; re-run
+later to fill it in. site/build.py uses the local frame only for
+shared/missing queues and the original YouTube thumbnail everywhere else.
 
 Usage: python3 site/make_thumbs.py [--workers N] [--only 643,644]
-Future batches: run this before python3 site/build.py so new messages get
-their unique frame in the same publish.
+Future batches: run this before python3 site/build.py.
 """
 import concurrent.futures as cf
 import hashlib
@@ -31,13 +41,93 @@ import os
 import subprocess
 import sys
 import time
+import urllib.error
+import urllib.request
+from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.dirname(HERE)
 THUMBS = os.path.join(BASE, "thumbs")
 MANIFEST = os.path.join(BASE, "transcribed.json")
+HASH_CACHE = os.path.join(THUMBS, "yt-thumb-hashes.json")
+SHARED = os.path.join(THUMBS, "shared.json")
 
 
+# ---------- YouTube thumbnail hashing ----------
+def jpeg_size(data):
+    """(width, height) from JPEG SOF marker, or (None, None)."""
+    i = 2
+    while i + 9 < len(data):
+        if data[i] != 0xFF:
+            i += 1
+            continue
+        marker = data[i + 1]
+        if marker in (0xC0, 0xC1, 0xC2):
+            h = int.from_bytes(data[i + 5:i + 7], "big")
+            w = int.from_bytes(data[i + 7:i + 9], "big")
+            return w, h
+        if marker in (0xD8, 0x01) or 0xD0 <= marker <= 0xD7:
+            i += 2
+            continue
+        length = int.from_bytes(data[i + 2:i + 4], "big")
+        i += 2 + length
+    return None, None
+
+
+def fetch_yt_thumb(vid):
+    url = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            data = r.read()
+    except urllib.error.HTTPError as e:
+        return vid, {"status": "missing", "http": e.code}
+    except Exception as e:
+        return vid, {"status": "error", "error": f"{type(e).__name__}: {e}"[:200]}
+    w, h = jpeg_size(data)
+    if w is None:
+        return vid, {"status": "error", "error": "unparseable image", "bytes": len(data)}
+    info = {"md5": hashlib.md5(data).hexdigest(), "width": w, "height": h}
+    info["status"] = "placeholder" if w <= 120 else "ok"
+    return vid, info
+
+
+def refresh_hashes(messages):
+    cache = {}
+    if os.path.exists(HASH_CACHE):
+        try:
+            cache = json.load(open(HASH_CACHE, encoding="utf-8"))
+        except Exception:
+            cache = {}
+    todo = sorted({m["video_id"] for m in messages
+                   if cache.get(m["video_id"], {}).get("status") != "ok"})
+    if todo:
+        print(f"fetching {len(todo)} YouTube thumbnails to hash...", flush=True)
+        with cf.ThreadPoolExecutor(max_workers=8) as pool:
+            for vid, info in pool.map(fetch_yt_thumb, todo):
+                cache[vid] = info
+        json.dump(cache, open(HASH_CACHE, "w", encoding="utf-8"),
+                  indent=1, sort_keys=True)
+    groups = defaultdict(list)
+    missing = []
+    for m in messages:
+        info = cache.get(m["video_id"], {})
+        if info.get("status") == "ok":
+            groups[info["md5"]].append(m["queue_no"])
+        else:
+            missing.append(m["queue_no"])
+    shared_groups = [sorted(qs) for qs in groups.values() if len(qs) >= 2]
+    shared = sorted(q for qs in shared_groups for q in qs)
+    json.dump(shared, open(SHARED, "w", encoding="utf-8"), indent=1)
+    unique = sum(1 for qs in groups.values() if len(qs) == 1)
+    print(f"checked {len(messages)} YouTube thumbnails: {unique} unique "
+          f"(keep original), {len(shared)} shared across "
+          f"{len(shared_groups)} groups (need frame), "
+          f"{len(missing)} missing/placeholder (need frame)", flush=True)
+    return shared, sorted(missing), len(shared_groups)
+
+
+# ---------- frame extraction (shared/missing only) ----------
 def parse_ts(v):
     try:
         parts = [int(p) for p in str(v).strip().split(":")]
@@ -139,14 +229,19 @@ def main():
 
     os.makedirs(THUMBS, exist_ok=True)
     messages = json.load(open(MANIFEST, encoding="utf-8"))["messages"]
-    if only:
-        messages = [m for m in messages if m["queue_no"] in only]
     by_q = {m["queue_no"]: m for m in messages}
 
-    present = [m for m in messages if os.path.exists(thumb_path(m["queue_no"]))]
-    todo = [m for m in messages if not os.path.exists(thumb_path(m["queue_no"]))]
-    print(f"{len(messages)} messages: {len(present)} thumbs already present, "
-          f"{len(todo)} to extract ({workers} workers)", flush=True)
+    # 1-2. Which thumbnails are correct/unique, which are shared/missing?
+    shared, missing, n_groups = refresh_hashes(messages)
+    need_frame = sorted(set(shared) | set(missing))
+    if only:
+        need_frame = [q for q in need_frame if q in only]
+
+    # 3. Frames only for shared/missing queues.
+    present = [q for q in need_frame if os.path.exists(thumb_path(q))]
+    todo = [by_q[q] for q in need_frame if not os.path.exists(thumb_path(q))]
+    print(f"{len(need_frame)} queues need a frame: {len(present)} already "
+          f"present, {len(todo)} to extract ({workers} workers)", flush=True)
 
     extracted, failed = [], {}
     if todo:
@@ -158,18 +253,18 @@ def main():
             done2, failed = run_pass([by_q[q] for q in sorted(failed)], workers)
             extracted += done2
 
-    # ---- uniqueness: no two posts may share the same image ----
+    # ---- uniqueness among the local frames actually in use ----
     def duplicates():
         seen, dups = {}, []
-        for m in messages:
-            p = thumb_path(m["queue_no"])
+        for q in need_frame:
+            p = thumb_path(q)
             if not os.path.exists(p):
                 continue
             h = md5_of(p)
             if h in seen:
-                dups.append(m["queue_no"])
+                dups.append(q)
             else:
-                seen[h] = m["queue_no"]
+                seen[h] = q
         return dups
 
     resolved = 0
@@ -177,7 +272,7 @@ def main():
         dups = duplicates()
         if not dups:
             break
-        print(f"{len(dups)} duplicate thumbs; re-extracting at {int(frac * 100)}% "
+        print(f"{len(dups)} duplicate frames; re-extracting at {int(frac * 100)}% "
               f"of teaching: {sorted(dups)}", flush=True)
         before = set(dups)
         done, dup_failed = run_pass([by_q[q] for q in sorted(dups)], workers, frac=frac)
@@ -185,18 +280,20 @@ def main():
         failed.update(dup_failed)
     remaining_dups = duplicates()
 
-    # failures.json reflects queues still missing a thumb
-    missing = {str(m["queue_no"]): failed.get(m["queue_no"], "not attempted")
-               for m in messages if not os.path.exists(thumb_path(m["queue_no"]))}
-    json.dump(missing, open(os.path.join(THUMBS, "failures.json"), "w", encoding="utf-8"),
-              indent=1)
+    # failures.json reflects need-frame queues still missing a frame
+    still_missing = {str(q): failed.get(q, "not attempted")
+                     for q in need_frame if not os.path.exists(thumb_path(q))}
+    json.dump(still_missing, open(os.path.join(THUMBS, "failures.json"), "w",
+                                  encoding="utf-8"), indent=1)
 
-    have = sum(1 for m in messages if os.path.exists(thumb_path(m["queue_no"])))
-    print(f"SUMMARY extracted={len(extracted)} already_present={len(present)} "
-          f"have_thumb={have}/{len(messages)} failed={len(missing)} "
+    have = sum(1 for q in need_frame if os.path.exists(thumb_path(q)))
+    print(f"SUMMARY checked={len(messages)} shared={len(shared)} "
+          f"shared_groups={n_groups} yt_missing={len(missing)} "
+          f"extracted={len(extracted)} already_present={len(present)} "
+          f"have_frame={have}/{len(need_frame)} failed={len(still_missing)} "
           f"duplicates_resolved={resolved} duplicates_remaining={len(remaining_dups)}")
-    if missing:
-        print("missing queues:", ", ".join(sorted(missing, key=int)))
+    if still_missing:
+        print("queues still missing a frame:", ", ".join(sorted(still_missing, key=int)))
     if remaining_dups:
         print("still duplicate queues:", remaining_dups)
 
