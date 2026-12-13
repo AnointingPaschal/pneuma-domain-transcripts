@@ -1,0 +1,152 @@
+# Notable Points — The Anointing of the Holy Spirit: Your Authorisation Code
+Speaker: Apostle Borngreat Clement · Uploaded 19 June 2025 · Preaching 00:24:14 – 02:48:52
+
+## Points
+- **Already anointed** — Everybody wants to be anointed, whereas believers are already anointed: the purpose for which a man was born is in the realm of God, and he must keep discovering why he is here.
+- **The Spirit rests because of the anointing** — Isaiah 61:1 puts the anointing first in the past tense: the Spirit of the Lord is upon a man because the Lord has anointed him, so the Spirit is attracted to and sensitive to the deposit.
+- **The devil manages what he did not manufacture** — Satan was himself an anointed cherub, created Lucifer, son of the morning; he does not create gifts but manages and corrupts a man's faculty so the gift serves a negative direction, as with musicians in a nightclub.
+- **Anointing within, not only upon** — Old-covenant figures such as Samson and David had the anointing upon them; the New Testament believer has the Holy Spirit permanently within, so he can be a mechanic, engineer or pastor with a difference.
+- **The anointing is a runway** — The anointing is the landing ground the Holy Spirit depends upon; look inward, discover it, and fellowship with the person of the Holy Spirit, who talks, instructs and enhances it for productivity.
+- **Boundaries and jurisdiction** — The operation of the anointing has boundaries; a man is preserved inside his jurisdiction and begins to encounter problems when he functions outside it.
+- **Deposited before birth, validated later** — Jeremiah was known, sanctified and ordained before the womb; encounters, ordination services and anointing services validate and unveil what God already put in, they do not bring a fresh anointing.
+- **Misdirected zeal can be redirected** — Paul's zeal first arrested Christians, then after the Damascus encounter tripled for the gospel; teaching opens eyes so Satan stops channelling a man's anointing wrongly.
+- **Light in the human spirit** — The entrance of the word gives light, the natural man cannot discern spiritual things, and the Spirit bears witness with the human spirit; an undeveloped spirit leaves a man depending on his soul.
+- **Created, then formed** — Man was created a spirit in God's image, then formed from dust as a container, with the soul as interface; the moi-moi mould illustration shows the formed body carrying the created spirit, and parental blessing shields a man.
+- **Purpose is not parent-assigned** — Parents vow a child will be a doctor or lawyer without consulting the Manufacturer; a man in his purpose works with joy with or without money, like the traffic policeman, lecturer or mechanic wired for the job.
+- **Jesus waited for validation** — Anointed from the womb and operating at twelve, Jesus waited thirty years until Jordan publicly validated and crowned Him, then ministered three and a half years.
+- **Hearing as a son, speaking as a prophet** — Moses was a god to Pharaoh with Aaron as his prophet; the Apostle hears from God as a son and speaks to men as a prophet, for the sheep hear the Shepherd's voice and the mouth speaks from the heart's abundance.
+- **Stand on the word** — Members and miracles leave, but God's word is settled forever and will not pass away; plug into the word from day one and you will last.
+- **Equipment through teaching** — God touched Jeremiah's mouth; today apostles, prophets, evangelists, pastors and teachers equip the saints, and studying the word puts God's word in your mouth with the same result.
+- **Use it or lose the advantage** — The unction teaches all things and is given for service and influence; if you do not use your anointing, those Satan has empowered will use theirs against you.
+- **Saul's kept portion** — God orchestrated Saul's donkey search for validation; Samuel kept his portion for the appointed season, communed with him on the housetop, sent the servant ahead, and poured oil confirming an anointing already on him.
+- **Character, discernment and gratitude** — Saul ended eating with the woman of divination, while David ran to Samuel; ingratitude, not witches, stops many from greatness, and grace rubs off on those who stay close and thankful.
+- **Serving before sending** — Jesus ordained the twelve first to be with Him, then to send them; assumption cannot give the mantle, and a man must not be a tailor when he is meant to be a mechanic.
+- **John left his jurisdiction** — John's one assignment was identifying Jesus; attaching himself to Herod's palace and counselling on Herodias' marriage cost him his head, for the voice of a prophet is equivalent to the kingdom.
+- **Know how it will end** — From the word: all things work together for good to them that love God, the latter end increases, the righteous rises seven times, and perfect love casts out fear; fear means love is leaking.
+- **Validation comes through men** — Men give into your bosom, love for God is validated by love for men seen, and what is done to the least brethren is done to Christ; God touches some hearts to follow, and not everyone will accept you.
+- **Anointing as authorisation code** — Anointing is authorisation, approval or a legal permit to dispense God's purpose on earth; the anointed must be appointed first, and God answers the cry of men through anointed vessels such as Moses.
+- **The burning bush was a means** — The bush was not Moses' calling but a distraction from his distraction; the code was already inside him, and God tracked him back, used Jethro's advice, and empowered him to go.
+- **Follow on to know** — Then shall we know, if we follow on to know the Lord; make disciples of nations, not members of churches, and pray children into manifestation as Simeon and Anna prayed in the Messiah.
+- **Partnership, not mere availability** — The anointing permits the partnership of God; a man can be available without authorisation in that area and suffer in the calling, for what God authors He monitors.
+- **Credentials do not move God** — Peter the illiterate and Paul the scholar were both used; the Bishop and Mama illustration shows anointing, not degrees, carrying a man, and a called man's children must eat well.
+- **Honour other anointings** — Touch not My anointed: insulting another pastor invalidates what God is validating in you, for the body of Christ is one and God values every grace He put in every man.
+- **Anointed ones are God's gifts and signatures** — The ascended Christ gave gifts unto men, and the gift is the person; receiving a prophet brings a prophet's reward, while assumed fatherhood is downloaded but not installed.
+- **Already blessed, preserved inside the code** — God hath blessed believers in the past tense; every anointing used within the authorisation code brings preservation, as Psalm 89:20–29 was announced to show, and men die early off authorisation.
+- **Authorisation attracts power and lordship** — Jesus' temple announcement and Jordan coronation activated lordship; He gave believers power over serpents and scorpions and sent them into all the world.
+- **Authority needs validation of power** — A soldier without a gun in a terrorist camp is authority without power; be equipped, confirm it over and over, and arrive late rather than rush in unequipped.
+- **Incubation before expansion** — David's Psalm 110:1 prophecy, Jesus' thirty hidden years, Abraham's wait and PDM's present hidden season all teach waiting: the recording ends mid-teaching on that incubation.
+
+## Scripture references
+- Ezekiel 28:14 — the anointed cherub that covereth (quoted phrase; attributed by the preacher to Isaiah 14)
+- Luke 24:49 — tarry until endued with power from on high (quoted in substance)
+- Isaiah 61:1 — the Spirit of the Lord is upon me, because He hath anointed me (named and quoted; Isaiah 61:1–3 announced)
+- Isaiah 10:27 — the yoke destroyed because of the anointing (quoted in substance)
+- Luke 1:41–44 — John leaping in Elizabeth's womb (in substance)
+- Luke 2:46–47 — Jesus at twelve among the teachers (in substance)
+- Isaiah 14:12 — Lucifer, son of the morning (named, quoted in substance)
+- Revelation 22:16 — the bright and morning star (quoted in substance)
+- Judges 14:5–6 — Samson and the lion (in substance)
+- Judges 16:3 — Samson carrying the city gate (in substance)
+- 1 Samuel 16:23 — David's harp and Saul (in substance)
+- Jeremiah 1:4–7 — before I formed thee I knew and ordained thee (named and quoted)
+- Acts 9:3–6 — Paul's Damascus encounter (in substance)
+- Acts 22:3 — Paul trained under Gamaliel (in substance)
+- Ephesians 2:6 — seated with Christ (quoted in substance)
+- Psalm 119:130 — the entrance of Thy words giveth light (quoted in substance)
+- 1 Corinthians 2:14 — the natural man and spiritual discernment (quoted in substance)
+- Romans 8:16 — the Spirit beareth witness with our spirit (quoted in substance)
+- Genesis 1:26–27 — let us make man in our image (quoted)
+- Genesis 2:7 — formed of dust, breath of life (quoted)
+- Matthew 3:16–17 — the Spirit descending, My beloved Son (quoted in substance)
+- Exodus 7:1 — I have made thee a god to Pharaoh (named and quoted)
+- John 10:27 — My sheep hear My voice (quoted in substance)
+- Matthew 12:34 — out of the abundance of the heart (quoted in substance)
+- Colossians 1:27 — Christ in you, the hope of glory (quoted in substance)
+- Psalm 119:89 — forever Thy word is settled (quoted in substance)
+- Matthew 24:35 — heaven and earth shall pass away, My words shall not (quoted in substance)
+- Jeremiah 1:8–10 — be not afraid, words in thy mouth, set over nations (quoted by verse)
+- Ephesians 4:8–12 — He gave gifts unto men, perfecting of the saints (named chapter, quoted in substance)
+- Jeremiah 3:15 — pastors after Mine heart (quoted in substance)
+- Mark 11:23 — if you shall say (named chapter, in substance)
+- 1 John 2:20 — the unction from the Holy One (named, quoted in substance)
+- 1 John 2:27 — the anointing teacheth you all things (wording used; verse 20 cited)
+- Psalm 105:15 — touch not Mine anointed (quoted in substance)
+- 1 Samuel 9:20 — the donkeys are found (in substance)
+- 1 Samuel 9:23–24 — the portion kept for thee (quoted)
+- 1 Samuel 9:25–27 — communion on the housetop, servant sent ahead (quoted)
+- 1 Samuel 10:1 — the Lord hath anointed thee (quoted; announced as verse 28)
+- 1 Samuel 28:24–25 — Saul eating at Endor (in substance)
+- 1 Samuel 19:18 — David fleeing to Samuel at Naioth (in substance)
+- 1 Timothy 6:12 — fight the good fight of faith (quoted in substance)
+- Genesis 18:24 — fifty righteous in the city (named chapter, in substance)
+- Psalm 46:10 — be still and know that I am God (quoted in substance)
+- Mark 3:14 — ordained to be with Him, then sent (named, quoted in substance)
+- Matthew 17:5 — hear ye Him (quoted in substance, joined to Jordan)
+- John 1:33 — the Spirit descending and remaining (in substance)
+- Matthew 14:6–11 — Herod, Herodias and John's head (in substance)
+- Mark 6:23 — even to the half of my kingdom (quoted in substance)
+- Luke 1:17 — in the spirit and power of Elias (in substance; cf. Malachi 4:5)
+- Judges 6:12 — mighty man of valour (quoted phrase)
+- 1 Chronicles 4:10 — enlarge my coast (quoted in substance)
+- Romans 8:28 — all things work together for good (quoted)
+- Job 8:7 — thy latter end should greatly increase (quoted in substance)
+- Proverbs 24:16 — a just man falleth seven times and riseth (quoted in substance)
+- Habakkuk 3:17–18 — although the fig tree shall not blossom (in substance)
+- Job 19:25 — I know that my redeemer liveth (quoted)
+- 1 John 4:18 — perfect love casteth out fear (quoted)
+- Luke 6:38 — pressed down, shaken together, men give (quoted in substance)
+- 1 John 4:20–21 — loving God and hating his brother (in substance)
+- Matthew 25:40 — the least of these My brethren (quoted in substance)
+- Ephesians 1:4 — chosen before the foundation of the world (in substance)
+- 1 Samuel 10:26 — hearts God had touched followed Saul (in substance)
+- Matthew 3:9 — God able of stones to raise children (fragmentary, in substance)
+- Numbers 12:1 — complaint against Moses' Cushite wife (in substance)
+- Exodus 18:21–24 — Jethro's counsel of able men (in substance)
+- Exodus 3:2–4 — the burning bush (in substance)
+- 1 Corinthians 14:33 — not the author of confusion (quoted in substance)
+- Hosea 6:3 — follow on to know the Lord (named chapter, quoted in substance)
+- Matthew 28:19 — make disciples of all nations (quoted in substance)
+- Luke 2:25 — Simeon waiting for the consolation (in substance)
+- Luke 2:36–38 — Anna serving with fastings and prayers (in substance)
+- Luke 18:1 — men ought always to pray (quoted in substance)
+- Ezekiel 22:30 — a man to stand in the gap (in substance)
+- Acts 10:38 — how God anointed Jesus of Nazareth (named at the start, quoted in substance later)
+- Luke 4:18 — the Spirit of the Lord is upon me (named and quoted)
+- Matthew 10:41 — receiveth a prophet, a prophet's reward (named chapter, quoted)
+- Ephesians 1:3 — blessed be God, who hath blessed us (named and quoted in part)
+- Psalm 89:20–29 — David anointed with holy oil (named as closing preservation text; not read before the recording ends)
+- Ephesians 6:10 — be strong in the Lord (quoted in substance)
+- Philippians 2:5 — let this mind be in you (quoted in substance)
+- Isaiah 11:2 — the Spirit of the Lord resting upon Him (named, in substance)
+- Luke 10:19 — power to tread on serpents and scorpions (named chapter, quoted)
+- Mark 16:15 — go ye into all the world (quoted in substance)
+- Matthew 4:3–6 — if thou be the Son of God (named chapter, quoted in substance)
+- Genesis 3:1 — yea, hath God said (quoted in substance)
+- 1 Peter 1:23 — born again of incorruptible seed (quoted in substance)
+- Psalm 110:1 — sit Thou at My right hand (quoted in substance)
+
+## Key quotes
+- "Everybody wants to be anointed, whereas we are already anointed."
+- "The Spirit of the Lord is attracted to the anointing God deposited in us."
+- "He does not manufacture any gift, but he can use your faculty to use that gift in a negative direction."
+- "The anointing is the runway, or the landing ground, for the Holy Spirit."
+- "The Holy Spirit does not visit you and go; He permanently lives in you."
+- "The operation of the anointing in our lives has boundaries."
+- "You were created and you were formed. They created you — that is the spirit being. And they formed you — that is the physical flesh."
+- "When a man is in his purpose, whether he has money or he has no money, he goes about his job with joy."
+- "It is to validate the anointing God already put in you before you were born."
+- "If you plug into the word of God from day one, you will last."
+- "If you do not use it, those whom Satan has empowered will use their own against you."
+- "God can never confirm what He did not put there."
+- "It is not how you begin a relationship with a prophet; the question is, how will you end with him?"
+- "There is an anointing that is on you before you were born."
+- "Anointing is defined as authorisation, approval, or legal permit to dispense God's purpose on earth."
+- "The burning bush was not the calling; it is a means to an end."
+- "Anytime fear meets you, you are not walking in love."
+- "The anointing permits the partnership of God, and not mere availability."
+- "What God authors, He monitors."
+- "God is not moved by your credential, but by His anointing in your life."
+- "Every man that carries an authorisation code is a treasure on earth."
+- "Never operate outside your authorisation code."
+- "Authorisation attracts power."
+- "It is a dangerous thing to have authority but no validation of power."

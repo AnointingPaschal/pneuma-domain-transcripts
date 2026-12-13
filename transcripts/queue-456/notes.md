@@ -1,0 +1,4 @@
+# Notes — Day 18 of 21 Days Gymtonguing Prayer Service (Queue 456)
+- Video KXxdqIGNOb0, uploaded 18 June 2025, title "DAY 18 OF 21DAYS GYMTONGUING PRAYER SERVICE WITH APOSTLE BORNGREAT CLEMENT", category Teaching / Other, duration 4975 seconds.
+- **Not transcribed in batch 451-460: no captions obtained.** The first attempt reported "There are no subtitles for the requested languages"; every later attempt in this run (default, android/web, tv, ios, mweb and web_safari player clients) returned "Sign in to confirm you're not a bot", so audio could not be obtained for verification either. No teaching text could be produced and none was invented. No entry is made in transcribed.json for this queue.
+- This queue must be retried in a later run when access is restored (including audio/Whisper if it truly has no auto-captions); it is missing from the archive, not documented as no-teaching.

@@ -1,0 +1,37 @@
+# Corrections / uncertain decodes — Queue 455
+Caption quality fair over the teaching speech and poor to unintelligible over singing, prayer in tongues, chants and applause. The teaching (00:38:59–03:32:00) was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. 18 [unclear] markers remain in the body, mostly personal and place names that the captions do not recover. Significant decodes, rendered by sense unless flagged:
+
+- 00:38:59–00:39:10 — The four opening texts are named only; "Luke 10:1 19" and "Philippian 3:10" decoded as Luke 10:19 and Philippians 3:10.
+- 00:39:23–00:39:37 — General remark about the reception omitted; a middle word is unintelligible in the captions.
+- 00:40:43, 00:42:49 — Phrases about a dimension in God and the men and women of old are garbled and rendered by sense or dropped.
+- 00:48:14–00:48:20 — Place names rendered Abuja, Third Mainland Bridge and VI; uncertain.
+- 00:52:06–00:56:44 — "Josh" rendered Jos, "Apostle Danjima" rendered Apostle Danjuma, "Benu/Benway" rendered Benue, "duna/donamies" rendered dunamis; one verb at 54:01 is [unclear].
+- 00:57:27–01:03:14 — "Gada" rendered Gadara and the Gadarenes; "lonic/lunar" rendered lunatic and lunar system as spoken. His statement that Jesus first rebuked the wind, then spoke to the storm, is kept as spoken.
+- 01:05:32–01:09:30 — "passed w and neo" rendered WAEC and NECO and "jam" rendered JAMB throughout; a classmate description, a calling phrase and a trek origin place are [unclear]; "Cananano" rendered Kano and "Aquaomb" rendered Akwa Ibom.
+- 01:14:54–01:16:33 — An atmosphere phrase, a mechanic's name, a woman's trade and a phrase about coming from somewhere are [unclear]; "lean on my golf" rendered leaned on my Golf, the car.
+- 01:17:05 — "human domain" rendered Pneuma Domain.
+- 01:20:22–01:23:45 — The snake, bulb voltage and naked-woman illustrations are partly garbled and rendered by sense; unintelligible fragments dropped.
+- 01:28:48–01:36:21 — Several illustrations (plaited hair and a sixty-thousand wig with currency inferred, a chairman and Ghana-must-go bags, fasting and meditation) rendered by sense; "bone up" and "in Rakuta" kept as spoken, sense uncertain.
+- 01:37:38–01:38:51 — "isos" rendered ischus, the Greek for might in Ephesians 6:10; "deep colonial with God" rendered deep communion with God; a minister's name at 01:38:07 is [unclear] and "Pastor CJ" is kept as captioned, uncertain.
+- 01:42:45–01:45:41 — Tongues and garble dropped; the Wi-Fi illustration, Benue bridge, bus, Wurukum roundabout and Makurdi place names rendered by sense and flagged; a place at 01:44:18 is [unclear].
+- 01:47:00–01:50:49 — "Brother Matz", the resident pastor, kept as captioned, spelling uncertain; "you become which" rendered you become a witch by sense; "jaw bone of an axe" corrected to ass as he self-corrects, "abata" rendered abattoir, and three thousand killed kept as spoken against the text's thousand.
+- 01:53:20–01:59:21 — Comic illustrations and the resumption after the driver's testimony rendered by sense; some lines dropped as unintelligible fragments.
+- 02:03:52–02:05:31 — A neighbour prompt is unintelligible and omitted; "power of the future has been ajac" rendered has been hijacked, and "Judah was his cause" rendered Judas was His curse, both uncertain.
+- 02:11:47–02:14:58 — "aazo/anacaso" rendered anagkazo, to compel, matching his gloss of compelling power; NYSC camp and corpers, Hilux and coming batch rendered by sense, with some letters uncertain.
+- 02:16:08–02:20:20 — A hospital word, a borehole remark and tenure figures rendered by sense or kept as spoken; "stretch hold of faith" kept as his phrase.
+- 02:24:54–02:29:23 — A village name, a pastor's name and two covenant-brother names are [unclear]; "karolina" rendered Carolina, a food place, spelling uncertain; "in jaws" rendered in Jos and "terminals" rendered Terminus.
+- 02:26:50 — "from this forest", of sending money abroad to survive, kept as spoken and possibly misheard.
+- 02:37:38–02:37:47 — The fake-prophecy name and place are [unclear] twice, which suits his point that such details are fabricated.
+- 02:40:30–02:44:36 — "NYC account" rendered NYSC account; arena and Bluetooth illustration kept as spoken; a passage about hearers having time rendered by sense with low confidence on exact words.
+- 02:46:56 — A reference to a nineteenth step kept as spoken, sense unclear.
+- 02:49:52–02:57:55 — A place name and an "oderized" coinage are [unclear]; "benjour mind" rendered bent mind against a brand-new mind, uncertain; an unintelligible name dropped.
+- 03:00:53 — The thirty-nine stripes line decoded by sense from garbled captions to 2 Corinthians 11:24; flagged.
+- 03:03:35–03:09:16 — Asides and example names kept as heard, spelling uncertain; the Greek "kai" passage rendered as not meaning two separate things, low to medium confidence; "pment things" rendered pertinent things.
+- 03:10:26 — The opening number for the knowing point conflicts with his later recap; the recap numbering (knowing, words, love) is followed and the opening number dropped.
+- 03:11:41–03:15:37 — Several phrases rendered by sense, including "poopy" as pulpit and what was declared to Israel as no joke; the Micah next-verse remark is noted, since declaring to Jacob and Israel is within Micah 3:8 itself.
+- 03:16:13 — "Bongre Clement" corrected to Borngreat Clement in his self-identification.
+- 03:17:17–03:22:42 — Unintelligible fragments omitted; "walls" corrected to words and utterances throughout, and "anti-rime patrol" to anti-crime patrol.
+- 03:22:42–03:24:59 — "CCCS" decoded as 666 throughout; personal-name and bank banter and unintelligible calendar banter omitted; the formats-of-power introduction rendered by sense, partly uncertain.
+- 03:25:31–03:31:51 — "power compare men" rendered power compels men; "Josh" rendered Jos and an accountant word rendered encounter, both uncertain; dish names, interview details and a political-ministry phrase partly unintelligible and rendered by clear sense only.
+- Figures throughout are kept as spoken, including the thirteen-hour Jos journey, forty days of tongues, twenty-one days, fifty-five cars about to enter fifty-six, three houses in one year and four in 2020, phone prices of 300,000 and 360,000, and giving from 100,000 to millions.
+- Skipped segments (not in the body): the opening leader's "apostro clement" is the set man, Apostle Clement; the twenty-one-days declaration and worship captions are garbled and were not decoded; Ephesians 5:19-20 was called for on screen but never read.

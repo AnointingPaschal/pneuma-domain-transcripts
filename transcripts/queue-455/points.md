@@ -1,0 +1,117 @@
+# Notable Points — The Power of Prayer
+Speaker: Apostle Borngreat Clement · Uploaded 16 June 2025 · Preaching 00:38:59 – 03:32:00
+
+## Points
+- **The effect of prayer is holding back the antichrist agenda** — The effect of prayer is really working globally at the moment, and that is why the earth has not experienced fully the antichrist agenda and all the devil's plan; the church, meaning the believer in Christ, is really at work, and a believer born again in Christ Jesus is a power-packed entity.
+- **Do not pray for what you already have** — One of the devil's onslaughts is to make believers think they do not have power, so they pray for what they already have instead of exercising and walking in the consciousness of what they already have; apostolic teachers are being raised in the end time to unveil what is already available.
+- **Prayer distributes power; it does not bring it down** — The power of God is embedded in an atmosphere, and prayer is the atmosphere that distributes and channels power already settled in heaven and available in redemption, transacting heavenly activities into the earth.
+- **Be strong in the Lord** — Being strong means being strong in what God has accomplished, in grace, righteousness, assurance of answered prayer and faith; strong meat belongs to those founded on the gift of righteousness, not to performance or old age.
+- **Rest is enlightenment of the mind** — The rest Jesus gives is enlightenment of spirit and mind to overcome circumstances; impartation fails where the mind carries fear and strongholds, and strongholds in the thought realm are handled by discipleship, not merely by casting out.
+- **Dunamis is a faculty** — Power in Ephesians 6:10 is dunamis, a faculty that prayer channels to an area of need — prophetic, healing, business, political — and might is ischus, linked to angelic presence and frequency; power is not merely falling down under the anointing.
+- **Jesus could not do without prayer** — Jesus prayed always and charged men to pray always; without prayer your atmosphere can be manipulated, and the atmosphere of the Spirit must be kept warm, because wherever power is mentioned the Spirit is mentioned.
+- **Go to the root, not the symptoms** — In the storm Jesus rebuked the wind before the sea, and the demons in the mad man of Gadara sensed His prayer atmosphere before He spoke; prayer recalibrates wasted years and what was eaten in a family before a person was born.
+- **The realm of power is in the prayer atmosphere** — A prayer man is quick in understanding and in the ability of the spirit, as in the snake crushed on the road within seconds; God transfers anointing to the next generation and will not let it extinguish.
+- **Love regulates the atmosphere** — God cannot be blindfolded from loving sinners, love covers a multitude of sins and ejects hatred, and believers must walk in love and not envy others who are doing well.
+- **God gives first, then you train** — God gives the land flowing with milk and honey first, and then trains your hands to war; a declared millionaire must learn handwork, wisdom and customer relationship, because the gift must be matched by capacity.
+- **Atmospheres are partaken of** — Saul's companions fell with him because they partook of the atmosphere, and likewise a prayer atmosphere affects a boss, an office and a territory even without a specific prophecy.
+- **The strategic weapon for victory on earth is prayer** — Victory is not the weapon or its use but knowing who gave and owns the weapon; Samson's jawbone, Hosea's lack of knowledge and the light of the world all turn on knowing who is behind you.
+- **Nothing shall by any means hurt you** — The word of God has not expired, whatever home-video ideology says about power rebounding on a pastor's family; means is the method the devil would use, and picking up the last phrase of Luke 10:19 makes the believer audacious, meditating on nothing until it moves from brain to spirit.
+- **Two kinds of unbelief** — Ignorance and unpersuadableness both block power; head knowledge and humility wrongly understood keep believers from compelling things to happen in prayer.
+- **Power in prayer compels** — There is a compelling power, anagkazo, for business customers, partners, households and territories, and wisdom in deploying power instead of always binding Satan; there is power to locate water, favour and grace, as Isaac located wells.
+- **Enlarge the heart through giving** — Until you have millions in your thought you cannot have them in the physical; sacrificial giving, feeding widows and communities, and living for people enlarge the heart, while stinginess and ungratefulness shrink it.
+- **Attracting is not retaining** — The Samaritan woman had grace to attract but not the power to retain; the same pattern appears in ministry and marriage where recognition comes without the capacity to keep what was attracted.
+- **Authority is over Satan himself** — In Luke 10:19 power and enemy are singular, serpents and scorpions are prophetic symbols of Satan and his network, and Satan's singular power is deception, so dealing with Satan settles the demons; true prophecy is distinguished from fake name-and-place prophecy.
+- **Mindset is the stretching of the life** — When the mind and heart open, that is the stretching of the life; banks, accounts and limits illustrate a mind that must be enlarged before the physical can follow.
+- **Demons have no choice; men do** — Demons must submit and strangers submit as soon as they hear of the believer, but men must not be forced to submit, because forcing men is witchcraft; stop where Jesus stopped and do not interrogate demons.
+- **Power is influence and atmosphere** — Power is influence, and atmospheres control the prayerless; marrying into an atmosphere, heirship under tutors, and growth compressed by study and yielding to the Spirit all show atmosphere at work.
+- **Power is a knowing** — The first thing to note about prayer in the twenty-one days is that power is a knowing, an awareness that you already have it; Paul longed to know Him and the power of His resurrection, and the fellowship of His sufferings is fellowship, not abandonment.
+- **Seated with Christ is a place of power** — The right hand of God is the place of power Jesus achieved through redemption and gave to believers; the seal of the Spirit protects, the life is hid in Christ, and the believer, born of the Spirit, is the familiar spirit of his own family.
+- **Mention names in prayer** — Paul ceased not to give thanks, making mention of people by name in his prayers; the name of Jesus is person, place and realm, and works only where there is light and revelation about the name.
+- **Learn Christ, and wisdom is supplied** — People learn church activity and religion more than Christ, but Christ can be learned; learning Him in prayer supplies wisdom and ideas for coming out of problems, instead of only asking God to solve them.
+- **Power is released through words** — The second thing is that power is released through words and utterances; the words of Jesus are spirit and life, where the word of a king is there is power, Jesus cast out demons with His word, and God sent His word and healed them.
+- **Power is controlled and regulated by love** — The third thing is that love regulates power and keeps the believer within the boundary of its usage; God is love, and the spirit of antichrist, already in the world, denies Jesus Christ come in the flesh and shows itself even in hatred of another church doing well.
+- **The number system and the formats of power** — 666 is the activities of man tripled, seen in a number system that identifies people by account, BVN, passport and phone numbers instead of names; power converts into formats such as favour and honour, compelling men to show kindness, and dunamis as a faculty is fragmented by prayer into the unit a situation needs.
+
+## Scripture references
+- Ephesians 6:10 — be strong in the Lord and in the power of his might (named at the opening, returned to repeatedly)
+- 2 Corinthians 10:5 — casting down imaginations (named at the opening, quoted in substance later)
+- Luke 10:19 — nothing shall by any means hurt you (named at the opening, expounded at length)
+- Philippians 3:10 — that I may know him, and the power of his resurrection (named at the opening, read later)
+- Psalm 119:89 — thy word is settled in heaven (quoted in substance)
+- Revelation 11:15 — the kingdoms of this world are become the kingdoms of our Lord (quoted in substance)
+- Esther 4:16 — Esther's three-day fast (quoted in substance, reference not named)
+- Luke 18:1 — men ought always to pray (quoted in substance, repeated)
+- Hebrews 5:13-14 — strong meat belongeth to them that are of full age (quoted in substance, reference not named)
+- Matthew 11:28-29 — come unto me, and I will give you rest (named, quoted in substance)
+- Matthew 4:1-11 — the temptation of Jesus (quoted in substance, reference not named)
+- Proverbs 23:7 — as he thinketh in his heart, so is he (quoted in substance, reference not named)
+- Mark 4:35-41 — Jesus rebukes the wind and the sea (quoted in substance)
+- Mark 5:1-20 — the mad man of Gadara and Legion (quoted in substance)
+- Joel 2:25 — the years that the locust hath eaten restored (quoted in substance, reference not named)
+- Matthew 7:7 — ask, and it shall be given you (quoted in substance, reference not named)
+- 1 Corinthians 2:4 — not with enticing words of man's wisdom (quoted in substance, reference not named)
+- Romans 8:16 — the Spirit itself beareth witness with our spirit (quoted in substance, reference not named)
+- Acts 10:38 — how God anointed Jesus of Nazareth with the Holy Ghost and with power (quoted in substance, later named and read)
+- Luke 4:14 — Jesus returned in the power of the Spirit (quoted in substance)
+- Matthew 18:18 — whatsoever ye shall bind on earth (quoted in substance, reference not named)
+- John 3:16 — for God so loved the world (quoted in substance, twice)
+- 1 Peter 4:8 — love shall cover the multitude of sins (quoted in substance)
+- Exodus 3:8 — a land flowing with milk and honey (quoted in substance, reference not named)
+- Psalm 144:1 — he teacheth my hands to war (quoted in substance, reference not named)
+- Acts 9:3-7 — Saul struck down by the voice from heaven (quoted in substance)
+- Ephesians 6:11 — put on the whole armour of God (named by verse number, wording merged with 2 Corinthians 10:4)
+- 2 Corinthians 10:4 — the weapons of our warfare are not carnal (quoted in substance within the Ephesians 6:11 reference)
+- Judges 15:15-16 — Samson and the jawbone of an ass (quoted in substance; three thousand kept as spoken, text says a thousand)
+- Hosea 4:6 — my people are destroyed for lack of knowledge (quoted in substance)
+- Matthew 5:14 — ye are the light of the world (quoted in substance)
+- Ephesians 4:12 — the perfecting of the saints for the work of the ministry (quoted in substance, reference not named)
+- Psalm 41:9 — mine own familiar friend, which did eat of my bread (quoted in substance; his interpretation identifies the friend as Peter)
+- Luke 22:31-32 — Satan hath desired to sift thee, but I have prayed for thee (quoted in substance, reference not named)
+- Isaiah 43:3 — I gave Egypt for thy ransom (quoted in substance, reference not named)
+- Isaiah 55:10-11 — my word shall not return unto me void (named as Isaiah 55, quoted in substance)
+- Genesis 26:18-22 — Isaac's wells (quoted in substance, reference not named)
+- Matthew 26:13 — wherever this gospel is preached, what she has done will be told (quoted in substance, reference not named)
+- John 4:17-18 — the Samaritan woman's five husbands (quoted in substance, reference not named)
+- Romans 10:17 — faith cometh by hearing (quoted in substance)
+- 1 John 4:4 — greater is he that is in you (quoted in substance)
+- Psalm 18:44 — as soon as they hear of me, they shall obey me (named and read)
+- Genesis 2:24 — they shall be one flesh (quoted in substance, reference not named)
+- Galatians 4:1-2 — the heir, as long as he is a child, differeth nothing from a servant (named by chapter, quoted in substance)
+- 2 Timothy 1:7 — God hath not given us the spirit of fear, but of power, and of love, and of a sound mind (Timothy named, quoted)
+- Ephesians 2:6 — seated together in heavenly places in Christ Jesus (quoted in substance)
+- Ephesians 1:13 — sealed with that holy Spirit of promise (quoted in substance)
+- Colossians 3:3 — your life is hid with Christ in God (quoted in substance, twice)
+- 2 Corinthians 11:24 — five times received I forty stripes save one (quoted in substance)
+- Romans 8:37 — in all these things we are more than conquerors (quoted in substance)
+- 2 Corinthians 4:16-17 — our light affliction worketh a far more exceeding weight of glory (quoted in substance)
+- John 3:6 — that which is born of the Spirit is spirit (named and read)
+- Ephesians 1:16-18 — making mention of you in my prayers; the spirit of wisdom and revelation (named passage, verses 16-18 expounded)
+- 1 Corinthians 1:24 — Christ the power of God (quoted in substance)
+- 2 Corinthians 5:17 — if any man be in Christ, he is a new creature (quoted in substance)
+- 1 Corinthians 5:1 — one hath his father's wife (quoted in substance)
+- Hebrews 2:10 — in bringing many sons unto glory (named)
+- Ephesians 4:19-20 — ye have not so learned Christ (named and read)
+- Colossians 3:16 — let the word of Christ dwell in you richly in all wisdom (named)
+- John 6:63 — the words that I speak unto you, they are spirit, and they are life (named, quoted in substance)
+- Ecclesiastes 8:4 — where the word of a king is, there is power (named, quoted in substance)
+- Matthew 8:16 — he cast out the spirits with his word (quoted in substance, reference not named)
+- Psalm 107:20 — he sent his word, and healed them (named after being quoted)
+- Micah 3:8 — truly I am full of power by the Spirit of the LORD (named and read, twice)
+- Ephesians 6:19 — that utterance may be given unto me (quoted in substance in the teaching, reference not named)
+- 1 John 4:8 — God is love (named, quoted in substance)
+- 1 John 4:1-3 — every spirit that confesseth not Jesus Christ come in the flesh is not of God (named and read)
+- Revelation 13:18 — the number of the beast, 666 (quoted in substance, reference not named)
+- 1 Samuel 3:19 — Samuel's words did not fall to the ground (stated as First Samuel chapter one; true reference kept)
+
+## Key quotes
+- "A believer who is born again in Christ Jesus is a power-packed entity."
+- "He makes believers most of the time pray for what they already have, instead of exercising and walking in the consciousness of what they already have."
+- "The realm of power is in the prayer atmosphere."
+- "The strategic weapon for victory on earth is prayer."
+- "Dunamis is a faculty, but prayer can fragment it for you."
+- "Stop where Jesus stopped."
+- "Until you have millions in your thought, you cannot have it in the physical."
+- "Power is a knowing."
+- "Power is released through words."
+- "Power is controlled and regulated by love."
+- "What you do not affirm that you have, you cannot use."

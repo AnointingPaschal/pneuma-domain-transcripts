@@ -1,0 +1,35 @@
+# Corrections / uncertain decodes — Queue 460
+Caption quality poor over singing, chanting and prayer in tongues, and fair over the teaching speech; Nigerian English and Pidgin are misheard throughout. The teaching (01:32:46–02:19:22) was decoded sentence by sentence; scripture quotations were completed to standard wording where identifiable. No [unclear] markers remain in the body; unintelligible fragments carrying no teaching sentence were dropped and are flagged below. Significant decodes, rendered by sense unless flagged:
+
+- 01:33:31 — "s i n c" decoded as spelling S-I-N; the trailing letter is unclear in the captions.
+- 01:34:52 — Garbled passage rendered by sense as "I am not okay with the way you are"; weak.
+- 01:35:02–01:35:08 — "halist" decoded as herbalist; the incantation and client sentences rendered by sense.
+- 01:37:00 — He says "John 1:11" but quotes John 1:12; the body prints the true reference and the discrepancy is noted in points.md and scriptures.md.
+- 01:39:46–01:39:53 — Zacchaeus height joke ("ladies upgraded on tik threes") rendered as ladies upgrading themselves to add height; the exact joke is uncertain.
+- 01:40:36 — "Then cut of Zakius" decoded as "The case of Zacchaeus is still old covenant".
+- 01:40:42 — "My name is Bungry Clement" decoded as Borngreat Clement.
+- 01:41:03 — A garbled fragment ("Desperately appear in the new") dropped; the sense is carried by the following sentences.
+- 01:41:55 — Temple reference captioned "I 2 Corinthians 3:16"; the temple of the Holy Spirit wording is 1 Corinthians 6:19, used again in substance at 02:03:32. Both uses are merged in scriptures.md with the discrepancy noted.
+- 01:42:27 — "shared abroad" decoded as "shed abroad" (Romans 5:5).
+- 01:47:25 — "The other trained in the compound" rendered "The other day I was in the compound"; the name Andre is as captioned and unverified.
+- 01:48:42 — "manifest it on the entrance" rendered "manifest them on the earth" by sense; uncertain.
+- 01:54:13 — "displaying all manner of crazy miracles here and there" kept as spoken; his claim about Jesus before Jordan is his teaching and is not corrected.
+- 01:56:06–01:56:59 — Taraba illustration names uncertain: Reverend Menas, Tella, Mumuye and Four Corner as captioned; PFN read as Pentecostal Fellowship of Nigeria by sense. None verified.
+- 01:57:52 — "She took him that month" rendered "She took in that month" (conceived).
+- 02:00:14–02:00:44 — Uranium sentence garbled; rendered by sense as detonated and destabilised in the last twenty-four hours. A "calendar" phrase and a further fragment were unintelligible and dropped.
+- 02:00:32 — "1 Corinthians 15:56 or 50 something" is his approximate naming; "at the last trump" is verse 52, printed as the true reference with the discrepancy noted.
+- 02:02:20 — "the last error" rendered "the last era" by sense; uncertain.
+- 02:03:07 — An unintelligible phrase ("gulu kalala") dropped; "not when to be talking religion" kept.
+- 02:04:02 — Applause prompt unintelligible ("holy wire"); skipped as audience response.
+- 02:06:51 — "leave on suka" rendered "leave Nsukka" from the postgraduate and hostel context; plausible, not certain.
+- 02:07:12 — Postgraduate institution unintelligible; rendered simply "doing my postgraduate".
+- 02:08:25–02:09:13 — Mallam and Nabi (Hebrew for prophet, as he explains) decoded from garbled forms; Muslim colonel's wife, NNPC, Mama Abdul and Command school as captioned and unverified.
+- 02:10:10 — The Archbishop is unnamed in the captions and no name has been supplied.
+- 02:11:40–02:11:49 — Eagle carrying a human being and a goat passage partly garbled; rendered by sense.
+- 02:12:35–02:13:50 — Barracks, Bauchi, the husband's phone call and the terminus rendered by sense from garbled captions; each uncertain.
+- 02:14:27–02:15:28 — His euphemism in the lieutenant story is rendered tastefully as "that thing he uses for that woman" and "nothing worked"; the exact word is uncertain.
+- 02:16:49 — "see my address about four guys" rendered as his room with about four guys; uncertain.
+- 02:17:07 — "the fourth of June" kept as heard; no year is given.
+- 02:18:42 — Street name unintelligible; rendered "a street". "Highest canvas" and "fifty thousand cash" kept as heard.
+- 02:19:09 — "what will make you break into some ranking" partly uncertain.
+- Skipped segments (not in the body): announcement names, venues and the year theme (15:12–23:43), testifier surname (24:47), worship lyrics throughout 53:27–01:32:45, and the closing prophecy (02:19:40–02:20:22, cut off mid-sentence by the end of the recording) are garbled in places but do not affect the teaching.

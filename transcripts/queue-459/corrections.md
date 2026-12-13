@@ -1,0 +1,48 @@
+# Corrections / uncertain decodes — Queue 459
+
+Caption quality is uneven: the main teaching is mostly recoverable, but Nigerian English and Pidgin are misheard throughout, and three illustration passages (about 01:15:58–01:16:20, 01:21:41–01:23:15 and 01:25:10–01:28:06) are heavily garbled. In those passages unrecoverable fragments were omitted and the sentences completed by sense, so the body carries only one [unclear] marker rather than a chain of them. Significant decodes, rendered by sense or kept as spoken, are listed below; guesses are flagged and never silently asserted.
+
+- 00:25:41 "when doing things around God again you want to use evil sense" → "When you are doing things around God, do not use evil sense" (do not be clever or manipulative with God). Sense-based, flagged.
+- 00:26:17 "the calendar is fastp" → "the calendar is fast" (time is moving fast). Guess.
+- 00:26:48 "the philosopher put a question to me" → kept as "a philosopher", with feminine pronouns as captioned later. Could be a mishearing of a name or descriptor; flagged. The same anecdote resumes at 00:42:20, where "A philosopher received Jesus" was rendered "A woman received Jesus" because the story that follows is about a female barber. Guess, flagged.
+- 00:27:02 "I play death ear" → "I played a deaf ear." Confident idiom decode.
+- 00:27:11 "I say you are an ugly guy", addressed to the woman → "You are [unclear]." The true word, possibly a spiritual identity label, could not be recovered; this is the body's only [unclear].
+- 00:28:20 "pray together in a closure" → kept "in a closure" (an enclosed gathering, Acts 4). Uncertain.
+- 00:29:14 "Apostle Dim call it the outpouring of the spirit" → kept "Apostle Dim calls it the outpouring of the Spirit." Name as heard, identity unverified.
+- 00:29:28 "it was harist that gave you that name" → "it was outsiders who gave you that name" (Acts 11:26). Caption word unrecoverable; sense-based, flagged.
+- 00:43:12–00:43:27 "is this the calendar where we are… the calendar is fast p" → "is this the calendar where we are? We are practically in a fast-paced calendar." Guess on "fast-paced".
+- 00:46:21 "You turn into a meeting and end up a meeting" → "You come into a meeting and end up in an encounter." Guess from context.
+- 00:46:30 "meet them in Odenbo" → "meet them somewhere." Place name unrecoverable and dropped rather than guessed.
+- 00:52:10 "what God bought on you" → "what God put on you"; 00:53:53 "an auction" → "an unction"; 00:54:18 "jump a bomb" → "jump a bump"; 00:55:36 "indeped" → "indebted"; 01:18:42 "indeped to 16 app" → "indebted to sixteen apps" (loan apps). Confident decodes.
+- 00:54:26 Pidgin driver exchange partly garbled; only the intelligible core ("Wetin? I go drop you") kept.
+- 00:56:13 "a cow that he fattened" → "a cow that she had fattened" (the witch of Endor; 1 Samuel 28 has a fattened calf, kept as his word "cow").
+- 00:57:34 "as if we are bang" → "as if we are age mates: 'Borngreat, how are you?'" Guess; "Bang" appears to be a nickname used at 00:58:24.
+- 01:00:44 nickname illustration ("Cucumber… Carrot… Garlic… Turmeric") kept as heard; the point, respectful naming of a husband, is inferred from context.
+- 01:01:37 "carry his weakness to coronate" → "who carries His authority to coronate him." Sense-based; exact phrase not recoverable.
+- 01:01:41 "Apostle Angel does to my life" → "That is what my father does in my life." Name unverified and possibly misheard, so rendered generically rather than guessed.
+- 01:03:31 "they don't burn anybody where to give you evil" → rendered by sense: nobody who came later is authorised to give you evil. Flagged.
+- 01:04:41 "When I give ordinance is not your gospel" → "it is not mere theory; it is a reality on the earth." Exact contrast uncertain.
+- 01:06:57 "apostle judge man will tell me to be in the meeting 6:00 3 I'm already there" → "the apostle I honour will tell me to be in the meeting at six, and by three I am already there." A phonetic guess at a well-known apostle's name was rejected; the name is unrecoverable from captions and rendered generically.
+- 01:07:14 "cross forest in jaws… all my Bluetooth is on" → "cross to Jos… all my expectation is on." "Bluetooth" not retained; sense-based, flagged.
+- 01:07:25 "global flame meeting" → kept "Global Flame." Proper name as heard, unverified.
+- 01:08:00 "a prao and a policeman" → "a Prado and a policeman." Confident. Surrounding fragments at 01:08:00–01:08:36 completed by sense.
+- 01:09:30 "like evangelistic man will not go and carry his Corolla" → rendered by sense, Corolla kept.
+- 01:10:36 "there is an invitation that is coming on your head" → "impartation." Strongly supported by the impartation-service context.
+- 01:11:24 "there will be enc before they break" → "there will be an encounter before daybreak." Guess, flagged.
+- 01:14:47 "brethren that will never hack into instruction" → "never hearken to instruction." Confident.
+- 01:15:01–01:16:20 marriage and family illustrations partly garbled ("you they do boy yo", "targeting kick one and marry", "dropping the team p so that they can face the war", "when cheesy will go for my trick") → rendered by sense with unrecoverable fragments omitted: delaying marriage, girls targeting him, three children coming quickly, and how young he will be when they are grown. Flagged as the weakest passage in the first half.
+- 01:16:53 "someone that the whole Israel" → "someone the whole of Israel would know." Minimal completion.
+- 01:17:54 "we're looking for his say I'm the one" → "We are looking for Samuel… I am the one." Sense-based.
+- 01:19:21 "Angel say now you are comfort. They begin to a point say" → the angel waited for Gideon. Sense-based from Judges 6.
+- 01:20:27 "Reverend Canam a maker… carry your voice" → "the reverend… He is the one who carries your voice." Name unrecoverable, not guessed.
+- 01:21:41–01:23:15 baby Samuel and Eli passage heavily garbled ("God have to carry the voice of a God knew that he's used to respecting a so", "that's supposed to be a neo and God didn't say he practiced my practice", "Hello pastor reverse with you… parimeter") → rendered by sense from 1 Samuel 3 and the car illustration, fragments omitted. "Parameter" decoded confidently. Flagged as weak.
+- 01:25:10–01:28:06 big-man-of-God and Dr Paul illustrations heavily garbled ("They lie looking for what them cannot prepare", "one Apostle Bates in town", "I w his account number I pull out wire his account number so his oil and on that ground before I got home my wife was already sucking his", "school teacher of Dr. Paul is my he's my… except he's on the prophet I will take you to him", "not in F city not in glory freedom transaction take place tonight") → main lines kept (importing a man while local men of the same class exist; wiring money to an apostle never met; a meeting turned down, then granted in a village), names rendered generically, unrecoverable fragments omitted. "Dr Paul" kept as heard. Flagged as the weakest passage overall; an audio check is recommended before quoting these illustrations.
+- 01:30:53 "I don't speak English when it come to giving" → kept as spoken, idiomatic for no negotiation on giving.
+- 01:31:29 "Those of us that give who abuse the giving" → "who are abused for the giving." Guess on voice.
+- 01:32:00 "you'll be so pusy with encounters" → "you will be so busy with encounters." Confident.
+- 01:32:20 "Always want to pin your men approval over" → "You always want to pin it on men's approval." Exact verb phrase guessed.
+- 01:36:13 "I don't have grammar. I don't have critics. I don't jump around" → "I do not have grammar; I do not jump around." The middle clause dropped as doubtful.
+- 01:36:24 "I have a kindred oil and an incubated oil" → kept as captioned. "Kindred oil" uncertain, possibly a coined phrase for lineage oil.
+- 01:37:05 "I'm to meet one this morning. I rejected the offer" → kept as heard; the time reference may be misheard.
+- 01:55:05 "seen altar… seen and speaking altar" → "seeing altar… seeing and speaking altar." Rendered for sense, altars that see versus altars that see and speak.
+- Kept as spoken throughout: "night number two" and references to "yesterday" and "Thursday" in a closing service; Hebrews 5:12 attributed to Paul; Jeremiah 1:5 "anointed" for "ordained"; Psalm 30:5 "sorrow" for "weeping"; Acts 20:35 inverted; the witch of Endor's calf called a cow; "sixty-two days of waiting" at 01:00:01.

@@ -1,0 +1,81 @@
+# Notable Points — Our Season of Prayer: What, Why, When and How to Pray
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 12 June 2025 · Preaching 00:44:41 – 01:27:35
+
+## Points
+- **It is our season of prayer** — The church had been in twenty-one days of prayer since the first of June, so the minister taught on what prayer is, why we pray, when we should pray and how we should pray.
+- **Prayer brings out what is inside you** — Prayer, from the Greek proseuche, is communication and communion; if you do not have anything within you, you cannot pray.
+- **Worship is worthship** — Worship is the worth you ascribe to the One you worship, and it comes from knowledge: if you do not know God, you cannot worship Him, and the word of God in your heart determines your worship.
+- **Prayer is an expression of our internal contents unto God** — It is our direct line to God, and it is not only opening your mouth; you can pray with your thoughts, your positioning and your heart disposition.
+- **Even sleeping off in the place of prayer is a form of prayer** — The consciousness that brought you to that room or chair is a prayer, and it is better to come tired into God's presence than to rest outside His presence.
+- **Petition is only one form of prayer** — Philippians 4:6 shows petition and supplication, the "give me" prayer, and also introduces thanksgiving as another form of prayer.
+- **Intercession is praying for another person** — From 1 Timothy 2:1, intercession is the prayer you pray on behalf of another person; you are not praying for yourself.
+- **Meditation is prayer, and worry is negative meditation** — Worrying over school fees or rent is meditating on the wrong report; meditation on the word declares what God has said about the situation.
+- **Choose whose report you believe** — If Christ took our infirmities and bore our sicknesses, a doctor's cancer report cannot be the final truth, and against a lecturer's report you declare that you have more understanding than all your teachers.
+- **Prayer is communication with your Father, anywhere** — Kneeling, standing, lying down or walking in the office, once your consciousness is on God you can talk to Him; you can pray anytime, anywhere.
+- **Jesus modelled a life of prayer** — He withdrew into the wilderness and prayed, and rose a great while before day to pray in a solitary place; even Jesus went for Gym Tonguing.
+- **We pray to establish victory, not to fight for it** — Victory has already been given by the sacrifice of Jesus and prayer only enforces it; the effectual fervent prayer of a righteous man availeth much.
+- **Not praying is a sign of pride** — From 2 Chronicles 7:14, any situation you do not pray about is one you think you can handle; humble yourself and pray, and always ask the Holy Spirit how to get it done.
+- **Daniel's conviction came before the crisis** — He knew the punishment before he continued praying and was thrown into the lions' den, and grace showed up for him; many believers today run even from dogs.
+- **Prayer keeps us connected to our life source** — As a plant uprooted from its soil withers, so the believer must stay connected to Christ, who is our life, hid with Christ in God.
+- **Men ought always to pray** — Prayer is meant to be a lifestyle, not only an activity for a secluded place, and praying without ceasing means God-consciousness with no stopping.
+- **Thank God in the small things** — In everything give thanks: for a shirt, a clear road, a keke with fuel, garri and groundnut in the house; when you thank Him in small things, He shows up in big things.
+- **Intermittent prayer builds the habit** — Praying five or ten minutes at the clock of every hour, as our father has been teaching, returns your consciousness to God through the day until prayer becomes a habit.
+- **Pray when led, in the Spirit** — The Spirit who makes intercession uses your tongues to settle an issue you may not even know about, even for somebody far away in China or Angola.
+- **Pray from victory, like showing a receipt** — A student who has paid his school fees shows his receipt at the gate instead of paying again; in the same way, prayer establishes a victory already won.
+- **Pray in faith, nothing wavering** — From James 1:6–7, outside faith you will not receive anything of the Lord, and mercy speaks only according to your level and relationship with God.
+- **Pray focused and consistent** — The widow disturbed the unjust judge until he yielded, Elijah prayed consistently for rain, and the church prayed without ceasing for Peter in prison.
+- **Pray in knowledge of the word** — Angels hearken only to the voice of God's word, so speak what the word has said: the head and not the tail, lending and not borrowing, building houses and dwelling in them.
+- **God will not do what He told you to do** — He will not study for your JAMB exam, lay hands on the sick for you, or help the needy for you; study, lay your hands in obedience, and give to the poor, lending to the Lord who repays.
+- **Make up your mind to participate** — In this season of prayer, develop a life of prayer and always be conscious of God in anything you are doing.
+
+## Scripture references
+- Hebrews 13:8 — the same yesterday, today and forever (quoted in substance, reference not named)
+- Exodus 14:21 — God parted the Red Sea (allusion, reference not named)
+- Philippians 4:6 — prayer and supplication with thanksgiving (named and quoted)
+- 1 Timothy 2:1 — supplications, prayers, intercessions and giving of thanks (named and quoted)
+- Ephesians 3:20 — able to do exceeding abundantly above all that we ask or think (quoted in substance, reference not named)
+- Matthew 8:17 — Himself took our infirmities and bare our sicknesses (quoted in substance, reference not named; used twice; cf. Isaiah 53:4)
+- Isaiah 53:1 — who hath believed our report (quoted in substance, reference not named)
+- Psalm 119:99 — I have more understanding than all my teachers (quoted in substance, reference not named)
+- Luke 5:16 — He withdrew into the wilderness and prayed (named and quoted)
+- Mark 1:35 — rising a great while before day, He prayed in a solitary place (named and quoted)
+- James 5:16 — the effectual fervent prayer of a righteous man availeth much (named and quoted)
+- 1 Samuel 1:10 — Hannah prayed persistently and was gifted Samuel (allusion, reference not named)
+- 2 Chronicles 7:14 — if My people humble themselves and pray, I will heal their land (named and quoted)
+- Daniel 6:22 — Daniel in the lions' den because of his prayer life (allusion, reference not named)
+- 1 Peter 5:8 — a lion roaming about, seeking whom he may devour (quoted in substance, reference not named)
+- Leviticus 17:11 — the life of the flesh is in the blood (quoted in substance, reference not named)
+- John 6:63 — the words I speak unto you are spirit and life (named and quoted)
+- Romans 8:10 — the Spirit is life because of righteousness (named and quoted)
+- Colossians 3:3 — your life is hid with Christ in God (named as Colossians 3 and quoted)
+- Colossians 3:4 — when Christ, our life, shall appear (named and quoted in part)
+- Luke 18:1-8 — men ought always to pray; the widow and the unjust judge (named and quoted; verse 1 first, the whole passage later)
+- 1 Thessalonians 5:17 — pray without ceasing (named and quoted)
+- 1 Thessalonians 5:18 — in everything give thanks (named as the next verse and quoted)
+- Romans 8:26 — the Spirit makes intercession (quoted in substance, reference not named)
+- James 1:6 — ask in faith, nothing wavering (named and quoted)
+- James 1:7 — let not that man think he shall receive anything of the Lord (named as the next verse and quoted)
+- 1 Kings 18:41-45 — Elijah prayed consistently for rain (named range, story in substance)
+- Acts 12:5 — the church prayed without ceasing for Peter (named, in substance)
+- Psalm 103:20 — angels hearken to the voice of His word (named and quoted)
+- Deuteronomy 28:13 — the head and not the tail (quoted in substance, reference not named)
+- Deuteronomy 28:12 — lend to many nations and not borrow (quoted in substance, reference not named)
+- Isaiah 65:21 — build houses and inhabit them (quoted in substance, reference not named)
+- 2 Timothy 2:15 — study to show yourself approved (quoted in substance, reference not named)
+- Mark 16:18 — lay hands on the sick and they shall recover (quoted in substance, reference not named)
+- Proverbs 19:17 — pity on the poor lends to the Lord (named and quoted)
+
+## Key quotes
+- "Prayer is an expression of our internal contents unto God. It is our direct line to God."
+- "If you do not know Him, you cannot worship Him."
+- "It is better you come tired into the presence of God than that you go and rest outside the presence of God."
+- "Worrying is the opposite of meditation. When you are worried about a thing, that is negative meditation."
+- "You can pray anytime, anywhere. Once your consciousness is on God, you can talk to Him."
+- "We are not praying to fight for victory. Victory has already been given by the sacrifice of Jesus; we are only enforcing it."
+- "Any situation you do not pray about is out of pride. You think you can handle it."
+- "When you are dead to the world, you are alive in Christ, but when you are alive to the world, you are dead in Christ."
+- "When you thank Him in the small things, He will show up in the big things."
+- "You are not praying to win; you are praying from victory, as somebody that already won."
+- "If you are praying outside the word of God, angels are not listening to you. They only hearken to the voice of His word."
+- "God will not study for you."
+- "Always try as much as possible to be conscious of God in anything that you are doing."

@@ -1,0 +1,119 @@
+# Notable Points — Fasting and Prayer Is Not Optional
+Speaker: Son of the house standing on behalf of Apostle Borngreat Clement (name not stated in the captions) · Uploaded 15 June 2025 · Preaching 01:13:43 – 02:58:15
+
+## Points
+- **Light separates men** — In this kingdom light, revelation knowledge, is very important; people's lives remain as they are because of the absence of light, and what determines where a man ends up is the light he accesses, as Apostle Danjuma Musa said.
+- **Ignorance is Satan's realm** — The worst thing that can happen to a believer is to be ignorant, because Satan functions by ignorance and will never want you to know what should lead to your freedom; light never struggles with darkness.
+- **Go for light** — Look inward for any area where ignorance gives Satan an edge, and pursue light there, as Archbishop Benson Idahosa did after Bible school in the US.
+- **Destroyed for lack of knowledge** — Hosea 4:6 and Proverbs 19:2 lay the foundation: God's people are destroyed for absence of knowledge, and what makes a man function as a priest is knowledge.
+- **Fasting and prayer is not optional** — In a season of fasting and prayers, the topic God laid on the preacher's heart is that fasting and prayer is not optional for a believer.
+- **Three cardinal ordinances** — Matthew 6 says "when" you give, "when" you pray and "when" you fast, not "if": giving, prayer and fasting are not optional in the kingdom, and Jesus Himself incubated His ministry in forty days in the wilderness.
+- **Your own fasting is not transferable** — Do not say the father of the house has fasted for us, or ask another to fast for you; the grace is available, and Philippians 4:13 means nobody can say he cannot fast.
+- **Why we fast: God calls for it** — Joel 2:12 and 2:15 show God calling the fast, not the man of God inventing a spiritual exercise; align with the call and its intention will be realised.
+- **Keep a weekly day of separation** — A believer cannot eat throughout the whole week; set a day apart for God, draw nigh to Him, and He will take you seriously and draw nigh to you.
+- **Follow the set man, be led by the Spirit** — Follow the man of God into the fast by the Gideon principle, but do not copy another man's two-hundred-day fast for show without being led; wrong motive ends in failure.
+- **Teaching establishes, prophecy alone does not** — In a teaching ministry lives are secured and brethren become unshakable like Mount Zion, rather than prophecy everywhere with no establishment.
+- **Fasting is for intimacy** — God got Moses' attention at the burning bush, Enoch walked with God until God took him, and the communion of the Holy Ghost means He wants fellowship, not only requests; even Elijah could say "before whom I stand".
+- **We fast to grow** — Galatians 4:1: an heir who is a child differs nothing from a servant; desire the sincere milk of the word, eat the word in the fast, and mature, because God will not carry toddlers forever.
+- **Master appetite, do not be mastered** — Princes eat in due season for strength, all things are lawful but we must not be brought under the power of any, and Paul kept his body under; even the phone and TikTok must be handled so they do not dictate the day.
+- **Fasting teaches putting God first** — Jesus would eat only at His Father's instance; commit your works to the Lord before a venture, ask God who searches hearts before partnerships, and build capacity so the prince of this world finds nothing in you.
+- **God wants first place** — "In the beginning God": He began all beginnings, is a jealous God, never called His people to seek Him in vain, and delivered them to serve Him without fear and without slavery to desires.
+- **Four things define fasting** — Turning to the Lord with all the heart (Joel 2; God looks on the heart, not the appearance), helping the helpless (Isaiah 58:6-7, including paying workers), separation in prayer (Acts 13; without prayer it is a hunger strike), and humbling ourselves (Deuteronomy 8:3; even Ahab's humbling delayed judgment).
+- **God fights for a fasting people** — Jehoshaphat proclaimed a fast, Judah confessed "neither know we what to do", and God answered that the battle was His; stand still and see His salvation, for He will give nations for His precious people.
+- **Benefit: access to God's voice** — Fasting sharpens the antenna: Jeremiah 33:3's great and mighty things, instruction in Acts 13, Paul in fastings often, and Ezra's fast at Ahava for a right way; one careless decision without the Holy Ghost can ruin a destiny, so stay until He speaks.
+- **Fasting exposes character** — The lust of the flesh, lust of the eyes and pride of life surface in a fast; a proud man cannot fast, and known voices like Kenneth Hagin's discipline show what consistency builds.
+- **Do nothing without His sanction** — The Kaduna land story and the Living Faith illustration warn that a wrong move can end an assignment; when God backs you, you face His assignment with courage and are not moved.
+- **He is Lord, not only Saviour** — "Now the Lord is that Spirit": He owns the believer and calls the shots if permitted, never violating the will but persuading; let the Shepherd lead, even in marriage, for He declares the end from the beginning, is for us, and there is no fear in love.
+- **Fasting and prayer activate divine favour** — Esther fasted three days, "if I perish, I perish", and favour, not beauty, got her the sceptre and half the kingdom; Israel escaped extermination by favour.
+- **Favour opens heaven and prospers** — Joseph prospered in Potiphar's house and in prison, and the Pastor Lani story shows a new convert who fasted over 1 Timothy 5:8 and was led into a distributorship favour opened.
+- **Favour activates wealth transfer** — After 430 years, Israel spoiled Egypt in one night; work hard but add favour, for by strength shall no man prevail and victory is of the Lord, as Solomon's unasked wealth and honour show; the silver and the gold are God's.
+
+## Scripture references
+- Ephesians 2:2 — The preacher called Satan the prince of the power of the air and taught that he functions by ignorance, in the realm of darkness (quoted in substance)
+- Hosea 4:6 — The preacher taught that God's people are destroyed not because Satan is powerful but for absence of knowledge (named and/or quoted)
+- Revelation 1:6 — The preacher used it inside the Hosea 4:6 explanation: God has made believers kings and priests, but they can only function in that office when revelation knowledge is available (quoted in substance)
+- Proverbs 19:2 — The preacher laid this as his foundation before the fasting topic: it is not good for the soul to be without knowledge (named and/or quoted)
+- Matthew 6:2 — The preacher pointed to Jesus' word "when" — when thou doest thine alms — not "if" (named and/or quoted)
+- Matthew 6:5 — he announced verses 5 to 7 and read verse 5: "when thou prayest" is again "when", not "if" (named and/or quoted)
+- Matthew 6:7 — The preacher read that prayer must not use vain repetitions, as the heathen do, thinking they shall be heard for their much speaking (named and/or quoted)
+- Matthew 6:16 — "Moreover when ye fast" — the third "when" (named and/or quoted)
+- Matthew 4:1-2 — jesus went into the wilderness for forty days to incubate the ministry God had given Him, and its effect is still being felt (quoted in substance)
+- Romans 1:20 — cited by reference only (named and/or quoted)
+- Proverbs 4:18 — the path of the just shines more and more unto the perfect day, and fasting shifts a person to another level on that path (quoted in substance)
+- Philippians 4:13 — The preacher told the church to say, "I can do all things through Christ which strengtheneth me." Nobody should say he cannot fast; that thought is the devil trying to deceive him, and the grace is available (named and/or quoted)
+- Joel 2:12 — The preacher taught that we fast because God calls for it: turn to Him with all the heart, with fasting, weeping and mourning (named and/or quoted)
+- Joel 2:15 — blow the trumpet, sanctify a fast, call a solemn assembly (named and/or quoted)
+- James 4:8 — "Draw nigh to me, and I will draw nigh to you" is the game: a believer must keep a weekly day of separation for God, and God will take such a person very seriously (quoted in substance)
+- 1 Corinthians 11:1 — be followers of me, even as I also am of Christ: the church should follow the man of God into the fast God led him to call, rather than fasting for show or copying another man's leading (quoted in substance)
+- Judges 7:17 — The preacher called Gideon's "look on me, and do likewise" the Gideon principle: follow the set man as he follows Christ, in this season of fasting and prayer (quoted in substance)
+- Psalm 125:1 — when brethren are taught, they become established in the faith, unshakable and immovable like Mount Zion (quoted in substance)
+- Exodus 3:2 — god got Moses' attention at the burning bush before He spoke to him (quoted in substance)
+- Ephesians 6:13 — "Having done all, to stand": capacity must be built in this evil day, before the day of evil comes (quoted in substance)
+- Genesis 5:24 — enoch walked with God in such intimacy that God carried him away (quoted in substance)
+- 2 Corinthians 13:14 — the grace of the Lord Jesus Christ, the love of God, and the communion of the Holy Ghost: the Holy Ghost wants fellowship and intimacy with the believer, and fasting makes room for it (quoted in substance)
+- Exodus 13:21-22 — in the Old Testament God sent His angel ahead of Israel with the pillar of cloud and fire (quoted in substance)
+- Exodus 23:20-21 — god warned Israel not to provoke the angel He sent before them, for His name was in him (quoted in substance)
+- 1 Kings 17:1 — elijah could say "before whom I stand", and that Old Testament intimacy challenges New Testament believers (quoted in substance)
+- Galatians 4:1 — the heir, as long as he is a child, differs nothing from a servant, though he is lord of all (named and/or quoted)
+- 1 Peter 2:2 — as newborn babes, desire the sincere milk of the word, that ye may grow thereby (quoted in substance)
+- Acts 17:18 — the Epicureans in Paul's day were addicted to food, eating and pleasure; we do not live to eat (quoted in substance)
+- Ecclesiastes 10:17 — princes eat in due season, for strength and not for drunkenness: we eat to live, not live to eat (quoted in substance)
+- 1 Corinthians 6:12 — all things are lawful, but the believer must not be brought under the power of any (quoted in substance)
+- 2 Chronicles 20:3 — faced by three nations, Jehoshaphat feared and proclaimed a fast throughout Judah instead of feasting (quoted in substance)
+- Jeremiah 33:3 — "Call unto me, and I will answer thee, and shew thee great and mighty things": fasting accesses the blueprint of a believer's life (quoted in substance)
+- Acts 13:2 — The preacher said that as the prophets and teachers ministered to the Lord and fasted, the Holy Ghost spoke and separated men for the work; he named them in the teaching as Paul and Silas, though the verse itself names Barnabas and Saul (named and/or quoted)
+- 2 Corinthians 6:5 — paul's encounters and revelation came through frequent fasting, and a believer who wants to know God that way must also fast often (quoted in substance)
+- 2 Timothy 1:12 — "I know whom I have believed": Paul's knowing came from encounters with God, not theory (quoted in substance)
+- 1 Corinthians 9:27 — "I keep under my body, and bring it into subjection": fasting conquers desires and appetites, including the distraction of the phone, so the body does not dictate to the spirit (quoted in substance)
+- Proverbs 16:3 — commit thy works unto the Lord and thy thoughts shall be established: consult God before a venture, not after trouble has opened (quoted in substance)
+- Jeremiah 17:10 — "I the Lord search the heart": ask God before entering partnerships, because white teeth is not a white heart (quoted in substance)
+- John 14:30 — the prince of this world comes and has nothing in Jesus (quoted in substance)
+- Luke 1:74-75 — god delivered His people from their enemies so they might serve Him without fear, in holiness and righteousness (quoted in substance)
+- Genesis 1:1 — "In the beginning God": He began all beginnings and wants first place in our lives (quoted in substance)
+- Isaiah 45:19 — god never called the seed of Jacob to seek Him in vain (quoted in substance)
+- 1 Samuel 16:7 — samuel looked on Eliab's outward appearance, but man looks on the outward appearance and God looks on the heart (quoted in substance)
+- 2 Chronicles 20:12 — jehoshaphat confessed, "we have no might against this great company (quoted in substance)
+- 2 Chronicles 20:15 — god's answer to the fast was, "the battle is not yours, but God's." There are battles a believer cannot fight; in fasting he hands them to God, who fights for him (quoted in substance)
+- 2 Chronicles 20:17 — "Stand ye still, and see the salvation of the Lord with you": after the fast, Judah only had to stand and watch God deal with the nations that came against them (quoted in substance)
+- Isaiah 43:4 — god said He would give Egypt for Israel's ransom, because His people are precious in His sight (quoted in substance)
+- Isaiah 58:6-7 — The preacher taught that fasting also means helping the helpless: to loose the bands of wickedness, undo heavy burdens, let the oppressed go free, break every yoke, share bread with the hungry, house the poor and cover the naked (named and/or quoted)
+- Deuteronomy 8:3 — fasting is humbling ourselves: God humbled Israel, suffered them to hunger, and fed them with manna, that they might know man does not live by bread only, but by every word from the mouth of God (named and/or quoted)
+- 1 Kings 21:29 — when Ahab humbled himself in sackcloth and fasting, God delayed the judgment: "Seest thou how Ahab humbleth himself before me?" The evil would not come in his days, but in his son's days (quoted in substance)
+- 1 John 2:16 — the lust of the flesh, the lust of the eyes, and the pride of life are not of the Father (quoted in substance)
+- Deuteronomy 1:6 — "Ye have dwelt long enough in this mount": access to God's voice, the first benefit of fasting, shows a believer when a season has ended and it is time to move (quoted in substance)
+- Ezra 8:21 — ezra proclaimed a fast at the river of Ahava, to afflict themselves before God and seek of Him a right way for them, their little ones and their substance (named and/or quoted)
+- 2 Corinthians 3:17 — "Now the Lord is that Spirit." Beyond Saviour, He is Lord and owner who calls the shots in a believer's life if he is permitted (named and/or quoted)
+- Psalm 23:1-2 — "The Lord is my shepherd (quoted in substance)
+- Isaiah 46:10 — god declares the end from the beginning: He alone knows hearts and outcomes (quoted in substance)
+- Romans 8:31 — "If God be for us, who can be against us?" God is all for His children and never against them, so there is no reason to fear letting Him direct our affairs (quoted in substance)
+- 1 John 4:18 — "There is no fear in love": perfect love casts out fear (quoted in substance)
+- Esther 4:16 — Esther called all the Jews in Shushan to fast three days, night and day, saying, "if I perish, I perish." The preacher taught that fasting and prayer activate divine favour: Esther needed favour for entrance to the king, against the law (named and/or quoted)
+- Esther 4:14 — Mordecai pressed Esther with "who knoweth whether thou art come to the kingdom for such a time as this?" Esther stopped acting unconcerned, took responsibility, and called the fast (quoted in substance)
+- Esther 5:2-3 — the king extended the golden sceptre to Esther and asked what she wanted, even to the half of his kingdom (quoted in substance)
+- Genesis 39:2-3 — The Lord was with Joseph in Potiphar's house and made all that he did to prosper, and the same favour followed him in prison (quoted in substance)
+- 1 Timothy 5:8 — He that does not provide for his own house has denied the faith and is worse than an infidel (quoted in substance)
+- Exodus 12:40 — Israel sojourned in Egypt four hundred and thirty years as a slave nation (quoted in substance)
+- Exodus 12:35-36 — The preacher cited Exodus 12:35 with the wording of God's promise to give Israel favour in the sight of the Egyptians, and they spoiled the Egyptians (named and/or quoted)
+- 1 Samuel 2:9 — "By strength shall no man prevail": it is good to work hard, but a believer must add favour to his hard work (quoted in substance)
+- Proverbs 21:31 — The horse is prepared against the day of battle, but safety and victory are of the Lord (quoted in substance)
+- 1 Kings 3:11-13 — Solomon did not ask for the death of his enemies, nor long life, nor riches, so God gave him wisdom and also wealth and honour in abundance (quoted in substance)
+- Haggai 2:8 — "The silver is mine, and the gold is mine, saith the Lord of hosts." In this end-time agenda God is shifting His people financially and decorating Zion with good, as the father of the house has said, "I see money everywhere." (quoted in substance)
+
+## Key quotes
+- "Light separates men, and what determines where you end up is the light you access."
+- "The worst thing that can ever happen to a believer is to be ignorant."
+- "Light will never struggle with darkness."
+- "Fasting and prayers is not optional for a believer."
+- "These three cardinal ordinances — giving, prayer and fasting — are not optional in the kingdom."
+- "Do not say he has fasted for us; you need to do your own fasting too."
+- "Why do we fast? God calls for it."
+- "As a believer, there must be a day in the week — you can't be eating throughout the whole week."
+- "We don't live to eat. We eat in order to live."
+- "Fasting teaches us to put God first."
+- "If one is not praying, it is like going on hunger strike."
+- "One careless decision not made with the Holy Ghost can ruin a destiny."
+- "Do not try to do anything without His sanction."
+- "Fasting and prayer activate divine favour."
+- "It is not beauty that gives you a husband. There is something called favour."
+- "Favour activates wealth transfer."
+- "It is good to work hard, but add favour to your hard work, for by strength shall no man prevail."

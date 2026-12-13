@@ -1,0 +1,82 @@
+# Notable Points — The Encounter Moment: How to Handle an Encounter
+Speaker: Apostle Borngreat Clement · Uploaded 22 June 2025 · Preaching 00:25:22 – 01:55:17
+
+## Points
+- **Partake in the fast, do not only appear for the rounding-up** — Do not wait until they are rounding up before you join the fasting and praying, even if it is three days; God is not a man and is not a fool, and the more you build your spiritual antenna, the more it is for your personal use.
+- **Wake up: the world is more wicked** — The world is ten times more wicked than it was five or ten years ago, the calendar is fast and the rapture is here, so stop postponing change and be focused and sensitive.
+- **God did not start Christianity** — Christianity is not a religion and God never called you a Christian; through Acts 2 to 10 the believers already had a life and a dimension from the Holy Spirit, and only in Acts 11 did outsiders give them the name. You are a believer in Christ, one of the people of the Way, because Jesus said, "I am the way."
+- **Religion versus encounter** — Sinners no longer come to church; it is the encounter and the realm you carry that make them follow you to God, and if you still need follow-up you have not met Jesus, because by now your home should be a discipleship centre.
+- **Do not let dress and religion block the message** — Jesus met him wearing jeans and he will wear jeans till the rapture; many battle with a preacher's hairstyle or uncovered head until the message is over, and never hear anything.
+- **The encounter moment** — An encounter is God's avenue to change people's stories and situations; any meeting with God or with the things of God is an encounter, not just a meeting, and a meeting with a man of God should be converted to an encounter moment in your own heart.
+- **Jesus operates in the realm of the Spirit, not blood** — Mary and Joseph came by family history and blood entitlement, and He counted those listening as His fathers and mothers; tonight's meeting is one of such meetings.
+- **Honour makes the anointing work** — One thing that makes the anointing work for you is respect and honour, not eye service and gossip when backs are turned; repeated sickness in a family is a sign to navigate into the spirit realm rather than keep speaking English in the devil's atmosphere.
+- **Eating with the seer** — Samuel told Saul, "I am the seer… ye shall eat with me to day," and that eating is a spirit-realm eating: for twenty-one days they had eaten in prayer, worship and tongues, and Samuel's physical eating was a symbol connecting Saul to a realm.
+- **God speaks a day ahead** — A day before Saul came, God told Samuel a young man was coming tomorrow to be anointed king; the donkeys did not miss, because all the looking for donkeys was an occasion to meet a prophet, and the circumstances before you came are not the real thing.
+- **Anointed before the oil** — God had already anointed Saul in the spirit realm before Samuel poured the oil, as He told Jeremiah, "Before you were formed in your mother's womb, I already anointed you a prophet"; anointing is unction, supernatural approval, a licence and permit to dispense God's purpose, and it is beyond falling down.
+- **Anointed people everywhere** — There are anointed drivers, anointed policemen and people anointed to be in a ministry who encourage you; the one Satan positioned complains at every service, and working for Satan with your mouth creates openings for the borrower to destroy you.
+- **Morning or night depends on who you eat with** — Saul ate with Samuel and entered the morning season of his destiny; years later he ate with the witch of Endor and entered his night, but sorrow may last for a night and joy cometh in the morning.
+- **Have respect for oil** — People who call him "Borngreat, how are you?" in the market have no respect for oil; call him Papa Faithful, because honour is looking for the encounter of the realm a man carries, and a woman who disrespects her husband can never respect any man outside, for her husband is the first soul God gave her to win.
+- **Charity begins at home** — A burden to take nations for Jesus must first take your husband and children; if it cannot take them, you are going nowhere, and honour begins with respecting the man in your own house.
+- **God needs a man** — Heaven had already anointed Saul, but God needed a man in the earth realm to coronate him; the system of God on the earth is men, so however much people break your heart, you will still need them and must let go of heartbreak and disappointment.
+- **Ordinances govern the earth** — Nobody who did not sign your employment letter is qualified to give you another letter, and no man who was not there to hear your first cry is qualified to make you cry the second time; these are ordinances, principles that govern the earth.
+- **Point one: approach every encounter with expectation** — He arrives hours early for his father's meetings, refuses packaging such as a Prado, driver and policeman, refused a Range Rover because his father had one, and gave his official Hyundai Sonata to his political son; expectation tonight means guarding what you receive and not postponing your life to another tomorrow.
+- **Obey men of God without fear** — Do not counter the miracle with fear or with your own timetable for marriage and children; when a father says marry now, obeying on time starts ministry on time, as Saul obeyed and stayed overnight with Samuel and became king because God chose him.
+- **Encounter reveals smallness, then destiny** — Saul complained he was a Benjamite of the least family and Gideon said he was not qualified, but Samuel did not answer the complaint because the message was beyond Samuel, and the angel waited for Gideon; the encounter atmosphere sees beyond your smallness.
+- **Do not lose faith in vessels** — Social media starts and ends with pastors because Satan's aim is to make you lose faith in vessels; whether what you hear about them is real or not, they remain the channel and ordinance God passes through, and the real target is the vessel you will meet years later.
+- **Point two: treat meeting God's vessel as an encounter** — A phone call to an anointed man, or going to his house to condole with him, is not a meeting but an encounter; baby Samuel took something from Eli because he honoured his master, so God used a familiar voice, and Eli wasted his opportunity by refusing to repent.
+- **Timing and defining moments** — When a father emphasises something over and over, it is a threshold; do not manipulate meetings to happen, but discern a defining moment, as he wired money to an apostle he had never met and later met another man of God in a village after turning down an arranged meeting.
+- **Point three: walk in the light of what you have received** — The moment the encounter takes place, take it by faith that it has happened, thank God for it, and see yourself manifesting what you received tonight.
+- **Turned into another man, sustained by giving** — By 1 Samuel 10:6 the borrower will borrow no more, but he may return to borrowing if he does not activate God's principle of giving the ten per cent as blessings come; the Apostle gives every day and has never been poor, while those who write against giving do not give and those busy with the supernatural have no time to argue against miracles.
+- **Seek God's approval, not men's** — Pinning your life on men's approval, views and comments is babyhood; there are men with no camera for their video, but heaven is aware of them.
+- **Stability comes from one father** — The father he met fourteen years ago is still his spiritual father; he does not jump around, so the oil on his life gives stability, and meeting Dangote does not make Dangote your father, just as your papa in the village remains your father forever.
+- **Samuel anointed two kings** — Saul did not value what he received, but David remembered the source of his oil and ran to Samuel for peace when the rift with Saul came; these are ordinances and reality, not an attempt to keep anybody.
+- **A seeing and speaking altar** — He does not have a seeing altar alone but a seeing and speaking altar, and those are dangerous altars on earth; altars that only see are why there are prayer houses everywhere.
+
+## Scripture references
+- Acts 8:5-6 — Philip preached Christ in Samaria and wrought miracles (quoted in substance within the Acts 2–11 survey)
+- Acts 11:26 — the disciples were called Christians first in Antioch (quoted in substance; outsiders gave the name)
+- John 14:6 — "I am the way" (named as John 14, quoted in part)
+- Hebrews 5:12 — when ye ought to be teachers (quoted in substance, attributed by the preacher to Paul)
+- Matthew 12:46-50 — my mother and my brethren are these who do the Father's will (quoted in substance, woven with Luke 2)
+- Luke 2:46-49 — after three days they found Him in the temple (quoted in substance)
+- 1 Samuel 9:19 — I am the seer; ye shall eat with me to day, and tomorrow I will let thee go (named as 1 Samuel 9, quoted twice)
+- 1 Samuel 9:15-16 — the LORD had told Samuel a day before Saul came (quoted in substance)
+- 1 Samuel 10:1 — Samuel took a vial of oil and poured it upon his head; is it not because the LORD hath anointed thee (named by chapter and verse, quoted in part)
+- Jeremiah 1:5 — before I formed thee in the belly I knew thee; I ordained thee a prophet (quoted in substance, "anointed" for "ordained")
+- Isaiah 61:1 — the Spirit of the Lord is upon me, because He hath anointed me (named, quoted in part)
+- 1 Samuel 28:24-25 — the woman killed the fat calf and they did eat that night (quoted in substance, witch of Endor)
+- Psalm 30:5 — weeping may endure for a night, but joy cometh in the morning (quoted in part, "sorrow" for "weeping")
+- Acts 20:35 — it is more blessed to give than to receive (quoted in substance and inverted: more blessed to receive than to brag)
+- 1 Samuel 9:20-21 — the asses are found; am not I a Benjamite, of the smallest tribe (named and quoted on the re-reading)
+- Judges 6:15-18 — Gideon: I am the least in my father's house; depart not hence until I come again (quoted in substance)
+- 1 Samuel 9:6-10 — there is in this city a man of God; let us go to the seer (quoted in substance)
+- 1 Samuel 3:10 — Speak, for thy servant heareth (quoted in substance)
+- Genesis 1:26-27 — let us make man in our image, after our likeness (quoted in substance)
+- 1 Samuel 3:18 — it is the LORD: let Him do what seemeth Him good (quoted in substance)
+- 1 Samuel 4:17-18 — Eli fell and died, and his two sons were dead (quoted in substance)
+- 1 Samuel 10:6 — the Spirit of the LORD will come upon thee, and thou shalt be turned into another man (named and read aloud)
+
+## Key quotes
+- "Do not wait until they are rounding up; when they are fasting and praying, participate, even if it is three days."
+- "God is not a man; He is not a fool. You are fooling yourself."
+- "Christianity is not a religion, and even Christianity, God did not start it."
+- "You are a believer in Christ. You were also called, before chapter 11, the people of the Way."
+- "It is the encounter that you carry, the realm you carry. They can see a practical thing that will make them follow you to God."
+- "An encounter is God's avenue to change people's stories and situations around."
+- "Any meeting with God, or with the things of God, is an encounter. It is not just a meeting."
+- "The anointing is what God put on you in the spirit realm before you were born."
+- "The first thing a man is concerned with is an anointing, an unction, a supernatural approval, a licence, a permit to dispense God's purpose in the earth realm."
+- "Honour is looking for the encounter of the realm that man carries."
+- "Any woman who disregards and disrespects her husband can never respect any man out there."
+- "The system of God on the earth is men. It is men."
+- "No man is qualified to make you cry the second time, because God made you cry on your entrance so that those at your entrance would rejoice."
+- "Approach every encounter with expectation."
+- "Today is the tomorrow you talked about yesterday, and then you keep shifting tomorrow."
+- "The aim of Satan is to make you lose faith in vessels."
+- "Beholding and walking in the light of what you have received."
+- "You may go back to borrowing if you do not go and activate God's principle."
+- "There is no day that breaks that I do not give out, and I have never been poor."
+- "There are men that do not have a camera for their video, but heaven is aware of them."
+- "By the grace of God, the father I met fourteen years ago is still my spiritual father. I am not a bastard; I do not run here and there."
+- "Saul did not value what he received, but David remembered the source of his oil."
+- "I do not have a seeing altar alone; I have a seeing and speaking altar."

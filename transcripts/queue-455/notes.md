@@ -1,0 +1,54 @@
+# Notes — The Power of Prayer (Queue 455)
+- Video tbxMGOmwfy0, uploaded 16 June 2025, duration 03:37:44, title "MONDAY HEALING AND PROPHETIC SERVICE WITH APOSTLE BORNGREAT CLEMENT", category Healing & Prophetic. This is a Monday healing and prophetic service held during the church's twenty-one days; the teaching is one long message on the power of prayer, framed by worship before it and ministration after it.
+- Speaker: Apostle Borngreat Clement for the teaching. The opening prayer leader is not the Apostle: he asks the congregation to supply the Spirit of Christ upon the set man, Apostle Clement, for boldness and utterance as he stands to minister, and declares the meeting open under the grace of his father Apostle Clement (02:55–04:16). The teacher names himself in the third person ("if you listen to Borngreat, your life can't be the same", 02:44:36; "Pastor Borngreat plays too much when he's preaching", 02:48:38) and directly ("my name is Borngreat Clement", about 03:16:13), calls Apostle Danjuma his father, speaks from the office of the apostle, distinguishes himself from the resident pastor, and speaks of the Clement family and his fatherhood over the hearers.
+- Teaching start: 00:38:59, after the pre-teaching prayer and greeting. Opening teaching line: "Ephesians chapter 6 and verse 10. Ephesians 6:10. Second Corinthians 10:5. Luke 10:19, and Philippians 3:10. Tonight I want to share with you on the power of prayer."
+- Teaching end: 03:32:00, "Then there is another unit that needs to come in and convert those things", immediately before "as we close tonight" and the closing singing. No teaching resumes after that; the recording closes with altar call, impartation and healing ministration.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality is fair over the teaching speech and poor to unintelligible over singing, tongues, chants and applause, with Nigerian English and Pidgin misheard throughout. 18 [unclear] markers remain in the body, mostly personal and place names. Body word count 25598. The display title is the topic he announced, as the video title is service boilerplate.
+
+## Skipped segments (not transcribed)
+- 00:00–04:16 — Opening worship and led prayer by another minister, including the prayer for Apostle Clement and the declaration opening the meeting and welcoming the choir.
+- 04:16–28:59 — Choir praise and worship singing and worship leading.
+- 28:59–29:57 — Declaration over the congregation about another cycle of twenty-one days, coronation, ranking and placement.
+- 29:57–35:55 — Continued worship singing and exhortation to declare love in utterance and tongues.
+- 35:55–37:43 — Led prayer exhortation in the prayer season of the twenty-one days, with thanksgiving.
+- 37:43–38:15 — Opening prayer before the teaching.
+- 38:15–38:59 — Greeting and general talk welcoming people to church.
+- 39:23–39:37 — General remark about the reception and atmosphere, between the topic announcement and the teaching proper.
+- 40:26–40:29, 41:10–41:17, 43:12–43:34 — Short declarations over the congregation and families.
+- 50:20–50:50 — Led confession, congregation echo removed.
+- 01:01:00–01:01:53 — Media instruction to play the recorded prophecy for the year, with a declaration about seeds of hundreds of millions and mega businesses opening.
+- 01:07:02–01:07:31 — Logistics and general talk, media instruction and an instruction to an individual.
+- 01:17:20–01:17:36 — Shout-power prompt and scheduling talk about continuing the teaching tomorrow; teaching in fact continued.
+- 01:24:42–01:24:56 — Brief declaration and applause call.
+- 01:26:46–01:27:08 — Prophecy to an individual woman about leaving banking for an oil service company.
+- 01:50:32–01:50:43 and 01:51:22–01:52:27 — General prophetic declarations and liberation ministration.
+- 01:57:07–01:58:24 — The driver brought up to testify and corroborate the Benue bridge escape; another speaker's testimony.
+- 02:00:29–02:01:04 — Led congregational confession repetitions of nothing shall by any means hurt me; the teaching sentences around it are kept.
+- 02:06:09–02:07:22 — Declarations that death meant for hearers be diverted; the teaching on ransom is kept.
+- 02:08:27–02:10:33 — Prophecy and declaration to an individual about a professor, an inaugural lecture and giving in millions, with general declarations.
+- 02:12:03–02:12:22 — Specific prophecy about business partners and trailers of beans.
+- 02:15:22–02:33:09 — Short declarations, shout-power prompts, rice-bag display and stage talk, an appeal about buying phone versions, and a healing declaration, omitted in place.
+- 02:37:00–02:37:18 — General prophetic utterance and applause prompt; the teaching on true and fake prophecy is kept.
+- 02:38:55–02:40:00 — Declarations over daughters, sons, debt and the pit of hell, with led neighbour confession repetitions.
+- 02:41:42–02:41:48 — Declaration to fifteen people that they will be looked for shortly.
+- 02:45:44–02:45:56, 02:52:16–02:52:33 — Brief singing snippets inside the teaching.
+- 02:47:56–02:48:38 — Wedding joke tail in Pidgin, largely unintelligible; the complete choice point is kept.
+- 02:55:48–02:56:18 and 02:57:20–02:57:44 — Jesus is a bulldozer, caterpillar and payloader chants with the congregation.
+- 03:05:33–03:05:58 — Civil-servants and Union Bank joke aside, garbled and incomplete.
+- 03:10:02–03:10:26 — Fragment and a request to display Ephesians 5:19-20; the passage was called for but never read or explained, so it is not listed among the teaching scriptures.
+- 03:14:21–03:14:55 — Perfume and body-odour jokes and time-to-close talk.
+- 03:24:39–03:25:22 — Apology for taking an extra hour and announcement about demonstrating power and impartation on the twenty-first day.
+- 03:26:04–03:26:46 — Direct prophetic word to an individual woman about a shop and expansion.
+- 03:27:06–03:27:29 — Food and menu banter inside the fasting story; the teaching core is kept.
+- 03:28:10–03:28:32 — Direct prophecy and declaration to an individual man about millions and embarrassing poverty.
+- 03:28:58–03:29:23 — General talk about returning from the north and downloading oil.
+- 03:30:19–03:30:24 — Declarations over the congregation about honour in this season.
+- 03:32:00–03:37:44 — Closing singing, jokes, praise exhortation, altar call, led confession and prayer, impartation and healing ministration to individuals, a prophetic word about a soap and importation partnership, closing apology and directions for first-timers.
+- Throughout — Congregation responses, applause, shouts and neighbour repetitions removed; led confessions are kept once in the preacher's own wording. The one "Yes sir" in the body is the preacher quoting workplace speech to a boss inside the teaching, not an audience interjection.
+
+## Gaps and uncertainties
+- The teaching is very long, about two hours and fifty-three minutes, because the service ran an extra hour, for which he apologised; he several times said he was rounding up and continued teaching, and at 01:17:24 said the teaching hour was up and they would continue tomorrow, yet taught on.
+- The numbering of his closing points is inconsistent in the captions: at 03:10:26 he begins the knowing point under a number that conflicts with his later recap of number one knowing, number two released through words, number three controlled and regulated by love; the recap numbering is followed.
+- Ephesians 5:19-20 was called for on the screen at 03:10:11–03:10:23 but never read or explained, so it is excluded from the scripture list.
+- Judges 15 is kept as spoken at three thousand killed with the jawbone, where the text says a thousand; 1 Samuel is stated as chapter one where the content is 1 Samuel 3:19; the Psalm 41:9 friend is identified as Peter in the preacher's own interpretation. All three are flagged in the scripture list.
+- Uncertain decodes and the 18 [unclear] spots, mostly names and places, are listed in corrections.md.

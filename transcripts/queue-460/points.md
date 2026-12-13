@@ -1,0 +1,88 @@
+# Notable Points — His Love for You: How to Change Your Season
+Speaker: Apostle Borngreat Clement · Uploaded 22 June 2025 · Preaching 01:32:46 – 02:19:22
+
+## Points
+- **His love for you is what counts** — In the New Testament what matters is God's love for you, not your love for Him to make Him respond; emphasising our love for Him is religious and erroneous.
+- **The old covenant demanded man's love** — "You shall love the Lord your God" was the old-covenant demand because sin was a middle wall of partition separating man from God after Adam fell.
+- **Jesus removed the middle wall** — Jesus went to the cross and removed and nailed that wall, taking away the sin of the world to bring man back to where he left God.
+- **Why did Jesus die?** — Drop the Christian jargon: He died to reconcile us to God, not imputing our trespasses, having been made sin though He did not sin.
+- **He died spiritually first** — The sin of the whole world was cast on Him and He died spiritually, then physically, reversing the first Adam who died spiritually and 930 years later physically; the Father turning His back, and His cry of forsakenness, is why we come boldly to the throne.
+- **Seated with Christ, sons of God** — Believers are seated with Christ in heavenly places and are now sons of God, born not of the flesh but of the Spirit, of God's own will and not by our prayer or fasting.
+- **While we were yet sinners** — Christ already died for us before any performance; leave your performance and consider what He did.
+- **Respond to His love** — God will not bless you based on how much you love Him; that was the old covenant. Knowing how much He loved you makes it easy to love people, even your enemy.
+- **Zacchaeus was still old covenant** — Zacchaeus did not fast or give to earn Jesus' visit to his house, but that was before Jesus died; for new-creation believers Jesus does not merely visit, He indwells the body as His temple.
+- **The New Testament began at His death** — Until a testator dies there is no testament, so everything while Jesus was alive, including most of Matthew, is old covenant; the New Testament began when He died and resurrected.
+- **I am love personified** — The love of God is shed abroad in the believer's heart; He lives, talks and loves in and through the believer, who is a love child of a love God.
+- **God so loved the world** — He loved the world of sinners, not only the church; if He loved us as sinners, how much more now that we are in Christ — difficulty believing it comes from another gospel.
+- **Love has direction** — God is love, and His love was manifested towards us; love flows from God to us, and prayer now moves from heaven to earth because we are seated with Christ, with no barrier and no prince of Persia holding answers.
+- **How to change your season** — The formal topic is practical: your season can be changed by you, not by waiting on God for a husband or financial breakthrough.
+- **Anointed before the Spirit comes** — "He hath anointed me" is past tense: God anoints you first, and His Spirit is attracted to the anointing; Jesus was teaching at twelve before Jordan, where something tripled.
+- **Anointing is a legal permit** — It is permission from God's realm to dispense on earth what God deposited in you, and it is more than breaking plastic chairs.
+- **Do not stop with the anointing** — A prophet died leaving a huge debt while another's anointing produced the miracle, and a man who died sick raised the dead by his bones years later; you can be anointed and still be poor, and the devil's daily role is to keep you from knowing what you carry.
+- **Angels bring people** — In Taraba, where there had been no rain to June, a woman seeking a child for seven years dreamed of the guest minister, came to the meeting, and conceived that month; not every church must struggle with a signboard.
+- **The end time is practical** — Israel surrounded yet standing, Trump as "the last trump", eagles gathered around the carcass and an American Pope are signs that almost all prophecy is fulfilled; consecrate yourself, for the rapture can take place any second.
+- **I am on fire** — Do not shout "Holy Ghost fire" at the Holy Ghost, who has no problem; your body is His temple, so say "I am on fire", and steady the fire through prayer, the word, meditation and worship.
+- **Your season will meet opposition** — Jericho was straitly shut up though Israel was in their season and slavery was over; the promised land was already occupied, so even a call to political office will face opposition.
+- **Vision is not utterance** — There are classes of prophets whose office clears the road; seeing a vision does not mean a man has the utterance to change what he sees.
+- **Never been broke** — As a postgraduate student in the hostel, army officers' wives lined up in cars for prayer and brought eggs, food and envelopes; a man God called should not be begging.
+- **Authority that calls a man home** — The Muslim colonel's wife, the Archbishop who called a husband back in the spirit, and the lieutenant whose girlfriend visits stopped working until he returned home all illustrate prophetic authority.
+- **An eagle does not flock anyhow** — The eagle charges its eye in the sun and mounts up with wings; consecration means refusing occasions that pollute it.
+- **By mercy, not works** — He did not choose God; God chose him, and whatever happens is by mercy and grace, not by fasting or effort — grace he experiences, not merely preaches.
+- **Do not force yourself on people** — The Sudan peacekeeping name restored to number three, the boutique, the shoes and the fifty thousand cash came without forcing; what breaks you into ranking will come, and until today they keep calling.
+
+## Scripture references
+- Deuteronomy 6:5 — you shall love the Lord your God (quoted in part, reference not named)
+- Ephesians 2:14 — the middle wall of partition (in substance, reference not named)
+- John 1:29 — behold the Lamb of God, who taketh away the sin of the world (named and quoted)
+- 2 Corinthians 5:19 — reconciled to God, not imputing trespasses (quoted in substance, reference not named)
+- 2 Corinthians 5:21 — He was made sin (in substance, reference not named)
+- Isaiah 53:6 — the sin of the whole world cast upon Him (in substance, reference not named)
+- Genesis 5:5 — Adam's 930 years (in substance, reference not named)
+- Matthew 27:46 — my Father, why have You forsaken Me (quoted, reference not named)
+- Hebrews 4:16 — come boldly to His throne (in substance, reference not named)
+- Ephesians 2:6 — seated with Christ in heavenly places (in substance, reference not named)
+- John 1:12 — as many as received Him, power to become sons of God (named as John 1:11 and quoted; the words are verse 12)
+- John 1:13 — born not of the flesh but of the Spirit (quoted in substance, reference not named)
+- James 1:18 — of His own will (named and quoted in part)
+- Romans 5:8 — while we were yet sinners (named and quoted in part)
+- Luke 19:5 — Zacchaeus, I must abide at thy house (story in substance, reference not named)
+- Hebrews 9:16-17 — until a testator dies there is no testament (chapter named, quoted in substance)
+- 1 Corinthians 6:19 — your body is the temple of the Holy Spirit (cited as 2 Corinthians 3:16; used again in substance later)
+- Romans 5:5 — the love of God shed abroad in my heart (named and quoted in part)
+- 1 John 4:8 — God is love (named, quoted and read aloud)
+- John 3:16 — for God so loved the world (quoted in part, reference not named)
+- 1 John 4:9 — in this was manifested the love of God towards us (quoted as the next verse)
+- Daniel 10:13 — the prince of Persia holding Daniel's answers (in substance, reference not named)
+- Psalm 110:1 — the Lord said to my Lord (quoted in part, reference not named)
+- Isaiah 61:1 — the Spirit of the Lord is upon me, because He hath anointed me (chapter named, quoted in part)
+- Luke 2:49 — Jesus at twelve about His Father's business (in substance, reference not named)
+- Matthew 3:16 — the Spirit coming on Jesus at Jordan (in substance, reference not named)
+- 2 Kings 4:1-7 — the prophet who died in debt and the widow's oil (in substance, reference not named)
+- 2 Kings 13:21 — the dead man revived by Elisha's bones (in substance, reference not named)
+- 1 Corinthians 15:52 — at the last trump (named approximately as 15:56 or 50 something and quoted; the words are verse 52)
+- Revelation — the book named generally, no verse quoted
+- Matthew 24:28 — eagles gathered around the carcass (in substance, reference not named; parallel Luke 17:37)
+- Joshua 6:1 — Jericho straitly shut up (named and quoted)
+- Isaiah 40:31 — mount up with wings as eagles (in substance, reference not named)
+- John 15:16 — you did not choose me, but I have chosen you (quoted, reference not named)
+
+## Key quotes
+- "His love for you is what counts in the New Testament."
+- "In the old covenant, the demand of love is on man because there was a middle wall of partition called S-I-N."
+- "Jesus died to bring man back to where he left God."
+- "Leave your performance. We are talking about what He did."
+- "He is not going to bless you based on how much you love Him. That is not the gospel."
+- "Anything you read, and Jesus is still alive, that is old covenant."
+- "Jesus did not just follow me. He turned my body into His house."
+- "God is not trying to love you. He already loved you."
+- "We pray from heaven to earth. No barrier."
+- "Your season can be changed by you, not God."
+- "God anointed you first before the Spirit of the Lord picked interest in you."
+- "Anointing is a legal permit. It is a permission from the realm of God to dispense what God deposited in you on earth."
+- "You can be anointed and still be poor."
+- "The role of the devil daily is to see that you shouldn't know what you carry."
+- "The end time is: consecrate yourself. The rapture can take place any second."
+- "That somebody sees a vision does not mean he has the utterance to change what he sees."
+- "I did not look for God; He looked for me."
+- "Whatever happens is not by your works or by your effort, but by mercy."
+- "Do not force yourself on people."

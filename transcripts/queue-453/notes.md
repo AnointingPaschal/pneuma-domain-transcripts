@@ -1,0 +1,34 @@
+# Notes — Fasting and Prayer Is Not Optional (Queue 453)
+- Video Tu7wbL4bafg, uploaded 15 June 2025, duration 03:07:32, title "SUNDAY 2ND SERVICE WITH PASTOR BORNGREAT CLEMENT", category Sunday Service. A full second service in a season of 21-day fasting and prayer (six days remaining in the church fast at the time of teaching).
+- Speaker: a son of the house standing on behalf of Apostle Borngreat Clement; his name is not stated anywhere in the captions, so he is credited that way and not as the Apostle. Evidence: the church prays for "our father, Apostle Borngreat Clement" in the third person (01:00:34); the preacher celebrates the grace on "my father" and on Pastor Rhema Clement (01:11:35–01:12:15), says the father "asked me to stand in for him" (01:12:30) and that "this is his podium" (01:13:02); throughout the teaching he refers to "our father" / "our man of God" as a third person (01:22:38, 01:26:04, 01:29:16, 01:38:50, 02:30:21, 02:57:45) and after the teaching leads prayer for "our father… Clement" (03:04:22). His own background in the teaching: a university lecturer in a Pharmacy faculty, formerly in Living Faith, married with a daughter, with students and an office. Pastor Dennis is named only as speaker for a future youth meeting (03:03:30), not as this preacher.
+- Teaching start: 01:13:43, after the preaching introduction and appreciation. Opening teaching line: "In this kingdom, light is very, very important. There is a topic we are going to discuss in line with what we are doing, the fasting and prayers."
+- Teaching end: 02:58:15, "God will decorate us with good in the name of Jesus", immediately before "Let's be on our feet" (02:58:18) and the led thanksgiving and prayer. No teaching resumes after the ministration.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality fair over the teaching speech and poor over singing, tongues and led prayer; Nigerian English misheard throughout. Eight [unclear] markers remain in the body, all names or short phrases that could not be recovered (see corrections.md). Body word count 12,006 in 77 paragraphs. The display title is the preacher's own stated topic (01:19:37–01:19:57), as the video title is service boilerplate.
+
+## Skipped segments (not transcribed)
+- 00:00–03:08 — Opening thanksgiving and led prayer for the second service (Psalm 28:7 read for the prayer).
+- 03:08–13:34 — Praise and worship singing led by the Domain Voice choir.
+- 13:34–24:55 — Announcements for 15 June 2025 (weekly activities, Domain Movies, partnership, Epico Youth, International Women Conference 24–26 July, Gym-Tonguing 21-day fast, and other notices).
+- 24:55–28:31 — "Glory report" testimonies (three testifiers; Psalm 107:15-16 read in the introduction), closing prayer sealing the testimonies.
+- 28:31–35:35 — Choir ministration, "More than my mouth can testify".
+- 35:35–38:19 — Welcome of first-time worshippers on behalf of Apostle Borngreat Clement as president, and introduction of the service moderator.
+- 38:19–49:36 — Renewed worship singing, speaking in tongues and led thanksgiving (Psalm 30:9 cited in the thanksgiving exhortation).
+- 49:37–56:04 — Led intercessory prayer for Pneuma Domain members and partners and for faithfulness in giving (Luke 21:1-4, Romans 7:19 and Acts 18:9-10 read for the prayer point), including the prayer leader's partnership-seed testimony.
+- 56:05–59:59 — Brief singing, then led prayer for pregnant women and little children (Isaiah 49:1 read), with decree prayer against wicked agendas.
+- 01:00:00–01:03:18 — Worship singing, then led prayer for Apostle Borngreat Clement (1 Thessalonians 5:24 read, captioned 5:4; Acts 12 referenced), that God open more dimensions for him.
+- 01:03:20–01:11:21 — Worship ("Bless the Lord, O my soul", Psalm 103:1), tongues, and led thanksgiving prayer.
+- 01:11:25–01:13:42 — Preaching introduction: celebrating the father and mother of the house, aligning to the father's grace, standing in for him, the privilege of his podium, and a brief anecdote about a man in Redeem warned by God. Greetings and appreciation, not teaching.
+- 02:58:18–03:02:30 — Standing thanksgiving and led prayer (return changed after the 21-day fast; "open my ears"), singing and clapping.
+- 03:02:31–03:04:14 — Announcements (women's groups; youth meeting 5 July 2025 with Pastor Dennis) and general exhortation.
+- 03:04:15–03:05:13 — Led prayer for "our father" Clement (Isaiah 58:11 paraphrased over him).
+- 03:05:13–03:07:15 — Healing ministration ("If you are sick here, raise your hand… I speak healing to your bodies"; Psalm 107:20 paraphrased), declarations and benediction over the week.
+- 03:07:16–03:07:32 — First-timers' welcome call at the close.
+- Throughout the teaching — Congregation responses ("yes sir", amen, applause, laughter) and repeated praise interjections removed; the preacher's own words kept. No prophecy to an individual occurs inside the teaching; his ulcer story and the moment the father spoke over him are retained only as he narrates them as teaching illustration.
+
+## Gaps and uncertainties
+- The preacher's name is never given in the captions; he is credited as a son of the house standing on behalf of the Apostle, following the archive's existing form for this situation. If the name is later confirmed, the speaker credit should be updated.
+- At 01:11:41 the captions read "my father, Apostle David" in the skipped introduction; context (father of the house, Pastor Rhema Clement as mother, standing in for him) points to Apostle Borngreat Clement, but the captioned word is "David" and is flagged, not asserted.
+- Eight [unclear] markers remain, all in the 01:20–02:00 span: the father's hidden "cooking" phrase (01:22:42), a seat/name and the exact words spoken over the preacher (01:29:12, 01:29:23), a woman's name (01:30:53), a pastor/apostle name twice (01:33:38), a phrase before "prophecy, prophecy" (01:37:15), and the name "Ken" as heard (01:50:41). Two further unrecoverable fragments at the 01:59:59 Bible-app join were smoothed into a complete sentence without inventing a name.
+- Scripture handling: he announced Matthew 6:5–7 but read verses 5 and 7 only; at Acts 13:2 he said "Paul and Silas" where the verse names Barnabas and Saul — his spoken words are kept in the body and the discrepancy noted in scriptures.md; "in fastings often" (01:54:18) is captioned as 1 Corinthians but the wording is 2 Corinthians 6:5 (also 11:27), decoded as such and flagged; he cited Exodus 12:35 with the favour wording of Exodus 3:21/12:36, kept under Exodus 12:35-36 with the discrepancy noted.
+- Scriptures read only for skipped prayer, testimony and ministration segments (Psalm 28:7; Psalm 107:15-16; Psalm 30:9; Luke 21:1-4; Romans 7:19; Acts 18:9-10; Isaiah 49:1; 1 Thessalonians 5:24; Psalm 103:1; Isaiah 58:11; Psalm 107:20) are not teaching scriptures and are not in scriptures.md.
+- Uncertain decodes are listed in corrections.md.
