@@ -1,0 +1,103 @@
+# Notable Points — The Power at Work in the Believer
+Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 9 November 2025 · Preaching 43:12 – 01:46:12
+
+## Points
+- **From power upon to power within** — Luke 24:49 promised power upon the disciples, which could lift, but John 14:17 says the Spirit of truth who dwelt with them would be in them, and Colossians 1:27 calls Him Christ in you, the hope of glory. These are not different personalities but one personality, the power now at work in the sons of God who believe; Romans 8:11 also calls Him the Spirit of resurrection.
+- **You are God on two feet** — The Word was God, became flesh and dwelt among men, and Jesus who was with the disciples became the Spirit of Christ in them by process, not by a shabby journey. When a person says yes to Jesus this power steps in and rearranges everything, so the believer is more than a student, professor or lecturer and must not walk out feeling ordinary.
+- **God is your source, not your salary** — Planning as if the monthly alert were the source is unknowingly playing God in your own life. Seek first the kingdom, which is not church activity but the dominion of the King in your life, and everything else will obey the Lord who is Lord in you.
+- **Authority at work within** — The centurion understood authority and asked Jesus only to speak a word; in the believer's case there is an authority at work within, and everything around is subject to it. Salvation is all round — mind, health, relationship and business — so you do not begin the journey in the Spirit and end it in the flesh, or start with the Lord and end with yourself.
+- **The fullness of the Godhead, not half** — God did not give one believer half and another half; the fullness of the Godhead dwells in each believer bodily, and that power is alive and active, not for sitting idle. As people submit to you, you must submit to God your Father, because a man not effectively fathered cannot father another; out of the belly flow rivers of living water from the eternal source.
+- **The world is not neutral** — Ephesians 2:2 describes the prince of the power of the air working in the children of disobedience, which was our case before Christ. Everyone is either knowingly submitted to the spirit at work in them or being moved unknowingly, which is why people say, "I don't know what came over me"; believers are not to have mood swings, for their permanent mood is joy unspeakable, full of glory.
+- **The same power that raised Christ** — Ephesians 1:19-20, read also in the Passion Translation, says the power continually experienced through faith is the mighty power released when God raised Christ from the dead, not a power released only after praying a certain amount. Therefore nothing is permitted to die around the believer, and this power is experienced daily — in the kitchen, in the bathroom, anywhere — not only on the day of being born again.
+- **Consciousness carried and passed on** — A mobile shrine must not behave like an immobile shrine outside church; the change you want must start within, and the consciousness must be carried to pass it to the next person, as with Kayla in her house correcting her for calling Jesus anyhow. The enemy's tactic is to shift your consciousness from believing, while Romans 8:11 power quickens the mortal body and patrols it until pain leaves.
+- **The power of God in the old** — In re-creation God said, "Let there be light," and the worlds were formed by the word of His mouth; creation remembers the sound code of its Creator, which is why the Red Sea parted at the authority upon Moses and why the spirit in Acts 19:15 knew Jesus and Paul. Samson's strength was not muscles, and Elijah and Elisha were borrowing from the believer's realm — that borrowed power is our inheritance, to be maximised, not left unused while waiting seated for rapture.
+- **One power through all the stories** — The same power gave Gideon victory with three hundred men, shut the lions' mouths for Daniel, came upon David to slay the giant, felled Jericho's wall, lifted the city gates through Samson, and ultimately raised Jesus from the dead. Do not minimise it: wake roaring, "I am anointed," on the offensive and not the defensive, carrying the trophy as more than a conqueror.
+- **Brighter and brighter** — Early in the year she could not afford two thousand naira, yet within months she saw money whose zeros she had to ask someone to help count, and it was not a one-time thing. In this house there is no big break and then suffering; it is brighter and brighter, because of the power at work within.
+- **Who bewitched you?** — No circumstance should be magnified until it fools you into thinking low of yourself beside loud, rich unbelievers whose presence is only money, lands and contracts. We do not look at things seen, which are here today and gone tomorrow; He has blessed us with all spiritual blessings in heavenly places — the cassava plantation, not the abacha that is eaten and gone — and spiritual blessings multiply into whatever you want.
+- **Exceedingly abundantly, constantly energised** — Ephesians 3:20, read in the King James and Passion Translation, says God's miraculous power constantly energises the believer and does exceedingly abundantly above all we ask or imagine. Nothing happens by luck; everything is backed by an authority, in contrast to Ephesians 2:2's prince of the air at work in the sons of disobedience, so correct "I am tired" to "I am strengthened."
+- **Your words create your world** — The world you live in on Monday was created by the word of your mouth, so study and prayer are pulling and calling forth things that be not and stamping what was seen in the spirit onto the physical. Every circumstance waits for consistent, repetitive words; if you do not speak, another realm will speak for you, like an uncompleted building anyone can walk in and out of.
+- **Boldness: a mouth adversaries cannot resist** — Luke 21:15, read in several translations, promises a mouth and wisdom adversaries cannot gainsay or resist; the mouth is authority, power and the wisdom of the Spirit, not the physical mouth. Unlike Nigerian-movie charms that expire, the believer clothes himself with his own spoken words from within; it is slaves that labour, sons give commands.
+- **From round about Elisha to greater in you** — In 2 Kings 6 the horses and chariots of fire were round about Elisha, but the believer's case is 1 John 4:4: greater is He that is in you than he that is in the world. This power also opens the eyes in revelation, for the Spirit of truth means truth is only found in God's word and whatever He said is true.
+- **The power is in the word** — Peter walked on the sea at the instruction "Come"; the ability is in the word God spoke. There is no power coming later, after IGC; it is the power already running us through, for He makes us will and do of His pleasure and helps us pray, so we cannot be confused, blind or ignorant. He has blessed us with all — all means all — and the power to do the impossible is in you now, not tomorrow; God does not waste time, so stop procrastinating the miraculous.
+- **Energised, not tired** — Carrying the power that raised Jesus from the dead, the believer cannot say, "I am tired," bodily or spiritually; even the dead have no excuse. We are the ones to frustrate the devil and make the weather hot, and like Daddy, who came not with enticing words but with power, we do not look at the earthen vessel — no PhD, unfinished schooling or dead father counts against carrying the fullness of the Godhead bodily now.
+- **Finished is the starting point** — When Mommy assigned her a spoken-word piece at last year's IGC at short notice, the ability was in the word "Go"; they transmit their ability to you. There is no fifty-fifty chance in this kingdom: "It is finished" is our starting point, we are seated in heaven and bring those realities to earth daily, and this power does not do guesswork or tumbo tumbo — it is the power of execution.
+- **Where the word of a king, power** — Ecclesiastes 8:4, read without the bracketed words as Daddy taught, means the believer's job is just to speak, because He has made us kings and priests; my word, declaration, command, desire, even my joke, equals power, so be careful. Nobody can ask us funny questions, because the One who sent us is not your mate, and through prayer, study, consciousness and speaking we bring what is within us outside, closing with John 6:63: His words are spirit and life.
+
+## Scripture references
+- Luke 24:49 — the promise of the Father sent upon you, endued with power from on high (named and read).
+- John 14:17 — the Spirit of truth dwelleth with you and shall be in you (named and read, twice).
+- Colossians 1:27 — Christ in you, the hope of glory (named and read).
+- Romans 8:11 — the Spirit of Him that raised Jesus quickens your mortal bodies (named, then taught from).
+- John 1:1-3 — the Word was God and became flesh (named as verses 1 to 3 and paraphrased; "dwelt among us" is verse 14).
+- Matthew 6:33 — seek ye first the kingdom of God (quoted, reference not named).
+- Matthew 8:8 — the centurion: speak the word only (story told in substance, reference not named).
+- Galatians 3:3 — begun in the Spirit, not made perfect by the flesh (quoted in substance, reference not named).
+- Colossians 2:9 — the fullness of the Godhead dwells bodily (quoted in substance, twice, reference not named).
+- John 7:38 — out of the belly shall flow rivers of living water (quoted in substance, reference not named).
+- Ephesians 2:2 — the prince of the power of the air working in the children of disobedience (named and read, twice).
+- 1 Peter 1:8 — joy unspeakable and full of glory (quoted in substance, reference not named).
+- Ephesians 1:19-20 — the exceeding greatness of His power, wrought in Christ when He raised Him from the dead (named and read, also in the Passion Translation).
+- John 17:14-16 — in this world but not of this world (quoted in substance, reference not named).
+- Philippians 2:5 — let that mind be in you (quoted in substance, reference not named; also echoed at the close).
+- Genesis 1:1-3 — in the beginning, the tohu, and "Let there be light" (chapter named, taught from).
+- Hebrews 11:3 — the worlds were framed by the word of God (quoted in substance, twice, reference not named).
+- Exodus 14:21-22 — the parting of the Red Sea (story taught from, reference not named).
+- Acts 19:15 — "Jesus I know, and Paul I know; but who are ye?" (quoted, reference not named).
+- Judges 16:3 — Samson lifting the city gates, and his strength not being muscles (story taught from, reference not named).
+- 1 Kings 18:38 — Elijah calling down fire (story mentioned, reference not named).
+- 2 Kings 2:23-24 — Elisha and the bears (story mentioned, reference not named).
+- Matthew 24:37-39 — marrying, business and work when the Master came (quoted in substance, reference not named).
+- Judges 7:7 — Gideon defeating the Midianites with three hundred men (story taught from, reference not named).
+- Daniel 6:22 — the lions' mouths shut (story taught from, reference not named).
+- 1 Samuel 17:50 — David slaying the giant (story taught from, reference not named).
+- Joshua 6:20 — the wall of Jericho falling (story taught from, reference not named).
+- Romans 8:37 — more than conquerors (quoted in substance, reference not named).
+- Galatians 3:1 — "Who bewitched you?" (quoted, reference not named).
+- 2 Corinthians 4:18 — we do not look at things which are seen (quoted in substance, reference not named).
+- Ephesians 1:3 — blessed with all spiritual blessings in heavenly places (quoted in substance, twice, reference not named).
+- Ephesians 3:20 — exceeding abundantly above all we ask or think, according to the power that worketh in us (named and read, also in the Passion Translation).
+- Romans 4:17 — calling those things which be not (quoted in substance, reference not named).
+- Luke 21:15 — a mouth and wisdom adversaries shall not be able to gainsay nor resist (named and read in several translations).
+- 2 Kings 6:16-17 — horses and chariots of fire round about Elisha (named and read).
+- 1 John 4:4 — greater is He that is in you than he that is in the world (named and read).
+- Matthew 14:29 — Peter walking on the sea at "Come" (story taught from, reference not named).
+- Philippians 2:13 — God works in you to will and to do of His pleasure (quoted in substance, reference not named).
+- Romans 8:26 — the Spirit helps us to pray (quoted in substance, reference not named).
+- Exodus 12:11 — eat the Passover meal in haste (quoted in substance, reference not named).
+- 1 Corinthians 2:4 — not with enticing words of men's wisdom, but with power (quoted in substance, reference not named).
+- 2 Corinthians 4:7 — treasure in an earthen vessel (quoted in substance, reference not named).
+- Matthew 28:19 — go into all nations and make disciples (quoted in substance, reference not named).
+- Acts 1:8 — witnesses to the ends of the earth (quoted in substance, reference not named).
+- John 19:30 — "It is finished" (quoted, reference not named).
+- Ephesians 2:6 — seated together in heavenly places (quoted in substance, reference not named).
+- Psalm 23:5 — my head is anointed (quoted in substance, reference not named).
+- Ecclesiastes 8:4 — where the word of a king is, there is power (named and read).
+- Revelation 1:6 — made us kings and priests unto Him (quoted in substance, reference not named).
+- John 6:63 — the words that I speak unto you, they are spirit and they are life (named and read).
+
+## Key quotes
+- "You are God on two feet."
+- "Your salary is not your source. God is your source."
+- "The kingdom is the dominion of the King in your life."
+- "You cannot start with the Lord and end with yourself."
+- "The fullness of the Godhead dwells in us bodily."
+- "This world is not neutral."
+- "Believers are not supposed to have mood swings. There is only one mood in the kingdom, and that is joy unspeakable, full of glory."
+- "The power at work in you now is the same power that was released for Jesus to be raised from the dead."
+- "Nothing is permitted to die around you. It is illegal for anything to die."
+- "The change that you want to happen must start from within you."
+- "Everything in this kingdom is a consciousness thing."
+- "That borrowed power is our inheritance."
+- "We are not to sit and wait around for rapture to happen to us. We should be caught at work."
+- "In this house we do not have a big break and then we suffer. Once it comes, it is brighter and brighter."
+- "Who bewitched you? Which circumstance have you magnified so much that it has fooled you into thinking so low of yourself?"
+- "Nothing in this world happens by luck. Everything that happens is backed up by an authority."
+- "The world that you are living in on Monday was created by the word of your mouth."
+- "If you do not speak, another person will speak for you, and it will work."
+- "It is slaves that labour. Sons do not labour. Sons give commands."
+- "Greater is He that is in us. That power in us is greater than whatever power that is in the world."
+- "The truth is only found in God's word, and whatever He said is true."
+- "The power you are waiting for is actually waiting for you."
+- "When you carry the power that raised Jesus from the dead, how dare you say that you are tired?"
+- "In our kingdom, there's no 50/50 chance. It is done. It is finished. That is our starting point."
+- "My word equals power. My declaration equals power. My command equals power."

@@ -1,0 +1,29 @@
+# Notes — How to Activate or Develop Spiritual Sight (Queue 562)
+- Video M7k0_vYThFQ, uploaded 2 November 2025, duration 01:59:27, title "SUNDAY 1ST SERVICE With APOSTLE BORNGREAT CLEMENT", category Sunday Service. The display title is the topic he announces at 31:11–31:24, "how to activate or develop your spiritual sight".
+- Speaker: Apostle Borngreat Clement. Evidence: the title names him; the same voice leads worship, thanksgiving, welcome and teaching, thanks God for PDM, Enugu State and Nsukka, and refers to "one of my pastor sons" and "the teaching from last week". In the teaching he speaks in first person as pastor of the house ("my protocol", addressed as "Daddy", "I am a prophet of God" 48:52, "the moment you came under Pneuma Domain" 59:41, "God reserved you for me to be your teacher of the word"), directs named members, announces what he will teach in the second service, and at 01:34:01 recounts being named as "her prophet Apostle Borngreat Clement" with first-person continuation. No guest minister is introduced.
+- Teaching start 28:46: "And that is why I am sharing this morning. Put my topic up for them. I will just start anywhere, and anywhere I stop, I stop. I am following up the teaching from last week about blindness." Everything before is worship, led prayer, welcome and pre-teaching general talk.
+- Teaching end: main teaching ends about 01:45:23 with "Walk in love", followed by a brief teaching recap at 01:46:58–01:47:13 (distance from evil people without hatred) and teaching inserts during healing ministration at 01:53:15–01:54:02 (demonstration of power) and 01:54:20–01:55:13 (transformer and power station). No teaching after about 01:55:13; the rest is declarations, prophecy to individuals, blessing and first-timer welcome.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality: singing and tonguing are fragmentary; teaching captions are Nigerian English and Pidgin with frequent mishearings decoded by sense, including names and place names. [unclear] count: 27.
+
+## Skipped segments (not transcribed)
+- 00:00–15:08 — Praise and worship singing. No teaching.
+- 15:08–17:56 — Worship exhortation and led prayer (lift your voice, speak in tongues, stir your spirit), with a sung line. John 4:24 in substance and Psalm 8:1, 9 sung here are worship, not teaching scriptures.
+- 17:56–22:26 — Worship singing with brief prompts.
+- 22:26–23:34 — Led thanksgiving prayer for life, family, Nigeria, Enugu State, Nsukka and PDM, then a declaration over the people.
+- 23:34–28:46 — Welcome and greetings, then pre-teaching general talk: thanksgiving beginning with little things, the Davido concert accident anecdote and a rebuke of church critics. Substantive exhortation, but before he calls for his topic and announces the teaching, so excluded; the accident illustration is included from 28:46 where he frames it as blindness.
+- Declaration and prophecy bursts inside the teaching, skipped with teaching rejoined at sentence boundaries: 30:04–30:14, 34:03–34:07, 35:13–35:43 and 36:00–36:47 (November, starting again, helpers), 39:55–40:01, 45:34–45:47 (Esther "glory" and 5K gift interaction), 01:00:45, 01:00:55–01:01:06, 01:01:42, 01:04:32 led confession, 01:07:15–01:07:30 evil-eye declaration, 01:09:57–01:10:46 led standing light confession (his meditation explanation kept), 01:11:20 Pastor Dennis 5K aside, 01:12:32–01:14:09 marriage prophecy block, 01:26:18 and 01:26:52 declaration applications, 01:28:14–01:30:01 closing declarations before teaching resumes at John 9:8.
+- 01:19:20–01:21:24 — Individual ministration and prophecy to the cutlery-business man. Skipped entirely.
+- 01:22:56–01:24:24 — Hand-of-God impartation and declarations. Skipped.
+- 01:24:25–01:25:17 — Individual prophecy (mother's diary and inheritance). Skipped entirely.
+- 01:45:23–01:46:58 — Led prayer in the Holy Ghost, declarations, first and second service announcements. Skipped, except the teaching recap from 01:46:58.
+- 01:47:13–01:53:15 — Altar call for the sick, singing, healing prayer and declarations, and individual healing ministration and prophecy. Skipped; "Peace be still" (Mark 4:39 in substance) here is ministration, not a teaching scripture.
+- 01:54:02–01:54:20 — Individual ministration check. Skipped; explanatory teaching resumes at 01:54:20.
+- 01:55:13–01:59:27 — Closing declarations including "mighty supply", prophecies to individuals, final blessing (Numbers 6:25 in substance) and first-time visitor welcome.
+- Audience responses throughout (amen, "yes sir", screaming, applause, congregation repeats) removed everywhere. His own illustrative "Yes sir, yes sir" submission line and his teaching examples of responding "Glory! Amen!" are his words and are kept.
+
+## Gaps and uncertainties
+- Two brief healing asides inside the teaching (50:58 and 54:41) are kept as the single sentences he spoke; no ministration followed at those points and teaching continued immediately.
+- The walking-on-water retelling includes his Mary-and-Martha hunger framing, which is his illustrative retelling and not in the Gospel accounts; it is kept as his voice and flagged in corrections.md. Matthew 14:22-27 is listed as the passage retold.
+- The disciples' background teaching that a father's sin affects the children (about 50:30) echoes Exodus 20:5 and Deuteronomy 5:9 in substance; it is an allusion, not a named or quoted text, and is not listed as a teaching scripture.
+- Weak decodes remain in the professor and commissioner story (01:33:36–01:35:22, heavily garbled and rendered to nearest meaningful sense), the girl story at 01:07:51–01:08:35, and several names and place names marked [unclear]; see corrections.md.
+- Figures kept as spoken include eighty thousand and eight hundred thousand naira salaries, the eight-hundred-thousand-naira first land in 2010 or 2011, seven years, forty-five, nine and ten years for answered questions, and the forty days of prayer.

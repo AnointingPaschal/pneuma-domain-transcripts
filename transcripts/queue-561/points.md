@@ -1,0 +1,138 @@
+# Notable Points — How to Develop and Activate Your Spiritual Sight
+
+Speaker: Apostle Borngreat Clement · Uploaded 2 November 2025 · Preaching 01:37:05 – 02:47:13
+
+## Points
+
+- **The physical eye can cause blindness** — Recapping last week's teaching on handling spiritual blindness and its three causes, the Apostle said the eye that sees the external can clog the inner eye, so a man looks at seen things and misses spiritual things.
+- **The eye is a biological satellite** — The physical eye is a window or satellite for seeing into the world; it does not see spiritual things, because it is attached to the flesh.
+- **There is an eye on the inside** — God is dealing with the inner sight in this church, and over the coming Sundays the teaching will open spiritual eyes, recalibrate visions and dreams, and bring understanding of their interpretation.
+- **The devil's goal is blinded eyes** — From 2 Corinthians 4:4, the god of this world blinds minds lest the glorious light of the gospel shine in the heart, because that light assists the inner eye to see.
+- **Spirit, soul and body** — The spirit connects a man to divinity and helps him see, hear and feel in God's realm; the soul helps him see himself through emotion and will; the body or flesh relates to the external world.
+- **The eyes of your understanding** — Ephesians 1:18 shows a pair of eyes attached to the inner man, not the flesh, and their enlightenment gives the new creation man ability to know.
+- **Outer man and inner man** — The outward man perishes daily while the inner man is renewed daily; hearing the gospel, reading the Word and staying conscious of God engage the inner man, whose food is the Word, not physical food.
+- **Knowledge is the new-creation emphasis** — In the Gospels Jesus emphasised believe and faith, but after the resurrection the epistles emphasise knowledge, with Paul asking, "Know ye not?", because ignorance and darkness, not lack of faith, block access.
+- **A generation with a sight problem** — Celebrating the fake, travelling carelessly and joking with God show blindness; this is the time of the end, and every work requires urgency and passion.
+- **Daily information can block the inner eye** — Twitter, Facebook, WhatsApp and every daily exposure can be used by the devil to block the eye of understanding, because the war is between darkness and light, not a physical war.
+- **First cause of blindness: an unregenerated mind** — A man who is not born again has inactive spiritual senses; being born again connects him like a registered SIM, but he must still recharge, refill, exercise and explore the new realm.
+- **Second cause of blindness: witchcraft** — In Acts 8 Simon bewitched Samaria and was called the great power of God; Philip's believer's anointing healed and took the city, but apostolic authority, which witches cannot stand, exposed Simon even after foundational school and a leadership seat.
+- **Blindness wastes years** — A beautiful girl can give excuses until forty-five, and young men can wait for cheap times while prices rise; blindness cannot see the future and makes a man think he has a long time on earth.
+- **Seeing ahead in practical life** — The Apostle warned hearers to write down coming price rises, stock their shops, and live by revelation of mighty supply rather than guesswork, as he had seen his daughter's name, look and singing ministry while still on campus.
+- **Live with spiritual sight** — A believer must see the end from the beginning, be guided well, and recognise a contrary move as not God; even ministers' eyes need to see.
+- **John 9: the man blind from birth** — Jesus saw a man blind from his birth, and the disciples, trained under Moses and the synagogue, asked who had sinned, the man or his parents.
+- **Sin-consciousness is blindness** — The disciples tested Jesus against what they already knew; their physical asking of Jesus models how believers should now ask the resident Holy Spirit instead of running about.
+- **No old-covenant healing of blindness** — Neither Elijah nor Moses healed blindness on record, so nobody knew what was about to happen when Jesus met the man.
+- **Reserved for manifestation** — Jesus answered that neither the man nor his parents had sinned, but that the works of God should be made manifest in him; some present problems are for manifestation.
+- **Work while it is day** — John 9:4 is not about the rapture but the season of destiny, with morning, afternoon, evening and night; some play with their morning and afternoon and beg in the evening.
+- **Satisfied early** — God will satisfy His people early, so the young, who have both wisdom and strength, must do ministry, politics and business now rather than wait until only wisdom remains.
+- **Go to school and work hard** — The Apostle urged young men not to call school a scam, to bury pride, and to work hard while it is day.
+- **Talk like Jesus talked** — Jesus said, "As long as I am in the world, I am the light of the world," called Herod a fox, and said His kingdom is not of this world; Paul likewise said, "O foolish Galatians."
+- **Zionite vocabulary** — Believers should say they are not from here but from Zion, and the more they say it, the more real it becomes; as He is, so are we in this world.
+- **Intimacy, not fear** — Consciousness of God's love and security makes the believer head over principalities and powers, with power to tread on serpents and scorpions, instead of talking failure, defeat and fear.
+- **Christ lives in the believer** — The Father and the Son make their abode in the believer, so he is not left inside church but goes home and to the office with him.
+- **Anointing means to smear** — Jesus spat, made clay and anointed the blind man's eyes; spit and mud are called an anointing in biblical language because to anoint is to rub or smear.
+- **Corresponding action completes faith** — Jesus put the clay and the man had to go and wash; love for God must likewise show in giving, service or extending love to others, not halfway obedience.
+- **Neighbours do not believe in progress** — The neighbours and Pharisees questioned the healed man instead of rejoicing, because stagnant people do not want another person to progress.
+- **Burst, do not merely grow** — Recalling Mummy Faith's word in Jos, the Apostle taught that words of spiritual men do not expire; a believer should trace his old word, wash it well and release it again.
+- **Blindness makes a beggar** — The man was not only blind; the condition turned him into one who sat and begged, and blindness of mind that cannot see business or what to do does the same today.
+- **"I am he"** — Some said the healed man was the same person, others said he was like him, but he said, "I am he"; people who wrote a man off discuss his change and expect another version of him.
+- **Interrogation instead of rejoicing** — Instead of rejoicing, they asked how his eyes were opened; the wicked generation of today was already in Bible days, and slow, detailed reading would encourage believers and stop complaining.
+- **Jesus saw what others could not** — Jesus did what He saw the Father do and knew what to do at the feeding of the five thousand, seeing the lunch in their midst; the money a believer seeks will come from the midst of his contacts, not from abroad.
+- **Environment is not the limitation** — Where a man stands can become what his eye can see; environment only limits a spiritually blind eye.
+- **Complete action, not procrastination** — The healed man's testimony was, "I heard, I went, I washed, I received sight"; ideas never converted remain potential, and procrastination is demonic.
+- **Dragged to the Pharisees** — They brought the formerly blind man to the Pharisees instead of rejoicing, but his joy was that he was now seeing them; the answer to interrogators is simply that your story has changed.
+- **Sabbath is a person** — The Sabbath objection missed that Sabbath means rest and Jesus Himself is the rest; rest is entered by the area of knowledge believed and practised, whether healing or provision.
+- **Do not say you are sick** — In Zion the inhabitant shall not say, "I am sick," so a believer should ask what the Lord said rather than only repeating what another man said.
+- **Division over the miracle** — Some Pharisees said Jesus was not of God for breaking the Sabbath, others asked how a sinner could do such miracles, and there was division among them.
+- **"He is a prophet"** — The healed man called Jesus a prophet, another offence to them, and the Jews did not believe he had been blind, claiming he faked the miracle.
+- **Investigative blindness** — They called the parents to confirm the son was born blind; blindness makes a person investigate other people's miracles while his own problem remains.
+- **Fear of being put out** — The parents answered cautiously because anyone confessing Jesus as Christ would be put out of the synagogue; the Christ issue and the label of grace preachers are not new.
+- **One thing I know** — Pressed to call Jesus a sinner, the healed man answered that whereas he was blind, now he sees.
+- **Judgment: seeing and blind** — Jesus came so that those who do not see might see and those who see might be made blind; the Pharisees saw the law of Moses and so could not see Him as Messiah.
+- **Be blind to the right things** — A believer must be blind to who is after him in the family so his eyes open to the new family of Zion.
+- **The people of the way** — Saul hunted any who were "of this way" because Jesus came with one way while they saw in two ways; Jesus said, "I am the way, the truth, and the life," with no other way.
+- **One option** — Paul persecuted "this way" unto death; if Jesus is your only option, the miracle is also your only option, while blindness gives many options and the miracle slips away.
+- **Sight is the eye of the future** — Those who bought forest land cheaply saw ahead while others waited as tenants; spiritual sight sees the future of people and places, not only where they are now.
+- **Not the office of a seer** — Spiritual sight is not merely a prophet's office, for prophets can see visions yet be blind to Scripture and charge people for prayer.
+- **Three realms of sight** — The sermon outline left for the coming weeks is the visions of God, the visions of the mystery of truth and revelation, and a man's true weight and measure in the spirit; anyone outside these three is under blindness.
+- **The law of Moses blinds** — Wherever Moses is read, the veil still covers minds from understanding the glorious gospel, and sin-consciousness makes people claim to see while their sin remains.
+
+## Scripture references
+
+- 2 Corinthians 4:18 — "While we look not at the things which are seen" (quoted in substance)
+- 2 Corinthians 4:4 — the god of this world hath blinded the minds of them which believe not (quoted)
+- Ephesians 1:18 — the eyes of your understanding being enlightened, that ye may know (quoted in substance)
+- Ephesians 3:14-16 — cited alongside Ephesians 1:18, not quoted or explained separately (named)
+- 2 Corinthians 4:16 — the outward man perishes, the inward man is renewed daily (quoted in substance)
+- Acts 8:9-13 — Simon bewitched Samaria and was called the great power of God (quoted in substance)
+- Leviticus 8:23-24 — priestly blood on the ear, as preached concerning eye and ear opening (quoted in substance)
+- John 9:1 — Jesus saw a man blind from his birth (quoted)
+- John 9:2 — Master, who did sin, this man, or his parents, that he was born blind? (quoted)
+- John 9:3 — neither hath this man sinned, nor his parents, but that the works of God should be made manifest in him (quoted)
+- John 9:4 — I must work the works of him that sent me, while it is day (quoted)
+- Psalm 90:14 — satisfy me early (quoted in substance)
+- John 9:5 — as long as I am in the world, I am the light of the world (quoted)
+- Galatians 3:1 — O foolish Galatians (quoted in substance)
+- Luke 13:32 — go and tell that fox (quoted in substance)
+- John 18:36 — my kingdom is not of this world (quoted in substance)
+- 1 John 4:17 — as he is, so are we in this world (quoted in substance)
+- Luke 10:19 — power to tread on serpents and scorpions, and nothing shall by any means hurt you (quoted in substance)
+- John 14:23 — I and my Father will come unto him, and make our abode with him (quoted in substance)
+- John 9:6 — he spat on the ground, made clay, and anointed the eyes of the blind man (quoted)
+- John 9:7 — go, wash in the pool of Siloam; he washed, and came seeing (quoted in substance)
+- John 9:8 — is not this he that sat and begged? (quoted)
+- John 9:9 — some said, This is he; others said, He is like him; but he said, I am he (quoted)
+- John 9:10 — how were thine eyes opened? (quoted)
+- John 5:19 — whatever I see my Father do, that I do (quoted in substance)
+- John 6:5-9 — Jesus knew what he would do at the feeding of the five thousand (quoted in substance)
+- John 9:11 — a man called Jesus made clay, anointed mine eyes, and I washed and received sight (quoted)
+- John 9:12 — where is he? He said, I know not (quoted)
+- John 9:13 — they brought him to the Pharisees, him that aforetime was blind (quoted in substance)
+- John 9:14 — it was the sabbath day when Jesus made the clay and opened his eyes (quoted)
+- Matthew 11:28 — come unto me, all ye that labour and are heavy laden, and I will give you rest (quoted)
+- Hebrews 4:2 — the word heard was not mixed with faith (quoted in substance)
+- Hebrews 4:9-10 — there remaineth a rest to the people of God; we that have believed have entered into rest (quoted in substance)
+- 2 Samuel 23:9 — Eleazar the son of Dodo (named)
+- Isaiah 33:24 — the inhabitant shall not say, I am sick (quoted in substance)
+- John 9:15 — he put clay upon mine eyes, and I washed, and do see (quoted)
+- John 9:16 — this man is not of God, because he keepeth not the sabbath day; and there was a division among them (quoted)
+- John 9:17 — what sayest thou of him, that he hath opened thine eyes? He said, He is a prophet (quoted)
+- John 9:18 — the Jews did not believe concerning him, that he had been blind and received his sight (quoted)
+- John 9:19 — is this your son, who ye say was born blind? How then doth he now see? (quoted)
+- John 9:20-21 — we know this is our son, born blind; he is of age, ask him (quoted in substance)
+- 2 Samuel 1:23 — Saul and Jonathan died the same day, in their death not divided (quoted in substance)
+- John 9:22 — if any man did confess that he was Christ, he should be put out of the synagogue (quoted)
+- John 9:23 — he is of age; ask him (quoted)
+- John 9:24 — give God the praise: we know that this man is a sinner (quoted)
+- John 9:25 — whereas I was blind, now I see (quoted)
+- John 9:39 — for judgment I am come into this world, that they which see not might see, and that they which see might be made blind (quoted)
+- Acts 9:1-2 — Saul desired letters to Damascus against any of this way (quoted)
+- John 14:6 — I am the way, the truth, and the life (quoted in substance)
+- Acts 22:4 — I persecuted this way unto the death (quoted)
+- John 9:40 — are we blind also? (quoted)
+- 2 Corinthians 3:14-15 — when Moses is read, the veil covers people's minds (quoted in substance)
+- John 9:41 — if ye were blind, ye should have no sin; but now ye say, We see, therefore your sin remaineth (quoted)
+
+## Key quotes
+
+- "The eye that we see with is a biological satellite to see into the world; it does not see spiritual things."
+- "The goal of the devil is to blind believers' eyes."
+- "Your spirit connects you to divinity, your soul helps you to see yourself, and your body relates to the world."
+- "The enlightenment that comes into the eye gives you ability to know."
+- "You do not have a problem of faith any longer; there is a portion in darkness of ignorance not to have access."
+- "Your life should not be by guesswork; you have to live with spiritual sight."
+- "Some of the problems you are having now are for manifestation."
+- "Some people play with their morning and afternoon, and in the evening they beg."
+- "As long as I am in the world, I am the light of the world."
+- "The more you say it, the more it becomes real."
+- "I cannot be in love and be in trouble; I cannot be in love and be in crisis."
+- "To anoint means to smear, to rub."
+- "Every spirit of blindness makes you beg."
+- "If you see it well, you would have been encouraged and stopped complaining."
+- "Your environment is not your limitation; it can only be a limit if your eye is blind spiritually."
+- "I heard, I went, I washed, I received sight."
+- "Sabbath is no longer a day; Sabbath is now a person."
+- "Blindness can make you investigate other people while your own problem is still there."
+- "Sight is the eye of the future."
+- "If Jesus becomes your only option, the miracle is also your only option."
+- "Any man who sits outside these three is under blindness."

@@ -1,0 +1,99 @@
+# Notable Points — Carrying Great Destiny Through Seasons
+Speaker: Apostle Borngreat Clement · Uploaded 10 November 2025 · Preaching 45:55 – 03:10:02
+
+## Points
+- **Religion, talking and unbelief** — Until the veil is torn open a man cannot really participate in God's presence, and speaking in tongues brings the spirit under control. Unbelief includes unpersuadableness: a quietness before the anointed lets the anointing speak, while a wondering, talking mind misses its season.
+- **Time and chance must meet** — From Ecclesiastes 9:11, the race is not to the swift and bread is not to the wise, for time and chance happen to them all. He teaches that time means experience and chance means opportunity: time is the window and chance is the door, and great destiny is carried through seasons until the two meet.
+- **Windows, sacrifice and the three voices** — God opens windows of heaven, which are ideas, not a money-doubling scheme, and a sacrificial seed may avert danger rather than return cash. Sacrifice, blood and purpose are voices in the spirit realm, and many seasons have been aborted because men would not stay in their process.
+- **Knowing God is not theology** — Simeon would not see death because of what God had revealed to him, and Lazarus was raised by mercy without Jesus preaching about a spirit of death. Mercy is the daily operation of the supernatural, not only pardon for sinners, and more light means less talk and more results.
+- **Hagar: do not rush on a word God did not give** — Sarai, not God, said the Lord had restrained her, and Abram hearkened to Sarai without prayer or a biblical principle. Not everything seen in the Bible is God or worth practising; a man must know Jesus and transact rightly with the light that produces his sight, for the same child is for the rising of many and the fall of many.
+- **Who you meet determines your message** — Elijah teaches nineteen steps to call down fire, but Jesus says His yoke is easy, Paul says it is by mercy and grace, and James introduced religion from his background. Who a man meets in the Bible, and who he sits under, shapes how he carries what God put in him.
+- **Do not despise your source when you conceive** — Hagar conceived and despised her mistress, the picture of a man pregnant with vision or grace despising the house and the father through whom it came. God was involved in Genesis 16 because of the covenant cut in Genesis 15: whatever is of Abraham is of God, and the believer, his body, assignment and family are of God.
+- **Where are you coming from, and where are you going?** — The angel found Hagar by a fountain in the wilderness and asked whence she came and whither she would go. Where a man comes from matters more than where he is going, so he must not leave his preparatory and training season, whether by relocation or by offence, before he has graduated.
+- **Return and submit: finish the course** — The angel sent Hagar back to her mistress to submit herself, because Abraham had not yet blessed the seed; the release came later in Genesis 21. The problem is loyalty and submission, not hardship, and a man who will not finish under his assigned father and place will carry his pregnancy into the wilderness.
+- **Assigned fathers and assigned places** — A man does not belong everywhere, and a miracle is not for every ministry. Samuel was under Eli, the twelve under Jesus and Elisha under Elijah, who saw the fire and took the mantle while others saw only a whirlwind; apostolic covering nurtures both mother and baby after delivery.
+- **Esau was the bad negotiator** — Esau negotiated a single meal instead of a lifetime of meals and sold his birthright, while Jacob reared and grew what he carried. Jacob was not a crook; Esau was profane, with no value for spiritual things, and the spirit of Esau still makes men kill what they carry instead of growing it.
+- **Neither this man nor his parents sinned** — The disciples were sin-conscious from Moses and Judaism when they asked who sinned that the man was born blind, but Jesus came with a new agenda and a new vocabulary. The sour-grapes proverb was already cancelled in Jeremiah, the ground was cursed and then, after Noah's sacrifice, God said He would not again curse the ground, so fetching village sand is ignorance.
+- **Love, not fire, and Zion, not Bethel** — Jesus rebuked calling down fire like Elijah, for He came in the spirit of love to restore man, and believers have come to Mount Zion and must not go back to Bethel. Knowing the house of God is different from meeting the God of the house, and the works of God are made manifest in a man whose miracle is attached to his calling.
+- **A miracle is attached to your calling** — The lame man at the Beautiful Gate waited for Peter, and the man at Bethesda waited for the Master, because the miracle was attached to a particular calling. Do not manipulate genuine people or do abracadabra; stay in obedience, and the people who hear your voice will sponsor you.
+- **Do not prove a point in the wilderness** — Hagar's seed was multiplied exceedingly and Ishmael became a wild man, yet tiny Israel still stands because covenant is still working. Do not carry destiny into the wilderness proving relevance; God is our proof, and if God is your proof you do not need to prove anything to men.
+- **Pain at its peak signals a changing season** — Every season is at its highest before it changes, so when pain increases a man is close to breakthrough and must hold on tenaciously. When your season is due the enemy increases the pain, and forces may stir confusion between a man and his father to hold him in one spot.
+- **Grace and mercy must be preached** — God showed up for Hagar both when she ran and when she was later sent out, because mercy and grace, not law, are the message. Preachers avoid grace because curses and family deliverance raise money, but a man carrying something unaware must be careful where he runs in his divine pregnancy.
+- **Two nations in the womb** — Rebekah was told two nations were in her womb and the elder would serve the younger, and she coached Jacob accordingly. A mother-raised, rearing Jacob grows what he carries while a hunting Esau kills his, and many mentors only confuse a man; the foundation must be corrected and laid on Christ alone.
+- **Jacob's formation under the Laban system** — Jacob laboured seven years, received Leah, laboured another seven for Rachel and ten more while Laban cheated his wages: twenty-four years in all. The Laban system keeps staff and servants in one spot on basic needs, but blessing does not exempt a man from process, and what he is passing through is a sign of his season.
+- **Bless those who maltreated you** — Instead of paying back, bless the people and places that dealt hardly with you, and do not fear village witches, for there is no distance in the realm of the spirit and the new creation has been reconciled to God and changed in place from darkness into light.
+- **God honours covenant, not love** — The Lord saw Leah was hated and opened her womb while Rachel was barren, and Levi, through whom came the priesthood, and Judah, through whom came the messianic line, came through Leah and not through loved Rachel. God respects covenant, and offering, tithe and sacrifice activate covenant rather than fake love.
+- **Bethel, the well and the increase** — Isaac charged Jacob not to take a Canaanite wife, Jacob met God at Bethel and set up the stone as a memorial, and at the well and under Laban the man increased exceedingly until Laban's sons said he had taken all that was their father's. An encounter in the night season does not cancel formation; the process still has to be walked through.
+- **The sun rose upon Israel** — Left alone at the ford Jabbok, Jacob wrestled until the breaking of the day, would not let go except he was blessed, and his name was changed from Jacob to Israel at Peniel. The sun could not rise over Jacob, but as he passed over Penuel the sun rose upon him, and Esau embraced Israel though he had meant to kill Jacob.
+- **Be still, do not quit, and do not envy another's season** — Be still and know that God is God, for utterance has bought many problems. Do not quit church, marriage or company in a hurry like Hagar; stability and submission let pain permeate and form a man, another man's grammar or season does not mean your anointing is off, and Christ in you is the hope of glory.
+
+## Scripture references
+- Ecclesiastes 9:11 — time and chance happeneth to them all (named and quoted; core text).
+- 2 Corinthians 6:10 — as poor, yet making many rich (quoted in substance).
+- Malachi 3:10 — windows of heaven (quoted in substance).
+- Luke 2:26 — Simeon would not see death before he had seen the Lord's Christ (quoted in substance).
+- John 9:39 — that they which see not might see, and they which see might be made blind (quoted in substance).
+- John 11:43 — Lazarus, come forth (quoted).
+- Genesis 16:1-2 — Sarai, Hagar, and Abram hearkening to Sarai (named and quoted).
+- Matthew 16:23 — Get thee behind me, Satan (quoted in substance).
+- Luke 4:13 — the devil departed from Him for a season (quoted in substance; Matthew 4 also named).
+- Luke 10:37 — Go, and do thou likewise (quoted).
+- John 2:5 — Whatsoever he saith unto you, do it (quoted).
+- Luke 2:34 — this child is set for the fall and rising again of many (quoted in substance).
+- Matthew 11:30 — my yoke is easy (quoted).
+- 1 Corinthians 15:9-10 — least of the apostles, by the grace of God (quoted in substance).
+- James 1:27 — pure religion (quoted in substance).
+- Genesis 16:3-6 — Hagar given, conceiving, despising her mistress and fleeing (quoted).
+- 1 John 4:4 — ye are of God, little children; greater is he that is in you (quoted).
+- Genesis 21:12 — hearken unto her voice (quoted in substance).
+- Jeremiah 1:5 — before I formed thee I knew thee (quoted in substance).
+- Genesis 16:7-9 — the angel, the fountain, whence camest thou, return and submit (quoted).
+- Zechariah 4:6 — not by might, nor by power (quoted in substance).
+- Genesis 25:29-34 — Esau, Jacob and the birthright sold for bread and pottage (quoted in substance).
+- Genesis 3:6 — she gave also unto her husband with her (quoted in substance).
+- John 9:1-3 — the man blind from birth; neither this man nor his parents sinned (named and quoted).
+- Galatians 3:1 — O foolish Galatians (quoted).
+- Jeremiah 31:29-30 — the fathers have eaten a sour grape (quoted in substance).
+- Genesis 3:17 — cursed is the ground for thy sake (quoted in substance).
+- Genesis 8:21 — I will not again curse the ground (quoted in substance).
+- Luke 9:54-56 — calling fire down from heaven rebuked (quoted in substance).
+- John 3:16 — God so loved the world (quoted in substance).
+- Hebrews 12:22 — ye are come unto mount Sion (quoted in substance).
+- Genesis 35:7 — El-bethel, the God of the house (quoted in substance).
+- 2 Kings 2:10-13 — if thou see me when I am taken; the chariot of fire and the mantle (quoted in substance).
+- Acts 3:2 — the lame man at the Beautiful Gate (quoted in substance).
+- John 5:5-9 — the man at the pool of Bethesda (quoted in substance).
+- Genesis 16:10-15 — Ishmael multiplied, a wild man, Beer-lahai-roi (quoted).
+- Galatians 4:22-31 — the bondwoman and the free woman (quoted in substance).
+- Genesis 25:23 — two nations are in thy womb (quoted in substance).
+- Hebrews 11:31 — Rahab in the hall of faith (quoted in substance).
+- Hebrews 12:16 — Esau, a profane person (quoted in substance; he said Hebrews 11).
+- Malachi 1:2-3 — Jacob have I loved, Esau have I hated (quoted in substance).
+- 1 Corinthians 3:11 — other foundation can no man lay than Jesus Christ (quoted).
+- Genesis 29:18-28 — Jacob's seven years, Leah given, another seven years (quoted in substance).
+- Proverbs 6:27-28 — fire in the bosom and walking upon hot coals (quoted in substance; he attributed it to Jeremiah).
+- 2 Corinthians 5:18-19 — reconciled to God, the ministry of reconciliation (named and quoted).
+- Colossians 1:13 — delivered from darkness into light (quoted in substance).
+- Genesis 30:38-43 — the rods before the flocks and Jacob increased exceedingly (quoted in substance).
+- 1 Peter 1:23 — born again of incorruptible seed (quoted; he said 1 Peter 2).
+- Psalm 74:20 — have respect unto the covenant (quoted in substance).
+- Genesis 28:1-2 — Isaac charges Jacob not to take a Canaanite wife (quoted).
+- Genesis 28:18-22 — the stone set up, oil poured, Bethel named, Jacob's vow (quoted in substance).
+- Genesis 29:1-2 — the well in the field and three flocks (quoted in substance).
+- Genesis 29:29-31 — Rachel given, Leah hated and her womb opened (quoted).
+- Genesis 30:30-31 — it was little before I came; when shall I provide for mine own house (quoted in substance).
+- Genesis 31:1 — Jacob hath taken away all that was our father's (quoted in substance).
+- Genesis 32:24-31 — wrestling at Jabbok, Israel named, the sun rose upon him (quoted).
+- Isaiah 60:1 — arise, shine, for thy light is come (quoted in substance).
+- Psalm 46:10 — be still, and know that I am God (named and quoted).
+- Colossians 1:27 — Christ in you, the hope of glory (quoted).
+
+## Key quotes
+- "Where you are coming from is more important than where you are going."
+- "There is a miracle attached to your own calling."
+- "God is our proof."
+- "Every season is at its highest before it changes. So when the pain increases, know that you are close to breakthrough."
+- "Jacob is not a crook."
+- "God blesses the marriage, not the love."
+- "The sun cannot come over Jacob, but the sun can come over Israel."
+- "Christ in you, the hope of glory."

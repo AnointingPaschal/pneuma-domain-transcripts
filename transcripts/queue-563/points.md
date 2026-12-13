@@ -1,0 +1,92 @@
+# Notable Points — Shake It Off
+Speaker: Apostle Borngreat Clement · Uploaded 3 November 2025 · Preaching 41:05 – 03:08:41
+
+## Points
+- **God is a God of order** — God reached the boy Samuel through the voice of Eli, the set man over him, rather than bypassing him; refusing the set man's instruction wastes your time even if an angel stands before you. Once you step in here, pride must not stop you receiving, and the character of the anointing must be learned.
+- **Honour, pride and receiving** — He honours his father and warns against pride, titles and ministers who fear losing respect if members learn they too are anointed. Every child of God is anointed, and he does not need people's respect, having already received from God.
+- **The mandate and consecration** — His mandate is to unveil the power of Christ. Through his history — Roman Catholic upbringing, monastery and Reverend Father Mbaka, crusade journeys, loading and offloading in ministry — he teaches religion versus consecration, the prophetic as a lifestyle, and that popularity must not replace being cooked by God.
+- **No binding, prayer as fellowship** — Testimony illustrations, including a nurse healed of HIV and a woman with excess bleeding, teach that he does not bind things and that prayer is fellowship; focus on Jesus and testimony becomes a by-product of relationship, as with the handkerchiefs from Paul's body in Acts 19.
+- **Shake it off into the fire** — From Acts 28:1-5, Paul, shipwrecked and without strength, neither bound the viper nor prayed; he shook the beast off into the fire, not onto land where it would survive, and felt no harm. Many things hang on people's lives as strongholds and are to be shaken into God's fire.
+- **The anointing consecrates and preserves** — The fire of the anointing gives immunity from harm. Elisha carried much anointing but lacked knowledge of what he carried, so it did not heal him, though his bones later raised the dead; believers who know the anointing only as yoke-breaking miss that it can also heal and provide.
+- **Wrong raising and value system** — People raised to seek God only for a husband, wife or things lose zeal once they receive, because that God expires. Earthly pursuits, even a PhD, grow dim in the light of His glory; like Paul, count all things dung for the excellency of the knowledge of Christ.
+- **Two fires and fixed consciousness** — The physical fire burned the beast and the spiritual fire of eternal life burned the venom. Do not magnify the affliction; looking unto Jesus, the author and finisher of faith, Paul's consciousness was on Jesus and his next sermon, not the bite. The onlookers who expected him to swell and die waited in vain and called him a god; he carried his own atmosphere.
+- **Eternal life is a present possession** — God has given eternal life, and this life is in His Son; he that has the Son has life now, not only in heaven. Popular songs are corrected: rivers of living water flow out of the believer, he is already seated with Christ in heavenly places, and knowing you have eternal life activates it against sickness, poverty and fear.
+- **Rest is faith** — There remains a rest for the people of God, and entering rest is faith in healing, provision and preservation. He testifies of more than sixteen years without sickness or injection, and teaches that sickness is a stranger that must not be massaged for sympathy.
+- **Receiving, not giving, your life** — Christ came to His own and His own received Him not; the sinner has no life to give God and must receive His life. As many as received Him were given power, born not of blood or the will of man but of God; they which receive abundance of grace reign in life, for while we were yet sinners Christ died.
+- **The devil attacks the hand and the future** — Publius, the chief man of the island, lodged them, and his father lay sick of fever and bloody flux; the snake attacked the hand that would lay on the sick and heal. The devil attacks a child, an education or a business because of the breakthrough ahead; men are God's answers on earth, so character and relationships with men matter, and bad character must be shaken off.
+- **The blood summit and the secret place** — This communion is drinking blood and eating flesh, a higher summit than witches who suck blood. "Holy communion" is not in the Bible, fake family-liberation pastors are exposed, and tithe money must be handled with integrity, even refunded. He that dwells in the secret place of the Most High belongs to the secret society called "in Christ".
+- **Honour and giving** — Those on the island honoured Paul with many honours and loaded them with necessary things; Satan wanted to deny that honour through the viper. Honour, giving, sowing and reaping are taught against stinginess: give even to the rich, buy books, support churches, and do not let churches close.
+- **Shake off fear** — The first of the things to shake into the fire is fear. Stir up the gift of God in you yourself, by meditation and speaking in tongues, rather than repeatedly seeking laying on of hands; God has not given the spirit of fear, but of power, love and a sound mind. Fatherhood is distinguished from mentorship, and fathers' angels step into meetings.
+- **Shake off failure consciousness** — The second is failure consciousness, illustrated by poultry and by the lukewarm church of Revelation: hot and cold streams meeting become warm, neither hot nor cold. A logos read carelessly became rhema to a stirred hearer who declared he could not lack bread; prepare spiritually for meetings and pick up career ideas from teaching.
+- **Shake off the old man** — The third is the old man: cast off the works of darkness and put on the armour of light; put off the former conversation, corrupt according to deceitful lusts, and be renewed in the spirit of your mind. Lust is an engine, not only sexual — career lust neglecting children and home is lust — and the gap left by putting off must be filled with a new lifestyle.
+- **Circumcised in Christ, assured of salvation** — In Christ the believer is circumcised with the circumcision made without hands, putting off the body of the sins of the flesh; a believer is not a sinner awaiting denaturing again. Let the word of Christ dwell in you richly, reprogramming the body. Already seated in heavenly places, he will never leave nor forsake us and will lose none given to Him; this gospel produces love, not sin-accounting.
+- **Balanced between law and grace** — From his Deeper Life foundation he is neither a grace preacher nor a law preacher but a preacher of Christ bringing a balanced diet. The Lamb was slain before the foundation of the world; the cross was the earthly stage of what was already done, and knowing why He shed His blood is the journey of victory.
+- **Put off, and cast down imaginations** — Put off anger, wrath, malice, blasphemy and filthy communication, and lie not one to another, seeing the old man is already put off. The last thing to cast into the fire is wrong perception and reasoning: casting down imaginations and every high thing that exalts itself against the knowledge of God.
+- **Build the next generation** — After communion he exhorts parents to build confidence in children, letting them take roles at home, because that is how the next generation is built.
+- **Healing is simple** — Bring the real sick on Mondays; it is Jesus, not him. His four-year-old son cast out a demon at school, for greater is He that is in you, and these signs shall follow them that believe. Children groomed without religion and fear will empty hospitals; adults struggle because they have heard wrong messages for a long time.
+
+## Scripture references
+- 1 Samuel 3:4-10 — God calling Samuel in Eli's voice and Eli discerning it was God (retold in substance, reference not named).
+- Acts 19:11-12 — handkerchiefs and aprons brought from Paul's body to the sick (paraphrased in substance).
+- Acts 28:1-5 — Melita, the fire, the viper fastening on Paul's hand, and Paul shaking off the beast into the fire and feeling no harm (announced as Acts 28:1-10 and read aloud).
+- 2 Kings 13:20-21 — Elisha's bones reviving the dead man cast into his sepulchre (retold in substance; his sickness and death, verse 14, also retold).
+- Isaiah 10:27 — "the yoke shall be destroyed because of the anointing" (alluded to in substance).
+- Philippians 3:8 — counting all things dung for the excellency of the knowledge of Christ (alluded to in substance).
+- Hebrews 12:2 — "Looking unto Jesus the author and finisher of our faith" (quoted in substance).
+- Acts 28:6 — onlookers expecting Paul to swell or fall down dead, seeing no harm, and saying he was a god (expounded in substance).
+- John 10:10 — Jesus came that they might have life more abundantly (quoted in substance).
+- 1 John 5:11-13 — God has given eternal life in His Son; he that has the Son has life; written that you may know you have eternal life (quoted).
+- John 3:16 — God gave His only begotten Son, that whosoever believes should not perish but have everlasting life (quoted in substance).
+- John 7:38 — "out of his belly shall flow rivers of living water" (quoted).
+- Ephesians 2:6 — raised up and made to sit together in heavenly places in Christ Jesus (quoted in substance, twice).
+- Hebrews 4:9-11 — a rest remaining for the people of God, to be entered by faith (expounded in substance; verse 1 also echoed).
+- Psalm 18:44 — strangers submitting and vanishing away (quoted in substance; wording also resembles verse 45).
+- Matthew 16:17 — flesh and blood did not reveal it to Peter (quoted in substance).
+- 1 Corinthians 15:50 — flesh and blood cannot inherit the kingdom of God (quoted in substance).
+- Romans 10:17 — faith comes by hearing, and hearing by the word of God (quoted in substance).
+- John 1:11-13 — He came to His own and His own received Him not; as many as received Him were given power, born of God (named and read).
+- Matthew 15:24 — sent only to the lost sheep of the house of Israel (quoted in substance).
+- Matthew 22:1-10 — the marriage feast, invited guests refusing and street people brought in (parable retold in substance).
+- Romans 5:17 — they which receive abundance of grace and of the gift of righteousness shall reign in life (quoted in substance).
+- Romans 5:8 — while we were yet sinners, Christ died for us (quoted in substance).
+- Acts 28:7 — Publius, the chief man of the island, receiving and lodging them three days (expounded in substance).
+- Acts 28:8 — the father of Publius sick of a fever and of a bloody flux, healed by Paul's prayer and laying on of hands (expounded in substance).
+- Psalm 91:1 — "He that dwelleth in the secret place of the most High" (quoted; attributed by the preacher to Samuel, which is a misattribution).
+- Acts 28:9 — others with diseases in the island came and were healed (expounded in substance).
+- Acts 28:10 — they honoured them with many honours and loaded them with necessary things (expounded in substance).
+- 2 Timothy 1:6-7 — stir up the gift of God in you; God has not given the spirit of fear, but of power, love and a sound mind (named and quoted).
+- Revelation 3:15-16 — neither cold nor hot, but lukewarm (alluded to in substance, with Revelation 2-3 assigned to read).
+- John 6:35 — "I am the bread of life" (quoted in substance inside a story; the preacher said "Matthew chapter whatever", which is a misattribution).
+- Romans 13:12 — cast off the works of darkness and put on the armour of light (quoted in substance).
+- Ephesians 4:22-23 — put off the old man, corrupt according to deceitful lusts, and be renewed in the spirit of your mind (quoted in substance).
+- 1 John 2:16 — the lust of the flesh, the lust of the eyes and the pride of life (alluded to in substance, reference not named).
+- Colossians 2:11 — circumcised with the circumcision made without hands, putting off the body of the sins of the flesh (quoted in substance).
+- Colossians 3:16 — let the word of Christ dwell in you richly (alluded to in substance, reference not named).
+- Hebrews 13:5 — "I will never leave thee, nor forsake thee" (alluded to in substance).
+- John 18:9 — "Of them which thou gavest me have I lost none" (alluded to in substance).
+- Revelation 13:8 — the Lamb slain from the foundation of the world (quoted in substance).
+- Colossians 3:8-9 — put off anger, wrath, malice, blasphemy and filthy communication; lie not one to another (quoted in substance).
+- 2 Corinthians 10:4-5 — casting down imaginations and every high thing exalting itself against the knowledge of God (named and quoted in substance).
+- 1 John 4:4 — "greater is he that is in you, than he that is in the world" (quoted in substance).
+- Mark 16:17 — "these signs shall follow them that believe" (quoted in substance).
+
+## Key quotes
+- "God is a God of order."
+- "Paul did not bind anything and he did not pray; he simply shook the beast off into the fire, and felt no harm."
+- "Many things hang on people's lives as strongholds, and they are to be shaken into God's fire."
+- "The anointing consecrates and preserves."
+- "Every child of God is anointed."
+- "Eternal life is a present possession, not a future promise."
+- "He that has the Son has life."
+- "Sickness is a stranger; do not massage it for sympathy."
+- "The sinner has no life to give God; he must receive His life."
+- "The devil attacks the hand that would heal and the future of your breakthrough."
+- "Men are God's answers on earth, so character and relationships with men matter."
+- "Stir up the gift of God in you yourself."
+- "God has not given us the spirit of fear, but of power, and of love, and of a sound mind."
+- "Lust is an engine, not only sexual."
+- "A believer is not a sinner awaiting denaturing again."
+- "I am not a grace preacher and I am not a law preacher; I am a preacher of Christ."
+- "Knowing why He shed His blood is the journey of your victory."
+- "Greater is he that is in you, than he that is in the world."
+- "These signs shall follow them that believe."

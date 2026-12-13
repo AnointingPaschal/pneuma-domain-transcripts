@@ -1,0 +1,117 @@
+# Notable Points — The Anointing: Light to Lighten the Gentiles
+Speaker: Apostle Borngreat Clement · Uploaded 6 November 2025 · Preaching 26:22 – 02:11:10
+
+## Points
+- **Embrace God's word again** — After worship people should not be twisting their bodies to music; he cannot read a book without first blasting in tongues until the anointing rises, then even three lines open his eyes. Finishing whole books like Ephesians and Colossians while nothing shows in your life is head knowledge, and gifted people can be very proud.
+- **A stubborn pastor who does not worship money** — God sent a pastor bold enough to tell them the truth; he does not ask them for money, and where he comes from integrity and personality, not money, are the priority. People follow others in church for connections and marketing, empty packaging, while he soaked from ten o'clock to prepare what he had cooked for them.
+- **Thursday word meetings expose the lovers of God** — The Thursday meeting has vacant seats, but a feet-washing Sunday, a koboko service or "Operation Defeat Your Enemy" fills everywhere: Pentecostal idolatry worse than the orthodox in this era. In coming years they will value learning the word.
+- **Anointed men in trouble have nowhere to run** — Forget the game of gift and anointing: members call their pastor with a problem, but pride will not let an anointed man go to a school teacher, or even a little child on the street, for laying on of hands. That humility is a test of integrity in the word.
+- **Mary chose the word** — Mary sat at Jesus' feet taking the word while Martha was in kitchen matters, and what Mary got could not be taken from her (Luke 10:38-42). "For ever, O Lord, thy word is settled in heaven" (Psalm 119:89): he pursues every verse until it hits his spirit, and that soaking in the word, not faking, produces humility.
+- **Do not run from the womb prematurely** — Hagar fled carrying Abraham's child and the angel asked where she was coming from and where she was going, then sent her back to her mistress (Genesis 16). Believers carry a vision under mentorship and run out over offence and bitterness, knowing what they run from but not where they are going; stick to one mentor until Christ is formed in you (Galatians 4:19), not many online antenatals.
+- **The anointing enthrones in phases** — David was anointed among his family and played harp for Saul, then anointed over Judah, then over all Israel (1 Samuel 16; 2 Samuel 2:4; 5:3). The first anointing does not stop persecution while another man occupies the throne; it paves the way for later phases in God's timing.
+- **The anointing exposes you to spiritual intelligence** — "Ye have an unction from the Holy One, and ye know all things" (1 John 2:20), but knowing requires submission to the unction area by area. Where the Spirit is Lord there is liberty (2 Corinthians 3:17); He never leaves or forsakes (Hebrews 13:5), and the truth makes you free department by department (John 8:32), so study topically.
+- **Submit career knowledge to the anointing** — The officer full of economics could not receive the prophet's word that flour would sell for a shekel by tomorrow (2 Kings 7:1-2). Medical and career knowledge submitted to the anointing opens healing and spiritual intelligence; unsubmitted, it blocks receiving.
+- **Love is not enough; covenant carries the agenda** — Levi and Judah, priesthood and kingship, came from rejected Leah, not beloved Rachel whom Jacob laboured fourteen years for, and Moses was a Levite. God approves the covenant in marriage beyond the love in marriage. What came from Rachel — Joseph, Benjamin, Manasseh and Ephraim — brought idol worship to Israel; your university degree will not make you rich without spiritual intelligence.
+- **Fasting and prayer are the womb of the prophetic agenda** — Jesus was named by the angel before He was conceived (Luke 2:21), and men had to prepare His coming or God's agenda could fail; without God man can do nothing, but without man God cannot act on earth. Servanthood must give way to sonship (John 15:15), because manifestation is tied to sonship.
+- **Simeon: revelation makes death wait** — Simeon, just and devout with the Holy Ghost upon him, was told he would not see death before seeing the Lord's Christ (Luke 2:25-26), and waited eighty-something years to touch what he saw. Paul stoned and left for dead rose to preach in another town because he saw himself there (Acts 14:19-20); God makes everything beautiful in His time (Ecclesiastes 3:11).
+- **Simeon and Anna interrupted the ritual** — Simeon came by the Spirit into the temple during a routine dedication (Luke 2:27), took Jesus in his arms and could depart in peace (Luke 2:28-29), calling Him by His assignment: "mine eyes have seen thy salvation" (Luke 2:30), prepared before all people, a light to lighten the Gentiles and the glory of Israel (Luke 2:31-32). All he cooked in fasting entered the baby as impartation.
+- **Prophecy fixes location and ministry** — The people in darkness saw great light in Zabulon and Nephthalim by the sea (Matthew 4:14-16), so Jesus ministered from the water area without marine-demon consciousness; everything works on the currency of prophecy. His own calling came by John 15:16, chosen and ordained to bear lasting fruit and ask the Father, and the true Light lighteth every man (John 1:9).
+- **The kingdom is now within you** — Jesus preached the kingdom at hand (Matthew 4:17), close but not manifested until He died; now do not say lo here or lo there, for the kingdom is within you (Luke 17:20-21), seen when the lame walk and the blind see, and it is righteousness, peace and joy in the Holy Ghost (Romans 14:17). The Lord's Prayer as a formula has expired: the Father lives in the believer, the kingdom has come, and sins past, present and future are forgiven — that forgiveness is the gospel.
+- **Light for Gentiles, glory for Israel** — "Arise, shine, for thy light is come, and the glory of the Lord is risen upon thee" (Isaiah 60:1); the sun and moon cannot smite you (Psalm 121:6), because your light is God's glory, not outer-court sunlight that astrologers manipulate. The veil tore from top to bottom (Matthew 27:51), where hands cannot reach, and believers now stand in the glory of the holy of holies.
+- **Pray from heaven to earth** — Daniel's earth-to-heaven prayer was resisted by the prince of Persia (Daniel 10), but believers are seated with Christ in heavenly places (Ephesians 2:6) and dominate circumstances from there. Circumcision and uncircumcision avail nothing (Galatians 5:6); Jew and Gentile are one folder called Christ, and Gentiles come to your light and kings to the brightness of your rising (Isaiah 60:3).
+- **Passover, Pentecost, Tabernacles** — The feasts are types: Passover is salvation, Pentecost the baptism of the Holy Ghost received by the one hundred and twenty who waited, and Tabernacles open heaven with your body as the temple of the Holy Ghost (1 Corinthians 6:19). You need light as a minister, not only anointing and gift, or witchcraft will pollute the anointing and use you like a rag.
+- **Authority must be taught, not just possessed** — All authority in heaven and earth is given (Matthew 28:18), with sickness, school fees and depression under your feet (Ephesians 1:22); sins are pardoned through the cross, not separating you from God (Isaiah 59:2). Authority misused is as good as not having it, so the church must be taught how to use power.
+- **The anointing blesses and enlarges** — "Look unto Abraham your father and unto Sarah that bare you, for I called him alone, and blessed him, and increased him" (Isaiah 51:1-2): looking to Abraham is looking to Jesus, the seed and summary of Abraham. Follow-come blessings are wired in at the new birth and unveiled through teaching, and faith cometh by hearing (Romans 10:17).
+- **Fall and rising again** — Joseph and Mary marvelled (Luke 2:33), and Simeon warned that the child was set for the fall and rising again of many in Israel, a sign spoken against (Luke 2:34). Identifying with Jesus brings persecution, yet count it all joy in divers temptations (James 1:2), for in all these things we are more than conquerors (Romans 8:37).
+- **Two witnesses who downloaded Jesus** — A sword would pierce Mary's soul so hearts are revealed (Luke 2:35), for the word discerns the intents of the heart (Hebrews 4:12). In the mouth of two or three witnesses every word is established (2 Corinthians 13:1), so Anna the prophetess (Luke 2:36), widowed and serving God with fastings and prayers night and day for eighty-four years (Luke 2:37), stood beside Simeon; together they downloaded the coming of Jesus, and you can download your destiny the same way. Study to show yourself approved (2 Timothy 2:15).
+- **Jesus blinds religious sight to open the inner eye** — Anna gave thanks and spoke of Him to all who looked for redemption (Luke 2:38), the family returned to Nazareth (Luke 2:39), and the child grew strong after prophecy (Luke 2:40). The destination verse is John 9:39: He came that they which see not might see, and they which see might be made blind. Saul's physical sight went for three days while God constructed his inner eye (Acts 9), and Ananias restored the outer sight with the inner one calibrated; when he teaches, you are confused first before you get the reality.
+
+## Scripture references
+- Luke 10:38-42 — Mary sat at Jesus' feet and chose the good part (quoted in substance, not named).
+- Psalm 119:89 — "For ever, O Lord, thy word is settled in heaven" (quoted).
+- Genesis 16:7-9 — the angel asks Hagar where she comes from and where she goes, and sends her back (quoted in substance; used again near the end).
+- Galatians 4:19 — travail until Christ be formed in you (named as Galatians chapter 4, quoted in substance).
+- 1 Samuel 16:13 — David anointed among his brethren (quoted in substance).
+- 1 Samuel 16:23 — David plays the harp for Saul (quoted in substance).
+- 2 Samuel 2:4 — David anointed over Judah (quoted in substance).
+- 2 Samuel 5:3 — David anointed over all Israel (quoted in substance).
+- 1 John 2:20 — an unction from the Holy One, and ye know all things (named and quoted).
+- 2 Corinthians 3:17 — where the Spirit of the Lord is, there is liberty (quoted in substance).
+- Hebrews 13:5 — He will never leave thee nor forsake thee (quoted in substance).
+- John 8:32 — ye shall know the truth, and the truth shall make you free (named and quoted).
+- 2 Kings 7:1-2 — flour for a shekel by tomorrow, and the officer who doubted (quoted in substance).
+- Genesis 29:34-35 — Levi and Judah born to Leah (quoted in substance).
+- Exodus 2:1-2 — Moses born to a Levite house (quoted in substance).
+- Genesis 30:22-24 — Rachel bears Joseph (quoted in substance).
+- Luke 2:21 — circumcised and named Jesus, named by the angel before conception (quoted, used twice).
+- John 15:5 — without me ye can do nothing (quoted in substance).
+- John 15:15 — no longer servants but friends (named and quoted).
+- Luke 2:22 — presented to the Lord in Jerusalem after purification (quoted).
+- Luke 2:23-24 — every male opening the womb holy to the Lord; turtledoves or pigeons (quoted).
+- Luke 2:25 — Simeon just and devout, waiting for the consolation of Israel (quoted).
+- Luke 2:26 — he would not see death before seeing the Lord's Christ (quoted, used twice).
+- Acts 14:19-20 — Paul stoned, left for dead, rose and preached in another town (quoted in substance).
+- Acts 7:59 — Stephen commits his spirit to the Lord (quoted in substance).
+- Ecclesiastes 3:11 — He hath made every thing beautiful in his time (quoted in substance).
+- Luke 2:27 — Simeon came by the Spirit into the temple (quoted).
+- Luke 2:28-29 — now lettest thou thy servant depart in peace (quoted).
+- Luke 2:30 — mine eyes have seen thy salvation (quoted).
+- Luke 2:31-32 — prepared before all people; a light to lighten the Gentiles and the glory of Israel (quoted, used repeatedly).
+- Matthew 4:16 — the people in darkness saw great light (named and quoted).
+- Matthew 4:14-15 — Zabulon and Nephthalim, by the way of the sea (named and quoted, used twice).
+- John 15:16 — ye have not chosen me, but I have chosen you (named and quoted repeatedly).
+- John 1:9 — the true Light lighteth every man (named and quoted).
+- Matthew 4:17 — repent, for the kingdom of heaven is at hand (quoted in substance).
+- Matthew 6:9-12 — the Lord's Prayer (quoted in substance).
+- Colossians 1:27 — Christ in you, the hope of glory (quoted in substance).
+- Philippians 1:6 — he which hath begun a good work (quoted in substance).
+- Luke 17:20-21 — the kingdom of God is within you (book named, quoted in substance).
+- Matthew 11:5 — the blind see and the lame walk (quoted in substance).
+- Romans 14:17 — righteousness, peace and joy in the Holy Ghost (quoted in substance).
+- Isaiah 60:1 — arise, shine, for thy light is come (named and quoted).
+- Psalm 121:6 — the sun shall not smite thee by day (quoted).
+- Matthew 27:51 — the veil of the temple rent from top to bottom (quoted in substance).
+- Daniel 10:13 — the prince of Persia withstood Daniel's answer (quoted in substance).
+- Ephesians 2:6 — seated together in heavenly places in Christ (quoted in substance).
+- Galatians 4:22-23 — the child of the bondwoman and the child of the free woman (quoted in substance).
+- Galatians 5:6 — neither circumcision nor uncircumcision availeth (quoted in substance).
+- Isaiah 60:3 — the Gentiles shall come to thy light (quoted in substance).
+- Zechariah 4:11-14 — the two olive trees, the anointed ones (quoted in substance).
+- Leviticus 23:5 — the Lord's passover (quoted in substance).
+- Leviticus 23:15-16 — counting to the fiftieth day, Pentecost (quoted in substance).
+- Acts 2:1-4 — the Holy Ghost falls on the waiting company at Pentecost (quoted in substance).
+- Leviticus 23:34 — the feast of tabernacles (quoted in substance).
+- 1 Corinthians 6:19 — your body is the temple of the Holy Ghost (quoted in substance).
+- Matthew 28:18 — all power is given unto me in heaven and in earth (quoted in substance).
+- Ephesians 1:22 — all things under his feet (quoted in substance).
+- Isaiah 59:2 — your iniquities have separated between you and your God (quoted in substance, contrasted).
+- Isaiah 51:1-2 — look unto Abraham your father and unto Sarah (named and quoted).
+- Romans 10:17 — faith cometh by hearing (quoted).
+- Luke 2:33 — Joseph and his mother marvelled (quoted).
+- Luke 2:34 — set for the fall and rising again of many in Israel (quoted, used twice).
+- James 1:2 — count it all joy when ye fall into divers temptations (quoted in substance).
+- Romans 8:37 — in all these things we are more than conquerors (quoted in substance).
+- Luke 2:35 — a sword shall pierce through thy own soul also (quoted).
+- Hebrews 4:12 — the word of God sharper than any two-edged sword (named, quoted in substance).
+- 2 Corinthians 13:1 — in the mouth of two or three witnesses (quoted in substance; named by him as chapter 12).
+- Luke 2:36 — Anna the prophetess, daughter of Phanuel (quoted).
+- Luke 2:37 — a widow of fourscore and four years, serving with fastings and prayers (quoted).
+- 2 Timothy 2:15 — study to shew thyself approved unto God (quoted in substance).
+- Luke 2:38 — Anna spoke of Him to all who looked for redemption in Jerusalem (quoted).
+- Luke 2:39 — they returned into Galilee, to Nazareth (quoted).
+- Luke 2:40 — the child grew and waxed strong (quoted in substance).
+- John 9:39 — that they which see not might see, and they which see might be made blind (named and quoted).
+- Acts 9:8-9 — Saul blind three days (quoted in substance).
+- Acts 9:17-18 — Ananias lays hands on Saul and his sight returns (quoted in substance).
+
+## Key quotes
+- "There is a need to embrace God's word again."
+- "I do not worship money. Where I am coming from, money is not our priority; integrity and personality are."
+- "When you see anointed men in trouble, their case is worse, because they have nowhere to run to."
+- "What must control a man must first take the man."
+- "Love is not enough."
+- "The prophetic agenda of every man can be corrected, perfected, nurtured and tutored in the womb of fasting and prayer."
+- "No agenda of God works on the earth without man."
+- "That is why you need light as a minister, not anointing and gift."
+- "Authority misused is as good as you do not have it."
+- "When I teach, you'll be confused first before you get the reality."
