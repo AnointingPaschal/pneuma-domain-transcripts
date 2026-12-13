@@ -1,0 +1,17 @@
+# Notes — Accelerated Answers (Queue 753)
+- Video: https://www.youtube.com/watch?v=eb5_exbT2w0 (eb5_exbT2w0); uploaded 19 July 2026; duration 01:08:18; title "SUNDAY FIRST SERVICE WITH APOSTLE BORNGREAT CLEMENT ||16-JULY-2026"; category Sunday Service.
+- Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions). Evidence: despite the title, the teacher is not Apostle Borngreat Clement — at 10:49–11:04 he asks the church to celebrate "my father in the house... Apostle Borngreat Clement" and "our mother, Pastor [Rhema] Clement"; at 11:41 he says he is continuing from where "our father" started last week; he cites "our father's teaching" on kinds of power (43:20), prays according to declarations "by my father, by my mother" (50:37), and closes standing "under the grace of my father, Apostle [Borngreat] Clement" (01:06:10). He mentions his own wife (48:01) and addresses Pastor CJ, Pastor Dennis and Pastor Glory. His own name is never stated.
+- Teaching start: 11:31, "This is our month of accelerated answers, and last week our father dealt so much on how to provoke accelerated answers."
+- Teaching end: 58:18, "Systems will continue to overturn until I show up. That is what I believe." A further point was promised ("I have two more," 50:27; "The last," 01:00:54) but never intelligibly taught; only prayer and ministration follow.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality uneven, garbled in places; 14 [unclear] markers retained where truly unintelligible. Body 3,295 words, 24 paragraphs.
+
+## Skipped segments
+- 00:00–08:48 worship singing; 08:48–10:30 led praise and prayer; 10:30–11:17 opening-prayer close, celebration of the Apostle and his wife, greeting instruction.
+- Within the teaching: audience responses, call-and-response and general declarations throughout; 15:53–16:02 a wrong verse on screen (1 Samuel 4:18), not taught from; 44:44–44:57 garbled tail of the Mary digression; 45:02–45:08 declaration; 48:38–49:37 prophetic declaration over Pastor CJ.
+- 50:31–54:01 led prayer, declarations, tongues and singing (points recap at 50:15–50:31 kept; teaching resumes about 54:04); 54:46–55:04 declarations and singing; 55:43–57:44 led prayer and declarations (point five taught 57:44–58:18).
+- 58:20–01:05:18 led prayer, declarations, tongues and singing; 01:05:19–01:07:16 Isaiah 44:2 declaration, decrees and healing ministration; 01:07:19–01:07:34 closing prayer; 01:07:35–01:08:18 offering and closing.
+
+## Gaps and uncertainties
+- CAPTION GAP 25:06–33:10: no captions exist in the source for this stretch (verified in the full timed file, not only the slices). Roughly eight minutes of teaching are missing, almost certainly including the main exposition of point 3, "quickened settlement," and possibly Isaiah 43:20, which was announced (15:47) but never read in the available captions. Nothing is invented for the gap; point 3 is carried only as named and recapped at 35:10–35:47 and 50:15–50:31.
+- Weakest spans: the money illustration 34:09–34:35, Pastor CJ's wheelbarrow-pusher story 38:48–40:11, the radio-station woman illustration 41:21–42:10 (sender's instruction and punchline unintelligible), and the marriage/lecturers illustration 46:52–47:26. Sense retained where recoverable; see corrections.md.
+- "Pastor Emma Clement" in captions decoded as Pastor Rhema Clement; "episkiazo" at 43:17 is a best-fit decode of a garbled word. A possible message title at 11:46–11:56 is missing from the captions, so the display title is taken from the stated theme.

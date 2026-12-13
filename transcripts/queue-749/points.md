@@ -1,0 +1,187 @@
+# Notable Points — Provoking Accelerated Answers
+Speaker: Apostle Borngreat Clement · Uploaded 12 July 2026 · Preaching 46:44 – 04:10:54
+
+## Points
+- **Provoking accelerated answers** — A month of answers requires understanding how answers are provoked, not merely declared; a season word must be narrowed and discerned.
+- **The response system** — The church's problem, per Papa Hagin, is not praying or criticising revelation but not knowing how to receive; faith is the human spirit's response to God's Word.
+- **Receive the container, not just the content** — Matthew 10:41: blessing comes through carriers; rejecting the person while wanting the gift, especially through familiarity, blocks the prophet's reward, which is a dimension, not cash.
+- **No dimension without a carrier** — Men are custodians of God's system; do not despise a carrier's English, method or presentation, for some carry a realm and others only mental packaging.
+- **Answers are with men and within you** — Ephesians 3:20: God's working system, Christ in you, is already inside; prayer stirs that system and orchestrates time and chance (Ecclesiastes 9:11).
+- **Answers come first in spiritual format** — Sowing may return as revelation, ideas, a business, a strategic friendship or preservation, not only money; God is not a money doubler or lender, and competition giving is manipulation.
+- **Knowing, loving, giving** — Giving flows from love, and knowing God is loving Him; forcing people to give to a God they do not know is witchcraft and produces disgrace.
+- **Number one: understand righteousness** — New Testament righteousness is right standing before right living; old covenant righteousness was right living before right standing, as with the high priest purifying himself for the Holy of Holies.
+- **Righteousness misunderstood makes prayer begging** — Prayer becomes a begging moment instead of a soaring moment, and people then beg demons, Satan, human beings, landlords and bosses.
+- **Not beggars, not mere followers** — The believer is a new creation, one with Christ, a mobile carrier of His presence; as He is, so are we in this world, and the believer himself is the answer.
+- **Already blessed and seated** — Ephesians 1:3 is past tense and Ephesians 2:6 seats us with Christ in heavenly places; bring answers from heavenly to earthly places by faith and consciousness.
+- **Defence of the prophetic** — The floating axe head and Elisha's bones show prayer is beyond shouting; criticising a gift you lack does not change it, and the church should leave Pentecost noise for glory.
+- **Covenants versus testament** — Eternal, Adamic, Noahic, Abrahamic, Mosaic and Davidic covenants preceded the new; animals died in the old, but the testator Himself died in the new (Hebrews 9), so only the new is a testament.
+- **Originality** — Do not imitate other ministers' voices or mannerisms; fake products lose originality.
+- **Pray from heaven down** — Daniel's twenty-one days belonged to the old covenant; seated with Christ, the believer's prayer cannot be blocked, and the accuser exploits ignorance of righteousness.
+- **The law is a no-go area** — Eggs, menstruation, mixed cropping and clothing show the law's demand for purity in everything; James 2:10 makes the breaker of one guilty of all.
+- **Study and instruction in righteousness** — Study to show yourself approved; Scripture gives instruction in righteousness, not for righteousness, because we are already in righteousness.
+- **Curses reversed** — Dinah and Shechem, Moses striking the rock, and the ground cursed in Genesis 3 then uncursed under Noah: no curse crosses into the New Testament.
+- **Do not talk anyhow** — Reuben's story warns against insulting parents, pastors, elders and leaders, because some spiritual inheritances cannot be tapped by those who talk anyhow.
+- **Righteous and having righteousness** — Righteousness is a gift received, not earned (Romans 5:17; 1 Corinthians 1:30); death reigned by Adam, but now the believer reigns as a custodian of life.
+- **Determine outcomes** — Control the market, customers and sales by speaking and scheduling rather than waiting; you can determine what happens to you.
+- **Levels of declaration** — Beginners declare and follow up in warfare; custodians of a realm declare and rest.
+- **But of him** — Because of Christ's sacrifice believers are in Christ, impossible under the old covenant; God made Christ unto us wisdom, righteousness, sanctification and redemption.
+- **Christ is my wisdom** — James' wisdom is general, but 1 Corinthians wisdom is a person, worn by the mouth: say quietly, "I put on Christ" before panels and business days.
+- **Simplicity of the gospel** — Religion adds nineteen steps; if the blood did it, it cannot become complex again, for God who gave His Son freely gives all things.
+- **Fatherhood of God** — Sons do not beg for fees, milk or clothes; wrong teaching produces wrong belief, and wrong belief produces wrong action.
+- **Made righteous as He was made sin** — The 2 Corinthians 5:21 symmetry: heaven was silent in both; write the references down instead of shouting heresy.
+- **Sanctification versus consecration** — Sanctification is Him setting you apart; consecration is you staying in the boundary where He kept you.
+- **Grace is a person** — John 1:17: grace teaches and is not a licence; "in sin" and "in Christ" are locations (Romans 6:1).
+- **Children taught of the Lord** — Isaiah 54:13 is for this generation; say what you want to see over children, not what they are going through, for creator man decrees (Mark 11:23; Job 22:28).
+- **Worked example: the professor's son** — A mother stopped calling her son a smoker, called him man of God and spoke over his food for seven days; he was born again in custody and became an evangelist, without fasting or a seed.
+- **In righteousness established** — Isaiah 54:14: singular righteousness, not plural righteousnesses (Isaiah 64:6), puts the believer far from oppression and terror because of his location in Christ.
+- **What follows you** — Goodness and mercy (Psalm 23:6) and angels' charge (Psalm 91:11), not forefathers' things or demons; convert dream masquerades by the mind.
+- **Character over anointing** — Do not commercialise the gift or build ministry on anointing; Satan kept anointing but only has reverse gear.
+- **Before and after the cross** — Psalm 22 and Isaiah 53 before, Psalm 23 and Isaiah 54 after; the cross addressed sin, the tomb birthed life, and He was made of no reputation so we carry Christ's reputation.
+- **You condemn every tongue** — Isaiah 54:17: no weapon prospers, and the believer condemns tongues himself rather than crying for God to come.
+- **Servants to friends to brethren** — John 15:15 upgraded servanthood to friendship and John 20:17 to brethren, with Jesus the elder Brother; no firstborn deliverance is needed (Colossians 1:13).
+- **Lighted identity** — Born of incorruptible seed, a chosen generation and royal priesthood, lighted by the true Light and commissioned as the light of the world.
+- **Ignore the devil** — Fear of the devil comes from lacking knowledge of righteousness; do not give him attention, for knowing you are righteous provokes accelerated answers.
+- **Zeal without epignosis** — Romans 10: religious zeal without exact knowledge establishes self-righteousness, earring and hair-covering rules, and refuses God's righteousness; religion is a comfort zone that fails in emergency.
+- **Remove condemnation first** — Jesus freed the adulterous woman from condemnation before "sin no more"; reversing the message condemns people away from God.
+- **No man-made doctrines** — Hebrews 6 lists the church's doctrines; personal instructions and hell-visitation stories must not become doctrine or divide the body.
+- **The spirit realm recognises carriers** — Relevance brings persecution, and His sheep hear His voice; do not pack crowds by manipulation.
+- **Number two: prayer** — Righteousness and prayer work hand in hand and give right standing to dialogue in God's presence; when you know righteousness, prayer becomes easy.
+- **Already arrived at Zion** — Hebrews 12: we have come to Mount Zion; heaven is a place and grace, not a race, and innumerable angels make believers too protected to beg for protection.
+- **Four assignments** — Make men know who they are, what they have, what they can do through Christ, and what Christ can do through them.
+- **Prayer is dialogue** — God speaks by thoughts (Jeremiah 29:11) to a heart cured of unforgiveness and inner noise; live by the faith of the Son (Galatians 2:20), not your own.
+- **Confess faults, not sins** — James 5:16 means apologise to the person you wronged; the righteous man's earnest prayer avails much, and righteous means born again.
+- **Run to God** — No condemnation, sins remembered no more, Abba Father; sermons driving people from God work against God, and men ought to pray always (Luke 18:1).
+- **Number three: God's presence** — Omnipresence everywhere, indwelling Christ in you stirred by prayer, and the Shekinah manifest presence carried by some, opening places.
+- **Attack on the priesthood** — The devil targets the priesthood of prayer and worship, infiltrating choirs and prayer teams; condemnation stops people singing well.
+- **Presence attracts persecution** — Uniqueness from God's presence draws trial, gossip and false reports from people who have never listened; drop the critical spirit and leave hard workers alone.
+- **Number four: the person of the Holy Spirit** — Walk with His person more than the gift and the power; befriending His personality provokes accelerated answers, though it costs a pastor's availability at home.
+- **Do not quarrel with your wife** — A man who quarrels with a woman is being pushed by Satan into uselessness; stay worshipful and unquarrelsome.
+- **Recap of the four keys** — Righteousness, prayer, presence, and the person of the Holy Spirit.
+- **Priesthood of all believers** — God's presence has left the building and is now in the believer, Christ in you the hope of glory; Revelation 1:6, 5:10 and 1 Peter 2:9 make every born-again person a New Testament priest.
+- **Prophetic realm precedes you** — God can take you to a place in encounter before you arrive; discern the real assignment, as children, not adults, were the assignment in the rain crusade, and travel only as led.
+- **Loose him** — Jesus raised Lazarus by His word but made those who tied him loose him; do not loose what you did not tie, but command the binding demon itself to undo its work, for knowledge matters beyond manifestation.
+- **Confess righteousness and eternal life** — Sickness is expensive in the end time; keep the message: "I am righteous. I have eternal life. I will never be sick in my life." Get into God's word, believe God, and talk it.
+
+## Scripture references
+- Matthew 10:41
+- Ephesians 3:20
+- Ecclesiastes 9:11
+- 2 Corinthians 5:17
+- 1 John 4:17
+- Colossians 1:27
+- Ephesians 1:3
+- 2 Kings 6:1-7
+- 2 Kings 13:21
+- Revelation 13:8
+- Hebrews 9:16-17
+- Daniel 10:12-13
+- Ephesians 2:6
+- Deuteronomy 22:6-7
+- Leviticus 15:19
+- Leviticus 19:19
+- James 2:10
+- Deuteronomy 22:5
+- Genesis 34:2
+- Numbers 20:11
+- Genesis 3:17
+- Genesis 8:20-21
+- 2 Timothy 2:15
+- 2 Timothy 3:16-17
+- Genesis 49:3-4
+- 2 Corinthians 5:21
+- Romans 5:17
+- Revelation 3:7
+- 1 John 4:4
+- John 10:10
+- 1 Corinthians 1:29-30
+- James 1:5
+- Galatians 3:27
+- Romans 8:32
+- Romans 5:8
+- John 1:12
+- Matthew 10:19
+- John 1:17
+- Romans 6:1-2
+- Isaiah 54:13
+- Psalm 112:2
+- Mark 11:23
+- Job 22:28
+- Isaiah 64:6
+- Isaiah 54:14
+- Psalm 23:6
+- Psalm 91:11
+- Isaiah 54:17
+- Psalm 22:1
+- Psalm 23:1
+- Isaiah 52:14
+- Isaiah 53:5
+- Philippians 2:7
+- Psalm 149:6-9
+- Ecclesiastes 8:11
+- John 15:15
+- John 20:17
+- Colossians 1:13
+- 1 Peter 1:23
+- 1 Peter 2:9
+- John 1:9
+- Matthew 5:14
+- Romans 10:1-4
+- Philippians 3:10
+- John 3:17
+- John 8:7
+- John 8:11
+- Hebrews 6:1-2
+- Luke 16:27-31
+- Acts 19:15
+- John 10:27
+- James 5:16
+- Hebrews 4:16
+- Hebrews 12:22-24
+- 2 Kings 19:35
+- Jeremiah 29:11
+- Galatians 2:20
+- Hebrews 8:12
+- Ephesians 2:14
+- Romans 8:1
+- Romans 8:15
+- Luke 18:1
+- Mark 9:48
+- Revelation 1:6
+- Revelation 5:10
+- John 11:43-44
+- John 11:4
+
+## Key quotes
+- "Faith is a response of the human spirit to the Word of God."
+- "Most people want to get the blessing and reject the person."
+- "There is no content or dimension of God that can come to a generation without a carrier."
+- "The answers of God are not in the heavenlies. The answers of God are with men."
+- "God is not a money doubler. He is not a money lender."
+- "Righteousness in the New Testament means right standing before right living."
+- "If you do not understand the concept of righteousness, prayer will become a begging moment instead of a soaring moment."
+- "You are not called a beggar. You are a new creation in Christ Jesus."
+- "Prayer is beyond shouting."
+- "In the old covenant, it was animals that were dying to seal the covenant. But in the new, it was the testator himself that died."
+- "In the New Testament, you pray from heaven to earth; you don't pray from earth into heaven."
+- "It is instruction in righteousness, not instruction for righteousness, because we are already in righteousness."
+- "No curse crosses into the New Testament."
+- "You are righteous and you have righteousness."
+- "Wrong teaching produces wrong belief. Wrong belief produces wrong action."
+- "Jesus was made sin without committing sin; the same way, you were made righteous without doing a righteous thing."
+- "Grace is a person. His name is Jesus. It is not a topic. It is not a thing."
+- "Do not say what they are going through. Say how you want them to be."
+- "Cross is where sin was addressed. A tomb is where life was birthed."
+- "Darkness cannot breathe well around me. I am the light of the world."
+- "You fear the devil because you lack the knowledge of righteousness."
+- "Religion is a comfort zone."
+- "When you know righteousness, prayer becomes easy."
+- "You are too protected to pray for protection."
+- "Do not run from God; run to God."
+- "You do not seek things; seek the presence."
+- "Drop the critical spirit. Leave those who are working hard alone."
+- "Walk with the person of the Holy Spirit more than the gift and the power."
+- "The presence of God has left the building; it is now in you."
+- "To whom God calls, He equips him for it."
+- "Everything God wants to do on the earth, the answers are with men."
+- "Do not go and loose what you did not tie."
+- "I am righteous. I have eternal life. I will never be sick in my life."

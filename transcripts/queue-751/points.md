@@ -1,0 +1,119 @@
+# Notable Points — Delivered, Transferred and Redeemed
+Speaker: Apostle Borngreat Clement · Uploaded 17 July 2026 · Preaching 00:13 – 01:04:56
+
+## Points
+- **Endurance already resident** — Patience, longsuffering, peace and love are fruit of the recreated spirit; prayer pulls them out before the day's offence, and a prayerless Christian stays in anger. A name like Endurance means nothing unless it is walked out.
+- **Thank the Father first** — Colossians 1:12 sets the order: God before human providers, taught to children so parents never take God's place.
+- **Inheritance in the light, not in land or pension** — Civil servants' gratuity and pension anxiety, pensioner screenings, and the call to plan a business years before retirement; poverty frustrates the confession of eternal life.
+- **Two hidings of God** — God hides in darkness and in light; the saints' inheritance is in the light and is seen by reading the Word, in thy light shall we see light.
+- **Gifting as inheritance** — The China encounter and Paul on Malta: healing gifting brought land and provision; undeveloped gifting, not witches or uncles, keeps a person poor, so fast, search and make inquiry.
+- **Fasting with light** — Nigeria's prayer is not the problem; people without light fast and get results, so believers with light should fast with understanding. No church grows without fasting and prayer, and we fight from victory.
+- **Already delivered** — Colossians 1:13 is past tense, Paul included; demons may obsess or oppress an unrenewed mind but cannot possess a born-again believer. Ignorance, not demons, is what prayer houses exploit.
+- **Layers of knowing** — Follow on to know the Lord; like the layers of an onion, each light is a searchlight to another realm where more inheritance is located.
+- **Rescued and transferred** — Rescued from poverty, anxiety, fear and worry, and transferred into the Son's kingdom; a spiritual address in Christ, a Zionite who shall not be moved but moves things.
+- **Effectual faith** — The communication of faith and effectual fervent prayer make faith effectual; staying in the perimeter of the Word affects that communication.
+- **Triumph route** — God always causes us to triumph; there is always a way out, peace instead of self-defence, the devil kept on his lane, and stubborn faith that says no to the enemy.
+- **No judgment over shadows** — Food, drink, holy days, new moons, Sabbaths, Mothering and Fathering Sunday and monthly-only fellowship are shadows; Christ is the substance. Angel worship beguiles, so hold the Head.
+- **Two redemptions** — Colossians 1:14: the spirit already redeemed, the body to be redeemed at the rapture; seated with Christ, and eternal redemption once for all by His blood, not law-keeping.
+- **Discern spirits, observe men** — Discerning of spirits is not judging people by perception; Paul and the slave girl with a spirit of divination are the pattern.
+- **Paul chose to stay and write** — The go-or-stay dilemma pictured Paul staying to write Colossians and Ephesians for a coming generation, finishing his course before leaving.
+- **Redemption is present possession** — In whom we have redemption through his blood, even the forgiveness of sins; not a story ahead.
+- **Christ the image, the prototokos** — Image of the invisible God, firstborn of every creature, uncreated and before the angels, who must not be worshipped.
+- **Teach against false teaching, not only false teachers** — Colossians opposes both; the gospel must be preached to arrest people's minds from angel-worship and legalism.
+- **We are also image, God-class** — The express image of his person, and man created in God's image and likeness; a God-class man must not kneel to creature-angels.
+- **Visible for the invisible God** — As he is, so are we on earth; God's jurisdiction is our sphere, and the gathered church is the assembly of God.
+- **Light, image and the blinded mind** — The god of this world blinded unbelievers' minds lest the light of the glorious gospel of Christ, who is the image of God, shine on them. We relate to the Father only in Christ, the only channel.
+- **Inheritance in light; roaming in the Spirit** — Light of the world in God's sphere, Zion and the perfect law of liberty, the no-condemnation zone.
+- **By him all things created, including Lucifer** — Created good, son of the morning, he made himself Satan; men likewise make and unmake themselves, returning as new creations who come to themselves.
+- **Heaven's hierarchy and Satan's fake** — Thrones, dominions, principalities and powers; Satan copied only the last two, so there are positive principalities under Christ that support believers in territories.
+- **Territorial principalities and intercession** — The prince of Persia, presidents governed from the air, and engaging heavenly principalities to reset territory; the church must not surrender government and the world.
+- **Against vain philosophy and sin-denial** — Gnosticism denying sin would deny Jesus' coming as the Lamb of God; he was made sin on the cross so we walk righteous, free and without condemnation.
+- **Before all things, all things consist** — Colossians 1:17 reached, to continue from verse 18 next time; John testified the same, so elements and earthly images are philosophies of men and we serve a living God.
+
+## Scripture references
+- Colossians 1:11
+- Galatians 5:22-23
+- Colossians 1:12
+- Psalm 18:11
+- Psalm 36:9
+- Acts 28:8-10
+- Isaiah 34:16
+- John 3:16
+- Colossians 1:13
+- Colossians 1:9-10
+- Psalm 23:6
+- Hosea 6:3
+- Acts 17:28
+- Colossians 3:3
+- John 10:10
+- Psalm 125:1
+- Philemon 1:6
+- James 5:16
+- 2 Corinthians 2:14
+- 1 Corinthians 10:13
+- Colossians 2:16-19
+- Colossians 1:14
+- Ephesians 2:6
+- Hebrews 9:12
+- 1 Corinthians 12:10
+- Acts 16:16-18
+- Philippians 1:23-25
+- 2 Timothy 4:7
+- Colossians 1:15
+- Hebrews 1:3
+- Genesis 1:26-27
+- 2 Corinthians 4:4
+- 1 John 4:17
+- Psalm 82:1, 6
+- John 14:9
+- 2 Corinthians 5:17
+- John 14:6
+- Matthew 5:14
+- 1 John 1:5
+- Hebrews 12:22
+- James 1:25
+- Colossians 1:16
+- Luke 15:17
+- Ephesians 6:12
+- Daniel 10:13, 20
+- Colossians 2:8
+- John 1:29
+- Romans 8:3
+- Matthew 8:29
+- 2 Corinthians 5:21
+- Romans 8:1
+- Colossians 1:17
+- John 1:3
+
+## Key quotes
+- "Stop praying for what you already have."
+- "It is not all about the name; it is all about walking it out."
+- "Teach them to give it to God before they give it to you."
+- "Do not take the place of God in their life."
+- "The inheritance of the saints is not in the land your father has for you."
+- "Every inheritance is hidden in the light."
+- "The gifting you have not developed is why you are still poor."
+- "Nobody owes you anything. You have to sit up spiritually."
+- "We are not fighting for victory; we are fighting from victory."
+- "Brothers and sisters, if you are born again, you have been delivered."
+- "A demon can obsess you and oppress you, but he cannot possess a believer who is born again."
+- "If you are not informed, you will be deformed."
+- "I do not need deliverance. I need more light to locate my inheritance, which is stored in the light."
+- "There are layers in God, endless layers."
+- "I am too protected to pray for protection."
+- "Nothing can move us, but we are called to move things."
+- "There is an escape route in the kingdom. It is called a triumph route."
+- "It was a shadow, and now the real thing, which is Christ, has come."
+- "He is not saying you shall have. In whom we have — I have redemption."
+- "You observe men. You discern spirits."
+- "Redemption is not a story ahead; we have it."
+- "If you can see Christ, you have seen the God who was not visible."
+- "You do not just attack the false teachers alone; their false teaching is already in the system. The gospel must be preached to arrest people's minds."
+- "Christ is the image of the invisible God, and we, man, are also the image of God."
+- "We are the express image of Christ, as Christ is the express image of God the Father."
+- "No one comes to the Father except through me: not through Mary, not through Hare Krishna, not through any other religion."
+- "Jesus cannot head dark principalities. There are principalities in the light."
+- "When we pray, we are engaging the heavenly principalities to reset the territory in favour of the church."
+- "You cannot separate Jesus from the world, because God so loved the world. You need Jesus to rule the world."
+- "Now I walk freely without sin consciousness. Now I am righteous, because somebody became sin."
+- "He is before all things, and by him all things consist."

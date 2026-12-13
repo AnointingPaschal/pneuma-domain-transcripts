@@ -1,0 +1,108 @@
+# Notable Points — How to Cause a Change to Your Season
+Speaker: Pastor CJ · Uploaded 12 July 2026 · Preaching 20:15 – 01:29:35
+
+## Points
+- **One spirit with the Lord** — He that is joined to the Lord is one spirit; if you want to see Christ on earth, look at the believer, and if you want to see the believer in the spirit, look at Christ, as Jesus saw the disciples as himself when he asked Saul why he persecuted him.
+- **You can change your season** — You don't like what you see, you can change it; you like what you see, you can retain it and make it better, but the power is in your hands, for there is no God anywhere coming to answer you — you are the one to create your answer.
+- **Engage the Holy Spirit and prayer** — The first key is engaging the person of the Holy Spirit and prayer: as many as are led by the Spirit of God are the sons of God, led by the Spirit and not the flesh in everything.
+- **Quiet time and practical wisdom** — Prayer is communication, not a monologue; after talking to God, ask what he says, and ask "How shall this be?" like Mary — not doubting the word, but seeking practical wisdom on where to start.
+- **Current, not merely correct, information** — Move with the current information, not only the correct one; yesterday's information may be correct but not current with God, as Saul lost a kingdom God had planned to establish forever.
+- **Prevailing prayer** — Paul and Silas prayed and sang and the prison was loosed, and prayer without ceasing brought Peter out of his cell; PUSH — pray until something happens — and your breakthrough may be your neighbour's too.
+- **Seed or intercession as the Spirit directs** — As they ministered and fasted the Holy Ghost spoke; in prayer he may direct a seed, such as an orphan's school fees, instead of more intercession, and until a seed pushes you to cry it is not yet a sacrifice, for sacrifice involves a death.
+- **The creative tongue** — The second key is speaking: in the beginning God created, and God said; all things were made by the Word, so without words you cannot create, and you cannot keep mum and expect change.
+- **Ask in his name** — Whatsoever ye shall ask in my name, that will I do — an open cheque; do your own part and let him do his, as Smith Wigglesworth would lay hands on the next person even if a thousand died.
+- **Imitate God by speaking** — Be imitators of God: he created by faith-filled words, so you can use your words to create the thing you want to see, for his words are spirit and life and come alive when spoken.
+- **Find the written word** — The first principle of the creative tongue is to find the written word about your situation: the Word brings you into a large place, and by my God — not strength, intelligence or certificates — you run through a troop and leap over a wall.
+- **Capacity by God** — Enlarge your tent and he will fill it; you cannot know or do everything, but you can know the One who knows all and have the One who has all.
+- **Believe the word** — The second principle is to believe: as he thinketh in his heart, so is he; with the heart man believeth unto righteousness, Abraham believed and it was counted to him, and blessed is she that believed, for there shall be a performance.
+- **Fear creates negative realities** — The lion in the road existed only in the sluggard's mind; once you function with fear you create negative realities, and once you function in faith you create positive realities.
+- **God shows himself in hard situations** — God likes situations that seem irredeemable and hardened Pharaoh's heart so the world would know who he is; there is no new thing under the sun, Jesus was tempted in every way, and all things are possible to him that believeth.
+- **Speak the word** — The third principle is to speak: I believed, therefore have I spoken; you cannot believe without speaking, and what comes out of a man defiles him, so watch what you say about yourself.
+- **Your Father is not poor** — The silver and gold are his and the cattle on a thousand hills are his; you can only be poor by choice, and with the little in your hands, like the five loaves, you can accomplish much — leave your bank account out of it.
+- **Elijah and spoken words** — Elijah, not born again, governed rain by his words for three years and six months; how much more the believer, one spirit with the Lord, should declare an end to affliction and stand on it.
+- **Ready to be embarrassed for the kingdom** — The devil can quote "let the dead bury the dead" to stop you; simple prayers show your faith level, he has finished everything, and he confirms the word while you say it.
+- **David killed Goliath with words** — David believed and spoke how Goliath would die before the sling; you may have no money in your pocket or bank, but make sure you have money in your mouth — a closed mouth is a closed destiny.
+- **Ask, and God comes into it** — Whatever God hears them say, that he will do; after Adam he does not force things on men, so ask and you shall receive, and Jabez's greatness manifested only when he spoke.
+- **Heart and mouth connection** — If you don't believe it, even shouting will not work; you cannot say "I am rich" while seeing yourself poor in your heart, and Jesus himself created his crucifixion and resurrection by speaking them beforehand.
+- **Parents' words and words that don't die** — Where the word of a king is, there is power that none can resist, so parents' words over children matter greatly; words are powerful and don't die, and a blessing or curse spoken generations ago can still take effect.
+- **Change your season by sacrifice** — Another way to change your season is by sacrifice and seed: Jacob entered into Esau to carry the blessing, and believers receive because they are in Christ, in whom all the promises are yes and amen.
+- **A seed opens doors** — A generous gift makes room and can open doors prayer cannot open; the Holy Spirit shows when to sow and when prevailing prayer, not a seed, is the solution, and one king's sacrifice turned a battle Israel was prophesied to win.
+- **Give to the poor** — He that hath pity upon the poor lendeth unto the LORD; give to the poor, orphans and widows, and God says he is owing you — a guaranteed return on investment.
+- **Receiving a prophet** — By a prophet Israel was brought out and preserved, the elders prospered through prophesying, and believing his prophets brings prosperity; he that receiveth a prophet receives a prophet's reward, for if you see graces you get the result of graces.
+
+## Scripture references
+- 1 Corinthians 6:17
+- Acts 9:4
+- Romans 8:14
+- Luke 1:34
+- 1 Corinthians 1:25
+- 1 Samuel 13:13-14
+- Acts 16:25-26
+- Acts 12:5-11
+- Acts 13:2
+- Genesis 1:1, 3
+- John 1:1-3
+- John 14:13-14
+- Mark 16:18
+- Ephesians 5:1
+- John 6:63
+- 2 Samuel 22:20
+- 2 Samuel 22:30
+- Isaiah 54:2
+- Proverbs 23:7
+- Romans 10:8-10
+- Genesis 15:6
+- Luke 1:45
+- Exodus 9:12
+- Proverbs 26:13
+- Ecclesiastes 1:9
+- Hebrews 4:15
+- Mark 9:23
+- Acts 28:3-5
+- 2 Corinthians 4:13
+- Matthew 15:11
+- Haggai 2:8
+- Psalm 50:10
+- Psalm 2:7-8
+- Isaiah 43:3
+- Matthew 14:19-21
+- James 5:16-18
+- 1 Kings 17:1
+- Matthew 8:22
+- John 19:30
+- Mark 16:20
+- 1 Samuel 17:45-46
+- Numbers 14:28
+- Genesis 3:12
+- Matthew 7:7
+- 1 Chronicles 4:9-10
+- Matthew 20:18-19
+- Ecclesiastes 8:4
+- Genesis 27:22-27
+- 2 Corinthians 1:20
+- Proverbs 18:16
+- 2 Kings 3:26-27
+- Proverbs 19:17
+- Hosea 12:13
+- Ezra 6:14
+- 2 Chronicles 20:20
+- Matthew 10:41
+
+## Key quotes
+- "You don't like what you see, you can change it. You like what you see, you can retain it; you can make it better. But the power is in your hands."
+- "Prayer is meant to be a communication, not a monologue. After talking to God, what does he say to you?"
+- "You have to move with the current information, not with the correct one. Yesterday's information may be correct, but is it current with God?"
+- "Until that seed will push you to cry, it is not yet seed. Because for it to be a sacrifice, there must be a death."
+- "To cause a change, there must be a speaking. You can't keep mum and expect changes to happen."
+- "You can't know everything. You can't do everything. But you can know the One that knows all. You can have the One that has all."
+- "What you believe in your heart, that is who you are."
+- "Once you function with fear, you are creating negative realities. Once you function in faith, you are creating positive realities."
+- "The written word is not alive; it is the spoken word that comes alive."
+- "You can only be poor by choice. Your Father is not poor."
+- "You must be ready to be embarrassed for the kingdom."
+- "You don't have money in your pocket, that's fine. You don't have money in your bank account, that's fine. But make sure you have money in your mouth."
+- "There must be a heart and mouth connection. You can't be saying, 'I am rich,' and in your heart you are seeing yourself poor."
+- "Words are powerful. Words don't die. A word can be spoken in 1700; it still has effect till now."
+- "A seed can open doors that your prayer cannot open."
+- "Being in Christ is our advantage."
+- "Find what the word has said about you. Believe it, and speak it."

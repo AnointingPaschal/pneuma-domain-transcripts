@@ -1,0 +1,19 @@
+# Notes — The Holy Spirit and the Believer (Queue 758)
+- Video: https://www.youtube.com/watch?v=ySo4toeqr7Q (ySo4toeqr7Q); uploaded 25 July 2026; duration 04:00:56; title "DAY3 MORNING SESSION- RUACH CONVENTION 2026 WITH APOSTLE BORNGREAT CLEMENT ||25-JULY-2026"; category Teaching / Other.
+- Speaker: Professor Nenna Ola Onuoha ("Mommy Ola"), a guest minister, NOT Apostle Borngreat Clement. Evidence: introduced 01:52:52–01:54:51 as "Mommy Ola", professor of community and public health nutrition at the University of Nigeria, Nsukka, ordained Presbyterian elder, head of national coordinators of Wailing Women Worldwide in Nigeria, married to an emeritus professor, five children and fifteen grandchildren; she refers to Apostle Borngreat in the third person and tells how she once invited him to a Wailing Women night programme. Her full name is uncertain in the captions (variants "Professor Mrs. Ola", "Professor Na Onoa", "Professor Nenna Ola Ono"); the form used combines the clearest variants with the surname she later spells for her daughter, O-N-U-O-H (Onuoha), and should be verified before any other use.
+- Teaching start: 02:15:09, "So, we want to talk about the Holy Spirit. I want us to read from Galatians chapter 5, from verse 19, so that it will be comprehensive." Topic announced 02:11:53, "the Holy Spirit and the believer", addressed especially to women.
+- Teaching end: 03:52:52, "God made me a precious one", immediately before she turns the thanksgiving into led prayer.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality fair to poor (names, places and fast illustrations garbled); 0 [unclear] markers retained — unintelligible fragments were confined to skipped segments or omitted with every sentence kept complete, and are itemised in corrections.md. Body 8,840 words, 53 paragraphs.
+
+## Skipped segments
+- 00:00–04:33 opening led prayer and declarations; 04:34–32:57 praise and worship singing.
+- 33:00–49:54 women's outreach reports (Group Three, Group One, another women's group, Enugu hospital outreach) with a song at 44:41–45:55.
+- 50:06–01:39:57 worship, seven led prayer points with scripture prompts, offering and extended worship.
+- 01:40:05–01:50:52 worship; 01:50:53–01:52:51 MC led prayer; 01:52:52–01:55:54 neighbour greeting and guest introduction; 01:55:55–02:04:59 guest-led worship and opening prayer; 02:05:00–02:15:08 appreciations, greetings, anecdotes and marriage testimony.
+- Inside teaching: 02:16:55–02:18:42 media/Bible-locating confusion; 02:39:26–02:40:34, 02:54:35–02:58:03, 03:07:24–03:07:46, 03:15:13–03:15:32, 03:20:20–03:21:12, 03:33:01–03:33:41 singing; 03:00:23–03:03:16 altar call and conversion/pregnancy testimony (teaching resumes 03:03:16); congregational readings at 03:27:47–03:28:33 and 03:39:29–03:40:10 not captured, teaching on them kept; 03:47:44–03:48:36 led chanting.
+- 03:53:02–03:56:03 led prayer; 03:56:04–04:00:56 host prayer for the guest, thanks, singing and announcements (testimony registration, evening session, Bola group, healing hug).
+- Audience sounds, cheering, applause and verse-echo repeats throughout. No prophecies to individuals or healing ministration in the teaching.
+
+## Gaps and uncertainties
+- Weakest spots: the guest speaker's full name (see above); the hundred-year-old man's details 02:27–02:31; goodness illustrations 02:32–02:35; husband's surgery hospital and doctor names 03:30–03:37 (generalised); Rosa Parks details 03:41–03:45 and Helen Keller age 03:45; daughter's name 03:48 (kept out of the body). Sense retained, exact wording uncertain; see corrections.md.
+- Scripture handling: Galatians 5:22 read only as far as "faith"; Proverbs 12:4, John 4, Mark 8:38, Ruth 1 and the Rahab narrative used without a cited reference; Exodus list cited as 23:28 but closer to 23:23; Matthew 15 faith saying blended with Matthew 8:10; Deuteronomy 24:6 book name lost in captions, identified by content.

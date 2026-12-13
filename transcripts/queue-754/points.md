@@ -1,0 +1,107 @@
+# Notable Points — Healing the Subconscious Mind: Pulling Down Strongholds
+Speaker: Apostle Borngreat Clement · Uploaded 20 July 2026 · Preaching 15:47 – 02:47:35
+
+## Points
+- **Wisdom before knowledge** — God brought us into Himself, and the beauty of the gospel is in understanding it; Daniel prayed for wisdom and understanding, which must house a person before knowledge comes, otherwise knowledge, meetings and impartations are in vain.
+- **One river, many explanations** — David's tree by the rivers, Ezekiel's measured river and John's river of life are the same vision explained differently; people hear the same message through different tools, so understanding cannot be forced.
+- **The subconscious is programmed** — Polygamous settings, patronising diviners and herbalists, environment and upbringing programme the subconscious; the devil's target is the soul, and people fight other people's liberty because of their own programming.
+- **Soul flourishing in the Word** — Those who have handled the Word of life are stable; when you grab the Word of God, your soul will flourish, and healing is more than the physical because the soul is emotion, will and mind.
+- **Do not direct the Holy Spirit** — Do not rush ministry programmes or dictate to the Holy Spirit or the man of God how to minister; Naaman despised the simple instruction to wash in Jordan because his soul expected a performance.
+- **The mind fakes the Spirit's voice** — The misplaced-money illustration shows the corrupted mind accusing a child and calling itself the Holy Spirit; such moments teach a person to learn the Spirit's true voice, which tells you to apologise.
+- **Grace is the fuel** — Anointing is the bike and grace is the fuel that runs it; anointing alone does not take territory, and grace is needed daily to run the calling of teacher, pastor, evangelist and prophet in one apostolic life.
+- **Ideological demons** — Most Christians bind what Reverend Chris called ideological demons, which are the subconscious mind; you cannot bind or cast them out, they must be reprogrammed by the Word.
+- **Guard your heart** — The heart is the mind, and the subconscious records quarrels, company, films and environment; obey God's word first, and the reason for the command becomes clear years later.
+- **Dreams, heartbreak and memory** — Childhood imagery returns in dreams, heartbreak utterances programme the future, and Satan programmes memory to keep sad stories and forget good done to you; when you have heartbreak, do not talk, let God heal.
+- **Poverty mindset and greed** — Poverty programming, greed in the subconscious and pride undo in a moment what conscious faith gained; some people's holiness is only poverty still servicing them, and prosperity tests the heart.
+- **Giving is the first element of love** — God so loved that He gave His only Son; a person who will not give is showing a red flag, fake love is exposed by insensitivity, and men are everywhere but husbands are scarce.
+- **Purity of heart** — Purity of heart is a heart free from guile and malice, distinct from purity of lifestyle; monitor your spiritual environment, be sensitive, and do not be an afterthought in people's lives.
+- **Bitterness and soul damage** — Bitterness carried into marriage, soulish damages and unhealed wounds must be dealt with; your spirit does not need healing because Christ lives there, but the soul carries damage.
+- **Honour is training** — Greeting, honour and saying sorry are training for reigning; "Sir" does not reduce you, and practical love shows up in sickness rather than only crowding condolence visits, as in the death of his son Divine.
+- **Strongholds are not demons** — Strongholds are mental inclinations from tradition, culture and environment that make you reason as you do; the devil's stronghold is in your mind, your culture and your tradition.
+- **Refusing culture** — At his uncle's burial in Kaduna he refused the leaf-tying culture and other burial demands; a generation must end the rubbish of people who give no money but supply culture, and each house must choose whom it will serve.
+- **Weapons that demolish reasoning** — Second Corinthians 10 in several renderings shows God's weapons demolishing human reasoning, false arguments and wrong ideas; thoughts are aborted with spoken Scripture, not silence, answering accident, childlessness and death arguments aloud.
+- **Fear signals its object** — As a man thinks in his heart, so is he; nurtured fear becomes a stronghold and sends a signal to the person or thing feared, as Job's fear came upon him.
+- **The indwelling Spirit and health** — The Spirit who raised Christ dwells in the believer and quickens the mortal body; consciousness of the indwelling Spirit, not worry, conditions the heart for health.
+- **Cast care once and for all** — Casting all your care is not a daily fresh act for each problem; the whole of past, present and future care is cast on Him once, so Paul could say none of these things move me.
+- **Labels and hell messages** — Near-success syndrome is nowhere in the Bible, and messages from hell contradict the rich man and Lazarus; such labels and accounts are religious strongholds weakening frontline believers, and charity cannot take anyone to heaven.
+- **Rest for the soul** — Everybody quotes "Come unto me" in Matthew 11:28, but verse 29 gives rest for the soul through learning of Christ; believing enters the rest that remains for the people of God.
+- **Forgiveness carries healing** — Healing and deliverance are attached to forgiveness of sins; experience is not the gospel, the gospel should produce experience, and a believer seated with Christ far above principalities need not replace the Word with another person's experience.
+- **Meditate until it marinates** — Promises of God's ownership, presence and provision must be meditated on until the soul absorbs them; mindset illustrations from Anambra, COZA, the Glory Dome and Uebert Angel show excellence and strongholds in practice.
+- **Generosity and the raven system** — Riches in ministry do not come from love offerings; God checks the heart's use of millions for the church and humanity, then sends ravens, and goodness and mercy following you must be confessed until it becomes reality.
+- **Two ways to pull down strongholds** — Listen to the right messages, read and confess Scripture, and refuse to host thoughts not obedient to God's word; vanity must not be preached on top of poverty, and men full of light reply with light.
+- **Discern names and "God"** — Once you hear "God" you think it is your God; trace the origin of names such as Chi, as he changed his own name to Borngreat, and obey God above culture and family.
+- **Marriage and social-media wisdom** — General marriage counsel, warning against hostel filming, and the warning that social media does not forget: be much wiser than the devil in this generation.
+- **Therapy of the Word** — Hebrews 4:12 previews the continuation: the two-edged word separates soul and spirit, and meditation cuts off things travelling down the lineage.
+- **Prayer, fasting and money for the gospel** — Impartation is sustained by prayer and grace; believers do not fast for the defeated devil but to keep fit and keep territory, and it takes money to preach the gospel.
+
+## Scripture references
+- Daniel 2:20-23
+- Psalm 1:3
+- Ezekiel 47:3-9
+- Revelation 22:1-2
+- Habakkuk 2:20
+- Galatians 2:4
+- 1 John 1:1
+- 2 Kings 5:10-12
+- Proverbs 4:23
+- Romans 12:2
+- 1 John 4:4
+- Genesis 19:26-28
+- John 3:16
+- Genesis 3:16
+- 2 Corinthians 10:4-5
+- Joshua 24:15
+- Deuteronomy 28:6
+- Psalm 91:11
+- Genesis 1:28
+- Psalm 118:17
+- Proverbs 23:7
+- Job 3:25
+- Romans 8:11
+- 1 Peter 5:7
+- Acts 20:23-24
+- Matthew 11:28-29
+- Luke 16:29-31
+- Jude 1:3
+- Mark 2:5
+- Ephesians 2:6
+- Acts 12:2
+- Acts 12:6-7
+- Hebrews 4:9-10
+- Psalm 50:10
+- Deuteronomy 31:6
+- Isaiah 65:24
+- Psalm 23:6
+- Ecclesiastes 1:2
+- Philippians 4:13
+- 1 Kings 17:4-6
+- Proverbs 4:7
+- Ephesians 1:7
+- Hebrews 4:12
+- 1 Thessalonians 5:17
+
+## Key quotes
+- "The beauty and the basis of the gospel is in the understanding of the gospel itself."
+- "When knowledge meets a heart that is not yet trained with understanding, the knowledge is in vain."
+- "The target of the devil is your soul."
+- "When you grab the Word of God, your soul will flourish."
+- "You cannot direct the Holy Spirit."
+- "Your bike is the anointing. The bike is your own, but the bike cannot run without fuel. The fuel is the grace."
+- "Most Christians bind and fight what we call ideological demons, which is the subconscious mind. You cannot bind ideological demons."
+- "When you obey God's word, you do not need to know why He says what He says. Your duty is to obey."
+- "When you have heartbreak, do not talk. Be quiet. Allow God to bring the healing."
+- "Some of your holiness is poverty that is still servicing you."
+- "The first element of love is giving. For God so loved the world that He gave."
+- "Purity of heart is your heart being free from guile and malice."
+- "Your spirit does not need healing; Christ lives there. You are already born again. But some of you are carrying soulish damages around."
+- "Strongholds are not demons. They are mental inclinations from tradition, culture and environment that have made you reason the way you reason."
+- "You do not abort a thought with silence; you abort a thought with words."
+- "Your fear can become a stronghold and then send out a signal to the person you are afraid of."
+- "Your experience is not the gospel. The gospel should produce your experience, but don't replace the gospel with your experience."
+- "Healing and deliverance are attached to forgiveness of sins. That is what redemption is all about."
+- "You can't grow above your reasoning."
+- "Avoid hosting thoughts about things that are not in obedience to the word of God."
+- "Once you hear 'God,' you think it is your God. That is why they are deceiving you out there."
+- "Social media does not forget."
+- "We are not fasting for the devil; he has been defeated. We should pray always."
+- "It takes money to preach the gospel."

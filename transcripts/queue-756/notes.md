@@ -1,0 +1,17 @@
+# Notes — The Holy Spirit and the Believer (Queue 756)
+- Video: https://www.youtube.com/watch?v=JIRkkLuxQr0 (JIRkkLuxQr0); uploaded 24 July 2026; duration 04:19:16; title "DAY2 MORNING- RUACH CONVENTION 2026 WITH APOSTLE BORNGREAT CLEMENT ||24-JULY-2026"; category Teaching / Other.
+- Speaker: Professor Joy Ogbonnaya, guest minister — NOT Apostle Borngreat Clement, despite the video title. Evidence: host introduces "our mommy, Professor Barrister Joy", pioneer of Pleasant Gathering (02:15:48); biography video describes a lawyer and professor of legal studies based in Enugu, founder of Pleasant Gathering initiatives and author of 15 books (02:17:21–02:18:36); she appreciates "the chief servant of this great house", addresses Apostle separately throughout, calls herself "Mama Jo" (03:00:08), leads Pleasant Garden's Enugu youth ministry and night outreach, and the host thanks God for "your daughter" and addresses her as "mommy" afterwards. Surname is garbled in this video's captions and decoded as Ogbonnaya from the matching Pleasant Gathering profile; flagged for confirmation against the convention flyer.
+- Teaching start: 02:41:32, "Because of the way we have been designed, we are meant to partner with the Holy Spirit." Topic announced 02:41:39 as "The Holy Spirit and the Believer."
+- Teaching end: 03:51:03, "Make up your mind to journey with Jehovah, and then partner with the indispensable personality, the Holy Spirit."
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality poor in places (names, figures, Nigerian English); 10 [unclear] markers retained where truly unintelligible. Body 7441 words, 48 paragraphs.
+
+## Skipped segments
+- 00:01–02:14:32 praise, worship, opening and led prayer, declarations, welcome and announcements, teenage choir, offering exhortation, song and prayer, and extended worship singing throughout.
+- 02:14:36–02:41:19 led thanksgiving, host introduction, biography video, ovation, guest greetings and neighbour interaction, opening prayer with singing, appreciations, invitation anecdote, celebration of the host and womanhood, prayer and declaration over the women.
+- Within teaching: prophetic declarations 03:09:34, 03:11:11, 03:13:42, 03:19:38; session/time meta 03:12:24–03:13:10; announcement/invitation 03:27:10–03:27:22; singing 03:38:20–03:39:01; audience responses and call-and-response throughout.
+- 03:51:03–04:19:11 closing prayer and singing, altar call and led sinner's prayer, prayer for respondents, led "Brood upon me" prayer, host thanksgiving, appreciation, testimonies, announcements and declarations, offering, choir and dismissal. No teaching resumes after the ministration.
+
+## Gaps and uncertainties
+- Weakest spots: HIV story source gap 03:23:54–03:24:06 (what was done daily for 365 days missing, not invented); spiritual father's name 03:26:34 undecodable; "fruits of…" object lost 03:25:15 and 03:25:33; bus/stadium figures 03:29:28–03:29:49; estate name 03:49:44; place name 03:50:44; lost-item name 03:04:11.
+- Speaker surname, devotional title "Spirit Praise", Pleasant Gathering/Garden naming and several proper names in the skipped biography video are uncertain decodes; see corrections.md.
+- Scriptures used only in skipped prayer/announcements/altar call (Hebrews 4:16, Isaiah 43:18-19, Proverbs 4:23, Lamentations 3:22-23, Luke 6:38, Hosea 7:1) are excluded from scriptures.md. Romans 8:28 was asked for then corrected to 8:26 and was not taught.

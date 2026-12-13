@@ -1,0 +1,105 @@
+# Notable Points — The Dynamism of the Human Soul
+Speaker: Apostle Borngreat Clement · Uploaded 19 July 2026 · Preaching 01:36:35 – 03:32:43
+
+## Points
+- **Worship in His presence** — The purpose of coming to God's presence is to worship Him; nothing can be achieved without His presence, and we live to worship Him.
+- **Entitlement is wrong programming** — People who only wake up to meet bills and demand help without greeting or remembering past help show a wrong programming of the mind and soul.
+- **Follow-up to eternal life** — After three or four Sundays on eternal life — light of life, rivers of life, trees of life — this teaching builds consciousness of why Jesus directed attention specifically to the soul.
+- **The dynamism of the human soul** — The announced topic: why Scripture says soul winning and rest for your soul, not spirit winning, and how the soul works.
+- **God did not create the soul** — The soul came into being as a result of what God created and formed; it is the by-product and interface of the created spirit man and the formed man from dust.
+- **Speak as an oracle** — The Word is a personality; speaking as an oracle of God is ministering from God's presence in politics, parenting, lecturing and daily work, not from the brain.
+- **Apostolic preaching provokes reaction** — These that turned the world upside down met territorial resistance; a message nobody challenges is preaching what people want to hear.
+- **Life, not early death** — Jesus came to give life and proved it at Lazarus's grave; God wishes His people to prosper and be in health, so early death is not God calling His labourers home.
+- **Grow beyond manifestation** — The upper-room noise did not continue; Peter preached and raised the lame man in the street. The church must demonstrate power in ordinary spheres.
+- **Daniel and government** — Daniel prayed corporately, received the secret, solved the king's problem and was promoted with his brothers; principalities require a joint task force, and solving problems earns recognition instead of begging.
+- **Image and likeness** — Image is a replica with God's own life and content in man; likeness is pattern unto fellowship, formed gradually as God met man daily.
+- **Man was in God before earth** — The created spirit man was in God Himself before earth; David's dwelling place, in Him we live and move, and grace given before the world began all confirm it.
+- **Place and fellowship** — War in heaven left the devil no place, he landed on earth and it became without form; in the garden God asked "Where art thou?", seeking fellowship and place, and believers must give no place to the devil.
+- **Called to glory** — Believers are not glory-deficient but born into glory and brought to glory; what must cover the earth is the knowledge of the glory, not glory itself.
+- **Lordship, not sin-confession** — The Lamb was slain before the foundation of the world; one is born again by confessing Jesus is Lord, and preaching sin to new converts afterwards destroys the agenda.
+- **Bara and asah** — Bara is creating out of nothing, asah making out of something; God created man by words and created believers to decree, speak to the mountain and see results.
+- **Spirit, soul and body** — Man is a spirit, has a soul as his trainable property, and dwells in a body; the soul is loyal to both the created and formed man because it is a product of both.
+- **One spirit with the Lord** — He that is joined to the Lord is one spirit; the spirit is already one with Him while the soul still needs education about who the spirit is.
+- **Wholeness of all three** — Paul prayed for sanctification of spirit, soul and body together; leaving the soul unattended produces a carnal Christian.
+- **Renewing is continuous** — Be transformed by the renewing of your mind is present and continuous until the rapture; the soul can never be completely born again before then, so converts must be taught continually.
+- **Meditation, not formulas** — God commanded meditation on the word day and night; occult groups grade members by meditation while the church substitutes prayer formulas.
+- **Peter's unrenewed soul** — Peter cut off Malchus's ear and later withdrew from Gentiles under pressure, yet Peter is in heaven; heaven does not depend on the soul's marking scheme.
+- **Already seated in heaven** — The believer is not going to heaven but is already seated with Christ in heavenly places; lack of assurance comes from a soul programmed with lies.
+- **Fivefold gifts equip the soul** — If converts went straight to heaven only an evangelist would be needed; apostles, prophets, pastors and teachers exist to equip the soul after new birth.
+- **Soul sides with flesh** — The spirit is willing but the flesh is weak because the soul sides with the flesh and outvotes the spirit; educating the soul by the word makes it subject to the spirit.
+- **Train your soul** — The spirits of the prophets are subject to the prophets: the soul is your property and can be trained, or it will be trained by lust after food, sex and money.
+- **New creation breaks programming** — Kainos, one who never existed before, breaks family programming, culture and spells, but an unrenewed mind still welcomes fear that the old can return.
+- **Programming, not demonization** — Much of what people call demons is subconscious programming from the womb and environment, especially poverty; a multimillionaire with poverty in his subconscious will still choose the okada to save a small fare.
+- **Reverence and ordinance** — Those who understand ordinance and reverence prosper in their systems; anti-ordinance programming must be unlearned by sitting under messages and retreats that reprogramme the subconscious.
+- **Raise men, not only cast out devils** — Signs follow believers, but turning casting out devils into a ministry while souls are unattended is wrong; the ministry is to raise men and convert members to leaders.
+- **Renew the mind, exercise the spirit** — Scripture commands renewing the mind, not exercising the soul, which is spiritism; prayer, especially in the Holy Ghost, exercises the spirit.
+- **Choose your vanity well** — Calling genuine spending waste, and genuine money ritual, is the poverty programme speaking; what shall a man gain, and vanity upon vanity — choose your vanity well.
+- **Old friends reactivate weakness** — Meeting old friends who keep saying "do you still remember when we used to" reactivates the weak, poor mentality; tell them no. The recording ends mid-illustration here.
+
+## Scripture references
+- Acts 17:6
+- John 1:1
+- John 1:3
+- John 1:14
+- 1 Peter 4:11
+- Genesis 1:26-27
+- Proverbs 11:30
+- Matthew 11:29
+- John 10:10
+- John 11:44
+- Acts 2:1-4
+- Acts 3:1-8
+- Daniel 2:16-19
+- Genesis 1:1
+- Revelation 12:7-9
+- Genesis 1:2
+- 2 Peter 1:3
+- 3 John 1:2
+- Matthew 9:37
+- 1 Corinthians 3:9
+- Philippians 4:13
+- Psalm 90:1
+- Acts 17:28
+- Proverbs 23:7
+- 2 Timothy 1:9
+- Genesis 3:8-11
+- Ephesians 4:27
+- Romans 3:23
+- Hebrews 2:10
+- Revelation 5:12
+- Habakkuk 2:14
+- Genesis 2:7
+- Revelation 13:8
+- Romans 10:9
+- Acts 2:36
+- Job 22:28
+- Mark 11:23
+- Matthew 12:36
+- John 3:6
+- Genesis 1:3
+- 1 Corinthians 6:17
+- 1 Thessalonians 5:23
+- Proverbs 4:18
+- Romans 12:2
+- John 18:10
+- Joshua 1:8
+- Galatians 2:11-14
+- Ephesians 2:5-6
+- Ephesians 4:11
+- Matthew 26:41
+- 1 Corinthians 14:32
+- 2 Corinthians 5:17
+- Mark 16:17
+- Mark 8:36
+- Ecclesiastes 1:2
+
+## Key quotes
+- "The purpose of us coming to His presence is to worship Him."
+- "We live to worship Him."
+- "God did not create the soul; the soul came into being as a result of what He created and formed."
+- "You do not speak about the mountain; you speak to the mountain."
+- "The church does not lack glory; the church lacks the knowledge of the glory."
+- "Man is a spirit that has a soul, that dwells in the body."
+- "She is not demonized; it is a programming."
+- "Your subconscious mind is not your friend."
+- "Choose your vanity well."

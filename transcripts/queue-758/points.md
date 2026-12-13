@@ -1,0 +1,86 @@
+# Notable Points — The Holy Spirit and the Believer
+Speaker: Professor Nenna Ola Onuoha ("Mommy Ola") · Uploaded 25 July 2026 · Preaching 02:15:09 – 03:52:52
+
+## Points
+- **Pinpoint your problem** — The works of the flesh in Galatians 5:19-21 let each woman identify where she falls; like the men of the city naming their barren ground to Elisha, an unidentified problem remains and blocks other things.
+- **Envy** — It is one thing to wish a good thing had happened to you; error begins when you wish it had not happened to the other person, for there is enough room at the top and God is that large.
+- **Adultery** — You cannot be ablaze when you are in adultery; train your own husband to be who you want him to be rather than taking another woman's.
+- **Hatred and right standing** — Hatred hidden except on Sundays must go; the kingdom of God works on principles, and a right position with God makes His blessings flow uncontrollably.
+- **Drunkenness and Timothy** — Paul's little wine was for Timothy's stomach; people with no stomach problem who drink on that excuse are taking medicine with no symptoms.
+- **Joy is in spite of** — The fruit of the Spirit begins with love, joy and peace; happiness is because of conditions, joy is in spite of them, and no husband or parent can give it.
+- **The hundred-year-old man** — He resolved early not to worry, gave up pepper, beef and garri in turn, ate two meals with vegetables and danced at one hundred; fear is false evidence appearing real, and most of what we fear never happens.
+- **Peace with yourself** — Live at peace with yourself; the world is not there to give you peace.
+- **Goodness** — Goodness is a fruit of the Spirit many miss: quietly doing what saves another person embarrassment, visiting the well and not only the sick, for we celebrate death more than life.
+- **Roles of the Holy Spirit** — He teaches and guides, comforts and intercedes, empowers and transforms, bestows spiritual gifts, and convicts and renews the believer who walks with Him.
+- **Woman, image-bearer of God** — Male and female were created the same day, the woman inside the man, equal in value, blessed together and given dominion together; a woman who refuses dominion has only herself to blame.
+- **Crown, not neck** — The man is head of the family and the wife is the crown, not the neck; that saying is not in the Bible.
+- **Creation and formation** — Both were created the same day but formed on different days; when God breathed into Adam, Eve was inside him.
+- **Not good, then very good** — Everything God appraised was good until man's aloneness, the first not good; the animals failed as help meet, and after the woman was made God saw everything very good, so a woman entering a good situation makes it very good.
+- **Doubly refined, made of bone** — God took an already refined rib and refined it again; woman was made of bone, not flesh, so she is not easily broken and I can't do it is not her language.
+- **Ezer, a strong ally** — The helper of Genesis 2:18 is a strong rescuing ally, an essential partner and co-labourer, not a subordinate afterthought.
+- **Born again and walking** — When you are born again the Holy Spirit lives in you; the question is whether you are walking with Him and being prompted by Him, converting talkativeness into telling people about Jesus.
+- **The Samaritan woman** — She left her water pot, said come and see, and men believed because of her word; the Spirit gives women that boldness, and we must not be ashamed of Jesus.
+- **Ruth the Moabitess** — From a people barred from the congregation and a cursed lineage, Ruth refused Naomi's blessing to return, engrafted herself into Israel and became an ancestress of Jesus.
+- **The Canaanite woman** — She accepted the place under the table and waited for the children's crumbs until her daughter was made well; such faith refuses to accept the situation as final.
+- **Reject the family pattern** — Late marriage, packing out of husbands' houses, separation upon separation: reject it, decide differently, for a different blood now flows in you.
+- **Rahab** — One little act of hiding the spies saved Rahab and her whole family behind the red cord and brought her into the lineage of Jesus; the little thing God asks may save your family.
+- **Leave it better** — A woman must leave every situation better than she met it; if she does not, something is wrong.
+- **The certain woman** — Judges never names her, yet could not leave out her story: while others hid from Abimelech she threw her millstone, her very life and livelihood, and shattered his skull; do the little you can, sweeping, ushering, feeding, and it will have kingdom relevance.
+- **Good deeds cover you** — In her husband's brain and prostate surgeries every surgeon's fee was waived through past kindnesses; you do not know where that good deed you are doing will cover you.
+- **The record corrected** — Abimelech begged not to be said killed by a woman, yet 2 Samuel records that a woman killed him; women have power to kill every evil thing around them.
+- **Rosa Parks and Helen Keller** — A seamstress who would not give up her bus seat changed a nation, and a blind and deaf girl refused excuses; women of old have done it, so why won't I?
+- **Keep going** — A delayed doctorate, a chapel council chairmanship and a professorship at sixty-one were all used to proclaim God's word; you have arrived nowhere, there is no limit with the Holy Spirit, and God made woman a precious one.
+
+## Scripture references
+- Galatians 5:19-21
+- 2 Kings 2:19
+- 1 Timothy 5:23
+- Galatians 5:22
+- Genesis 1:26-28
+- Proverbs 12:4
+- Genesis 2:7
+- Genesis 2:18-20
+- Genesis 1:4
+- Genesis 1:10
+- Genesis 1:12
+- Genesis 1:18
+- Genesis 1:25
+- Genesis 2:21
+- Genesis 1:31
+- John 4:28-30
+- Mark 8:38
+- Deuteronomy 23:1-3
+- Genesis 9:24-25
+- Exodus 23:23
+- Ruth 1:16-17
+- Isaiah 8:12
+- Matthew 15:21-28
+- Matthew 8:10
+- Joshua 2:17-21
+- Matthew 1:5
+- Judges 9:50-55
+- Deuteronomy 24:6
+- 2 Samuel 11:19-21
+
+## Key quotes
+- "If you don't identify your problem, it will remain with you, and if it remains with you, it will block some other things."
+- "There is enough room at the top; that thing that happened to that person can also happen to you, for God is that large."
+- "You cannot be ablaze when you are in adultery."
+- "Train your own husband to be who you want him to be."
+- "The kingdom of God works on principles."
+- "Happiness is because of; joy is in spite of."
+- "Fear is false evidence appearing real, and seventy-five percent of what you are afraid of does not happen."
+- "Live at peace with yourself; the world is not there to give you peace."
+- "Goodness is something you just do to save another person embarrassment."
+- "The wife is not the neck; the wife is the crown."
+- "Creation was different from formation: both were created the same day, but they were formed on different days."
+- "The woman is doubly refined: God took a rib that had been refined, and He refined it again."
+- "Whenever you step in, a good situation becomes very good."
+- "'I can't do it' is not the language of a Christian woman."
+- "From where they said they cannot come close to God, Ruth not only came close to God, she became engrafted in the lineage of our Lord Jesus Christ."
+- "If you are a woman and you do not leave a situation better than you met it, something is wrong with you."
+- "It does not matter how little what you have done is; if it has kingdom relevance, it will be spoken about."
+- "Do that little that you can do."
+- "You do not know where that good deed you are doing will cover you."
+- "There is no limit when it comes to the Holy Spirit."
+- "Women of old have done it; why won't I do it?"
