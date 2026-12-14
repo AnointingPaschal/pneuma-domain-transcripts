@@ -1,0 +1,95 @@
+# Notable Points — The Celestial Body: Maximizing the Prayer Season
+Apostle Borngreat Clement · Uploaded 17 November 2026 · Preaching 29:40 – 02:46:17
+
+## Points
+- **Grab a word** — Stop running from prophet to prophet as your mother carried you; if you can grab a word into your spirit, your life will change forever, and the defeated devil becomes nothing to you.
+- **The gospel preaches the Bible** — The Bible contains the gospel, but it is the gospel that preaches the Bible; many talk about Jesus but do not know Him, and knowing Him is what makes Him enough.
+- **Maximizing the prayer season** — There are celestial bodies and bodies terrestrial, and you can pray from the celestial realm or from the terrestrial realm; the bodies given to us in the spirit are for our advantage.
+- **Paul preached Christ, not lifestyle** — To the intelligent, spiritual Corinthian church Paul preached Christ made unto them wisdom, sanctification and righteousness, and pressed knowledge — "Know you not that your body is the temple of the Holy Ghost?" — even facing the report of a man taking his father's wife.
+- **Knowledge to stay** — Everybody wants the yoke broken and the marriage breakthrough, but knowledge is needed to stay in that home; breakthrough without knowledge does not last.
+- **One star differs from another** — Differing glories end comparison, competition and bleaching to copy another's glory; the moon and stars shine by positioning and alignment with the sun, their source, for the Lord God is a sun.
+- **Divine positioning** — Blessing comes by positioning around the source, as Joseph positioned Ephraim and Manasseh and Jacob crossed his hands; God needs no parent's or hater's permission to bless.
+- **Sown and raised** — Sown in corruption, dishonour, weakness and a natural body, raised in incorruption, glory, power and a spiritual body; Jesus was made sin, buried and raised incorrupt, and believers were buried and raised with Him, so a believer who mistakes is a saint, not a sinner.
+- **First Adam, last Adam** — The first man Adam was made a living soul, his highest operation never a spirit; the last Adam is a quickening spirit, and the born-again are not of the soulish realm but born of Him.
+- **Jesus expounded after resurrection** — Before the cross Jesus gave kingdom parables and said He had many things they could not bear; after rising He expounded the scriptures, and Peter quoted what Jesus had taught him.
+- **Quickened, past tense** — "Hath he quickened" is past tense: believers were quickened out of the dead Adamic system into the celestial realm and cannot go back, so calling yourself a struggling sinner in Christ is the wrong mentality.
+- **Preach life to the dead** — The sinner is already dead and does not know it, so preaching hell is no good news; preach life, for the word of the Lord endureth for ever and is preached by the gospel.
+- **Born again of incorruptible seed** — As the rotten seed yam produces the fresh incorrupt yam, corruption sown produced incorruption; the believer is a new creation, old things passed away, calling things that be not as though they were.
+- **Pray from heaven to earth** — Daniel's answer was delayed by the prince of Persia under earth-to-heaven prayer; now seated with Christ in heavenly places, believers pray from heaven to earth with celestial-body consciousness.
+- **Fill the house** — The cast-out demon returns to check its old house; loaded with Scripture there is no place to enter, left empty he returns, so study daily and enjoy the Holy Ghost.
+- **Physical first, then spiritual** — Translations must not be holiness-ised above the Holy Spirit; the simple meaning is physical life first, then spiritual life — the first Adam physical, the born-again person now a spiritual being with a spiritual body who can move anywhere, anytime.
+- **Holy craft, not witchcraft** — Born of the Spirit is spirit, God is a Spirit and the Word is spirit and life, so deal with torment on spiritual ground; Elisha's spirit went with Gehazi, for man is a multiverse.
+- **Second man, the Lord from heaven** — The first man is of the earth, earthy; the second man is the Lord from heaven, and as is the heavenly, such are they also that are heavenly — a new creation, not a renovation of Adam, so people of heaven talk, think and do heavenly things.
+- **Look up, not sideways** — The ark had only a roof window so they looked up and their faces were brightened; God keeps in perfect peace the mind stayed on Him, and that focus is divine positioning.
+- **Product of the covenant** — Lot's wife looked back, Abraham watched Sodom burn unharmed; believers are not merely in covenant but the product of the covenant God had with Himself, the Lamb slain before the foundation of the world and the works finished beforehand.
+- **Elohim and the Lord God** — "Let us" is plural, then One withdrew to become the Lamb; the Lord God formed man and Elohim breathed chay, plural lives, so the celestial body entered before the fall corrupted that realm.
+- **Already in the epouranios** — Blessed with all spiritual blessings in heavenly places, seated with Christ, joined to the Lord as one spirit; as He is, so are we, and only the body changes at the trumpet.
+- **Acknowledge every good thing** — Faith becomes effectual by acknowledging every good thing in you: thank God that power is available, revelation is received and yokes are broken, determining the end from the beginning.
+- **Seeking versus positioning** — Seeking God's face and positioning are two different things; know which one you are doing before a fast, and ask God for the method, for the believer's posture is positioning to receive what Christ has already done.
+- **Image of the heavenly** — As we have borne the image of the earthy, we shall also bear the image of the heavenly, by consciousness and operating in the light; flesh and blood cannot inherit the kingdom, we shall not all sleep but we shall all be changed, and rapture date-setting fears are for unbelievers.
+- **Saints judge the world** — The saints shall judge the world, so unbelieving critics are not to judge the saints; "such were some of you" is past tense — washed, sanctified and justified — and the unrighteous list does not describe the born-again.
+- **Dead to sin** — How shall we, that are dead to sin, live any longer therein? You cannot continue in a place you are no longer in; sin shall not have dominion over you, for you are not under law but under grace, translated into the kingdom of His dear Son.
+- **Baptized into His death** — Baptizo is to dip and submerge, as bread in hot tea; buried with Him, the old man crucified and the body of sin destroyed, henceforth we should not serve sin, for the body is the temple of the Holy Spirit, not the body of sin.
+- **Reckon yourselves dead** — Christ raised dies no more; reckon yourselves dead indeed unto sin but alive unto God, a reckoning God cannot do for you, confessing deadness to specific sins as a corpse does not respond to its former favourite food.
+- **The hundred and twenty** — The Holy Ghost fell not on the thousands keeping the feast but on the 120 in the upper room who tarried and maximized their prayer; God is restoring a genuine worship ministry of the Holy Ghost, and the celestial believer can say, "I know who I am."
+
+## Scripture references
+- 1 Corinthians 15:40
+- 1 Corinthians 1:30
+- 1 Corinthians 3:16
+- 1 Corinthians 5:1
+- 1 Corinthians 15:41
+- Psalm 84:11
+- Philippians 3:10
+- 1 Corinthians 15:42-46
+- Genesis 2:7
+- Luke 24:27
+- John 16:12
+- Revelation 1:8
+- Ecclesiastes 12:6
+- Ephesians 2:1
+- 1 Peter 1:25
+- Genesis 48:17-20
+- 1 Peter 1:23
+- 2 Corinthians 5:17
+- Romans 4:17
+- Daniel 10:12-13
+- Ephesians 2:6
+- Matthew 12:43-45
+- John 6:63
+- John 3:6
+- John 4:24
+- 2 Kings 5:26
+- 1 Corinthians 15:47-48
+- Genesis 1:1
+- Genesis 7:11
+- Psalm 34:5
+- Isaiah 26:3
+- Genesis 19:17
+- Genesis 19:27-28
+- Revelation 13:8
+- Hebrews 4:3
+- Romans 4:19
+- Romans 10:9
+- Acts 2:36
+- Genesis 1:26
+- Colossians 3:2
+- John 14:6
+- Ephesians 1:3
+- 1 John 4:17
+- 1 John 3:2
+- 1 Corinthians 6:17
+- Philemon 1:6
+- 1 Peter 2:9
+- 1 Corinthians 15:49-51
+- 1 Corinthians 6:1-2
+- 1 Corinthians 6:9-11
+- 2 Timothy 3:16
+- Romans 6:1-2
+- Romans 6:14
+- Colossians 1:13
+- 1 Kings 19:19-21
+- Acts 19:11-12
+- Romans 6:3-11
+- 1 Corinthians 6:19
+- Acts 2:1-4

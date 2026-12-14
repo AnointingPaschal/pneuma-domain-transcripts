@@ -1,0 +1,78 @@
+# Notable Points — Walking in the Fullness of the Blessing
+Apostle Borngreat Clement · Uploaded 8 November 2026 · Preaching 01:15:07 – 03:16:21
+
+## Points
+- **Talk to your Father** — Some believers can talk to Satan, demons and enemies but cannot talk to God, because wrong enemy-focused training made the enemy their best friend; intimacy and fellowship with the Father is the correction.
+- **Excellence and enjoying life** — The spirit of excellence loves beauty and order at home and in the house of God, and believers should enjoy life now rather than keep expired things and money they never use.
+- **Competition versus vision** — Followers, buildings and titles prove nothing before heaven; a stable vision and fellowship with God matter more than comparing ministry size or success with others.
+- **Called unto fellowship** — 1 Corinthians 1:9 is the main text: God called believers unto the fellowship of His Son, not unto church, a group name, a gift, Borngreat or Pneuma Domain, and fellowship does not end when grace is shared.
+- **Sons, not only one Son** — Jesus was the only begotten Son before the resurrection; after it God mass-produced sons, so the believer can say My Father, and victory is in what Christ, the anointed One and His anointing, has done.
+- **At the name, not at the mention** — Philippians 2:9-10 says at the name of Jesus every knee bows; at is a location, being in Christ, into which the believer was born, so shouting the name repeatedly can be unbelief.
+- **In the name asleep and awake** — Whatsoever is done in word or deed is done in the name because the believer is baptized into it; the name is a strong tower to run into, and demons know that location.
+- **Already at Mount Zion** — Believers have come to Mount Zion and are not running or tiring toward a heavenly rest they have not reached.
+- **Love your neighbour as yourself** — Check how a person loves himself and stop where he stops; loving someone more than he loves himself puts you in trouble, and slow-boiling compromise must be refused.
+- **Debt is bondage** — Loan apps and borrowing are a satanic circle that affects reasoning and anointing; cut tastes, school and marriage expenses to what can be afforded and refuse the debt spirit.
+- **Already blessed** — Ephesians 1:3 says hath blessed, past tense, with all spiritual blessings in Christ; tithe and giving are a loving response from abundance, not a transaction to make God bless or a threat about punctured tyres.
+- **Commanded blessing** — God commanded a widow to feed Elijah, and people struggle when they have not come under a commanded blessing that compels provision.
+- **Abraham's blessing is a person** — The blessing and promise are singular, and the seed is Christ, not Isaac, land, car, children or wife; treating blessing as things breeds greed and materialism, while getting Jesus guarantees possessing things.
+- **The blessing is the Holy Ghost** — The promise of the Father poured out at Pentecost is the blessing; Jesus is the Word, spirit and life, so blessings are first spiritual and accessed by light and fellowship.
+- **Fulfil, do not compare** — Paul in chains could say I think myself happy, and Timothy was told to fulfil ministry, not succeed by material comparison; ministry is joy and fulfilment in the centre of God's will.
+- **Faith, mind and fasting** — Faith pushes blessings from spirit to natural, the mind must be renewed by daily feeding on the Word so it agrees with the one spirit joined to the Lord, and fasting subdues flesh and soul appetite.
+- **Daily bread and abundance** — Jesus provides daily, daily loading His children with benefits; Solomon's palace supply did not finish, and believers as kings and priests must drop lack consciousness for abundance consciousness.
+- **Love the brethren** — Psalm 133:1 and Hebrews 13:1 make brotherly love a way to activate the blessing: stop gossip, hatred and blogging against the church, owe no man anything but love, and walk in love as Christ gave Himself.
+- **Sacrificial giving** — Seed sowing, tithing and charity, illustrated by a young man's car seed and the preacher's wife's car seed in Kaduna, activate the blessing; nothing on earth is easy, it is sacrifice.
+- **Hindrances to the blessing** — Doubt and unbelief, illustrated by Philip's calculation at the feeding of the five thousand, delay and the Terah pattern, and a lifestyle of evil and sin hinder the blessing; a fourth hindrance was announced but not stated before the offering.
+- **The summary** — The blessing is spiritual, not physical; the blessing is the seed that Christ is, Christ is in the believer, and every other thing men pursue comes through continuous fellowship with Christ, who is the light.
+
+## Scripture references
+- 1 Corinthians 1:9
+- Matthew 6:21
+- John 1:12
+- Philippians 4:13
+- Philippians 2:9-10
+- Colossians 3:17
+- Hebrews 12:22
+- Matthew 22:39
+- Proverbs 18:10
+- Ephesians 1:3
+- Colossians 1:12-13
+- Acts 8:39-40
+- 1 Kings 17:9
+- Genesis 15:2-4
+- Galatians 3:28-29
+- Galatians 3:13-14
+- Galatians 3:16
+- Genesis 12:2
+- Genesis 15:1
+- Genesis 15:5
+- Luke 24:49
+- 2 Timothy 4:5
+- Acts 26:2
+- John 6:63
+- 2 Corinthians 5:17
+- John 3:6
+- Hebrews 11:6
+- 1 Corinthians 6:17
+- Romans 6:16
+- Matthew 6:9-11
+- Psalm 68:19
+- 1 Kings 4:22-23
+- Revelation 1:6
+- Revelation 5:10
+- Colossians 3:2
+- Colossians 3:4
+- 1 Kings 17:14-16
+- 1 John 4:4
+- 1 Peter 2:9
+- 1 Peter 1:23
+- Psalm 16:6
+- Psalm 133:1
+- Hebrews 13:1
+- Romans 12:3
+- Romans 13:8
+- Romans 13:10
+- Galatians 5:14-15
+- Titus 3:2
+- Ephesians 5:2
+- 1 John 3:1
+- John 6:7-9

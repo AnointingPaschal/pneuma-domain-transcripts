@@ -1,0 +1,65 @@
+# Notable Points — Curing Age-Long Barriers: The Roots of Delay
+Apostle Borngreat Clement · Uploaded 10 November 2026 · Preaching 17:56 – 02:08:00
+
+## Points
+- **Obedience and atmosphere** — Disobeying authority in God's house, even an usher's seating instruction, blocks blessing; sitting comfortable while the church or its representatives are criticized brings a curse, because environment and atmosphere are the arena in which the things of the Spirit work, as a nightclub secures its atmosphere with worldly music.
+- **Curing age-long barriers** — Genesis 11:30, "But Sarai was barren", is the entry point: Sarah's barrenness symbolises a system and atmosphere of delay she was born into, and the assignment of the night is to cure age-long barriers.
+- **Jesus and Christ** — Matthew 1:1 links Jesus deliberately to Abraham; Jesus is the humanity of God and Christ the Anointed One the divinity and Messianic dimension, so the church must see more than the yoke-breaking slogan of Isaiah 10:27, the Messiah Himself as a personality.
+- **Made sin for us** — He who knew no sin was made sin for us: Christ the eternal could not die, so Jesus put on man's nature, became substitute, was baptized into death, and died so believers live with His life, and that knowledge drives out sickness.
+- **Faith by hearing** — Faith cometh by hearing the word daily, filling mind and spirit so there is no space for fear, doubt, rumours or attacks; emptiness produces unbelief and running between prayer houses, and a mind full of the word lays hands on the sick without hesitation.
+- **The system of Terah** — The Genesis 11 genealogy exposes the system of Terah behind Sarah's barrenness: Abram becoming Abraham, Lot taken along in association, Terah setting out for Canaan but dying in Haran, so the journey stalled until God called Abraham out.
+- **Man is powerful** — Man is created in the image and likeness of God and, born again or not, is an ordinance on earth whose words come to pass if permitted, which is why witchcraft works and why negative utterances must not be permitted or feared.
+- **Anchor on the word** — No enchantment and no divination, and no weapon formed against you shall prosper: a life anchored by meditation on such verses is unmoved by threats, because the word already believed swallows whatever is spoken tomorrow.
+- **Do not fight men of God** — On the basis of forgiveness of sin he does not fight any man of God, for a man may kneel and obtain mercy in two minutes while you remain on the agenda; God showed mercy even to Cain, so intercede for the body and do not come between God and His children.
+- **Get thee out** — Genesis 12:1 is a hard call with no destination assured: kindred is mentality and culture surviving conversion, the father's house has something wrong in it, and Terah, in his teaching, means delay, so some things cannot happen until associations are cut off.
+- **The right step** — The steps of a righteous man are ordered by the Lord, not merely any first step on a thousand-mile journey; drop your brain, follow the Holy Spirit, bombard the mind with the word, and consecrate yourself rather than filling up on the world.
+- **A great nation, a blessing** — God promised Abraham a nation and to make him a blessing, not merely to bless him with a car or house, and in him all families of the earth would be blessed; the believer carries that consciousness instead of begging.
+- **Separation from Lot** — God was patient while Abraham carried Lot, but the next word, lift up your eyes in every direction, could not be said until there was separation.
+- **Light and delay** — The path of the just shines more and more; putting on the brake admits delay, a satanic strategy to weigh down God's agenda, and delay makes a man a wanderer and loiterer instead of a finisher.
+- **Calling things that be not** — Faith calls those things which be not as though they were, speaking to the children's room and the bedsheet as though present, and faith has substance, proved by building an oversized car park ten years before the cars came.
+- **The large picture** — God showed Abraham the stars and a nation, a large picture, not a small one; encounters with verses are promised lands, faith must rest in your own words and prophetic name, not only in witches, and sermons should be prepared beyond the local audience.
+- **A large mind** — Create space for yourself: God promised a city, not a camp, and a small mind argues over 100 naira change while morning prayer time is exchanged for money; the offering you give and the space you make reveal the size of your mind.
+- **Tithe in Abraham** — We gave tithe in Abraham before Malachi, and even the Levites paid tithes in him, so tithing predates the Law and no one should teach against it now.
+- **Possess the gate** — Thy seed shall possess the gate of his enemies: locking enemies inside a territory so they cannot come out while you operate freely is the highest form of victory.
+- **Root of delay one: environment** — Environment is the first root of delay; men ought always to pray, subduing an environment with a dominion mandate and generating angelic activity, and fasting in a resistant place draws attack because atmospheres resist.
+- **Root of delay two: association** — Company is the second root: Lot prospered in the right association, greed and wrong investment company destroy, a step of faith sends a signal, marrying and building by faith, Jacob multiplying Laban's house, and discernment of atmospheres and visitors all turn on association.
+- **Charge and combo** — When there is no time, take a quick charge, a combo of verse, tongues and confession, and clone the right environment in meetings so the atmosphere carries the blessing.
+- **Root of delay three: information** — Lack of access to right information and idea is the third root, for my people perish for lack of knowledge, and knowledge requires research.
+- **Root of delay four: helpers** — Loss of access to destiny helpers is the fourth root: Paul greeted Prisca and Aquila as his helpers in Christ Jesus, and Satan's role is to make you fight your helpers, so be sensitive and never fight helpers in society.
+- **Divine positioning** — People who carry the network of the blessing you seek open doors by their coming; Joseph positioned Manasseh and Ephraim before Jacob, and Elisha was positioned in the farm for Elijah's cloak, so come under the right network instead of wasting years.
+- **The time of the promise** — Acts 7:17: when the time of the promise drew near, attack and enemy rage increase, and that is a sign something is about to burst; multiplication and increase are the sign the promise is near.
+
+## Scripture references
+- Genesis 11:20-32
+- Matthew 1:1
+- Isaiah 10:27
+- 2 Corinthians 5:21
+- Romans 10:17
+- Genesis 1:26-27
+- Numbers 23:23
+- Isaiah 54:17
+- Genesis 4:8-15
+- Genesis 12:1
+- Psalm 37:23
+- Genesis 12:2
+- Genesis 12:3
+- Genesis 13:14-15
+- Proverbs 4:18
+- Romans 4:17
+- Hebrews 11:1
+- Genesis 15:5
+- Genesis 17:2
+- Genesis 18:18
+- Genesis 14:20
+- Hebrews 7:9-10
+- Genesis 22:17
+- Luke 18:1
+- Genesis 13:5-7
+- Psalm 34:5
+- Genesis 30:30
+- Psalm 37:25
+- Hosea 4:6
+- Romans 16:3
+- Genesis 48:13-14
+- 1 Kings 19:19
+- Acts 7:17

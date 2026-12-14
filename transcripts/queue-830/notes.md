@@ -1,0 +1,27 @@
+# Notes — Walking in the Fullness of the Blessing (Queue 830)
+
+- Video: https://www.youtube.com/watch?v=SEKUneW99BQ
+- Uploaded: 8 November 2026
+- Video duration: 03:29:33
+- Video title: SUNDAY SECOND SERVICE MEETING WITH APOSTLE BORNGREAT CLEMENT || 08 NOV || 2026.
+- Speaker: Apostle Borngreat Clement. Evidence: the title names him; before the teaching others speak of him in the third person ("As our man of God, begin to dish out the word", 00:14; "on behalf of our set man, Apostle Borngreat Clement", 28:28); he preaches in the first person as pastor of the house ("I am your pastor", about 01:18:56; "not unto Borngreat, not unto Pneuma Domain", about 01:26:33), calls Pastor Rhema Clement "my wife" (01:45:54), self-identifies as Borngreat (02:10:37, 02:32:18), names his children Pleasant and Zoe (02:50:31), and personally conducts the offering, ministration and closing. Other voices are prayer leaders, announcers, a glory-report reader, choir singers and congregational responses.
+- Teaching start: 01:15:07, after opening prayer, worship, announcements, a glory report, welcome, welfare offering, led prayer and worship, and his own led worship and prayer from 01:08:01: "I am not giving you a prayer point. I am not telling you to bind your best friend." The formal title, walking in the fullness of the blessing, is corrected to the media at about 01:55:44.
+- Teaching end: about 03:16:21, after the sermon summary: "That is the summary of my sermon. If you didn't hear anything, you want to replay the last portion. Are we ready for the offering?" Everything after is offering, singing, prophecy and ministration to individuals, declarations, closing blessing, first-timer invitation and dismissal, with no resumed teaching.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality is intelligible for the main argument but heavily garbled by music, singing, laughter and Nigerian English in names, places and rapid asides; 129 [unclear] markers remain, listed in corrections.md.
+
+## Skipped segments
+
+- Audience responses throughout ("yes sir", amen, applause, laughter, shouts, call-and-response) omitted; teaching sentences retained.
+- 00:00–01:05 opening led prayer; 01:05–11:47 praise and worship; 11:47–19:46 announcements; 19:46–27:53 glory report testimony and sealing prayer; 27:54–29:58 first-timers' welcome and choir song; 29:58–36:00 welfare offering and worship; 36:00–42:49 led prayer points; 42:49–01:08:00 worship singing.
+- 01:08:01–01:15:06 led worship, thanksgiving prayer, declarations and prophecy before the teaching; 01:15:45–01:16:06 prayer closing; brief media, screen and clap instructions at about 01:17:47, 01:18:09, 01:21:04 and 01:22:17.
+- 01:34:24–01:34:35 led prayer; 01:35:42–01:36:23 singing; 01:38:41–01:39:24 media and phone management; embedded declarations at 01:44:14, 01:48:14 and 01:52:14; 01:54:06–01:54:19 debt prophecy; 01:55:19–01:55:38 singing; 01:58:10–01:59:59 promotion and commanded-blessing prophecy; 02:00:02–02:00:12 crowd settling; 02:01:07–02:01:35 commanded-blessing prophecy; 02:05:54–02:06:44 "Abraham's blessings are mine" singing and crowd management.
+- WhatsApp and status banter about 02:17:54; sickness-wealth declaration 02:19:19–02:19:27; media scolding 02:21:38–02:22:18; rebukes at 02:24:40 and 02:26:06; missionary song singing 02:25:03–02:25:23; led declarations 02:32:15–02:32:33, 02:35:48–02:36:03, 02:43:17–02:44:13 and framing 02:45:15–02:45:51; prophecy and healing declarations 02:33:09–02:33:24 and 02:42:33–02:42:37; crowd call 02:38:39.
+- Singing and dancing tail 02:50:00–02:50:09; led declarations and singing 02:52:29–02:53:00, 02:53:47–02:54:06 and 02:54:44–02:55:20; media aside 02:56:47–02:56:56; first-time-visitor banter 03:04:55–03:05:27; prophetic declaration 03:09:48–03:10:11; laughter and singing 03:13:08–03:14:00; tomorrow-meeting announcement and delay declaration 03:14:59–03:15:15; offering call 03:15:18–03:15:40.
+- 03:16:21–03:29:29 offering, singing, prophecy and ministration to individuals, corporate declarations and closing blessing, first-timers' altar call and dismissal.
+
+## Gaps and uncertainties
+
+- 129 [unclear] markers, mostly proper names, place names and short phrases swallowed by music and laughter, concentrated in 01:30:00–03:16:00; no main teaching argument depends on them. See corrections.md.
+- Reference notes: Ephesians 6:19, Colossians 3:15, 1 Kings 1:24-30 and Isaiah 25:7 occur only in skipped led prayer before the teaching and are not listed; Deuteronomy 28:12 occurs inside a skipped debt prophecy and is not listed; Philippians 4:19 occurs only in a skipped led declaration and is not listed; Amos 9:13 and Psalm 23:6 occur in closing prophecy and blessing and are not listed. 1 Corinthians 1:9 is once mislabelled 2 Corinthians 1:9 and the true reference is kept. Romans 13:8 is quoted without its reference being named; Titus 3:2, John 6:7-9 and Colossians 1:12-13 in the summary are quoted in substance without the reference being named.
+- Hindrance number four was announced at about 03:15:15 but never stated before the offering; the teaching records that rather than inventing it. The Abraham and Terah chronology is retained as preached.
+- Chunk joins at 01:30:00, 02:10:00 and 02:50:00 were checked: the Christos teaching runs into the minister in a new land, the Abraham's-blessing song analysis runs into the song having been in the system, and the love-feeding teaching runs into hiding under religion and loving the brethren, with no duplication at any join.

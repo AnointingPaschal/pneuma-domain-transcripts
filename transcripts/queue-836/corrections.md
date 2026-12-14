@@ -1,0 +1,121 @@
+# Corrections / uncertain decodes — Queue 836
+
+Caption quality is intelligible for the main argument — the celestial and terrestrial bodies of 1 Corinthians 15, maximizing the prayer season, the first and last Adam, praying from heaven to earth, and Romans 6 dead to sin — but garbles names, place names, Greek words and rapid asides. Every sentence was decoded and corrected; scripture quotations were completed from the verses quoted. 52 [unclear] markers remain where words were truly unintelligible; none carries the teaching argument.
+
+## Significant decodes and uncertainties
+
+- ~29:47–29:52 "you are not here for those that are…" — broken opening sentence; rendered with one [unclear].
+- ~30:00–30:04 "when we pray as you see me worship if you are really so…" — rendered with one [unclear]; sense (singing prepares hearts for the word) is clear from the next sentence.
+- ~31:09 "the benefit which God said the structure is not yet known" — kept close to the spoken words; exact sense uncertain.
+- ~33:31–33:36 "they will gossip it from there to UNM, from UN to market" — place names unintelligible; two [unclear] used.
+- ~34:16 "I will continue in the suka" — final word unintelligible; one [unclear] used.
+- ~35:43 "bulkanizer" decoded as "vulcanizer" (roadside tyre repairer), fitting the list with "that woman selling pepper" — fairly confident.
+- ~36:40 "it has to be rega…" — word for loud/shouting prayer unintelligible; one [unclear] used.
+- ~37:56 "the internalation of redemption" decoded as "the internalization of redemption" — moderately confident.
+- ~39:00 "men are scar" decoded as "men are scum" (divorcee marriage-preacher context) — moderately confident.
+- ~39:38 "I'm talking from a pedestrian tonight" rendered "talking from a pedestrian level tonight" — sense (basic/simple level) fairly clear.
+
+- 40:25 "look at alli" — a fairer person's name/example unclear; rendered generically.
+- 40:35–40:41 bleaching aside ("refer me and look back… my hand know that") — partly garbled; kept only the clear sense.
+- 40:50 "bigger than testimony" — shop name unclear; marked [unclear] in draft.
+- 41:56–42:06 Enugu headlamp illustration opening ("headland go up", "must come back to relax yourself") — decoded as headlamp going off; one clause marked [unclear].
+- 42:14 "pass with my healers" — vehicle type unclear; marked [unclear].
+- 43:48 "it's not just a correspondent" — decoded as "not just a matter of saying".
+- 44:20 "Euroba" decoded as Yoruba; song composer unnamed.
+- 45:49 "pastor Mo" — name unclear; rendered "another pastor".
+- 46:00 "church of the enter" — unclear; marked [unclear].
+- 47:49 "Genesis 27" decoded as Genesis 2:7 (the verse Paul quotes in 1 Cor 15:45).
+- 49:59–50:11 / 50:28–50:39 Acts reference: preacher says "act one / chapter one" for Peter's Pentecost quotation (Acts 2 in the Bible); draft avoids pinning the chapter number — parent may restore as spoken.
+- 52:05–52:08 "collecting money… that is genuine if he's free" — garbled; clause marked [unclear].
+- 55:07–55:18 names list (woman's name, Moses/Musa, Ibrahim/Abraham) — partly unclear; one [unclear] retained.
+- 56:36 "meat pie is from Chitties" — brand unclear; marked [unclear]; "Chicken Republic" clear.
+- 58:52 "his emphasis is not life" — unclear contrast; marked [unclear].
+- 01:00:15–01:00:26 imitated cries ("jubilee", "book of bong grace", "Prophet Cussy") — names garbled; marked [unclear].
+- 01:01:21 "Dr. A chupan" — name unclear; marked [unclear].
+- 01:01:50–01:02:03 barefoot/prophetic passage — partly garbled; two [unclear] marks.
+- 01:03:29 airport papers clause — partly garbled; marked [unclear].
+- 01:06:16 Greek word for celestial ("espanos", likely epouranios) — marked [unclear] rather than guessed.
+- 01:07:06 "personal post… property that you had without damic nature" — decoded as personal property with the Adamic nature; one [unclear].
+- 01:08:26 "E translation" — translation name unclear (possibly EasyEnglish); rendered "another translation".
+
+- ~01:10:45: "preach the Bible cure Eden" — decoded as "it is the gospel that preaches the Bible"; following words dropped as garble before "Go back to Ephesians chapter 2."
+- ~01:13:05: Greek word rendered "espirano" by the preacher (also ~01:29:17); kept as spoken, glossed by him as spiritual/heavenly. Likely his rendering of a Greek term for heavenly/spiritual.
+- ~01:13:34–01:13:40: "we billonians… talk your call your name" — decoded as billionaires/colleagues joke; exact wording uncertain.
+- ~01:16:58–01:17:19: red light moving in sky / travelling figure — several words unintelligible; sense (witchcraft travel, stretch hand in Jesus' name) clear.
+- ~01:17:26–01:17:43: "halist" figures and binding/loosing aside — partially garbled; decoded in sense.
+- ~01:18:20–01:18:34: "we don't spend knowledge for you… what I'm legit to you of God" — decoded in sense as not withholding knowledge / teaching of God.
+- ~01:19:06–01:19:15: Coca-Cola / Nigerian Breweries / Hero company comparison — brand names as heard.
+- ~01:21:14–01:22:27: yam-digging illustration — details (sack, knife, six yams, scorpions, white growing edge) decoded in sense; some phrases garbled.
+- ~01:23:25–01:23:33: "light that have entered… set to your own… freezer" — decoded in sense.
+- ~01:24:08–01:24:52: Pastor Dennis truck-driving illustration — several phrases garbled ("any car come to my handra"); sense retained.
+- ~01:25:53–01:25:57: "scent… unscent him" — decoded as "saint… unsaint him" from context.
+- ~01:26:36–01:27:16: weak/sleepy prayer and "mechanical jingoism" — decoded in sense.
+- ~01:27:45–01:27:49: "we existed Daniel Jesus have not died" — decoded as existing/seated with Christ contrasted with Daniel's era; exact wording uncertain.
+- ~01:29:34–01:30:34: land-sale story — "anybody from my menu will stand at my gate" opening dropped as garble; "Zulu from South Africa" as heard.
+- ~01:31:11–01:31:15: witches who "press people" / bodies phrase garbled.
+- ~01:31:52–01:32:05: eating-rice-in-dream dialogue ("admit it… add") — partially garbled, sense retained.
+- ~01:32:59–01:33:21: handkerchief/oil satire — "one or two mid days," "ninety days," price 33,000 as heard.
+- ~01:33:32–01:34:24: song-owner illustration, "Mama Bello" as heard; closing clause garbled.
+- ~01:34:45–01:35:08: "Howbeit… fought with King James in Enugu" — decoded in sense.
+- ~01:36:40–01:36:51: another-translation reading garbled ("I tear me first… heavenly bodies").
+- ~01:37:12–01:37:24: translations/English confusion passage partially garbled.
+- ~01:38:24–01:38:39: "colloquial English… holiness-ised the book" decoded in sense.
+- ~01:38:54–01:39:19: "physical life comes first" rendering of v.46 in a simple translation; exact version unnamed.
+
+- 01:41:43 — "chapter like" before "you have never understood who you are": rendered without the fragment.
+- 01:42:43–01:42:46 — "He just and go your way": rendered "Just deal with him and go your way."
+- 01:43:04 — "Thank God I'm online": could be "on line"; kept as "online."
+- 01:43:21 — "you should one up go and press": rendered "wake up and go and press."
+- 01:43:35 — "go and press and rep": rendered "go and press her, and return."
+- 01:44:48–01:45:26 — SUV/kidnapper illustration heavily garbled ("borrowed messages of a woman of god / my wife messenger was so neat green / you don't think of a million"): rendered conservatively with one [unclear]; silver gun/eight bullets, pharmacy kidnapping message, huge woman and spiritual-body resistance retained as heard.
+- 01:45:35–01:45:41 — "I know the will be strand / some dimension I've stayed in religion": rendered "some will be stranded by this dimension. We have stayed in religion for so long."
+- 01:45:47 — "from that Frank area": kept as heard; may be a place name.
+- 01:46:04–01:46:10 — "CONFUSING / they traveling to go and h you see that thing going say… do like sh": rendered as travelling to harm somebody, rebuking in Jesus' name with a gesture.
+- 01:46:29 — "labor shatter that mean you can go to the headquarter": rendered as going to headquarters to check the system/transfer record.
+- 01:47:04 — "man is not a univer. We are multiverse": rendered "Man is not a universe; we are a multiverse."
+- 01:48:12 — "where they are biting themselves with King James": rendered "beating themselves with King James" (i.e. struggling with the reading).
+- 01:48:58 — "byproduct of the fallible": rendered "by-product of the fall."
+- 01:52:10 — "even the internal past": rendered "even the internal part."
+- 01:52:23 — "five bag of smell": rendered "five bags of cement" (context: plaster your house in heaven).
+- 01:52:33 — "every look and carry is looking down on us": left [unclear].
+- 01:52:45 — "Is it Jul or PW?": rendered "Julius Berger or PW?" (Nigerian construction firms; context: who is building/plastering in heaven).
+- 01:53:22 — "when you are trusting him pock your wall": omitted as unintelligible fragment.
+- 01:53:43 — "your fear of your knowing": kept close to audio wording.
+- 01:54:31–01:54:36 — "the next time an 80 president governor nonsense": rendered "The next time any president, governor, nonsense…" (the "80" fragment dropped).
+- 01:55:44–01:55:50 — "IF YOU ARE FROM ADOBALA… children from ADOBALA": rendered "Ado" (place name uncertain; Imo retained as heard).
+- 01:56:20 — "have changed. Oh, he say is now Lord and Savior": rendered with Acts 2:36 wording "Lord and Christ."
+- 01:57:08–01:57:17 — Peter/Luke/Acts introduction garbled ("hearing him to Luke wrote out act of apostle he said lie"): rendered as Luke recording Peter's sermon.
+- 01:58:31 — "Genesis chapter 29 say the Lord God": rendered Genesis chapter 2 (verse 7 context).
+- 01:58:52 — "Greek word K C H Hebrew word C H Y": rendered Hebrew "chay," plural lives.
+- 02:00:57 — "is he jump or persuade me": left partly [unclear].
+- 02:01:27 / 02:01:35 / 02:01:48 — "Espiranos/Espirano": rendered "epouranios" (Ephesians 1:3 heavenly places).
+- 02:03:33 — "take things from the world": kept as heard; sense may be reclaiming lordship language from the world.
+- 02:06:00 — "you are talking neckly brother": left [unclear].
+- 02:06:41 — "we are improvement over the earth Adam who not me are you but God didn't do renovation": rendered "we are not an improvement over the earthy Adam. God didn't do a renovation."
+
+- 02:10:56–02:10:58 — "the heavenlies which is the espiran": decoded as "the epouranios" (the Greek for "heavenly/heavenlies"). Plausible but not certain.
+- 02:11:22–02:11:30 — "we are not of God, we just surrender that we are different": the middle is garbled; rendered with an [unclear] rather than guessed. Sense appears to be a joking concession that they are different.
+- 02:12:47–02:12:51 — "Is it clear to you... God cannot lie to be thinking of you? Is it possently": unintelligible tail; [unclear] used.
+- 02:13:06–02:13:08 — "hacking is your effort, you keep some rules then you shall be above": decoded as "In that other way, it is your effort: you keep some rules, then you shall be above." The opening word is uncertain (possibly a reference to the law).
+- 02:13:21–02:13:26 — "appreciation to it creep the functionality in you": decoded as "appreciation of it create[s] functionality in you." Uncertain verb.
+- 02:14:28–02:14:36 — "Terrestia... celestial body is a consciousness": decoded as terrestrial/celestial body contrast; the exact sentence joins are reconstructed.
+- 02:16:44–02:16:50 — "but YOU WERE NOT LIKE THAT mean he oh": fragment dropped as unintelligible; the surrounding teaching is complete without it.
+- 02:17:32–02:17:35 — "judge them from your hey I'm is serious": decoded as "judge them from your place. I am serious." Uncertain.
+- 02:21:54–02:22:26 — Elijah/Elisha aside: "that day farm... doubting hief an apron... hair the attachment on your head is current lights tonight": decoded as Elisha on the farm, doubting a handkerchief/apron from Paul, and the attachment "carrying light tonight." Last phrase uncertain.
+- 02:23:07–02:23:27 — 2 Timothy reference and "kickstart you and you know the gospel by the tip of your...": reference decoded as 2 Timothy (instruction in righteousness); tail dropped.
+- 02:23:35–02:23:47 — "not under Bhari but under Tinibu": decoded as Buhari/Tinubu, the former and (in his illustration) current Nigerian presidents. Names spelled as the public figures'.
+- 02:24:26–02:24:31 — "YOU WERE quitting from it in resurrection": decoded as "You were quickened from it in resurrection."
+- 02:25:36–02:25:42 — "in life now which is a topology of light": decoded as "the realm of light." Uncertain word.
+- 02:25:48–02:25:52 — "kingdom of the church" in Colossians 1:13: corrected to the scriptural "kingdom of His dear Son."
+- 02:26:28–02:26:31 — "Do you live in a left that...": fragment dropped as unintelligible.
+- 02:27:58–02:28:01 — "It's just a sin": decoded as "It is just a symbol" (of baptism). Uncertain.
+- 02:28:18–02:28:20 — bread in tea "the bread has come alive": decoded as the bread taking in the tea (saturation point of the baptizo illustration).
+- 02:30:19–02:30:56 — Roman "body of sin" corpse punishment details (exhuming, measuring height, maggots entering the convict): decoded as his sermon illustration; note the internet reading he then had read aloud (02:32:42–02:33:22) itself calls this a popular tradition/sermon illustration and the phrase a metaphor, and both layers are kept in the draft as he presented them.
+- 02:31:40–02:31:44 — "carry Bible and doors and be talking rubbish": decoded as "carry the Bible and be talking rubbish on the go." Uncertain middle.
+- 02:35:28–02:35:47 — "death had no moreness": decoded from Romans 6:9 as "death hath no more dominion over him."
+- 02:36:39–02:37:14 — the dead man's two favourite things illustration ("a wrap of [unclear] and a woman... corpse in a glass and a live virgin naked by his side and he go rap with matches watching"): heavily garbled. Rendered in substance (a corpse does not respond to its former favourite food or to a naked woman placed by it) with one [unclear]; the "matches" detail could not be decoded and was not guessed.
+- 02:37:58–02:38:02 — "I'm dead to neph that take my time": the thing named is unintelligible; [unclear] used.
+- 02:38:03–02:38:12 — "co stone ice cream... become addition... cough until you nearly there": decoded as Cold Stone ice cream, addiction, and coughing on the first spoon.
+- 02:42:40–02:42:54 — "English move you in the I' have not moved easily... polyistic. Your Bible the people doing the feast all of them received the Holy Ghost. No": decoded in substance as English/labels moving people while he is not easily moved, and the Bible not saying all feast-keepers received the Holy Ghost. One garbled word dropped.
+- 02:43:09–02:43:16 — "What the Holy Ghost had to do today [unclear] popular than the Holy Ghost itself him and chase him out of the church continue with it": decoded as the name/denomination becoming more popular than the Holy Ghost, chasing Him out and continuing with the form. Uncertain joins.
+- 02:45:57–02:46:10 — "No coven no halist will drop anything like bow down the ground and then you match it your legs swell up. All those thing that people they say my child kill nothing": decoded as no coven/[unclear] dropping something on the ground for you to match (step on) so your legs swell; "my child was killed" claims do not apply. One [unclear] retained.
