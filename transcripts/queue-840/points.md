@@ -1,0 +1,101 @@
+# Notable Points — The Prayer Season and Divine Positioning
+Apostle Borngreat Clement · Uploaded 22 November 2026 · Preaching 02:06:02 – 03:55:23
+
+## Points
+- **The prayer season, part two** — The teaching resumes with a recap of the two dimensions a believer can pray from: the celestial realm and the terrestrial realm. Most believers pray from the terrestrial and expect a celestial result, and that, he says, is an error; praying from the spirit, which is celestial, gets a celestial result.
+- **An apostolic teacher teaches everything** — He is not a social media pastor: God raised him as an apostolic teacher, so he teaches his announcements and teaches the prophetic even while prophesying. Those waiting for a special teaching segment may sit for thirty years and know nothing, while three careful months around him can equip a person, because the things of the Spirit are transferred through teaching and the last time is already here.
+- **Enemies must gather, but not by God's agenda** — Witches ganging up in the ministry is not a prayer point to reverse, because Scripture says they shall surely gather, but not by God, and whoever gathers against you shall fall. Never pray not to have an enemy; once the gathering is not God's agenda, God scatters it, and no armoured car or security detail can secure an atmosphere they do not understand.
+- **Protection rests on the blood and the covering** — When the angel of death passed over the houses in Exodus, he did not come in to check who was righteous; he saw the blood on the doorposts and passed over, even over a quarrelling husband and wife. Being kept is therefore not proof of personal saintliness but of being under a covering and of the grace of the gospel.
+- **Know who you are** — Jesus came out to those looking for Him and said, "I am he," and Christ is now in the believer, so they cannot simply lift and carry such a person away; the God inside is too weighty. Physical things and money have a limit, but the born-again believer has eternal life and must come up into knowledge of who he is.
+- **The created spirit in the formed body** — There are celestial bodies and terrestrial bodies: the treasure, celestial, is deposited in an earthly, terrestrial vessel. Genesis 1 shows God creating the spirit man in His image, and Genesis 2 shows Him forming the earthly body as a container, because the created spirit needed a body of the earth to function on the earth.
+- **Spirits operate through permitted bodies** — For a demon to keep operating in a village there must be a body hosting the masquerade spirit, with children interned and coached to graduate into the bigger masquerade, and a wicked aunty initiates the next generation before she goes, so burying a witch does not end the line. That is why believers must fight the good fight of faith and pray always: spirits have no legal right on earth and legalise themselves only through permitted bodies.
+- **Seek what makes a man, and stay under the anointing** — Sometimes there is an anointing you go under and stay there for days; arrogance makes a person want to stand up at once. In the Hagin illustration, visiting ministers asked for magazines, books and favour, but Pastor David asked for whatever made Hagin Hagin, stayed behind, and was touched and passed out — he sought anointing, not a handkerchief, and such men are still hungry.
+- **Humility, and never fight your helpers** — Humility takes a man far, and fighting anybody who is a blessing to you is a battle you can never win. Life is spiritual, not physical: certificates, PhDs and buildings are physical achievements, something higher is coming, and expecting that higher thing keeps a person humble and accessible.
+- **Integrity with money and respect for men of God** — He does not go to people's houses to collect envelopes of dollars or a tithe kept for him on campus; if the money is his, it will be brought to him, and what is for God should be dropped on the altar or sent electronically. Chasing such gifts loses integrity, and there is more coming than money can give.
+- **Life is spiritual, not a matter of money** — Having money does not mean a house gets built or an investment survives; banks liquidate and schemes crash while people explain and get tired. The daughter who borrowed four million from LAPO and put 3.6 million into a one-week-return investment that crashed was operating terrestrially, whereas the Isaiah 46:10 realm, declaring the end from the beginning, already knows how a matter will end.
+- **Position is not spiritual capacity** — Saul was on the throne and afraid of Goliath, while David, a civilian shepherd in the bush who had killed a lion with a stick, was not afraid of the giant. Popularity and office are terrestrial; what matters is spiritual capacity, and the believer receives the Spirit by the word and sustains the word by the Spirit.
+- **Men who know God** — The Zaria Baba, threatened with two weeks to vacate his church premises, presented the letter to the Lord, was told to relax and prepare his midweek sermon, and the threatener was arrested the next day and held through Buhari's time, then released after the Baba prayed for him. Such men have related with God and are not interested in keeping an anointing to make God work by mercy.
+- **There are people you don't touch** — Pneuma Domain followers, their businesses, lives and children are not to be touched. He does not chase chairmen and governors for appointments, because a prophet's office is not voted in and lasts till eternity; it is better that they rise with joy to receive him than that he compromise his office looking for them.
+- **Discipline and self-respect** — Professors should not talk anyhow or beg and quarrel over soup and meat in public; character can disgrace a man. He disciplines himself with fasting so food cannot get his attention, refusing heavy coolers before preaching, because a light brain that swallows three wraps of pounded yam will plan to sleep instead of minister.
+- **Divine positioning: the one person** — The second point is divine positioning from Genesis 48: Jacob was sick and about to die in Egypt, and one person told Joseph, "Behold, thy father is sick," and Joseph immediately took Ephraim and Manasseh, his sons by an Egyptian wife, who needed to be subscribed in by the prophet Jacob. A grandchild took a blessing the elderly ones missed, through availability and proximity, and there is always one person God puts in your life, so stop wasting your destiny on many people.
+- **Horizontal friendships can replace the vision** — Some are divinely positioned in the ministry for ten years yet fight every day, because they have networked horizontally until church friends matter more than the pastor and the vision that brought everyone together. Until their eyes open to see spiritually why God sent them there, they remain stagnant, distracting themselves in the very place they risked a dangerous road to reach.
+- **Choose God, not gold; the Word, not the world** — The covering under God is more secure than gold outside God, and the difference is the letter "l" introduced by Satan's lie: "word" became "world" in the garden, though in the beginning was the Word. Believers stand against the lies by staying in the truth, for being set free at redemption is not the same as daily making yourself free from ignorance through teaching.
+- **Angelic announcers and guarding your story** — One went and told Joseph his father was sick, and one went and told Jacob his son Joseph was coming, though they were in different towns; these are angelic announcers, and there must be one who defends your cause. By contrast, emotional people tell everybody their whole story within days looking for sympathy, then wonder at the gossip they themselves supplied.
+- **Angels are powered by light** — His son in Canada, held at the airport over a fake admission, was told to put bare feet on the ground while an angel was sent; armed robbers around a house in Akwa Ibom were sent away the same way. Angels are light beings, so there must be a corresponding light of revelation in your soul to power them, and the occult's light-and-sound system is a fake copy of the sound from heaven at Pentecost.
+- **Men who cannot be killed easily** — Some men have made sacrifices that match their heads in the realm of the spirit, so no background force can silence them, while others only promise a seed after the contract and get nothing. Enter the office with tongues and let something shake, because as your mouth shakes, the organisation shakes.
+- **Wisdom is profitable to direct** — A friend's first international outing nearly ended at Ghana immigration over a card, while he himself, wearing his clerical collar during COVID, was waved through with honour and told to stay longer and bless the people. Wisdom, and the angel going ahead, is how nations are touched without struggling and explaining.
+- **Know the gate of your parents** — He detected his mother's gate two years ahead, collected her prayers, and when the call came he drove her to hospital himself, timing in the spirit, and received her blessing utterance before she passed. There are gates of blessing on earth in aged parents, and those who insult elders and call them witches miss what is at that gate.
+- **The bone of the saint** — Joseph charged that his bone not be left in Egypt, and Moses carried it out; Jacob's body was escorted by Pharaoh's army to burial in Canaan. Bone is life, strength, dominion and communication — a bone taken out of Adam brought Eve, and dry bones in Ezekiel's valley came together into an army — while bones kept traditionally are an antenna to a familiar spirit. Jesus came through a stained lineage and famine yet unstained, so background is no excuse.
+- **From background to front-up** — Stop rehearsing your background and create a front-up for your children: force unity among them now, bond even with one child, and do not let affliction rise the second time. In his house the children, including Faith, refused school to stay around a sibling's birthday, and wives must promote their husbands to the children rather than paint a wrong picture of their covering.
+- **Invoke testimony before you ask** — Jacob did not rush to bless Joseph's sons; he first invoked testimony, recounting how God Almighty appeared to him at Luz in Canaan and promised to make him fruitful and give the land to his seed for an everlasting possession. The order of prayer is to worship and tell how mighty God is first, not to wake up complaining and calling Holy Ghost fire on enemies.
+- **Carry what is written as "God told me"** — If you did not hear Him directly, check what is written and claim it as yours: head and not the tail, no weapon formed against me shall prosper, my path shines more and more, by His stripes I am healed, I shall live and not die. As the word of God grows in a person and in a city like Nsukka, audacity changes, and those under such a covering cannot stay timid.
+- **David's water and Jesus tasting death** — David refused the water his men broke through enemies to fetch, calling it their blood and pouring it out as a Melchizedek priesthood act, for poured water is blood in the spirit and heaven accepted it. On the cross Jesus said "I thirst," was given vinegar, and tasted it, completing a dimension of that typology; animal blood used as a charm cannot approach a believer who changes his belief system.
+- **Ephraim and Manasseh subscribed in** — Jacob finally accepted Joseph's Egyptian-born sons, saying "They are mine" as Reuben and Simeon, substituting the grandchildren for the senior sons and raising them to their father's level in Jacob's queue, while any later children would remain under Joseph's line. This is divine positioning, and the season has come where fathers and sons do ministry together.
+- **A genuine prophet is not a joke** — A bishop who had one daughter was told God was giving him a family structure of two boys and three girls, protested that one girl was enough for the nations, and on returning home his wife conceived triplets. Prophetic words of that order are not entertainment and should not be treated casually.
+- **Jubilee: loud, and lasting** — In Leviticus 25 the Jubilee trumpet is to be loud and to last, and that is the season entered: the Jubilee word will land everywhere, be loud, and things will be lasting. He is being taken to preach the IGC sermon and return, having a taste of the glory that has come.
+- **The cloak ministered to Elisha** — Elijah threw his cloak on Elisha ploughing with twelve yoke of oxen and walked away, because the voice of God that spoke on the mountain had entered the cloak, and Elisha knew to slaughter his oxen and follow without Elijah standing to talk. A handkerchief that has contacted the prophet carries intelligence, as handkerchiefs and aprons from Paul and Peter's shadow healed the sick.
+- **Become the network** — There is a level where you look for a network and a level where you become the network. Divine positioning is one of the ways of maximising: align yourself, take permission and sit under the forty days rather than waiting for the last day to tap anointing, for anointing is not wine and does not operate randomly or by smartness in the things of the spirit.
+- **Repeated stories transfer blessing** — Jacob told Joseph again how Rachel died on the way from Padan, a little way from Ephrath, though she had cost him fourteen years in Laban's house. Do not dismiss an elder's repeated painful story with "I have heard it before," because in the midst of that story blessing is being transferred at the gate.
+- **Jacob heard; Israel strengthened himself** — One told Jacob, and Israel strengthened himself and sat up: weakness is Jacob, but the God-deposited identity is Israel, so when you meet a man's Jacob, wait for his Israel. Jesus is the human, Saviour name, the way and the door, while Christ is the messianic, undiable divinity realm, the room; believers are deposited in Christ, and Christ is hid in God, so Satan cannot open God to reach the new creation.
+- **The hair grows again** — As Papa said, only Samson's hair was cut, not his head, and hair grows again; likewise a business attacked years earlier will grow again because the person is alive and higher than the business. Spiritual sight, as when Elisha's spirit went with Gehazi to Naaman, sees despite physical blindness, and every evil agenda shall not stand, neither shall it come to pass.
+- **A shift to revelational education** — As a man shifted from vehicle industrialisation to academics because a generation must keep giving birth and children must go to school, so there is a shift in the body of Christ: God is raising apostolic teachers who hold the mic and deposit something in the spirit to raise giants, not merely wait for power to move.
+- **Israel beheld, and hands must touch** — Jacob's eyes were dim, yet Israel beheld Joseph's sons, having named them in the spirit before seeing them physically, and still said, "Bring them near unto me," kissed and embraced them. Spiritually released blessing still needs physical touch, so streaming online is no substitute for coming to physical church, and when elderly parents see a grandchild and thank God they are still alive, they are at the gate and their blessing utterances must be secured.
+- **Ordinances, not only revelation** — Anyone who has knelt and had hands laid on him must not fight that covering or set up against its customers, but apologise fast, because these are ordinances and ignoring them gives room to familiar spirits. Many know revelation and do not know ordinances.
+- **The crossed hands: the younger overtakes the elder** — Joseph positioned his sons by seniority, but Jacob crossed his hands, and when Joseph protested, Jacob said, "I know," because it was an ordinance in their lineage: the two trees in the garden, Cain and Abel, Ishmael before Isaac, Esau and Jacob, and Zara and Pharez in Judah's house. The younger overtaking the elder was what Jacob transferred to Ephraim and Manasseh.
+- **Inherited heart or inherited bitterness** — His anointing came from his paternal grandmother, a joyful woman whose heart was free and who could keep nobody in her heart; a good heart can be inherited, and so can bitterness from grandparents, which is why some relationships cannot last. Know the gospel and be calm.
+- **Jubilee is rest and the finished work** — In Jubilee Israel did not farm but entered rest, because God had given three or four years' harvest ahead; likewise Jesus went to the cross and brought believers into His rest, and the Holy Ghost came at Pentecost, the fiftieth celebration, fulfilling the prophetic typology. Everything points to Jesus, and at IGC hearers will begin to see Jesus in everything.
+- **Believe in your seed** — Do not give to God carelessly; ask for something tangible as you sow, and end the year with a sacrifice, like the Shiloh sacrifice, that breaks you into a new system under a ground you believe in. Blessing is not merely gift, anointing or being a pastor; he sows into the kingdom and into ministries such as Christ Embassy, where partnership in millions is a privilege, not a need of a ministry dealing in hundreds of billions.
+- **Consistency, love, and crossing the seventh month** — Partnership is not offering: start from five hundred or one thousand naira monthly, or whatever your level allows, and make it regular, for the beauty is consistency, not one heavy seasonal seed. Love God and love people, partner also with widows and orphans, and cross the seventh month still consistent, and you cannot be poor again; the inconsistent giver rises and falls with no spirit even afraid of him.
+
+## Scripture references
+- 1 Corinthians 15:40
+- Isaiah 54:17
+- Exodus 12:13, 23
+- 2 Corinthians 4:7
+- Genesis 1:26-27
+- Genesis 2:7
+- 1 Timothy 6:12
+- Luke 18:1
+- 2 Corinthians 4:18
+- Isaiah 46:10
+- 1 Samuel 17:11, 34-35, 40
+- Acts 4:29
+- Genesis 48:1-2
+- John 1:1
+- John 8:32
+- Genesis 48:12-14, 17-19
+- Acts 2:1-2
+- Ecclesiastes 10:10
+- Genesis 48:3-4
+- Genesis 50:24-25
+- Exodus 13:19
+- Genesis 50:6, 9, 13
+- Genesis 2:21-23
+- Ezekiel 37:7-10
+- Nahum 1:9
+- Genesis 48:7
+- Deuteronomy 28:13
+- Proverbs 4:18
+- Isaiah 53:5
+- Psalm 118:17
+- Acts 19:20
+- Hebrews 2:9-10
+- 2 Samuel 23:15-17
+- John 19:28-30
+- Leviticus 25:9-10
+- 1 Kings 19:19-21
+- Acts 19:12
+- Acts 5:15
+- Genesis 48:5-6
+- Genesis 29:20, 27-28
+- 2 Corinthians 5:17
+- Colossians 3:3
+- Judges 16:22
+- 2 Kings 5:25-27
+- Isaiah 7:7
+- Genesis 48:8-11
+- Genesis 2:9, 3:6
+- Genesis 4:8
+- Genesis 21:12
+- Genesis 25:23
+- Genesis 38:28-30

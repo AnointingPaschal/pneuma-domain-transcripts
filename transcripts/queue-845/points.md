@@ -1,0 +1,65 @@
+# Notable Points — Maximizing the Prayer Season by the Holy Spirit
+Apostle Borngreat Clement · Uploaded 30 November 2026 · Preaching 46:41 – 03:23:27
+
+## Points
+- **Maximizing the prayer season** — IGC is not only four closing days with a guest minister; it is a prayer meeting that started in August, with ninety days and forty days of gym-tonguing, and teaching is given so people know how to maximize a season of God before them.
+- **Seasons unrecognised** — There are seasons of rising, marital settlement and prophetic business; in a business season the village demon fights customers, and the answer is strategy, smiling and relating with customers, for one customer quarrelled with is a potential ten thousand customers through recommendation. Relationship must be a priority, for quarrelling over bucket and water in a compound will stop a person from destiny.
+- **Seasons and their battles** — A season of rising, a building phase of a career and a season for marriage each carry a fight; something fights the season, and attention must stay on the vision rather than on insult, mockery or distraction.
+- **The shepherd smitten** — Any attack on a man of God is not about the man, for Satan cannot reach the sheep without striking the shepherd, yet people quote the verse and help Satan in that season. God prepares a table in the presence of enemies, and the distracted abandon the table to pursue the enemy.
+- **A positive pattern** — Against generational curses and evil patterns, the path of the just shines more and more; God designed daily manifestation, and consistency makes blessing a pattern against a daily resistance in prayer.
+- **Divine positioning and seed** — Blessing was embedded from Abraham through Isaac to Jacob, from the first prophecy that the seed of the woman would bruise the serpent's head, fulfilled in Mary, and in Abraham's seed all nations are blessed; everything in God's ordinances begins with seed. Jacob positioned Ephraim and Manasseh as his own sons, and Elisha positioned himself at the farm, so in the forty days positioning matters and Satan attacks by making a person miss the service where the utterance comes.
+- **Point three: rely on the Holy Spirit** — To maximize a prayer season, rely on the ministry of the Holy Spirit. Brokenness belongs here too: a man who can still say sorry is a broken man, and learning to say sorry avoids many disappointments.
+- **Zechariah 4 and the two olive trees** — The lampstand with seven lamps and pipes, supplied by two olive trees, is a symbol and typology of the Holy Spirit for prayer; olive in the old covenant served healing, consecration and temple oil, but in the New Testament the Spirit supplies. Zerubbabel the governor is kingly and Joshua the high priest is priestly, and Revelation 11 shows John seeing the same two olive trees.
+- **The word above encounters** — Encounters must not replace the word, which is settled for ever and cannot lie; nothing should separate the believer from the love of God, not heat, skin or comfort, and God prevents the harms people run from.
+- **The mountain and grace, grace** — Zerubbabel faced a mountain of debt and a stalled temple, as hearers face mountains, but God has already done it in the New Testament church; the headstone comes with shouts of grace, grace, John 1:16 grace for grace, and the hands that began shall complete. Complaining and panic over dreams must give way to applying the verse as a king who speaks to mountains.
+- **Two in one: royal priesthood** — The kingly grace of Zerubbabel and the priestly grace of Joshua are merged in Christ, the king and high priest touched with our infirmities, and given to the believer as a chosen generation and royal priesthood, kings and priests reigning now on earth, ordained at the new birth without seminary. Jesus' Jordan baptism was a witness and transfer, for God establishes things by two or three witnesses, and John's leaping in the womb belonged to that transfer.
+- **Listen to the Holy Spirit in prayer** — Prayer is fellowship, koinonia, with the Holy Spirit as a person, not need, method or performance; listen to Him, do not grieve Him, and keep a malleable heart, for the more frequently you relate to Him the softer His voice gets. Jesus gives life and stops, and people must loose themselves from unforgiveness and malice; love the body of Christ and bless everybody.
+- **Not by human strength** — Priests once poured oil physically and wore linen garments to keep the fire burning, but Zechariah saw a tree supplying oil with man not involved: a generation whose operation is with the Holy Ghost, not by might nor by power. In marriage the same order holds: love the husband, who is the number one son, and train the children, instead of loving the children and trying to train the husband.
+- **Five areas of the Spirit's provision** — Divine anointing, as God anointed Jesus with the Holy Ghost; continuous divine supply of energy, the supply of the Spirit of Jesus Christ, with the Spirit as earnest and seal who will never leave nor forsake; faithfulness, as the witnesses endure to the end and God is faithful who called us into fellowship; divine authority, the compelling anointing beside dunamis and exousia; and courage to stand in one's assignment as pharmacist, nurse, pastor or evangelist. Mechanical, camera-driven long prayers are rebuked against prayer conscious of His person.
+- **Five lessons for sustaining fellowship** — Develop a constant, consistent prayer life, a covenant day with God each week; study and obey the Word, for all Scripture is inspired by the Holy Spirit its author; walk in holiness as a nature imparted at the new birth, repenting by a change of mind, for bitterness, wrath and competition are works of the flesh; depend solely on the Holy Spirit, who is the air we breathe; and remain faithful to your assignment, sharpening your voice and doing something big for God in your career. Men ought always to pray, for preparation is daily, not in the battle.
+- **Faith, honour and familiarity** — After the main teaching, in exhortation around testimonies, he announced a January to December faith series, for faith is needed to catch the jubilee, and an honour teaching: the oil you do not honour cannot bless you, familiarity with the man of God and first with the word of God, as with John 3:16, leaves head knowledge beside suffering. His own presence and oil account summarised the message: this is the Holy Spirit's season, not by power nor might, grace upon grace, depend on that grace, and when faith meets grace, as desire pulled Jesus to ask who touched Him, miracles happen.
+
+## Scripture references
+- Zechariah 13:7
+- Psalm 23:5
+- 2 Samuel 16:5-13
+- Proverbs 4:18
+- Genesis 3:15
+- Genesis 22:18
+- Genesis 48:5-6
+- 1 Kings 19:16-21
+- Zechariah 4:1-14
+- Revelation 11:3-4
+- Romans 8:38-39
+- Psalm 119:89
+- Hebrews 6:18
+- Zechariah 3:1-4
+- Ezekiel 2:2
+- John 1:16
+- 1 Peter 2:9
+- Genesis 49:10
+- Deuteronomy 19:15
+- Hebrews 4:15
+- Luke 1:41
+- Mark 11:23
+- Revelation 1:6
+- Revelation 5:10
+- Psalm 37:25
+- John 11:43-44
+- 1 Corinthians 1:9
+- 1 Samuel 16:13
+- Leviticus 6:10-12
+- Acts 2:3
+- 2 Corinthians 5:17
+- 1 Corinthians 6:19
+- Titus 2:4
+- Proverbs 22:6
+- Acts 10:38
+- Hebrews 13:5
+- Ephesians 1:14
+- Philippians 1:19
+- Luke 18:1
+- 2 Timothy 3:16
+- Galatians 5:19-21
+- John 3:16
+- Mark 5:30

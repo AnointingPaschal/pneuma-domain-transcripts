@@ -1,0 +1,27 @@
+# Notes — Maximizing the Prayer Season by the Holy Spirit (Queue 845)
+
+- Video: https://www.youtube.com/watch?v=6lb9R98ADuQ
+- Uploaded: 30 November 2026
+- Video duration: 03:33:41
+- Video title: SUNDAY SECOND SERVICE || WITH APOSTLE BORNGREAT CLEMENT || 29-11-2026
+- Speaker: Apostle Borngreat Clement. Evidence: the service title; announcements welcome the congregation on behalf of Apostle Borngreat Clement and the glory report credits his prophecy; the teaching voice led the preceding prayer for the word and began without another speaker being introduced; first-person references throughout to "the season of my mandate", beginning the church, "I am your pastor", his wife, his mentoring class, "my training here", "send a text to your man of God: Daddy", and, in the closing span, a testifier thanking "my father, Apostle Borngreat" while he frames her testimony and conducts the dedication and dismissal.
+- Teaching start: 46:41, after praise, opening prayer, announcements, a glory report, first-timers' welcome, choir worship and led prayer: "We've been talking about maximizing the prayer season, and why I'm back on that teaching this month is simply because we are in a prayer season."
+- Teaching end: main teaching ends about 02:51:01 ("…maximize the season of prayer with the Holy Ghost, depending on the ministry of the Holy Ghost… I'm done."). Resumed general exhortation interwoven with testimony and ministration at 03:14:13–03:14:31, 03:16:10–03:18:35, 03:19:04–03:20:54 and 03:23:07–03:23:27 (faith and the January series, honour versus familiarity, his presence/oil summary of grace upon grace, and faith meeting grace) is included, so the preaching range is given as 46:41 – 03:23:27.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality carries the main argument — seasons and their battles, divine positioning, and point three, relying on the Holy Spirit, expounded from Zechariah 4's lampstand and two olive trees — but garbles pidgin, names, places and rapid illustrations; 68 [unclear] markers remain, concentrated at 50:02–01:39:57 (39) and in the closing exhortations (12). See corrections.md.
+
+## Skipped segments
+
+- Audience responses throughout ("yes sir", amen, applause, laughter, call-and-response repetitions) omitted; teaching sentences retained.
+- 00:00–02:40 praise and worship singing; 02:40–05:00 opening prayer citing Psalm 100:1 only to anchor prayer; 05:00–08:23 worship singing.
+- 08:23–17:33 welcome and announcements; 17:33–21:00 glory report/testimony; 21:00–24:04 first-timers' welcome and choir introduction; 24:04–42:08 choir worship; 42:08–46:41 led prayer and worship and prayer for the word.
+- 54:15–55:01 workers/ushers rebuke and general talk (with a caption gap 54:15–54:33); 01:16:56–01:19:56 air-conditioner thanksgiving and silent-giving digression; 01:30:28–01:32:02 marker request and second-hand mentality digression; 01:34:22–01:34:51 drawing pause.
+- 01:59:15–02:00:03 womb/glory prophecy and altar call; 02:01:12–02:03:29 ministration and prophecy to a woman; 02:04:17–02:04:53 personal counsel to the same woman; 02:09:25–02:10:57 screen/media general-talk aside; 02:15:00–02:18:39 stage lights, IGC, travel and criticism stories (closing love-the-body exhortation kept); 02:18:52–02:19:59 international-journey prophecy.
+- 02:25:37–02:28:36 personal prayer/prophecy to Bobby and his wife and the carry-her celebration (general marriage counsel before it kept); about 02:28:51–02:28:59 corporate declaration; 02:31:03–02:31:38 prophetic jubilee declaration; about 02:35:42–02:35:59 customer declaration and led shout; time asides and singing illustration 02:46:29–02:46:55.
+- 02:51:04–03:14:12 offering, IGC announcement, thanksgiving singing, declarations and prophecy, child dedication and thanksgiving, testimonies including the sister's RN/RM and kidney/liver/eyes testimony part 1; 03:14:32–03:16:09 her testimony part 2.
+- 03:18:36–03:19:03 declaration and kneeling ministration; 03:20:55–03:23:06 prophecy and healing ministration to the sister; 03:23:28–03:33:34 impartation fragment, November thanksgiving, singing, led prayer, newlywed exit, healing word, announcements and dismissal.
+
+## Gaps and uncertainties
+
+- 68 [unclear] markers: 2 in 46:41–49:58, 39 in 50:02–01:39:57, 6 in 01:40:00–02:19:59, 9 in 02:20:01–02:51:01 and 12 in the closing exhortations. The weakest stretches are 01:09:04–01:09:59 (Abuja/angels, six markers), 58:59–59:36 (wife/Nigeria story) and the honour illustration at 03:16:10–03:18:35; none carries the main Zechariah 4 argument. See corrections.md.
+- Scripture judgement: Psalm 100:1 (opening prayer), Song of Solomon 2:1 (singing illustration), Philippians 2:5 (closing prayer) and Psalm 118:22 (prophecy to the sister) occur only in skipped material and are not listed. Zechariah 4:1-14 was read aloud in full, so verses 6, 7 and 9 are merged into that one entry with their explanations; John 1:16 and 1 Corinthians 1:9 are each used twice and listed once. Ephesians 1:11 was cited for earnest/arrabon content whose true reference is Ephesians 1:14, noted in scriptures.md. Chapter-only or unnamed allusions were narrowed to the verses actually used (Zechariah 3:1-4, Luke 1:41, John 11:43-44, Galatians 5:19-21).
+- The chunk join at 01:40:00 fell mid-sentence ("These are the two olive trees that were planted") and was rejoined as one sentence; other joins fall at paragraph boundaries or inside skipped ministration.

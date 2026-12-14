@@ -1,0 +1,89 @@
+# Notable Points — By Grace Through Faith: His Workmanship in Christ
+Apostle Borngreat Clement · Uploaded 20 November 2026 · Preaching 15:15 – 02:20:19
+
+## Points
+- **Resuming Ephesians 2** — The study resumes at verse 8, talking around from verse 8 to understand the basis of the night: Ephesians is Paul's letter to the born-again church at Ephesus, and a man born of the Spirit is like the wind in John 3, learning even from his own message.
+- **By grace through faith** — Ephesians 2:8: salvation was not by effort, fasting, tithe or good works, so the daily walk stays on the same basis; feeling you did not pray enough is a withdrawal into legalism, and Colossians 2:6 commands walking in Him as we received Him.
+- **Principles, not waiting** — The 120 in the upper room were the last who waited that way; now engage God's principles and ordinances to activate miracles, touch Jesus rather than waiting to be touched, and learn not to worry, for God has not died, changed or lied.
+- **Reconciled and sent** — While we were yet sinners Christ died for us; we have been reconciled and given the ministry of reconciliation, and getting people born again under Matthew 28 is only the start, for without discipleship they become carnal through neglecting the word.
+- **Only believe** — To "what shall we do, that we might work the works of God?" Jesus answered, in effect, nothing, only believe; the law in Leviticus, Exodus and Numbers was given to the biological Jew, Christ is the end of the law, and in Christ Jew and Gentile alike become a new creation.
+- **The word dwelling richly** — Let the word of Christ, singular, dwell in you richly; we faint not, for our strength does not diminish, and thanks be to God who always causes us to triumph in Christ, Christ in you being the hope of glory now.
+- **Fasting and dullness** — A heavy meal of thick tea, rich bread, sliced meat, oats and pap leaves the flesh weak; fasting is cutting off from food, friends, TV and phones, and receiving Christ by grace through faith, not long fasting, is how marriage, sickness and family disease are handled.
+- **Faith comes by hearing** — Romans 10:17: he is sending faith into hearts so they do not give up, while negative faith in witches and village people is built by hearing of others killed; Peter is not James, for Peter escaped Herod because of the weight of his assignment.
+- **Not of works** — Ephesians 2:9: Abraham was declared righteous before circumcision, and Peter raised the lame man on the way to the temple, not after long prayer, by faith in the name of Jesus available from the new birth.
+- **A holy calling** — 2 Timothy 1:9: God saved and called us not according to our works but His purpose and grace given us in Christ before the world began; the holy nation of 1 Peter 2:9 is not Nigeria but humanity born of the indwelling Holy Spirit.
+- **Nailed to the cross** — The handwriting contrary to us was taken out of the way and nailed to the cross, principalities spoiled; like the bitten Israelites looking at the bronze serpent, look at the cross and see diabetes, HIV, hypertension and every disease spelled there.
+- **Seated in heavenly places** — Buried and raised with Christ, believers are citizens of heaven already seated there, far above principalities and powers; believed ideologies form strongholds, and superstitions must be pulled down by the revelation of God's word, for Satan disguises himself as an angel of light and encounters cannot replace what is written.
+- **His workmanship** — Ephesians 2:10 in five templates: His workmanship, created, in Christ the factory, unto good works, ordained to walk in them; God's product cannot fail, as factory products are traceable to their maker, and the mystery hidden from ages is our pre-existence in Christ.
+- **Created, then formed** — Genesis 1:26-27 creates man in God's image as breath; Genesis 2:7 forms him from dust and breath, ruach, reacts with dust to produce a living soul, so the first Adam was never a spirit; the mind corrupted at the fall is renewed by the written word.
+- **No condemnation now** — God remembers forgiven sins no more, while pastors harvest people's past every Sunday; there is now no condemnation in Christ, and before Jeremiah was formed in the womb God knew him, formation and purpose preceding birth.
+- **A celestial being** — Heaven precedes earth in Genesis 1:1, the first Adam is earthy and the second Adam from heaven, and the steps of the righteous are ordered as praying in tongues aligns the believer and reshuffles the day away from wrong people.
+- **Circumcision made without hands** — Ephesians 2:11: Gentiles were called uncircumcision by the circumcision made by hands, but there is a circumcision made without hands in being born again; Abraham looked for a city whose builder is God, and it was the believer's body becoming God's temple, for heaven is His throne and He does not dwell in man-made temples.
+- **God living in the believer** — You are the temple of the Holy Spirit; David nearly caught the indwelling revelation in Psalm 139, and now we are in Him and He in us, so secret sin cannot be hidden and tithe is a loving response, not a way to stop God being angry.
+- **Aliens made nigh** — Ephesians 2:12: Gentiles were wild olive branches, aliens from the commonwealth of Israel, strangers from the covenants, without hope and without God, for Jesus came for the lost sheep of Israel; He came to His own, they received Him not, and as many as received Him were given the right to become sons of God.
+- **The covenant stands** — Galatians 3:17: the law 430 years after cannot annul the covenant confirmed in Christ; Abraham, Isaac and Jacob were not Jews, Jacob's and Joseph's bones left Egypt as a type of the empty grave, and Abraham staggered not at the promise.
+- **Full of light** — Ephesians 2:13: those far off are made nigh by the blood of Christ, the answer to ancestral-root and shrine talk, for the forefathers achieved nothing before the white men came and the believer is full of light; verse 14 begins, "For he is our peace," where he stops.
+- **Sit, walk, stand** — The whole book summarised: chapters 1 and 2 sitting with Christ, chapters 3 to 5 walking in dominion from the seated victory, chapter 6 standing against the wiles of the devil in the good fight of faith, like a baby first held, then walking, then standing to fight.
+- **Good works are purpose** — Answering the Ephesians 2:10 question: good works are not legalistic rule-keeping or human effort but effectively carrying out God's purpose, the calling each person was wired for, serving in one's unit on a path ordained before birth, channelling thoughts into what is just and pure, and doing the work of Him that sent us until death, as Pastor Nick with no hands and no legs still fulfilled his purpose.
+
+## Scripture references
+- John 3:8
+- Ephesians 2:8
+- Hebrews 6:18
+- Colossians 2:6
+- Romans 5:8
+- 2 Corinthians 5:18-19
+- Matthew 28:19
+- John 6:28-29
+- 2 Corinthians 5:17
+- Romans 10:4
+- Colossians 3:16
+- 2 Corinthians 4:16
+- Genesis 1:1
+- 2 Corinthians 2:14
+- Colossians 1:27
+- Romans 10:17
+- Acts 12:11
+- Ephesians 2:9
+- Genesis 15:6
+- Acts 3:6-7
+- 2 Timothy 1:9
+- 1 Peter 2:9
+- Colossians 2:14-15
+- Numbers 21:8-9
+- Ephesians 2:6
+- 2 Corinthians 10:4-5
+- 2 Corinthians 11:14
+- Ephesians 2:10
+- Colossians 1:26
+- Genesis 1:26-27
+- Genesis 2:7
+- Romans 12:2
+- Hebrews 8:12
+- Romans 8:1
+- Jeremiah 1:5
+- Genesis 4:1
+- 1 Corinthians 15:47-49
+- Psalm 37:23
+- Ephesians 2:11
+- Colossians 2:11
+- Hebrews 11:10
+- Isaiah 66:1
+- Acts 17:24
+- 1 Corinthians 6:19
+- Psalm 139:7-8
+- Romans 11:17
+- Ephesians 2:12
+- Matthew 15:24
+- John 1:11-14
+- Galatians 3:17
+- Hebrews 10:25
+- Romans 4:20
+- Ephesians 2:13
+- Ephesians 2:14
+- Ephesians 6:11
+- 1 Timothy 6:12
+- Philippians 4:8
+- Colossians 4:16
+- Proverbs 4:18
+- John 9:4

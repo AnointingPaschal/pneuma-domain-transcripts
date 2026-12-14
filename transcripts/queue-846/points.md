@@ -1,0 +1,62 @@
+# Notable Points — Engaging the Secret Place in Prayer
+Apostle Borngreat Clement · Uploaded 1 December 2026 · Preaching 34:28 – 02:26:59
+
+## Points
+- **Point four: engaging the secret place** — Maximising the prayer season, after divine positioning, he teaches engaging the secret place in prayer, beginning with Psalm 91 before stepping into Matthew chapter 6.
+- **Always to pray** — Luke 18:1 does not mean nonstop kneeling at home; prayer has no particular season, it is a calling, and part of the day, like the 6 a.m. watch, is given to God in communication. His prayer boys who gave their lives to the secret place married this year without saving, a miracle of the secret place.
+- **Great men are made in the secret place** — Sacrifice is the kingdom: he left school and everything for God, refused a medical-centre arrangement after the Lord said, "I am your inheritance," and stood in his focus. A track record of consistency, not emergency prophecy, is how God builds a force over years.
+- **Waiting as daily labour** — The gift can function anywhere, but the watchman place requires waiting: constant daily labour, a little here and a little there, standing in the gap for family, church, territories and nations.
+- **Tongues and mysteries** — He that speaketh in an unknown tongue speaketh mysteries unto God; praying in the spirit feels unchannelled yet causes commotion in the spirit, and is a system for engaging the secret place.
+- **The closet is your spirit** — Matthew 6:6: the closet is not merely a room but the born-again spirit and a consciousness of the spirit, enterable in an office while typing and gisting. Worship engages it when the mind meditates on the vocabulary being sung, not the keyboard sound.
+- **Flashes of might** — Meditating on "You are the mighty God" can flash Samson carrying the city gate or David's stone felling Goliath, and then the mighty-looking bill or rent, releasing joy and miracle within the week.
+- **Simeon and Anna** — Neither knew the other nor was invited, yet both were led into the temple for Jesus' dedication by secret-place interaction; Simeon beheld and could depart. Hidden people, not camera-bragging fasters, are people of the secret place.
+- **Love stronger than death** — By His mercy we are not consumed; while we were yet sinners God commended His love, sweeter than wine and stronger than death. Liquid love influences a person to leave career and give all for the kingdom; agape came to Peter when the Holy Ghost came, love is shed abroad by the Holy Ghost, and faith without love is rubbish.
+- **Jubilee is Jesus** — In the old covenant debts were cancelled; in the New Testament Jubilee is Jesus, who went to the depth of sin and paid it. It is not because he or the church is fifty, but a Jubilee season, and sonship means entering the father's womb for the family inheritance rather than hunting a physical one.
+- **Shutting the gates** — The closet shuts the body's sense gates and then the mind, the one door to the soul; praying in tongues makes the understanding unfruitful so the spirit opens and hearing God in a busy environment becomes possible.
+- **Secret places, not secret things** — Deuteronomy 29:29: the secret things are secret places in the realm of the Spirit, revealed to believers who shop and download wisdom, allocation and direction there. What parents download is what their children see on earth.
+- **Heavenly places are plural** — Ephesians 2:6: in Christ are places of prosperity, holiness, righteousness, glory, divine health, life which is immortality, and wealth, sampled at different realms and light frequencies and to be balanced, not relaxed in at one point.
+- **Power working in us** — Ephesians 3:20's inner working is generated on the altar of prayer and transports the believer to a place; consistency in prayer builds stamina to contain and retain what is downloaded.
+- **No formula, degrees** — Prayer has degrees, not a method: the closet is a prayer project and a spirit yielded to the Holy Ghost, wearing the whole armour of God and fighting the good fight of faith. Teaching explains, preaching proclaims.
+- **Giver mindset and expectation** — Posture after prayer matters; a giver mindset, feeding others and discharging what is received, keeps the believer alive spiritually, while eating without discharge is death.
+- **Come down from the camel** — Rebekah came down from the camel to Isaac; women high on the marriage formula must come down in humility, then both climb together. Adam knew Eve after the fall, so marriage's carnal side should not be quarrelled over as purely spiritual, and Paul's choice shows the kingdom outranks mundane church matters.
+- **Warnings** — Betting away school fees and campus or NYSC cohabitation are rebuked as foolishness and shame that destroy destinies; all that pleases the soul should be Jesus, more than football.
+- **Decrees and places** — The decrees of prayer produce various degrees of result; shifting up to a place puts problems below. Faith comes by hearing, so travelling with men of God is by listening to their messages and paying attention.
+- **Products of the closet** — First, the essence of the person of God, for He hides Himself (Isaiah 45:15) and the secret place in Christ is open. Songs are vehicles gathered in persecution and the strange land, as Elijah was recommissioned in the secret place rather than excused, and a suspended minister was restored because the gift does not leave and there is no condemnation.
+- **Glory and searching** — Second is glory: it is the glory of God to conceal a thing and the honour of kings to search it out, so search the Scripture while praying, inner ear open, writing down what is heard. Third is the places. Be conscious of the secret place; we are people of the secret place.
+
+## Scripture references
+- Psalm 91:1
+- Luke 18:1
+- Numbers 18:20
+- 1 Corinthians 14:2
+- Matthew 6:6
+- Judges 16:3
+- 1 Samuel 17:49
+- Luke 2:25-38
+- Lamentations 3:22-23
+- Romans 5:8
+- Song of Solomon 1:2
+- Song of Solomon 8:6-7
+- John 21:15-19
+- Romans 5:5
+- Galatians 5:6
+- 2 Corinthians 5:17
+- 1 Corinthians 14:14
+- Deuteronomy 29:29
+- Ephesians 2:6
+- Ephesians 3:20
+- Ephesians 6:11-17
+- 1 Timothy 6:12
+- Genesis 24:64
+- Genesis 4:1
+- 1 Corinthians 7:7
+- 2 Timothy 1:10
+- Luke 9:1
+- Acts 10:38
+- Romans 10:17
+- Psalm 137:4
+- 1 Kings 19:15-18
+- Isaiah 45:15
+- Romans 8:28
+- Hebrews 13:5
+- Proverbs 25:2

@@ -1,0 +1,25 @@
+# Notes — Restoration from Rest and the But Generation (Queue 848)
+
+- Video: https://www.youtube.com/watch?v=CQTg97zDDvc
+- Uploaded: 3 December 2026
+- Video duration: 01:09:51
+- Video title: 40 DAYS GYMTONGUING PRAYERS || DAY 33 || WITH APOSTLE BORNGREAT CLEMENT || 03-12-2026
+- Speaker: Apostle Borngreat Clement (teaching only, 44:49–01:07:23). Evidence: first-person references to "this anointing upon us" (45:41–45:45), "I will soon screen that class" (49:45), the mentoring-class account in which a senior pastor saw him standing while an angel spoke (49:19–49:37), "my calling is to pronounce restoration" (01:03:59) and "I'm anointed to cast them out" (01:04:09). The first 44 minutes are led by an unnamed prayer leader who is not the Apostle: at 28:43–32:15 that leader prays for "our set man" in the third person, for a fresh filling, boldness and freedom from distractions.
+- Teaching start: 44:49, after worship singing: "Joel chapter 2, verse number 25. Praise God. Just one prayer, and I want you to pray with the whole of your heart towards the IGC…" He announces one prayer but teaches at length first — participation and principles, repair versus the supernatural, the "but" generation, and jubilee as rest and restoration — and the announced prayer is only led at 01:08:01.
+- Teaching end: about 01:07:23, on kinetic men in the kingdom: "That means on the move with a mass." Everything after is prophetic declarations over individuals, led restoration prayer and a giving prayer.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality is intelligible for the main argument but garbles names, pidgin-free rapid asides and some illustrations; 2 [unclear] markers remain, listed in corrections.md.
+
+## Skipped segments
+
+- Audience responses throughout ("yes sir", amen, hallelujah, applause, laughter, call-and-response repetitions) omitted; teaching sentences retained.
+- 00:00–03:35 music, singing and worship before the first prayer point.
+- 03:35–28:42 led prayer points by the unnamed leader, each anchored in a briefly read scripture that is not expounded: wisdom to utilise every occasion with the anointed (no anchor audible), tolerance of one another (uncertain Psalm reference at about 05:34, no verse text read), Hebrews 13:1 (brotherly love in Pneuma Domain), 2 Corinthians 9:11 (character of gratitude), Psalm 5:12 (unusual favours in 2027, used twice, also for doors of favour), Romans 12:11 (fervency of the spirit; captioned "Romans 4 verse 11" but the text read is 12:11), Philippians 4:19 (doors of provision), 1 Chronicles 12:18 (destiny helpers); singing blocks at 07:03–07:40, 13:58–15:59, 23:03–24:12 and 27:31–28:42.
+- 28:43–32:15 intercession for the set man, anchored in Acts 4:31 (fresh filling and boldness) and Isaiah 26:3 (distractions cut off, he remains focused); 32:16–34:07 singing; 34:08–37:36 led thanksgiving anchored in Psalm 126:1-3 (2027, jubilee and glorious reports); 37:37–38:40 prayer-leading exhortation to pray in the Holy Ghost and in tongues; 38:41–44:49 praying in tongues, worship and singing. Prayer anchors only, no exposition.
+- 49:06–50:00 mentoring-class anecdote and testimony (a senior pastor's encounter, an angel's words about the Apostle) and class-screening remarks; teaching resumes with the wake-up exhortation at 50:00. 50:19–51:21 sanctioning and rebuke asides; teaching resumes at "Focus on God… Your mouth is your problem" (51:21–51:28). 54:05–54:19 mentoring-class encounter aside; the researched word at 54:27 is unintelligible and is not guessed.
+- 01:07:23–01:08:01 prophetic declarations over individuals (a kinetic colliding this weekend); 01:08:01–01:08:39 led restoration prayer; 01:09:00–01:09:10 giving prayer.
+
+## Gaps and uncertainties
+
+- 2 [unclear] markers, both in asides (what proximity will do later at 45:51, and a government phrase at 52:05); no main teaching argument depends on them. See corrections.md.
+- Reference notes: Joel 2:25 is announced at 44:49 to anchor the IGC prayer and then expounded at length from 58:11, so it is listed as a scripture used. Psalm 34:5, Romans 5:5, John 3:6, 2 Corinthians 5:17, Ephesians 2:10 and Genesis 1:28 are quoted in substance with the references not named; Matthew 11 is named with the verse (11:28) identified from the quotation; Isaiah 61 and Luke 4 are named as the portion Jesus read, narrowed to Isaiah 61:1 and Luke 4:18; Luke 24 is narrowed to verse 27, the expounding of the scriptures concerning Himself. The prayer-anchor scriptures in the first 44 minutes (Hebrews 13:1, 2 Corinthians 9:11, Psalm 5:12, Romans 12:11, Philippians 4:19, 1 Chronicles 12:18, Acts 4:31, Isaiah 26:3, Psalm 126:1-3) were read only to anchor prayer points and never expounded, so none is listed as a scripture entry.
+- Judgement: 44:49–01:07:23 is framed around one announced prayer, but the Apostle expounds at length rather than merely reading a verse to anchor a prayer, so that exposition is transcribed as teaching and the led prayer itself is skipped. The chunk join at 40:00 falls inside skipped worship, so there is no join in the teaching text.

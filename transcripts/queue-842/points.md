@@ -1,0 +1,93 @@
+# Notable Points — Divine Positioning and Maximizing the Prayer Season
+Apostle Borngreat Clement · Uploaded 24 November 2026 · Preaching 21:12 – 02:37:27
+
+## Points
+- **Divine positioning in the prayer season** — Yesterday's teaching on divine positioning in maximizing the prayer season continues from Acts 14:7, with Ephraim and Manasseh positioned before Jacob as the picture. The miracle sought is wrapped up in God's word, and every believer benefits from it individually.
+- **Anchored on the written word** — All Scripture is inspired and profitable for doctrine and instruction in righteousness, so life, strength, destiny, calling and belief must be anchored on the written word. A minister's light can assist, but consistency around the word is what matters.
+- **Loved before performance** — Christ died while we were yet sinners, before prayer, study or soul-winning could make anyone good enough. Condemnation over failure is the devil's voice, and believers must not wait for others to be perfect before loving them.
+- **Born of the Spirit, bought with blood** — His words are spirit and life, and he that is born of the Spirit is spirit with no reverse. The body is the temple of the Holy Ghost, bought with the price of blood, and fasting tunes the believer to what Christ has already done rather than maintaining deity.
+- **His workmanship, not shrine manufacture** — Spoken as Colossians 2:10, Ephesians 2:10 says believers are God's workmanship created in Christ for good works, unlike man-made shrine items. Sermons devaluing this union leave believers defeated before Satan, while a genuine father sometimes offends as Jesus, the rock of offence, did.
+- **The Word divides hearers** — Simeon said the child was set for the fall and rising of many, and when Jesus moved from multiplied bread to eating His flesh and drinking His blood, everybody left. In the world there is tribulation, yet God always causes us to triumph in Christ.
+- **Knowing Him, the express image** — Rooted and grounded, the believer cries, that I may know Him, for the knowledge of God's glory is in the face of Jesus Christ. He that has seen Jesus has seen the Father, and Jesus is the express image of the Father, with the believer the express image of Christ.
+- **New creation in the location called Christ** — God so loved the world, and if any man be in Christ he is a new creation, losing denominational origin in that location. Ye have not so learned Christ is the call to learn Christ and become balanced.
+- **Kings and priests by the blood** — Revelation 1:5-6 and 5:10 make believers kings and priests, washed — not covered — in His own blood. Priests study the word and pray, kings decree, for where the word of a king is there is power, and every throne involves blood, Christ's being the highest.
+- **Slain before the foundation** — The Lamb was slain before the foundation of the world, so Calvary acted out a finished script and God's throne is everlasting. Seated together in heavenly places, believers walk as they received Christ, by grace through faith, not by nineteen steps.
+- **Treasure, love and the old identity** — Jacob revived when he heard Joseph was alive, the old identity resisting the new until the new man strengthens. We have treasure in earthen vessels, religion judged both John and Jesus, and God's love is already shed abroad in our hearts by the Holy Ghost.
+- **Fear imagines the future** — Job greatly feared and it came upon him, sacrificing continually for children who died while his wife was kept to urge him to curse God. Guard the heart and thought-life, refuse vain imagination, and answer fear's visions with what is written: going out and coming in blessed, angels charged over you.
+- **Hearing God and the sound of the season** — Believers are priests over their families and must learn to hear God, confirming words with senior prophets while they grow. God speaks through circumstances, nature and sound, for Pentecost itself was introduced by a sound from heaven, and there is a sound of the season.
+- **Positioning above seeking** — Divine positioning is higher than seeking the face of God for babies driven by competition or comparison. An eagle struggles until it finds the wind and rests, and alignment with the right men and ministry matters more than denomination.
+- **Elijah: gift is not enough** — Elijah locked heaven, slaughtered Baal's prophets, then ran from Jezebel's messenger, so study to show yourself approved because storms are compulsory. David refused Saul's armour, and measuring God's size, not the enemy's, keeps a man standing.
+- **The still small voice in His house** — After wind, earthquake and fire came a still small voice, and now God lives in the believer's body, His temple and city. As He is, so are we, so a brother is treated as God's image and love flows from nature.
+- **Elisha positioned on the farm** — God commissioned Hazael, Jehu and Elisha, but Elijah anointed nobody; Elisha, positioned ploughing that day, received the mantle, killed his oxen and left no fallback. Followership stays for the second mantle, and the commission was fulfilled through Elisha.
+- **Position yourself for visitation** — One food, one rhema, one meeting, one man can carry a believer forty days, so position yourself nightly and in the forty days for encounters. All things work together, as Emma's extra year shows, and grandchildren Ephraim and Manasseh were plugged in directly by grace.
+- **Sowing the hall money** — In Nsukka he cleared his account to pay for the hall Omega Fire needed, refused a private meeting with Apostle Johnson Suleman while people queued for counselling, and received the gift of prophecy that night. Divine positioning is humility of heart, not forcing the Spirit.
+- **Receive the people God positions** — In Harare he was told to prophesy rather than lecture, yet Satan makes believers fight the very people God positions to activate their calling and financial realm. The closing charge is to pray for the church in the coming year, not be an instrument used to fight it.
+
+## Scripture references
+- Acts 14:7
+- 2 Timothy 3:16-17
+- Genesis 48:13-20
+- Romans 5:8
+- John 6:63
+- John 3:6
+- 1 Corinthians 6:19-20
+- Ephesians 2:10
+- Luke 2:34
+- John 6:53
+- John 16:33
+- 2 Corinthians 2:14
+- Ephesians 3:17
+- Philippians 3:10
+- 2 Corinthians 4:6
+- John 14:9
+- Hebrews 1:3
+- Hebrews 12:9
+- John 3:16
+- 2 Corinthians 5:17
+- Revelation 1:5-6
+- Psalm 45:6
+- Revelation 13:8
+- Matthew 13:3-9
+- John 10:27
+- Colossians 3:4
+- Matthew 28:2
+- Luke 24:42-43
+- John 20:19
+- Job 3:25
+- Genesis 1:1
+- Exodus 33:20-23
+- Genesis 1:26-27
+- Proverbs 4:23
+- Proverbs 23:7
+- Psalm 2:1
+- Job 1:5
+- Job 2:9
+- Deuteronomy 28:6
+- Psalm 91:11
+- Genesis 21:1-2
+- Revelation 5:10
+- Ephesians 4:20
+- Ecclesiastes 8:4
+- Genesis 45:27
+- 2 Corinthians 4:7
+- Matthew 11:18-19
+- Romans 5:5
+- Acts 9:27
+- Ephesians 2:6
+- Colossians 2:6
+- Ephesians 2:8
+- Acts 2:1-2
+- 1 Kings 19:1-2
+- 1 Kings 17:1
+- 1 Kings 18:40
+- 2 Timothy 2:15
+- James 1:23-24
+- 1 Samuel 17:38-39
+- 1 Kings 19:8-17
+- Acts 7:30-38
+- 1 John 4:17
+- Hebrews 11:10
+- 1 Kings 19:18-21
+- 2 Kings 2:9-14
+- 2 Kings 9:6
+- Romans 8:28
