@@ -73,6 +73,24 @@ def read_transcript(rel):
     return [p.strip() for p in body.split("\n\n") if p.strip()]
 
 
+def read_refined(transcript_rel):
+    """refined.txt beside transcript.txt (user instruction 2026-12-14):
+    the Refined Message — the teaching filtered for reading (worship-
+    leading, sanctioning, crowd management, announcements and other
+    non-teaching talk removed; all teaching kept in the preacher's own
+    words and order). Plain paragraphs only, no header. Returns [] when
+    absent or trivial, so the page shows the Full Transcription only."""
+    path = os.path.join(BASE, os.path.dirname(transcript_rel), "refined.txt")
+    if not os.path.exists(path):
+        return []
+    body = open(path, encoding="utf-8").read()
+    body = re.sub(r"\s*\[[^\]]*(?:whisper|caption|transcri|condensed here)[^\]]*\]", "", body, flags=re.I)
+    paras = [p.strip() for p in body.split("\n\n") if p.strip()]
+    if len(paras) <= 5 or sum(len(p.split()) for p in paras) < 100:
+        return []
+    return paras
+
+
 def read_points(rel):
     """points.md: '## Points' numbered lines, '## Scripture...' bullets, '## Key quotes' bullets."""
     text = open(os.path.join(BASE, rel), encoding="utf-8").read()
@@ -142,6 +160,7 @@ def main():
         e["_slug"] = f"{e['queue_no']:03d}-{slugify(e['display_title'])}"
         e["_file"] = f"messages/{e['_slug']}.html"
         e["_paras"] = read_transcript(e["transcript_file"])
+        e["_refined_paras"] = read_refined(e["transcript_file"])
         e["_points"], e["_quotes"], e["_scripture"] = read_points(e["points_file"])
         e["_scriptures"] = read_scriptures(e["points_file"])
         e["_words"] = sum(len(p.split()) for p in e["_paras"])
@@ -259,28 +278,19 @@ def main():
     write(os.path.join(DIST, "messages.json"), json.dumps(msgs, indent=2))
     data_inline = json.dumps(msgs, ensure_ascii=False).replace("</", "<\\/")
 
-    # ---- search index: titles, excerpts, notable points, scripture, key quotes (lazy-loaded by the palette) ----
+    # ---- search index: titles, excerpts, notable points, scripture (lazy-loaded by the palette) ----
     plain = lambda t: re.sub(r"\s+", " ", t.replace("**", "")).strip()
     search = {"v": 1, "docs": [
         {"t": e["display_title"], "u": "/" + e["_file"], "d": fmt_date(e["upload_date"]),
          "x": e["excerpt"], "p": [plain(x) for x in e["_points"]],
-         "s": [plain(x) for x in e["_scripture"]] + [x["ref"] for x in e["_scriptures"]],
-         "q": [plain(x) for x in e["_quotes"]]}
+         "s": [plain(x) for x in e["_scripture"]] + [x["ref"] for x in e["_scriptures"]]}
         for e in reversed(messages)]}
     write(os.path.join(DIST, "search.json"), json.dumps(search, ensure_ascii=False, separators=(",", ":")))
 
-    # ---- quotes band: one real key quote per message, newest first, short enough to read at a glance ----
-    quotes = []
-    for e in reversed(messages):
-        good = [q for q in e["_quotes"] if 50 <= len(q) <= 220]
-        if good:
-            quotes.append((good[0], e))
-        if len(quotes) >= 8:
-            break
     cats = sorted({e["category"] for e in messages})
     og_image = abs_thumb(messages[-1]) if messages else None
     write(os.path.join(DIST, "index.html"), T.shell(
-        "", T.index_page(messages, data_inline, quotes, cats),
+        "", T.index_page(messages, data_inline, cats),
         assets_v=v, scripts=tag("index.js"), current="home", og_image=og_image,
         description=("Every message of Apostle Borngreat Clement on Pneuma DomainTV, in full — "
                      "Sunday services, Healing and Prophetic meetings, HIRAN and Gym-Tonguing "
@@ -465,7 +475,10 @@ def main():
     for root, _, files in os.walk(DIST):
         for fn in files:
             if fn.endswith((".html", ".json", ".js", ".css", ".xml", ".txt")):
+                # "Full Transcription" is the user-approved public label for the
+                # raw text (2026-12-14); every other transcri* wording still fails.
                 text = open(os.path.join(root, fn), encoding="utf-8", errors="ignore").read().replace(domain, "")
+                text = re.sub(r"Full Transcription", "", text, flags=re.I)
                 hit = banned.search(text)
                 if hit:
                     leaks.append(f"{os.path.relpath(os.path.join(root, fn), DIST)}: ...{text[max(0, hit.start() - 40):hit.end() + 30]!r}")

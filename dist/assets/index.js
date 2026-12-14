@@ -1,5 +1,5 @@
 /* Home page: archive list (filter, sort, layout, windowed pagination),
-   latest rail, quote rotator and the hero poster-stack parallax. */
+   latest rail and the hero poster-stack parallax. */
 (() => {
   const PER = 10;
   const DATA = JSON.parse(document.getElementById("messages-data").textContent).messages;
@@ -152,25 +152,6 @@
     });
     rail.addEventListener("click", (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
     rail.addEventListener("dragstart", (e) => e.preventDefault());
-  }
-
-  /* ---------- quote rotator ---------- */
-  const band = $("qband");
-  if (band) {
-    const slides = [...band.querySelectorAll(".qslide")], dots = [...band.querySelectorAll(".qdot")];
-    let i = 0, t = 0, hover = false;
-    const go = (n) => {
-      i = (n + slides.length) % slides.length;
-      slides.forEach((s, k) => s.classList.toggle("on", k === i));
-      dots.forEach((d, k) => { d.classList.toggle("on", k === i); d.setAttribute("aria-selected", k === i); });
-    };
-    const play = () => { clearInterval(t); if (!reduced && slides.length > 1) t = setInterval(() => { if (!hover && !document.hidden) go(i + 1); }, 8000); };
-    dots.forEach((d) => d.addEventListener("click", () => { go(+d.dataset.i); play(); }));
-    band.addEventListener("pointerenter", () => (hover = true));
-    band.addEventListener("pointerleave", () => (hover = false));
-    band.addEventListener("focusin", () => (hover = true));
-    band.addEventListener("focusout", () => (hover = false));
-    play();
   }
 
   /* ---------- hero poster stack: pointer parallax ---------- */

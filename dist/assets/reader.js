@@ -6,7 +6,10 @@
   const P = window.Pneuma || { toast() {}, copy() {}, share() {} };
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const prose = $("#prose");
+  /* Refined Message (default) / Full Transcription toggle: prose is the
+     version currently shown; find + text size act on that version. */
+  const proseRefined = $("#prose-refined"), proseFull = $("#prose");
+  let prose = proseRefined || proseFull;
 
   /* ---------- progress ---------- */
   const bar = $("#progress"), meter = $("#meter"), block = $("#msg-body");
@@ -44,31 +47,57 @@
     store.set(KEY, size); apply();
   }));
   const ff = $("[data-font]");
-  const setFont = (sans) => { if (prose) prose.classList.toggle("sans", sans); if (ff) ff.setAttribute("aria-pressed", sans); };
+  const setFont = (sans) => { [proseRefined, proseFull].forEach((el) => { if (el) el.classList.toggle("sans", sans); }); if (ff) ff.setAttribute("aria-pressed", sans); };
   setFont(store.get(FONT) === "sans");
-  if (ff) ff.addEventListener("click", () => { const s = !prose.classList.contains("sans"); setFont(s); store.set(FONT, s ? "sans" : "serif"); });
+  if (ff) ff.addEventListener("click", () => { const s = !(prose && prose.classList.contains("sans")); setFont(s); store.set(FONT, s ? "sans" : "serif"); });
 
   if (!prose) return;
-  const paras = [...prose.querySelectorAll("p")];
+  let paras = [], orig = [], anchors = [];
+  function bindProse() {
+    paras = [...prose.querySelectorAll("p")];
+    orig = paras.map((p) => p.firstChild.textContent);
+    anchors = paras.map((p) => p.querySelector(".panchor"));
+  }
+  bindProse();
+  const viewBtns = [...document.querySelectorAll("[data-view-msg]")];
+  function switchView(which, skipFind) {
+    if (!proseRefined || !proseFull) return;
+    const refined = which !== "full";
+    if (!skipFind) clearMarks();
+    proseRefined.hidden = !refined;
+    proseFull.hidden = refined;
+    prose = refined ? proseRefined : proseFull;
+    viewBtns.forEach((b) => b.setAttribute("aria-pressed", (b.dataset.viewMsg === "refined") === refined ? "true" : "false"));
+    const label = refined ? "Refined Message" : "Full Transcription";
+    const h = $("#msg-heading"); if (h) h.textContent = label;
+    const tocLabel = $("#toc-msg-label"); if (tocLabel) tocLabel.textContent = label;
+    const note = $("#view-note");
+    if (note) note.textContent = refined
+      ? "The teaching, filtered for reading. Switch to the Full Transcription for the complete text exactly as preached."
+      : "The complete text exactly as preached. Switch to the Refined Message for the teaching filtered for reading.";
+    bindProse();
+    if (!skipFind) { const fi = $("#find"); if (fi && fi.value.trim().length >= 2) run(); else if (fi) { fi.value = fi.value; } }
+    onScroll();
+  }
+  viewBtns.forEach((b) => b.addEventListener("click", () => switchView(b.dataset.viewMsg)));
 
   /* ---------- paragraph links ---------- */
   const flash = (el) => { el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); };
-  prose.addEventListener("click", (e) => {
+  [proseRefined, proseFull].filter(Boolean).forEach((el) => el.addEventListener("click", (e) => {
     const b = e.target.closest(".panchor"); if (!b) return;
     const id = b.dataset.anchor;
     history.replaceState(null, "", "#" + id);
     P.copy(location.href, "Link to this paragraph copied");
     flash(document.getElementById(id));
-  });
-  if (/^#p\d+$/.test(location.hash)) {
+  }));
+  if (/^#r?p\d+$/.test(location.hash)) {
+    if (/^#p\d+$/.test(location.hash) && proseRefined) switchView("full", true);
     const el = document.getElementById(location.hash.slice(1));
     if (el) setTimeout(() => { el.scrollIntoView({ block: "center" }); flash(el); }, 350);
   }
 
   /* ---------- find in text ---------- */
   const findIn = $("#find"), findN = $("#find-n"), prevB = $("#find-prev"), nextB = $("#find-next");
-  const orig = paras.map((p) => p.firstChild.textContent);
-  const anchors = paras.map((p) => p.querySelector(".panchor"));
   let hits = [], cur = -1, timer = 0;
   const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 

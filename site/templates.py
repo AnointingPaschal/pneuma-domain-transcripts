@@ -196,17 +196,11 @@ RULES = [
     ("What is included.", "Healing &amp; Prophetic meetings, Higher Realm Apostolic Network (HIRAN), Sunday services, IGC / Gym-Tonguing Conference messages over 1 hour, Monday services, and any other teaching video over 1 hour."),
     ("Preaching only.", "Opening prayers, praises and worship are skipped. We go straight to where Apostle Borngreat starts preaching and stop when the teaching ends."),
     ("Notable points.", "The key points are drawn out of every message and placed above the full text."),
-    ("On each message page.", "The embedded YouTube video first, then the Notable Points, then the Full Message."),
+    ("On each message page.", "The embedded YouTube video first, then the Notable Points, then the Refined Message &mdash; the teaching filtered for reading, with the Full Transcription one tap away."),
     ("Scriptures used.", "Every scripture the Apostle uses in his teaching is gathered on its own page, with the complete verse and what it is talking about from his own explanation."),
     ("Only finished messages are published.", "A message appears on this site only once it has been fully prepared and proofread, never before."),
 ]
 
-STEPS = [
-    ("What is included?", "Healing & Prophetic meetings, Higher Realm Apostolic Network (HIRAN), Sunday services, IGC messages over one hour, Monday services, and any other teaching over one hour."),
-    ("When does a message appear?", "Only once it is fully prepared, never before. The archive is built from the oldest message forward, and shown newest first."),
-    ("How accurate is it?", "Every message is proofread sentence by sentence. Words that could not be recovered with confidence are marked [unclear]."),
-    ("What is skipped?", "Opening prayers, praises and worship are skipped. Each message starts where the teaching starts, and stops when the teaching ends."),
-]
 
 NOTE = ("Every message is proofread and corrected sentence by sentence against the recording. "
         "A few words may still be unclear; those are marked [unclear]. Nothing is invented.")
@@ -417,7 +411,7 @@ def preacher_page(messages, data_json, assets_v=""):
                           "url": SITE_URL + "/preacher.html", "mainEntity": PERSON_LD})
 
 
-def index_page(messages, data_json, quotes, cats):
+def index_page(messages, data_json, cats):
     n = len(messages)
     latest = messages[-1] if messages else None
     newest = list(reversed(messages))
@@ -454,7 +448,7 @@ def index_page(messages, data_json, quotes, cats):
             ensure_ascii=False).replace("</", "<\\/")
         stack = (f'<div class="stack" data-stack>{"".join(reversed(cards))}'
                  f'<span class="fchip c1">{ico("list")}Notable points</span>'
-                 f'<span class="fchip c2">{ico("book")}Full message</span>'
+                 f'<span class="fchip c2">{ico("book")}Refined message</span>'
                  f'<span class="fchip c3">{ico("search")}Search everything</span></div>'
                  f'<script type="application/json" id="stack-data">{stack_data}</script>')
     topic_bases = [b for b, _ in sorted(series.items(), key=lambda kv: kv[1][-1]["upload_date"], reverse=True)][:5]
@@ -546,21 +540,6 @@ def index_page(messages, data_json, quotes, cats):
 <nav class="tindex" aria-label="All message titles">{trows}</nav>
 </div></section>"""
 
-    # ---- quotes ----
-    quote_html = ""
-    if quotes:
-        slides = "".join(
-            f'<figure class="qslide{" on" if i == 0 else ""}" data-i="{i}"><blockquote>{esc(q)}</blockquote>'
-            f'<figcaption><span>{esc(m["display_title"])}</span><a href="/{m["_file"]}">Read the message {ico("arrow-right")}</a></figcaption></figure>'
-            for i, (q, m) in enumerate(quotes))
-        dots = "".join(f'<button type="button" class="qdot{" on" if i == 0 else ""}" data-i="{i}" aria-label="Quote {i + 1}"></button>' for i in range(len(quotes)))
-        quote_html = f"""
-<section class="sec reveal"><div class="wrap"><div class="qband" id="qband">
-<span class="qmark" aria-hidden="true">&ldquo;</span><span class="tag">From the archive</span>
-<div class="qstage">{slides}</div>
-<div class="qdots" role="tablist" aria-label="Choose a quote">{dots}</div>
-</div></div></section>"""
-
     preacher_html = f"""
 <section class="sec reveal"><div class="wrap"><div class="split2">
 <div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement preaching" width="480" height="520" loading="lazy"><span class="arch-chip">{ico("flame")}Apostle Borngreat Clement</span></div>
@@ -568,13 +547,6 @@ def index_page(messages, data_json, quotes, cats):
 <p>Apostle Borngreat Boniface Clement is the Founder and President of Pneuma Domain Ministry International, headquartered in Enugu State. His messages on Pneuma DomainTV &mdash; Sunday services, Healing &amp; Prophetic meetings, the Higher Realm Apostolic Network and the Gym-Tonguing conferences &mdash; are available here in full, newest first, preaching only.</p>
 <div class="btns"><a class="pill big p-ink" href="/preacher.html">About the preacher {ico("arrow-right")}</a><a class="pill big p-line" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("arrow-up-right")}</a></div></div>
 </div></div></section>"""
-
-    qa_cards = "".join(f'<div class="qa-card"><span class="n">{i + 1:02d}</span><h3>{esc(t)}</h3><p>{esc(d)}</p></div>' for i, (t, d) in enumerate(STEPS))
-    how = f"""
-<section class="sec reveal"><div class="wrap">
-<div class="rh"><div><span class="tag">Questions, answered</span><h2 class="h2">How it <em>works</em></h2></div><a class="pill p-line" href="/about.html">Full rules {ico("arrow-right")}</a></div>
-<div class="qa-grid">{qa_cards}</div>
-</div></section>"""
 
     ministry = f"""
 <section class="sec reveal"><div class="wrap">
@@ -591,7 +563,7 @@ def index_page(messages, data_json, quotes, cats):
 <a class="pill big p-white" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Open the channel {ico("arrow-up-right")}</a>
 </div></div></section>"""
 
-    return f"""{hero}{ribbon}{rail}{series_html}{archive}{title_index}{quote_html}{preacher_html}{how}{ministry}{cta}
+    return f"""{hero}{ribbon}{rail}{series_html}{archive}{title_index}{preacher_html}{ministry}{cta}
 <script id="messages-data" type="application/json">{data_json}</script>"""
 
 
@@ -630,19 +602,39 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
     if e["_scripture"]:
         refs = ('<h3 class="sub-h">Scripture referenced</h3><ul class="refs">'
                 + "".join(f'<li>{ico("book")}{esc(s)}</li>' for s in e["_scripture"]) + "</ul>")
-    quotes = ""
-    if e["_quotes"]:
-        quotes = ('<h3 class="sub-h">Key quotes</h3><div class="pulls">'
-                  + "".join(f'<blockquote class="pull"><p>&ldquo;{esc(q)}&rdquo;</p><button type="button" class="copy-q" data-copy-text="&ldquo;{esc(q)}&rdquo; &mdash; Apostle Borngreat Clement, {esc(e["display_title"])}" aria-label="Copy this quote">{ico("copy")}Copy quote</button></blockquote>' for q in e["_quotes"])
-                  + "</div>")
-    paras = "".join(f'<p id="p{i + 1}">{esc(p)}<button type="button" class="panchor" data-anchor="p{i + 1}" aria-label="Copy link to paragraph {i + 1}">{ico("link")}</button></p>' for i, p in enumerate(e["_paras"]))
+    def _paras_html(paras, prefix):
+        return "".join(f'<p id="{prefix}{i + 1}">{esc(p)}<button type="button" class="panchor" data-anchor="{prefix}{i + 1}" aria-label="Copy link to paragraph {i + 1}">{ico("link")}</button></p>' for i, p in enumerate(paras))
+    paras = _paras_html(e["_paras"], "p")
+    refined = e.get("_refined_paras") or []
+    # Refined Message (user instruction 2026-12-14): the teaching filtered
+    # for reading, shown by DEFAULT; the Full Transcription stays one tap
+    # away. Messages without a refined text yet show the Full
+    # Transcription only, with no broken toggle.
+    if refined:
+        msg_label = "Refined Message"
+        toggle = ('<div class="view-toggle" role="group" aria-label="Choose message version">'
+                  '<button type="button" data-view-msg="refined" aria-pressed="true">Refined Message</button>'
+                  '<button type="button" data-view-msg="full" aria-pressed="false">Full Transcription</button></div>'
+                  '<p class="view-note" id="view-note">The teaching, filtered for reading. Switch to the Full Transcription for the complete text exactly as preached.</p>')
+        prose_html = (f'<div class="prose" id="prose-refined">{_paras_html(refined, "rp")}</div>'
+                      f'<div class="prose" id="prose" hidden>{paras}</div>')
+        end_note = ("The Refined Message keeps all the teaching and removes worship-leading, "
+                    "sanctioning and crowd talk. The Full Transcription is the complete text, "
+                    "proofread sentence by sentence; words that could not be recovered are marked [unclear].")
+    else:
+        msg_label = "Full Transcription"
+        toggle = ""
+        prose_html = f'<div class="prose" id="prose">{paras}</div>'
+        end_note = ("Proofread and corrected sentence by sentence against the recording. "
+                    "Preaching only: opening prayers, praises and worship were skipped. "
+                    "Words that could not be recovered are marked [unclear].")
     prev_l = (f'<a href="/{prev_e["_file"]}"><small>{ico("arrow-left")}Previous message</small><b>{esc(prev_e["display_title"])}</b></a>' if prev_e else "")
     next_l = (f'<a class="next" href="/{next_e["_file"]}"><small>Next message{ico("arrow-right")}</small><b>{esc(next_e["display_title"])}</b></a>' if next_e else "")
     pn = f'<div class="pn">{prev_l}{next_l}</div>' if (prev_l or next_l) else ""
     yt = e["youtube_url"]
     toc = (f'<li><a href="#video" data-toc="video">{ico("video")}Watch</a></li>'
            f'<li><a href="#points" data-toc="points">{ico("list")}Notable Points</a></li>'
-           f'<li><a href="#msg-body" data-toc="msg-body">{ico("book")}Full Message</a></li>')
+           f'<li><a href="#msg-body" data-toc="msg-body">{ico("book")}<span id="toc-msg-label">{msg_label}</span></a></li>')
     return f"""
 <div class="progress" id="progress" aria-hidden="true"></div>
 <section class="dh"><div class="hero-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i></div><div class="wrap">
@@ -660,15 +652,16 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
 <div class="mobile-tools"><a href="{yt}" target="_blank" rel="noopener noreferrer">{ico("external")}YouTube</a><button type="button" data-copy-link>{ico("link")}Copy link</button></div>
 
 <section class="block reveal" id="points"><div class="block-head"><div><span class="tag">Section 01</span><h2>Notable Points</h2></div></div>
-<ol class="points">{pts}</ol>{refs}{quotes}</section>
+<ol class="points">{pts}</ol>{refs}</section>
 
-<section class="block" id="msg-body"><div class="block-head"><div><span class="tag">Section 02</span><h2>Full Message</h2></div></div>
+<section class="block" id="msg-body"><div class="block-head"><div><span class="tag">Section 02</span><h2 id="msg-heading">{msg_label}</h2></div></div>
+{toggle}
 <div class="reader-tools" id="rtools" role="toolbar" aria-label="Reading tools">
 <div class="find">{ico("search")}<input id="find" type="search" placeholder="Find in this message" autocomplete="off" aria-label="Find in this message"><span class="find-n tnum" id="find-n" aria-live="polite"></span><button type="button" id="find-prev" aria-label="Previous match">{ico("up")}</button><button type="button" id="find-next" aria-label="Next match">{ico("down")}</button></div>
 <div class="rt-right"><button type="button" data-size="down" aria-label="Smaller text" class="sm">A</button><button type="button" data-size="up" aria-label="Larger text" class="lg">A</button></div>
 </div>
-<div class="reader"><div class="prose" id="prose">{paras}</div>
-<div class="reader-end">{ico("info")}<span>Proofread and corrected sentence by sentence against the recording. Preaching only: opening prayers, praises and worship were skipped. Words that could not be recovered are marked [unclear].</span></div></div></section>
+<div class="reader">{prose_html}
+<div class="reader-end">{ico("info")}<span>{end_note}</span></div></div></section>
 {pn}
 <a class="back" href="/">{ico("arrow-left")} Back to all messages</a>
 </article>

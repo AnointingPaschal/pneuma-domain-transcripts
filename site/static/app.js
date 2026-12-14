@@ -1,7 +1,7 @@
 /* Global behaviour, loaded on every page:
    header state, mobile menu, reveal-on-scroll, toast, copy/share helpers,
    and the Ctrl/Cmd+K full-text search palette (titles, summaries, notable
-   points, scripture and key quotes — published messages only). */
+   points and scripture — published messages only). */
 (() => {
   const doc = document.documentElement;
   const V = doc.dataset.v || "";
@@ -97,7 +97,7 @@
     const toks = tokens(q);
     const out = [];
     for (const d of docs) {
-      const fields = [["Scripture", d.s], ["Quote", d.q], ["Point", d.p], ["Summary", [d.x]]];
+      const fields = [["Scripture", d.s], ["Point", d.p], ["Summary", [d.x]]];
       const title = d.t.toLowerCase();
       let score = 0, ok = true;
       for (const t of toks) {
@@ -129,7 +129,7 @@
     const toks = tokens(q);
     if (!toks.length) {
       body.innerHTML = `<div class="cmd-group">Latest messages</div>` + docs.slice(0, 6).map((d) => row(d, ["Summary", d.x], [])).join("")
-        + `<div class="cmd-empty" style="padding-top:22px">Search any word from a title, a notable point, a Scripture reference or a key quote.</div>`;
+        + `<div class="cmd-empty" style="padding-top:22px">Search any word from a title, a notable point, a Scripture reference.</div>`;
     } else {
       const res = search(q);
       body.innerHTML = res.length
