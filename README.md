@@ -164,6 +164,16 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   counts, no "coming soon" titles anywhere.
 - Blog layout: thumbnail beside the title, the message date directly
   below the title, then speaker, duration, category, excerpt.
+- Public message numbers are sequential in published order — oldest
+  published = 1, newest = the total message count — so the top number
+  always tallies with the count (user instruction 2026-12-14:
+  "Renumber the index 797 down to 1 so it tallies"). The builder
+  computes `display_no` from `transcribed.json` order and uses it in
+  the homepage Message index, cards, detail-page badge and
+  `dist/messages.json`. `queue_no` is internal only (URLs/slugs,
+  `transcripts/queue-NNN/`, thumbnails, tracking): some queues are
+  unpublished (no teaching / blocked), so queue numbers have gaps and
+  must not be shown as message numbers.
 - Pagination: 10 messages per page, with page numbers, Prev/Next, and
   "Showing X–Y of Z messages". Search and category filter work over
   transcribed messages only.

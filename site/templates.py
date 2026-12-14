@@ -481,7 +481,7 @@ def index_page(messages, data_json, cats):
         rail_cards += (f'<a class="rcard" href="/{m["_file"]}"><span class="rthumb"><img src="{esc(m["thumbnail"])}" alt="" loading="lazy" decoding="async">'
                        f'<span class="dur tnum">{fmt_dur_short(m["duration_sec"])}</span>'
                        f'<span class="play"><svg viewBox="0 0 24 24"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z"/></svg></span></span>'
-                       f'<span class="rbody"><span class="tags"><span class="badge">{esc(m["category"])}</span><span class="badge red tnum">Message {m["queue_no"]:03d}</span></span>'
+                       f'<span class="rbody"><span class="tags"><span class="badge">{esc(m["category"])}</span><span class="badge red tnum">Message {m["display_no"]:03d}</span></span>'
                        f'<h3>{esc(m["display_title"])}</h3>'
                        f'<span class="date">{ico("calendar")}{fmt_date_short(m["upload_date"])}</span>'
                        f'<span class="excerpt">{esc(m["excerpt"])}</span></span></a>')
@@ -530,7 +530,7 @@ def index_page(messages, data_json, cats):
 
     # ---- title index: every message title, direct links ----
     trows = "".join(
-        f'<a class="trow" href="/{m["_file"]}"><span class="tno tnum">{m["queue_no"]:03d}</span>'
+        f'<a class="trow" href="/{m["_file"]}"><span class="tno tnum">{m["display_no"]:03d}</span>'
         f'<span class="ttitle">{esc(m["display_title"])}</span>'
         f'<span class="tdate">{fmt_date_short(m["upload_date"])}</span></a>'
         for m in newest)
@@ -640,7 +640,7 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
 <section class="dh"><div class="hero-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i></div><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Messages</a>{ico("chevron")}<span>{esc(e['display_title'])}</span></nav>
 <div class="copy">
-<div class="tags"><span class="badge">{esc(e['category'])}</span><span class="badge red tnum">Message {e['queue_no']:03d}</span></div>
+<div class="tags"><span class="badge">{esc(e['category'])}</span><span class="badge red tnum">Message {e['display_no']:03d}</span></div>
 <h1 class="display sm dtitle">{esc(e['display_title'])}</h1>
 <div class="date">{ico("calendar")}{fmt_date(e['upload_date'])}</div>
 <div class="meta"><span>{ico("user")}{esc(e['speaker'])}</span><span class="tnum">{ico("clock")}{fmt_dur(e['duration_sec'])}</span><span>{ico("flame")}{esc(e['category'])}</span><span class="tnum">{ico("book")}{e['_read']} min read</span></div>

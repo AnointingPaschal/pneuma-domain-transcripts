@@ -156,6 +156,14 @@ def write(path, content):
 def main():
     manifest = json.load(open(MANIFEST, encoding="utf-8"))
     messages = sorted(manifest["messages"], key=lambda e: e["queue_no"])
+    # Public display numbers (user instruction 2026-12-14: "Renumber the
+    # index 797 down to 1 so it tallies"): sequential in published order,
+    # oldest published = 1, newest = total count, so the top number always
+    # equals the message count. queue_no stays internal (URLs, files,
+    # tracking) — some queues are unpublished (no teaching / blocked), so
+    # queue numbers have gaps and do not tally with the count.
+    for i, e in enumerate(messages, 1):
+        e["display_no"] = i
     for e in messages:
         e["_slug"] = f"{e['queue_no']:03d}-{slugify(e['display_title'])}"
         e["_file"] = f"messages/{e['_slug']}.html"
@@ -259,6 +267,7 @@ def main():
         "messages": [
             {
                 "queue_no": e["queue_no"],
+                "display_no": e["display_no"],
                 "video_id": e["video_id"],
                 "title": e["display_title"],
                 "date": e["upload_date"],

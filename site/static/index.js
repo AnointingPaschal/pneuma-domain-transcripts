@@ -40,7 +40,7 @@
         <span class="play"><svg viewBox="0 0 24 24"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z"/></svg></span>
       </a>
       <div class="body">
-        <div class="tags"><span class="badge">${esc(m.category)}</span><span class="badge red tnum">Message ${String(m.queue_no).padStart(3, "0")}</span></div>
+        <div class="tags"><span class="badge">${esc(m.category)}</span><span class="badge red tnum">Message ${String(m.display_no ?? m.queue_no).padStart(3, "0")}</span></div>
         <h3><a href="${esc(m.detail_page)}">${esc(m.title)}</a></h3>
         <div class="date">${ico("calendar")}${esc(m.date_display)}</div>
         <div class="meta"><span>${ico("user")}${esc(m.speaker)}</span><span class="tnum">${ico("clock")}${dur(m.duration_sec)}</span><span>${ico("flame")}${esc(m.category)}</span><span class="tnum">${ico("book")}${m.read_min} min read</span></div>
