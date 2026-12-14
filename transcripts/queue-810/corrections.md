@@ -1,0 +1,42 @@
+# Corrections / uncertain decodes — Queue 810
+
+Caption quality is intelligible for the main argument, mostly punctuated English with Nigerian Pidgin and slang passages; names, place names and rapid asides are garbled in places. 8 [unclear] markers remain. Significant decodes and uncertain places, by timestamp:
+
+- 15:31 "prayer nugget" rendered "prayer nuggets" in the plural sense.
+- 17:45 "The K man just drove rubbish" decoded "The keke man just drove anyhow"; could be "the car man".
+- 20:13–20:26 object people would "come with" and write an amount in or on unintelligible (possibly jotter, jar or cheque) — [unclear] four times, not guessed.
+- 22:37–22:44 "this hard posture posture to perceive physical posture" decoded "the heart posture is above physical posture" from the surrounding contrast; wording reconstructed.
+- 23:19–23:21 "inside new domain" decoded "inside Pneuma Domain"; plausible, not certain.
+- 24:00 "a beautiful bed flies" decoded "bird" both times.
+- 24:38–24:46 "gisting with God" and "two-aside" kept as spoken Nigerian slang.
+- 29:12 and 30:38–30:41 Pidgin "know they" decoded "does not / doesn't work".
+- 31:51–32:09 tipper/trailer saying: first half decoded, tail unintelligible — one [unclear].
+- 32:45 "from the day I made the Holy Spirit" decoded "met the Holy Spirit"; uncertain.
+- 34:29 "carry one bazook" decoded "carries one bazooka".
+- 35:44 "a GP tank" kept as GeePee water-storage tank.
+- 37:29 "Mishmash" corrected to Michmash (1 Samuel 13:11); 37:40 "offered a bounty" corrected to "offered a burnt offering" (1 Samuel 13:12).
+- 40:15 "he brought spoam" — Cain's offering item in the Sunday-school claim unintelligible — [unclear].
+- 41:52 "You are pled" dropped; sense carried by the surrounding sentences, possibly "bold".
+- 42:11–42:24 adopted-child illustration partly garbled; rendered to its clear sense.
+- 47:11–47:17 "a man that was shorted by the blood of goats and boo" rendered "covered by the blood of goats and bulls"; verb uncertain.
+- 54:13–54:25 mockery of blind Samson partly garbled; rendered in sense.
+- 56:14–56:17 "The Attributes of God by Awtoer" decoded A. W. Tozer, confidently.
+- 59:45 "we are in 90 days" kept as heard, a ninety-day prayer programme context.
+- 01:02:05–01:03:49 worship-song examples, including the "I am sorry" lyric and Sister Sophia, wording uncertain; kept as her paraphrase.
+- 01:04:37–01:05:15 mothers and children distraction illustration partly garbled Pidgin; rendered in sense.
+- 01:06:19–01:06:50 man of God who kept a chair for the Holy Spirit unnamed in the captions; kept unnamed.
+- 01:07:14–01:07:47 default-tongues illustration: example syllables unintelligible and omitted, point kept.
+- 01:17:48 child named "Pleasant" as heard; spelling uncertain.
+- 01:20:05–01:20:09 "showing you shaking" decoded "showing you shege" (Nigerian slang for trouble); meaning clear from context.
+- 01:21:56–01:23:04 salary allowance name captioned "counter" twice left out as unintelligible; "call duty allowance", 35% and 25% kept as heard.
+- 01:24:14–01:24:19 "God told him I want Isa basic" decoded "God told him, 'I want Isaac'"; last word unintelligible, sense clear.
+- 01:26:59 onwards "coonia" decoded "koinonia" throughout.
+- 01:28:36–01:28:38 "HOLY GHOST BOY HIM FIRE" decoded "Holy Ghost, burn him, fire!"; wording approximate.
+- 01:31:47 "This is where sakato comes in" — [unclear], not safely decodable.
+- 01:34:15 "Christy, they have changed most of their songs" decoded "Christ Embassy"; plausible, not certain.
+- 01:37:17–01:37:25 "I am the first only" kept as heard; possibly "head only".
+- 01:38:29 "Bala's family" spelling uncertain; 01:40:17 place name "Osoka" uncertain.
+- 01:41:08–01:41:15 book title decoded *In Him* by the Apostle, said to be online.
+- 01:42:18–01:42:23 feared thing unintelligible — [unclear].
+- 01:44:36 "squeezing of faith" decoded "squeezing of face" from context.
+- 01:46:38 prayer leader's name in the skipped offering segment uncertain.

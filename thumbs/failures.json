@@ -1,4 +1,12 @@
 {
- "796": "ffmpeg: no frame",
- "806": "-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
+ "796": "FileNotFoundError: [Errno 2] No such file or directory: 'yt-dlp'",
+ "806": "FileNotFoundError: [Errno 2] No such file or directory: 'yt-dlp'",
+ "809": "FileNotFoundError: [Errno 2] No such file or directory: 'yt-dlp'",
+ "811": "FileNotFoundError: [Errno 2] No such file or directory: 'yt-dlp'",
+ "812": "FileNotFoundError: [Errno 2] No such file or directory: 'yt-dlp'",
+ "814": "FileNotFoundError: [Errno 2] No such file or directory: 'yt-dlp'",
+ "815": "FileNotFoundError: [Errno 2] No such file or directory: 'yt-dlp'",
+ "816": "FileNotFoundError: [Errno 2] No such file or directory: 'yt-dlp'",
+ "817": "FileNotFoundError: [Errno 2] No such file or directory: 'yt-dlp'",
+ "818": "FileNotFoundError: [Errno 2] No such file or directory: 'yt-dlp'"
 }

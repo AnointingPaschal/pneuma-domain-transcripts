@@ -1,0 +1,62 @@
+# Corrections / uncertain decodes — Queue 815
+
+Caption quality is comparatively clean Nigerian English for the main argument — God's word is faithful, make His word your word, God's love, bitterness, pseudo-logos and alignment — with homophone errors (egg/earth, bus/verse, gyne/Jireh, crutch/crèche), garbled names and place names, and frequent audience interjections. Every sentence was decoded and corrected; scripture quotations were completed from the verses quoted. 13 [unclear] markers remain where words were truly unintelligible; none carries the teaching argument.
+
+## Significant decodes and uncertainties
+
+- 01:41:22–01:41:27 "partitions in our heart… We zone so much power" decoded as "partitions in our heart. We ascribe so much power and honour and glory to God." "Zone/ascribe" uncertain.
+- 01:44:07–01:44:09 "go go go to Obola for go and win souls" — place name unintelligible; kept as [unclear] in draft. Possibly a local place name.
+- 01:45:52 "Andrew Wak" decoded as Andrew Wommack (the well-known teacher of this exact point about keeping your word); spelling of the name is an inference.
+- 01:49:54–01:50:01 President illustration: "from today well is now 5,000" — the thing declared to be 5,000 is unintelligible; kept as [unclear] in draft ("[unclear] is now five thousand"). Possibly a price/rate declaration.
+- 01:50:45 "it's not late for you to find out" decoded as "it is left for you to find out" (Nigerian English idiom).
+- 01:52:44 "the earth is still his word" kept as spoken; sense uncertain (possibly "the oath is still his word").
+- 01:53:36–01:53:43 Fragment "You be like… and favour" unintelligible; omitted, teaching sentence retained.
+- 01:54:20 "ability to bet what it has said" decoded as "ability to birth what it has said".
+- 01:57:28/01:59:41 "run into his heart" and 01:57:32 "Hey Jason" — "Jason" is almost certainly a caption error for an exclamation; omitted. "His heart" kept as read from her translation.
+- 01:59:28 "That bus you have been talking about" decoded as "That verse you have been talking about" (confirmed by next sentence).
+- 02:01:32 "as long as the egg is functioning" decoded as "as long as the earth is functioning".
+- 02:03:13–02:03:17 "not by jimming… You don't have to do" decoded as "not by gyming"; trailing fragment omitted.
+- 02:05:24 "Mommy Gio" decoded as "Mommy G.O." (General Overseer). Identity not stated; do not name her beyond that.
+- 02:05:47 "is Rosie" decoded as "it is rosy".
+- 02:08:20 "salt of the head" decoded as "salt of the earth".
+- 02:09:09 "Jehovah gyne" decoded as "Jehovah Jireh".
+- 02:10:00–02:10:02 "The cheeks will gather" decoded as "the chicks will gather".
+- 02:11:05–02:11:11 "based on each speci… We have our own special" decoded as "based on each species. We have our own species."
+- 02:12:50 "Ephesians 3:10" — see Scripture note above; wording matches Ephesians 3:14–15.
+- 02:17:17–02:17:24 Song lines "as I come into your presence I'm so happy… we have come" kept in substance; exact song wording uncertain.
+- 02:17:54–02:18:01 "take your child to crutch… h is for ball" decoded as "crèche"; the letter before "is for ball" is unintelligible, kept as [unclear] in draft.
+- 02:22:12 "Bringy, bring do this one" decoded as "Bring this, bring, do this one, do this one."
+- 02:23:12–02:23:14 Pidgin "waiting make man now waiting there go in between the legs" rendered in standard English: "what makes a man is what goes in between the legs."
+- 02:24:37–02:24:40 Pidgin "now that go fire you" rendered as "that will fire you."
+- 02:25:57 "rubbed glory on him like Vaseline" kept as spoken (illustration).
+- 02:26:38–02:26:41 "you can start um what again" kept in substance; the specific venture she was reaching for is not named.
+- 02:27:54–02:28:06 Singing-in-her-house aside largely unintelligible; only clear sentences kept.
+- 02:28:54 "before you know it, pal, everything has cleared" — "pal" omitted as exclamation/caption error.
+- 02:29:48 "I was on afternoon dating" decoded as "I was on afternoon duty" (fits rushing and forgetting to buy water).
+- 02:35:06 "peculiar to Ebolan" — place/group name unintelligible; kept as [unclear].
+- 02:35:21 "call of the arosy of my forefathers" — kept as "call of the [unclear] of my forefathers".
+- 02:35:37 "start one cashew ministry" — kept as "one [unclear] ministry".
+- 02:37:07 "Apostle Oyo replies, Apostle" — name(s) uncertain; rendered generically as "apostles replying apostles".
+- 02:38:01 "VDM" — kept as captioned (Nigerian social-media figure); not expanded.
+- 02:32:23/02:45:29 names "Pastor Kalista", "Isa" in skipped staging — as captioned, unverified.
+- 02:53:00 "You don't have to be / be the best version of yourself" — sentence broken in captions; rendered as spoken, meaning: do not compete, be your best self.
+- 03:00:17 "that man that told you waka" — kept as [unclear] (possibly "waka" = go away, Pidgin).
+- 03:02:34 "pseudologus" — rendered "pseudo-logos" per her own definition (03:03:10); her coined term.
+- 03:04:09 "a baring word" — decoded "a barren word".
+- 03:07:50 "He said no now press I want press. I know go school" — rendered "I want [unclear]; I will not go to school".
+- 03:08:54 "Moses did Gagar and killed an Egyptian" — kept as "Moses did [unclear] and killed an Egyptian".
+- 03:09:48 "get those jars those things that God has said" — rendered "get those [unclear] things that God has said about you".
+- 02:30:38 "I can never be surrounded" decoded "I can never be stranded" (her repeated confession, cf. 02:30:11, 02:31:01).
+- 02:36:12 "put corn to your head" decoded "put a gun to your head"; 02:36:01 "habalist" = herbalist; 02:46:32 "casinogenic/casinogen" = carcinogenic/carcinogen; 02:52:20 "parable of the ser" = sower; 02:57:54 "rentree" = rent-free; 03:05:20 "causing your business" = cursing your business.
+- 03:10:00 — chunk opens mid-sentence ("Is not God. The high priest of our profession"); rendered "He is the high priest of our profession" from context.
+- 03:10:41–03:10:46 — "still doing work. Who won't marry Olio?" decoded as "still doing ashawo work. Who will marry an ashawo?" (Nigerian Pidgin for prostitution), supported by "people can marry somebody that has come out… difficult to marry an active one."
+- 03:11:13 — "That is an ordinance" unclear; rendered "He will not force you" from the surrounding argument.
+- 03:13:48 — "your life don't get killed like" decoded as "your life has taken a wrong turn" (Pidgin "don get k-leg" sense).
+- 03:18:15 — "claiming to be paging" decoded as "claiming to be a virgin."
+- 03:19:55 — fragment "because Africa, God will help not Africas" unintelligible; omitted, teaching resumes cleanly at 03:19:58.
+- 03:20:16–03:20:50 — ethnic/place names decoded from mangled captions: "Ebola/Eoland/Eband" = Igbo land, "Europa woman" = Yoruba woman; "they are the agabachias" left as [unclear]; "marital destiny so much is in Igbo land" partly [unclear].
+- 03:21:23 — "church is not a corporate crown" decoded as "corporate crowd"; "poke close" = "poke nose."
+- 03:22:56–03:22:58 — second child's name in "I don't like Obi more than I like…" unintelligible, left [unclear].
+- 03:23:43 — "betting of the Messiah" decoded as "birthing of the Messiah."
+- 03:26:40–03:26:53 — "carry 10 lit up… 20 liters… shop sharp" decoded as ten/twenty litres of water, "sharp-sharp" (quickly).
+- [unclear] count in draft: 3.

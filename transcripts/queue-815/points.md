@@ -1,0 +1,74 @@
+# Notable Points — God's Word Is Faithful: Make His Word Your Word
+Pastor Rhema Clement · Uploaded 18 October 2026 · Preaching 01:40:57 – 03:29:08
+
+## Points
+- **God's word is faithful** — To be faithful is to be trustworthy, reliable and to be trusted; believers must not treat God's word as lower quality than God Himself, because the Word was with God and was God before He put on flesh as Jesus.
+- **Whatever God is, His word is** — In the Old Testament the word of the Lord came to men as a person and a dimension of God; we do not speak mere letters, we speak objects.
+- **Two immutable things** — God confirmed His promise by an oath so the heirs of promise would end all doubt; His word and His oath cannot change, and the verse you are standing on will bring its appointed result.
+- **Healed by His stripes** — By His stripes we were healed even before we were born, so insist on that word against a diagnosis until healing manifests; Abraham's blessing is likewise inherited, not doubted.
+- **In His heart** — The new creation is inside Christ, the heart of God, hiding in His faithfulness, which is better than being the apple of His eye.
+- **The word of His power** — Christ upholds all things by the word of His power, not the power of His word; while heaven, earth, sun and oxygen function, God's word is still active, and not one jot or tittle passes till all is fulfilled.
+- **Whom he may devour** — The devil seeks whom he may devour, not everybody; lose guard and he catches you, so keep insisting on the word.
+- **Salt and light outside church** — Shine at the office by joy and God-is-my-provider speech instead of joining complaints; Jehovah Jireh provides whether salary is paid or not.
+- **A new vocabulary** — The world speaks the devil's lies, but the new creation has kingdom vocabulary: no sickness in Zion, no cancer in God's family, created in God's image we do not say we are sick, depressed or going down.
+- **Kings and priests** — Royal priesthood means king-priests whose words carry power even without being prophets; where the word of a king is, there is power, so decree over oppression, home, finances and children's future instead of phoning for help.
+- **Make God's word your word** — Think it, practise it, exercise the muscle of faith; her working word for years has been I can never be stranded, proved even by water found in a fridge on afternoon duty.
+- **God's love fills the cup** — Everlasting, cascading, great love, fresh every morning, makes trust easy; feed on the Father's love until condemnation, bitterness and anger disappear.
+- **Do not suspect God** — Every good and perfect gift is from the Father; if it is not good and perfect it is not God, so do not accuse God first, and chase away dirty prophecies and guard your hearing.
+- **Condemnation blocks the word** — Not only sin but condemnation stops believers speaking God's word; feed on His love instead of rehearsing failure.
+- **Bitterness, the highest carcinogen** — Offence must come, but forgive for your own sake; bitterness turns the heart of flesh to stone, chokes the word like thorns, and incapacitates faith, which works only through love.
+- **An evil heart of unbelief** — The first reason God's word seems not to work is an evil heart that chokes the word and corrupts vision and discernment; comparison with others is foolishness on a different road.
+- **Pseudo-logos** — The second reason is false, idle, unemployed, negatively charged words; God's word is sharp, so say I prospered after a dull market day rather than cursing the business.
+- **Alignment** — The third reason is no alignment or yieldedness: Jesus is high priest of our profession and legislates with our words, so align with the leading of the Spirit for prophecy to work.
+- **Misalignment alters timing** — Moses killing the Egyptian and fleeing added thirty years, turning four hundred years into four hundred and thirty, though God spoke the prophecy directly to Abraham.
+- **God will not force you** — His Spirit will not strive with man forever; a person can decide God's word will not happen in his life, and parents forcing children into wrong courses show the cost of misalignment.
+- **Obey God rather than men** — When alignment makes people dislike you, Peter's watchword stands; God walks with the aligned through the valley of the shadow and they always come out.
+- **Fullness of time** — God sent His Son only when the time was full, despite all the prophets' intercession; a season is attached to every person, the answer is received in prayer, and manifestation, like a child, takes patience.
+- **Decree as a king** — Where the word of a king is, there is power, and who may say unto him, What doest thou? The devil cannot query your power and demons cannot resist your utterance.
+
+## Scripture references
+- John 1:1-2
+- Hebrews 6:17-18
+- Isaiah 53:5
+- Genesis 12:2
+- 2 Corinthians 5:17
+- Hebrews 1:3
+- Matthew 5:18
+- 1 Peter 5:8
+- Matthew 5:13-14
+- Genesis 22:14
+- John 8:44
+- Ephesians 3:14-15
+- Genesis 1:26-27
+- Isaiah 33:24
+- 1 Peter 2:9
+- Ecclesiastes 8:4
+- James 1:17
+- Matthew 10:41
+- Luke 8:18
+- Jeremiah 31:3
+- Romans 5:5
+- Ephesians 2:4
+- Isaiah 54:10
+- Hebrews 3:12
+- Luke 6:45
+- Matthew 13:7
+- Galatians 5:6
+- 2 Corinthians 10:12
+- Ezekiel 36:26
+- Psalm 118:24
+- Matthew 18:7
+- John 14:27
+- Matthew 12:36
+- Hebrews 4:12
+- Psalm 1:3
+- Hebrews 4:14
+- Hebrews 3:1
+- Romans 8:14
+- Genesis 15:13
+- Exodus 12:40-41
+- Genesis 6:3
+- Acts 5:29
+- Psalm 23:4
+- Galatians 4:4
+- Mark 11:23-24

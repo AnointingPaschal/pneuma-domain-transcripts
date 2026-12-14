@@ -1,0 +1,79 @@
+# Notable Points — The Bread, the Oil and the Wine Continued
+Apostle Borngreat Clement · Uploaded 12 October 2026 · Preaching 35:46 – 02:47:24
+
+## Points
+- **What you bow to is your god** — In the worship he teaches that whatever takes the heart from the Word — medical-report pressure, the economy, begging men for money, sickness — has become a god; an idol is nothing in itself, but a spirit works behind the shrine system, and the wicked use it as a cover for witchcraft.
+- **Blessing packaged in worship** — Some nights the whole blessing is packaged in worship, and the problem is never the preacher but the heart of the recipient; hard, rocky ground full of condemnation, bitterness and unforgiveness receives nothing.
+- **The critical spirit** — A python-like critical spirit finds fault with everything served to it, and ordinances are broken when a person fights another's marriage or home, opening a door of evil.
+- **Immunity washed off** — As washing removes the body's friendly bacteria, carelessness washes off spiritual immunity and opens doors to sickness; purpose must not be traded for platform, or purpose stagnates.
+- **Do not fight kings** — Do not talk against any man of God, a herbalist, or a sitting governor; Governor Soludo locked up the herbalists and nothing could touch him in office, because a king is shielded in the realm of the spirit.
+- **Ordinances above anointing** — Principles and ordinances are higher than anointing; character and kingdom partnership, not manipulation of men, carry a person far, and your yes must be yes.
+- **Genesis 14 and the wine** — Melchizedek brought forth bread and wine; having dealt with the bread, he now deals with the wine, for many have scriptures in the heart but have not converted the bread into the wine dimension of joy.
+- **Fermenting the word** — Prophecies and verses must ferment or they die unconverted; Jesus fermented in the wilderness before Cana, and worship ferments the atmosphere so miracles become easy.
+- **Jesus at the centre** — Churches comfortable mentioning God and Jehovah but not Jesus have missed the centre; He is the way, the truth and the life, and the eyes must look unto Jesus.
+- **The carbonated illustration** — A shaken carbonated drink foams out when opened; so the believer filled and stirred with the Holy Ghost speaks with boldness, confronts intimidation and carries power after praying in tongues.
+- **Fake prophets** — Beware prophets who perform by telephone technology and human arrangement; quote rhema, not tricks, and do not be deceived.
+- **A changed priesthood** — The Melchizedek priesthood is the priesthood of Christ and of the new creation; the Aaronic priesthood has expired, and believers are not Aaronic.
+- **Righteous before works** — Abraham was declared righteous before circumcision, so righteousness comes first and works of righteousness follow; religion reverses the order.
+- **The wilderness warning** — Murmuring and following many online voices halfway, like the golden calf generation, keeps a believer from the promised land; follow one man wholly.
+- **New wine, new wineskin** — New wine cannot be hosted by an old wineskin; the halfway, pumped-up believer deflates at one temptation, which is a wine defect.
+- **Melchizedek before Jerusalem** — Salem predates Jerusalem, so Melchizedek's priesthood is the original and the Aaronic is an interruption; Abraham armed 318 trained men, and singing of Abraham's blessings without reflecting him is hypocrisy.
+- **Communion is the Word** — The bread is His body and the wine His blood, but physical communion is symbolic; reading the Bible with revelation is itself communion, and at Emmaus the breaking of bread opened the disciples' eyes.
+- **People of the Way, believers, saints** — Believers were first called people of the Way, then believers and saints; God never called them merely Christians, and a born-again person is not a little Christ but a spirit being.
+- **Born of the Spirit** — That which is born of the Spirit is spirit; a spirit cannot be sick, and fermenting that verse disconnects a person from natural consciousness and fear.
+- **Filled to the brim** — Cana's six pots filled to the brim typify man filled with the Spirit-wine; of His fullness we have all received, and at Pentecost they were all filled, so mockers said they were full of new wine.
+- **Interrupted by bread and wine** — At every transition the king of Sodom, a type of Satan, comes to make a successful man compromise; Melchizedek's bread and wine interrupted Abraham's meeting, opened his eyes and strengthened him.
+- **Grace in error, wine against repetition** — God helped Abraham even in the sister-wife error and imputed righteousness to him; Isaac faced the same attack, and only the wine a father introduces aborts the father's mistake in the son.
+- **Wine gladdens and induces** — Fermented verses make joy evident wherever a person steps; the seven men of Acts 6 were full of the Holy Ghost, and Philip's wine brought great joy to Samaria, so the believer induces his environment instead of carrying bitterness.
+- **Saturation and stirring** — Joy in the Holy Ghost comes at saturation, speaking in tongues until full; one verse, like John 14:12 or Luke 6:38, stayed in until it ferments becomes a life, and the gift must be stirred daily by meditation and prayer.
+- **Souls, not goods** — The king of Sodom wanted the souls and offered the goods; a church focused on money and programmes without teaching and discipling has taken the wrong side of that exchange.
+- **Partnership and giving** — Stirring the water daily, partnership and planned giving belong to the wine life; giving is meditated until it is lived daily, not merely quoted.
+- **Marriage and maturity** — Anointing does not prevent quarrelling at home; maturity, listening without the phone, and sitting down to plan life together silence the devil in marriage.
+- **Gatekeepers** — The wine dimension makes gatekeepers who carry a marching order to territories, endure hardship on mission, and are beyond mere church activity.
+- **Wine regulates fasting** — Jesus would not make the bridechamber children fast while the bridegroom was with them; new wine, not Pharisaic fasting to attract God's attention, governs the believer's fast.
+- **Drunk in the Spirit** — Peter said they were not drunk as supposed, Paul said do not be drunk with wine but be filled with the Spirit, the best wine was kept till last at Cana, and Eli thought Hannah drunk when she was in the other wine; meditation on scripture, read in many translations and researched, logs a person out of the natural into the spiritual.
+
+## Scripture references
+- 1 Corinthians 8:4
+- Philippians 1:18
+- Matthew 13:5-6
+- Matthew 5:37
+- Genesis 14:14-21
+- Psalm 104:15
+- Matthew 3:16-17
+- Matthew 4:1
+- John 2:6-10
+- John 14:6
+- Hebrews 12:2
+- Ephesians 5:18
+- Hebrews 7:12
+- Romans 4:9-11
+- Genesis 50:5-6
+- Exodus 32:4
+- 1 Corinthians 10:10
+- Matthew 9:17
+- Hebrews 7:1-3
+- Genesis 12:1-3
+- Matthew 26:26-28
+- Luke 24:30-31
+- Acts 9:2
+- Acts 11:26
+- Ephesians 1:1
+- Colossians 1:2
+- John 3:6
+- John 1:16
+- Acts 2:4
+- Acts 2:13
+- Genesis 20:2-6
+- Genesis 15:6
+- Genesis 26:7-11
+- Acts 6:3
+- Acts 8:5-8
+- Romans 14:17
+- John 14:12
+- Luke 6:38
+- Matthew 28:19-20
+- 2 Timothy 1:6
+- Luke 5:33-34
+- Acts 2:15
+- 1 Samuel 1:13-14

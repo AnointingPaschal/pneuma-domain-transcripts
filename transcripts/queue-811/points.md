@@ -1,0 +1,91 @@
+# Notable Points — The Wine: All Power Is Given
+Apostle Borngreat Clement · Uploaded 11 October 2026 · Preaching 01:22:11 – 03:19:46
+
+## Points
+- **Jesus is not difficult** — There is something about Jesus: He is not a difficult God, but if you do not know Him you will struggle; doctrine is teaching and practising, all that Jesus began to do and to teach.
+- **The marching order** — Matthew 28 is the marching order and Great Commission the church was commissioned to carry out and is not carrying out; the eleven went to the mountain in Galilee.
+- **All power, singular** — All power is given to Jesus in heaven and in earth, not powers and not some power, so nothing is left with the devil; "saying" is continuous, He is still saying it today.
+- **Signs follow believers** — These signs follow them that believe, and He and the children given Him are for signs and wonders; the supernatural is for every child of God, not specialists.
+- **An easy yoke** — Meeting Jesus gives simplicity and an easy yoke; the gospel is simple, with no formula and no rod, unlike protocol-seeking for Elijah's fire.
+- **Study to be approved** — Study to show yourself approved; ordained prosperity requires effort and study, not dependence on gift, anointing or title.
+- **Teach, then do** — Jesus borrowed Peter's boat, taught from it, then launched Peter into the deep for a daytime catch; men of God must not teach alone but empower and feed people.
+- **Power given to you** — Behold, I give unto you power: the all power has been given to believers, so Satan has none, and fear and sickness gain room only where the believer admits the devil can harm him.
+- **As He is, so are we** — The same vessel and utterance speak with or without "thus saith the Lord"; a religious mindset values the form over the substance.
+- **A personal marching order** — John 15:16, given on 4 June, is his personal apostolic marching order beside the general commission, so there is no fear in travel; consecration, structure and intimacy must guard gift and anointing.
+- **Bread, oil and wine** — Psalm 104:15 is the theme: bread strengthens the heart, oil makes the face shine, wine makes the heart glad; fear and unbelief come from a spirit not fed on the word.
+- **Sonship provokes temptation** — "This is my beloved Son" is followed at once by "If thou be the Son"; the fatherless devil attacks sonship and spiritual fatherhood, kicking people from church to church so fathering never stabilises.
+- **Sixteen years of followership** — He has met great men of God one on one and honours them as fathers of faith, but there is a spiritual father he follows; anointing does not drop without that system.
+- **Already who you are** — Temptation is trying to become who you already are: Jesus is the bread of life, Adam and Eve were already God-like, the believer is already rich and already healed.
+- **Seek first the kingdom** — That word was for the not-yet-born-again before Jesus died; once you receive Jesus you have the kingdom within and Christ in you, and cannot seek what you already have.
+- **Stock the word** — Man lives by every word that proceeds from God's mouth, and out of the abundance of the heart the mouth speaks, so the word must first be stocked within.
+- **Earrings and slavery** — The slave who loved his master and refused freedom had his ear pierced; a young man with an earring is a slave, and the attire of a harlot marks leg chains.
+- **Guard your desire** — The desire of the righteous shall be granted, and as a man thinks in his heart so is he; desiring another's marriage to scatter is witchcraft, God's gift corrupted, for every good gift comes from above.
+- **Eye of the future** — Desire illustrated by the Enugu uniform, cars and land that became a city: see ahead, and God grants the desire He has planted.
+- **Equipping gifts** — Apostles, prophets, evangelists, pastors and teachers equip the church to teach all nations, nation first meaning humanity; Abraham was made a great nation in that sense.
+- **Teach all nations** — Baptizing in the name of the Father, Son and Holy Ghost here is not water baptism, and teaching them to observe means teaching them to practise; "lo, I am with you" has become He in them.
+- **Order in God's house** — Giving, church money and simple order, from litter to flooding, expose whether doctrine is practised; stealing church money is theft.
+- **Part two: the wine** — John 2 is read in full: at Cana the wine finished, six stone waterpots were filled to the brim, and water was made wine, the good wine kept until now.
+- **New wine, new wineskin** — New wine in an old wineskin bursts it; a new-wine dimension on bad character and an untrained spirit defiles people and chases others away.
+- **Mary at Cana** — Mary pressed Jesus because she had seen Him do it at home; the answer was in obedience to fill the waterpots, and no prayer was made.
+- **Water converted to wine** — Jesus stepped into Jordan, went forty days, and returned in the power of the Spirit; every man has a season of incubation and conversion until God's deposit bursts into manifestation.
+- **Divine incubation** — John the Baptist stayed in the wilderness until his appointed time; five hours of preparation for five minutes, ninety days for forty days, and marriage preparation all follow the same law.
+- **Six pots, the number of man** — The earthen pot is the typology of man, created on the sixth day; man filled to the brim converts water to wine, and the wedding is a typology of the marriage supper of the Lamb.
+- **Full of new wine** — "These men are full of new wine": wine is not taken halfway, the pots were filled to the brim, and Pentecost is what Jesus demonstrated at Cana.
+- **War the prophecy out** — Concerning the prophecies, war a good warfare; every prophecy must be converted to wine, and the prayer of meditation internalises scripture in perfect peace rather than shouting petitions.
+- **Wine does finish** — The brook dries and supply changes, from ravens to a widow, from placenta to pap to garri; resources and partners change in phases, so stop complaining and do not turn on yesterday's helper.
+- **You are the temple** — Your body is the temple of the Holy Ghost and His house is a house of prayer; stop running to prayer houses, for Christ the High Priest is in you and altar service goes on inside.
+- **Honour and sacrifice** — Honour rejected and honour received, plantain from his wife, pastors' wives and the Mary and Martha ministries, and stressing hosts over food all test whether teaching is practised.
+- **Poor, yet making many rich** — Jesus preached and fed people, so teaching and making people rich go together; believe His prophets, so shall ye prosper, for prosperity is tied to the prophet's utterance.
+- **Power to make money** — All power, including power to make money, is with Christ and not the devil, for it is the Lord who gives power; tarry until endued, receive power when the Holy Ghost comes, and that power rests on the carrier.
+
+## Scripture references
+- Matthew 28:16
+- Matthew 28:18
+- Acts 1:1
+- Mark 16:17
+- Isaiah 8:18
+- Matthew 11:30
+- 2 Timothy 2:15
+- Luke 5:3-6
+- Luke 10:19
+- 1 John 4:17
+- John 15:16
+- Psalm 104:15
+- Matthew 3:17
+- Matthew 4:3
+- John 5:18
+- John 6:35
+- Genesis 1:26-27
+- Genesis 3:5
+- 2 Corinthians 8:9
+- Isaiah 53:5
+- Matthew 6:33
+- Luke 17:21
+- Colossians 1:27
+- 1 Corinthians 6:19
+- Matthew 4:4
+- Matthew 12:34
+- Exodus 21:2-6
+- Proverbs 7:10
+- Proverbs 10:24
+- Proverbs 23:7
+- James 1:17
+- Ephesians 4:11
+- Genesis 12:2
+- Matthew 28:19-20
+- John 2:1-11
+- Matthew 9:17
+- Luke 4:14
+- Luke 1:80
+- Revelation 19:7-9
+- Acts 2:13
+- 1 Timothy 1:18
+- Isaiah 26:3
+- 1 Kings 17:4-9
+- Isaiah 56:7
+- 2 Corinthians 6:10
+- 2 Chronicles 20:20
+- Deuteronomy 8:18
+- Luke 24:49
+- Acts 1:8
+- Acts 2:1-2

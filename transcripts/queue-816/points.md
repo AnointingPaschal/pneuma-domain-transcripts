@@ -1,0 +1,62 @@
+# Notable Points — Making the Most of Our Encounters
+Pastor Rhema Clement · Uploaded 19 October 2026 · Preaching 12:18 – 01:56:20
+
+## Points
+- **Believe the report** — The arm of the Lord is revealed to whoever believes the report, for the same power that was in the event is in the report; preaching the death, burial and resurrection releases resurrection power today.
+- **Value the encounter** — Pharaoh, though outside the covenant, regarded his dream-encounter, persisted until Joseph was brought out and followed the interpretation; God depended on that character to release Joseph, as Gideon and Moses also held on to their encounters.
+- **Consciousness preserves** — The helmet of salvation is consciousness of being saved, protecting the mind from the devil, and the justified believer is at peace with God, who is not angry with her.
+- **Feed and outgrow the yoke** — Believers who do not know the date they were born again must still grow in phases by feeding, gaining an eternal weight of glory until no yoke can hold them.
+- **Resist, do not bind** — The Bible says resist the devil, not bind him; resistance needs spiritual weight from feeding on the word, for a light believer falls.
+- **The word gives encounters** — A word encounter opens the eyes to being seated with Christ in heavenly places, washing perception gradually and removing fear without any physical manifestation.
+- **Fellowship with the Holy Spirit** — Encounters come through fellowship and communion with the Holy Spirit and with brethren; He is a person to talk with, not a force to shake the head for.
+- **Submit encounters** — Personal encounters and dreams must be tested by the word and submitted to a believer, as Pharaoh submitted his dream and Peter pondered his vision until the interpretation came.
+- **Call encounters to remembrance** — Remembering an encounter makes its power available again; Simeon and Anna held their vision, for an unfulfilled vision means death cannot take you before God's purpose is done.
+- **Fan it into flame** — Stir up and rekindle the gift and the encounter by daily remembrance, for no encounter of God dies and forgotten joy, boldness and power can return.
+- **Transfer through men** — Grace is transferred through men and lineages — Enenche and Bonnke, Oyedepo and Adeboye, Adeboye and Hagin, Chris and Idahosa, Benny and Kuhlman — and critics who attack ministers partner with the gates of hell.
+- **Know in part** — We know in part and nobody has the full body of knowledge, so face your lane instead of criticising another person's part and discouraging young sheep.
+- **Pick up the mantle by service** — Elisha picked Elijah's mantle from the ground; mantles come through service with a right heart, for God is the giver but He gives through a man, orchestrating the contact in the fullness of time.
+- **Serve and give** — Giving attracts realms because God so loved that He gave; love for the Lord gives without being preached to, and saving in order to give is the pattern.
+- **Marriage must not limit** — Limiting love is selfish: two are better than one, a wife must not send her husband to borrow on credit for food and destroy his dominion image, and a husband who leaves everything to his wife is worse than an infidel.
+- **Think critically** — Critical thinking is a gift from God; with the mind of Christ, order your priorities, hold a board meeting with yourself and the Holy Spirit, and call yourself to order.
+- **Simple faith is superior** — God's word, magnified above His name, is superior to encounters; the just live by faith and every believer already has the measure of faith, which must be exercised to grow.
+- **One encounter is enough** — Paul was saved inside his Acts 9 encounter, asked what the Lord would have him do, and ran his whole ministry on it without praying for fresh encounters.
+- **Consciousness, not seeking** — Knowing is consciousness of the temple of the Holy Spirit, of being seated with Christ, of the devil defeated, of healing as the children's bread, of peace with no partition and of the throne of grace never left.
+- **That I may know Him** — Knowing Christ comes through study and the word to assurance, not encounter-seeking; Andrew Wommack fanned one teenage encounter for decades, and encounters point to God, not to encounters.
+- **Acknowledge the encounter** — How to hold encounters, first: acknowledge them, for the communication of faith becomes effectual by acknowledging, and acknowledging stirs you up and keeps the fire burning.
+- **Be filled with the Spirit of the encounter** — Second, be filled with the Spirit, meditating and pondering on the encounter and asking the Lord for further direction as Paul did, before the passion dies.
+- **Be conscious** — Third, be conscious: keep a jotter, review weekly and remember daily that you are born again and full of the Holy Spirit.
+- **Enlarge your tents** — Fourth, enlarge your tents by the word and then by desire; it is not wrong to desire more encounters, while the focus stays on the Giver, the Holy Spirit.
+- **Keep the Holy Spirit at the centre** — Do not brag about encounters or talk too much, lest the seer grace be quenched; lost graces can be rekindled because the gifts and calling of God are without repentance, and with knowledge you will know how to perpetuate it.
+
+## Scripture references
+- Isaiah 53:1
+- Genesis 41:1-8
+- Ephesians 6:17
+- Romans 5:1
+- 2 Corinthians 4:17
+- James 4:7
+- Ephesians 2:6
+- John 3:16
+- Acts 10:9-17
+- Luke 2:26
+- 2 Timothy 1:6
+- Matthew 16:18
+- 1 Corinthians 13:9
+- 2 Kings 2:13
+- Romans 8:28
+- Ecclesiastes 4:9
+- 1 Timothy 5:8
+- 1 Corinthians 2:16
+- Psalm 138:2
+- Romans 1:17
+- Romans 12:3
+- Acts 9:3-6
+- 1 Corinthians 6:19
+- Matthew 15:26
+- Ephesians 2:14
+- Hebrews 4:16
+- Philippians 3:10
+- Philemon 1:6
+- Ephesians 5:18
+- Isaiah 54:2
+- Romans 11:29

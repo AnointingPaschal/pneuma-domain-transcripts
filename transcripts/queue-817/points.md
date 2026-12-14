@@ -1,0 +1,73 @@
+# Notable Points — The Faith-Rest Life
+Pastor Rhema Clement and Apostle Borngreat Clement · Uploaded 23 October 2026 · Preaching 00:00 – 01:42:31
+
+## Points
+- **Already underway in Part 2** — The video opens mid-teaching on Hebrews 4, with Pastor Rhema Clement teaching the faith-rest life and Apostle Borngreat Clement later rounding up her message on grace.
+- **Today is ordained** — God has ordained a day called Today; His today is the day faith clicks, not a weekday, and the first hearers failed to enter because of unbelief and hardened hearts.
+- **Joshua did not give rest** — Canaan was only a typology of being in Christ, for if Joshua had given rest God would not have spoken of another rest yet to come.
+- **Cease from your own works** — Entering God's faith-rest life means ceasing from works of righteousness as God rested in His finished works; labour is in the word, which opens the eyes to rest.
+- **In Christ is a place and a person** — If any man be in Christ he is a new creature; at the new birth we stepped into Christ, where God was already reconciling the world to Himself and was already satisfied.
+- **Jesus appeased God, not the devil** — The soul that sinneth shall die became an ordinance God could not break, so Jesus satisfied God, while the devil was judged, dismembered and stripped of keys.
+- **A tender plant out of dry ground** — Isaiah 53 shows it is possible not to look like where you come from; a dry family ground need not perpetuate its story, and the believer is a story changer.
+- **Surely He has borne our griefs** — Grief, sorrow, rejection and pain have been carried away by Jesus, who will not take back what He carried, so believers must not collect them back.
+- **Wounded for transgressions and consequences** — Jesus died for sin and for its consequences, including ancestral transgressions and curses; the price has been paid, so condemnation has no ground.
+- **Wearing Christ** — We have put on Christ over every fibre, a demon-proof, accident-proof and witchcraft-proof vest; condemnation tries to make you see yourself outside Christ.
+- **Barabbas went free** — Barabbas was released before Jesus died because Jesus took his place, doing nothing and begging nothing; how much more are we free now that He has died.
+- **His soul satisfied the Father** — Isaiah 53:11 is the climax: the offering of Jesus' soul satisfied God, so God is happy, not angry, and by one offering everything is done.
+- **It is finished, then part two** — Jesus absorbed all judgment and said It is finished while still alive, then released those in paradise and disarmed the devil in hell before every demon.
+- **Arrest warrant cancelled** — Colossians 2:14-15: every legal violation was nailed to the cross and powers were led chained in triumph while we were in Christ watching.
+- **Stand fast in liberty** — Galatians 5:1: Christ has set us free from trying to please God by works; prayer is communication with a pleased Father who laughs in heaven.
+- **Our kingdom is more real** — Delivered from darkness into the kingdom of His dear Son, believers are light powering their atmosphere by the entrance of the word.
+- **Fight the good fight** — The good fight enforces what Jesus paid for; the bad fight fights the devil as if Jesus did nothing, as Haman's gallows typified Satan's disgrace.
+- **Hearing the gospel activates gifts** — The Apostle's round-up: hearing the gospel activates the prophetic and healing gifts, and the prophet's office enforces the mind of God.
+- **Grace is not licence** — His wife is called to preach the love of God and he the grace of God; grace does not license sin, for a polluted mind and condemnation, not God, host evil.
+- **The address of sin** — Isaiah 38:17: God has cast all our sins behind His back, past and future, so sin-preachers fetch from behind God's back what God put there; mercy is higher than judgment.
+
+## Scripture references
+- Hebrews 4:6-11
+- 2 Corinthians 5:19
+- Hebrews 4:12
+- 2 Corinthians 5:17
+- 1 Kings 18:30-40
+- Ezekiel 18:20
+- Psalm 138:2
+- Judges 11:30-35
+- James 4:7
+- Ephesians 1:17
+- James 1:17
+- Matthew 5:14
+- Isaiah 53:1-2
+- Isaiah 53:3
+- Isaiah 53:4
+- Isaiah 53:5
+- Isaiah 53:6
+- John 1:29
+- Isaiah 59:1-2
+- 1 Corinthians 6:17
+- Galatians 3:27
+- Psalm 118:8
+- Isaiah 53:7
+- Matthew 27:26
+- Ephesians 2:1-2
+- Romans 8:1
+- Isaiah 53:8
+- Isaiah 53:9
+- Isaiah 53:10
+- Isaiah 53:11
+- Hebrews 10:14
+- John 19:30
+- Hebrews 9:14
+- Romans 8:28
+- Colossians 2:14-15
+- Galatians 5:1
+- Psalm 2:4
+- Romans 5:8
+- Colossians 1:13
+- 1 Peter 2:9
+- Psalm 119:130
+- 1 Timothy 6:12
+- Esther 7:9-10
+- Isaiah 38:17
+- James 5:17
+- James 2:13
+- Isaiah 14:12

@@ -1,0 +1,64 @@
+# Notable Points — Prayer Nuggets: Talking With the Father
+A female minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 8 October 2026 · Preaching 15:31 – 01:45:56
+
+## Points
+- **Prayer nuggets** — In a season of prayer, the purpose of prayer is to shift our mind and thoughts towards God, not to fix them on visible circumstances and offence; we have already come to Mount Zion and are risen with Christ, so we set our mind on things above.
+- **The being God** — John got the revelation of the being God while Moses got the revelation of the doing God; in the new covenant everything God needed to do He has done, so we focus on His being, and the being God is the Word of God.
+- **Heart posture above physical posture** — Prayer is a heart disposition and talking with Him; even unspoken thought towards God is communication, for He does exceedingly abundantly above all we think or say, and posture in the office matters less than a connected heart.
+- **Talk to God about everything** — Pray about everything and worry about nothing; nothing is too small or insignificant to talk to your Father about, and He does not sleep, is never angry and is always in a good mood, so He can be approached at any time.
+- **Handling the word** — Seeing and hearing must become handling, using a verse until it works for you and becomes personal; that handled knowledge removes fear and condemnation from prayer.
+- **Greatly loved** — God is rich in mercy for His great love wherewith He loved us, and the size of that "great" is left to the believer's imagination; people operate differently according to their understanding of God's love.
+- **Not by force** — Saul forced himself to offer the sacrifice out of fear of the Philistines, and God does not like what is forced; prayer must come willingly, like a cheerful giver, not driven by fear or circumstances.
+- **The person before the offering** — God had respect unto Abel and to his offering, but not unto Cain and to his; the problem was not the sacrifice but the people, for the person comes before the possession and before the prayer.
+- **Accepted in the Beloved** — We are not seeking acceptance; God already has respect unto us and cannot reject us if He did not reject Jesus, so we talk to our Father with a true son's boldness.
+- **Hezekiah's perfect heart** — Hezekiah told God to remember his perfect heart and truthful walk and confessed no sin, and God gave him fifteen more years; by Christ's one offering we are perfected for ever, so we can say the same without condemnation, for Hezekiah borrowed from our dispensation.
+- **Samson without condemnation** — Samson felt no condemnation over Delilah; he asked for vengeance and strength, not forgiveness, and God answered him, proof of a merciful Father who does not waste a man beyond His help.
+- **Eliezer's assurance** — Abraham's servant had no covenant or direct encounter, yet was sure the God of his master would answer; many believers know God answers prayer but are not sure He will answer theirs, and assurance is the difference.
+- **No grandchildren in Christ** — God is your Father, the Father of Daddy and of Bishop; there is no grandchild in Christ, and having entered boldly to the throne of grace at new birth, we never came out.
+- **Talking to a Person** — Put a throne in your heart and see Jesus there when you worship and pray; He is not imaginary, and fellowship with His person leaves a deposit of glory, as Moses' face shone.
+- **Prayer does not answer prayer** — God answers prayer, and He answers in many ways, by wisdom, direction or a helper; do not put God in a straitjacket or tell Him how He must answer.
+- **Faith works through love** — God has already shown His great love at the cross, so asking Him to prove it is ignorance; first accept and know His love shed abroad in our hearts, then trust Him, then love the brethren, for faith is trust with action.
+- **Like children** — A child carried on a journey rests in complete, fearless trust in her parents; knowing God's love produces that trust, and our faith is in the One who asked us to love the brethren, not in the brethren themselves.
+- **God the Rewarder** — Cast your bread upon many waters and help others trusting God, not expecting repayment from the person helped; God is a rewarder, and the reward can come through anybody.
+- **Abraham knew God** — Abraham offered Isaac because he knew God could raise him, since Isaac carried the promise; what you believe God can do follows the knowledge and relationship you have with Him.
+- **Koinonia and dominion** — The communion of the Holy Ghost is intimate, conversational talking with God, while dominion is speaking aloud to the mountain as Mark 11 shows; shout at the mountain, never scream at God.
+- **Dear Lord Jesus** — One-on-one with the Father there is reverence, "dear Lord Jesus," while "in the name of Jesus" belongs to deliverance and exercising authority; declare who you are rather than negating who you are not.
+- **As He is, so are we** — Anything Jesus can do we can do, for we are versatile; the earth is one unpartitioned earth with ears, so declarations of favour spoken in one place are heard by the whole earth.
+- **Held together in Christ** — In Christ everything consists and is held together, and the life of God in us is higher than every other life, so come out of fear and condemnation.
+- **He hears us always** — Jesus prayed, "Father, thank You, for You hear Me always," and that is the believer's testimony too; fellowship itself is God using you, and God can use any man and change a man's story.
+
+## Scripture references
+- 2 Corinthians 4:18
+- Hebrews 12:22
+- Colossians 3:1-2
+- John 1:1-5
+- Ephesians 3:20
+- Philippians 4:6
+- 2 Corinthians 5:17
+- 1 John 1:1
+- Ephesians 2:4
+- 1 Samuel 13:10-12
+- 2 Corinthians 9:7
+- Genesis 4:3-5
+- Ephesians 1:6
+- Isaiah 38:3
+- Hebrews 10:14
+- Isaiah 38:5
+- Judges 16:25-30
+- Genesis 24:12-14
+- Hebrews 4:16
+- Exodus 34:29-35
+- Psalm 16:10
+- Romans 5:8
+- Galatians 5:6
+- Romans 5:5
+- Matthew 18:3
+- Ecclesiastes 11:1
+- Hebrews 11:6
+- Hebrews 11:17-19
+- 2 Corinthians 13:14
+- Mark 11:23-24
+- 1 John 4:17
+- Genesis 1:9-10
+- Colossians 1:17
+- John 11:41-42

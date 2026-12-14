@@ -1,0 +1,115 @@
+# Corrections / uncertain decodes — Queue 813
+
+Caption quality is intelligible for the main argument — the wine that gladdens the heart, fermenting the word and prophecies, Melchizedek's bread and wine, being filled with the Spirit and meditation — but garbles names, place names and rapid Pidgin asides, worst in the 01:10:00–01:40:00 span. Every sentence was decoded and corrected; scripture quotations were completed from the verses quoted. 57 [unclear] markers remain where words were truly unintelligible, 35 of them in that middle span; none carries the teaching argument.
+
+## Significant decodes and uncertainties
+
+- 36:27–36:30: captions "That's why I said Lord I will bow to you alone to know any other man can become your God" — decoded as "That's why I said, 'Lord, I will bow to you alone.' You know, any other man can become your God." ("to know" → "You know" is a judgement call; could be a fragment of the song line "to no other god".)
+- 36:16: "bow to pressure of medical report economy" — decoded as "bow to the pressure of medical report, economy" (two pressures listed; punctuation uncertain).
+- 36:48: "Those images they c in the building" — decoded "Those images they carve in the building" ("carve" inferred from truncated caption "c").
+- 37:39: "the wicked ones are the one paron they use that as a parade" — decoded "the wicked ones are the ones patronizing it; they use that as a parade" ("patronizing it" inferred from "paron"; sense — the wicked are behind/using the shrine — is clear even if the exact verb differs).
+- 37:53: "We will keep teaching you like this the rapture" — decoded "till the rapture" (in skipped worship-leading segment, noted for completeness).
+- 33:28–33:31 (skipped segment): "The hand of heaven can carry you to your next face" — likely "next phase"; not in draft.
+
+- 01:04:00–01:04:07: name of the reverend doctor whose video he has ("Reverend Dr. [unclear]") and the exact words attributed to him ("nothing moves [unclear]") are not intelligible in the captions ("Reverend Dr. Mai... nothing moveable man"); name not guessed.
+- 01:04:51–01:04:54: short clause before "Why did you come?" unintelligible; marked [unclear].
+- 01:05:41–01:05:45: "I preach yourself" in captions; clause unintelligible, marked [unclear] before "The thing you are talking about".
+- 01:05:48–01:05:50: "the port of this hand, this is apetan spirit" decoded as "the posture of this hand... a python spirit" from the snake/hand context — probable but not certain.
+- 01:06:20–01:06:26: "This person can't fry a [unclear]... even normal [food] that they already put on fire" — the food item is not intelligible; bracketed "[food]" is supplied from context.
+- 01:07:26–01:07:28: "immunofriendly bacteria" decoded as "immune-friendly bacteria" (normal body flora context); 01:07:33 "dto" decoded as Dettol.
+- 01:08:17–01:08:20: "I don't know if anybody's so..." — trailing words unintelligible, marked [unclear].
+- 01:08:54–01:08:58: "they look up" fragment after "your purpose will be stagnant" appears to be caption noise/audience; omitted.
+- 01:09:02–01:09:07: "like VDM is doing to Aram" — VDM retained as heard; the person attacked ("Aram" in captions) is not identifiable, marked [unclear]; "whether forgive him or not" subject unclear, marked [unclear].
+- 01:09:26–01:09:42: "if your governor is a shine..." and "relocate to an..." and "within anu state and you are fighting umba" — the governor/state names here are unintelligible and marked [unclear] (not guessed as Anambra/Umahi); Governor Soludo at 01:09:48 is clear and retained.
+- 01:09:19–01:09:23: "habalist/harist" decoded as "herbalist" throughout (consistent with Soludo locking up herbalists at 01:09:49–01:09:52).
+
+- 01:10:01–04 opening fragment ("hear that he's already on witch the arrow hanging can come in now") unintelligible, rendered [unclear]; teaching is clear from "I'm teaching you ordinances" (01:10:06).
+- 01:10:11–14 "don't partner with give that anointing" — verb unclear, rendered "do not [unclear] with that anointing".
+- 01:10:26–31 "I see you going for a laugh… God is taking you for as mine" decoded by sense as "I see you going far… As for me, because I know what to do to go far".
+- 01:10:47 office dedication location ("in any") unclear and omitted; 01:14:32/01:21:36 "Port" decoded as Port Harcourt, and "Church of God nation mission" as Church of God Mission — plausible but not certain.
+- 01:12:06–09 "all your pill is on that man" decoded as "all your hope is on that man".
+- 01:12:31–40 minister/wife passage ("they stop that your wife, they very croo in this side of you, they'll transfer you for money to a bag") partly garbled; decoded by sense, "crude" and "transfer you for money to a bag" retained as heard.
+- 01:13:10 "church ministry has no future" decoded as "such ministry has no future".
+- 01:13:20 "let your name be" before "let your yes be yes" unclear and omitted.
+- 01:14:04 oil that "gliden/gladden" the face — kept as "gladdens the face" following his own repetition.
+- 01:15:19–44 "Reverend Dr. Mukby say… nothing moveable man… they would have carried what them life… w it again" — name and several phrases unintelligible, rendered with [unclear]; sense (a hard heart unmoved even by the dead raised) is clear.
+- 01:16:05 "Everybody house is friends" unclear and omitted; 01:16:09 "drive to Anra" place name unclear, rendered [unclear]; 01:16:20–44 Niger Delta directions illustration is Pidgin and partly garbled ("they go where shoe", women saying "gr/grand", "maintainer maintainer") — decoded by sense with [unclear] where unrecoverable.
+- 01:17:04–21 "even your neighbor in a media… you feel widowed this character here… then the nether English" partly garbled; decoded by sense (suspicion attaching to help given).
+- 01:17:36–01:18:14 road-tarring/church-removal passage: "tie this road" decoded as "tar this road"; "even sure they say I buy from" and "you now" rendered [unclear].
+- 01:20:09–13 prophecy passage ("He left you in high school field, he went away. Now you have died from prophecy") partly garbled, one [unclear].
+- 01:21:03–07 TV channels "specialize in vomiting" kept as heard; following phrase unclear.
+- 01:22:26–28 "that's a B. We use it to write that TV" unintelligible and omitted.
+- 01:23:01–03 "I didn't ask him to go anybody" rendered "I did not ask Him to [unclear] anybody".
+- 01:23:24–28 "turn at an embassy meeting into party" decoded as "turn a meeting into a party" (embassy uncertain).
+- 01:24:02–04 "you go to select they believe in Jehovah" — group/church name unclear (possibly Celestial), rendered [unclear]; "Sabbath" kept as heard.
+- 01:24:32–01:25:00 driving illustration: "from Usuk" decoded as Nsukka; destination road "going to naked", "when did you get to I deceive you", and "before I got to appear" unclear, rendered [unclear].
+- 01:25:23 "No wine that doesn't have annoyance" unclear, rendered [unclear].
+- 01:26:07–09 "carbon a gaseous carbon 4 oxide" decoded as carbon dioxide; 01:26:20–36 drink/gas/stomach passage partly garbled ("opening palm", "peeling your from your gas"), decoded by sense with [unclear].
+- 01:26:44 "I did research in Nigerian prior for 3 months" decoded as Nigerian Breweries — plausible, not certain.
+- 01:27:17–36 factory passage: "brought/broth", "so so thousand", "when it papa" decoded by sense (broth tank, beer/malt split) with one [unclear]; 01:27:51 "what other confession" decoded as "whatever confection"; 01:28:01 yeast fermenting glucose "into ethanol and water" kept as heard (chemically ethanol and CO2).
+- 01:28:10 "You give me bar, we draw pathway" decoded as "Give me a board, we draw the pathway"; 01:28:15 "pursue me from academic" kept as "pursued me from academics"; 01:28:26 "they are still in" completed "[me]".
+- 01:29:07–12 demonstration exclamations ("Crap. And his goal… any m") garbled; only the clear teaching sentences kept. 01:29:20 "Where's go to Joshua? 5" uncertain (see scriptures list).
+- 01:29:26 "You are doing me" and 01:29:44–50 "If life offend we don't know where there's no platform… don't be calm" decoded by sense ("do not complain").
+- 01:30:31–36 shaken drink "getting annoying" decoded as getting foamy; 01:30:46 "you can see the guy boom" decoded as the gas.
+- 01:32:12–22 "speak outside action… you are just having a man form" partly garbled, decoded by sense with [unclear]; "ovelation" = ovulation throughout.
+- 01:32:49–51 "you see them bishop some of will tell you done" decoded by sense; 01:33:03 sister's name unclear; 01:33:18 "Jesus not gay" kept as heard; 01:33:45–01:34:44 fake-prophet/telephone passage partly garbled ("which line did you die in the technology of China", "telephone without all those things are jack on", MTN "mechano is on two for") — decoded by sense with [unclear]s.
+- 01:35:07 "quote Rama" decoded as "quote rhema"; 01:36:57 "cut this thing in the spirit" was in the skipped declaration.
+- 01:38:27–30 "It was a way that is experienced in between" kept as heard.
+- 01:39:01–09 names followed online: "member of KONA" decoded as Koinonia; "Apostle Aaron" decoded as Apostle Arome; "Apostle Gila" and the last apostle unclear, rendered [unclear]. 01:39:23–34 "follow Sman… unit of him going to the east" decoded by sense (follow one man wholly); "Sman" possibly Selman, not asserted. 01:39:42 "pump bright air" rendered "pump [unclear] air"; "we bump tire" = pump a tyre.
+
+- 01:40:11 "Tom Kisedc" = Melchizedek; 01:40:43 "ironic" = Aaronic (priesthood) — confident from context.
+- 01:43:55–01:44:03 denomination keeping only bread, "only priest that take the tomb" — last word unintelligible; rendered "only the priest that takes it" (likely the wine/cup). Denomination not named.
+- 01:45:36–01:46:01 watermelon-seed and chicken-bone analogies for consuming a whole verse — decoded in substance; exact pidgin wording uncertain.
+- 01:46:05 "Gary" = garri (soaking a verse); translations listed NIV/KJV/Message/NLT/Amplified/Passion — confident.
+- 01:47:32 "Pastor Frank if Pentecostal do inch" — verb unintelligible; rendered in substance. 01:47:41 "Hind place", 01:47:53 "church is in Bach" (rendered batcher), 01:48:06 "or cis" — local/Catholic-administration details uncertain; parsonage/parish/seminarian sense clear.
+- 01:48:37 "Zionit" = Zionites (present in congregation) — probable.
+- 01:49:48 "do a CJS" — unintelligible acronym/word for the Thursday-morning teaching session; rendered in substance ("teach them until their eyes cleared"). Pidgin reply 01:49:51 decoded in substance.
+- 01:50:08 "it was a habalist that call you Christian" — rendered "a herbalist"; could be a mis-hearing (e.g. unbelievers / at Antioch). Flagged: name-giver uncertain, Acts 11 point clear.
+- 01:50:33–01:50:45 bread-eating rebuke, partly unintelligible; rendered in substance.
+- 01:53:03 "wedding in Ghana" = wedding in Cana — confident (six pots).
+- 01:55:27–01:55:48 localised route names: "[unclear] junction", St. Theresa, filling station, Police Station junction, St. Paul, "[unclear] from St. Theresa's gate" — two [unclear] retained; geography is illustrative localisation of Genesis 14.
+- 01:57:03 "bukutu" = burukutu (local brew) — probable; following word unintelligible, rendered "and all the rest".
+- 01:57:44 "wealth started from Abim" = Abimelech; Genesis 12/20 conflation noted in scriptures above. 01:58:35 "God kept a be" = God kept/restricted Abimelech (Genesis 20:6).
+- 02:01:03 "Mama Margaret Jose" rendered Mama Margaret Idahosa (Papa, Benin, Lagos airport, bathroom fall/spine story) — identification probable but name as captioned is garbled; verify before publishing name. 02:01:57 "[unclear] market" [unclear] retained; "pin market" in captions. Story outcome (healing) not in this span.
+- 02:02:33–02:04:22 Plantashun Boiz song reference and rapper reminiscence (Daniel, his son, classmate at St. Theresa; locker-beating) — group name rendered Plantashun Boiz from "plantation boys"; song lyrics unintelligible, decoded only in substance (woman/money/certificate "dey shack" = intoxicate). Pidgin "shack/shacking" kept as preacher's term for intoxication throughout.
+- 02:06:05 "Robang" (shop where bread is felt for hot/cold) — rendered "the shop"; possibly Roban Stores. 02:06:48 toast line "today bread" kept as heard.
+- 02:07:06–02:07:30 interview-panel illustration: place names "Equilobia"/Colombia and "Chief [unclear]" unintelligible ([unclear] retained for chief's name); sense (panel won over by the drunk-in-Spirit candidate) clear.
+- 02:08:21 "giving them server" — rendered "giving them joy"; word uncertain.
+- 02:08:53–02:09:14 perception illustration (member seen with pastor at a shop) — names/greeting garbled, decoded in substance. 02:09:42 "the person bone you" = the person snubbed/ignored you (pidgin "bone"), kept with gloss in draft sense.
+- [unclear] count in draft: 5 (01:55 junction, 01:55 place, 02:01 market, 02:07 chief's name, 02:08:53 "this is [unclear]").
+
+- 02:10:26–02:10:31 "I give you sadness / Jesus is able" — rendered as sadness displaced; uncertain.
+- 02:10:57–02:11:17 Papa/Mama cutlass healing story: object cast on neck, cutlass action, sound heard after — details unclear, kept general; one [unclear] retained.
+- 02:11:34 name of man who knew only John 14:12 ("word only know") — [unclear].
+- 02:11:57–02:12:04 "no day breaks I don't [give]" fragment, gap in captions.
+- 02:12:10–02:12:35 "bus/burst" — decoded as burst (of worship) / bus in traffic; both appear, uncertain which each time.
+- 02:13:02 "suboro bota" — [unclear] retained.
+- 02:13:29 "watching the planes" — likely a show/comedy name, unclear; generalised.
+- 02:13:42–02:13:53 gap before Melchizedek segment; start of that illustration missing.
+- 02:13:58 "man crossenu / St. Paul" — decoded as man of Sodom, uncertain.
+- 02:14:44 "carry my..." incomplete.
+- 02:17:12–02:17:22 "where you walk / ferment your wonderful" — garbled.
+- 02:18:18 Sister Fellowship International HQ location; 02:18:49–02:19:08 account figures (1,435,000 → 37,000) and "clear" instruction — figures as captioned, uncertain.
+- 02:20:14 "Law is a marine agent" — name unclear, generalised.
+- 02:21:20 "mom me Daniel" name/sentence unclear.
+- 02:22:24–02:22:37 "reboing/rebore your womb" — decoded rebore (engine metaphor), confident in sense.
+- 02:22:59 "Pastor Bry" — name unclear, omitted.
+- 02:24:04–02:24:47 wife quarrel dialogue, Pidgin, sense kept, exact words uncertain.
+- 02:25:43–02:27:01 gym/treadmill/8kg anecdote — several equipment words unclear, sense kept.
+- 02:27:55–02:28:17 university principal officer story — "UN" decoded university, hotel name unclear.
+- 02:28:31 "chop quaqua" — unclear food word, generalised.
+- 02:29:15–02:30:14 "in charge" / filling-station gas story — "pistate/be state" decoded filling station; staff dialogue sense kept.
+- 02:31:30 dollar transaction figures ($100, +70,000, wired 200,000, left 37,000) as captioned.
+- 02:33:24 "gin baraga", 02:33:39–02:33:50 drinking-song line — unclear, generalised; "shack" = drink/take in, kept as preacher's slang.
+- 02:33:53 building name "DMG" — unclear, omitted.
+- 02:34:13–02:35:07 bus/feedback/popcorn tongue, named singer "chama", structure lines — heavily garbled, sense only.
+- 02:35:46–02:36:08 kidnapping/gatekeeper, Douala/Togo/50 students — as captioned, unverified narrative.
+- 02:36:16 "book ledger", 02:37:12–02:38:18 Katsina/Yola mission heat anecdote — Pidgin, sense kept.
+- 02:39:39–02:39:58 Sophia lines unclear.
+- 02:40:49 "human domain" decoded Pneuma Domain.
+- 02:41:48 "kom", 02:42:04–02:42:17 wife/prayer punctuation illustration — unclear details.
+- 02:43:39–02:44:23 drunk man/trailer/Fela lion-goat line — sense kept.
+- 02:44:51–02:44:56 "balance our termin" unclear, generalised.
+- 02:45:29–02:45:34 giving-leading lines garbled.
+- 02:46:31 "in the old" (Eli/Hannah) unclear; 02:46:46 "bring down log" decoded log out/in.
+- 02:47:13–02:47:21 "7 8 conquerant" decoded concordances; "prancoi" name — [unclear] retained.
