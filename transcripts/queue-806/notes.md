@@ -1,0 +1,31 @@
+# Notes — The Oil on the Countenance: Bread, Wine, Favour and Esther (Queue 806)
+
+- Video: https://www.youtube.com/watch?v=zHTilNQro_0
+- Uploaded: 4 October 2026
+- Video duration: 04:15:46
+- Video title: SUNDAY SECOND SERVICE WITH APOSTLE BORNGREAT CLEMENT || 4TH OCTOBER, 2026
+- Speaker: Apostle Borngreat Clement. Evidence: the title names him; he is prayed for as "our man of God" before he ministers (02:04–02:31) and then preaches in first person about his calling, his consecration, his usher, his wife, his children and his church; he names himself at about 01:40:02–01:40:14 ("that I Borngreat prosper") and 01:53:21 ("run to Borngreat Clement"), says at about 02:58:14 that the NTA lot "brought out Borngreat Clement", and leads communion himself. Other voices are the prayer leader, announcers, Glory Report presenters, welcome speaker, worship leaders and congregation, none credited as teachers.
+- Teaching start: 01:12:43, after long worship and healing ministration, opening with the correction on worship attitude: "When I see a generation that will keep suffering, at times when we talk, you think we are criticising these big pastors here and there." Brief doctrinal lines inside the earlier worship-leading were treated as worship exhortation and skipped; the sustained preaching begins here, and he says "let us talk the word now" at about 01:16:56.
+- Teaching end: 03:38:07, on Esther 2:17 and Psalm 89:20: "Something is on that crown, and the oil... I have found David my servant; with my holy oil have I anointed him, Psalm 89 verse 20. It is on your head." Communion liturgy and led prayer begin at about 03:38:18 and no teaching resumes; the rest of the video is communion, singing, praise, prophecy, offering, announcements and closing ministration, ending abruptly mid-blessing at 04:15:46.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality is intelligible for the main argument but garbles names, place names, local-language sayings and rapid asides; 94 [unclear] markers remain, listed in corrections.md.
+
+## Skipped segments
+
+- 00:19–03:04 opening prayer and thanksgiving for the first-service word and expectations (Proverbs 23:18 quoted there only, not in teaching); about 03:32–05:57 music, singing and seating.
+- 06:06–13:21 announcements (weekly activities, partnership and membership, weddings, vacancies, football final, 90 days prayer and fasting, Shop for Free, Glory Overflow 11.0); 13:21–21:19 Glory Report testimonies; 22:08–24:20 first-timer welcome.
+- 24:22–01:12:38 worship singing with brief exhortations, including healing ministration at 01:02:37–01:03:36 and 01:05:26–01:08:13 (leg pains, breathing and choking word, people called forward).
+- About 01:17:39 general miracle declaration; 01:17:47–01:18:39 prophetic word to a grandmother about her grandchild; about 01:22:05–01:23:44 prophecy and healing ministration to an individual grandmother and celebration.
+- About 01:28:31–01:29:51 media and technical summons to his office and pastors'-meeting jokes; media phone-seizure command about 01:34:43–01:35:36 (teaching rationale retained) and counting seized phones about 01:36:32–01:37:09.
+- Banter and stage business through 02:00:00–02:40:00 (daughter, wristwatch, T-shirt, suit and red socks, old choir photo, calling CJ forward, communion table request) and declaration blocks at about 02:03:28, 02:10:22–02:11:00, 02:12:40, 02:31:20 and 02:32:37 (Philippians 4:19 wording in declaration only).
+- 02:41:33–02:43:13 house and Nigeria prophecy-declarations; 02:45:23–02:45:56 transition declarations; 02:46:06–02:47:47 healing ministration and medical-report declarations; 02:49:36–02:49:59 unintelligible chant fragment; 02:51:27–02:52:17 commanded-blessing prophecy; 03:00:14–03:00:27 relocation prayer.
+- 03:02:34–03:04:33 programme, flyer and car-stand announcements; 03:06:10–03:11:52 restaurant and feeding plans, branch finances and school-fees giving testimony (principles only retained); 03:11:58–03:13:19 turn, scholarship and visa declarations; 03:14:12–03:14:22 angels declarations; 03:16:55–03:19:57 singing and closing declarations.
+- 03:20:00–03:37:09 fragmentary teaching interleaved with skipped declarations over cars and properties, a personal wife-and-hand release, singing, October flyer and visiting-bishop announcements, diagnostic-centre, restaurant, Rivers State and civil-service posting prophecies, first-Sunday month-opening declarations, spit and vomit and woman-of-honour declarations, and diabetes healing ministration about 03:34:00–03:34:45.
+- 03:38:08–03:49:58 communion liturgy, led prayer and decrees, singing, dancing, communion taking and usher and door announcements.
+- 03:50:05–04:15:46 praise singing and dancing, prophetic praise instruction, prophecy and ministration to a family and other individuals (Nahum 3 mentioned in an aside at 03:56:57 inside prophecy, not developed teaching), heart healing ministration, offering confession and choir singing, tithes and seeds, healing and impartation, announcements, closing declarations and blessing (Numbers 6:24–26 echoed at 04:10:44), celebration of a newly elected councillor with prophecy, first-timers' call, singing and final blessing. Audience responses throughout omitted.
+
+## Gaps and uncertainties
+
+- 94 [unclear] markers, mostly names, place names and asides; no main teaching argument depends on them. See corrections.md.
+- A general prophecy over Nigeria at about 01:25:51–01:28:14 was retained as national sermon content, not a prophecy to an individual.
+- Reference notes: Luke 2 Anna and Simeon was introduced as "book of John" (about 01:27:58), kept under its true reference; Matthew 12:34 was cited as "Matthew 2" at about 01:50:42, kept true; Joel 2 and Acts 2 were cited by chapter and narrowed to the latter-rain and Pentecost verses used; 1 Kings 1, 2 Samuel 11:1 and Esther 4:14 are narrated or implied without the reference being named; the Cyrus-from-Esther genealogy at about 03:15:06–03:15:36 is the preacher's assertion as spoken and is not given a scripture entry.
+- Chunk joins at 01:20:00, 02:00:00, 02:40:00 and 03:20:00 were checked; the Papa-in-Oklahoma story, the David and Bathsheba succession, Proverbs 16:15 and the Esther exposition run continuously across them with no duplication.

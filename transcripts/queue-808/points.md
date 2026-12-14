@@ -1,0 +1,109 @@
+# Notable Points — The Bread, the Oil and the Wine
+Apostle Borngreat Clement · Uploaded 5 October 2026 · Preaching 24:13 – 02:49:23
+
+## Points
+- **Listen to instruction** — The worst people are believers who do not listen to instruction, and enemy-focused prayer betrays a heart that has not been prepared; speaking in tongues beforehand soaks the heart like fertile ground in the parable of the sower, so the word is not snatched away.
+- **The bread, the oil and the wine** — Psalm 104:15 is the series text: bread strengthens man's heart, oil makes his face shine, and wine makes his heart glad; the heart is the human spirit, the interface between the Holy Spirit and the soul, developed by feeding on God's word.
+- **Study to show yourself approved** — Prayer, vision and prophecy without the word leave believers poor and unapproved; the human spirit eats the word, not physical food.
+- **Emmaus humility** — Jesus walked and ate with two gossiping disciples until their eyes opened at the breaking of bread, a rebuke to arrogant protocol culture among ministers.
+- **One number ahead** — Where two or three are gathered He is there, and alone in your room He is number one and you are number two, so there is always one number ahead, as the fourth man stood in the fire with the three Hebrews.
+- **Christ in you** — The mystery hidden from ages is Christ in you, the hope of glory, not Christ in the sky, the church building or the order of service; if He is in you, heaven is in you.
+- **Life in the spirit** — The life of the flesh is in the blood, but the born-again person's life is in the spirit, in Christ, a new creation; angelic security surrounds him, God speaks at thought level, and prayer keeps the spirit's network up.
+- **Offence and communion** — Offence must come, but bitterness kept overnight and carried to communion breaks the defence and admits affliction; do not let the sun go down on wrath.
+- **Do not look back** — Looking back after putting the hand to the plough is unfitness for the kingdom, and withdrawing after dealing with darkness is dangerous; full commitment is safer than pretending.
+- **The God of Abraham** — Abraham's servant prayed to the God of his master, so another man's God may be called on in an emergency as a spare tyre, but everyone must build his own relationship; the apostolic assignment is to balance doctrine.
+- **A prophet echoes God** — Moses was made a god to Pharaoh and Aaron was his prophet and mouthpiece; a prophet is one whose ear is in God's mouth, and firstborns who touch heaven become prophets over their families.
+- **Oil is a symbol** — God anointed David with His holy oil and anointed Jesus with the Holy Ghost and power, with no physical oil; the oil of Exodus consecrated the temple and was not to be repeated or sold, so there is no anointing oil as a product.
+- **Esther's invisible oil** — Vashti's refusal was God-orchestrated to create the vacancy, and Esther obtained favour in the sight of all who looked on her because an invisible oil was on her, working for everybody and in every sphere, not politics alone.
+- **Christ our wisdom** — Solomon's seven hundred wives and three hundred concubines set his wisdom beside Christ, who is now made unto us wisdom; the believer does not lack wisdom.
+- **Helpers disguised as enemies** — Judah kept Joseph alive by proposing the sale, and the Ishmaelites, Potiphar's wife and the prison dreamers were all helpers on Joseph's path; Satan attacks by making you hate and pick offence around your helpers.
+- **Rise after falling** — There is no condemnation in Christ, and a just man falls seven times and rises again, so one fall is not the end.
+- **Taken** — Esther was taken to the king in the tenth month of the seventh year and obtained grace before the king beyond favour before people; Enoch and Elijah were taken, and being taken means the hand of God carries you where you cannot access by yourself.
+- **Vashti correct but not current** — Correctness is not currency; Esther's grace before the king crowned her queen instead of Vashti, and skill must be built alongside grace and gift.
+- **My God** — Paul said my God shall supply, not our God, because of personal encounter, and grace and peace multiply through knowledge; the spirits of the prophets are subject to the prophets, so keep to your assignment and time.
+- **Oil speaks** — The oil speaks without your knowledge and works while you are seated; favour is multidirectional, before all who look on you, not before one person only.
+- **The king's countenance** — Proverbs 16:15 is the sermon: in the light of the king's countenance is life, the New Testament believer is the king, and the countenance is the anointing stirred in prayer and meditation.
+- **Born into His presence** — Elijah stood before God, but the believer does not come into God's presence; he is born there, does the miraculous by stature as a child of God, and signs follow them that believe.
+- **Hear ye him** — At the transfiguration Peter proposed three tabernacles and the Father interrupted, pointing only to Jesus; the church must stop crushing on Moses and Elijah, for Jesus is the way, the truth and the life.
+- **Do not look back to old prophets** — The prophets of old looked forward to our days, so believers should not look back to them now that Jesus and their day have come.
+- **God of the house** — Bethel is the house of God and El-Bethel is God of the house; know the God of the house, not only the house and its activities, for your body is the temple of the Holy Spirit and no building can contain God.
+- **Shrine against shrine** — Dagon fell before the ark, and the blood of Jesus speaks better things than the blood of Abel; as He is, so are we in this world.
+- **Already come to Mount Zion** — Believers have come to Mount Zion, the city of the living God and the heavenly Jerusalem, seated with Christ in heavenly places; they are not marching to arrive, and identity meditated daily removes fear.
+- **Cry for depth** — Depth lets one verse carry a long message, and depth is needed in preaching, in the prophetic and in finances, not surface blessing; balance is the end goal of prophecy.
+- **Kings come to the brightness** — The oil that makes the face shine attracts kings and connections to kings and secures favour in any nation; rivers are landmarks, and an apostolic teacher teaches what he is doing while prophesying.
+- **Givers must be prayerful** — Helping some people brings closed doors and reproach and helping others brings money in, so men ought always to pray and remain standing.
+- **Imagination before God** — Angelic financial help is no scam when demons bring trouble unremarked; put your imagination into what you want and hold it in thought before God, and He will answer it.
+
+## Scripture references
+- Matthew 13:5-8
+- Psalm 104:15
+- Job 32:8
+- 2 Timothy 2:15
+- Luke 24:30-31
+- Matthew 18:20
+- Daniel 3:24-25
+- Colossians 1:26-27
+- Acts 19:35
+- Leviticus 17:11
+- Romans 8:2
+- 2 Corinthians 5:17
+- Hebrews 12:22-24
+- Psalm 91:11
+- Jeremiah 29:11
+- Luke 18:1
+- 1 Corinthians 11:29
+- Matthew 18:7
+- Ephesians 4:26
+- Luke 9:62
+- Genesis 24:12
+- Exodus 7:1
+- Exodus 4:16
+- Psalm 89:20
+- Acts 10:38
+- Exodus 30:25
+- 1 Samuel 16:13
+- Esther 1:12
+- Esther 2:13-17
+- Daniel 1:3-4
+- 1 Kings 11:3
+- 1 Corinthians 1:30
+- Genesis 37:26-27
+- Revelation 5:5
+- Romans 8:1
+- Proverbs 24:16
+- Genesis 37:3
+- 1 Kings 18:46
+- Philippians 4:19
+- Genesis 5:24
+- 2 Kings 2:11
+- 2 Peter 1:2
+- 1 Corinthians 14:32
+- Proverbs 16:15
+- Revelation 1:6
+- Psalm 92:14
+- 1 Kings 17:1
+- Mark 16:17
+- 1 Peter 2:9
+- Matthew 17:2-5
+- John 14:6
+- 1 Peter 1:10-12
+- Genesis 28:19
+- Genesis 35:7
+- 1 Corinthians 6:19
+- Isaiah 66:1
+- 1 Samuel 5:3-4
+- 1 John 4:17
+- Ephesians 2:6
+- Isaiah 60:3
+
+## Key quotes
+- "This mystery is Christ in you, not in the sky."
+- "If He is in you, then heaven is in you."
+- "Oil that causes the face to shine is a symbol."
+- "Sometimes Satan attacks you by allowing you to hate your helpers, to pick offence around your helpers, so that the doors of blessing can be blocked in that channel."
+- "Everything that was on Joseph's path was against him, but to God those were helpers."
+- "Oil speaks without your knowledge."
+- "In the light of the king's countenance is life."
+- "I am not coming into His presence; I am born there."
+- "That balance is the end goal of prophecy."
+- "There is an oil that causes the face to shine."

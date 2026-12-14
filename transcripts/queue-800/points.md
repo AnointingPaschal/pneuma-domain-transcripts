@@ -1,0 +1,90 @@
+# Notable Points — Service and Sacrifice
+Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 27 September 2026 · Preaching 26:13 – 01:27:04
+
+## Points
+- **Service and sacrifice** — Returning to a subject he had taught before, the minister set out to elaborate on service and sacrifice, beginning from Exodus 23:25 and the promise that God blesses the bread and water of those who serve Him and takes sickness away from their midst.
+- **Old covenant and new covenant** — Exodus 23:25 is the old covenant pattern, where you had to do something before something happened; in the new covenant Christ did everything for us, so once you are in Christ God takes care of everything and removes sickness and troubles without your struggling to earn it.
+- **Service defined** — Service means to render assistance, and a call to service is important because you discover and identify the capabilities God has given you while serving Him.
+- **Adam's first assignment** — God put Adam in the garden of Eden to dress it and to keep it, his first assignment, given to give him a sense of responsibility; responsibility is your response to your ability.
+- **Naming the animals** — God created the animals but let Adam name them, not because God could not name them Himself, but so that Adam would identify and showcase his capabilities; Eden is a location and a workshop where you identify the area in which you carry grace and raw materials are shaped into finished products.
+- **A person in demand** — Service of any form places a demand on your life so that you can become a person in demand in the future.
+- **Dressed at the quarry** — The temple stones in 1 Kings 6:7 were dressed at the quarry before being brought to the site, so no hammer or iron tool was heard in the house; serving is the noisy quarry where you are crushed and chiselled, sometimes looked down on and insulted, so that you can be displayed without noise.
+- **Not every insult is an insult** — Some insults are designed to bring out the best in you because of where you will be displayed, so the servant does not complain or murmur when a head of department talks to him anyhow; God allows the rough quarry because He has seen where you are going.
+- **Super pastors from Pneuma Domain** — When you serve in Pneuma Domain with your heart and with humility, when you go out you find out that you are a super pastor; it has been tested and seen to be true.
+- **No greatness without service** — There is no form of greatness without a form of service, and every great man was at one time serving, as in the Igbo apprenticeship system where a boy serves his oga for seven or ten years, becomes a better person, and is then settled by his oga to practise what he has learned without mistakes.
+- **Trust and sensitive positions** — People begin to trust you when you serve; a professor or a doctor is not trusted with sensitive things merely for his title, for sensitive positions are given to people who have served and presented themselves as trustworthy.
+- **God is not in a hurry to increase you** — God will not increase you until He has first processed you and brought out the best in you, so that you will not misbehave when you go out; men who name themselves apostles without passing through the process, from evangelist to pastor to the apostolic office, show why service in God's house is not a waste.
+- **Elisha and Joshua served** — Elisha served Elijah for more than twenty years before catching his anointing, and Joshua walked with Moses for forty years before taking the mantle; do not see the service of God as something done for your pastor or head of department, but as something done for your own God.
+- **Eye service** — Serving depends on the motive: some serve to gain something or so that the man of God will notice them, and that is eye service, serving neither with the heart nor with the abilities God has given.
+- **Dormant gifts** — Everyone has a special ability God gave at birth; if you do not put it into use God will not collect it, for the gifts of God are without repentance, but it will remain dormant inside you and God will raise another man to do the job in your area.
+- **Discovering your grace area** — You discover the area in which you carry grace by serving: joining a department, you may find you can sing and people are moved, or that you have a technological eye for the camera; the mere churchgoer who sits, worships and goes home keeps his gift dormant.
+- **Jesus started service** — Philippians 2:5–7 shows where service started: Jesus Christ, though He is the Head and in the form of God, thought it not robbery to be equal with God and took the status of a servant, humbling Himself to serve rather than using equality with God to His own advantage.
+- **The name above every name** — His name is above every other name, and we use His name to pray; what fetched Him that honour is that He humbled Himself, even though He is God, to serve.
+- **Highly placed ushers** — In some churches professors, managing directors and chief executives do the ushering, greeting people and showing them where to go, because service is not a status thing and those who want to serve God humble themselves however highly placed they are.
+- **All grace abounding** — Serving with a pure heart and humility, without needing appreciation and giving secretly so that your name is not mentioned, brings you into the realm of 2 Corinthians 9:8, where all grace abounds toward you, you lack nothing, and God brings the solution immediately when a need arises; God blesses us for the people around us, not for ourselves alone.
+- **Washing the disciples' feet** — In John 13:3–5 Jesus, knowing the Father had given all things into His hands, rose from supper, girded Himself with a towel and washed the disciples' feet, a thing unheard of for Jewish rabbis, modelling service with humility, ability and whole heart.
+- **Abraham and Isaac** — God gave Abraham Isaac and asked for him back, not because He wanted the gift but to check Abraham's heart and see whether he valued Isaac too much; Abraham's pure, trusting heart proved itself, and God told him not to go ahead.
+- **God looks at the heart** — Service to God makes you able to give back to Him what He gave you; He is not looking at what is in your hand but at the heart you have to give Him the gift, and whether you use His gift to your own advantage or to His.
+- **A living sacrifice** — Romans 12:1 calls believers to present their bodies a living sacrifice, holy and acceptable unto God, which is their reasonable service; what a person is willing to serve and willing to sacrifice reveals what is truly important to him.
+- **Love demonstrated** — Love for God is demonstrated through service and through sacrifice — serving with all your resources, time, strength and everything you have — for love that never serves is questionable and love for God that never sacrifices is shallow; serving God costs comfort, sleep and even reputation.
+- **Guard your heart** — If you do not guard your heart, something will rob you of the blessing: after serving and serving, one insult from a head of department can make you angry, feel belittled, take offence, leave or stop coming, and lose the blessing you were drawing from the service you rendered.
+- **The pioneer pastor's offence** — As pioneer pastor of a church he travelled with his wife to its programme unannounced, was not recognised when the resident pastor introduced others and called up the visiting pastor, and spent the night angry, counting the money he had spent building that church and buying equipment, until his wife's words brought him to repent, forgive and pray for the man, and by morning he had himself again.
+- **Title is not service** — It is not about title or what you have achieved: you can have a title and not serve, sit in church every Sunday and not be a servant, and sing in the choir without the heart of a servant; you must be humble to serve God with all your heart, and what you sacrifice is a deposit, not in vain.
+- **God brings the servant out of trouble** — As assistant operations manager he watched a misbehaving bank teller fail an integrity test and escape the dismissal everyone expected, because the man, a Catholic, spent every weekend serving God in church; the next year the man was promoted and is today a senior management officer, for anybody serving God with his whole heart cannot enter into trouble that God will not bring him out of, as He shut the lions' mouths for Daniel.
+- **Position without responsibility** — One of the dangers in church is that people want position without responsibility, recognition and the title of leader, while Jesus, their Lord and Master, washed the disciples' feet and gave an example, and the greatest among you shall be your servant; a leader serves, and does not sit while others do the job.
+- **Sacrifice defined** — Sacrifice means giving up something valuable for something of greater value or a greater purpose; David in 2 Samuel 24:24 refused to offer burnt offerings that cost him nothing and bought the threshingfloor and the oxen for fifty shekels of silver, for sacrifice is what costs you something.
+- **Cain, Abel and the widow** — Abel brought the firstling, the best animal, and God accepted his sacrifice, while Cain did not bring his best, for God checks the heart of the giver; the woman who gave her last coin made a sacrifice though others gave more, because she gave the last of what she had.
+- **The borrowed boat** — In Luke 5 the fishermen, who had toiled all night and caught nothing, sacrificed their boat for Jesus to preach from; after preaching He told Simon to launch out into the deep and let down the net, and they inclosed a great multitude of fishes, God commanding the fish to the shore, and in the end they forsook all and followed Him — whatever service we render in His house does not go unrewarded.
+- **Sacrifice begins with the heart** — Sacrifice begins with you, with your heart and your decision first to serve Him; then you see the area where you carry grace and begin to sacrifice time, comfort and much else, for anybody serving God does not go unrewarded.
+- **The twin brother** — His twin brother, delayed at university by a lecturer while he himself graduated, did national service and started working, took his advice to do a master's instead, and while serving behind the scenes editing all the pastor's messages through the night was sent to deliver messages to a vice-chancellor's wife, who took his CV; within two weeks he was called for an appointment letter, which was changed on the spot to a lecturing appointment, and today he is abroad doing his PhD — God covered and compressed the years he had spent.
+- **Do not murmur at the point of reward** — God is arranging something for those who have spent years serving without complaining, and Galatians 6:9 promises that in due season we shall reap if we faint not; murmuring and leaving at the very point of meeting the helper loses everything.
+- **Pressed down and running over** — God wants the heart, not merely money, and His blessing is given with good measure, pressed down, shaken together and running over, the running over belonging to the people around you; that is why those with ritual money are forbidden to give cash, while real money from God increases as it is spent on the less privileged, school fees and charity.
+- **Take your place** — God is asking everyone to take his place in His house, identify the area where he carries grace and function there, examining whether he serves because he loves God or to gain something, knowing some service and sacrifice nobody will ever celebrate because it is between him and God.
+- **Faithful stewards** — God is looking for faithful people, for it is required in stewards that a man be found faithful; do not abandon the assignment or be a mere church attendee, but become a servant, for Christianity is not built on convenience or comfort but on commitment and sacrifice.
+- **Serving God pays** — Serving God pays you, your family and your generation, and even when you have gone your generation will still be reaping what you deposited in the service of God.
+
+## Scripture references
+- Exodus 23:25
+- Genesis 2:15
+- Genesis 2:19–20
+- 1 Kings 6:7
+- Romans 11:29
+- Philippians 2:5–7
+- Philippians 2:9
+- 2 Corinthians 9:8
+- John 13:3–5
+- Genesis 22:1–2
+- Romans 12:1
+- Daniel 6:22
+- John 13:12–15
+- Matthew 23:11
+- 2 Samuel 24:24
+- Genesis 4:3–5
+- Mark 12:42–44
+- Luke 5:4–6
+- Luke 5:11
+- Galatians 6:9
+- Luke 6:38
+- 1 Corinthians 4:2
+
+## Key quotes
+- "Responsibility means your response to your ability."
+- "Eden is a workshop where raw materials are turned into finished products."
+- "The reason service of any form is important in our lives is that it places a demand on your life, so that you can become a person in demand in the future."
+- "Not every insult is truly an insult. Some of them are designed to bring out the best in you because of where you will be displayed."
+- "There is no form of greatness without a form of service. Every great man you see today was at one time serving."
+- "Sensitive positions are given to people who have served and who have presented themselves as trustworthy."
+- "God is not in a hurry to increase you unless He has first processed you."
+- "Do not see the service of God as something you are doing for your pastor, or something you are doing for your head of department. See it as something you are doing for your own God."
+- "If you do not put it into use, God will not collect it from you. The gifts of God are without repentance. God will not take it away from you. It will still be inside you, but it will be dormant."
+- "What fetched Him that honour is that He humbled Himself, even though He is God. He humbled Himself to serve."
+- "God does not bless us for ourselves alone. He blesses us for the people around us."
+- "He is not looking for what is in your hand. He is not looking for what He has given you. What He is looking for is the heart."
+- "Love that never serves is questionable. Love for God that never sacrifices is shallow."
+- "You can have a title and not serve. You can sit in church every Sunday and still not be a servant. You can sing in the choir and still not have the heart of a servant."
+- "One of the dangers in church is that people want position without responsibility."
+- "Sacrifice means giving up something valuable for something of greater value, or for a greater purpose."
+- "Whatever service we render in His house does not go unrewarded."
+- "Sacrifice begins with your heart. Sacrifice begins with your decision first to serve Him."
+- "Christianity is not built on convenience; it is built on commitment. It is not built on comfort; it is built on sacrifice."
+- "Serving God pays you and your family. It pays your generation. Even when you have gone, your generation will still be reaping what you have deposited in the service of God."
