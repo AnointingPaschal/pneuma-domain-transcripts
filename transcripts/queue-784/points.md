@@ -1,0 +1,117 @@
+# Notable Points — Prayer Energy
+Apostle Borngreat Clement · Uploaded 31 August 2026 · Preaching 28:35 – 02:12:51
+
+## Points
+- **The place of receiving** — Do not come to a serious teaching meeting dull and religious; hunger and consistency around the word and the prayer atmosphere eat up familiarity in the kingdom.
+- **Christianity is a movement** — Christianity is a communication and activity of the Spirit requiring repeated consistency; the kingdom of God is the activity of the Holy Spirit in the life of a believer, and Christ in you is a merging of Christ into you and you into Christ.
+- **Press into Him** — Jesus was at the wedding in Cana and the wine still finished until they pressed into Him; Christ can be in you and you will be poor if you do not engage Him, and prayer is that pressing and dialoguing with God.
+- **Preach light, not darkness** — No pulpit was raised to preach sin; preach Jesus to a length that people cannot go into sin, for what you talk about is what you manifest, and church people often know darkness more than light.
+- **Prayer is heaven's energy system** — Prayer is not only for emergencies; transact in the energy of prayer in a season of consistency and in an emergency you talk less and God manifests, because stored energy answers the demand.
+- **The Doer and the activator** — Ephesians 3:20 shows a Him whose jurisdiction is the doing and a believer whose jurisdiction is to activate the doing; you cannot engage the Doer and also do the doing yourself.
+- **Prayer life, not prayer point** — If you are going to pray only when there is a problem, you have already failed; make yourself have a prayer life and not merely a prayer point, for prayer gets boring when it is used only to solve problems.
+- **Born again before Christian** — Being born again existed before Christianity and exists beyond it: power, Pentecost, exploits and multitudes fill Acts 1 to 10 before the disciples were called Christians at Antioch, and you can be a Christian without being born again.
+- **Wrong naming** — The church suffers from nomenclature, wrong naming; pagans named the disciples like Christ, but the believer is of Christ by birth and nature, meant to manifest from the second of the new birth, not after steps and programmes.
+- **God inside you** — The God who answers prayer is not kept in heaven; greater is He that is in you than he that is in the world, and new-covenant believers are ministers of the Spirit who gives life, not of the letter that kills.
+- **Black is beauty** — Do not destroy the body God gave you with bleaching and harmful chemicals; honour your God-given skin and frame, for black is beauty.
+- **Intimacy generates energy** — Stay in communion and generate energy so problems pass without your noticing them; murmuring closes the spiritual eye instantly, and familiarity with your pastor destroys the boundary prayer must sustain.
+- **Freely give** — Freely you have received, freely give; hiding sermon notes from those who need them to preach is stinginess, and a grace like this does not hide the sermon book.
+- **Do not wear another man's armour** — David refused Saul's armour because he had not proved it; do not go into a lifestyle you are not used to — loan-app debt, credit culture, drink and drugs, or unfamiliar food while travelling — or you are on your own.
+- **Embassy of divinity** — The fullness of God dwells in Christ bodily, and Christ with His Father makes His abode in the believer; the embassy and extension of God's headquarters is inside you, your body is His temple, and eternal life is possessed now.
+- **Yielding and investment** — To whom you yield yourselves servants to obey, his servants you are; every spirit seeks investment from a man, and time with God in word and intimate prayer is the yielding that builds prayer energy.
+- **The two sides of mercy** — They that observe lying vanities forsake their own mercy; the brook dried not because Elijah's supply finished but so mercy could sustain both prophet and widow, and mercy may relocate you by faith to where provision waits.
+- **Teacher, not noise** — He sacrificed preaching to teach so the people can grow; you become who you worry over, and problem should not be the reason you come to God.
+- **Glory sustains verse 20** — Verse 21 completes verse 20: glory in the church sustains what prayer births, Jesus gave His glory to believers, brought many sons to glory and called us to glory and virtue — do not minister or talk outside the glory of God.
+- **Light from glory** — Arise, shine, for thy light is come and the glory of the Lord is risen upon thee; Christ in you is the hope of glory, and you are the light of the world because glory is your light source.
+- **Prayer banking** — Men ought always to pray; heavenly resources are controlled on the altar of prayer, and stored prayer energy can be drawn on like a bank overdraft in a day of demand.
+- **Rooted in the word, not gift** — Follow a man of God by track record and be rooted in the word rather than gift alone; anointing by association without roots leaves a person open to rebellion.
+- **Fire distributed on the altar** — He shall baptize you with the Holy Ghost and with fire; once you have the Holy Ghost that is the fire, and the fire of the kingdom is distributed and stirred on the altar of prayer, as Elizabeth's greeting stirred what Mary carried.
+- **Energy guides into truth** — The first area prayer energy works is the Spirit of truth guiding into all truth; truth means reality, and reality means what cannot be changed, so prayer carries a verse from head knowledge into lived reality.
+- **Practise, do not only preach** — It is God who gives power to get wealth and by His stripes ye were healed; knowing the verse while owing loan apps or depending on drugs shows reality not yet entered — he does not preach prosperity, he practises prosperity.
+- **Focus on your calling** — Take the energy used in investigating and monitoring people and invest it in your career and calling; learn to focus on what God called you to do here on earth.
+- **Born again to see** — Except a man be born again he cannot see; once you start seeing you become an enemy of the devil, so Satan attacks the eye through fault-finding, gossip and bitterness, which is a sign the eye is already under attack.
+- **Anointing versus prayer** — The gift and calling of God are without repentance, so the anointing can operate after moral failure; the anointing alone is an enemy to prayer, and without an inside life it leads to arranging miracles.
+- **Building men, not cathedrals** — God is more interested in building men than in building a gigantic building you cannot maintain; intimacy prayer is fellowship and soaking in God, not asking for things.
+- **Humility and the opened eye** — If my people who are called by my name shall humble themselves and pray; prayer goes with humility, forgetting dreams signals low prayer energy, and the cure is humbling yourself and praying.
+- **The Spirit does not like critics** — Jesus sent Ananias to Saul while others discredited him; gossiping about a rising minister is jealousy and an attack on the eye, for the Holy Spirit is the Spirit of truth and He does not like critics.
+- **Investigate or produce** — The Pharisees investigated the blind man's healing through his parents instead of producing one; they have time to investigate the miraculous yet no time to produce one, and the attackers' question became the means of his sight.
+- **Daring faith and integrity** — They called Jesus Beelzebub, so do not let reputation stop you prophesying; the voice asking what if I lay hands and nothing happens is the enemy of manifestation — lay your hand, God's duty is to heal, and the energy on the altar of prayer guides you and makes you crazy.
+
+## Scripture references
+- Colossians 1:27
+- John 2:3
+- Ephesians 3:20–21
+- Acts 1:8
+- Acts 2:41
+- Acts 3:6–7
+- Acts 4:25
+- Psalm 2:1
+- Acts 5:5
+- Acts 6:3
+- Acts 7:59
+- Acts 8:5–8
+- Acts 9:5–6
+- Acts 10:34–35
+- Acts 11:26
+- 1 John 4:4
+- 2 Corinthians 3:6
+- 2 Corinthians 5:17
+- 1 Samuel 17:39
+- Colossians 2:9
+- John 14:23
+- 1 Corinthians 6:19
+- Romans 6:16
+- Jonah 2:8
+- 1 Kings 17:9
+- John 17:21–22
+- Hebrews 2:10
+- 2 Peter 1:3
+- Isaiah 60:1
+- Matthew 5:14
+- Luke 18:1
+- John 6:9
+- Matthew 3:11
+- Luke 1:41–44
+- John 14:17
+- John 16:13
+- Deuteronomy 8:18
+- Isaiah 53:5
+- 1 Peter 2:24
+- Proverbs 4:18
+- John 3:4–5
+- John 15:26
+- Psalm 23:4
+- 1 John 1:1–2
+- 2 Chronicles 7:14
+- Romans 11:29
+- 1 Corinthians 1:9
+- Acts 9:11
+- Revelation 20:12
+- Revelation 20:15
+- Exodus 32:32
+- John 9:1–3
+- John 9:21
+- Matthew 12:24
+
+## Key quotes
+- "Christianity is a movement. It is a communication and an activity of the Spirit that requires repeated consistency."
+- "Christ can be in you and you will be poor."
+- "Prayer is an energy system of heaven."
+- "What you talk about is what you manifest. Talking about a problem doesn't solve it."
+- "If you are going to pray only when there is a problem, you have already failed."
+- "Make yourself have a prayer life and not merely a prayer point."
+- "Being born again existed before Christianity, and it exists beyond Christianity."
+- "You can be a Christian without being born again."
+- "The church is suffering from the problem of nomenclature, of wrong naming."
+- "Prayer gets boring if you are deceived into using it to get problems solved. That is not the aim of prayer."
+- "Murmuring closes the spiritual eye instantly."
+- "The control of heavenly resources is carried out on the altar of prayers."
+- "The goal is the glory."
+- "Once you have the Holy Ghost, that is the fire."
+- "Truth here means reality, and reality means what cannot be changed."
+- "I do not preach prosperity; I practise prosperity."
+- "Learn to focus on what God called you to do here on earth."
+- "Once you start seeing, you become an enemy of the devil, because that eye can see his plan and destroy it."
+- "The anointing alone is an enemy to prayer."
+- "God is more interested in building men than in building a gigantic building that you cannot maintain."
+- "Bitterness is a sign that your eye is already under attack."
+- "The attack on your eyes is the attack on your ability to manifest."

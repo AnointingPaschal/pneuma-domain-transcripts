@@ -1,0 +1,140 @@
+# Notable Points — Complete in Him: The Consciousness of Christ
+Apostle Borngreat Clement · Uploaded 27 August 2026 · Preaching 06:33 – 02:25:55
+
+## Points
+- **God is not a magician** — The same God is unique to every individual according to yieldedness and understanding of assignment; Higher Realm Apostolic Network is the teaching arm, teaching Colossians because the apostles' foundation must not be destroyed.
+- **Why Paul wrote to Colosse** — The church planted by Epaphras was effective, then Jews pressed circumcision and Moses' law and philosophers taught that matter contains sin, both taking eyes off Jesus; whatever is not Christ cannot be Christ.
+- **Consciousness of Christ** — The major summary of Colossians is the consciousness of Christ: Christ in you, the centre message of the church, against white garments, candles, salt rituals and Pentecostal gimmicks.
+- **No need of physical access** — Paul had never visited Colosse (Colossians 2:1), so the word works without one-on-one access to a man of God; knowing God is personal awareness, and study empowers faith.
+- **One God in three essences** — Colossians 2:2's mystery of God, the Father and Christ is not three Gods in one but one God with essence in three dimensions, seen in Acts 10:38 where the Father anointed the Son with the Holy Ghost.
+- **Who am I?** — The church is not a building but the born again; the body is God's temple bought with a price, immortality already in the spirit as treasure in a mortal body, awaiting the celestial body that cannot be sick.
+- **Meditation and foretaste** — Faith comes by hearing: as pepper-soup aroma makes you crave what you have not tasted, meditating that the temple cannot carry cancer draws immortality from spirit into body, for the Spirit who raised Christ vitalizes the mortal body.
+- **Thoughts are the exchange rate** — Born into God's realm and known before the womb, believers touch God with thought, looking not at things seen; meditation is not on the outside or on an oppressor.
+- **Gnostics and the Lamb** — Paul and John addressed Gnostics who denied sin; denying sin leaves no need for Jesus, but John beheld the Lamb of God, slain before the foundation of the world and now incarnate, who takes away the sin of the world.
+- **Law cannot cure** — What the law could not do, weak through the flesh, God did; preaching law makes people weaker, and the cure for sin and habit is knowing forgiveness once and for all, not repeated cries for mercy.
+- **Children, fathers and washing** — Eldership is by comprehension of the word, not age, yet all are God's children; cleansing is by washing of water by the word, not condemnation, and believers grow above appetites.
+- **Experience must not replace the Bible** — Seated in heavenly places and already the righteousness of God, believers must not be beguiled by enticing experience-stories; all treasures of wisdom and knowledge are hid in Christ, so read your Bible and know its stories.
+- **Order, offence and the guarded heart** — Paul felt the Colossians' order and steadfastness from afar, as a spiritual father picks up burdens in the spirit; offence, anger, unforgiveness, bitterness and malice are Satan's landing site, so guard your heart and grow beyond being offended.
+- **Sensitive to a prophet** — Do not come to a genuine prophet with predetermined notions; God is not unrighteous when things go wrong, and believers must generate their own joy rather than counting what they do for people.
+- **As you received, so walk** — Christ was received by grace through faith, confessing Jesus as Lord and not confessing sin, so continue the same way; what grace brought, faith pulls out, and legalism's nineteen steps are an error.
+- **Gentiles grafted in** — Peter needed his mind renewed about Gentiles; the ark prospered Gentile Obed-Edom, and wild-olive Gentiles alienated from Israel are given power to become sons of God, meeting on the highest common factor, Christ in you.
+- **Rooted, built up, not spoiled** — Believers are rooted and built up in Christ and established in the faith; beware philosophy, vain deceit, tradition of men and rudiments of the world dressed up as holiness.
+- **Fullness wrapped in Christ** — In Christ dwells all the fulness of the Godhead bodily, wrapped like his shawarma illustration and received whole at the new birth; He did not leave half of Himself in heaven, so you are complete in Him and a mobile temple.
+- **The word of Christ dwelling richly** — Colossians 3:16's message is Christ, not doctrine; teaching and admonishing one another unites the body, while a polluted perception cannot receive truth even when it is read.
+- **Angels guard their Boss** — Angels have charge over the believer because Christ, their Boss, lives inside; blessing is already given in heavenly places, so seed-before-blessing teaching takes people to another Christ and giving becomes thanksgiving.
+- **Principalities: original and counterfeit** — Christ created thrones, dominions, principalities and powers and heads church and principalities in the light realm; Ephesians 6:12's against-hierarchy is Satan's copy, shown not for fear but for the modus operandi, and believers seated far above are too far from the devil.
+- **Whole armour for the evil day** — Armour is singular and every man has an evil day that returns in another format; truth, righteousness and the gospel were made available in redemption, and faith, salvation and the word require participation and assurance.
+- **The rock and the church** — The rock is Peter's Father-revealed response, not a building; the church is the born-again decision-making body, and righteousness and faith are gifts already received, stirred by hearing.
+- **Once for all, then renew the mind** — Jesus offered Himself once, unlike yearly sacrifices; you receive Jesus once and renew your mind all your life, and repeated altar calls insult redemption.
+- **Every office must teach** — Apostles, prophets, evangelists and pastors are teachers; teaching transfers every office to the next generation and secures the gospel, raising fathers and not just pastors, pointing people to Jesus rather than making superstars.
+- **Complete, therefore fearless** — Complete in Him who heads all principality and power, made in God's image as associates of the God-kind, believers need not fear shrines, idols, charmed food or village enemies; an idol is nothing, and the immense God compressed Himself to live inside you.
+- **Circumcision, burial, resurrection, deletion** — Colossians 2:11–14: sin's guilt and power cut away without hands, buried and raised with Christ, forever alive and forgiven, every legal violation and arrest warrant erased and irretrievable; law preachers dig up what God deleted, but the stable gospel preserves and keeps you, for greater is He that is in you.
+
+## Scripture references
+- Colossians 1:27
+- Ephesians 2:20
+- Colossians 2:1
+- 2 Timothy 2:15
+- Galatians 3:1
+- Colossians 2:2
+- Acts 10:38
+- 1 Corinthians 6:19–20
+- John 3:16
+- 1 Corinthians 15:53
+- 2 Corinthians 4:7
+- Romans 10:17
+- Romans 8:11
+- Jeremiah 29:11
+- Jeremiah 1:5
+- 2 Corinthians 4:18
+- 1 John 1:8–10
+- John 1:29
+- Revelation 13:8
+- Romans 5:12
+- Romans 8:3
+- 1 John 2:12–14
+- Ephesians 5:26
+- Matthew 4:4
+- Ephesians 2:6
+- 2 Corinthians 5:21
+- Colossians 2:3
+- Colossians 2:4
+- Acts 1:23–26
+- Colossians 2:5
+- Proverbs 4:23
+- Hebrews 6:10
+- Colossians 2:6
+- Romans 10:8–10
+- Acts 10:28
+- 1 Samuel 7:1–2
+- 2 Samuel 6:10–11
+- Matthew 15:24
+- Ephesians 2:12
+- Romans 11:17
+- John 1:11–12
+- 1 Peter 2:9
+- Galatians 2:11–14
+- Colossians 2:7
+- Colossians 2:8
+- Colossians 2:9
+- Colossians 2:10
+- Colossians 3:16
+- Psalm 91:11
+- Ephesians 1:3
+- 1 Corinthians 4:7
+- Colossians 1:16–18
+- Ephesians 6:12
+- Ephesians 1:21
+- Ephesians 6:13–17
+- Matthew 4:11
+- Matthew 16:16–18
+- Romans 5:17
+- Hebrews 9:12
+- Ephesians 4:11
+- Revelation 2:13
+- 1 Corinthians 8:4
+- Acts 17:23
+- Genesis 1:26
+- Isaiah 66:1
+- Romans 8:31
+- Colossians 2:11
+- Colossians 2:12
+- Colossians 2:13
+- Colossians 2:14
+- 1 John 4:4
+
+## Key quotes
+- "Whatever is not Christ cannot be Christ."
+- "The major summary of the book of Colossians is the consciousness of Christ."
+- "Christ is the centre message of the church."
+- "Knowing God is a personal thing, a personal awareness."
+- "It is one God with essence in three dimensions."
+- "The church is not a building; the church is the born again."
+- "In the realm of the spirit, our exchange rate is thoughts."
+- "You touch God with your thought."
+- "The cure to sin and habit is not 'Oh Lord, have mercy.'"
+- "People's experience should not replace the Bible. Read your Bible."
+- "Don't ever pray that people should not offend you. Pray, 'Lord, give me capacity to tolerate people.'"
+- "If they cannot get you offended, they cannot get you attacked."
+- "You don't come to a genuine prophet with predetermined notions."
+- "Learn how to generate your own joy."
+- "What grace brought for you, faith pulls it out."
+- "You didn't get born again by confessing sin; you confessed Jesus as your Lord."
+- "The way you came in is the way you continue walking with Him: by grace through faith."
+- "When Christ was coming into you, He didn't leave half of Himself in heaven."
+- "God wrapped the fullness in Christ. I am loaded, brother. Nothing is missing in my life."
+- "When I move, He moves. I have become a mobile temple."
+- "Be conscious of their Boss, who is on your inside."
+- "If I am able to convince you that if you give to the Lord before God will respond, then I am taking you to another Christ."
+- "Every man has an evil day."
+- "Truth is not what you are praying for; it is already available. Truth is reality; that is the gospel."
+- "You receive Jesus once, and then you renew your mind all the days of your life."
+- "Every office you occupy must be transferred to the next generation through teaching."
+- "There are many pastors on earth, but few are fathers."
+- "Ministry is not all about you becoming a superstar and people looking up to you; it is your ability to point people to Jesus, and when they know Jesus they point others to Him."
+- "The church is more conscious of demons, problems, and enemies from the village than of Christ that is in them."
+- "An idol is nothing in the world."
+- "That big God compressed Himself and came to live inside you."
+- "How much of God you carry is how much of Him you can meditate on per time."
+- "He deleted it all, and they cannot be retrieved."
+- "The gospel is the same; it is the same gospel that will preserve you and keep you going."

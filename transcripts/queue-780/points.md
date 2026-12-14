@@ -1,0 +1,178 @@
+# Notable Points — What Redemption Changed: The Priesthood and the High Priest
+Apostle Borngreat Clement · Uploaded 24 August 2026 · Preaching 15:16 – 02:47:01
+
+## Points
+- **What redemption changed** — Rounding up the series: the temple changed from a physical location to the believer, the sacrifice changed from animal to Christ Himself, and number four, the priesthood has changed.
+- **Apply the word at once** — If you receive teaching on Sunday, put it to work that very day or the next day, or within two weeks it becomes mere theoretical knowledge and you return to ignorance.
+- **The changed sacrifice** — A fowl or animal sacrifice at your door is left and passed by, because the sacrifice changed to a personality called Christ, obtained once and for all; the life in animal blood was a token, the life in Jesus' blood is zoe.
+- **The Holy Ghost is the fire** — "Holy Ghost and fire" means the Holy Ghost which is fire, so no separate feeling is awaited: feeling is in the flesh, awareness is in the spirit, and He abides for ever.
+- **Knowing and faith** — Jesus emphasised faith and Paul emphasised knowing; fasting under the new creation is Spirit-led and opens the believer to what God already did, rather than moving God.
+- **God is the priest's inheritance** — The Levites had no land because the priesthood of the Lord was their inheritance; every priesthood must understand provision before it is launched, and God is already there before the priest asks.
+- **Value your grace** — Do not bury your talent while envying another's bigger-looking one, despising arranging chairs or singing while coveting manifested graces; discipline yourself to honour the body.
+- **The original priesthood** — A new creation operates in a priesthood that supersedes the Aaronic, Levitical system: Melchizedek's priesthood, before the law, is the original.
+- **Territory and rank** — Every man born on earth has a territory to protect and preserve, as Abraham rescued Lot and recovered all; know who you are and your rank in the spirit.
+- **Prayer as charging** — Prayer is not used to get God to do things but to position us to receive what God already did; like a phone, the battery and software are there but fullness needs constant charging, partaking of the divine nature together.
+- **Light ends fear** — The entrance of the word gives light, and light hitting the spirit keeps Satan at a distance; greater is He in you, so a familiar spirit cannot attack one covered by a superior blood.
+- **The king of Sodom** — His "give me the persons, take the goods" is a typology of today's church, interested in goods rather than souls; Abraham refused thread to shoe-latchet lest Sodom claim to have made him rich.
+- **Jesus already died** — He is not dying afresh; our ransom was paid by His blood, the Lamb slain from the foundation of the world, and the cross was where an older transaction was acted out. Do not conclude on a life God is still editing.
+- **Bread, wine and tithe before the law** — Melchizedek brought bread and wine, which are Christ, blessed Abraham as possessor of heaven and earth, and Abraham gave tithes of all; you do not pay tithe, you give it, in love and not as a compulsory tax.
+- **Stand on the word, not shame** — God hates shame and for shame gives double; seek a child, and everything, on the written word and God's mandate, not to prove a point to men or answer mockery.
+- **Motive in priesthood** — Shepherds feed sheep with revelation, not gather crowds for goods; deliverance flows from right motive, not display, for if your motive is clear the miraculous will flow.
+- **Eternal life is a personality** — The Beginning is a personality, Jesus; eternal life was with the Father and is now with the believer, the Father's life in the Son now in us, and we are complete in Him.
+- **Blood is coronation** — Washed in His blood, we are made kings and priests; there is no coronation without blood, royalty and priesthood joined when John baptised Jesus, and it takes a prince to fight a prince.
+- **Christ at Mamre and with Gideon** — The Lord ate in Abraham's house and accepted Gideon's sacrifice, unlike angels who refuse worship; now that Christ lives in the believer, encounters come from within, not an outside appearance.
+- **Serving and listening** — If you are serving and not listening to the preaching, you are losing; love of the word must not cool into serving for man to see.
+- **Bone, flesh and unbroken bones** — God designed man as bone and flesh, not flesh and blood; the risen Jesus said flesh and bone, and none of His bones was broken, preserving redemption.
+- **Every believer a kingly priest** — A chosen generation, royal priesthood and peculiar people, called out of darkness into marvellous light; you do not need seminary to be a priest, you come under the system of glory.
+- **Glory as seed and stature** — Christ in you, the hope of glory, is seed sown at the new birth growing from glory to glory until Christ is formed; glory is your calling and already risen.
+- **Priesthood of prayer** — Prayer burns spiritual incense and traffics angels, legislating for territory; evil in a territory is a challenge of priesthood, and light is different from anointing, so study must not be replaced by activity.
+- **Compartments of faith** — Faith moves from faith to faith: the measure dealt to every man, faith as gift, faith by hearing the word, and the same spirit of faith that believes and speaks; the prepared recipient arrests the word, as the woman with the issue of blood and Bartimaeus did.
+- **Temple, sacrifice, law, priesthood** — You are now the shrine of the Holy Ghost, Christ our Passover is sacrificed, the handwriting of ordinances is nailed to the cross, and John the announcer must not be despised, for somebody must introduce you.
+- **Pastors must not beg** — God is my inheritance, so no church member owes the pastor money; do not beg members, big men or politicians, trade priesthood for political office, or submit your calling to men.
+- **Money is the least commodity** — Money pursued grows wings and flies away; make it the priority and you lose your ordination, for it comes to those who do not chase it.
+- **The High Priest lives in you** — Aaron entered yearly with blood "that he die not", but Christ entered once by His own blood and put away sin by His sacrifice; our High Priest is inside us, we are mobile temples, and we are called to preach Christ, not sin.
+- **Allow Him to pass through you** — The temple is now you, the sacrifice is Jesus, the law is the law of the Spirit, the priest is you in Him and the High Priest lives in you: allow Him to pass through you, and you too can pass through Him.
+
+## Scripture references
+- Joshua 18:7
+- 1 Corinthians 6:19
+- Leviticus 17:11
+- Matthew 3:11
+- John 14:16
+- Romans 8:29
+- Hebrews 2:11
+- Matthew 17:21
+- Matthew 17:20
+- Luke 4:1
+- Deuteronomy 32:8
+- Matthew 25:14–30
+- Genesis 14:17
+- Matthew 16:16–18
+- Matthew 16:21–23
+- 2 Peter 1:3–4
+- Genesis 5:24
+- Genesis 14:14
+- Psalm 119:130
+- Genesis 12:1
+- Genesis 13:10–13
+- Genesis 14:16
+- 1 John 4:4
+- Isaiah 43:3–4
+- Revelation 13:8
+- Haggai 2:9
+- Genesis 14:18–20
+- Matthew 26:26
+- Hebrews 7:9–10
+- Galatians 4:22–26
+- Malachi 3:10
+- John 3:16
+- Romans 8:32
+- Isaiah 61:7
+- Isaiah 54:4
+- Genesis 1:28
+- Acts 10:38
+- Jeremiah 3:15
+- Genesis 14:21–24
+- Genesis 18:1–8
+- Matthew 11:11
+- Colossians 2:9–10
+- Galatians 4:19
+- 1 John 5:1
+- 1 John 1:1–2
+- Genesis 1:1
+- Revelation 22:13
+- John 5:26
+- John 20:21
+- John 3:34
+- Luke 10:19
+- Colossians 1:26–27
+- Revelation 1:5–6
+- Ephesians 2:6
+- Ephesians 2:2
+- Hebrews 3:3
+- Hebrews 11:10
+- 1 Peter 2:9
+- Genesis 49:10
+- Luke 1:41–44
+- Judges 6:11–21
+- Genesis 19:1
+- Genesis 3:21
+- Genesis 4:10
+- John 1:13
+- Luke 24:39
+- John 19:36
+- 1 Peter 1:23
+- Matthew 27:51
+- 1 Samuel 3:3
+- Colossians 1:13
+- 1 John 1:7
+- 2 Corinthians 3:18
+- 1 Corinthians 15:45
+- Hebrews 2:10
+- Isaiah 60:1
+- Colossians 2:14–15
+- Revelation 8:3–4
+- 2 Timothy 2:15
+- Genesis 1:26–27
+- Colossians 3:16
+- Ephesians 4:20
+- Romans 1:16–17
+- Romans 12:3
+- Romans 5:17
+- Romans 10:17
+- 2 Corinthians 4:13
+- Mark 5:25–34
+- Mark 10:46–52
+- 1 Samuel 5:2–4
+- 1 Corinthians 5:7
+- John 1:29
+- Isaiah 40:3
+- John 14:6
+- Acts 9:27
+- Proverbs 23:7
+- Joshua 13:33
+- Joshua 13:14
+- Hebrews 7:11–12
+- 1 Corinthians 3:21–23
+- Proverbs 23:5
+- 1 Corinthians 6:17
+- Exodus 28:35
+- Hebrews 9:7–8
+- Hebrews 9:11–12
+- Hebrews 9:25–26
+
+## Key quotes
+- "If you receive teaching on Sunday, put it to work that very day or the next day."
+- "The word of God is practical; what we teach is practical."
+- "Feeling is in the flesh; awareness is in the spirit."
+- "Every priesthood must understand the place of provision before you launch it."
+- "A new creation operates in a priesthood that supersedes the Aaronic, Levitical system."
+- "Discipline yourself to respect and honour the body; that is one of the secrets of greatness."
+- "Every man born on earth has a territory to protect and preserve."
+- "Prayer is not what we use to get God to do things; it is what we do to position ourselves to receive what God had already done before we were born."
+- "There is a blood that has been shed on our behalf, and its covering is superior to any blood that they are bringing tomorrow."
+- "They are no longer interested in souls; they are interested in goods."
+- "Jesus has died; He is not dying afresh. He already died. This is the gospel."
+- "Do not conclude about me yet; God is still shooting my movie."
+- "You do not pay tithe; you give it."
+- "Give your tithe as a result of love, not as a result of a compulsory tax system."
+- "If your motive is clear, the miraculous will flow."
+- "Anytime you read your Bible and meditate, it is equivalent to communion."
+- "The beginning is a personality."
+- "Eternal life is a personality who was with the Father and is now with me."
+- "There is no coronation without blood; we enter priesthood and the kingly realm by blood."
+- "It takes a prince to fight a prince."
+- "You do not need to go to seminary to be a priest. You come under the system of glory."
+- "Every believer is a saint and is a priest of the Most High."
+- "Glory is your calling."
+- "When we begin to pray, we are burning spiritual incense, and that can traffic angels in the realm of the spirit."
+- "When you see evil in the territory, it is a challenge of priesthood."
+- "Light is different from anointing."
+- "You are now the shrine of the Holy Ghost."
+- "Do not joke with the ministry of men."
+- "God is my inheritance. I look up to Him; that is why I cannot be broke."
+- "Money is the least commodity in the spiritual realm. If you make it the priority, you lose your ordination."
+- "Our High Priest is inside us, so we are also priests working with the High Priest."
+- "I am a full-time temple moving everywhere I go. I am a mobile temple."
+- "We are not called to preach sin; we are called to preach Christ."
+- "Sin is not the message. The message is the gospel, and the gospel is the good news of the finished work of Christ."

@@ -1,0 +1,173 @@
+# Notable Points — Expository Study of the Book of Colossians
+Apostle Borngreat Clement · Uploaded 3 September 2026 · Preaching 23:42 – 02:10:51
+
+## Points
+- **All the fullness in Christ** — Colossians 2:9: in Christ dwelleth all the fulness of the Godhead bodily, the totality of God; Paul wrote to the church built by his son Epaphras to draw them back to Christ, the emphasis of the book.
+- **Infiltrators and discouragement** — Two groups broke into the Colossian church to pull the work of God down; likewise today some are out not to serve God but to discourage those who do, calling believers too churchy while shrines, clubbing and masquerade atrocities go unaccused, so stand firm to the truth you believe. The philosophers taught that matter contains sin and other things that are not why Jesus died; the mystery hidden from ages is now revealed, which is Christ in you, and Christ does not come through wrong teachings.
+- **Hold firm to the word** — Israel's return in 1948 and rebuilding as a nation show God's covenant still stands; whatever God has written or spoken to you will be tried, but the rod of the wicked shall not rest upon the lot of the righteous, and God's word carries you on His predetermined victorious path.
+- **Complete in Him, head of principality and power** — Colossians 2:10: ye are complete in Him, which is the head of all principality and power; the thrones, dominions, principalities and powers of Colossians 1:16 are the structure of the kingdom of light, the kingdom of His dear Son, and belong to our realm; Satan has a counterfeit addressed in Ephesians 6, for the devil created nothing but hijacked and cornered what God created.
+- **Circumcision made without hands** — Colossians 2:11: Abrahamic eighth-day circumcision was the covenant seal and Jewish pride, its round cut even picturing the tithe Abraham gave Melchizedek, but the spiritual circumcision of Christ ends the discrepancy, puts off the body of the sins of the flesh, brings Gentiles and other nations into Christ, and nullifies the Judaizers' push into legalism and the law of Moses.
+- **Buried and risen in baptism** — Colossians 2:12: buried with Him in baptism and risen with Him through faith in the operation of God who raised Him from the dead; dipping into water identifies with His death and coming out with His resurrection, and the essence of circumcision and baptism is covered by Christ's death, burial and resurrection. Churches that require physical water baptism for heaven are not to be fought or opposed, because we know in part, we prophesy in part and we teach in part, and no man has the fullness of the body of knowledge.
+- **John at Jordan** — Water baptism was the sign by which John would recognise the Messiah among the thousands baptized, and a picture of the rapture day; at Jesus' baptism heaven opened, the Spirit descended as a dove and the Father's voice said, "This is my beloved Son, in whom I am well pleased", so John alone witnessed Father, Son and Spirit in one meeting, a privilege beyond Abraham's Christophany, Noah and Elijah.
+- **Jesus and Nicodemus** — John 3 is a private meeting between Jesus and Nicodemus where the born-again issue was addressed, and to miss this chapter is to miss the entire concept of the Scripture; when you are reading the Bible, look at the character, for Jesus Himself testifies, "We speak that we do know, and testify that we have seen", and asks how heavenly things will be believed if earthly things are not.
+- **No man hath ascended** — Enoch was taken, Elijah was taken by a whirlwind and Moses, made a god to Pharaoh, was not buried by man, yet none of them went to heaven, because Jesus told Nicodemus no man has ascended to heaven but He who came down from heaven.
+- **Honour men of God** — Copy character with the anointing: do not look down on any man of God, and whatever stupid transaction happened between you, still give them their honour, for your pastor is not your sibling.
+- **Abraham's bosom and paradise** — Old-covenant saints were kept temporarily in Abraham's bosom, called paradise by some, awaiting Jesus' resurrection; paradise no longer exists, and now there is only heaven and hell.
+- **His resurrection is ours** — At Jesus' resurrection the dead saints rose and were seen in Jerusalem, for His death was our death, His burial our burial, His resurrection our resurrection and His ascension our ascension; the risen saints waited in the cloud, and the cloud that received Him was the cloud of witnesses, whom He led through the gates of Psalm 24 when the angels did not recognise Him in His new-creation form until He named Himself the LORD of hosts, and as He is, so are we in this world.
+- **In heaven while on earth** — Seated with Nicodemus, Jesus said the Son of man is in heaven, and the born-again believer is likewise in heaven right now, yet God wants fellowship on earth, will return believers in celestial bodies to rule the earth for one thousand years, and so the dominion mandate must be exercised now: win souls, heal the sick and cast out devils.
+- **The famous verse in a private conversation** — John 3:14–21, the serpent lifted up, God so loved the world, and light against darkness, was spoken to Nicodemus alone, and John 3:22–36 then records John's witness that a man can receive nothing except it be given him from heaven and that He must increase while John decreases.
+- **Who is speaking to whom** — Always ask who is speaking and to whom he is addressing: "Seek ye first the kingdom" was spoken to Pharisees and Sadducees who were not born again, for believers cannot seek a kingdom already in them, Christ in you; "the kingdom of God is at hand" meant His death, burial and resurrection were close, and "Thy kingdom come" was prayed before the kingdom came.
+- **Kingdom life is union** — Christianity is not John's forms, hymn books and technicalities but union, intimacy and personal knowing, and from the archive of that knowing the Christian life is lived with ease; do not hurry into doors, cars or houses you cannot sustain, but wait for God's timing and formation.
+- **Least in the kingdom greater than John** — None born of women is greater than John the Baptist, who uniquely witnessed Father, Son and Spirit at Jordan, yet the least in the kingdom is greater than John, because new-creation believers are created in God's image.
+- **Complete in Him is a reality** — "Ye are complete in him" is not just a song but a reality, nothing missing; war with that word over kidney, liver, ovaries and every part rather than calling the doctor a liar, for your reply should be the word.
+- **Submission, fatherhood and written encounters** — Your life on any altar is regulated by the level of your submission, your spiritual father does not owe you anything, and the blessing of a father is received by knowledge and honour; write encounters and dreams down as Habakkuk was told to write the vision, for the Bible itself is written encounters and John 3:16 is known because the meeting was recorded.
+- **Grace in, legalism out** — Colossians 2:12–13 was Paul addressing Jews trying to take believers who had received Christ back to legalism; crusade preaching must not promise money and no failure, for in the world ye shall have tribulation and trials are to be counted all joy, and feeding by legalism those brought in by grace is putting new wine in old wineskins, mixing law and grace, though if the old covenant were good enough there would have been no need for the new. As ye have therefore received Christ Jesus the Lord, so walk ye in Him: received by grace through faith, and continuing daily the same way, by grace through faith.
+- **Forsaking mercy for rudiments** — They that observe lying vanities forsake their own mercy: people forsake the grace that brought them in and subject themselves to rudiments and self-set rules too hard to obey, but Jesus has set them free, and the Spirit received is not bondage again to fear but adoption, crying Abba, Father, and sons of God are identified by being led by the Spirit.
+- **Quickened together with Him** — Colossians 2:13: dead in sins and the uncircumcision of the flesh, believers are quickened together with Him, having been forgiven all trespasses.
+- **The Holy Spirit quickening the body** — The same Spirit who raised Christ shall quicken your mortal body, vitalizing, reinvigorating and re-energizing it as an anti-ageing presence in His temple, as the believer recognises He lives in them and places a demand on what they carry, as at Cana where Jesus' presence alone did not stop the wine finishing until they pressed into Him; pray in the Holy Ghost continually and intermittently through the day and keep your altar on fire.
+- **Forgiven, and God remembers no more** — Your mind may not have left the sin, but in the realm of the spirit you have been forgiven; only you and Satan keep the record of the past, for God chose a kind of amnesia, "their sins and their iniquities will I remember no more", and law preachers who dig up forgiven sin to make people cry are more wicked than Satan in that act, for God is not a man that He should lie.
+- **Detach Him from the cross** — "Forgive us our trespasses" was prayed before Jesus died, but Colossians 2:13 is an epistle after the resurrection announcing forgiveness already given; He never spent a night on the cross, and the empty wood was left with the law of Moses and sin past, present and future nailed there.
+- **The lifted serpent and judgment drawn** — As Moses lifted up the serpent in the wilderness, so the Son of man was lifted up to draw judgment to Himself while He hung there, as Isaiah saw His visage marred, our griefs borne and the chastisement of our peace upon Him; at Mount Carmel judgment was higher than mercy and still hung after the fire because God's word does not return void, but in the New Testament Christ's blood has appeased that judgment and mercy is here, as Isaiah already announced comfort and pardon.
+- **Confess your faults** — Confess your faults one to another means apologising to someone you have wronged, the Greek word being fault and not hamartia, so the Saturday-confession-for-Sunday-communion doctrine was formed from a misreading.
+- **The handwriting nailed to the cross** — Colossians 2:14: blotting out the handwriting of ordinances that was against us, cancelling the record of charges and the charge of our legal indebtedness and nailing it to the cross; "blotting" is a careful tissue-language word, as Moses asked to be blotted out of God's book, and Paul presents this as a lawyer in systematic order, setting eyes on things above, for the cross is the burying ground of the law and of sin, and while He was resurrecting, the believer resurrected with Him.
+- **The law was against us** — Whoever keeps the whole law and offends in one point is guilty of all, falling from ninety-two per cent to flat zero, and the law reaches menstrual uncleanness with its seven days apart and fowl offering, the bird's nest and its eggs, and garments of mixed fabrics, so pastor and people alike are sinners under Moses and whoever wants his rules must keep them one hundred per cent; Jesus died once and wiped it all away, and one drop of His blood did it.
+- **Cross or tomb as the symbol** — There were crosses before Jesus died and there are occultic crosses today, so we preach Christ crucified and present Christ as He is with discernment; the prophecy said He would hang on a tree, not a cross, for the first man fell by a tree and the correction came on a tree, and Genesis and John run in parallel chapter by chapter until Jesus is seen in every book, for life was not on the cross, where law and sin were nailed, but came from the resurrection, so the true symbol of Christianity should be the empty tomb with the stone rolled away.
+- **The stone, the resurrection body and the supernatural** — The stone was rolled not for Jesus, who had already left, but so the disciples could have access and know it was the same Jesus, who ate with them, showed Thomas His hands and passed through the wall; everybody who is born again can pass through circumstances, as Philip disappeared after the Ethiopian eunuch by the same Holy Ghost believers carry, and bitterness, envy and unforgiveness are what stop believers operating so.
+- **Law, sin and death as triplets** — He cancelled every legal violation and the old arrest warrant, for law, sin and death work hand in hand, and Jesus, targeting death, took the law and nailed it to His cross, making sin useless and giving dominion over death; made sin, He was forsaken as David saw the cross in Psalm 22 and the resurrection in Psalm 23, and Isaiah the cross in chapter 53 and the resurrection in chapter 54, so the new-creation consciousness says, "I am free".
+- **No retrieving the deleted record** — He erased it all and it cannot be retrieved, yet some preachers retrieve it in every sermon to give condemnation and bring born-again people out to cry and rededicate, though Jesus obtained eternal redemption once and for all and rededication is a language of idolatry implying His blood was not enough.
+- **Principalities spoiled and publicly shamed** — Colossians 2:15 in translation after translation: having spoiled principalities and powers, He disarmed the spiritual rulers and authorities, stripped the spiritual tyrants of their sham authority, made a public spectacle of them, shamed them publicly, marched them naked through the streets and led them as prisoners in a procession of triumph; what has been spoiled cannot torment you once you have the news, which the devil hides, for the authority stripped was what Satan stole from Adam in Eden, so picture demons of immorality, stealing, sickness and poverty stripped naked, and show mercy instead of condemnation, for it takes a condemned man to condemn another.
+- **Engage a word war** — Sin shall not have dominion over you, nor Satan, diabetes, high blood pressure or anger, so when such things appear engage a word war; studying differentiates the "world" of humanity God so loved from the world system believers must not love, and bringing out the Greek word ends arguments in Bible study.
+- **Epaphras, Paul and the Ephesus template** — Paul wrote to keep the Colossian church on fire though Epaphras, his son, planted it out of the Ephesian revival where so mightily grew the word of God and prevailed; Paul spent almost three to four years in Ephesus training brethren in the school of Tyrannus, the template for Thursday teaching whose goal is that believers have knowledge and are raised to raise crowds.
+- **Correction in love** — We teach in part, we prophesy in part and we know in part, so brethren who see error should correct in love by writing or sitting together rather than damaging people publicly, for fathers and the body of Christ are to be respected and loved.
+
+## Scripture references
+- Colossians 2:9
+- Colossians 1:26–27
+- Psalm 125:3
+- Colossians 2:10
+- Colossians 1:16
+- Ephesians 6:12
+- Colossians 1:13
+- Colossians 2:11
+- Genesis 17
+- Genesis 14:20
+- Colossians 2:12
+- 1 Corinthians 13:9
+- Matthew 3:16–17
+- Mark 1:10–11
+- Luke 3:22
+- Genesis 18
+- Genesis 15
+- John 3:1–13
+- Genesis 5:24
+- 2 Kings 2:11
+- Deuteronomy 34:5–6
+- Exodus 7:1
+- Luke 16:22
+- Matthew 27:52–53
+- Acts 1:9
+- 1 Corinthians 15:6
+- Hebrews 12:1
+- Psalm 24:7–10
+- 1 John 4:17
+- Revelation 20:4–6
+- 1 Corinthians 15:40
+- John 3:14–21
+- John 3:22–26
+- Matthew 6:33
+- Matthew 4:17
+- Mark 1:15
+- Luke 17:21
+- Matthew 6:9–12
+- Luke 11:1
+- John 3:26–36
+- Matthew 11:11
+- Genesis 1:27
+- Habakkuk 2:2
+- Colossians 2:13
+- John 16:33
+- James 1:2
+- Matthew 9:17
+- Mark 2:22
+- Hebrews 8:7
+- Colossians 2:6
+- Ephesians 2:8
+- Colossians 2:8
+- Colossians 2:20
+- Jonah 2:8
+- Romans 8:15
+- Romans 8:14
+- Romans 8:11
+- 1 Corinthians 6:19
+- John 2:1–11
+- Jeremiah 31:34
+- Hebrews 8:12
+- Numbers 23:19
+- Numbers 21:8–9
+- John 12:32
+- Isaiah 52:14
+- Isaiah 53:4–5
+- 1 Kings 18:38–40
+- Isaiah 55:11
+- Isaiah 40:1–2
+- James 5:16
+- Colossians 2:14
+- Exodus 32:32
+- Colossians 3:1–2
+- 2 Corinthians 5:21
+- James 2:10
+- Leviticus 15:19–30
+- Deuteronomy 22:6–7
+- Leviticus 19:19
+- Deuteronomy 22:11
+- 1 Corinthians 1:23
+- 1 Corinthians 2:2
+- Deuteronomy 21:22–23
+- Genesis 1:1
+- John 1:1
+- Genesis 2:7
+- Genesis 3
+- Genesis 4
+- John 4:23–24
+- Matthew 28:2
+- John 20:19–27
+- Luke 24:36–43
+- Acts 8:39–40
+- Habakkuk 1:13
+- Psalm 22:1
+- Psalm 23:1
+- Isaiah 54
+- 2 Corinthians 5:17
+- Hebrews 9:12
+- Colossians 2:15
+- Romans 6:14
+- Genesis 12:2
+- 1 John 2:15
+- Acts 19:20
+- Acts 19:9
+- Colossians 1:7
+- Colossians 4:12
+
+## Key quotes
+- "There are folks out there who are out to discourage those who are serving God."
+- "You have to stand firm to the truth which you believe."
+- "The devil didn't create anything, but he's a master in managing things that God created."
+- "We know in part, we prophesy in part, we teach in part."
+- "If you miss this chapter, you will miss the entire concept of the Scripture."
+- "His resurrection is our resurrection. His death was our death. His burial was our burial. His ascension is our ascension."
+- "You can't seek where you live already."
+- "The kingdom life is a union. It's an intimacy."
+- "It's not just a song; it's a reality."
+- "You brought them in by grace, and now you want to feed them by legalism. It doesn't work."
+- "How did you receive Him? By grace through faith. How are you going to continue walking with Him? By grace through faith."
+- "When the Holy Spirit lives in you, and you recognize that He lives in you, His presence changes your environment."
+- "His presence alone did nothing; it was when they pressed into Him that water turned to wine."
+- "Keep your altar on fire. Keep your life on fire."
+- "There are two people who have the record of your past: you and Satan."
+- "He never spent a night on the cross."
+- "Until you start seeing Jesus in every book of the Bible, please do not preach, because you will put men in bondage."
+- "Life was not on the cross."
+- "Everybody who is born again can pass through circumstances."
+- "They are triplets: law, sin and death. They work hand in hand."
+- "Rededication is a language of idolatry."
+- "It takes a condemned man to condemn another person."

@@ -1,0 +1,87 @@
+# Notable Points — Ordinances of Change
+Apostle Borngreat Clement · Uploaded 6 September 2026 · Preaching 54:22 – 03:08:10
+
+## Points
+- **Why come to church** — A man comes to church to worship and hear God speak, not to check people's dresses; God was there before you came in, and He belongs to no tribe, so tribalism over songs is a problem of Christianity.
+- **Privilege, not right** — Serving, giving and being used by God are a privilege, not a right that makes a man indispensable; the God who has no mate is not matched by sickness or any problem.
+- **Prayer is wider than shouting** — Worship, teaching and counselling are prayer; prayer is not yet understood when it is reduced to noise, and thought itself is prayer, louder to God than voice, for God does exceedingly abundantly above what we ask or think.
+- **Changes begin with you** — Everything in the kingdom is tied to change, and change begins with the mind: how you reason around God, desiring the anointing, honouring fathers and cutting off from the generation that insults them.
+- **Forgive, but remember** — "Forgive and forget" is philosophy, not Bible; God commands forgiveness, not forgetting, and remembering keeps you from falling into the same trap again.
+- **Already blessed in Christ** — God has blessed us with all spiritual blessings in heavenly places in Christ, in the past tense; faith, which comes by hearing the word, is the transport that brings what is in the spirit into the natural.
+- **The enemy's plan shall not stand** — Enemies may gather, but not by God; He frustrates the tokens of liars, no enchantment against God's people prospers, and God is not a man that He should lie.
+- **Beholding changes you** — With open face beholding the glory of the Lord, we are changed into the same image from glory to glory; James's man forgets his face in the mirror, but meditation on the word teaches application, as David leapt over a wall.
+- **Life and glory** — Jesus came that we may have life abundantly, and to bring many sons to glory, the place of rest where change takes place; Christ in you is accessed from within, not by looking at seen things.
+- **Come out of country and kindred** — Abraham was called out of his country, kindred and father's house; the country is the kingdom of darkness, the kindred is the flesh and mentality that can follow a born-again person into the light, pictured by Lot, who drew Abraham into wars and mess.
+- **Let the past go** — Satan keeps the mind reasoning in the past — the missed paper, the missed job, the marriage — but the Holy Ghost lives in the now and asks for the way forward; what destroys Christians is the post-attack effect of not forgiving themselves.
+- **Order one: regeneration of the spirit** — By Titus 3:5, not by works but by mercy, God washed and regenerated the spirit at the new birth, emptying the first Adam's gene and coding His own ability in the believer.
+- **Order two: transformation of the soul** — By Romans 12:2 the soul is continuously moved by the Word through intentional study, meditation and application; Matthew 11:28 is rest for the spirit, verse 29 rest for the soul, and knowledge without application only produces arguers.
+- **Study and practical skill** — Study to show yourself approved is not Bible alone: learn cooking, washing and home chores, for anointing cannot change a mindset and many failures come from inability in practical things.
+- **Order three: glorification of the body** — The body is the temple of the Holy Ghost and is glorified progressively as the soul transforms, but it cannot change one hundred percent until the rapture; Enoch walked with God into the immortal dimension and Moses' face shone.
+- **Be filled and do not forsake fellowship** — The body must repeatedly be taken to corporate prayer for infilling, and pride that despises fellowship is wrong; discharge and recharge must be balanced.
+- **As He is, and what we shall be** — 1 John 4:17, "as he is, so are we," speaks of the spirit, for he that is joined to the Lord is one spirit; 1 John 3:2 balances it — now we are sons, but it does not yet appear what we shall be when He appears and this body puts on immortality.
+- **Manifestation and groaning** — The earnest expectation for the manifestation of the sons is not preaching, healing or outward display but freedom from this corruptible body; Romans 8 groaning is the body longing for the resurrection body, not a mandate for shouting prayer.
+- **Treasure in an earthen vessel** — The body is an insulator holding the treasure, groaning to be clothed with the house from heaven; care for it, do not enlarge or remake it to please men, and let transformation govern dress, hair and conduct.
+- **Holy days and Sunday mentalities** — Christ lives in the believer, so no one should judge over holy days; do not wait for Easter or a special Sunday to eat well, celebrate or live — come out of day-observance and scarcity thinking.
+- **Abraham, Lot and fellowship** — God stopped talking to Abraham while Lot, the flesh, remained, and visited him again after separation; putting flesh, culture and the phone aside restores fellowship and communication with God.
+- **Gratitude births change** — Ungrateful people remain unchanged; a mouth that talks, eats and digests is proof something is working, so be grateful for where you are and God will give what it takes for change.
+- **Examine the heart** — The greatest change God wants is an honest examination of the heart: free people, a heart without bitterness, unlearning and relearning as the word transforms how you think and live.
+- **How changes come** — Be tired of low life, strategize and plan your life, and humble yourself to learn and keep learning, including practical skills, rather than covering weakness with spirituality.
+- **Marriage and the home** — Men and women alike should learn to cook and keep house; learn discernment at home, meet needs before they are asked, stop using spirituality to cover weaknesses, tolerate and love one another.
+
+## Scripture references
+- Ephesians 3:20
+- Ephesians 1:3
+- 2 Corinthians 5:17
+- Romans 10:17
+- Isaiah 54:15
+- Isaiah 44:25
+- Isaiah 7:7
+- Numbers 23:23
+- Numbers 23:19
+- 2 Corinthians 3:18
+- John 10:10
+- Hebrews 2:10
+- James 1:23–24
+- Psalm 18:29
+- Colossians 1:27
+- 2 Corinthians 4:18
+- Genesis 12:1
+- Titus 3:5
+- Romans 12:2
+- Acts 2:36
+- Matthew 11:28
+- Matthew 11:29
+- 2 Timothy 2:15
+- 1 Corinthians 6:19–20
+- Genesis 5:24
+- Exodus 34:29
+- Ephesians 5:18
+- Hebrews 10:25
+- 1 John 4:17
+- John 3:6
+- 1 Corinthians 6:17
+- 1 John 3:2
+- Romans 8:19
+- Romans 8:26
+- 2 Corinthians 4:7
+- 2 Corinthians 5:1–2
+- 1 Corinthians 15:52
+- Ephesians 2:6
+- Colossians 2:16
+- Romans 8:24–25
+
+## Key quotes
+- "God is not from any tribe on earth. He does not belong to any tribe."
+- "Changes begin with you."
+- "The slogan 'forgive and forget' is from the pit of hell. What the Bible only talks about is forgiveness."
+- "Changes do not take place when your eyes are closed."
+- "Every change must be responded to from within."
+- "Your life is not growing or changing because nothing is changing within you."
+- "What destroys Christians is not the attack that comes; it is the post-attack effect, when most people cannot forgive themselves."
+- "He does not live there; He lives in the now."
+- "Anointing cannot change your mindset."
+- "As he is, so are we spiritually, but this body has not put on the immortal."
+- "Manifestation is talking about getting our total freedom from this earthly body that can catch corruption if you permit it."
+- "Most people who are ungrateful in life remain unchanged. Learn to be grateful."
+- "The greatest change God wants from you is an honest examination of the heart."
+- "Let us stop using spirituality to cover up some weaknesses. Let us tolerate one another. Let us love one another."

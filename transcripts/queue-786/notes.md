@@ -1,0 +1,33 @@
+# Notes — Expository Study of the Book of Colossians (Queue 786)
+
+- Video: https://www.youtube.com/watch?v=Irmg1eqe1Ts
+- Uploaded: 3 September 2026
+- Video duration: 02:13:09
+- Video title: EXPOSITORY STUDY OF THE BOOK OF COLOSSIANS WITH APOSTLE BORNGREAT CLEMENT || 3RD SEPT 2026
+- Speaker: Apostle Borngreat Clement. Evidence: the title credits Apostle Borngreat Clement and the teaching voice is continuous and first-person throughout; at 23:07–23:17 he identifies the platform as "Higher Realm Apostolic Network" and says he is seated in the studio doing expository study, not standing preaching; at 25:02 he says, "I pastor in a rural community by the grace of God. I'm not a city pastor for now"; he speaks of "my mentoring class", his spiritual father and Mummy Faith in Jos, his wife, his ministry's land and city, his histology background and old school, and of Thursday teaching as the template of his ministry, "when it is Thursday, my goal is to see that you have knowledge". A second, unnamed voice reads Scripture aloud at his direction throughout (for example Colossians 2:11–13, John 3:11–36, Colossians 2:13–15 in several translations and Isaiah 40:1–2); those readings are kept as part of the teaching, and the exposition around them is the Apostle's.
+- Teaching start: 23:42, "So last week we stopped and we are continuing verse 9 say for in him dwelleth all the fullness of the godhead bodily", after worship, prayer, greetings and the studio introduction.
+- Teaching end: 02:10:51, ending "...I respect fathers. I respect and I love the body of Christ, and I just want you to know that. Praise God for evermore." He had said "We are going to stop here tonight" at 02:08:38–02:08:42 but continued teaching on Paul, Epaphras, Ephesus, the school of Tyrannus and correction in love until 02:10:51; that resumed teaching is included. Everything after 02:10:51 is closing remarks, offering and singing.
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality is intelligible for the main argument but garbles names, rapid anecdotes and illustrations, especially in the middle sections; 27 [unclear] markers remain, listed in corrections.md. Body word count 16,634.
+
+## Skipped segments
+
+- 00:00–02:31: opening led prayer and thanksgiving exhortation, with tongues and laughter markers; 02:32–22:01 worship singing throughout, closing with a thanksgiving exhortation 21:22–22:01.
+- 22:02–23:41: closing of prayer, greetings, thanks for consistency, announcement that tonight is Colossians again, and introduction of the Higher Realm Apostolic Network studio expository format.
+- 29:18–29:44: declarations to the audience inside the teaching flow; 31:03–31:16 declarations that the hand of God will be mighty and they will excel and succeed.
+- 43:58–44:02: declaration that any lame person present will walk; 01:04:32–01:04:54 singing of "Complete, complete in Him, I am complete in Him", with the explanation before and after kept.
+- 01:06:39–01:06:53: declarations to online viewers of millions coming within 48 hours, financial doors, contract and job; 01:15:06–01:15:12 prayer and declaration over those seated and their needs.
+- 01:21:41–01:21:52: healing declarations over the congregation; 01:30:43–01:31:39 shouted declarations of mercy over the congregation, with screaming.
+- 01:35:30–01:36:27: personal background on histology as his field and career and his registered cancer-awareness organisation, with the histology "blot" illustration after it kept as teaching.
+- 01:44:44–01:45:14: singing of "Just one drop of the blood of Jesus", with the teaching about the song's young writer kept after it.
+- 01:51:51–01:52:49: prophecy and declaration about an individual's examination result, skipped entirely; 01:52:50–01:52:58 declaration over the congregation.
+- 01:56:38–01:56:59: remarks about cancelling the evening's Gym-Tonguing because the teaching itself is the session, and calling for praise.
+- 02:10:56–02:13:09: closing remarks, 6 p.m. watch announcement, promise to reach Colossians 3 next Thursday, offering appeal and prayer, and choir singing to the end (1 Timothy 6:10 is alluded to in the offering appeal only and is not counted as a teaching scripture).
+- Audience sounds, amen and yes-sir responses, applause, cheering, laughter, screaming, music markers, brief tongues and glossolalia, repeated call-and-response prompts and a technical aside at 34:20 omitted throughout.
+
+## Gaps and uncertainties
+
+- 27 [unclear] markers in total (none in the opening span, 14 in the John 3 and kingdom span, 10 in the quickening and handwriting span, 3 in the closing span), concentrated in rapid anecdotes and illustrations; no main teaching argument depends on them, but several names and illustration details could not be recovered confidently.
+- Weak spots: the Kogi State honour anecdote and the daughter-and-exam, fatherhood, land-dream and confession illustrations in the middle spans are partly garbled; the histology "blot" illustration, the menstrual-law, egg-law and white-garment-church passages, and the closing supernatural, old-school clinic and procession illustrations each contain unintelligible fragments rendered for sense or marked [unclear].
+- Mis-citations kept true to the content: the risen saints were cited aloud as "Matthew chapter 24" but the content is Matthew 27:52–53; the quickening of the mortal body was captioned "Romans 8:1" but the wording is Romans 8:11; "confess your faults" was attributed aloud to the book of First John but is James 5:16; John chapter 2 was said to tell of Jesus' birth, though the birth narrative is John 1; "Love not the world" was attributed to the Gospel of John but is 1 John 2:15; "God cannot behold iniquity" was attributed loosely to one of the prophets and is Habakkuk 1:13. His reinterpretation of John 12:32 as drawing judgment rather than all men, his reading of Deuteronomy 22:6–7 on the bird's egg, his merging of the five hundred witnesses with the ascension, and his "four hundred" slain at Carmel where 1 Kings 18:40 has 450 prophets of Baal are all kept as taught.
+- The Son of man / Son of God definitions at 50:25–50:47 are internally tangled in delivery and are rendered as spoken without smoothing the contradiction; "Noah" said twice where Enoch is meant was corrected to Enoch from context.
+- Chunk joins at 29:59, 39:59–40:01, 01:19:59–01:20:01, 01:30:00, 01:40:00 and 01:49:59–01:50:03 fall mid-teaching or mid-sentence and were checked; the John 3 exposition, the grace-through-faith argument, the judgment and handwriting arguments and the resurrection-stone point each run continuously across them.

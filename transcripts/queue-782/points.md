@@ -1,0 +1,86 @@
+# Notable Points — Kingdom Alignment
+Apostle Borngreat Clement · Uploaded 30 August 2026 · Preaching 01:07:20 – 02:49:56
+
+## Points
+- **Fathers and discipline** — When children are growing and aligning it comforts a genuine father; what children interpret as hatred is often discipline their soul is rejecting, and what speaks for fathers is the future and time.
+- **Tradition against the word** — Expensive traditional-marriage lists and culture can make the word of God of none effect; the rudiments of the world are culture, tradition, competition and comparison, and voluntarily submitting to them is misalignment.
+- **The kingdom defined** — The kingdom of God is not meat and drink but righteousness, peace and joy in the Holy Ghost: the activity of the Holy Ghost assigned to believers, that believers subscribe to on the earth.
+- **Gift righteousness, peace and joy** — Righteousness in the New Testament is a gift to be received, not self-righteousness or legalism; Christ's peace is not as the world gives, and peace and joy are fruit of the Spirit.
+- **King and domain** — God created man in His image for dominion; there is no king without a territory to rule, and the kingdom He gave is not in a house or church building but inside you, which is Christ in you.
+- **Christ in you** — The mystery hidden from ages is now revealed, Christ in you the hope of glory; Father, Son and Spirit are embedded in the believer, and you keep the kingdom alive by alignment.
+- **Antichrist already at work** — The spirit of antichrist is already in the world though the person has not come; it is any spirit against Christ's activity — anointing, prophecy, healing, church and ministry.
+- **Led in marriage and life** — Abraham's servant was led to a wife for Isaac under oath and prayer; sons with Christ in them and a better covenant should not be more confused, for confusion comes from no intimacy with God and a worldly heart.
+- **Christ formed in you** — Carrying Christ is not enough; Paul travailed again until Christ be formed in the Galatians, sustained by alignment until you too can reproduce, as His word dwells in you richly and you learn Christ.
+- **Simplicity against complexity** — The Galatians were bewitched from the simplicity of the gospel into steps to power; once you have the Holy Ghost you have the fire, and the older generation who lost their fire left God — God did not leave them.
+- **Psalm 133 alignment** — Unity is like oil on Aaron's head running down to the garment and dew of Hermon on Zion, where the LORD commanded the blessing; what is on the head flows to the beard and body, and isolating yourself cuts you off from the flow.
+- **A father need not be popular** — Hermon's unpopular springs sustain the popular Jordan; ceremonial fatherhood without relationship is rebuked, and there is a commanded atmosphere for blessing under a system.
+- **Some brooks must dry** — Elijah's brook dried while ravens still brought meat, so God commanded him to Zarephath; alignment includes commanded changes of location, and bad character can make you fight your destiny helpers.
+- **Not designed to walk alone** — Other men laboured and we enter into their labours; every gift and calling must be under an alignment to succeed, and every smallness ends when we align properly to the kingdom.
+- **Order one: alignment to Christ** — Christ is head of the body and must have preeminence in thought, reasoning and study; binding on earth is agreement and alignment with Christ, and a being who can carry God inside cannot be small.
+- **Order two: alignment to purpose** — God knew and ordained Jeremiah before birth, Jesus stuck to His assignment, and we are created in Christ Jesus for good works; align daily to why you were born, for competition and comparison have destroyed many callings.
+- **Order three: alignment to spiritual authority** — \"Call no man father\" does not abolish fatherhood; Timothy as a son with Paul served in the gospel, murmuring blinds the eyes and leads to rebellion, and a father can give you a platform — do not take it for granted.
+- **Sonship by nature** — Believers were first called Christians because there was a life before the name; as He is, so are we, and what qualifies you to be a son is your nature, not your status, so signs follow them that believe from new birth.
+- **Order four: alignment to times and seasons** — The children of Issachar understood times and seasons; discern kairos by prayer, for right things done in wrong timing are a disaster.
+- **Simplicity at the close** — St Denis, Constantine's era and St Francis of Assisi show believers who simply believed and saw signs follow; that simplicity is where the gospel is, not endless steps, dimensions and teleporting.
+
+## Scripture references
+- Matthew 15:6
+- Colossians 2:8
+- Judges 6:31
+- Romans 14:17
+- Romans 5:17
+- John 14:27
+- Galatians 5:22–23
+- Genesis 1:26
+- Luke 17:21
+- Colossians 1:26–27
+- Acts 10:38
+- 1 John 4:3
+- Genesis 24:2–8
+- Luke 12:32
+- Psalm 90:1–2
+- Jeremiah 1:5
+- Galatians 4:19
+- Galatians 3:1
+- Matthew 3:11
+- Hebrews 13:5
+- Colossians 3:16
+- Ephesians 4:20
+- Psalm 133:1–3
+- 1 Kings 17:9
+- 1 Kings 17:7
+- Psalm 49:20
+- John 4:36–38
+- Jeremiah 30:19
+- Colossians 1:18
+- 2 Corinthians 10:5
+- Luke 10:16
+- Matthew 16:19
+- John 10:10
+- Ephesians 2:10
+- Matthew 23:9
+- Numbers 13:33
+- Philippians 2:19–24
+- Acts 11:26
+- 1 John 4:17
+- Mark 16:17
+- 1 Chronicles 12:32
+
+## Key quotes
+- "The kingdom is the activity of the Holy Ghost assigned to believers, that the believers subscribe to on the earth."
+- "Righteousness in the New Testament was given to you as a gift."
+- "There is no king without a territory to rule."
+- "The kingdom is not in your house. The kingdom is not in your church building. The kingdom is inside you."
+- "You keep the kingdom alive by alignment."
+- "Antichrist is any spirit that doesn't like the activity of Christ."
+- "Once you have the Holy Ghost, you have the fire."
+- "They left God; God didn't leave them."
+- "Your spiritual father doesn't need to be popular."
+- "Some brooks must dry."
+- "God did not design us to walk alone. The kingdom is all about alignment."
+- "Every gift and calling must be under an alignment to succeed."
+- "Every smallness ends when we align properly to the kingdom."
+- "You must align daily to why you were born on earth."
+- "Nothing blinds people like murmuring."
+- "What qualifies you to be a son is your nature, not your status."
+- "Right things done in wrong timing are a disaster."
