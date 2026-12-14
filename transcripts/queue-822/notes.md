@@ -1,0 +1,94 @@
+# Notes — Living from Light (Doxa Overflow 11.0 Day 1) (Queue 822)
+
+- Video: https://www.youtube.com/watch?v=gx9nbg9f73o
+- Uploaded: 30 October 2026
+- Video duration: 04:30:34 (16234 seconds)
+- Original title: DOXA OVERFLOW 11.0 DAY 1 WITH APOSTLE BORNGREAT CLEMENT ||  30TH OCT 2026 prt2
+- Speaker: Apostle Borngreat Clement. Evidence: the video title names him; he self-identifies at 03:30:38 and 03:34:15 ("My name is Borngreat Clement"), refers to "my members", his wife and daughter, leads the 90-days programme, and thanks Apostle Daniel Musa and Pastor Mrs Faith Musa as support at 04:21:26.
+- Teaching start: 39:14 — "We are in that season of God's calendar where literally God's children who are supposed to stand at the gate are seriously confused."
+- Teaching end: main teaching ends 03:49:06 — "Give him expression. Allow him to pour out." Two brief resumed teaching asides during the closing ministration are included (03:53:22–03:53:36 and 03:59:18–03:59:56, the latter ending "That is how he will tell you, 'One, two, three, four, five, get up.'"); no teaching resumes after that, and 04:00:06–04:30:33 is entirely closing ministration.
+- Formal topic introduced at 01:05:41: "Tonight I want to share with you living from light, or living by light."
+- Source: YouTube auto-captions, corrected sentence by sentence. Caption quality fair in the teaching span, fragmentary in worship and ministration spans.
+- [unclear] count: 28 in the teaching text.
+
+## Skipped segments
+
+- 00:00–07:12 — Opening led prayer/declarations preparing hearts to receive the word (good-soil reading and declarations that hearts are ready, the set man is prepared, the word will yield a hundredfold, thanksgiving for miracles/healings/impartation). Led prayer, not teaching.
+- 07:19–31:12 — Worship singing ("You are the King above all the earth", "You are mighty on Your throne", "Yahweh, from everlasting to everlasting You are God", "Holy One of Israel", "We lift Your name") with worship-leading exhortations. Singing/worship, not teaching.
+- 31:13–35:18 — Exhortation to lift voices in thanksgiving and pray in the Holy Ghost, including remarks about not depending on technology/AI to pray, God not opening one's voice for one, receiving capacity of the 90 days coming on the platform of preparation, demand and connectivity, and having come to Mount Zion. This is leading the congregation in prayer, not the teaching proper, so it is excluded.
+- 35:19–38:14 — Singing ("Great is Thy faithfulness… new every morning").
+- 38:15–39:00 — Thanksgiving/blessing prayer for the 90 days, for those present and online, that God will bless them and their consciousness will come into what is in the Spirit. Prayer, not teaching. Audience responses excluded.
+- 39:01–39:13 — "Be seated in His presence. Welcome somebody to church… Praise God." Greeting/seating, not teaching.
+- Throughout: audience responses ("yes sir", amen, hallelujah, repeated confessions "Jesus is enough", "I'm the light", "lifting power", "welcome to Zion"), applause/music markers — audience/background sounds.
+- 40:44–41:10 in part: call for amen omitted; teaching sentences kept.
+- 43:33–44:48 in part: led repetition omitted; teaching kept.
+- 45:11–45:27 kept as teaching illustration (online prophecy platforms / Jerry), not prophecy to an individual.
+- 52:04–52:17: housekeeping about leaving time kept only insofar as it frames teaching; no separate announcement content retained beyond that.
+- 58:15–58:26, 59:01–59:02: led amen / neighbour greeting omitted.
+- 59:52–01:01:47: prophetic declarations over business/factory, land, Facebook page, lifting, "receive lifting", shout — declaration/ministration, skipped. Teaching resumes 01:01:52 with Sunday story ("I gave you this preamble...").
+- 01:06:54–01:07:42: viewing-centre / Lagos church greetings, snap-and-send-to-Pastor-CJ announcement — announcement/greeting, skipped. Teaching resumes 01:07:44 Colossians 1:13.
+- 01:07:58–01:08:14 in part: slide request and led confession omitted; teaching kept.
+- Brief asides retained where they carry the teaching illustration (Sunday/Aaron, doctor, carpenter/worker, daughter's blanket).
+- 01:19:19–01:19:28 equivalent in chunk timing 01:21:19–01:21:28 — declarations to congregation ("your business/family/destiny will shine"); teaching on glory/light kept around it.
+- 01:23:38–01:23:44, 01:24:39–01:24:45, 01:25:23–01:25:29, 01:26:03–01:26:09, 01:28:25–01:28:31, 01:52:58–01:53:01 — call-and-response / audience repetition prompts; preacher's teaching sentences kept.
+- 01:26:36–01:27:05 — declaration over Nigeria / named ministers ("nobody will die in Nigeria as a result of [heat]"); skipped as declaration, surrounding teaching kept.
+- 01:28:28–01:28:31 — seating instruction to audience.
+- 01:29:13–01:29:16 — applause/celebration prompt (bishop anecdote itself kept as teaching illustration).
+- 01:34:23–01:34:25 — impartation/declaration ("You will succeed tonight. Receive boldness"); Acts teaching kept.
+- 01:40:15–01:40:53 — declaration/judgment over voices in families/city/businesses/careers/ministries; skipped, Benjamin teaching resumed at 01:40:56.
+- 01:45:58–01:46:02 — audience check ("Is anybody getting blessed tonight?").
+- 01:46:53–01:49:00 — prophecy/declaration and led shouting ("your hair will grow again," mercy/destiny/ministry/career declarations, Islamization declaration, "give the Lord a shout," tell five people, October/new-beginning prophecy, music); Samson teaching before it kept, teaching resumed 01:49:09 "And the word became flesh."
+- 01:53:32–01:53:46, 01:54:16–01:54:52, 01:55:06–01:55:12 — sung choir lines as singing; the preacher's explanatory teaching on each line (relocation, debt paid, grave-to-sky-to-indwelling, temple vs sanctuary) kept in prose.
+- 01:55:23–01:55:51 — direct address/interaction with an individual ("Man of God, how are you?… Reply me now") before tent/temple teaching resumed; only the teaching point kept.
+- Throughout: "Yes sir / Amen / Hallelujah" audience responses, laughter/screaming markers, and repeated shouted phrases collapsed to single complete sentences.
+- 02:00:00-02:00:14 — tail of prior anecdote / laughter; no complete teaching sentence.
+- Audience sounds throughout (yes sir / amen / applause / screaming / laughter) — removed per rule.
+- 02:13:35-02:13:56 — declaration over congregation ("from tonight nobody will be poor here again... I banish poverty...") and response; declaration, skipped. Teaching resumes 02:14:00 with the Corolla/envelope illustration of value.
+- 02:21:02-02:22:49 — prophetic ministration to individuals: village/state questions, seed instruction, baby/marital-home prophecy, cash-seed call, blessing pronouncement. Skipped. (Brief general remark 02:21:46-02:21:59 about prophetic seating folded out as part of ministration flow.)
+- 02:22:50-02:25:43 — personal healing testimony (Jos University Teaching Hospital, girl Crystal, asthma/TB, coma finger/neck phone ministration, connections in Benue). Testimony/ministration narrative, skipped; the general teaching point drawn from it at 02:25:44-02:25:56 (do not minister from preconceived notions, be sensitive) is kept.
+- 02:27:03-02:27:23 — declarations over congregation ("this 90 days is a mountain... something drastic... have already happened to you"). Skipped; teaching resumes 02:27:24 Genesis 1:3.
+- 02:28:56-02:29:12 — impartation/declaration ("12 people... spirit of boldness is injected into you... territory is for taking"). Skipped; boldness teaching before/after kept.
+- 02:30:41-02:31:20 — marriage prophecy to an individual (relationship in November, introduction, altar 27th December) and "miracle is knocking at your door" declaration. Skipped; evening/morning teaching resumes 02:31:22.
+- 02:31:31-02:31:50 — congregational repeat-after-me exercise ("walk to five people say... tell five people the devil is not a factor"); the teaching sentence itself kept once, exercise mechanics dropped.
+- 02:36:16-02:36:28 — declaration ("after this conference is over those situations are over"). Skipped.
+- 02:36:54-02:37:26 — prophetic word to an individual about a man desiring/requesting to see her. Skipped; discernment teaching resumes 02:37:27.
+- 02:38:40-02:38:48 — repeat-after-me exercise ("tell my brother you are in the spirit"); teaching kept once.
+- Throughout: audience "yes sir / amen / I receive", applause, laughter, screaming — audience/background sounds.
+- 02:49:57–02:50:01, 02:50:33–02:50:46, 02:51:35–02:51:47: screaming/music and mock-ministration exclamations ("You are coming out of that mess… we transport money") quoted only in substance as his illustration of preaching-for-money vs teaching; the shouted ministration itself skipped.
+- 02:57:33–02:58:17: specific political/election prophecy (shaking promise from May next year, no change of government till 2031, Obi will win but not be given power) — prophetic declaration, not teaching; general "political/economic darkness" point kept.
+- 03:00:01–03:00:30: prophetic declaration over congregation (grace giving in 2 minutes, 90-days harvest eternal, "shall I receive") — declaration/ministration.
+- 03:01:36–03:02:09: gear-change banter, water/Coke in office — general talk.
+- 03:06:17–03:09:57 in part: extended political anecdotes (governor courtesy visit kept in condensed illustrative form as his money-pursues-money illustration; APC senatorial ticket / Bola [unclear] / godfather toilet story kept only briefly; inspector "Money Stop Nonsense" anecdote 03:09:11–03:10:16 and stand-up-and-tell-five-people exercise 03:09:38–03:09:57 skipped as general talk/humour and audience exercise).
+- 03:10:16–03:10:27: "You will never be poor again… poverty end" — declaration to congregation.
+- 03:12:32–03:12:55: declarations over hearers' business/contracts/clients yielding — declaration/ministration (convincing-power teaching kept).
+- 03:16:31–03:17:12: shares/investment banter with individuals ("I vest… I'm still your father") — general talk to individuals, kept only in substance.
+- 03:17:12–03:19:22: announcement — women's ministry free shopping, pledge forms tomorrow, trusting God for 1,500 bags of rice, charity begins at home, celebration/clapping — announcement, not teaching. Teaching resumes 03:19:29 ("Satan operate from outside inside…").
+- Audience responses, applause/laughter markers, [music] cues throughout: omitted per rules.
+- 03:25:14-03:25:19 call-and-response declaration ("I'm the beauty of God") — audience response omitted; preacher's line retained in substance.
+- 03:27:42-03:28:13 announcement/prophecy about tomorrow's impartation ("Somebody will explode tomorrow... everybody will be touched tomorrow") — announcement/impartation, not teaching.
+- 03:31:22-03:35:28 extended Ghana food/cannabis-in-soup anecdote and food talk after the "grind/digest what you copy" point — general-talk digression; teaching resumes 03:35:30 "So the beauty of Christ begin with the heart".
+- 03:42:50-03:42:55 healing declaration over eyes ("tonight I bring healing to your eyes") — ministration aside, omitted; list of sights retained.
+- 03:45:22-03:45:33 wrap-up/conference remarks and audience screaming — general talk.
+- 03:46:05, 03:46:22-03:46:27 shout/call-and-response — audience response omitted.
+- 03:48:09-03:48:33 singing ("See the way he loves me...") and media call — singing omitted.
+- 03:49:06-03:53:22 praise, celebration of Umudike/Abia and other churches, blessings and prophecies over churches/cities, Yola/Adamawa takeover declarations, then healing/prophecy ministration begins (neck pain, spirit of death, altar calls) — prophecy/ministration/announcement, omitted.
+- 03:53:36-03:59:18 healing/prophecy ministration to individuals (coffin/death, family names, ancient covenant, liver enlargement), led prayer in the Holy Ghost, declarations of healing — omitted except the two teaching asides noted above.
+- 04:00:06–04:01:34 — Healing ministration / declarations to individuals ("Receive fire. Receive healing. Death cancelled"), calling a woman forward, locating pain around her breast. The opening lines about men who "have stayed in the light" becoming "faculty and institution of healing" and "This [is] another institution of healing. Where you touch someone, you are telling him where something is wrong with him" are framing comments for the healing ministry in progress, not a teaching segment.
+- 04:01:50–04:06:26 — Prophecy to an individual woman (Angela / "Pastor Chama" name discussion, "prophetic at the primary school level"), personal word about men in her life (one with resources forcing himself on her, one she loves with nothing), her generosity, heartbreak, love of children, marriage, and a coming opening around day 13 of the IGC fasting. Individual prophecy — skipped entirely, including audience responses.
+- 04:06:26–04:10:10 — Calling up Pastor CJ / a young mentee who wants to preach and prophesy; impartation prayer for her to see into the spiritual realm; personal conversation about blood test/genotype/blood group; further personal prophecy to the woman of God (greatness, academic aunt in the family, crossing borders, marriage readiness). Impartation + individual prophecy.
+- 04:10:10–04:10:51 — Impartation to an individual ("from tonight, you won't struggle with the prophetic again... boldness has come. Take it"), with a brief aside that he will not wait till 50/60/70 to duplicate himself and wants people to run with what they carry while young ("We correct mistake of fathers"). Ministration framing, not teaching.
+- 04:10:51–04:12:02 — Anecdote/exhortation during ministration: boldness, his daughter asking for biscuit and telling him to check his bag ("that's faith"), telling someone asking to borrow 1 million to check the wardrobe and meet money there, reaching a level of relationship with God where God cannot allow shame ("that's faith, that's creativity, realm of the prophet"). Brief illustrative aside inside the ministration flow; no scripture exposition or sustained teaching structure, so not treated as resumed teaching.
+- 04:12:02–04:13:41 — Testimony/anecdote: woman in London, prophecy of good news in winter, son bought a house four days ago at the entrance of winter, multinational job controlling 17 countries, Cambridge, the "one, two, three" requests and job number three; then asking neighbours "What do you want? Write them down. Come with it tomorrow." Testimony + transition to impartation.
+- 04:13:41–04:16:59 — Impartation and healing ministry to individuals: healing anointing deposit stirred at the count of three; "no more mockery," home taking a new shape, shackles broken; man with a walking stick prayed for to walk comfortably without it; tangible job decreed; word to someone hearing an external voice on waking, angels released, manipulation terminated; decrees of miracles in homes/centres for those watching. Healing/impartation/declarations.
+- 04:16:59–04:20:00 — Announcements: tomorrow (Saturday) come early, start at four, one-on-one ministration and sealing after 90 days, bring friends with affliction; Sunday evening timing; 40-day IGC alternating pattern, first 15 days 5 p.m. Gym-Tonguing, morning watch 6 a.m. continues, no more 6 p.m.; media to contact him, flyers/theme of the year out by 7th–8th November; expectation list of seven things for tomorrow; 90 days calculation (August 31 days etc., tomorrow the 92nd day, 1 November IGC). Announcements, with singing interspersed (04:18:50–04:19:19).
+- 04:20:00–04:21:14 — Announcement of International Gym-Tonguing Conference guest (man of God from the north, a son of Apostle Daniel, two days), followed by closing declarations over the congregation (ministry/business/life become partakers of the 90-days mountain, no shame/reproach/manipulation). Announcement + declarations.
+- 04:21:14–04:23:55 — Offering call and appreciation: thanking Apostle Daniel Musa and Pastor Mrs Faith Musa, leadership, prayer coordinators (David, Andrew, Pastor CJ and others), watches pastors; testimonies from the 90 days (miraculous conception, marriages — David and Kalista married during the 90 days, her wedding 1 August, open doors, fuel/vehicles); exhortation not to sell out prayer life to laziness, 40-day IGC, direction for 2027, jubilee year of rest/abundance/increase. Appreciation, testimony and closing exhortation during offering — not teaching.
+- 04:23:55–04:26:16 — Individual ministration: fair woman called forward, water opened ("soaking"), infirmities and activity of hell addressed, peace/restoration over her home, appointment to see her next week Tuesday morning, things he does not want to say in public. Healing/prophetic ministry to an individual.
+- 04:26:16–04:29:29 — Offering and support for the meeting (gas/fuel for vehicles carrying people today/tomorrow), singing during offering, blessing over givers, call to bring something tangible tomorrow and a sacrificial end-of-90-days seed to seal prayers, decree of blessing. Offering.
+- 04:29:29–04:30:33 — Prayer for first-timers: called forward, "new season, new levels of victories," grace of the commission to go with them, restoration, financial voice/feet restored, door open from 2017 to date. Closing prayer/ministration; chunk 27 ends mid-declaration.
+
+## Gaps and uncertainties
+
+- Twenty-eight [unclear] markers remain in the teaching text, mostly names, place names and single words in fast illustrative asides; sense around them is preserved. See corrections.md.
+- Several names and identifications are decodes from garbled captions (Pastor Debo, Eckankar, Grail Message, Nsukka, Enugu, Apostle Danjuma) and are flagged in corrections.md.
+- Numbers, dates and historical claims in illustrations are kept as the preacher stated them.

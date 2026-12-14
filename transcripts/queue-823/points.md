@@ -1,0 +1,95 @@
+# Notable Points — Living from Light (Doxa Overflow 11.0 Day 2, Part Two)
+
+Apostle Borngreat Clement · Uploaded 31 October 2026 · Preaching 01:54 – 03:45:35
+
+## Points
+
+- **Stay focused around your man of assignment** — God can give you a man of assignment who brings His programme to the earth in a season, but you must stay focused around that oil until something breaks into your life. This generation listens to thirty-nine ministers online and expects its own pastor to talk like them, yet God never ordained every man to function at the same frequency; every calling has a unique identification like a fingerprint.
+- **Living from light** — The theme continued from the previous day is living from light, not from certificate, tradition, experience or intellect. Believers know they are the light of the world, but many are not yet living from that light.
+- **Phone addiction and the law of habit** — The highest addiction of the end time is the phone, stronger than morphine. Habit is built by repetition, and what is repeated becomes a law in a man's life, so discipline must begin deliberately.
+- **In the beginning is a personality** — Genesis 1:1 means in Christ, the Beginning and the End, God created the heaven and the earth. A spirit must help a man, for there is a spirit in man and the earth has been given to the children of men, so spirits partner with men to be relevant here.
+- **Satan disguised as an angel of light** — There is a dimension of Satan packaging things from outside as an angel of light, which explains demonic ministries. The eyes of your understanding must be enlightened, for the second eye of the new birth sees beyond appearance.
+- **Speak light, do not rehearse darkness** — God never addressed the darkness in Genesis 1:2; He commanded, "Light, be!" Do not rehearse house rent, sickness or a father's early death; let the weak say, "I am strong," because angels take hold of the word spoken.
+- **Separation is God's pattern** — God saw the light, that it was good, and divided light from darkness. Preach Christ and light, not sin, law and demons, and exposure to light makes people reflect it; the born-again man is translated out of the kingdom of darkness.
+- **Introduce light instead of chasing darkness** — The glorious light of the gospel is the finished work of Christ. Deliverance without light produces repeat demand, because the entrance of God's words gives light and the Word is the container housing light and life.
+- **A light in the light** — In God's light we see light: there is the specific light of your formation and purpose beyond reading Genesis to Revelation many times. Pastor Chris found eternal life, another man faith, Daddy Kumuyi holiness, and another life and immortality; each governing light makes a man penetrate every layer.
+- **In this place we do not die** — The light he saw, glory unveiling the power of Christ and giving life, is so paramount that in this place men do not die. There must be an engaging system of light in the kingdom, for light, not gift, separates men.
+- **Words give the accuser grounds** — Every idle word will be accounted for, and Satan the accuser of the brethren accuses mainly over what men said. The communication of faith must become effectual by acknowledging every good thing within, for the believer's lighting works inside out while Satan works outside in.
+- **Purpose, incubation and alignment** — Do not rush online or beg for platforms; Elisha followed for years and picked up the mantle, and the spirit on Moses was put on seventy men who stayed. Joseph did not force his dream, and in time they bowed; purpose is proved by staying under the mandate.
+- **Evening before morning** — God called the light Day and the darkness Night, and evening came before morning. Satan programmes light then darkness, riches to begging and health to sickness, but God's order is night first, then morning.
+- **Sorrow may, joy must** — Psalm 30:5 says sorrow may endure for a night, so sorrow is optional and can be checkmated, but joy comes in the morning with no "may" attached. The adversary seeks whom he may devour; darkness is not compulsory for children of the day.
+- **Men loved darkness** — Light has come into the world, but men loved darkness because long dwelling there has formed their vocabulary and mindset. Israel came out of Egypt with Egypt still in their hearts, craving its food; discipline of the eye and ear gates and area-specific Scriptures break that engraving.
+- **Life is light on earth** — The thief steals, kills and destroys, but Jesus came to give life, the earth version of light. God dwells in light unapproachable, so that light changed shape and came down as life men could approach.
+- **All things were made by Him** — In the beginning was the Word and all things were made by Him, so Satan has no gift of his own and only manages and converts God's gifts, as in fraud, ritual and nightclub originality. Every perfect gift is from above.
+- **He came to His own, then opened a new ground** — Jesus came to His own, the Jews, and was sent first to the lost sheep of Israel; when the invited refused the feast, people were gathered from the streets. God opened the new ground "in Christ," where any man is a new creature and Christ is all and in all.
+- **Ginomai: the Word changed shape** — "The Word was made flesh" means the Word changed shape and location, unapproachable light compressed into approachable life. His words are spirit and life, a lamp to the feet and medicine to the flesh, so hearing the word repeatedly brings healing.
+- **Darkness cannot seize your light** — John 1:5 means darkness cannot seize your light, star or destiny, not merely that it cannot understand you. The violent take it by faith, invading satanic banking to recover treasure instead of waiting for a miracle.
+- **Children of light watch and are sober** — Brethren are not in darkness; they are children of light and of the day, and the eternal life inside will hear the trumpet. Watching means prayer, study, preaching and a good Christian life, and consecration to know Him.
+- **The inheritance is in light** — The inheritance of the saints is stored in light, not in a bank or in tongues. The Father of lights, spirits and glory makes His children light, spirit and glory, and the more sure word of prophecy shines until the day dawns and the day star arises in the heart.
+- **Expand the little cloud** — Elijah's servant saw a little cloud like a man's hand, the dawn signal. Expand it on the altar of prayer and escort it to completion; God hides treasures in darkness and also stores things in light, so engage light and take your Bible seriously.
+- **Beware what you criticise** — Amid the later ministry he warned that your calling may be what you criticise, for the household enemy makes you hate rich men while you are rich, or hate the grace you carry before you discover it. It is a law: whatever you do not admire, you cannot step into.
+- **The prophetic is a technology** — The prophetic takes training, the future comes in flashes, and the prophetic goes with confusion, so carelessness puts a man in trouble. Eat God's word with the intention of light, studying topically by season, and do not rush God; your duty is to obey.
+
+## Scripture references
+
+- 2 Corinthians 12:2-4
+- Joel 2:7-11
+- Genesis 1:1
+- Revelation 1:8
+- Job 32:8
+- 2 Timothy 3:16
+- Psalm 115:16
+- 2 Corinthians 11:14
+- Ephesians 1:18
+- Matthew 5:14
+- Genesis 1:2
+- Genesis 1:3
+- Joel 3:10
+- Genesis 1:4-5
+- Colossians 1:13
+- 2 Corinthians 4:6
+- Psalm 119:130
+- Psalm 36:9
+- 2 Timothy 1:10
+- Matthew 12:36
+- Revelation 12:10
+- Philemon 1:6
+- 1 Corinthians 6:19
+- 2 Kings 2:13-14
+- Numbers 11:25
+- Genesis 37:5-11
+- Psalm 30:5
+- 1 Peter 5:8
+- John 3:19-20
+- 2 Corinthians 4:5
+- John 10:10
+- 1 Timothy 6:16
+- Romans 8:1
+- John 1:1-4
+- James 1:17
+- Psalm 90:14
+- Psalm 84:11
+- John 1:11-12
+- Matthew 23:9
+- Matthew 15:24
+- Matthew 22:8-10
+- Matthew 20:6-7
+- 2 Corinthians 5:17
+- Colossians 3:11
+- John 1:14
+- John 6:63
+- Psalm 119:105
+- Proverbs 4:22
+- John 1:5
+- Romans 8:37
+- Deuteronomy 28:7
+- Matthew 24:12
+- Matthew 11:12
+- Philippians 3:10
+- 1 Thessalonians 5:1-6
+- Colossians 1:12
+- Hebrews 12:9
+- Ephesians 1:17
+- 2 Peter 1:19
+- 1 Kings 18:44
+- Isaiah 45:3

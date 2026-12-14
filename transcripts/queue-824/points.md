@@ -1,0 +1,63 @@
+# Notable Points — Living from Light
+Apostle Borngreat Clement · Uploaded 1 November 2026 · Preaching 39:14 – 03:10:35
+
+## Points
+- **You are the light of the world** — Jesus was not joking in Matthew 5:14; the definite article means God deals with you as the only person He knows, dealing with inferiority, envy and competition, and believers have an assignment on earth.
+- **People perish for lack of knowledge** — not lack of power or education, but lack of epignosis, the exact knowledge of your constitution, makeup and created purpose; man is the object of God's worship.
+- **Good works are God's work reflected** — Matthew 5:16 and Ephesians 2:10: we are His workmanship created for good works, already seated with Christ, on the shining path of the just, made the righteousness of God in Christ.
+- **A long stretch is unrecoverable** — from 51:53 to 01:14:38 the captions collapse into fragments about business, graduation struggle, school fees and an anecdote; it is marked [unclear] rather than invented, and clear teaching resumes on classes and wavelengths of light.
+- **Higher life needs higher light** — different classes of light for different realms; the poison illustration shows a man of light whom killing attempts could not finish, because spirits like us do not die anyhow.
+- **Engage light in your career** — Gentiles come to light, not darkness, and kings to the brightness of your rising; Isaiah 60 is Zion's system, and one captured light, as with the man who went to Tulsa to watch Hagin on faith, can build a life's work.
+- **Darkness in the heart is the greater darkness** — Isaiah 60:2: mindset and ignorance inside people exceed spells and sickness outside, and are removed only by discipleship and renewing of the mind, not by shouting.
+- **Speak first, then become** — Genesis 1:3: God spoke before light appeared, so declare what God says before the evidence; study to show yourself approved and keep rising instead of complaining.
+- **Kings and Gentiles must be handled by light** — Gentiles who come to your light will milk you, so milk them too and teach dependants that money is laboured for; kings come for brightness, so bring them ideas, not problems or stories, and package yourself for your territory.
+- **Angels are drawn to light** — Ephesians 3:10, Revelation 8:4 and Psalm 103:20: the church teaches angelic orders God's manifold wisdom, prayer in tongues creates angelic traffic, and angels hearken to God's word from our lips; man made in God's image is why angels wonder at him.
+- **Marry and live for where you are going** — purpose, not shape alone, should lead marriage; husbands must love and care for their wives' appearance and stop beating and quarrelling.
+- **Suck the milk of the Gentiles and the breast of kings** — Isaiah 60:16: draw wisdom from everyone your light attracts, learn each minister's foundational light without copying another man's calling, and be quiet before great men so their wisdom is stimulated.
+- **Spiritual fatherhood is by alignment, not popularity** — a true father fathers the purpose inside you, will offend and not sugar-coat you, and is known by access over years; his own father's covering, incorporation and land stories illustrate it.
+- **Light sponsors dominion; lack of light causes delay** — life is light (John 1:4) against the thief who kills, steals and destroys (John 10:10); healing light is engaged by studying Scripture and staying in meditation, not copy-and-paste.
+- **Purpose still needs training** — study your business or craft; Princess the economics graduate who became a culinary chief executive and the fashion-school training illustrate living from light, not merely from a career, and training attracts the realm of kings.
+- **Fire your life with light to rise** — light determines the speed of ministry and marriage and makes dominion natural; go for light in your area, study Naaman and Bethesda for healing, and watch men God has used in that area.
+- **The devil makes you hate your gift** — what you criticise in people is often the grace you carry; follow doctrinally stable men, capture one light as with John 14:12 and John 3:16, and prove it to a generation.
+- **Your inheritance is in the light** — Colossians 1:12: it is not in a bank or with village people; occult groups have books they teach from, so believers must study and share the gospel, and light in a man is visible and draws favour.
+- **Expressions of light** — wisdom (Ecclesiastes 2:13), understanding (Psalm 119:130), knowledge (2 Corinthians 4:5-6), truth (John 17:17), life (John 1:4) and mysteries (Deuteronomy 29:29; Colossians 1:25-27, Christ in you).
+- **The mind of Christ needs light to function** — fasting and prayer do not make God bless us, for He already has; they sustain the human spirit within the boundary of the inheritance, so we speak as God's oracles.
+- **Why live from light** — we have been translated into the kingdom of light and called out of darkness into marvellous light; in His light we see light; and light attracts angels, who understand tongues and the Word, not complaint.
+- **A brief word after the teaching** — a prophet's "I see" differs from "I saw"; hand movement in the spirit realm explains what is seen in ministration videos, so things with God must be done in the spirit and by faith.
+
+## Scripture references
+- Matthew 5:14
+- Hosea 4:6
+- Genesis 1:26
+- Psalm 8:4-5
+- Matthew 5:16
+- Ephesians 2:10
+- Ephesians 2:6
+- Proverbs 4:18
+- 2 Corinthians 5:21
+- Isaiah 60:1-3
+- Genesis 1:3
+- 2 Timothy 2:15
+- Isaiah 60:16
+- Ephesians 3:10
+- Revelation 8:4
+- Psalm 103:20
+- John 10:10
+- John 1:4
+- John 14:12
+- John 3:16
+- Colossians 1:12
+- Psalm 36:9
+- Acts 19:19
+- Ecclesiastes 2:13
+- Psalm 119:130
+- 2 Corinthians 4:5-6
+- John 17:17
+- Deuteronomy 29:29
+- Colossians 1:25-27
+- 1 Corinthians 2:16
+- Ephesians 1:3
+- 1 Peter 4:11
+- Colossians 1:13
+- 1 Peter 2:9-10
+- 1 Corinthians 13:1

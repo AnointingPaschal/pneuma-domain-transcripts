@@ -1,0 +1,94 @@
+# Notable Points — Children of Obedience: Quickened, Raised and Seated in Christ
+
+Apostle Borngreat Clement · Uploaded 29 October 2026 · Preaching 12:01 – 02:53:50
+
+## Points
+
+- **A humble heart of learning** — sometimes we stand in God's presence as though to educate God; hunger presented to God is fed, and ministry and the new creation are about continuous learning, thanksgiving and love rather than binding and loosing alone.
+- **Acknowledging every good thing** — by acknowledging every good thing in you in Christ, good begins to come out of you and angels execute the words of your mouth.
+- **Quickened already, in the past tense** — you hath He quickened: God will not quicken you if you fast, tithe or attend; those are thanksgiving for what He already did, and these are your own days, not a past generation.
+- **Christ occupying the mind** — as a man thinketh, so is he; let this mind be in you and think on what is true, just and of good report, as the express image of Christ, in whom the Father is well pleased.
+- **In Christ, God hears Christ** — if any man be in Christ, God sees you as Christ; Jacob did not cheat Esau but claimed the birthright Esau had sold, and Esau the profane person went back on his own transaction.
+- **The voice converted** — Isaac knew Jacob's voice, for a voice cannot be faked; redemption has replaced the believer's voice with Christ's, so speak as an oracle of God, trained for reigning.
+- **Exchange, not mere salvation** — as He is, so are we in this world; quickening is resurrection with Christ, seated in heavenly places, and family patterns and curses could not follow out of the grave.
+- **God commended His love to sinners** — while we were yet sinners Christ died, unlike the old covenant where man drew near and performed; sacrifice produces a savour God converts, as with Noah and the Philippians' gift.
+- **The Lamb slain from the foundation** — the new creation is plan A, not an afterthought; made nigh by the blood, quickened and forgiven all in Colossians 2:13, forgiveness being a greater work than healing.
+- **Born into the prophetic** — sons and daughters shall prophesy; after the dark centuries and the pool of Bethesda, Jesus showed the typology, and observing lying vanities forsakes mercy.
+- **Wherein in time past ye walked** — the former walk is past tense; joined to the Lord in one spirit, the soul needs education, and the cure for flesh struggle is light as the spirit is fed and yielded to.
+- **The course of this world** — Ephesians 2:2 in three renderings: a world system and culture, from beer-parlour generosity to loans and government lures, obeyed under a dark ruler; Jesus plus nothing.
+- **First Adam and last Adam** — we fell in the first and succeeded in the second, righteous not by effort; faith acts on belief, and the epistles, not only the Gospels, instruct the church.
+- **Instruction in righteousness** — scripture instructs you inside the righteousness you already are; rescued from darkness, do not go back after touching a realm, for the plough and first love warn against return.
+- **Territorial princes and fiery darts** — every territory has its prince, as Persia did, controlling thought patterns and mindsets of places; fiery darts are thoughts, so renew the mind, take the mind of Christ, and channel faith to no weapon and no enchantment.
+- **Disguise and study your territory** — do not over-package yourself before the prince of a territory; money is good for the gospel, but wisdom dresses and moves according to the environment, as at the bank.
+- **Renewed mind against the wiles** — do not conform to the world system; the devil's methodia is traps, including carnal sign-setting, while a renewed mind shields the heart.
+- **Children of obedience** — by one man's obedience many are made righteous; confess righteousness and greater-is-He until you become it, and confession cures anger and old programming.
+- **But now: put off the old conversation** — Colossians 3 lists idolatry and selfishness; but now is the cut-off, and filthy communication and school slogans must be replaced by the word with prayer energy.
+- **Judgment drawn to Himself** — John 12:31-33 and the Greek krisis: separation, trial, sentence and punishment were drawn to Christ on the cross and the prince of this world cast out, so people go free.
+- **Principalities behind culture** — Ephesians 6:12 stands behind wedding lists and umunna memory, masquerade recruitment and sachet alcohol recruiting a generation; vain words in Ephesians 5:6 excuse sin under a thick territorial darkness.
+- **Separation borne, acceptance given** — the chastisement of our peace was on Him and the Father turned away, so the prodigal is robed, ringed and kissed, accepted of the Beloved with no more separation.
+- **Change your language** — Ephesians 2:3: the former conversation of lust and wrath must give way to kingly speech; the prince gains access only through communication, and words are spirit and life.
+- **Faith speaks the realm's language** — Philemon 1:6 again, Abraham calling things that be not, Christ made wisdom and righteousness to us, born of incorruptible seed under a name above every name: protocol breakers, with whom nothing is impossible.
+
+## Scripture references
+
+- Philemon 1:6
+- Ephesians 2:1
+- John 14:12
+- Proverbs 23:7
+- Philippians 2:5
+- Philippians 4:8
+- Hebrews 1:3
+- Matthew 3:17
+- 2 Corinthians 5:17
+- Genesis 27:22
+- Hebrews 12:16
+- 1 Peter 4:11
+- 1 John 4:17
+- Ephesians 2:5-6
+- Ephesians 5:8
+- Romans 5:8
+- James 4:8
+- Genesis 8:21
+- Philippians 4:18-19
+- Revelation 5:8
+- Revelation 13:8
+- Ephesians 2:13
+- Colossians 2:13
+- Matthew 9:5
+- Joel 2:28
+- John 5:6
+- Jonah 2:8
+- Ephesians 2:2
+- 1 Corinthians 6:17
+- Romans 6:16
+- 1 Corinthians 15:45-47
+- Luke 9:62
+- 2 Timothy 3:16
+- Colossians 1:13
+- Ephesians 6:16
+- Daniel 10:13
+- Isaiah 54:17
+- Numbers 23:23
+- 2 Corinthians 10:4-5
+- 1 Corinthians 2:16
+- Romans 12:2
+- Ephesians 6:11
+- Romans 5:19
+- 2 Corinthians 5:21
+- 1 John 4:4
+- Colossians 3:5-8
+- 1 Peter 2:9
+- John 12:31-33
+- Ephesians 6:12
+- Ephesians 5:6
+- Isaiah 53:5
+- Matthew 27:46
+- Luke 15:20-24
+- Ephesians 1:6
+- Ephesians 2:3
+- John 6:63
+- Romans 4:17-19
+- 1 Corinthians 1:30
+- 1 Peter 1:23
+- Philippians 2:9
+- Matthew 19:26

@@ -1,0 +1,139 @@
+# Corrections / uncertain decodes — Queue 822
+
+Caption quality fair across the teaching span (39:14–03:59:56), corrected sentence by sentence; worship, prayer-leading and ministration spans fragmentary and skipped. Twenty-eight [unclear] markers remain in the teaching text. Significant decodes and uncertainties:
+
+- 39:20–39:23 "supposed to stand out the gate" decoded as "supposed to stand at the gate" (fits "gate of intercession" at 39:39).
+- 39:35 "the enemy attack is on materialism" kept as "the enemy's attack is on materialism"; "through materialism" is possible but not what the captions support.
+- 39:39 "stand at the gate of intercessory" decoded as "stand at the gate of intercession".
+- 39:59 "what we bring on the corridor" kept as "corridor"; the word is uncertain in context and the sentence continues beyond this span.
+- 40:02 opening fragment "gates of the heavenlies" — sentence began before span; draft starts at first complete sentence.
+- 42:17–42:24 "light peer" decoded as light bearer/distributor to that circuit.
+- 43:06–43:08 "not supposed to be coo" decoded in sense as supposed to stand in the gap.
+- 44:02–44:11 "God of Jabus / Abadiah / Meetus" decoded as God of Jabez / Obadiah / methods.
+- 45:14–45:27 "Jerry" / sticker reference kept as heard; platform name uncertain.
+- 45:53–46:09 place/church over the weekend and "certain fre[quency]" — frequency decoded from sense.
+- 46:43–46:45 "lionic atmosphere" rendered lion-like atmosphere.
+- 47:31–47:38 campus fellowship name and "left Edward" — rendered campus fellowship / left the campus; exact names uncertain.
+- 48:19–49:51 Sunday/Aaron story: "bashit" = bedsheet, "tonto" omitted as uncertain item, "baselate" = backslide.
+- 50:19–50:25 Aaron/Sunday confrontation wording partly uncertain; sense kept.
+- 50:39–50:44 fragment on emphasising money completed from sense.
+- 51:20–51:29 congregation/channel sentence garbled; sense kept (Satan as focus, enemy to bind).
+- 52:04 "Sunny and his dogs are overflow" decoded as Sunday story / part of this overflow.
+- 53:04–53:10 doctor illustration wording completed from sense.
+- 54:53–55:26 place names (Nsukka kept; other towns/worker details) and carpenter contract place uncertain; rendered generically where unsure.
+- 55:31–55:37 fast-moving territory name uncertain; rendered generically.
+- 55:54–56:39 worker dialogue (pure water, snuff, sun in eyes) decoded from Nigerian English sense.
+- 56:54–57:27 market girl / equilibrium / physics; territory names uncertain, rendered generically.
+- 58:36–58:46 rumour place names uncertain; rendered town/junction.
+- 58:50–58:57 "Abraham territory" rendered this territory.
+- 59:31–59:35 "jam before the next 1050" omitted as unintelligible housekeeping.
+- 01:00:18–01:00:47 land values 1.6m/25m/30m kept; place names uncertain.
+- 01:02:59–01:03:16 "2 Corinthians 3" kept as Corinthians in draft; scripture is 1 Cor 6:19–20 in substance.
+- 01:03:16–01:03:30 backslider/religion wording completed from sense.
+- 01:04:46–01:04:53 Isaiah blanket reference incomplete in speech; kept as allusion.
+- 01:05:58–01:06:06 heat wording ("reno heat") rendered heat; 32,000 figure kept as spoken.
+- 01:06:48–01:07:01 "bought data... browsing the 40 days / IGC" rendered in sense; acronym uncertain.
+- 01:08:52–01:09:25 aionios zoe / bios / psyche spellings normalised.
+- 01:09:38 Psalm reference heard as 84:1, decoded 84:11 (sun and shield).
+- 01:11:01–01:11:13 creative/luminary system wording completed from sense.
+- 01:13:21–01:13:28 "satanic co / luciferation" rendered satanic side / luciferian light.
+- 01:13:39 "kalala" rendered nothing (sense: not gathered for nothing).
+- 01:15:20–01:15:46 "egg nickel and jam" unintelligible — marked [unclear] in draft.
+- 01:17:20–01:17:41 diabetic / abortion-restitution wording completed from sense.
+- 01:19:30–01:19:38 barrack/cosmos name unintelligible — marked [unclear] in draft.
+- 01:20:47 "the fortiso" — rendered by sense as radiance stored from glorious gospel; exact word uncertain.
+- 01:23:04 "endors with ion" / 01:23:11 "eternal ion" — decoded as endued with eternal life (zoe aionios sense); exact phrasing uncertain.
+- 01:25:14 "KUNAYA" — decoded kunu aya (tiger-nut drink); "MAMEA" as Mama.
+- 01:27:54–01:28:08 Igala virgin/blood story — "egala race," place "by egar" unintelligible; place marked [unclear] in draft. Story kept as preacher's illustration, details not verified.
+- 01:28:48 "usuka land… d forest" — decoded Nsukka land, dark forest; uncertain.
+- 01:29:11 "Bishop Ken Law" — name uncertain, marked [unclear] in draft rather than guessing a person.
+- 01:31:05 "aroma of a…" — object dropped in audio/captions; rendered "only smelled the aroma."
+- 01:32:18 "that Asian kindred thing" — decoded "ancient kindred thing"; uncertain.
+- 01:38:46–01:38:51 Jezebel's father "Eb… / Ba…" — completed from Scripture as Ethbaal; preacher's exact words partly lost.
+- 01:42:39–01:42:42 "You don't bring battle to your ground…" — sentence garbled/possibly inverted vs preceding point; marked [unclear] mid-sentence in draft, sense (fight in spirit realm) preserved.
+- 01:45:17 "many casc…" — word lost; marked [unclear].
+- 01:49:31 "Capan / companion" — decoded Capernaum throughout.
+- 01:51:41 "King and do" — decoded king and dominion.
+- 01:51:51 "royal principle is done" — decoded royal priesthood from 1 Peter 2:9.
+- 01:55:51 "This is 10th. That is what temple" — decoded tent/temple contrast.
+- 01:57:07 "spending of your Delilah children" — decoded "spare me your Delilah children"; uncertain.
+- 02:02:04 "it's a polo comprise" — unintelligible phrase after "prophetic mandate come with arrogance"; omitted, sentence completed from surrounding sense.
+- 02:02:21 "cut across decry" — decoded "cut across decades".
+- 02:02:32 "time minus even prophetic" — decoded "even with the prophetic reduced".
+- 02:02:49 "they not selling paid" — decoded "selling pomade" (cf. 02:04:45 "pomade").
+- 02:03:08 "that is the wife stand up" — garbled; omitted, kept "there must be a different mandate / sit down and understand".
+- 02:03:39 "you have chopping, you have eaten many poison" — kept as "you have chopped; you have eaten many poisons already" (sense: already corrupted by many influences).
+- 02:04:09 "passing ordainable... thinking is GS" — decoded "an ordinary man preaching; you think he is the General Superintendent".
+- 02:04:33 "downside this place" — rendered "use my teaching grace in this place".
+- 02:04:39 "Monday or whether is bring list" — rendered simply "when it comes to Monday, everywhere is full".
+- 02:05:16 "persecution of much I duplicated" — rendered "duplicated myself so much".
+- 02:06:13 "me carries your way and give" — omitted; kept mentoring point.
+- 02:08:24 "you meet tam seminar" — likely a deity name (Tammuz?) in the Egypt/Mary-image argument; marked [unclear] in draft rather than guessing.
+- 02:08:00 "assumption theory of atoms by Newton" — kept as spoken; attribution uncertain.
+- 02:10:36 "everyone that came out of his blowing a giant" — decoded "came out of his loins was a giant"; 02:10:49 "Islage" decoded "his lineage".
+- 02:10:55-02:13:29 travel narrative place names heavily garbled: "Enobu/Anugu" decoded Enugu; "bar of joy" (02:11:36) omitted; "healers" (02:14:13) decoded "a bigger vehicle"; "cart" suite (02:15:16) omitted. Distances/times kept only where clear.
+- 02:14:32 "court church of God nota church" — decoded "Church of God, a national church".
+- 02:18:11 "put an nobody invite him" — decoded "put an embargo; nobody should invite him again" (cf. 02:18:26 "embago").
+- 02:19:07 "getting to 11" — decoded "getting to eleven years" (envelope/wine kept).
+- 02:20:39-02:20:46 repeated slide line — kept once.
+- 02:25:26 "MBNA" and 02:25:39 "Neman house" — inside skipped testimony; not decoded.
+- 02:26:25 "Beacon Design Legos" — rendered "brought all the way from Lagos"; brand name uncertain, dropped.
+- 02:27:35 "don't open verse 5" — sense requires 2 Corinthians 4:6 (light out of darkness); noted above.
+- 02:28:03-02:28:15 "saw that meeting... carried a woman... pastor Chris... impartation enter" — garbled; kept only the clear boldness teaching drawn from it.
+- 02:29:16 "brought us to the forest" — kept as spoken (campus/forest risk illustration).
+- 02:33:11 "three pedestrian" — decoded "three ways" (methods listed: tongues-stretch, word/listening, meditation).
+- 02:33:33 "don't start your voice" — decoded "do not start raising your voice".
+- 02:34:23 "APOSTLE DANJIMA" — rendered Apostle Danjuma (known minister in this archive); spelling from captions uncertain.
+- 02:34:37 "meditate on God's word and worry than the evil" — decoded "rather than on the evil they do to you".
+- 02:34:49 "manion film" — decoded "films"; 02:35:39 "ringless here" — rendered "not by dressing, clothing or rings".
+- 02:35:49 "daddy say evening should come first" — kept as "Daddy said evening should come first" (God the Father in context).
+- 02:41:59–02:42:22 zealous-brother illustration: sister's name, church/place name ("Zang"/[unclear]) and video detail unclear — rendered in substance with one [unclear].
+- 02:45:30 "mas gra" decoded as "masquerade"; 02:45:40 "hob" as "hubby".
+- 02:46:52 blues/hymn line ("You beautiful") omitted as unclear singing/banter.
+- 02:48:34 Terah = "delay" is the preacher's stated meaning, kept as taught.
+- 02:50:46 "Pastor Sh…" name unclear — [unclear].
+- 02:53:00 place he sent his daughter to ("go to…") unclear — [unclear].
+- 02:55:20–02:56:49 moon-worship/Sokoto sect detail partly unclear; rendered in substance.
+- 03:01:39 "Anra man" and 03:01:53 "chie jumbo" unclear — [unclear] in both places.
+- 03:06:35–03:06:43 Mazi name/kingdom/brother names unclear — [unclear] x3.
+- 03:08:43–03:08:49 Chris [unclear] locked a sitting governor (Chris [unclear]) in a toilet — surnames unclear.
+- 03:12:25 "heart a place" decoded in substance as hearts burning; one [unclear] retained.
+- 03:15:55 "entrance of that cement" unclear — [unclear]; sense (act after prayer) kept.
+- 03:16:22 "start your whole fence" unclear — [unclear].
+- 03:19:22 "I b you with God's word" unclear — [unclear].
+- Numbers/dates as taught (Abraham called at 25, answered at 75; Saddam as Nebuchadnezzar's great-grandson) kept as the preacher stated them.
+- 03:20:18-03:20:31 dog/"woo woo" illustration decoded as dog barking "woof woof"; exact wording uncertain.
+- 03:25:29 "dancing intended nose" — rendered "dancing [unclear] nose".
+- 03:25:19 "sister Monica" name as heard; may be a generic example.
+- 03:26:42 "eanka" decoded as Eckankar; 03:43:12 "gray message" decoded as Grail Message.
+- 03:28:29 series title "The Lighting and the Darkening Realm" as heard.
+- 03:29:37 "pastor Deo" decoded as Pastor Debo (slow, quiet speech, T-shirt, riddles/jokes) — identification probable, not certain.
+- 03:30:55 "Apostle Daniel" as heard.
+- 03:31:04 "Talk as David" as heard; possibly a name addressed in the room.
+- 03:36:27 "she lios" — rendered [unclear].
+- 03:40:42 "keg song" (cult/kegite songs) as heard.
+- 03:44:07 "book of ano" and 03:44:24 "offian" — rendered [unclear] / paraphrased; Septuagint decode at 03:44:15 from "seep sept".
+- 03:44:56 "enter some Santos" — rendered [unclear].
+- 03:47:07 "reo heat" — rendered [unclear] heat.
+- 03:47:44 expressway name inaudible — rendered [unclear] Expressway.
+- 03:49:15 "Umudik church" (skipped blessing) heard as Umudike; not in draft.
+- 04:00:50 "Lemon" — unclear name/word as a woman is called forward.
+- 04:02:34–04:02:44 "third chord alphabet ABC... usher pastor chama" — name discussion unclear; rendered in notes as Angela / Pastor Chama.
+- 04:04:04–04:04:18 "because I don't know her and I don't mess up... if I change I'm now her for will change. She's speaking for now and me I'm speaking prophetic" — garbled; sense is she is speaking naturally while he speaks prophetically.
+- 04:07:50 "They're both flowers. A" — genotype/blood-group answer unclear (possibly "AA").
+- 04:08:26 "intoademic" — decoded as "into academic" from context.
+- 04:09:18–04:09:23 "The Lord you are going out. I see you going anymore" — garbled personal word.
+- 04:09:52–04:10:10 transition across chunk boundary (04:09:55 "but she speak English too much" into 04:10:00 "in the realm of the spirit... realm of hearing seeing and knowing") — fragmentary impartation wording.
+- 04:11:13–04:11:33 daughter/biscuit anecdote partly garbled ("check your bag very go and check this kit will be there... what will make her cl and meet me for this kid").
+- 04:12:18 "AS THE LOST SP TELL THE CHURCH" — likely "as the Lord spoke, tell the church."
+- 04:12:41–04:13:06 London/Cambridge anecdote details garbled ("read in Cambridge... taken from the school street... came to my say you are super").
+- 04:14:41–04:14:47 "Shackle neighborh from Sunday will enter world" — unclear.
+- 04:16:38 "Can you come find another road" — unclear instruction during ministration.
+- 04:17:20 "hearing of the heat affliction" — likely a named affliction/condition, unclear.
+- 04:19:40–04:19:57 90-days arithmetic and "IGC celebrate IGC. I can't meet it" — partly garbled.
+- 04:20:00 "International Chip tonging conference" — decoded as International Gym-Tonguing Conference (IGC) from context.
+- 04:22:44–04:22:52 names "David Ma / Andrew / Pastor CJ... preach to Mike" — names partly unclear.
+- 04:22:56 "yet church is a scar" — unclear (possibly "church is escalating/growing" sense).
+- 04:24:34 "die solo" — unclear during soaking ministration.
+- 04:26:37 "ghost that will carry people" — decoded as vehicles/coasters carrying people, from gas/fuel context.
+- 04:28:45 "sew end of 90 days seed" — decoded as "sow."

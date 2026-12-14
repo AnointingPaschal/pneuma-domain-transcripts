@@ -1,0 +1,139 @@
+# Notable Points — Living from Light (Doxa Overflow 11.0 Day 1)
+
+Apostle Borngreat Clement · Uploaded 30 October 2026 · Preaching 39:14 – 03:59:56
+
+## Points
+
+- **Gatekeepers confused by materialism** — God's children who should stand at the gate of intercession turn the intercessory atmosphere into need-based communication, tabling pressure from lack, economy and family, until it becomes the centre focus brought to the gates of the heavenlies.
+- **Fake churches thrive on needs and demons** — their focus is demons, problems, needs and enemies, while Jesus in His glory and redemption is left alone; God counts on people who stand in the gap and connect heaven and earth in a territory.
+- **Mercy for latecomers, fullness in the believer** — God's mercies are new every moment, and the fullness of God dwells in the believer bodily, making him God's representative and hub of light rather than one waiting for God to come down.
+- **He comes as Lion, not Lamb** — Jesus already fulfilled redemption as Lamb; the coming manifestation is as Lion of the tribe of Judah, so the church must be prepared as a lion people, not fearful lambs.
+- **The prince of the power of the air** — territorial princes programme reasoning and doubt through the mind like a Wi-Fi connection, so a deliverer must know that operation and walk contrary to the routine of the land.
+- **A wrong god makes backsliders** — the Sunday and Aaron story shows a believer can backslide because a religious, performance-based god was introduced; even Jesus in Gethsemane met heaven's silence, and mature men decode more from the silent season than the speaking season.
+- **Living from light** — the formal topic: a believer is not only brought out of darkness into light but must function in and by the light, for darkness typologies move daily; believers are commissioned as the light of the world.
+- **God compressed unapproachable light into life** — God dwells in light no man can approach, so He compressed Himself into eternal life, superior to natural life; the Lord God is a sun and shield, and believers reflect and function by His light.
+- **The beginning is a Person** — "In the beginning was the Word": the beginning is Christ, in whom Moses saw heaven and earth already created; entering Christ, the believer meets the heaven already created there and is already seated.
+- **New creation rest, not condemnation** — if any man is in Christ he is a new creature; God's love came toward sinners before any good work, and He remembers forgiven sins no more, so needless restitution and condemnation come from wrong teaching.
+- **Born into glory** — light was converted into life so immortality could enter man; believers are brought into glory, an environment of light, and Isaiah's "Arise, shine" belongs to the new creation, whom the prophets of old looked forward to with envy.
+- **Fulfilled prayers and patterns** — the Lord's Prayer was a format for disciples who asked, and its lines are now fulfilled: the Father indwells, the kingdom has come, sins are forgiven; holding to old patterns of worship must give way to kingdom discernment.
+- **Prophets need teachers** — prophets and teachers balance the church together; prophecy edifies, comforts and exhorts, and fear-producing prophecy signals immaturity, so a prophet alone cannot build a stable, character-sound congregation.
+- **Understand the spirit of your office** — John the Baptist in Elijah's spirit lost his head when he left his assignment for marriage counselling against Herod; Jezebel's threat silenced Elijah, and Ahab, a good man, was ruined by a wrong-background marriage.
+- **Carry the battle to your ground** — Elijah contested Baal on the mountain, his ground, and finished in the valley; believers carry the enemy into the spirit realm through tongues, and raise others instead of claiming to be the only one left.
+- **Benjamin, the new-creation generation** — Rachel carried Laban's idol and named her son Benoni; Jacob renamed him Benjamin, son of the right hand, the only child he named, typifying the new creation for whom Joseph, like Jesus, suffered to deliver.
+- **Ginomai: change of shape and location** — the Word was made flesh, changing from light and immortality to life, from heaven to earth; the journey begins in a tent but the goal is a temple, and marriage, though God-ordained, must not stop purpose: die before you marry.
+- **Stock up light daily** — agents of light transmit from light, letting it shine before men in good works; people block light by taking in little and letting little ooze out, and the gospel is reality to be studied, not assumption or crammed quotations.
+- **Two transformations** — Satan transforms himself into an angel of light, so believers are commissioned to be transformed by the renewing of the mind; discernment must be boosted with light to handle his disguise.
+- **Value, culture and materialism** — living from light, not culture, resets the value system; materialism and a missionary mindset that only receives both block light, and good works are not religious externals.
+- **Light, be!** — Genesis is a command, not a negotiation with Satan; God's calendar starts with evening because darkness is not a factor, weeping may endure for a night but joy comes in the morning, and the thief's three works are answered by Jesus' one gift of life.
+- **Three ways to boost discernment** — stretching in tongues, engaging the word and listening, and meditation keep the mind stayed in perfect peace; in His light we see light.
+- **The devil comes as beauty, service and love** — a handsome man, a better-paying job or even loving counsel can hide him, as Peter's love resisted Jesus' purpose to die; purpose is higher than love.
+- **Lucifer is not his name** — Ezekiel's king of Tyre pictures Satan, full of wisdom and perfect in beauty in the celestial Eden; Isaiah's helel means shiny one or morning star, and "Lucifer" is a Latin word for light-bearer — he bears light, he is not the light, while Jesus is the Bright and Morning Star.
+- **Fatherhood and loyalty** — "Call no man father" was spoken to Pharisees; Paul called Timothy his son, and no one should grow above having someone they listen to, for greater powers lie ahead.
+- **Deceptive light outside-in, glorious light inside-out** — Satan decorates the outside while the heart stays a decorated sepulchre; God's glorious gospel light shines from Christ within, so a person can be loaded and shining without talking.
+- **A good heart through disappointment** — evening comes before morning, and even Jesus' disciples went back to fishing, yet He still handed Peter the church; engage light in the specific area of need and maintain confession in darkness.
+- **Convincing power** — Christ can be learned, and the word of Christ dwelling richly makes hearts burn when you speak; the entrance of His word gives light, prayer must be followed by action, and the righteous fall seven times and rise.
+- **Holiness is a nature** — the beauty of His holiness is imparted at the new birth, as Sinai was holy because the holy God stood on it; external rules produced without the nature are fake, a form of godliness with a bitter heart.
+- **Beautification from within** — glorification shines from the heart, while Satan's pretence decorates earrings and eye-service over unforgiveness; gifts operate without repentance, but living from light is the higher realm where light does not struggle to shine.
+- **Study, prayer and sight** — intentional study and the humility of prayer raise light and discernment; people in church can carry great darkness within, gossip damages sight, and there are classes of sight beyond the physical.
+- **Two kinds of light, three realms of ministry** — the glorious light of the gospel beautifies from within, while Satan's fake light decorates from outside; from anointing you see a yoke to break, but in glory and immortality sickness is not seen at all.
+
+## Scripture references
+
+- Ezekiel 22:30
+- Lamentations 3:22-23
+- Colossians 2:9
+- 1 John 3:2
+- Revelation 5:5
+- Ephesians 2:2
+- 1 Corinthians 6:19-20
+- Matthew 26:39
+- Psalm 18:11
+- Colossians 1:13
+- Matthew 5:14
+- 1 Timothy 6:16
+- Psalm 84:11
+- 2 Corinthians 11:14
+- Genesis 18:2
+- Genesis 18:8
+- Acts 9:3
+- Acts 9:8
+- John 1:1-5
+- Revelation 1:8
+- Revelation 22:13
+- Genesis 1:1
+- 2 Corinthians 5:17
+- Romans 5:7-8
+- Hebrews 8:12
+- John 1:11-14
+- Hebrews 2:10
+- Isaiah 60:1
+- 1 Peter 1:10-12
+- John 6:63
+- John 10:10
+- Exodus 33:18-23
+- John 17:20-22
+- Matthew 6:9-13
+- Luke 11:1-4
+- Luke 9:57-58
+- Matthew 8:20
+- John 1:35-39
+- Mark 2:1-4
+- Luke 13:32
+- Galatians 3:1
+- Acts 2:4
+- Acts 3:6-7
+- Acts 4:29-31
+- Acts 13:1
+- Malachi 4:5
+- Matthew 14:3-4
+- Matthew 14:10
+- 1 Kings 17:1
+- 1 Kings 18:38-40
+- 1 Kings 16:31
+- 1 Kings 19:7-8
+- 1 Kings 19:10
+- Genesis 31:34-35
+- Genesis 35:16-18
+- Judges 16:19
+- Judges 16:22
+- Revelation 5:10
+- 1 Peter 2:9
+- Luke 17:21
+- Matthew 1:23
+- Hebrews 11:10
+- 2 Samuel 7:2-5
+- 1 Kings 8:20-21
+- Matthew 22:25-30
+- 1 Corinthians 14:3
+- Matthew 5:16
+- 2 Timothy 2:15
+- Romans 12:2
+- Genesis 1:3-5
+- Psalm 36:9
+- 2 Corinthians 4:4-7
+- Psalm 30:5
+- Isaiah 26:3
+- Matthew 16:23
+- Matthew 26:51
+- Ezekiel 28:12-13
+- Isaiah 14:12
+- Matthew 23:9
+- 1 Timothy 1:2
+- Jeremiah 12:5
+- 2 Peter 1:19
+- Psalm 121:6
+- Revelation 22:16
+- Matthew 23:27
+- John 21:3
+- John 21:15-17
+- Ephesians 4:20
+- Colossians 3:16
+- Psalm 119:130
+- Proverbs 24:16
+- Psalm 29:2
+- Exodus 19:18-20
+- 2 Timothy 3:5
+- Romans 11:29
+- 2 Chronicles 7:14
+- Matthew 6:23
+- 1 Corinthians 2:4

@@ -1,0 +1,59 @@
+# Corrections / uncertain decodes — Queue 827
+
+Caption quality fair across the teaching span (00:00–02:05:12), corrected sentence by sentence; illustrations, names and singing spans heavily garbled. Sixteen [unclear] markers remain. Significant decodes and uncertainties:
+
+- 00:25–00:30 "masquerade dress nine bells… typology ology" — masquerade dress; nine bells as typology of the nine gifts of the Holy Spirit.
+- 00:44 "a brook, a kind of a cutter" — rendered "a barrier" separating temple from congregation; exact word uncertain.
+- 05:30–05:46 "escape goat" — scapegoat; sins of omission and commission kept as spoken.
+- 06:42–06:49 "singing him book" — hymn book.
+- 08:31–08:33 "accepted of the beloved" — "accepted in the Beloved" (Ephesians 1:6), after a self-correction from Colossians to Ephesians.
+- 11:10–11:13 "Love pet his resurrection" — "Love birthed His resurrection."
+- 11:59–12:01 "modest of operand" — modus operandi.
+- 13:22 "Christ is not our wisdom" — "Christ is now our wisdom," as the context requires.
+- 15:51–16:01 Joseph passage heavily compressed in captions; decoded from sense and Hebrews 11:22.
+- 17:15–17:27 Romans 4 / Galatians seed reference garbled; the words quoted are Galatians 3:16, and both names are kept as spoken.
+- 20:28 place name in the stolen-fowl illustration unintelligible — [unclear].
+- 23:13–23:17 pestilence/sun/moon line partly unintelligible — one [unclear]; decoded as a Psalm 91 allusion.
+- 27:40–28:04 "handed on the cross… produces the art… based upon him" — "hanged on the cross… produces the act… pasted upon Him."
+- 33:20–34:25 advocate/police-station illustration: two [unclear] in the advocate passage and three in the police names; IPO/DPO retained as Nigerian police terms.
+- 34:47–34:54 "musician we lost in the [unclear]" — one [unclear].
+- 35:05–35:25 "put man for God and his children" — "put mouth between God and His children" (Nigerian idiom).
+- 37:08–37:18 "expiration and propitation" — expiation and propitiation; "annual revenue retouching" — annual retouching.
+- 38:33–38:59 clothing-mixture illustration partly unintelligible — three [unclear].
+- 42:16–42:19 "effectual fment prayer" — effectual fervent prayer (James 5:16).
+- 46:15 "Isaiah 44 54" — Isaiah 54:13, with verse 17 later in the same reading.
+- 47:17–47:22 "Isaiah doesn't know song… no sunship" — "Isaiah did not know sonship. There was no sonship then."
+- 48:00 "the postino had took in the S2" — "the Postinor I took in SS2."
+- 49:54–49:57 "Number 24" — Numbers; the line quoted is Numbers 23:21, within the Balak/Balaam narrative of Numbers 22–24.
+- 51:54 "Apostle Daniel Musu" — surname uncertain, left [unclear] rather than guessed.
+- 55:10–55:44 bus/burial-in-Imo illustration heavily garbled; only the intelligible sense kept.
+- 57:15–57:28 "DESIGN THEIR HEART" — "Discern their heart"; "habalist" — herbalist.
+- 58:56–59:06 "409 / 49 easily collect their money" — 419 easily takes their money.
+- 59:42–01:00:17 "alpha alpha alpha" passage garbled; rendered to sense (pressure to act now is not God).
+- 01:01:07–01:01:32 "EW Kenya" — E. W. Kenyon, Two Kinds of Righteousness.
+- 01:06:12–01:06:16 "it was a rema… I shine with it" — "It was a rhema at the time; I shone with it."
+- 01:07:22–01:07:27 "they do a shabi" — aso ebi, the host buying the cloth.
+- 01:13:32–01:13:56 Luke 15 "goods" not "inheritance" kept as his argument.
+- 01:21:26 "as a random" — rendered "as a man of God"; uncertain, decoded in sense.
+- 01:24:05 "Reduce your plural car movement" — no confident decode; rendered "Reduce your [unclear] movement."
+- 01:24:35–01:25:05 travel humour decoded: Burkina Faso, Accra, Benin Republic.
+- 01:30:20 "watch out for 2020" — rendered 2027, since the video is dated 2 November 2026 and "next year" follows; flagged as a context decode.
+- 01:31:30 "pastor Bong" — Pastor Borngreat.
+- 01:34:36 daughter's name heard as Adora; spelling uncertain.
+- 01:36:40 "NYC posted her to can" — "NYSC posted her to Kano."
+- 01:41:34 Greek "zo" — zao (living), in the 1 Peter 2:4–5 point.
+- 01:45:33–01:45:50 "Kobokco" — koboko (whip).
+- 01:48:20 "Isaiah 60:10-12" — the words quoted are Isaiah 61:10.
+- 01:49:26 "1 Corinthians 17" — 1 Corinthians 6:17.
+- 01:50:05 "TO THIS ONE MY FATHER HAVE GIVEN TO ME" — "These ones my Father has given to me, I lose none."
+- 01:51:36–01:51:51 names/singing aside unintelligible; dropped except the intelligible point, documented in notes.md.
+- 01:52:12 "God have read" — "God has [unclear]"; not guessable from captions.
+- 01:53:03 young-minister aside trails into music — final clause [unclear].
+- 01:53:46 "fielding rag" — filthy rag (Isaiah 64:6).
+- 01:56:43–01:57:01 Abuja/EFCC anecdote partly unintelligible — one [unclear]; names and details not recoverable.
+- 01:57:27–01:57:51 "betting in a village… rapper as a cutting" — bathing in a village, wrapper as a curtain.
+- 01:59:31–01:59:49 first alternative Galatians 5:4 translation read aloud; source not named by the preacher and not asserted.
+- 02:00:08 "clearing your depth to God" — clearing your debt to God.
+- 02:01:35 "raised the dead man" in the Peter sentence — rendered "raised the lame man" from the Acts 3 context; flagged.
+- 02:02:38–02:02:44 "it was goose the father share" — "it was goods the father shared."
+- 02:04:38 "more than go keeper" — more than a goalkeeper (keeper-of-promises wordplay).
