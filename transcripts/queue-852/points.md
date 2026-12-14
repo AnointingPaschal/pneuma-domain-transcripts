@@ -1,0 +1,63 @@
+# Notable Points — Living by Faith
+Apostle Borngreat Clement · Uploaded 6 December 2026 · Preaching 27:57 – 02:13:07
+
+## Points
+- **A faith series for 2027** — Beginning a faith series because the church is already into 2027, the Apostle opens Hebrews 11 from verse 1 and warns that not responding to God's word sends a person backward; silent religion is idol worship, while faith is a response of the human spirit to the word of God.
+- **Man is a spirit** — Man is a spirit, has a soul and dwells in a body, and knowing which aspect to follow ends daily crying for mercy when flesh or soul craves what does not feed the spirit; whatever comes into the human spirit, it absorbs.
+- **Cultural faith versus biblical faith** — Many believe in masquerade, shrine, idol and village poisoning, and that fear is itself faith in the power of the enemy; the school of faith will run to March and April so grace and faith balance and produce results.
+- **The free-shopping outreach as faith** — Announcing free shopping to whole villages without knowing their number, budgeting about six hundred bags of rice and seeing thousands, was faith in action.
+- **Hebrews 11:1 is not the definition of faith** — Ministers who call Hebrews 11:1 the definition do not read contextually, for the discussion begins in Hebrews 10:35; faith has no definition because faith is active, a spiritual virtue imparted at the new birth.
+- **Faith is one-way traffic** — Having begun in the Spirit, do not go back to the flesh; the God who kept you through childhood and school has not expired, and worrying over what you do not yet have gives the devil room.
+- **Made to be talking** — God made man in His image and made him to be talking, unlike an idol that cannot talk and needs a priest and a goat; God hears what you say and establishes it, so confess "I am big" and "I am rich", not "we poor people".
+- **Charity expects a remnant** — Of the ten lepers only one returned to say thank you, so goodness is done expecting a remnant rather than universal gratitude, and a believer must not become bad because people do him bad.
+- **Living by Faith, the topic** — The topic is announced at 51:48 as "Living by Faith" — not "Living Faith"; living itself is by faith, with confidence and patience from Hebrews 10:35-38 leading into Hebrews 11:1.
+- **Covenant makes you one with God** — In Genesis 15 God cut covenant with Abraham, so God became Abraham and Abraham became God; in covenant you become who you are in covenant with, and God keeps the terms Abraham cannot, which is mercy balancing grace against law.
+- **Morality is not the gospel** — Rules and moral standards cannot make a good Christian, for Jesus is the ticket to heaven and morality is added after receiving Him; look up to Jesus, the author and finisher of faith, and let holier-than-thou denominational pride stop.
+- **By faith you can keep relatives alive** — Because Lot was Abraham's nephew and God was one with Abraham, God came to Mamre and Abraham interceded for Sodom from fifty righteous downward; relationship and God-declared righteousness give standing to save family.
+- **Faith must be communicated** — Philemon 1:6, the communication of thy faith: faith is spoken, not merely possessed, and converted even into song; the beloved sleep of Psalm 127:2 is contentment without comparison.
+- **Blessed going out and coming in** — Travel is met with thanksgiving for a blessed going out and coming in, not by naming kidnappers and accidents, for naming what you fear pulls what you picture.
+- **Christ in you, no condemnation** — Christ lives in the believer now, so songs implying an absent husband mislead; there is now no condemnation, for condemnation comes from self and Satan the accuser and is answered with Scripture.
+- **The anointing draws people** — Whole Jerusalem came to John in the wilderness though he called them vipers and did not motivate them; anointing, not motivational softness, draws people.
+- **Faith has a language** — Calling things that be not as though they were, speaking to goods and then taking a step, is living by communication; David touching God changed his language before Goliath, and victory, failure and poverty each speak distinctly.
+- **Fall seven times, rise again** — A righteous man falls seven times and rises again, so business failure is not final; start again, for not starting is lack of faith.
+- **Nevertheless at thy word** — Galatians who began in faith must not end in flesh or complain, but say "nevertheless" as Peter did after a fruitless night, and love enemies though it is difficult and painful; Peter later drew back to fishing and found Love waiting on the shore roasting fish.
+- **Substance is biblical precedent** — Hebrews 11:1 substance is God's word: marriage in Genesis 24, Jesus at the Cana wedding in John 2, and other precedents give assurance because it happened in the Bible; read the word first and stand on the verse.
+- **God draws the right people** — God draws men to Himself and sends the relevant people; forcing people into your life brings headache, while those God draws remain.
+- **Chosen to bring forth fruit** — From the 4 June 2004 Kaduna encounter, John 15:16 authorises asking the Father in Jesus' name without looking back; the Shunammite woman's unasked baby shows the ordinance of honour pulling blessing.
+- **Luther and free salvation** — Martin Luther saw in Romans that salvation is free and spoke despite warning, bringing a movement; a radical voice moves things and clan Christianity is dangerous.
+- **Ordinances and honouring fathers** — Biblical ordinances are a secret, not a negative ritual: the Abuja pastor who seized his father's church saw it demolished twice until reconciliation in a hotel wardrobe restored him, so part in peace and do not fight those who did you no wrong.
+- **Membership is not the target** — If membership were the target he could not stay; his concern is that people know Jesus, not multitude.
+- **A born prophet and faith language** — Knowing the prophetic gift from campus days, he does not struggle: Micah boasted "I am full of power" in the old covenant, so believers with the Holy Ghost confess "I am rich, I am full of power" and call things that be not.
+- **Closeness, the word and readiness** — Go to God's word and study first, keep biros everywhere because God speaks anywhere — driving, in the mall, even in the toilet — and do not reduce Him to kneeling or a mountain only, for He lives in you.
+- **Picking the word between songs** — For those in prophetic mentoring, switching between songs is where he picks the word, in different platforms and realms.
+
+## Scripture references
+- Hebrews 11:1
+- Galatians 3:3
+- Genesis 1:27
+- Numbers 14:28
+- Luke 17:15-19
+- Hebrews 10:35-38
+- Genesis 15:17-18
+- Genesis 18:23-32
+- Hebrews 12:2
+- Philemon 1:6
+- Psalm 127:2
+- Deuteronomy 28:6
+- Colossians 1:27
+- Romans 8:1
+- Matthew 3:7
+- Romans 4:17
+- Proverbs 24:16
+- 1 Samuel 17:45-47
+- Galatians 3:1
+- Luke 5:5
+- John 21:9
+- Matthew 5:44
+- Genesis 24:12
+- John 2:11
+- John 12:32
+- John 15:16
+- 2 Kings 4:16-17
+- Romans 1:17
+- Micah 3:8

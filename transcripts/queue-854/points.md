@@ -1,0 +1,85 @@
+# Notable Points — Jesus Is the Jubilee: Freedom, Restoration, Rest and Joy
+Apostle Borngreat Clement · Uploaded 7 December 2026 · Preaching 01:36:32 – 04:28:34
+
+## Points
+- **Kill self and the need for recognition** — On day 1 of the International Gymtonguing Conference, the Apostle begins with death to self: feeling improperly addressed, arriving late to be noticed, or being called doctor instead of professor shows flesh still alive, whatever height a person assumes with God. Sensitivity in a dangerous atmosphere and casting away every old mentality and method belong to the new season.
+- **Honour, eternal life and faith** — Honour is a token and a lifestyle of heart-responsiveness, not mere words. God does not operate by the Gregorian calendar: eternity is set in the heart and eternal life is what the believer has now, so faith, the response of the human spirit to the word of God, matters more than long shouting in ignorance.
+- **Jubilee introduced from Leviticus 25** — Leviticus 25:1-17 is read aloud as God's ordinance and typology of rest, restoration, release, transformation and new beginning. Isaiah 61 calls God's people trees of righteousness who bear righteousness, and 2026 is the sixth year preparing for the seventh-year jubilee rest of 2027; the land itself rested and lay fallow, so God's children will experience rest, and opportunity comes by the hand of God, not by fasting, prayer or connection.
+- **Lift the knife and God will work** — The lamb did not appear to Abraham until he lifted the knife, Paul and Silas saw the angel at midnight, and the Red Sea and Jordan parted on their own at the edge. Jubilee is letting God work, yet God never brings a substitute until what you hold — your vision and talent, your knife — is put to work; the serpent on the pole and Moses at the burning bush carry the same lesson of attention.
+- **Jubilee defined: jubilation, release, freedom** — Jubilee means jubilation and rejoicing, release and freedom, set up by God for agrarian Israel as a system in which land farmed six years rested the seventh. It includes release from debt and the grace to apologise and forgive, for Judas, Haman and Ahithophel each died before the man they pursued.
+- **Honouring fathers and carrying your own style** — Impartation in the spirit comes by honouring fathers such as Bishop Benson, and a father's new ranking is announced by persecution; Elisha received only because he saw Elijah go. God's six days and seventh-day rest became Israel's seven-year release, a favour system that keeps shining brighter, and David dropped Saul's uniform to carry his own catapult and stone — carry your own style.
+- **Locate your book** — Jesus walked into the temple, collected the book that spoke of Him in Isaiah 61 and read to "the acceptable year of the Lord," then skipped the next part and closed the book. In the secret place of the most High, seated with Christ in heavenly places, each believer locates the book and instruction that matter to destiny.
+- **The day of vengeance is left for the saints** — Jesus stopped before "the day of vengeance of our God," leaving that portion for us to execute, as Psalm 149 shows: the meek beautified with salvation, saints singing aloud on their beds, high praises in the mouth and a two-edged sword in the hand that must pierce the preacher too, executing vengeance and the judgment written.
+- **Five blessings of jubilee: freedom** — Jubilee is a season of freedom from addiction, poverty and habit, for sin shall not have dominion over those not under the law but under grace. Jesus' mission is to establish the Leviticus 25 jubilee through redemption, so Jesus is the Jubilee; power brought you out, but truth sustains freedom, and every area of truth attended to sets you free there.
+- **Rest through learning** — "Come unto me and I will give you rest" names Sabbath, which is jubilee, and the yoke is learning: the law of Moses was the burdensome yoke, while Christ's learning is easy. There are two rests, salvation and freedom given, and rest found through learning, working out salvation and studying to show yourself approved; law and grace, Hagar and Isaac, must not be confused.
+- **Restoration of years** — In the year of jubilee every man returns to his possession, and Joel 2:25 promises, "I will restore to you the years": the enemy ate time, not resources, and God restores years, not cars. As Lazarus was loosed by those who bound him, what was stolen is commanded back, and only dead men — dead to self and critics, like a corn of wheat in the ground — carry glory.
+- **Provision, rest and joy** — The blessings continue with divine provision, for God blesses the sixth-year harvest and supplies all need; then rest, trusting the finished work of Christ; then joy and celebration, for jubilee is rejoicing and believers are seated with Christ.
+- **How Gentiles connect to jubilee** — Jubilee was given to the Jews, and Jesus came only for the lost sheep of Israel, yet Gentiles connect through Abraham: the seed promised in Genesis 15 and Genesis 3, Abram become Abraham, father of nations, and Jacob become Israel, prince with God, with Judah and praise carrying the lineage. Delay is not denial, and God is a God of a second chance.
+- **Faith is a person** — Galatians 3 connects Gentiles by faith: Scripture concluded all under sin that the promise by faith of Jesus Christ might be given to them that believe. The promise of the Father is the Holy Ghost, not money, a car or a job, and with the Holy Ghost you have everything; before faith came we were under a schoolmaster, but after faith is come we are children of God by faith in Christ Jesus.
+- **Put on Christ; something has expired** — As many as were baptized into Christ have put on Christ, and there is neither Jew nor Greek, bond nor free, male nor female, for all are one in Christ Jesus. Israel means prince with God, authority is given on earth on heaven's behalf, the judgment written is executed, and no one remains a slave to addiction or the enemy: Jesus is our Jubilee and Christ our freedom.
+- **Teach, do not only proclaim** — In a brief word to ministers after ministration, the entrance of God's words gives light and understanding, so teaching explains the Bible and its goal is understanding; ministers must teach and proclaim together rather than only proclaim or do miracles without the word. Manufactured afflictions are demonic gates, and they are to be stopped.
+
+## Scripture references
+- Ecclesiastes 3:11
+- 1 John 5:13
+- Leviticus 25:1-17
+- Isaiah 61:1-3
+- Psalm 1:3
+- John 15:5
+- Psalm 92:12
+- Luke 4:16-19
+- Ecclesiastes 9:10
+- Genesis 22:13
+- Acts 16:25-26
+- Exodus 14:21-22
+- Joshua 3:15-17
+- Numbers 21:8-9
+- Exodus 2:6
+- Exodus 3:2-4
+- Matthew 27:5
+- Esther 7:10
+- 2 Samuel 17:23
+- 2 Kings 2:9-10
+- Genesis 2:2-3
+- Proverbs 4:18
+- 1 Samuel 17:38-40
+- Psalm 91:1
+- Ephesians 2:6
+- Ephesians 1:6
+- Psalm 149:4-9
+- Genesis 2:7
+- Romans 6:14
+- John 8:36
+- John 8:32
+- Matthew 11:28-29
+- Philippians 2:12
+- Matthew 4:19
+- Ephesians 6:17
+- 2 Timothy 2:15
+- Galatians 4:22-24
+- Joel 2:25
+- John 11:43-44
+- John 12:24
+- 2 Kings 5:25-27
+- Acts 9:4
+- Leviticus 25:20-22
+- Philippians 4:19
+- Matthew 15:24
+- Genesis 15:5
+- Genesis 3:15
+- John 1:11
+- 2 Corinthians 6:10
+- 1 John 1:1
+- Galatians 3:22
+- Galatians 3:23
+- Galatians 3:25-26
+- Luke 24:49
+- Luke 11:11-13
+- John 1:17
+- Galatians 3:27
+- Galatians 3:28
+- Genesis 32:28
+- Luke 10:19
+- 1 John 4:17
+- Genesis 49:8
+- Psalm 119:130

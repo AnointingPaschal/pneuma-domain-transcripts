@@ -1,0 +1,109 @@
+# Notable Points — He Is Our Peace: One New Man in Christ
+Apostle Borngreat Clement · Uploaded 4 December 2026 · Preaching 12:35 – 02:26:55
+
+## Points
+- **Boldness in the day of crisis** — The goal of teaching is to open the eyes of understanding and prepare believers for days of trouble; judgment in 1 John 4:17 is krisis, the root of crisis, so goodness stored from God's word gives boldness in crisis, and study to show oneself approved must happen before the storm, not in it.
+- **Light that enters little by little** — In expository study the entrance of God's words gives light that converges even without immediate application; stored words ferment into rhema and come out to answer the enemy at the gate.
+- **Head covering as angelic order** — Paul's discussion in 1 Corinthians 9–11 is about angelic ministry, order and authority, as with the centurion who was a man under authority, not the head tie itself; honouring that order keeps angelic activity over a house.
+- **Entering Ephesians 2** — The study enters at Ephesians 2:14, "For he is our peace," then steps back through "but now in Christ" in verse 13 to verse 12, where believers were aliens from the commonwealth of Israel and strangers from the covenants of promise, sealed by the Holy Spirit in the Abrahamic deal whose seed is Christ.
+- **Knowing your own prophecy** — Jesus went straight to His prophecy in Isaiah 61 and Luke 4 and declared it fulfilled; believers must likewise locate their own prophecy in the Bible, guided by the Holy Spirit as Author, rather than depending on a man-of-God slogan.
+- **The earth given to man** — God gave the earth to man and did not take it back after the fall, so men ought always to pray and create the day by declaration; Christ in you means God hears from within, and the believer registers what he wants to see into day, month, season and years.
+- **Came short, not empty** — Romans 3:23 does not say man is empty of glory but that he came short of it, like a JAMB cut-off mark; Jesus brought fullness to top up the first Adam's failure, and the verse is not addressed to the born-again believer in his present state.
+- **The spirit of antichrist** — Anti means against: any message that does not preach Christ, or fights miracles, carries the spirit of antichrist already in the world; the Gnostics removed Jesus from the equation by making sin a result of matter, while John called them into fellowship with the Father.
+- **Jesus and Christ, sin and fullness** — The Lamb of God took away the definite sin of the world; what the law could not do, God did by sending His Son and condemning sin in the flesh. Being justified freely by grace restores fullness, and of Christ's fullness all have received, already in the spirit at the new birth while the soul is renewed by knowledge and by yielding its members to the word.
+- **Eternal redemption and the witnesses** — Christ obtained eternal, not temporal, redemption; the righteousness of God without the law is witnessed by the law and the prophets, and the risen Jesus expounded the scriptures concerning Himself. Christ in you is protection — no deadly thing, enchantment or weapon fashioned against the believer shall prosper — and Jesus Christ the same yesterday, today and forever means His blood covers past, present and future sins.
+- **He is our peace: establish it** — A married man or woman should not pray for peace in the home, because Christ is already our peace and the Prince of Peace lives within; Jesus already gave His peace, so the believer declares "Peace, be still" and establishes it in home and office.
+- **One with Him by blood** — Blood was the means of reconciliation in the old covenant and is still used at shrines to covenant people to an altar, but the blood of Jesus has brought believers into fellowship and oneness with God: joined unto the Lord, one spirit. Faith activates the word — study, read, understand, believe — and greater is He that is in the believer, so symptoms are answered by speaking until the clouds full of rain empty themselves.
+- **One new man, new foundation** — Christ abolished the enmity and the law of commandments in ordinances to make one new man, so making peace; there is neither Jew nor Greek, bond nor free, male nor female, for all are one in Christ Jesus. The believer's foundation is no longer family or shrine lineage but superior blood.
+- **Familiar spirits, not the dead** — In the rich man and Lazarus there is no repentance or return after death and the prophets and preachers remain; dead relatives seen in dreams are familiar spirits with lineage archives, not the dead, and the living has nothing to do with the dead. The Lord gives His beloved sleep, and Satan has no right to trouble the believer even in sleep.
+- **All things reconciled** — By the cross Christ reconciled both unto God in one body and, having made peace through the blood of His cross, reconciled all things unto Himself, including money and divine health, not by ninety days of dry fasting; in the body of His flesh through death He presents believers holy without their own effort.
+- **Kept and presented by God** — Jude 1:24: God is able, with inherent power needing no external help, to keep believers from falling and present them faultless; it is not a pastor, overseer, movement or self-smartness that keeps a believer. An advocate with the Father is not a licence to sin, and anointing or popularity must not be confused with revelation.
+- **Peace to far and near, a new folder** — Christ preached peace to Gentiles afar off and Jews nigh, creating a new creation in Christ as common ground above denominations; Christ is a person, a place and a realm, the believer's life is hid with Christ in God, and kings made by Christ do not carry Him in an image bought in a market.
+- **Fellow citizens and fatherhood** — Through Christ both have access by one Spirit unto the Father, and believers are no more strangers and foreigners but fellow citizens with the saints and members of God's household, however they entered. The highest revelation is the fatherhood of God: blessed be the God and Father of our Lord Jesus Christ.
+- **Foundation of apostles and prophets** — Believers are built on the foundation of the apostles and prophets, Jesus Christ Himself the chief corner stone; that foundation is preaching Christ crucified, as Philip did in Samaria and Peter at Pentecost, not near-success syndrome, generational curses or money steps. The building fitly framed grows to a holy temple, builded together for a habitation of God through the Spirit, who operates in unity, not discord.
+- **Unity in marriage** — How good and pleasant it is for brethren to dwell together in unity applies to marriage: marry within shared faith and doctrine, and do not compromise faith or peace for money or for a partner who promises to change after marriage.
+- **Scatter to get** — Cast your bread upon many waters: in this kingdom a person scatters in order to get, and the overly calculating cannot be givers; do not compromise the peace in your life for the sake of money, for money is not everything.
+- **Christ person, place and realm** — In questions after the study, Christ in you is Christos, the Anointed One and His anointing resident in the believer; God anointed Jesus with the Holy Ghost and power, the Holy Spirit brings anointing and love into a life, and the word of Christ dwelling richly is the realm of light and knowledge entered when Christ is taught. There is a learning of Christ, a knowledge of His finished work.
+- **Glory and light** — Glory is a department and product of light: arise and shine, for the glory of the Lord is risen upon you, while gross darkness inside people is ignorance removed by teaching. The tabernacle had three sources of light — sun in the outer court, menorah sustained by oil in the holy place, and glory alone in the holiest of holies — and the entrance of God's words gives light unto understanding and revelation.
+- **Honour, Trinity and attention** — The Father initiates, the Son administers and the Holy Spirit manifests, three personalities in one essence, and all Scripture given by inspiration contacts its Author when read. Ministers are to be honoured and not fought, and phone and social-media habits that destroy attention span must be watched, for the kingdom needs to wake up.
+
+## Scripture references
+- 1 John 4:17
+- John 16:33
+- James 1:2
+- 2 Timothy 2:15
+- Psalm 119:130
+- 1 Corinthians 11:3
+- 1 Corinthians 11:10
+- Matthew 8:9
+- Ephesians 2:14
+- Ephesians 2:13
+- Ephesians 2:12
+- Genesis 15:5
+- Galatians 3:16
+- Isaiah 61:1
+- Luke 4:18
+- Psalm 115:16
+- Luke 18:1
+- Colossians 1:27
+- Romans 3:23
+- 1 John 4:2
+- 1 John 4:4
+- 1 John 1:3
+- John 1:29
+- Romans 8:3
+- Matthew 1:18
+- Romans 3:24
+- John 1:16
+- John 1:17
+- Romans 6:16
+- Hebrews 9:12
+- Romans 3:21
+- Luke 24:27
+- Mark 16:18
+- Numbers 23:23
+- Isaiah 54:17
+- Hebrews 13:8
+- John 14:27
+- Mark 4:39
+- 1 Corinthians 1:9
+- 1 Corinthians 6:17
+- Romans 10:17
+- Ecclesiastes 11:3
+- Ephesians 2:15
+- Galatians 3:28
+- Luke 16:19-31
+- Psalm 127:2
+- Ephesians 2:16
+- Colossians 1:20
+- Colossians 1:22
+- Jude 1:24
+- 1 John 2:1
+- Genesis 1:3
+- Ephesians 2:17
+- 2 Corinthians 5:17
+- Colossians 3:3
+- Revelation 5:10
+- Ephesians 2:18
+- Ephesians 2:19
+- Romans 8:15
+- Ephesians 1:3
+- Ephesians 2:20
+- Acts 8:5
+- Acts 2:36
+- Isaiah 53:5
+- Isaiah 53:7
+- Ephesians 2:21
+- Ephesians 2:22
+- Psalm 133:1
+- Ecclesiastes 11:1
+- Acts 10:38
+- Romans 5:5
+- Colossians 3:16
+- Ephesians 4:20
+- Isaiah 60:1
+- Isaiah 60:2
+- Psalm 121:6
+- Malachi 3:10
+- Genesis 1:26
+- 2 Timothy 3:16

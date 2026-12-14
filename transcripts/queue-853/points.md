@@ -1,0 +1,67 @@
+# Notable Points — Living by Faith, Not by Miracles
+Apostle Borngreat Clement · Uploaded 7 December 2026 · Preaching 01:40:56 – 03:35:34
+
+## Points
+- **Living by faith, not by miracles** — After receiving the highest miracle, salvation, most believers still want to live by miracles; once born again, a person does not need a miracle any longer, for the life is to be lived by faith from Hebrews 11:1.
+- **How much more the blood of Christ** — Animal blood under Moses covered sin for one year, but Christ, the Lamb slain before the foundation of the world, offered Himself through the eternal Spirit to purge the conscience from dead works once and for all.
+- **Dead works are religion** — Removing earrings to be holy, paying tithe so God will bless, and praying loudly for twenty-one days to force an answer are dead works that reject the finished work of Christ.
+- **David's water and the Melchizedek priesthood** — David poured out the water his men risked their lives to fetch from Bethlehem, and in the spirit it became their blood; David, who ate the consecrated bread and did not die, is a typology of Christ.
+- **Only believe** — Asked what they could do to work the works of God, Jesus answered, Only believe; works earn nothing, and service is a response to love, not an attempt to make God respond.
+- **The promise is the Holy Spirit** — The promise of eternal inheritance in Hebrews 9:15 and the promise of the Father in Luke 24:49 are the Holy Spirit indwelling the believer, the seal, proof and down payment that he will not be left behind.
+- **Judah, Tamar and the pledge** — Judah's signet, bracelets and staff left with Tamar picture redemption and ransom, a higher transaction than the law; Jesus came through Perez, and there is no condemnation in Christ.
+- **Once saved, forever saved** — To continue in sin is to remain in a place, the darkness of the first Adam; the seal of the Spirit cannot be broken even by sin, the purchased possession cannot be lost, and God will never leave nor forsake His own.
+- **Gathered in one in Christ** — Unity is in Christ, not denomination or doctrine; the whole family in heaven and earth is named of the Father, the inheritance is already obtained, and heaven's standard applies on earth.
+- **The blood on the doorpost** — At Passover the angel saw the blood, not the quarrelling inside the house; likewise the seal keeps the believer who is already in Christ and seated in heaven.
+- **Faith is Scripture acted upon** — Hebrews 11:1 is not a definition but an action; the substance is the written word, and confidence in an unfaithful man is a broken tooth, so trust God who touches men.
+- **A faith God and a faith child** — Through faith the worlds were framed by the word of God; the Word who was in the beginning became flesh in humility, and the believer, born of faith, is a faith child of a faith God doing faith things.
+- **Born of faith, live by faith** — The just shall live by faith and must not draw back into unbelief by looking at seen things; faith looks at the unseen, and the words of Jesus are spirit and life, an operation superior to death and failure.
+- **Knowing God as source** — Father means source; the people that know their God shall be strong and do exploits, for He has never failed, and a calling must not be rated by trending or social media.
+- **The Word as final authority** — God's word is settled in heaven and must be enforced on earth by speaking it; He has blessed us with all spiritual blessings in heavenly places, and scriptural talk establishes them here.
+- **Imagination and the ever-brighter path** — Nothing is restrained from what is imagined, Jacob recovered by imagination what Laban stole, and the path of the just shines more and more, from glory to glory.
+- **Acting on the word immediately** — Appropriating the word at once, illustrated by the land behind the house bought by faith without money in hand, is how faith journeys are made; sensitivity to God's signal matters.
+- **Thanksgiving is application for more** — Be careful for nothing, but by prayer and supplication with thanksgiving make requests known to God; appreciation opens the door to more, and Jubilee is a new beginning of rest after forty-nine years.
+
+## Scripture references
+- Hebrews 11:1
+- Hebrews 9:13-14
+- 2 Samuel 23:15-17
+- Amos 9:13
+- Revelation 13:8
+- John 6:28-29
+- Hebrews 9:15
+- Genesis 38:17-18
+- Romans 8:1
+- Romans 6:1-2
+- Ephesians 1:10
+- Ephesians 3:14-15
+- Ephesians 1:11-14
+- Luke 24:49
+- Psalm 23:4
+- 1 Corinthians 6:20
+- Hebrews 13:5
+- Exodus 12:13
+- 2 Corinthians 5:17
+- Philippians 1:18
+- Proverbs 25:19
+- Hebrews 11:3
+- Hebrews 1:1-3
+- John 1:1-5
+- John 1:11-14
+- Philippians 2:8-9
+- Psalm 104:30
+- Hebrews 10:38-39
+- John 6:63
+- Psalm 118:17
+- Daniel 11:32
+- Psalm 119:89
+- Ephesians 1:3
+- Genesis 1:27
+- Psalm 1:1
+- Philippians 4:13
+- Proverbs 4:18
+- Genesis 11:6
+- Genesis 30:37-39
+- 2 Corinthians 3:18
+- Colossians 3:4
+- Philippians 4:6
+- Leviticus 25:10
