@@ -1,0 +1,73 @@
+# Notable Points — Rising in Victory by the Word of God
+Guest minister (name not stated in the captions) · Uploaded 1 November 2026 · Preaching 12:42 – 01:13:56
+
+## Points
+- **The Word is life and health** — The teaching opens on Proverbs 4:20-22 and Isaiah 55:1-3: God's words attended to and kept in the heart are life and health to the flesh, and the thirsty who listen carefully and incline the ear live under an everlasting covenant. Hearing and keeping the Word is the foundation for rising in victory.
+- **Rise and manifest after the glory** — After Doxa Overflow the glory has come; now is the time to rise in victory and manifest and express what the glory brought. The Word of the Lord sets a man up for great impact, and victory is for every believing child of God, not a select few.
+- **Transferred into a kingdom of victory** — Believers have been transformed from the kingdom of darkness into the kingdom of God's dear Son, and that kingdom is a place of victory. The Word has furnished everything needed to live a victorious life here on earth.
+- **Search what is written about you** — A believer not living in victory has not carefully studied and searched the Scripture to discover what is written about him. Life has challenges, but tribulation is the world's portion; the believer's portion in John 16:33 is 'be of good cheer, I have overcome the world.'
+- **Spirit, life and light in the Word** — The words Jesus speaks are spirit and life, and that life is the light of men, so there is a word for every lifeless, death-threatening situation. The weapons of our warfare are mighty for pulling down strongholds and every imagination that exalts itself against the knowledge and will of God.
+- **Signs and wonders, the master key** — God's Word has the solution to every challenge, however big, and leads to signs and wonders as the believer's daily order and companion. Policies, procedures and men's systems cannot give the life of victory; the Word of the Lord is the master key.
+- **I am a spirit, I am a wind** — From John 3:8, everyone born of the Spirit is like the wind: men's operations, laws and systems cannot catch up with the believer. Failure, sickness, lack and academic failure are not meant to catch up with him, for he is divinity in humanity, carrying God's divine nature and ability.
+- **Instructed from within, not probability** — The Lord inside the believer instructs him daily and shows him the best path for his life, so his life is not confused, uncertain or based on probability. Live with supernatural consciousness and operate from the supernatural; do not live by time and chance or let men's policies and emotions dictate outcomes.
+- **Settled in heaven, settled on earth** — The spirit controls the physical, and what is settled in heaven must be settled and manifested on earth, because some things needed here will not be needed there. Do not be like Lazarus settling for crumbs when you could sit at the table; identity in the Lord must define thought patterns.
+- **Light must not give darkness a say** — It is an error of the highest order for a believer who carries God's life and light to allow darkness a say in his environment, for greater is the One inside of him. As God's own, predestinated to be called His, he is the preferred candidate, and God breaks protocol on his behalf.
+- **First key: clear expectations** — Rise in victory first by defined, clear expectations, for every meeting, every day and every venture. God's Word challenges limitations, gives a prospect, and hope and expectation shall not be cut off; owe nobody an apology for your expectation, even among twenty bidders for a contract.
+- **Open the Bible expecting an outcome** — Before opening the Word, know what you expect from it — healing, prosperity, success — rather than opening at random as in early Christian days. No law requires starting from Genesis; go into Scripture with a clear expectation and come out with the desired outcome, and never live to chance or another man's emotion.
+- **The woman who touched with expectation** — The crowd touched Jesus with no expectation, but the woman of Matthew 9:21 decided in her heart, as Daniel proposed in his, 'If only I may touch the hem of His garment, I shall be made whole.' Jesus noticed power leave Him for the one who touched with expectation, though she did not yet carry the Holy Spirit.
+- **Expectation determines what you receive** — Zeal and passion bring you to church, but expectation determines what you receive and lets you measure a meeting's impact. The blind man was loud about his expectation when people tried to silence him; expectation is the raw material for your miracle, and God, who knows your problem, said to ask and remind Him, as a child expects a parent to answer and feed him.
+- **Define your own contentment** — Godliness with contentment is great gain, but contentment has levels each person defines; another's ten million must not be the yardstick for your ten billion. God has made room for us in the land and in the industry, with fruitfulness and multiplication where others face dryness.
+- **Second key: absorption** — After eating comes digestion, then absorption, when the cells take in the nutrients; so absorb the Word into your expectation and life for the situation to change. Study to show yourself approved, gather God's Word about who you are and about the situation, and hold the rule that once it is seen in the Word, it is possible.
+- **See possibilities, carry the solution** — Being situation-conscious crowds out the Word and wastes time and resources; get light on every situation and stand above it. Where others see scarcity, insecurity and disfavour, confess lifting up, safety of the Lord and high favour, carry the Word so your arrival brings the solution, and become record breakers.
+- **Meditate until it becomes reality** — Absorbing is meditating and brooding on the gathered Word until it becomes your reality, creating the scenario by the Word: the office welcome, the healing testimony, backing your child, the wedding day. Feed yourself on the Word and look for a word for yourself in every meeting.
+- **Third key: clear supplication** — With light caught on an issue, pray with understanding to execute, until expectation becomes reality and testimony. Prayer begins as a decision, as Daniel proposed in his heart, becomes discipline and routine, and is built by consistent minutes, time blockage, prayer partners and the prayer watch, for iron sharpeneth iron and local pride must be dropped.
+- **Pray in every season** — Pray when you feel like it and when you do not, in happiness and unhappiness, seeing results and still expecting, even living in your testimony. A prayerless Christian becomes prey, but kingdom people are lions; keep a daily target, time and place, and Lagos traffic itself can accumulate hours of prayer.
+- **Fourth key: clear declaration** — Speak the gathered, absorbed Word, for God said 'Let there be light' and in this kingdom we are speaking people: head and not tail, increase without end, tree planted by the riverside, well-watered garden. Call things that be not as though they were, from the supernatural into the physical, without worrying where they are or whose pocket the money is in; resources in the supernatural are needed in the natural and must come.
+- **War with prophecy on your watch** — Words of prophecy spoken over you last year, last Sunday or at IGC are still active and do not die, for heaven and earth will pass away but God's word will not, and the sent word will not return without fulfilling its purpose. Write them down, replay them and answer 'that is my word', declare them daily and place the demand on heaven, and stand on your watch like Habakkuk to see heaven's response.
+- **Last key: defined, divine action** — Actions must not contradict supplications, declarations or expectations, for faith without action is dead and action is the evidence of faith. Most of the instruction meets you along the way and full details never come before starting, so be willing and obedient: start the business, apply for the examination, submit the CV, take the step already given.
+- **Foolish instructions, supplied resources** — Divine instructions may look foolish — stretch out your hand, a stick making iron float, a rod becoming a serpent, Hosea told to marry a harlot — and cannot be comprehended by human intellect. Do not explain them to people who were not there when God spoke; all resources needed are supplied inside the instruction, and God's thoughts give a future and a hope, so be intentional with clear expectations for finances, health, partner, children and business, especially into the forty-day IGC fast.
+- **Enlarge your tent for increase** — Isaiah 54:2-4 closes the teaching: enlarge your tent, add extensions, lengthen ropes and strengthen pegs, for you will increase and spread out in every direction and your sons and daughters will conquer nations and repopulate desolate cities. Do not fear; shame, embarrassment and disgrace are no more, and the believer declares, 'My increase is here; I am now living in my increase.'
+
+## Scripture references
+- Proverbs 4:20-22
+- Isaiah 55:1-3
+- Colossians 1:13
+- John 16:33
+- John 6:63
+- John 1:4
+- 2 Corinthians 10:4-5
+- Mark 16:20
+- John 3:8
+- Psalm 32:8
+- Psalm 119:89
+- Luke 16:19-21
+- 1 John 4:4
+- Ephesians 1:4
+- Proverbs 24:13-14
+- Proverbs 23:18
+- Matthew 9:21
+- Daniel 1:8
+- Luke 18:35-43
+- 1 Timothy 6:6
+- Genesis 26:22
+- Genesis 1:28
+- 2 Timothy 2:15
+- Job 22:29
+- Proverbs 27:17
+- Genesis 1:3
+- Deuteronomy 28:13
+- Isaiah 9:7
+- Psalm 1:3
+- Isaiah 58:11
+- Romans 4:17
+- Matthew 24:35
+- Isaiah 55:11
+- Habakkuk 2:1-3
+- James 2:17
+- Isaiah 1:19
+- Matthew 12:13
+- 2 Kings 6:5-6
+- Exodus 4:2-3
+- Hosea 1:2
+- Jeremiah 29:11
+- Isaiah 54:2-4
