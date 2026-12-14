@@ -1,0 +1,76 @@
+# Notable Points — Contend for Grace: Rest, the Throne of Grace and the Jubilee
+Pastor Stephen Gyang and Apostle Borngreat Clement · Uploaded 10 December 2026 · Preaching 00:01 – 02:47:23
+
+## Points
+- **Already like Him** — The recording opens mid-teaching with Apostle Borngreat Clement: the highest dimension of the believer is the spirit, he is already born in the spirit, and God is a Spirit, so he is already like Him rather than still becoming like Him. The believer is not a Christian trying to be like Christ, buffeted by Satan in the process, but born again and one with Him, Christ Himself being his life.
+- **The technology of the blood** — The village uncle who cured mad people and mended broken bones from afar, by a fowl whose broken leg was connected to the patient, followed the old-covenant ordinance pattern of the lamb and the scapegoat: the name invoked into the fowl transferred the man's soul to it. Blood stores information, as a hospital blood sample tells the laboratory everything wrong with a patient who cannot talk; Abel's blood called God, and the blood of Jesus speaketh better things.
+- **Seated in heavenly places** — Discovering in Smith Wigglesworth's "Apostle of Faith" that he is seated with Christ in heavenly places was a light of revelation; a man who knows where he is seated can address witches from that position. Every believer is seated there too, and that one light is what took such men to where they are.
+- **Rest is a continuum** — Guest minister Pastor Stephen Gyang recaps the previous day: Shabbat, the war is finished; nuach, the Spirit has landed; menuchah, home; shaqat, the enemy retreated; raphah, drop your weapons. Genesis 2:3 mentions no night for the seventh day, so Sabbath was meant to be a continuum, and God, having rested, never worked again; even Christ's work was completed before it was manifested, the Lamb slain from the foundation of the world.
+- **Not occasional rest** — For Israel rest became a seven-day cycle, but the believer must not think rest is only when he fasts, prays, studies or goes to church. If you are born of God you have entered your rest, the ceaseless rest of God, and jubilee is not merely celebrating fifty years but a state: "I am in my jubilee."
+- **Born again by believing and confessing** — You do not get born again by an altar call but by believing in your heart and confessing with your mouth the Lord Jesus; confession without heart-belief does not save. Eternal life is not only for heaven but the life of God now brewing inside the believer.
+- **Silence the noise** — In Genesis men walked with God by faith with no intermediary, hearing Him directly as Abraham did, but iniquity made God's voice scarce. Social media noise chokes the soul as the cares of this life choke the word; silence the noise in your heart so you can hear Him clearly and receive His grace.
+- **Grace is received** — The grace of God is all the bounties routed through the finished work of Christ to a believer who is open to receive; the level of grace received is what works through a man. Hebrews 4:16: come boldly to the throne of grace to obtain mercy and find grace to help in time of need, where wisdom, favour, wealth and power are already provided, for in Christ all things are yours.
+- **Contend for wealth** — Isaiah 60 is dedicated to wealth coming to God's people, the wealth of the Gentiles and kings with the abundance of the sea and their finest camels, today jets. If you do not contend for wealth you will become a beggar unable to pay house rent, and the anointing will dry up; pastors especially must contend for it.
+- **Supply and the fight of the flesh** — There is supply in the kingdom for any amount required, tied to the grace called favour, as the woman who received a prophetic word of dollars was given a job paid in thousands of dollars. The fight now is the flesh: Paul died daily, and the flesh chokes the heart with cares so a believer cannot take hold of the provisions allocated at the throne.
+- **Wisdom imparted, not aged** — Wisdom is the principal thing; lay hold on it and it follows you. This wisdom is imparted from the throne, not gained by sixty years of travail, making a young man speak like an ancient of days; at eleven he was already settling marital disputes, confessing "Glorious things are spoken of me."
+- **Obtain the obtainables** — Favour, wealth, resources and power obtained at the throne make a man an embodiment of graces, a mobile altar of what is obtainable there, walking in rest as a reality and untouchable as a carrier of power. Consciousness of who you are makes a man talk like a god on the earth, as in the possessed lady who met midnight utterance and woke with white tissue on her back.
+- **Grace multiplied through knowledge** — Second Peter 1:2: grace and peace are multiplied through the knowledge of God, so wisdom and power received can be grown in experientially; what God gave was perfected from the beginning, but believers mature into it. Remaining on milk keeps a believer a baby; feed on a mountain of the word, tapes and doctrine, do not be picky, and become a giant in the spirit.
+- **Kingdom first** — Needing money is good, but not to consume it on your own lusts; money goes to those with a kingdom agenda. Seek first the kingdom and His righteousness and all other things shall be added; do not leave the burden to your pastor while holding millions, for pastors have ability to speak spiritual things into lives that manifest as riches.
+- **Glory to glory, excellence** — Growth has layers, from glory to glory through epignosis, revelational truth. The Spirit of excellence made Daniel more preferred and ten times better, revealing things not read in books and things yet to come; failing with that Spirit inside means the grace has not yet been obtained, and excellence, even in a tailor's craft, comes naturally when you grow in grace.
+- **Paul the prisoner** — Ephesians 3:1: Paul, least of the apostles, set all his affection on Christ and by his own will became a bondservant bearing chains so others could be free, writing many letters in prison. Confinement is where depths of God are dug; side distractions like programming, which once consumed his days at the University of Jos, can stop a man obtaining higher grace, so give yourself wholly.
+- **Dispensational grace** — Ephesians 3:2-9: a dispensation of grace can be wielded to a man who knows his territory, contended for like a prize with vigour and tenacity, not obtained merely by being born again. Revelation comes in layers to the hungry until a man becomes a patriarch; the working must be effectual, not inconsistent, and ranking is not longevity but the word rightly divided. Babalola, Pa Elton and Smith Wigglesworth were in charge of dispensations; a man is defined by the expression of grace that mantles the earth, not by titles.
+- **Contend for revelation** — The borrow generation posts pictures of borrowed jeeps instead of the message, while a godless generation challenges the gospel with books naming other gods. In the age where the knowledge of God has blanketed the earth like waters covering the sea, contend for revelation or have nothing to say; hidden men in villages are already crystallising dimensions.
+- **Favour with God, favour with men** — Luke 2:52: even Jesus increased in wisdom, stature and favour. Favour with God, where the blind see and demons are cast out, must translate into favour with men, through whom people are moved to give; the wise man who saved a city was not remembered because he had not made that translation. Esther obtained grace and favour so that all who saw her were attracted to favour her, and pastors should contend for that anointing instead of begging.
+- **Financial grace by the supply of the Spirit** — Members should carry flights and accommodation so the man of God can focus on the word, and come saying "I have built an estate, come and bless it," rather than turning pastors into a go-to place for house rent. These things happen by the supply of the Spirit, not intelligence alone, as the owners of OPay and Moniepoint show.
+- **Go up, and deconstruct strongholds** — In brief teaching inside the ministration, the sons of Joseph complained their territory was too small, but Dan went up and took Laish by force. Strongholds are resident in the mind and are dealt with by an overdose of the word, deconstructing inherited scarcity consciousness, the father's "just manage this wrapper" repeated for forty years.
+- **Lay hands suddenly on no man** — That scripture is about ordination, not praying for the sick: do not ordain suddenly or you partake of the man's sins, so examine character first. Timothy was young yet handed work because he had known the holy scriptures from childhood, which make one wise unto salvation, departing from iniquity.
+- **Carry the fire to the nations** — Jesus can raise an evangelist in one day, as with the woman at the well. Pneuma Domain is too charged for everyone to stay in one city; when the fire was caught they were scattered abroad to the nations.
+- **Everything about ministry is grace** — Apostle Borngreat Clement closes: he does not know how to struggle, he applies the grace of God, and once that grace is activated God works easily. Many current prayer movements are spiritism and invocation, witchcraft forcing things to happen, not cooperation with the Holy Spirit; Jubilee's major components are rest, celebration, jubilation and restoration.
+- **Write it down, and vigils** — Write down what you want God to do and keep checking the list, for God does about seventy percent of what was written, but greed for new things stops people noticing. There is a word vigil, a worship vigil and a meditation vigil; the midnight-to-3 a.m. binding teaching ignores time zones, for someone in Canada is just waking up on the same earth with the same devil.
+- **Track record and house of planting** — A genuine prophet is known by God's track record with him, not noise, and there is a track record in this land that indigenes will still confirm in ten years. Every man has a house of planting; get something from your own ground first before running to Shiloh or Canaanland, for sons always return home. Daily "the Holy Ghost told me" claims with nothing ever coming to pass are flesh anointing, exposed by scanning them through the Word from Genesis 1:1 to Revelation 22.
+
+## Scripture references
+- John 4:24
+- Acts 2
+- Colossians 3:4
+- Genesis 4:10
+- Hebrews 12:24
+- Ephesians 2:6
+- Genesis 2:3
+- Revelation 13:8
+- Romans 10:9-10
+- Mark 4:19
+- Hebrews 4:16
+- 1 Corinthians 3:21-22
+- Isaiah 60:5-6
+- 1 Corinthians 15:31
+- Proverbs 4:7
+- Psalm 87:3
+- 2 Peter 1:2
+- Hebrews 5:12
+- James 4:3
+- Matthew 6:33
+- 2 Corinthians 3:18
+- Daniel 6:3
+- Daniel 1:20
+- John 16:13
+- Ephesians 3:8-9
+- Ephesians 3:1
+- Ephesians 3:2
+- Ephesians 3:3-5
+- Ephesians 3:6-7
+- 2 Timothy 2:15
+- Habakkuk 2:14
+- Luke 2:52
+- Ecclesiastes 9:15-16
+- Esther 2:15-17
+- Matthew 18:20
+- Philippians 1:19
+- Joshua 17:14-18
+- Judges 18:27-29
+- 1 Timothy 5:22
+- 2 Timothy 3:15
+- John 4:29
+- Acts 8:1, 4
+- Genesis 1:1
+- Revelation 22

@@ -1,0 +1,49 @@
+# Notable Points — Walk in Jubilee: Behold, the Plowman Shall Overtake the Reaper
+Guest minister (name not stated in the captions) and Apostle Borngreat Clement · Uploaded 10 December 2026 · Preaching 39:56 – 01:46:22
+
+## Points
+- **God walks with individuals** — On day 40 of the forty days of Gymtonguing prayers, after tongues, singing, led prayer points and intercession for the Apostle, an unnamed guest pastor opens the teaching: we serve a God who believes in the masses, but He does not walk with the masses; He walks with individuals.
+- **Know your wiring** — The guest prepared tonight's message in ten minutes on his car paper and, when the Apostle gave him a slot, was looking for the shoe he would wear instead of waiting upon the Lord in the expected way. If you make religion your life you will have a problem with ministry; know how God wired you and relate with Him accordingly, as a student who summarised every handout within forty-eight hours knew his own reading style.
+- **A Jesus boy, not psychology** — Motivational speaking cannot scratch him, because that is psychology; he is a Jesus boy. No woman is reduced to Christmas clothes: a wife is cared for daily, with clothes, a car or a necklace brought home as they are seen, and that is fellowship and relationship.
+- **Intimacy is not performance** — His generation puts a camera around praying in tongues, but intimacy with God is not social media and it is not Facebook that grew the fathers; they already knew God before Facebook came. Camera-motivated young men cannot last in front of God once there is no camera.
+- **Loud and lasting: that is Jubilee** — Favour must be loud and lasting, not entering in January and gone till March, but on a daily basis. Do not be religious and do not religionise God, or the Holy Spirit will step aside and be watching; do not be too camera-conscious in the coming year, for Jubilee has come.
+- **Create an environment of hearing** — Put a jotter and a pen in the toilet, by the bed, in the car, the factory and the kitchen, and you have lured the Holy Ghost into talking. People do not hear God because they have restricted hearing only to church; packaging, like makeup on an eighty-two-year-old woman, can destroy originality.
+- **No self-explanation** — He will never explain himself: "I am not a bishop; I am just a pastor." Like the sergeant who received the DPO's salute and would not say sorry for being a junior officer, walk in Jubilee with no explanation and allow God to work.
+- **Use the unction and guard your atmosphere** — God told him, "Tonight you will bring My people out of captivity," and when that unction comes, use it at that moment; that is discipline. Consecration means being sensitive to who you give a lift to, because another person's atmosphere can pull you down when God wants to talk.
+- **Seven days consecrating the mind** — To trap Jubilee, for seven days do not go near your phone from waking until twelve noon: no app, no WhatsApp, though calls may be answered. Generations succeeded without that phone, and ideas, opportunity and consultancy will come so that no month is sat down idle.
+- **Jubilee is prosperity; hear God on the spot** — Jubilee is all about prosperity, but do not be carried away by prophecy and year declarations. In Kaduna his pastor declared a year of open heaven and his wife died in childbirth; hear God anywhere, at any time, in the moment of decision, and do not reduce hearing Him to one place, one time or a retreat.
+- **Enlargement means stretching and pain** — Apostle Borngreat Clement then takes over: it is the year of enlargement, and enlargement means stretching, and stretching brings pain, as popcorn corn needs heat before it pops. Every prophetic word has the how to execute it, so hear very well and know the implication before you declare.
+- **Be still: jubilee rest** — In a jubilee year the mind must be free of worries to experience rest, and rest is not obtained overnight. Allow the heart to be free of trouble, be calm about what the ear is exposed to, and fortify the heart with good news: "Be still, and know that I am God."
+- **Amos 9 read from verse 1** — The word God gave in the ninety days covering the forty days is Amos chapter 9, and it must be read from verse 1, not jumped straight to verse 13: the Lord standing upon the altar, no hiding in hell, heaven, Carmel or the sea, the land melting, Israel sifted like corn in a sieve, and the tabernacle of David raised up again.
+- **Do not put your mouth when God quarrels** — When God quarrels with His own, do not put your mouth, because His complaints come from love, as a wife's anger and jealousy are another version of love and her silence means her heart has left. Verse 13 will show why He complains.
+- **Correction is a privilege** — God reported Eli to Samuel so that Eli would force Samuel to tell him and could repent, but pride said, "He is God; let Him do whatever," and he died with his children. Do not harden your heart when rebuked; present yourself where you can be corrected, for the day nobody can talk to you, you are finished.
+- **Pour out offences; psychology is not the Holy Ghost** — Harbouring things cannot walk with jubilee, so pour out your heart and be happy instead of holding an offence for three years while drinking communion together. Introvert, extrovert, melancholy and sanguine are psychology, not gifts of the Spirit, and motivational preaching that everybody posts is not the Christocentric gospel.
+- **The fire does not know its owner** — A guest who touched fire at the altar could not return to teach, because the altar is designed so that you do not touch fire and teach. A gas cooker you bought will not burn its owner, but the fire of the Lord does not know its owner; you are not the owner, and this work is not anyhow work.
+- **First class in school, F9 in life; faith responds** — A person can have first class in school and F9 in life, begging for two thousand while a pass graduate builds a laundry company. Faith is a response to glory: Esther's rejoicing caught a job before graduation and a marriage proposal from Canada, and broke her family's limit of one child, while silence in church is religion.
+- **Jubilation, dancing and the loud trumpet** — Jubilee means jubilation, so in the coming year believers receive from God by dancing and giving into jubilee. It is not a year of silence: God instructed that the trumpet be blasted loud and lasting, and so favour, blessing, visitation and encounter are loud and lasting.
+- **Possess Edom; behold with your own eye** — Amos 9:12 promises possessing the remnant of Edom, and Edom is the enemy. When God says "behold" He withdraws His eye and you must use your own, for God cannot behold for you; new-creation realities do not work while the eye still sees what the enemy has done, so the renewing of the mind is where the real work is.
+- **Gross darkness and teaching** — Darkness shall cover the earth and will leave, but gross darkness is inside people's hearts, and that is where teaching ministry and discipleship come in, and where believers must learn how to talk.
+- **All things are mine** — "I live in abundance. All things are mine, including the devil; demons are mine." What is yours and under you cannot control you, and John says all things were made, including Lucifer, so all those things are now his — even tomorrow and the Nigeria election. Voice such phrases and install them weekly, and within about six months the reality is seen.
+- **Seated far above; do not fear dreams** — Reading Smith Wigglesworth, Ephesians 1 from verse 20 intoxicated him and Bishop with the light of being seated with Christ far above, and within a week he was calling out witches without fear. A man who catches this light wakes from a bad dream and looks for food, for waking up itself is the victory, as the late Professor counselled him.
+- **Revelation rescues** — That light brought him to this place, where ten years ago he lost ninety percent of the members, and by revelation he entered the bush with David Mark and carried out his kidnapped daughter-in-law-to-be when the police would not enter. Do not try this at home; it is a light of revelation.
+- **Warfare must be led; do not be ashamed of your hustle** — Warfare is real but must be Spirit-led, not a daily thing, for even the Nigerian police do not stand on the road every day. Keep boldness, as at the Army headquarters, be bold to make money, and dress in your profession like a South African engineer, proud of your hustle.
+- **Behold: the plowman overtakes the reaper** — Amos 9:13 begins with "behold" because the believer's assignment is to see by faith: the plowman who has not even cultivated suddenly overtakes one already reaping, as Elijah on his feet overtook a chariot. This is the year of coming from behind to the front, and the mountains dropping sweet wine means something sweet comes out of every problem.
+- **Imagination is holy craft** — Seeing the future in imagination is a practice of Scripture, holy craft against witchcraft: Genesis 11 says nothing will be restrained from them which they have imagined to do. Witches succeed through soulish anointing, but believers project the spirit in imagination under the Spirit anointing and cannot be defeated.
+- **Blessings one on the heels of another** — The Message rendering of Amos 9:13-14 promises blessings so fast the head will swim, reversing Satan's reverse and circular motion, seen in loan apps, robbing Peter to pay Paul, and gambling pools. Fashion is only recycling; the only new thing on earth is the new creation in Christ.
+
+## Scripture references
+- Psalm 46:10
+- Amos 9:1-14
+- 1 Samuel 3:11-18
+- Leviticus 25:9
+- 2 Corinthians 5:17
+- Romans 12:2
+- Isaiah 60:2
+- 1 Corinthians 3:21-23
+- John 1:3
+- Ephesians 1:20-21
+- Ephesians 2:6
+- 1 Kings 18:46
+- Zechariah 4:7
+- Matthew 21:21
+- Genesis 11:6
