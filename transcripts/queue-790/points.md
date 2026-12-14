@@ -1,0 +1,112 @@
+# Notable Points — Expository Study of the Book of Colossians
+Apostle Borngreat Clement · Uploaded 10 September 2026 · Preaching 11:26 – 02:13:20
+
+## Points
+- **Complete in the Head** — The series resumes at Colossians 2:10: ye are complete in Him who is head of all principality and power. Paul drew the Colossians to Christ's headship so they would not be loyal to the legalism being introduced into a born-again church.
+- **The gospel cannot be altered** — Attempting to change the gospel is backsliding. We know and prophesy in part, and teach and heal in part, so the teaching is not a display of knowledge and correction must be in love.
+- **All trespasses forgiven** — Colossians 2:11-13 was read: circumcised without hands, buried and risen with Him, quickened together with Him, having forgiven you all trespasses — all, not some, including sin in the lineage before you were born. The devil therefore has no legal right to put sickness in the body.
+- **Translated into the kingdom** — Believers have been translated out of the kingdom of darkness into the kingdom of His dear Son, relocated from where the devil had legal footing through the natural lineage. In Christ a person is a new creation and old things have passed away.
+- **Meditation makes the word real** — A prayerless life is a wordless life. Meditation makes God's word your reality and, through meditation, you possess what is written, so the word compels prayer instead of struggling in prayer.
+- **The ordinances nailed** — Colossians 2:14: the handwriting of ordinances against us was blotted out, taken out of the way and nailed to His cross. The ordinances are the law of Moses — Leviticus promulgated, Deuteronomy its expansion — given to the Jewish nation.
+- **Law, sin, death — in that order** — On the cross the law was nailed first, then He was made sin, then death, so law, sin and death were all handled and resurrection life, aionios zoe, is what the born-again receive. Returning believers to "thou shalt not" revives sin-consciousness, which makes the nailed law alive again.
+- **Blessing superior to curses** — Generational blessing is more real and superior to generational curses, for through Abraham's seed, Christ, all nations are blessed. The Psalms begin "Blessed is the man," and the believer must wake daily in the consciousness of the blessing.
+- **The law cannot be kept** — Offend in one point of the law and you are guilty of all. Mixed fabrics and planting, covering excrement outside the camp and the separation of menstruating women show how difficult and bondage-producing the law was; even Moses, its professor, struck the rock he was told to speak to.
+- **The old arrest warrant cancelled** — The law was an arrest warrant giving legal access against a person, and Jesus cancelled every legal violation on our record. There is therefore now no condemnation, and the law is not made for a righteous man.
+- **The stone rolled for witnesses** — The angel did not roll away the stone for Jesus, who did not need it moved to come out, but for the witnesses to access and see. The stone symbolises the law of Moses rolled away.
+- **Erased and not retrievable** — He erased and deleted it all, and it cannot be retrieved; preachers wrongly try to retrieve people's past in every sermon, producing repeated altar calls and sin-consciousness. Christ obtained eternal redemption once and for all.
+- **Principalities already spoiled** — Colossians 2:15: having spoiled principalities and powers, He made a public spectacle of them and led them as prisoners in triumph. Do not give a spoiled being a chance to spoil your future.
+- **Settled before creation** — Through the eternal Spirit Jesus offered Himself, and the Lamb was slain from the foundation of the world. John named Him the Lamb of God who takes away the sin of the world, and He Himself took our infirmities, so forgiveness gives birth to healing.
+- **Blood, soul and seat** — The life of the flesh is in the blood, which is why animal blood was used temporarily for atonement and is used in shrines. The soul can hang in a realm, as with David before Solomon was crowned, and a leader's seat can be manipulated, as with Nebuchadnezzar; expand a hostile seat in prayer rather than fight the man.
+- **These are our days** — The prophets of old looked forward to our days, so Christ is preached, not Moses or Elijah. These signs follow them that believe by the new nature, and salvation rests on believing God raised Jesus from the dead.
+- **No judging over food and days** — Colossians 2:16: let no man judge you in meat, drink, holy days, new moons or Sabbaths. Man-made observances today fall under the same rule; everything must stay within the boundary of Christ.
+- **Worship in spirit and truth** — Jesus ended the venue-and-day argument with the Samaritan woman: true worshippers worship the Father in spirit and in truth, and God's Spirit is everywhere. Every day is therefore for worship.
+- **Shadow and reality** — Colossians 2:17: those observances were a shadow of things to come, but the body is Christ. Sabbath rest is now a person, Jesus, and the believer's body is the temple of the Holy Spirit, so pursuing the shadow when the reality is present is folly.
+- **Do not worship angels** — Colossians 2:18: do not be beguiled by false humility and the worship of angels. Invented angels have no biblical basis, some so-called angels are fallen demons posing as angels of light, and worship belongs to God only.
+- **Chains cannot hold God's people** — The demonised man in the tombs broke chains, yet Jesus cast the demons out; if he could not be chained, a believer with the Holy Ghost cannot be chained either. Moses' serpent swallowed Pharaoh's serpents, and the viper came out of Paul's sticks in the fire.
+- **Hold the Head** — Colossians 2:19: not holding the Head is the error of prayer houses and angel-worship churches. From Christ the Head the whole body is nourished and knit together and increases with the increase of God.
+- **Use the gift without seeking relevance** — Sons and daughters shall prophesy, and believers are born to see, but the gift must not be used to seek relevance or a living. Study to show yourself approved; we prophesy, teach and heal in part.
+- **Dead to rudiments** — Colossians 2:20-23: dead with Christ from the rudiments of the world, believers are not under touch-not, taste-not ordinances, which have only a show of wisdom. Chapter one reassured them with Christ in you, the hope of glory; chapter two confronts legalism and philosophy.
+- **Seek things above** — Colossians 3:1-2 closes the study: if ye then be risen with Christ, seek those things which are above, where Christ sits and where believers are also seated with Him. Set your affection on things above, not on things on the earth.
+
+## Scripture references
+- Colossians 2:10
+- 1 Corinthians 13:9
+- Colossians 2:11
+- Colossians 2:12
+- Colossians 2:13
+- Colossians 1:13
+- 2 Corinthians 5:17
+- Colossians 2:14
+- Ephesians 2:15
+- Genesis 12:3
+- Psalm 1:1
+- James 2:10
+- Leviticus 19:19
+- Deuteronomy 23:13
+- Leviticus 15:19
+- Numbers 20:11
+- Romans 8:1
+- 2 Corinthians 5:21
+- Isaiah 53:5
+- Isaiah 52:14
+- 1 Timothy 1:9
+- Matthew 28:2
+- Hebrews 9:12
+- Colossians 1:18
+- Colossians 2:15
+- Hebrews 9:14
+- Revelation 13:8
+- John 1:29
+- Isaiah 53:4
+- Leviticus 17:11
+- Ecclesiastes 12:6
+- 1 Kings 1:34
+- Daniel 4:33
+- 1 Peter 1:10-12
+- Mark 16:17
+- Romans 10:9
+- Acts 3:7-8
+- Luke 5:3
+- Matthew 11:5
+- Ephesians 5:22
+- Colossians 2:16
+- Genesis 2:2-3
+- John 4:20-24
+- Colossians 2:17
+- Matthew 11:28
+- 1 Corinthians 6:19
+- Colossians 2:18
+- 2 Corinthians 11:14
+- Jude 1:6
+- Mark 5:8-13
+- Acts 12:7
+- Exodus 7:12
+- Acts 28:3-5
+- Isaiah 6:1
+- Joel 2:28
+- Colossians 2:19
+- John 1:1
+- 2 Timothy 2:15
+- John 3:3
+- John 3:16
+- Colossians 2:20-23
+- Colossians 1:26-27
+- Acts 19:20
+- Ephesians 1:20-21
+- Ephesians 2:6
+- Colossians 3:1-2
+
+## Key quotes
+- "The gospel cannot be changed or altered, and in an attempt to change it, you are actually backsliding."
+- "He said, 'having forgiven you all.' He did not say some; He said all."
+- "If He has forgiven you all your sins, the devil has no legal right to put sickness in your body."
+- "A prayerless life is a wordless life."
+- "Meditation makes God's Word your reality. Through meditation, you possess what is written."
+- "More real is our generational blessing, which is superior to generational curses."
+- "It was not a human being that was nailed to the cross; it was the law of Moses that was nailed to the cross."
+- "The consciousness of sin makes the law alive."
+- "Why are you giving a chance to a spoiled being to spoil your future for you?"
+- "Nobody is coming in your time; these are your days."
+- "Sabbath is no longer a day; it is now a person. His name is Jesus."
+- "Worship only God."
+- "Your love should be on things above."

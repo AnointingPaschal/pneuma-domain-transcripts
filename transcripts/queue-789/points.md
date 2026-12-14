@@ -1,0 +1,95 @@
+# Notable Points — Jordan, Jericho, Giants, and the Promised Land
+Apostle Borngreat Clement · Uploaded 7 September 2026 · Preaching 20:10 – 02:24:44
+
+## Points
+- **Familiarity kills response** — When a believer is already in church and to open his mouth is a problem, familiarity with God's word has set in; an ardent receptor of the word makes every meeting count, even studying alone, which is the highest meeting.
+- **Seasons and the cloud** — Everything goes with the cloud; God anoints a man to discern seasons, and there are battles to fight early because definitely you will be fought.
+- **A representative for the family** — God told Moses to send one man from every tribe to search Canaan; tonight God is sending a representative from every household, and the hearer is that man or that woman.
+- **The kingdom is within** — The kingdom of God is not coming from somewhere else; it is within the believer, for Christ lives in him.
+- **Jordan, then Jericho** — After crossing Jordan you meet Jericho and its wall, so do not rejoice merely because Jordan parted; giants and walls announce that you have entered the promised land.
+- **Milk and honey supervised by giants** — No promised land is empty and nothing God promises is unoccupied; every promised land, career, marriage and field has its giant.
+- **Change the gaze, not the eye** — The ten spies were carried away by the giants while Joshua and Caleb remembered Egypt; Paul said 'while we look not', because the problem is not the seeing but the direction of looking.
+- **Destroy the pictures** — In Canaan Israel must drive out the inhabitants and destroy their pictures and high places; pictures in the mind determine how giants are seen, and a prophet is not stronger than the way you picture him.
+- **Egypt, wilderness, promised land** — In Egypt you are a baby, in the wilderness a toddler, but in the promised land your teeth are developed and God sits down to watch you demonstrate what you saw Him do in the wilderness.
+- **Determined before birth** — God told childless Abraham his seed would be afflicted four hundred years, so the rescue was settled in Genesis before Exodus; prayer is alignment with what God has determined.
+- **A doing God, and God through you** — Moses met a doing God, but in the promised land God works through the believer; the promised land is a school of maturity and responsibility.
+- **Wilderness provision ends** — Pillar, manna, quail, clothes and shoes that did not wax old belonged to the wilderness; that regulation does not follow a man into Canaan.
+- **Better covenant, wrong mindset** — With a better testament, covenant and blood speaking better than Abel, the problem is not the devil but a mindset produced by wrong teaching.
+- **Strategy, not flesh** — Jericho fell by seven days of marching under the Holy Ghost's strategy; new wine cannot go into old bottles, and the Spirit is now poured on all, not Moses alone.
+- **Fight from victory** — The good fight of faith is fought from victory, not for victory, because Jesus already defeated the devil; lay hold on eternal life now, and keep praying until there is inner peace.
+- **Rod versus priests' feet** — Moses stretched the rod at the Red Sea with struggle and pain, but at Jordan the priests' feet touched the water and it parted; legalism wants results by labour, grace works by the Spirit's strategy.
+- **Romance without finance** — If you do not have a life, do not go for marital life; love covering a multitude of sins, and contentment in the Holy Spirit, sustain a marriage through giants.
+- **Pain means you have entered** — That pain is a sign you have entered your promised land; a promised land does not look like your expectation, so stay in faith, not in expectation.
+- **Peter is not James** — Herod killed James and arrested Peter, but the same enemy and strategy do not mean the same outcome; the testimonies of others' failure can kill your ability to kill your own giant.
+- **Helpers among enemies** — Rahab hid the spies in Jericho and the Egyptian servant directed David; God keeps pre-existent helpers among the enemies, and a Judah is always in the programming, with enemies working together for good.
+- **Giants are bread** — They are bread for us: problems are bread to chew and move on, and believers are not to befriend giants; anoint your eyes to see the size of your God, not the sizes of the giants.
+- **Possess the land yourself** — It is we now on the stage with the Holy Ghost: no rod, no Moses; God said 'Possess the land', not 'I will take the land for you', and a covenant man does not hide God's blessing or refuse to testify, tithe and give.
+- **The language of Canaan** — In Canaan the confession is 'I can do all things' and 'by my God I leap over a wall'; entry is the day a man is born again into new creation, and its sign is a changed, confident language.
+- **Canaan is the place of faith** — In Canaan we rejoice before we see the result, as God promised Abraham a great nation when there was no child; God will wear you a garment before you grow into it.
+
+## Scripture references
+- Numbers 13:1-2
+- Luke 17:21
+- Colossians 1:27
+- Numbers 33:1
+- Numbers 33:48-53
+- Numbers 13:33
+- 2 Corinthians 4:18
+- Exodus 3:2-4
+- Matthew 3:16-17
+- Genesis 15:13
+- Genesis 1:1
+- Exodus 13:21-22
+- Psalm 121:6
+- Deuteronomy 29:5
+- Numbers 11:5
+- Hebrews 8:6
+- Hebrews 12:24
+- 1 John 4:4
+- Joshua 6:3-5
+- Joel 2:28
+- Matthew 9:17
+- Deuteronomy 34:5-9
+- 1 Timothy 6:12
+- Luke 18:1
+- Exodus 14:21-22
+- Joshua 3:13-17
+- Exodus 17:11-13
+- Exodus 3:8
+- Acts 12:1-4
+- Psalm 144:1
+- 1 Peter 4:8
+- Isaiah 32:15
+- Numbers 14:9
+- 2 Corinthians 5:17
+- Romans 12:2
+- Joshua 2:4
+- 1 Samuel 30:15-16
+- Genesis 37:26-27
+- Matthew 26:14-16
+- Romans 8:28
+- Philippians 4:13
+- Psalm 18:29
+- Exodus 16:4
+- Genesis 12:2
+
+## Key quotes
+- "When you become an ardent receptor of God's word, every meeting counts, even with yourself when you are studying alone; that is the highest meeting."
+- "Giants are announcers of the promised land."
+- "Milk and honey are supervised by giants, because no promised land is empty."
+- "Your problem is not the seeing; your problem is the direction you are looking."
+- "In Egypt you are a baby. In the wilderness you are a toddler. But in the promised land your teeth are already developed, and God will sit down to watch you demonstrate what you saw Him do in the wilderness."
+- "You do not have a devil problem; you have a mindset problem. Wrong teaching produces wrong mindsets."
+- "The promised land is a school of maturity; it is called a school of responsibility."
+- "The good fight is a fight we fight from victory, not for victory, because Jesus fought and defeated the devil and gave you the victory."
+- "Romance without finance is a disaster."
+- "That pain is a sign that you have entered your promised land."
+- "A promised land does not look like your expectation."
+- "Stay in faith; do not stay in expectation. Expectation is not faith."
+- "You are stuck not because of Jordan, Jericho and the giant; you are stuck because of your mind."
+- "In Jericho there are pre-existent helpers among the enemies."
+- "Anoint your eyes to stop seeing the sizes of the giants; anoint your eyes to start seeing the size of your God."
+- "Problems are bread. We are not going to befriend giants."
+- "Those giants are not a sign that God does not love you. Do not allow the devil to tell you otherwise."
+- "In Canaan, we rejoice before we see the result."
+- "God will wear you a garment before you grow into it. You must know the principle of faith. The Canaan land is the place of faith."

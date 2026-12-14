@@ -1,0 +1,116 @@
+# Corrections / uncertain decodes — Queue 790
+
+Caption quality: intelligible for the main argument, with garbling of names, places and rapid asides. Every sentence was decoded for meaning, scripture quotations were completed, and 1 [unclear] marker remains (about 27:13, an item in the list of things not practised) where the wording could not be recovered confidently. Significant decodes and uncertainties by timestamp, by span:
+
+## Uncertain decodes (timestamps)
+- 12:21–12:24 “that's the ritual backsliding” — wording uncertain; draft renders the clear sense (attempting to change the gospel is backsliding) without “ritual.”
+- 12:36 “silly vision in quotes” — uncertain phrase; draft keeps “dreams and visions… jargons” sense.
+- 13:04 “the rudiment of the element of this world system” — decoded as “rudiments of the elements of this world system” (cf. Col 2:8 language).
+- 14:46 “a lot of big hell of trouble with us” — decoded as “a lot of trouble with us.”
+- 14:50–15:09 Apostle Anointed / “Global Flame Platform Prayer Platform… son of the spirit prayer” names and “prayer clear off vision” — platform names dropped as unintelligible/irrelevant aside; sense kept: take any vision about an individual to prayer first, prayer clears bad dreams/revelations, do not release it and scare people.
+- 19:12 “you have translated us” — subject decoded as He/God per Col 1:13.
+- 21:10 “It don't will be muttered out” — decoded as the Word will be muttered out / compels prayer.
+- 24:49 “so that you will not can take your mind off to look at what Jesus did to sin” — decoded by sense: so you do not take your mind off what Jesus did to sin.
+- 25:24–25:45 caterers/rice-block illustration — “cup… mold it like a block” decoded as moulded rice on a plate; Leviticus = summary block, Deuteronomy = scattered/expansion.
+- 27:13–27:19 “I don't give you permit to rob, that we don't burn candle, we don't sell holy fire to you, no akachi” — partly unintelligible; draft has one [unclear] for the first item, keeps candles/holy fire, drops “akachi” (possibly a local item name). This is the sole [unclear].
+- 27:24 “they are escaping you to go to a place” — decoded as “taking you to a place.”
+- 27:44–27:58 philosophers/Gnosticism/Big Bang — “ba ba ba gnosticism,” “every matter contains sin,” another bang to remove sin; kept as preached, wording smoothed.
+- 28:47–28:53 “he's up Christ is what? Abraham's seed… whatever that seed” — decoded by sense.
+- 29:55 “first point of point of contact of thought” — decoded as first point of contact in thought.
+- 30:37–30:39 village chief: “you hear people shout. He say he say” — response wording unintelligible; draft keeps “you hear people shout.”
+- 30:58 “we assume by faith all let's not leave assumption” — decoded as “by faith we know God hears us.”
+- 32:06 “Up to 78%” — retained as spoken (illustrative figure).
+- 32:30 “If you eat egg, you have committed sin” — retained verbatim in sense; no Mosaic law identified, possibly mis-hearing (e.g. a food item) — flag for audio check before quoting.
+- 32:52–34:04 toilet/WC/paddle passage — “spatula” decoded as paddle (Deut 23:13 KJV “paddle”); “before you poo you have to dig a ground,” “kill fowl” if touched, “double see today” (33:?? “Then we double see today. You see it there”) decoded by sense: today you see it there.
+- 34:25–35:15 menstruation passage — “once your message starts” decoded as “once your period starts”; stick/plate/fowl details kept as preached.
+- 35:30 “Holy Ghost arrest and arrest our enemy for that” — dropped as an example of familiar blessing/devil verses; sense retained.
+- 37:48 “the ionios zoe” — decoded as aionios zoe, eternal life.
+- 38:04–38:14 order of law/sin/death in that sentence is tangled in the captions; draft follows his stated sequence (law nailed → made sin → died) from 37:02–37:22.
+- 39:03 “discharge arrest warrant of death” — decoded as “the warrant of death.”
+- 39:18 teacher says “Colossians 2:15” but NLT text read is 2:14 — mislabel noted above, not reproduced as a reference in draft.
+
+## Uncertain decodes (timestamped)
+- 40:08 "DPP and all of that" — other translation names garbled; rendered generically as "another translation".
+- 40:30 "A warrant at church is the root of paper" — decoded "a warrant of arrest is a piece of paper".
+- 41:00 "the professor of the law" — kept as spoken (his word for Moses as lawgiver); could be "professor" by intention.
+- 42:13 "he was made sick" — decoded "made sin" (2 Cor 5:21 sense; repeated 50:54 "made seen" = made sin).
+- 42:25 "He was roasted to the intent that he was beyond recognition" — decoded "marred beyond recognition" (Isa 52:14).
+- 43:48 "if you are told that their units we have already preserved them" — decoded "their immunity has already preserved them" (immunisation illustration).
+- 44:34 "But the goal is to obey that rule" — decoded as the goal of the law; wording uncertain.
+- 45:12 "sleep and sleep and sleep and rest" — rendered "sleeps and rests".
+- 46:38 "He ate pepper soup with the disciple" — kept as spoken (post-resurrection eating; cf. Luke 24:42–43 fish).
+- 47:19 "our stained soul" — Passion reading as captioned; actual Passion text differs, kept as read.
+- 48:02 "a yes thing for a dirty lifestyle" — decoded "a licence for a dirty lifestyle" (cf. 43:01 licence to sin).
+- 48:23 "He He say yes stick" — garbled; omitted, sense carried by "what Jesus did was once and for all".
+- 49:09 "a unit or unit of the calling" — rendered "that unit of the calling".
+- 51:17/51:35 "expiration" — decoded "expiation" (paired with propitiation).
+- 52:10–52:14 "Bread Oh, sister Monica, don't I know..." — garbled example of sin-conscious talk; rendered generically.
+- 52:56 "Bongwe Clement" — decoded "Borngreat Clement".
+- 54:04 "I'm doing a CGC so that you can understand" — decoded "explaining it in a simple way"; acronym uncertain.
+- 54:48 "I made her to pour herself" — garbled; omitted, sense from "I made her to commit fornication".
+- 55:26 "Mana mana mana Look yes yes what yes" — exclamations omitted.
+- 55:34 "So Jesus took himself book" — decoded "Jesus took it Himself".
+- 57:54/58:06 "Santos" (soul hanging; David entered Santos) — uncertain term, possibly a coined name for the realm/state; rendered "that state/realm" without the word.
+- 58:27 "lie him and give him to service him" — decoded "gave her to him to serve him" (Abishag).
+- 59:29 "'Grand Solomon.' Instead of that one" — decoded "Crown Solomon, instead of that one they were waiting for".
+- 59:37 "Talking about Aliko Dangote" — stray garble/fragment; omitted as unintelligible in context.
+- 59:40 "the soul of man can be a tone in the realm of the blood" — decoded "can be held in the realm of the blood".
+- 01:00:14 "fit into your genomes" — rendered "genome" (singular), kept as spoken concept.
+- 01:00:41 "I'll come out. Obasanjo went to that" — decoded "Obasanjo went to that seat".
+- 01:02:23–01:02:29 decree/devil fragment before singing — garbled; omitted with the skipped declaration/singing block.
+- 01:03:23 "days of all great and remember" / 01:03:31 "days of pleasant and cheesy" — singing garble, in skipped block.
+- 01:04:20 "Tell them I'm completing him" — garble in skipped confession block.
+- 01:04:50 "Who are missing Canister here? IS I YA YA YA YA" — garble/exclamations in skipped block.
+- 01:07:07 "if you need season" — garble in skipped testimony block.
+- 01:09:02 "all their to accuse us" — supplied "authority" (Passion: "all their authority to accuse us").
+- 01:09:58 "Let us zoom. You are in agreement" — decoded as picking an example child; "zoom" uncertain.
+- 01:11:51 "knocking off every fear of the knowing" — decoded "fear of the unknown".
+- 01:12:45 "higher than the eating they interrupted the services" — decoded "higher than the service; they interrupted the service".
+- 01:13:23 "more than fresh 13 more than billionaire what is betting tonight" — garble in skipped prophecy.
+- 01:14:43 "more money, more money" — decoded as marine-demon talk garble; omitted.
+- 01:15:19 "she worshiped more Miriam" — decoded "Mami Wata" (marine worship); uncertain, could be a named marine spirit.
+- 01:16:24 "I didn't need to wait John the Baptist and Jesus were arguing" — decoded "John the Baptist and Jesus were not arguing".
+- 01:16:34 "Even when John wanted him to enter choir" — decoded "when John wanted Him to answer".
+- 01:18:10 "these are his one of his strategy" — rendered "one of his strategies".
+- 01:19:08 "spend one hour to cook soup twice and be quiet" — decoded "cook soup, serve it, and be quiet"; "twice" uncertain.
+
+## Uncertain decodes (timestamps)
+- 01:20:22 "Ibagwa people" — place/group name unclear; rendered generically as "people" in body to avoid inventing a name.
+- 01:20:43 "Aku" — kept as spoken (edible termite); he also says "I ate too" (01:20:46), kept.
+- 01:21:29 "1 kg, 1 calorie, all those places" — Kaduna place names unintelligible; rendered as "and other places like that" (Television, Kaduna, kept as heard).
+- 01:24:14 "Pastor Promise" — name as heard; Lagos cultural-Sunday church not named.
+- 01:25:09–01:25:18 jeans/skirt illustration — decoded in substance; "right from primary school they have started messing up" kept as his meaning.
+- 01:28:00 "Salem city in Osuka" — venue name uncertain; body keeps "Salem City" only.
+- 01:29:28–01:29:35 "travelled to Maiduguri… Boundary of Maiduguri that's Adamawa" — geography as spoken is confused; body renders "travelled towards Maiduguri, to the boundary of Adamawa."
+- 01:30:08–01:30:17 "Where is Dave? Is Dave around? Real life… Make two greeters there" — aside to individuals, unintelligible in purpose; omitted as non-teaching aside, north-service point kept.
+- 01:32:07 "An average Jubilant buy Peugeot and Mercedes" — "Jubilant" unclear (older-generation man?); body renders "an average older man."
+- 01:32:40 loud prayer imitation ("OKWOKWOKWOKWO") — rendered descriptively ("hot and loud"), not as a word.
+- 01:32:55–01:33:27 transformer illustration — "drive score and put bone and cross" decoded as skull-and-crossbones warning sign; "if they enter that bed" unclear, omitted; sense kept.
+- 01:38:33–01:38:48 "Angel Santa / Angel Santa Claus / Angel Spider-Man / Angel Uriel… issue with urine" — joke kept in substance, urine pun omitted as untranslatable aside.
+- 01:39:59–01:40:02 demon possessing a tree "We call it Momiri" — name uncertain (possibly a local deity name); omitted from body, tree/market possession point kept.
+- 01:40:27 "a city called Gadarene" — kept as "a city of the Gadarenes."
+- 01:41:26 "Cameroon by Menda" — decoded as Bamenda, Cameroon (uncertain).
+- 01:42:58–01:43:03 "what happened to the feud? He said, 'You must be called on to your office, oh'" — decoded in sense ("what will happen if he preaches?") plus office point kept.
+- 01:43:19 "Andrew for no sleep till daybreak" — pidgin aside, omitted; thirty-minutes announcement point kept.
+- 01:44:00–01:44:06 "Let's form my English. Is there anything like swallow-er?" — kept as "giant swallower" coinage.
+- 01:46:02 "Kuku ke po" — unintelligible aside, omitted.
+- 01:49:44–01:49:49 NIV reader wording "puffed up with idle notions and their own spiritual mind" — kept close to as-read; differs from published NIV.
+
+## Uncertain decodes
+- 01:50:17–01:50:19 "prophesy crazily... manifestation" — rendered "prophesy powerfully, and you see manifestation"; exact adverb uncertain.
+- 01:51:02 place names "Aniocha Okrika" — kept as heard; spelling/identity uncertain.
+- 01:52:59 "Daddy Abraham Oguche" — name kept as heard; spelling uncertain.
+- 01:53:23–01:53:26 "cocking AK... meet those anti" — rendered "cocking an AK and driving home to meet those aunties"; humorous aside, exact wording uncertain.
+- 01:53:29–01:53:31 "good recipient of the world" — rendered "good recipients of the word"; uncertain.
+- 01:53:43–01:53:46 "packed medicine people... bricklayer" — rendered "packed the mason people, the bricklayers"; "medicine" likely "mason".
+- 01:55:21–01:55:25 pepper / "hot pepper" illustration — sense kept; exact phrasing uncertain.
+- 01:56:01–01:56:09 police expenses / "biro and pen" — rendered "biro and paper"; sense clear, wording approximate.
+- 02:00:15 "I hear say evangelist" — rendered "I hear 'Evangelist'"; uncertain.
+- 02:02:31 "h e n s k" spelling joke — rendered generally as spelling it wrongly; letters uncertain.
+- 02:04:24–02:04:27 "left to Salem city, went to P and started a church" — place names unintelligible; rendered "left to another city and started a church" without inventing a name.
+- 02:05:51 "Uzuakoli" — kept as heard; spelling uncertain.
+- 02:06:26–02:06:31 "Malami is challenging... Daddy, this one is replying" — names/references unclear; omitted the unclear names, kept the revival/argument sense.
+- 02:06:40 "UNN gate", 02:07:41 "mosque in UNN", 02:07:51 "the one in the barrack" — kept as heard (UNN, barracks).
+- 02:07:08 "kululu kalala" — rendered "empty talk"; exact phrase uncertain.
+- 02:07:31–02:07:34 "stand in jobs" — rendered "go and stand there"; exact word uncertain.
+- 02:08:00–02:08:05 "God told my GO" examples — rendered "general overseer"; earring/covering details approximate.

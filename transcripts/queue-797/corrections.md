@@ -1,0 +1,139 @@
+# Corrections / uncertain decodes — Queue 797
+Caption quality is uneven: clearest in the first hour, poorest at 02:00–02:40 where fast illustrations, names and asides repeatedly defeat the captions (107 of the 154 [unclear] markers fall there). Scripture quotations were completed to KJV sense; Nigerian-English renderings were decoded in context (curfew/corpers, queuing, senior prefects, Pneuma Domain, showbread, Aso Rock, Jesse). Embellished or conflated retellings and misquotes are flagged in scriptures.md rather than silently corrected in the body. Significant and uncertain decodes by span:
+
+### Span A
+- ~26:43–26:50 "senior preet… preionaries" → decoded "senior prefect… prefects" (school prefect system assisting teachers/principal). Moderate confidence.
+- ~27:02–27:07 "Joshua the servant of Moses God was out of the equation" — kept as spoken; exact intended sense uncertain.
+- ~27:27 "under new domain" → decoded "under Pneuma Domain" (ministry name; high confidence in context).
+- ~27:52–28:13 Jos curfew anecdote: "coffee" → "curfew" (high confidence); "coppers" → "corpers" (NYSC members, high confidence); the local-government place name ("nearby George", 28:08) and curfew hours ("lock down… cease or thereabout", 28:13) unintelligible — omitted rather than guessed.
+- ~31:06 "people cure" → "people were queuing" (also 31:17 "they cure" → "they queued"). High confidence in context.
+- ~31:33–31:38 "Nobody ping you to the call one until your money finish" — partly unintelligible; rendered "Nobody [unclear] you until your money finishes, and they dump you for another reigning person."
+- ~34:34 "in the first six time" → "in the first instance". Moderate confidence.
+- ~37:30 "the word of God will send for you" → "will set [right] for you". Uncertain; bracketed.
+- ~38:48 "how God created souls and products" → rendered "how God created [the sources and the products]". Uncertain; bracketed.
+- ~39:29–39:45 local spring/stream geography: place names unintelligible ("on your way to [unclear]", "flow down to [unclear]"); marked [unclear] in draft.
+
+### Span B
+- 40:27–40:31 "he standed in the springs into what? He ascended the spring" decoded as Psalm 104:10 "He sendeth the springs into the valleys, which run among the hills."
+- 42:18 "not the shine" decoded "not the shrine"; 42:27 "neman syndrome" decoded "Naaman syndrome"; 42:37 "system of health" decoded "system of help"; 42:39 "uncle orderly" decoded "uncle already".
+- 44:51 "auto system" kept as spoken (addiction auto-system of the flesh).
+- 45:34 "genzine" decoded "Gen Z"; 45:52 "him morality fun" decoded "immorality 'fun'".
+- 46:53–47:22 individual counsel and encounter opening garbled ("fast your life… may you not stupidly…", "portion of us", place names "EA") — counsel skipped; place names marked [unclear].
+- 48:09–48:15 scenario change/hijab/grave sequence partially garbled; decoded conservatively with [unclear].
+- 49:26–49:31 destination of night drive unintelligible — [unclear].
+- 50:04 "watered the heels" = hills (Psalm 104:13) throughout; 50:18 "gen" = Genesis.
+- 51:00–51:32 baby-feeding/burp analogy partially garbled ("burge burge", "go and even you can relax", "punish you for 5 minutes"); decoded to meaningful sense, some wording approximate.
+- 51:48 "topology" decoded "typology" (twice).
+- 53:55–54:22 search for "deep beneath" verse garbled ("couch of the team I need" = "deep that coucheth beneath"); 54:31 "You buy Satan" decoded "You bind Satan" (also 54:36).
+- 55:02–55:27 "broomh… Roman Cath… good news Bible the eternity… offer through" decoded as broom / Roman Catholic / Good News Bible / offertory; one word left [unclear]. 55:45 "pentaster" = Pentecostals.
+- 56:17 "is learned for the precious things" decoded Deuteronomy 33:13 "Blessed of the LORD be his land, for the precious things of heaven".
+- 57:02 "return like Jacob with" — object missing in captions, left [unclear]. 57:16 "Call them to. Yes sir. They are lawyer" decoded "they are loyal", preceding phrase [unclear]. 57:40 "That's multiple" left [unclear].
+- 58:04 "begin my message from order 18" — unclear reference, kept with [unclear]; 58:23 "never given up to 100,000 sacrifice" kept as spoken (currency unstated).
+- 58:49 "for the Jew" = for the dew (throughout, dew captioned "Jew/dw/due"); 59:00–59:05 same.
+- 59:21 "bring forth his truth in all season" decoded Psalm 1:3 "bring forth his fruit in all seasons".
+- 1:01:06 "two three" = two trees; 1:01:29 "far and s" = Perez and Zerah; 1:01:38 "to the Jesus there is so" garbled, left [unclear]; 1:01:48 "opera and root" = Orpah and Ruth.
+- 1:02:11 "right church" decoded "right choice".
+- 1:04:38–1:05:02 "heels… take your recite" decoded hills / take your time.
+- 1:05:23–1:05:42 "kibalaha… fruit of the wness… He certain supply" decoded Psalm 104:13 "earth is satisfied with the fruit of thy works"; following phrase partly [unclear]. 1:05:42 "balls" = birds.
+- 1:06:24 "But pray became a millionaire as a result of co" decoded "[somebody] became a millionaire as a result of COVID"; 1:06:28–1:06:34 "co/Kobe" = COVID; 1:06:42 "Sa Saudi Arabian embassy" kept; 1:06:59 "white the expert… taking the exam" decoded whites/expats, running tests; 1:07:06 "became a bigger" object missing.
+- 1:07:27–1:09:24 "have/H/hs" = herb/herbs throughout (Psalm 104:14); 1:08:02 "pick that leaf by bait", 1:08:13 "forcible man that use or killed him", 1:08:21 "first evil man to eat or kazi" — first-herb-eater trial-and-error passage garbled, decoded conservatively with [unclear] (possible food names not guessed).
+- 1:09:12 "created the house" = created the herbs.
+- 1:11:14–1:11:25 "you can just s" cut off, left [unclear].
+- 1:12:56 "bread which threateneth" = strengtheneth (Psalm 104:15).
+- 1:13:41 "jabanket" unintelligible, left [unclear]; 1:13:44 "75 years old woman" kept as [unclear] woman (age doubtful); 1:14:01 "oil of continent" decoded "oil of contentment" (uncertain); 1:14:14–1:14:26 names garbled ("all fuba", "Pubora") left [unclear]; Pastor Emma at 1:14:34 clear.
+- 1:15:17–1:15:24 "they think don't meet you" garbled, left [unclear]; 1:15:39 "if life stay in your religion" kept approximately; 1:15:44 "hack into any prophetic word" kept as spoken.
+- 1:16:37 "from primary to secondary school to ne" — last word cut off, [unclear].
+- 1:17:03 "church is indeed have enough as to succeed" decoded "church indeed has enough to succeed"; 1:17:35 "God funds the church" kept (possibly "furnishes"); 1:17:41–1:17:48 olive-oil company timing/gate passage approximate.
+- 1:18:26 "mean to smell to rub" decoded "means to smear, to rub" (also 1:18:41–1:18:44); 1:18:32 "spring on your hand" decoded "sprain"; 1:18:34 "aoniki" = Aboniki.
+- 1:19:08 "horn of a unicorn" kept as preacher's phrase.
+
+### Span C
+- 01:25:54 "This is yinka and bong generation" — sung line, skipped; wording uncertain.
+- 01:26:16 "don't settle in J[os?]" and the "10 months / 10 naira" prophecy segment — garbled; skipped as personal prophecy.
+- 01:27:40 "blind Bimians" decoded as blind Bartimaeus (confirmed by reuse at 01:41:58 "the BLAMMIANS came 5 minutes late").
+- 01:30:01 "your pron of contact" = "your point of contact"; "printing press first bread" uncertain, kept as decoded.
+- 01:30:33 "sir doc" — unclear aside, omitted.
+- 01:32:28 "I wish she..." — fragment, omitted.
+- 01:35:22 "how Mimi restaurant fed professor here... Am I a wed?" — restaurant illustration partly garbled; kept with [unclear]; "Amala and a wedding" decoded as amala and ewedu.
+- 01:37:25 "kitchen straight indo me" decoded as "kitchen straight: anything I see, I must boil it"; "fist your head" = "lift your head."
+- 01:38:16 "sick and be basted" — [unclear] in draft.
+- 01:38:43 "no scomia impression" decoded as nosocomial infection (he defines it: sickness incurred caring for the sick).
+- 01:42:33 "Satan waste his vein" decoded as "Satan wastes his effort."
+- 01:43:39 "bread will sustain healing faster" — kept near-verbatim; sense uncertain.
+- 01:45:17–22 "your great grandma attended... man just left at 80 something" — unnamed long-lived minister; kept as decoded.
+- 01:47:30–35 movie scene ("turn that boom... ship say for the har that fell down in carry") — garbled, marked [unclear].
+- 01:50:28 "so admobized in God's word... become [?] for the devil" — coined word uncertain; rendered "so saturated... impenetrable."
+- 01:51:16 "clam bike" = "climb a bike"; 01:51:36 "baselading" = backsliding.
+- 01:54:04 "It ste the remma" = "It stirs the rhema."
+- 01:55:50–01:56:21 "traveling secretary... the suggestes... suffering from logo logois" — partly garbled; rendered with [unclear].
+- 01:56:50–01:57:22 Kaduna holiday-job anecdote — several fragments uncertain ("my hand cut for me"), marked [unclear] where needed.
+- 01:57:32 "they buy you pop and orange" — "pop" uncertain, marked [unclear].
+- 01:57:51–01:58:08 "God have not been given... Lucifer he didn't collect his own gift" — garbled, kept with [unclear].
+- 01:59:39 "evangelical shop... Papa Kenyon we buy say and we chop this one for this one... buy our [garri]" — partly uncertain; "one model of beans" decoded as one mudu of beans.
+
+### Span D
+- 02:00:17–02:00:22 "they bought Tony just to support it" — item bought to support kerosene/boiler unclear.
+- 02:01:24–02:01:28 "the Holy Ghost is here to hand where you are… money in charge to come" — unclear, partly omitted.
+- 02:03:56–02:04:08 names in money confession ("cheesy has money so has money please has money") — names unclear, marked [unclear].
+- 02:05:38–02:05:47 "give certain talk… with bread they eat is au" — unclear.
+- 02:06:03 "food inside the cannob" — unclear (canopy?).
+- 02:07:12 "He took another point" — unclear.
+- 02:07:33–02:07:45 "make our you know… no and no lift you before you get to the hill" — unclear.
+- 02:07:51 "Even rich dance first" — unclear.
+- 02:08:02–02:08:15 children's rhyme "A is for…" — second word unclear (echo?).
+- 02:08:57 "or leg hang forth" — unclear ailment.
+- 02:09:19–02:09:42 "Ze who is cheating us at home… pastor was not on it" — person's name unclear.
+- 02:09:58–02:10:18 "you the grace… atmosphere of quar[rel]… words are alive, they don't die, they perhap…" — partly unclear.
+- 02:11:05–02:11:12 "slim like Kalista… yokozuna… your soul is your oonising" — names/word unclear (yokozuna = sumo rank, confident).
+- 02:13:05 "rush tom city" — place unclear.
+- 02:13:57 "you enter Santos" — unclear (sanctuary?).
+- 02:14:48 "learn that from my mom in the heart" — unclear phrase.
+- 02:15:16 "give him no room in your hand for forbidden" — unclear.
+- 02:16:20 "put something on viral there" — unclear (bookmark?).
+- 02:16:43 neighbour "Hey Mark" — name uncertain.
+- 02:17:01–02:17:05 "in their church they are pastor the wrong man" — unclear.
+- 02:19:25 "10% go out to India" — unclear destination word.
+- 02:19:51 "form of fumement… merment" — decoded merriment for second; first unclear.
+- 02:20:08–02:20:15 "I'm pissing it… I watch it for you" — decoded "piecing it"; tail unclear.
+- 02:21:05–02:22:00 Peace bus Abuja–Enugu, Lokoja restaurant, driver/beer anecdote — many words unclear; gist retained.
+- 02:22:14 "we call you miss" — decoded "mixture" (confirmed 02:22:18).
+- 02:22:39–02:22:44 "uncle is not… cigarettes… slow charge" — unclear.
+- 02:24:34 "You don't messy prayer" — unclear verb (decoded gobble from context).
+- 02:25:29 "missing of all this parag" — unclear (paraga = local gin mixture?).
+- 02:25:38–02:25:44 place name "Aloo" twice — unclear.
+- 02:26:08–02:26:23 "give them the prophet, I miss maraga… I call dongo" — unclear.
+- 02:26:57 "let daddy measure my case" — unclear verb.
+- 02:27:29–02:27:35 woman with issue of blood paraphrase tail unclear.
+- 02:27:49 "fire and patrol don't meet" — unclear.
+- 02:27:59–02:28:02 "time apostolic technology, we come to…" — unclear, sentence incomplete.
+- 02:28:16–02:28:50 roots/cigarette/ego/koloss quick-charge passage — several words unclear.
+- 02:30:20 "only carrying G" — unclear.
+- 02:30:39–02:30:43 "started his gaga, he's still doing gar" — unclear.
+- 02:31:11–02:32:22 Agege bread passage — "Agege" decoded from "a bread" (Lagos context, confident); foam/bathing bread, "in a later", butter-seller details partly unclear.
+- 02:32:43 "Versading is a function of what? Weak heart" — subject unclear.
+- 02:34:37–02:34:40 "Let preaching first… city of Bong Grace" — Acts 19:20 decode, partly unclear.
+- 02:35:22–02:35:48 leaving-church/hate passage — partly unclear.
+- 02:36:11–02:36:20 "bread is no… heart is not spent… died to serve" — decoded "died to self", uncertain.
+- 02:36:40–02:36:44 "lost a better to all the men" — unclear.
+- 02:37:03 "your pasing will be a surprise to Satan" — unclear.
+- 02:37:40 "Thou come when the human spirit is lean" — opening unclear.
+- 02:38:07–02:38:24 "no walls to brood upon… word is bent… buy pent" — decoded words/paint (painter metaphor, confident in gist).
+- 02:38:33–02:38:49 "any [screaming] Mama… do go for that one" — unclear.
+- 02:39:27 "they will know the roof" — unclear (the rule?).
+- 02:39:49 "isospia" — decoded azoospermia (medical, man releases but no seed; confident).
+
+### Span E
+- 02:40:00–02:40:06 — "enough word and there is a tearing the holy spirit doesn't see what to ste": decoded as "There is a steering. The Holy Spirit does not see what to steer…" (steer/steering fits the following "the more easily he steer you"). Opening words before "enough word" belong to the previous span.
+- 02:40:29–02:41:03 — Mock-prophecy illustration largely unintelligible ("change her name to dash to the man of God… many bo… people with…"); skipped as prophecy-to-individual illustration rather than guessed.
+- 02:41:24–02:41:34 — "no word energy, your tongue roll and become like a fulltime language": "fulltime" is unclear (possibly a fixed/patterned language); kept as "[unclear] language" in the draft.
+- 02:41:44–02:41:47 — "God is jacking you to dimension": decoded as "God is lifting you to another dimension."
+- 02:42:03–02:42:05 — "Everyday is fought you see in church": unclear; omitted, general point retained from 02:42:05 onward.
+- 02:42:08–02:42:16 — Names/descriptions of individuals ("handsome oishi… husband of gold") unclear; skipped as audience banter.
+- 02:42:25 — "compliment to one another": decoded as "complement one another" (fits "church is not a place of comparison").
+- 02:42:39–02:42:42 — "buying you shama from couples you guys were dating": decoded as "buying you shawarma when you people were dating" (Nigerian context; school-fees feeding follows). Moderately confident.
+- 02:43:31–02:43:43 — "shoe bread" = showbread (twice); "the Hebrew transl…" fragment truncated/unclear and omitted.
+- 02:45:36–02:45:39 — "in the Asurok": decoded as "in Aso Rock" (Nigerian presidential villa; Saul jokingly called "President Saul"). Moderately confident.
+- 02:45:47–02:45:52 — "expecting money from giving to Ash": final word unclear; kept as "[unclear]" in the draft.
+- 02:45:54–02:46:01 — "the seat his seat was bought by Jason for": decoded as "David's seat was bought by Jesse for him" ("Jason" = Jesse, named just before).
+- 02:46:59–02:47:04 — "the higher apostolic network. We are highly apostolic here": announcement/banter, skipped.
+- 02:47:40–02:47:47 — "on your knees. Come sit down covering his robo": unclear offering-stage instruction; skipped.

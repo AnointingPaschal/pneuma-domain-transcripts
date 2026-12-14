@@ -1,0 +1,105 @@
+# Notable Points — Jordan, Jericho and the Giants
+Apostle Borngreat Clement · Uploaded 20 September 2026 · Preaching 49:27 – 03:27:42
+
+## Points
+- **A solution centre** — When God gathers His people it is for restoration; the church is not a place to show knowledge and puff up, but a solution centre, and life is spiritual.
+- **No manipulation** — Come with a straight heart: no manipulation, no fake prophecy, no deception of members, and do not merchandise the gift of God, for it is God who lifts men.
+- **Holy craft** — Beyond church religion there is a technology of the spirit: the gift of working of miracles is worked out, sometimes gradually, until stubborn cases adjust to where they should be.
+- **Religion around encounters** — The problem of the church is that it creates religion around encounters instead of moving on with God.
+- **Jordan, Jericho and the giants** — From Numbers 33, every Jordan is close to Jericho: crossing into the promised land does not end the battle, for giants, walls and inhabitants still have to be dealt with.
+- **God provided; now you produce** — In Egypt and the wilderness God provided manna, water and covering, but in the promised land the believer produces results; the sound you produce attracts God.
+- **You are the sign** — In the old covenant they were for signs and wonders; in the New Testament you are the sign and the wonder, so stop asking God to come and do something.
+- **Root out, then plant** — Apostolic ministry pulls down and roots out, but must also plant and build, otherwise people cycle back for deliverance every month.
+- **Drive out the inhabitants** — Negative friends, old mentalities and high places still sending signals into your land must be driven out; destroy their pictures means deleting the mentality in the mind.
+- **No Egypt in the promised land** — You cannot be in the promised land and still be thinking of the garlic and cucumbers of Egypt; the wilderness mentality carried into marriage and life must go.
+- **Talk in Zion** — The communication of your faith becomes effectual by acknowledging every good thing in you in Christ Jesus; saturate your atmosphere with words until the clouds empty themselves on you.
+- **Position over condition** — Let the weak say, I am strong: your condition always opposes your position, so keep confessing that you are the righteousness of God in Christ Jesus until the confession bursts down to earth.
+- **Construct your future** — When you are born again you have entered a promised land, and there you use your mouth to construct your future instead of rehearsing lack.
+- **Charge yourself** — You can charge yourself at home before you go to the office; men ought always to pray, not from fear, but to keep the charge stored for Jericho and the giants.
+- **Jordan changes a man** — No man crosses Jordan and remains the same: Jacob left with a rod and crossed with a staff, leaning after the encounter; until your rod becomes a staff, do not preach.
+- **A place of announcement** — Jordan is a place of encounter and announcement: Jesus met John there and His ministry began, and after forty days He returned in the power of the Spirit.
+- **Pick up the mantle** — Mantles are not handed over; Elisha picked up what fell to the ground, because joining, serving and partnering — not tapping anointing in a programme — is how a mantle is received.
+- **Do not waste the anointing** — Invest love, strength and resources in the right people at the right time; many have wasted anointing on people who later fought them.
+- **Jordan is a starting point** — Jordan is a landmark, a desert and a starting point, a place where God shows a man his inheritance on this side — and a man can die there if he settles.
+- **Thoughts at Jordan** — The thought that you should be more than this is God keeping you at Jordan for alignment and crossing; do not move it into regret, envy or depression.
+- **Honour the source** — The waters of Jordan came down from above; be sensitive to the people and things that got you there, for cutting off the source dries up the flow.
+- **Jericho: view and retreat** — Jericho is a place of viewing and recreating vision, where a new strategy is received; the method that worked in one season cannot work in the next.
+- **Fellowship forms mindset** — Faith comes by hearing, and you become who you fellowship with and listen to; eat the DNA of fathers rather than feeding on what forms a witch's thinking.
+- **Spy the future in prayer** — Jericho is a phase of monitoring and preservation: send yourself out to spy the future in the prayer of inquiry, and pray through before you move.
+- **The scarlet cord** — Rahab's scarlet cord, symbolising the blood of Jesus, preserved her portion of the wall; your temple, business and marriage should not collapse.
+- **Bring out the woman** — Joshua said to bring out the woman, and calling her "woman" removed her past as a barrier; the gospel brings the boy out of Yahoo and the lady out of hookup.
+- **Grace in the genealogy** — Rahab, Ruth, Tamar and the wife of Uriah stand in the line of Jesus: He came through a flawed family line, so you need not partake of your family pattern.
+- **Eternal life is real** — Grandmothers in their seventies, retired but not tired, still singing in the choir, are proof that eternal life shapes a person up; we do not get old here.
+- **After Jericho, beware** — Jericho fell by angelic assistance, then pride entered; a small Ai brought a cheap battle, and the Gibeonites came disguised to deceive Israel into covenant — be careful when you begin to rise.
+- **The giants** — In the giants' world size is the giant's advantage and Satan magnifies the problem to isolate you, but in our realm the size of David is our advantage; giants are handled by renewing the mind until God is bigger on the inside and the giant looks small.
+- **Start it** — Anything God wants you to do in the promised land already has people there — pharmacy, boutique, law; go anyway, because He goes with you, and anything you want to start, start it.
+
+## Scripture references
+- Numbers 33:50–52
+- 1 Samuel 17:45–47
+- Exodus 13:21–22
+- Deuteronomy 8:4
+- Acts 3:6
+- Isaiah 8:18
+- Jeremiah 1:10
+- Numbers 11:5
+- Philemon 1:6
+- Psalm 136:1
+- Ecclesiastes 11:3
+- Mark 11:23
+- Joel 3:10
+- 2 Corinthians 5:21
+- Romans 8:28
+- Romans 8:37
+- 1 John 4:4
+- Luke 10:19
+- Colossians 3:3
+- Luke 18:1
+- Genesis 32:9
+- Colossians 4:17
+- Genesis 32:10
+- Matthew 3:16–17
+- John 2:9–11
+- Luke 4:14
+- 2 Kings 2:9–10
+- 2 Kings 2:12
+- Numbers 32:19
+- Joshua 3:13
+- Joshua 1:8
+- Joshua 5:13–15
+- Romans 10:17
+- Acts 10:10
+- Ephesians 5:18
+- Joshua 2:1
+- Joshua 2:18–21
+- Joshua 6:17
+- Joshua 6:22–23
+- Matthew 1:5–6
+- Genesis 19:36–38
+- Ruth 4:9–10
+- Genesis 38:27–29
+- 1 Corinthians 6:19
+- Ephesians 1:18
+- Joshua 7:4–5
+- Joshua 9:3–6
+- Romans 12:2
+
+## Key quotes
+- "When God gathers us, it is for restoration."
+- "Do not merchandise the gift of God."
+- "The problem the church has is that we create religion around encounters."
+- "Every Jordan is always close to Jericho."
+- "You are not for signs and wonders; you are the sign and the wonder."
+- "You cannot be in the promised land and be thinking of the garlic and the cucumbers in Egypt."
+- "Your condition and your position are not the same."
+- "When you are born again, you have entered a promised land. There, you use your mouth to construct your future."
+- "No man crosses Jordan and remains the same."
+- "Until your rod becomes a staff, don't preach."
+- "Men don't hand over a mantle; you pick it from the ground."
+- "Jordan is a landmark and a desert, a starting point."
+- "Jericho is a place of viewing and recreating vision."
+- "In your Jericho moment, spy the future in prayer."
+- "I know eternal life is real."
+- "In our own realm the size of David is our advantage."
+- "Anything God wants you to do in the promised land, there are people who are already there."
+- "Anything you want to start, from today, start it."

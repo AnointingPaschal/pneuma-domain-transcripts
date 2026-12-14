@@ -1,0 +1,98 @@
+# Notable Points — Expository Study of the Book of Ephesians
+Apostle Borngreat Clement · Uploaded 24 September 2026 · Preaching 00:00 – 01:49:33
+
+## Points
+- **Left their first love** — The Ephesian church left its first love, and churches now focus on buildings, cathedrals and fundraising instead of putting the word of God in people's hearts, with no teaching, no discipleship and no love; Paul wrote to get their devotion back.
+- **A demon-centric generation** — This generation is demon-centric, focused on the enemy, with every prayer mostly about the enemy and little focus on strength in Christ, so Jesus is no longer known in the church and the most popular people in the church are pastors and the devil.
+- **Back to the finished work** — The church must come back to the teaching of the finished work of Christ so believers can be equipped; Paul preached this same gospel of the new creation and the whole of Ephesus was converted, unsubscribed from Diana and subscribed to Christ, not by binding the principality but by bombarding minds with the gospel.
+- **Ephesus, a heathen city** — Ephesus was a Gentile commercial city, a centre of hidden activities and of the temple of Diana, as Samaria was a tough heathen city that Philip the evangelist nevertheless entered with Christ.
+- **The Nicolaitan sharing formula** — As in Acts 6, when commotion arose over the sharing of food between Gentile and Jewish widows, the Nicolaitan sharing-formula spirit attacks a growing, rich church through strife over sharing.
+- **Principalities over territories** — Principalities preside over territories and cities, seen in the character of Lagos, Onitsha, Enugu, Benin, Nsukka, the Igala land and the hotels and clubs of his own town; the answer is teaching that penetrates hearts, and destroying high places, not fear.
+- **Timothy at Ephesus** — Paul told Timothy, pastor at Ephesus, to stir up the gift by the laying on of hands and not to fear, for God gave power, love and a sound mind, so he could face the forces in that city.
+- **Ephesians, a bomb for Gentiles** — Paul, apostle to the Gentiles, wrote that we are blessed with all spiritual blessings, accepted in the Beloved, seated with Christ in heavenly places, and must be filled with the Spirit rather than drunk with wine.
+- **Stay where God sent you** — Paul was hailed among Gentiles and arrested in Jewish synagogues because he was not called to the Jews; Peter was apostle to the Jews and Paul to the Gentiles, so focus your strength where God sent you and give by leading, not by comparison.
+- **Stop comparing ministers** — Paul planted, Apollos watered, but God gave the increase; callings differ, and your assignment determines whose dimension you partake of, so do not compare men of God.
+- **Apollos and the twelve disciples** — Apollos had zeal and oratory but limited knowledge, teaching only John's baptism; Paul, a master builder, explained that John pointed to Christ, baptized the disciples in Jesus' name and laid hands on them, and something flowed from his hands, for believers are carriers.
+- **No formula for the Holy Ghost** — Ministering the baptism with the Holy Ghost has no formula: Paul laid hands at Ephesus, but at Cornelius's house the Holy Ghost fell while Peter was yet speaking, so different ministry styles are no cause for fighting.
+- **The school of Tyrannus** — When some were hardened, Paul separated the disciples and disputed daily in the school of Tyrannus for two years, reasoning the Scriptures in love, until all Asia heard the word; that is the opposite of social-media minister-bashing that divides the body of Christ.
+- **Special miracles at Ephesus** — God wrought special miracles by Paul's hands, and handkerchiefs and aprons healed the sick, because Ephesus needed extreme supernatural proof against Diana-worship; evangelism is not grammar alone, power must be demonstrated.
+- **The seven sons of Sceva** — The exorcists adjured spirits by Jesus whom Paul preached, and the spirit answered that it knew Jesus and Paul but not them; they were naked inside, so they were naked outside too, and imitation of a calling you do not have will be exposed.
+- **More than a conqueror** — Amid threats, assassinations and shrine intimidation, the believer is more than a conqueror and the greater One is in him; the name of the Lord Jesus was magnified at Ephesus and fear fell on all.
+- **Burning the curious arts** — Believers confessed their deeds and burnt their occultic books at great cost, and so mightily grew the word of God and prevailed; growth follows renunciation of idols and altars, not raising new ones.
+- **A mobile shrine** — Seated with Christ in heavenly places, the believer is the temple of the Holy Ghost, a mobile shrine carrying God's presence everywhere, nothing left behind in a building or village shrine.
+- **People of the Way** — Jesus said, I am the way, the truth and the life, so Christians were nicknamed the people of the Way, and the stir at Ephesus was about a way of life, not merely a doctrine.
+- **Demetrius and silver shrines** — Demetrius made silver shrines for Diana and the craftsmen had their wealth by this craft; an artist made the images, and craftsmen profit from idolatry while the people get poorer, as with private altars, special crosses and prayer corners today.
+- **No image beside Him** — Israel formed a golden calf and God rebuked it, for we shall not worship any image beside Him; Christianity is the life of God in the spirit, born of the Spirit and led by the Spirit, not wearing a cross.
+- **There are no gods made with hands** — Paul persuaded much people throughout Asia that there are no gods made with hands; there is nothing in a shrine except to those who believe something is there.
+- **An idol is nothing** — We know that an idol is nothing in the world and there is no other God but one; Paul's strength was knowing, not fasting, and perception creates the bondage, for no weapon and no enchantment against the believer shall prosper and all things work together for good.
+- **Fasting and the good fight of faith** — Fasting is for fellowship and bodily benefit, not to defeat an already-defeated Satan; it is a good fight of faith because the end is already determined, and as a man thinks in his heart, so is he, so imagination must complete every dream in victory.
+- **Children taught of the Lord** — Loving Jesus under persecution sows seed into children, even unborn children, and children not now listening will return to their default setting, for our children are taught of the Lord.
+- **Diana's magnificence threatened** — Demetrius warned that Diana's magnificence, whom all Asia and the world worships, would be destroyed; the whole world still worships her in disguise, and shrine threats create fear even in pastors.
+- **Riot, restraint and friends in high places** — The city was filled with confusion and Gaius and Aristarchus were seized, but disciples restrained Paul and chiefs of Asia who were his friends begged him not to venture in; God uses distractions and delays to make believers miss programmed accidents, and believers should have friends in government and every city.
+- **The queen of heaven** — Jeremiah records Israel burning incense to the queen of heaven, the biblical root of the Diana and virgin-goddess worship later mixed into Roman Christianity; the townclerk quieted Ephesus, pointed Demetrius to the courts, and dismissed the assembly, for Paul's men were neither robbers of churches nor blasphemers.
+- **Signs of apostolic ministry** — Signs and wonders follow apostles, with patience with a city until it changes; apostle means sent one, so every believer sent into fashion, tech, banking, transport or street evangelism is on apostolic mission, without faking an office he does not have.
+- **Power to get wealth** — It is the Lord who gives power to get wealth; forefathers' idolatry cannot stop a new creation's prosperity, for mentality and ignorance are the issue, and wealth is for sponsoring the gospel.
+- **No fear of death** — In Adam all die and in Christ all are made alive; Christ the firstfruits will put down all rule and authority and destroy the last enemy, death, and the last Adam is a life-giving spirit from heaven, so believers stay to win souls and disciple rather than escape.
+- **Fighting with beasts at Ephesus** — Paul fought with beasts at Ephesus, Demetrius and such men and the forces over the land; persecution is part of the journey and not a big deal.
+- **Saints are living people** — Paul wrote to the saints at Ephesus, living, consecrated, set-apart people, hagios, not dead people; the church in Ephesus was one hundred percent Gentile, Paul wrote to restore its devotion against the system, and the study resumes at Ephesians 1:1 next week.
+
+## Scripture references
+- Revelation 2:4
+- Acts 8:5
+- Acts 6:1–3
+- Acts 19:19–20
+- 2 Timothy 1:6–7
+- Ephesians 2:6
+- Ephesians 1:3
+- Ephesians 1:6
+- Ephesians 5:18
+- Acts 14:11–13
+- 1 Corinthians 3:6
+- Exodus 23:2
+- Acts 19:1–7
+- Acts 10:44–46
+- Acts 19:8–10
+- Acts 19:11–12
+- Acts 19:13–16
+- Romans 8:37
+- Acts 19:17–18
+- 1 Corinthians 6:19
+- Acts 19:21–23
+- John 14:6
+- Acts 19:24–26
+- Exodus 20:4–5
+- John 3:6
+- John 4:24
+- Romans 8:14
+- 1 Corinthians 8:4
+- Isaiah 54:17
+- Numbers 23:23
+- Romans 8:28
+- 1 Timothy 6:12
+- Proverbs 23:7
+- Isaiah 54:13
+- Acts 18:19–21
+- Acts 19:27–41
+- Jeremiah 44:17–19
+- Acts 5:15
+- Mark 16:15–16
+- Genesis 18:2
+- Deuteronomy 8:18
+- 1 Corinthians 15:21–26
+- 1 Corinthians 15:45–47
+- 1 Corinthians 15:32
+- Ephesians 1:1
+
+## Key quotes
+- "The church must come back to the teaching of the finished work of Christ, so that believers can be equipped against this thing."
+- "Paul did not bind the principality; rather, he bombarded their minds with the gospel."
+- "Ministering the baptism with the Holy Ghost has no formula."
+- "If you see the same problem solved with different methods, God does not like formula."
+- "They were naked on the inside, and he had to also naked them on the outside."
+- "You are now a mobile shrine of the Holy Ghost."
+- "This Paul hath persuaded and turned away much people, saying that they be no gods, which are made with hands."
+- "We know that an idol is nothing."
+- "If you are fasting and the aim is to defeat who has been defeated, you are fighting a bad fight."
+- "It is not just a fight; it is a good one, because the end has been determined."
+- "Saints are not dead people; they are living."
+- "Paul wrote to them to get their devotion back, as against the system."

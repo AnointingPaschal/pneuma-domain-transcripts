@@ -1,0 +1,107 @@
+# Notable Points — Jordan, Jericho and the Giants
+Apostle Borngreat Clement · Uploaded 14 September 2026 · Preaching 30:19 – 02:33:41
+
+## Points
+- **Your response is your preparation** — Faith is a response to what is preached; neither a true man of God nor those using diabolic power can do magic to get a person blessed, so speaking in tongues and stirring the spirit prepare the hearer to receive the word.
+- **Know the boundary of your calling** — Every assignment has a template and a jurisdiction; an evangelist cannot do everything, and fulfilment comes in alignment with the area God actually gave you, not in copying another man's programme.
+- **Marriage is sacrifice** — Marriage and parenting are responsibility, not blame and excuses; a wrong idea of marriage, and a thousand and one excuses like the man at Bethesda who had no one to help him, will make a person fail.
+- **Jordan, Jericho and the giants** — The subject is a typology of God's system around our lives: Jordan the boundary, Jericho the wall and intelligence, and the giants the excuses, mindset and attitude that must be faced inside the promised land.
+- **Entitlement versus appreciation** — Suitors and opportunities are everywhere, but an entitlement mentality welcomes excuses into the mouth — not tall enough, no money, cannot start life this way — and refuses the level God actually sent.
+- **Already in the promised land** — The promised land is not your problem; the day you got born again you were born into it, as Israel entered when they crossed Jordan, so do not pray to be taken to a place where you already are.
+- **The land is occupied** — Numbers 33 commands the inhabitants to be driven out, their pictures and molten images destroyed and their high places plucked down, or what is left behind will vex you in the land; the driving out is you, not Him.
+- **God is always coming** — God came to Abraham in Genesis 15 as shield and exceeding great reward and promised him an heir and the land; that is the gospel of grace, and God needs no hater's permission to bless you.
+- **Graduate from men's opinions** — David chose to fall into God's hand rather than man's, and that activated mercy; refusing what your heart accepted because of how family and friends would see it keeps you governed by men.
+- **Know your jurisdiction** — Ephraim joined to his idols is to be left alone; a minister must discern set-up prayer requests and refuse to waste anointing where God has not sent him.
+- **Delete the pictures** — The inhabitants' pictures are mental pictures of the past, deleted by the renewing of the mind through the word; modern high places, from hotels outnumbering churches to terrorists surveying the land, show what happens when nobody talks.
+- **Financial integrity** — A tithe given to buy access to the minister, or to a governor, was refunded; what do you have that God did not give you, and money must never become a hold over the pulpit.
+- **No promised land is empty** — Every calling already has people in it: pastors before you, shops on the road, tailors in town; the joy is that the Lord led you there, so focus on your work and not on them.
+- **No road is free** — There are bombs and trials on the road to the promised land, illustrated by a young lady's path through school, lecturers, NYSC camp and job-hunting; background and a praying parent clear barriers years ahead, as Papa Hagin's line produced generations of pastors.
+- **Problems prove you have entered** — After Joshua died, Israel still faced Jericho's wall and giants, and Judges 1 shows them asking who should go up first; the problem you are passing through is a symptom of your promised land, not of being outside it.
+- **You are the doer** — In the old covenant God was the doer, bringing Israel out of Egypt with silver and gold; in the New Testament you are the doer and you are the miracle you need, so produce one.
+- **Cooperation, not gossip** — Judah called Simeon to fight with him in his allotted territory and promised to go with him into his; brethren once fought together in agreement instead of individualism and gossip.
+- **Manna ceases, brooks dry** — The manna stopped in the land and Elijah's brook dried up, because a source of blessing may cease when a bigger one is about to open; grow, or become useless.
+- **The good fight of faith** — The New Testament fight is from victory, not for victory, laying hold on eternal life already given the moment you believed John 3:16; fight in the light, not in darkness, and partner with the Christ in you, for Moses and the rod are not at Jordan.
+- **Disciples, not dependence** — The goal is to make disciples of all nations, not a crowd dependent on one Moses forever; the toddler who takes the spoon and reports her own wee is entering her promised land of maturity.
+- **Christ-consciousness** — Do not give Satan attention in your night prayer; give thanks, for God gives His beloved sleep, and see Jesus in everything rather than magnifying demons.
+- **Activate the supply** — A year of mighty supply requires supplying others first: give, and it shall be given unto you; Paul said "I can do," and Jesus began both to do and to teach.
+- **Capacity and mindset** — The problem in the promised land is not captivity but capacity and mindset, built by study, longer prayer, sowing in the spirit, meditating on Scripture and learning your career.
+- **Satan stripped** — Colossians 2:14–15 shows Christ making a public show of the devil and stripping him as Adam was stripped in Eden; sin may bring a righteous man down, but he rises at once and refuses condemnation.
+- **The language of the land** — The communication of faith becomes effectual by acknowledging every good thing in you in Christ Jesus, and greater is He that is in you than the giant; do not bring Egypt and wilderness talk into the promised land.
+- **Rest is the danger** — After Jericho fell, Israel relaxed and was beaten at little Ai; the place of rest is more vulnerable than the battlefield, so stand firm and love God at all times.
+- **Jericho's intelligence** — The spies passed Jericho's physical gate, but the king's gate watchers detected abnormality spiritually, while Rahab's hook-up intelligence hid them on the roof under the scarlet line; her background became her advantage and her name was linked to Jesus.
+- **What to avoid** — Avoid the inhabitants of the land and their culture, their graven and figured images in your mind, and their high places of gang-ups, conspiracies and petitions; Jesus never walked with sinners, sinners walked with Him, and there is no church without a witch, so keep your boundary and walk in love.
+- **Great and friendly** — You can be great and be friendly: twins knocking for biscuits, lifting people on the road and lifestyle evangelism impact people for years before they come to your God.
+- **Jordan preview** — Jordan is a place of announcement, conversion and upgrade: Elisha returned with the mantle and parted the river, Jesus was baptised there and went into the wilderness forty days, and Rahab's background became her advantage; where you were born should not be your yardstick.
+- **Born again brought you there** — Hardship and rejection are a sign you have landed in your promise; do not pray for the promised land as though it were still to come, for being born again brought you there, and what you need now is wisdom to function there.
+
+## Scripture references
+- John 5:6-7
+- Numbers 33:51-55
+- Revelation 13:8
+- Genesis 15:1-5
+- Genesis 15:7
+- 2 Samuel 24:12-14
+- Hosea 4:17
+- Romans 12:2
+- 1 Corinthians 4:7
+- Galatians 3:1
+- Judges 1:1-3
+- Genesis 15:13-14
+- Mark 11:23
+- Exodus 13:21-22
+- Exodus 16:4
+- Exodus 17:6
+- Luke 10:19
+- Psalm 144:1
+- Joshua 5:12
+- 1 Kings 17:7
+- 1 Timothy 6:12
+- John 3:16
+- Matthew 28:19
+- Psalm 127:2
+- Hebrews 2:9
+- Luke 6:38
+- Philippians 4:13
+- Acts 1:1
+- Galatians 6:7
+- Colossians 2:14-15
+- Genesis 3:1
+- Genesis 3:7
+- Genesis 3:10
+- Proverbs 24:16
+- Philemon 1:6
+- 1 John 4:4
+- Exodus 15:3
+- Matthew 2:13-14
+- Hebrews 5:12-14
+- Exodus 14:14
+- Joshua 7:4-5
+- Joshua 2:1-7
+- Joshua 2:15-16
+- Joshua 2:18-21
+- Ephesians 2:6
+- Matthew 1:5-6
+- 2 Corinthians 5:17
+- Psalm 91:1
+- Luke 4:30
+- John 18:4-6
+- Luke 19:3-5
+- John 6:70
+- Ephesians 4:26
+- John 20:21
+- 2 Kings 2:8
+- 2 Kings 2:13-14
+- Matthew 3:13-17
+- Matthew 4:1-2
+
+## Key quotes
+- "Your response is your preparation."
+- "No promised land is empty."
+- "No road to the promised land is free."
+- "In the old covenant, God is the doer; in the New Testament, you are the doer."
+- "In the New Testament, you are the miracle. You are the miracle you need; produce one."
+- "The problem you are passing through now is a symptom of your promised land."
+- "The problem in the promised land is not captivity; it's capacity and mindset."
+- "Jesus never walked with the sinners; rather, the sinners were the ones walking with Him."
+- "You can be great and be friendly."
+- "Being born again brought you there."

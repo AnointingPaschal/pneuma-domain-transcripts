@@ -1,0 +1,86 @@
+# Notable Points — Jordan, Jericho and the Giants
+Apostle Borngreat Clement · Uploaded 13 September 2026 · Preaching 01:45:56 – 04:40:05
+
+## Points
+- **Jordan, Jericho and the Giants** — Part two of a Monday message on transition: Jericho is already the promised land and Jordan is already its boundary, entered unknowingly because Israel expected visible milk and honey.
+- **God still saying** — "And the LORD spake unto Moses, saying" is continuous present tense; do not rush past statements when reading, for God is still speaking to you.
+- **Spy your future** — Moses sent twelve, one from each family, to spy the land before taking it; once in a while take a consecration fast and prophetic prayer of inquiry to spy your future yourself.
+- **Already there** — The promised land is not the problem; the problem is knowing you are already there, for Satan's ministry is to make you pray for what you already have.
+- **Every deliverer passes through Egypt** — It is a system of God; His captivity ministry with you ends the day you cross Jordan, and your duty becomes entering God's training.
+- **Gift becoming government** — Create and allocate yourself to a territory, colonise it and grow with it until the gifting in your life becomes a government; until then you cannot function within your location.
+- **Swallow giants** — In this kingdom believers are not trained merely to fight giants but to swallow them, as the rod swallowed the magicians' rods; to Jordan you cross, to Jericho you bring the wall down, and to giants you swallow.
+- **Battle as symptom** — Your battle is a symptom that you have entered the promised land; difficulty is a sign of entry, not of absence.
+- **Discernment** — Your foolishness is permitted, but discernment is needed to contain it; forgive people, but do not forget what happened, and do not follow a man of God until there is something you see.
+- **Express image** — Jesus is the express image of the Father and the believer is now the express image of Christ; if any man be in Christ he is a new creature, and that is your bus stop.
+- **Stop pleasing God** — The believer is placed inside the Son in whom the Father is well pleased, living inside who pleases Him, rather than struggling by the Levitical route.
+- **Being before doing** — Moses opens with the doer God creating and John with the being Word; the born-again man is a God-being, so be before you do.
+- **Genesis 15: shield and heir** — God is Abram's shield and exceeding great reward, and the heir must come from his own bowels, not Eliezer; your salary is not your source, for the idea and vision come out of you, and character and attitude are seed.
+- **Counterfeit after the word** — Any time a prophetic word comes, Satan brings a counterfeit, as with Sarah and Hagar; do not leave a place before training ends, for the son of the bondwoman shall not inherit with the son of the freewoman.
+- **God speaks your language** — God showed Abram the stars because Abram was a stargazer; He meets people in their schooling and profession, and belief in His word is counted for righteousness.
+- **The unfinished covenant** — Abram drove the vultures from the carcasses, then deep sleep and horror of darkness fell on him and God passed through alone; Jesus finished Abraham's unfinished transaction, for "It is finished."
+- **Vultures and consecration** — Abraham did not leave the sacrifice; consecration keeps the eye on the covenant and drives away what comes for dead things.
+- **Kingdom already within** — Matthew 6:33 was spoken before the kingdom was available within; the believer cannot seek a kingdom already within him by the Holy Ghost, and fellowship comes first.
+- **Christ in you** — Christ in you is the hope of glory, changing the believer from glory to glory; kings come to the brightness of a rising that comes from inner shining and prayer.
+- **Primary calling** — John the Baptist was greatest born of women though no healing is recorded of him; know your primary gift and calling, and do not let the gift work after the Caller has moved on.
+- **Ten against two** — Of the twelve spies, ten carried the law's bad report and two carried faith; Benjamin's five portions picture the new-creation takeover generation.
+- **Speak to the mountain** — Speak to the situation, not to God about the situation; the Lamb was slain from the foundation of the world and the promise of the Father is the Holy Spirit.
+- **Destroy the pictures** — After passing over Jordan, drive out the inhabitants and destroy their pictures: delete the picture and mentality of failure and superimpose the picture of victory, for Jesus made it and gave it to you.
+- **Wisdom higher than anointing** — Prayer brings anointing and study brings wisdom; manual is law and automatic is grace, and all you need is wisdom to manage where you are, not worry over where you are.
+- **By lot, then reaping** — The land was divided by lot, more to the more, but in the New Testament believers reap where they did not sow and enter other men's labours.
+- **Not a comfort zone** — The promised land is not a comfort zone: his own land search cost him most of his campus members, and giants may be called auntie and uncle, come small like Ai, or disguised like the Gibeonites.
+- **Signs follow believers** — Not "man of God" but new creation: signs follow them that believe, baptised into the name, and the name of the LORD is a strong tower where the righteous are safe; walk in love and let your heart be free.
+
+## Scripture references
+- Numbers 13:1–2
+- Deuteronomy 29:5
+- Exodus 7:12
+- Philippians 4:13
+- John 14:9
+- Hebrews 1:3
+- 2 Corinthians 5:17
+- Matthew 3:17
+- Genesis 1:1
+- John 1:1
+- Matthew 20:6
+- Genesis 15:1–14
+- Genesis 16:9
+- Genesis 21:10
+- Job 2:9
+- Luke 16:22–24
+- John 19:30
+- Acts 8:39–40
+- Matthew 17:27
+- Psalm 23:6
+- Matthew 6:33
+- 1 Corinthians 1:9
+- John 8:12
+- Matthew 5:14
+- Colossians 1:27
+- 2 Corinthians 3:18
+- Isaiah 60:1–3
+- Matthew 11:11
+- Genesis 43:34
+- Mark 11:23
+- Revelation 13:8
+- Luke 24:49
+- Colossians 3:11
+- Psalm 119:130
+- Numbers 33:51–52
+- Numbers 33:54
+- Matthew 25:28
+- John 4:38
+- 2 Samuel 5:6–8
+- 1 John 4:4
+- Mark 16:17
+- Proverbs 18:10
+
+## Key quotes
+- "Jericho is already the promised land. Jordan is already the boundary of the promised land."
+- "The promised land is not the problem. The problem is how to know if you are already there."
+- "The ministry of Satan is to make you pray for what you already have."
+- "Every deliverer must pass through Egypt. It's a system of God."
+- "Until that gift becomes a government, you can't function within your location."
+- "Your battle is a symptom that you have entered the promised land."
+- "In our kingdom we are not trained to fight giants. We are trained to swallow them."
+- "To Jordan you cross, to Jericho you bring the wall down, and to giants you swallow."
+- "Don't trouble your mind. All you need is wisdom on how to manage where you are, not worrying over where you are."
