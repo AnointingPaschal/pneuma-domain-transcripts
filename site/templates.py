@@ -71,7 +71,7 @@ PERSON_LD = {"@type": "Person", "name": "Apostle Borngreat Clement",
              "alternateName": "Apostle Borngreat Boniface Clement",
              "jobTitle": "Founder and President, Pneuma Domain Ministry International",
              "image": SITE_URL + "/assets/apostle-borngreat.jpg",
-             "url": SITE_URL + "/preacher.html",
+             "url": SITE_URL + "/preacher",
              "worksFor": {"@type": "Organization", "name": "Pneuma Domain Ministry International"},
              "sameAs": [YT_CHANNEL]}
 
@@ -151,13 +151,13 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 {SPRITE}
 <header class="hd" id="top"><div class="hd-bar">
 <a class="brand" href="/" aria-label="Pneuma DomainTV Messages, home"><img class="brand-logo" src="/assets/pdm-logo.png" alt="" width="40" height="40"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Messages</small></span></a>
-<nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/series.html", "Series", "series")}{nav("/scriptures.html", "Scriptures", "scriptures")}{nav("/preacher.html", "About Apostle Borngreat Clement", "preacher")}</nav>
+<nav class="mainnav" aria-label="Main">{nav("/", "Messages", "home")}{nav("/series", "Series", "series")}{nav("/scriptures", "Scriptures", "scriptures")}{nav("/preacher", "About Apostle Borngreat Clement", "preacher")}</nav>
 <button class="srch-btn" type="button" data-open-search aria-label="Search all messages">{ico("search")}<span class="lbl">Search</span><kbd>Ctrl K</kbd></button>
 <a class="pill p-ink hd-yt" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">YouTube {ico("arrow-up-right")}</a>
 <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 </div>
 <div class="mnav" id="mnav" hidden>
-<a href="/">Messages</a><a href="/series.html">Teaching series</a><a href="/scriptures.html">Scriptures used</a><a href="/preacher.html">About Apostle Borngreat Clement</a><a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a>
+<a href="/">Messages</a><a href="/series">Teaching series</a><a href="/scriptures">Scriptures used</a><a href="/preacher">About Apostle Borngreat Clement</a><a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a>
 </div></header>
 
 <main id="main">
@@ -168,8 +168,8 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <div class="foot">
 <div class="foot-brand"><a class="brand" href="/"><img class="brand-logo" src="/assets/pdm-logo.png" alt="" width="40" height="40" loading="lazy"><span class="word"><b>Pneuma Domain<i>TV</i></b><small>Messages</small></span></a>
 <p>The official home of the messages of Apostle Borngreat Clement on Pneuma DomainTV. Every message in full &mdash; newest first.</p></div>
-<div><h5>Read</h5><ul><li><a href="/">All messages</a></li><li><a href="/series.html">Teaching series</a></li><li><a href="/scriptures.html">Scriptures used</a></li><li><a href="/preacher.html">About Apostle Borngreat Clement</a></li></ul></div>
-<div><h5>Ministry</h5><ul><li><a href="/preacher.html">About Apostle Borngreat Clement</a></li></ul></div>
+<div><h5>Read</h5><ul><li><a href="/">All messages</a></li><li><a href="/series">Teaching series</a></li><li><a href="/scriptures">Scriptures used</a></li><li><a href="/preacher">About Apostle Borngreat Clement</a></li></ul></div>
+<div><h5>Ministry</h5><ul><li><a href="/preacher">About Apostle Borngreat Clement</a></li></ul></div>
 <div><h5>Watch</h5><ul><li><a href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Pneuma DomainTV on YouTube</a></li></ul></div>
 </div>
 <div class="foot-mark" aria-hidden="true">Pneuma</div>
@@ -254,7 +254,7 @@ def real_series(messages):
 
 def srow(m, right=None):
     right = right if right is not None else f'{fmt_date_short(m["upload_date"])} · {fmt_dur_short(m["duration_sec"])}'
-    return (f'<a class="srow" href="/{m["_file"]}"><span class="srow-t">{esc(m["display_title"])}</span>'
+    return (f'<a class="srow" href="/{m["_url"]}"><span class="srow-t">{esc(m["display_title"])}</span>'
             f'<span class="srow-d">{esc(right)}</span>{ico("arrow-right")}</a>')
 
 
@@ -281,10 +281,10 @@ def series_page(messages, data_json, assets_v=""):
             'if(d&&d.tagName==="DETAILS"){d.open=true;setTimeout(function(){d.scrollIntoView({block:"center"})},60)}}o();addEventListener("hashchange",o)})();</script>')
     return shell("Teaching series", body, assets_v=assets_v,
                  description="The preaching of Apostle Borngreat Clement on Pneuma DomainTV, grouped by teaching series — every multi-part teaching with its messages in order.",
-                 current="series", path="/series.html",
+                 current="series", path="/series",
                  json_ld={"@context": "https://schema.org", "@type": "CollectionPage",
                           "name": "Teaching series · Pneuma DomainTV",
-                          "url": SITE_URL + "/series.html", "about": PERSON_LD})
+                          "url": SITE_URL + "/series", "about": PERSON_LD})
 
 
 NT_BOOKS = {"Matthew", "Mark", "Luke", "John", "Acts", "Romans", "1 Corinthians", "2 Corinthians",
@@ -368,10 +368,10 @@ apply();}})();</script>"""
     return shell("Scriptures used by Apostle Borngreat Clement", body, assets_v=assets_v,
                  json_ld={"@context": "https://schema.org", "@type": "CollectionPage",
                           "name": "Scriptures used by Apostle Borngreat Clement",
-                          "url": SITE_URL + "/scriptures.html", "about": PERSON_LD},
+                          "url": SITE_URL + "/scriptures", "about": PERSON_LD},
                  description="Every scripture used by Apostle Borngreat Clement in his teaching, "
                              "with the complete verse and his own explanation of what it is talking about.",
-                 current="scriptures", path="/scriptures.html")
+                 current="scriptures", path="/scriptures")
 
 
 def preacher_page(messages, data_json, assets_v=""):
@@ -406,9 +406,9 @@ def preacher_page(messages, data_json, assets_v=""):
 </section>'''
     return shell("About Apostle Borngreat Clement", body, assets_v=assets_v,
                  description="Apostle Borngreat Boniface Clement, Founder and President of Pneuma Domain Ministry International — biography and ministerial profile.",
-                 current="preacher", path="/preacher.html",
+                 current="preacher", path="/preacher",
                  json_ld={"@context": "https://schema.org", "@type": "ProfilePage",
-                          "url": SITE_URL + "/preacher.html", "mainEntity": PERSON_LD})
+                          "url": SITE_URL + "/preacher", "mainEntity": PERSON_LD})
 
 
 def index_page(messages, data_json, cats):
@@ -438,10 +438,10 @@ def index_page(messages, data_json, cats):
                        f'<span class="ovtitle">{esc(m["display_title"])}</span>'
                        f'<span class="ovmeta">{fmt_date_short(m["upload_date"])} &middot; {fmt_dur_short(m["duration_sec"])}</span></span>'
                        f'<span class="play"><svg viewBox="0 0 24 24"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z"/></svg></span>')
-            cards.append(f'<a class="sk sk-{i + 1}" href="/{m["_file"]}" tabindex="{0 if i == 0 else -1}" aria-label="{esc(m["display_title"])}">'
+            cards.append(f'<a class="sk sk-{i + 1}" href="/{m["_url"]}" tabindex="{0 if i == 0 else -1}" aria-label="{esc(m["display_title"])}">'
                          f'<img src="{esc(m.get("_hires") or m["thumbnail"])}" alt="" decoding="async" {"fetchpriority=high" if i == 0 else ""}>{overlay}</a>')
         stack_data = _json.dumps(
-            [{"href": "/" + m["_file"], "img": m.get("_hires") or m["thumbnail"],
+            [{"href": "/" + m["_url"], "img": m.get("_hires") or m["thumbnail"],
               "title": m["display_title"],
               "meta": f'{fmt_date_short(m["upload_date"])} \u00b7 {fmt_dur_short(m["duration_sec"])}',
               "badge": i == 0} for i, m in enumerate(stack_msgs)],
@@ -466,7 +466,7 @@ def index_page(messages, data_json, cats):
 <p class="lead">Every message of Apostle Borngreat Clement on Pneuma DomainTV &mdash; watch it, read it in full, and search it, with the notable points drawn from each one.</p>
 <button class="hero-search" type="button" data-open-search>{ico("search")}<span>Search messages, notable points, scripture&hellip;</span><kbd>Ctrl K</kbd></button>
 <div class="topics"><span>Try</span>{topics}</div>
-<div class="btns"><a class="pill big p-ink" href="/{latest["_file"] if latest else ""}">Read the latest message {ico("arrow-right")}</a><a class="pill big p-glass" href="#messages">Browse all messages {ico("down")}</a></div>
+<div class="btns"><a class="pill big p-ink" href="/{latest["_url"] if latest else ""}">Read the latest message {ico("arrow-right")}</a><a class="pill big p-glass" href="#messages">Browse all messages {ico("down")}</a></div>
 </div>
 {stack}
 </div></section>"""
@@ -478,7 +478,7 @@ def index_page(messages, data_json, cats):
     # ---- latest rail ----
     rail_cards = ""
     for m in newest[:10]:
-        rail_cards += (f'<a class="rcard" href="/{m["_file"]}"><span class="rthumb"><img src="{esc(m["thumbnail"])}" alt="" loading="lazy" decoding="async">'
+        rail_cards += (f'<a class="rcard" href="/{m["_url"]}"><span class="rthumb"><img src="{esc(m["thumbnail"])}" alt="" loading="lazy" decoding="async">'
                        f'<span class="dur tnum">{fmt_dur_short(m["duration_sec"])}</span>'
                        f'<span class="play"><svg viewBox="0 0 24 24"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6Z"/></svg></span></span>'
                        f'<span class="rbody"><span class="tags"><span class="badge">{esc(m["category"])}</span><span class="badge red tnum">Message {m["display_no"]:03d}</span></span>'
@@ -501,14 +501,14 @@ def index_page(messages, data_json, cats):
         if ms[-1]["upload_date"] != ms[0]["upload_date"]:
             dates += f" &ndash; {fmt_date_short(ms[-1]['upload_date'])}"
         thumbs = "".join(f'<img class="t{j + 1}" src="{esc(m["thumbnail"])}" alt="" loading="lazy" decoding="async">' for j, m in enumerate(ms[:3]))
-        tiles += (f'<a class="tile tint{i % 3}{" wide" if i == 0 else ""}" href="/series.html#{slugify(base)}">'
+        tiles += (f'<a class="tile tint{i % 3}{" wide" if i == 0 else ""}" href="/series#{slugify(base)}">'
                   f'<span class="tthumbs">{thumbs}</span>'
                   f'<span class="tbody"><span class="tag">Series</span><h3>{esc(base)}</h3>'
                   f'<span class="s">{len(ms)} message{"s" if len(ms) != 1 else ""} &middot; {dates}</span></span>'
                   f'<span class="tgo">{ico("arrow-up-right")}</span></a>')
     series_html = f"""
 <section class="sec reveal" id="series"><div class="wrap">
-<div class="rh"><div><span class="tag">Browse by series</span><h2 class="h2">Teaching <em>series</em></h2></div><a class="pill p-line" href="/series.html">All {len(series)} series {ico("arrow-right")}</a></div>
+<div class="rh"><div><span class="tag">Browse by series</span><h2 class="h2">Teaching <em>series</em></h2></div><a class="pill p-line" href="/series">All {len(series)} series {ico("arrow-right")}</a></div>
 <div class="bento">{tiles}</div>
 </div></section>""" if tiles else ""
 
@@ -530,7 +530,7 @@ def index_page(messages, data_json, cats):
 
     # ---- title index: every message title, direct links ----
     trows = "".join(
-        f'<a class="trow" href="/{m["_file"]}"><span class="tno tnum">{m["display_no"]:03d}</span>'
+        f'<a class="trow" href="/{m["_url"]}"><span class="tno tnum">{m["display_no"]:03d}</span>'
         f'<span class="ttitle">{esc(m["display_title"])}</span>'
         f'<span class="tdate">{fmt_date_short(m["upload_date"])}</span></a>'
         for m in newest)
@@ -545,7 +545,7 @@ def index_page(messages, data_json, cats):
 <div class="arch"><img src="/assets/apostle-borngreat.jpg" alt="Apostle Borngreat Clement preaching" width="480" height="520" loading="lazy"><span class="arch-chip">{ico("flame")}Apostle Borngreat Clement</span></div>
 <div class="txt"><span class="tag">About Apostle Borngreat Clement</span><h2 class="h2">Apostle Borngreat <em>Clement</em></h2>
 <p>Apostle Borngreat Boniface Clement is the Founder and President of Pneuma Domain Ministry International, headquartered in Enugu State. His messages on Pneuma DomainTV &mdash; Sunday services, Healing &amp; Prophetic meetings, the Higher Realm Apostolic Network and the Gym-Tonguing conferences &mdash; are available here in full, newest first, preaching only.</p>
-<div class="btns"><a class="pill big p-ink" href="/preacher.html">About the preacher {ico("arrow-right")}</a><a class="pill big p-line" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("arrow-up-right")}</a></div></div>
+<div class="btns"><a class="pill big p-ink" href="/preacher">About the preacher {ico("arrow-right")}</a><a class="pill big p-line" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("arrow-up-right")}</a></div></div>
 </div></div></section>"""
 
     ministry = f"""
@@ -628,8 +628,8 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
         end_note = ("Proofread and corrected sentence by sentence against the recording. "
                     "Preaching only: opening prayers, praises and worship were skipped. "
                     "Words that could not be recovered are marked [unclear].")
-    prev_l = (f'<a href="/{prev_e["_file"]}"><small>{ico("arrow-left")}Previous message</small><b>{esc(prev_e["display_title"])}</b></a>' if prev_e else "")
-    next_l = (f'<a class="next" href="/{next_e["_file"]}"><small>Next message{ico("arrow-right")}</small><b>{esc(next_e["display_title"])}</b></a>' if next_e else "")
+    prev_l = (f'<a href="/{prev_e["_url"]}"><small>{ico("arrow-left")}Previous message</small><b>{esc(prev_e["display_title"])}</b></a>' if prev_e else "")
+    next_l = (f'<a class="next" href="/{next_e["_url"]}"><small>Next message{ico("arrow-right")}</small><b>{esc(next_e["display_title"])}</b></a>' if next_e else "")
     pn = f'<div class="pn">{prev_l}{next_l}</div>' if (prev_l or next_l) else ""
     yt = e["youtube_url"]
     toc = (f'<li><a href="#video" data-toc="video">{ico("video")}Watch</a></li>'

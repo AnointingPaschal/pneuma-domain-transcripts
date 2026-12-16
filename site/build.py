@@ -167,6 +167,7 @@ def main():
     for e in messages:
         e["_slug"] = f"{e['queue_no']:03d}-{slugify(e['display_title'])}"
         e["_file"] = f"messages/{e['_slug']}.html"
+        e["_url"] = f"messages/{e['_slug']}"  # Cloudflare 308-redirects .html -> clean URL; canonical/sitemap/links must use clean
         e["_paras"] = read_transcript(e["transcript_file"])
         e["_refined_paras"] = read_refined(e["transcript_file"])
         e["_points"], e["_quotes"], e["_scripture"] = read_points(e["points_file"])
@@ -279,7 +280,7 @@ def main():
                 "excerpt": e["excerpt"],
                 "youtube_url": e["youtube_url"],
                 "read_min": e["_read"],
-                "detail_page": "/" + e["_file"],
+                "detail_page": "/" + e["_url"],
             }
             for e in messages
         ],
@@ -290,7 +291,7 @@ def main():
     # ---- search index: titles, excerpts, notable points, scripture (lazy-loaded by the palette) ----
     plain = lambda t: re.sub(r"\s+", " ", t.replace("**", "")).strip()
     search = {"v": 1, "docs": [
-        {"t": e["display_title"], "u": "/" + e["_file"], "d": fmt_date(e["upload_date"]),
+        {"t": e["display_title"], "u": "/" + e["_url"], "d": fmt_date(e["upload_date"]),
          "x": e["excerpt"], "p": [plain(x) for x in e["_points"]],
          "s": [plain(x) for x in e["_scripture"]] + [x["ref"] for x in e["_scriptures"]]}
         for e in reversed(messages)]}
@@ -311,7 +312,7 @@ def main():
 
     write(os.path.join(DIST, "about.html"), T.shell(
         "How this archive works", T.about_page(len(messages)),
-        assets_v=v, current="about", path="/about.html"))
+        assets_v=v, current="about", path="/about"))
     write(os.path.join(DIST, "series.html"), T.series_page(messages, data_inline, assets_v=v))
     write(os.path.join(DIST, "preacher.html"), T.preacher_page(messages, data_inline, assets_v=v))
 
@@ -335,7 +336,7 @@ def main():
         for s in e["_scriptures"]:
             key = re.sub(r"\s+", " ", s["ref"].strip().lower())
             entry = by_ref.setdefault(key, {"ref": s["ref"].strip(), "verse": s["verse"], "uses": []})
-            entry["uses"].append({"title": e["display_title"], "file": e["_file"],
+            entry["uses"].append({"title": e["display_title"], "file": e["_url"],
                                    "date": fmt_date(e["upload_date"]), "note": s["note"]})
 
     # ---- merge overlapping references so no verse repeats on the page ----
@@ -445,7 +446,7 @@ def main():
         body = T.detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short)
         dur = e["duration_sec"]
         iso_dur = f"PT{dur // 3600}H{(dur % 3600) // 60}M{dur % 60}S"
-        page_url = T.SITE_URL + "/" + e["_file"]
+        page_url = T.SITE_URL + "/" + e["_url"]
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "VideoObject", "name": e["display_title"],
              "description": (e["excerpt"] or e["display_title"])[:300],
@@ -459,7 +460,7 @@ def main():
                 {"@type": "ListItem", "position": 2, "name": e["display_title"], "item": page_url}]}]}
         write(os.path.join(DIST, e["_file"]), T.shell(
             e["display_title"], body, assets_v=v, scripts=tag("reader.js"),
-            description=e["excerpt"], path="/" + e["_file"], og_image=abs_thumb(e), json_ld=ld))
+            description=e["excerpt"], path="/" + e["_url"], og_image=abs_thumb(e), json_ld=ld))
 
     # ---- robots + sitemap ----
     write(os.path.join(DIST, "_headers"),
@@ -470,8 +471,8 @@ def main():
     write(os.path.join(DIST, "robots.txt"), f"User-agent: *\nAllow: /\nSitemap: {T.SITE_URL}/sitemap.xml\n")
     from datetime import date as _date
     today = _date.today().isoformat()
-    entries = [(u, today) for u in ["/", "/series.html", "/scriptures.html", "/preacher.html"]]
-    entries += [("/" + e["_file"], e["upload_date"]) for e in messages]
+    entries = [(u, today) for u in ["/", "/series", "/scriptures", "/preacher"]]
+    entries += [("/" + e["_url"], today) for e in messages]
     write(os.path.join(DIST, "sitemap.xml"),
           '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{html.escape(T.SITE_URL + u)}</loc><lastmod>{lm}</lastmod></url>\n"
