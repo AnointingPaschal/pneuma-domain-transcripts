@@ -39,7 +39,10 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   homepage quote band were removed. Existing `## Key quotes` data in
   points.md stays in the repo but is not rendered or searched; new
   messages do not need a Key quotes section.
-- Transcribe the full message, then bring out the notable points from it.
+- Transcribe the full message, then bring out the points from it
+  (`points.md` — working/search data only; since 2026-12-17 there is
+  NO points section on message pages, and none in the page contents
+  list. The points text may still feed the search index.)
 - Scriptures used (user instruction 2026-12-12): every message also gets a
   `scriptures.md` integrating every scripture the preacher used in the
   teaching — the reference, the COMPLETE verse text (King James Version,
@@ -60,35 +63,46 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   the union range, so no verse text repeats on the page (user instruction
   2026-12-12: Genesis 1:1, 1:1-2, 1:1-3, 1:2 became one Genesis 1:1-4 card).
   They are NOT rendered inside the message pages (user correction
-  2026-12-12); message pages keep only the plain reference list.
-- Each message page shows, in order: the embedded YouTube video first, then
-  Notable Points, then the message text with a switch between the
-  **Refined Message** (default) and the **Full Transcription**.
-- Refined Message (user instruction 2026-12-14: "Its too raw, even when he
-  sanctioning people.. I just want the messages to be clean.. Keep both the
-  cleaned up message and the raw transcription, so users can be able to
-  switch, cleaned up us default.. Use another word for the cleaned up.."):
-  a filtered, readable version of the teaching made FROM the transcript,
-  in `transcripts/queue-NNN/refined.txt` (plain paragraphs only, no
-  header, paragraphs split at sentence boundaries, more than 5
-  paragraphs). Remove worship/prayer-leading, sanctioning/rebuking/
-  scolding of people, crowd management ("blast in tongues", "lift your
-  voice", "pay attention", sit/stand instructions), announcements,
-  testimonies admin, repetitions for emphasis where they add nothing, and
-  any remaining non-teaching talk. Keep ALL the actual teaching —
-  doctrine, scripture exposition, illustrations, applications — in the
-  preacher's own words and order. Do not add new teaching, do not
-  summarise away substance, do not soften doctrine; only remove the
-  raw/non-teaching material so it reads as a clean message. Every
-  sentence complete and meaningful. Where a transcript is already clean
-  teaching, the refined text may be near-identical minus openings/closings
-  admin. The builder shows the toggle with Refined Message as the default
-  when refined.txt exists and is non-trivial; until a message has one,
-  its page shows the Full Transcription only. Find-in-message and
-  text-size controls work on whichever version is shown. Retroactive
-  generation runs in waves (`pneuma-transcripts-refined`, oldest first)
-  until every message has one; each new batch message gets refined.txt
-  with the rest of its files.
+  2026-12-12); the plain reference list that used to sit under the
+  points section was removed with that section on 2026-12-17.
+- Each message page shows, in order: the embedded YouTube video first,
+  then the message text with a switch between the **Prepared Transcript**
+  (default) and the **Raw Transcript**. There is no points section.
+- Prepared Transcript (user instruction 2026-12-17, replacing the old
+  "Refined Message" of 2026-12-14): a COMPLETE SERMON prepared for
+  teaching from the full transcript, in the user's sermon format (his
+  THE NEW CREATION format; approved samples
+  `work-sermon-sample/sermon-859-v2.md` and `sermon-860-v2.md`).
+  It is not a filtered or shortened transcript and must never be
+  described that way. Structure: CAPS title line, main verse line
+  (`Reference - "verse"`), intro paragraphs, CAPS section headings
+  (WHAT IS... / WHO... / HOW TO...), numbered points
+  (`1. Point Title`) each followed by an indented
+  `- Reference - "verse"` line and a `- explanation` line (or an
+  explanation paragraph), then the closing and a PRAYER section.
+  Every scripture verse quoted is the complete verse text (KJV, via
+  `site/verse_lookup.py`; never from memory). Stored per message in
+  `transcripts/queue-NNN/sermon.md`, starting with header lines
+  exactly:
+  ```
+  Title: <display_title>
+  Teacher: <speaker>
+  Texts: <main text references, e.g. Amos 9:13>
+  ```
+  then a blank line, then the sermon body starting with the CAPS
+  title. The builder parses the header into a sermon header block
+  (Title / Teacher / Texts) at the top of the Prepared Transcript and
+  renders the body formatted (headings, numbered points, verse
+  blocks) — no literal markdown reaches the page. The builder shows
+  the toggle with Prepared Transcript as the default ONLY when
+  `sermon.md` exists and is non-trivial; until a message has one, its
+  page shows the Raw Transcript only, with no toggle, and the
+  old `refined.txt` is NOT shown at all (it stays in the repo as
+  working data only). Find-in-message, text-size and paragraph
+  anchors work in both views. The sermon rebuild runs
+  NEWEST-TO-OLDEST (Q860, Q859, ... down to the first message) until
+  every message has a `sermon.md`; each new batch message gets its
+  `sermon.md` with the rest of its files.
 - Thumbnails (user instructions 2026-12-13): a message whose YouTube
   thumbnail is correct/unique KEEPS that original thumbnail. Only a message
   whose YouTube thumbnail is the SAME image as another message's (shared,
@@ -112,10 +126,12 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   One entry per transcribed message, oldest first. A message appears on
   the site only when it is in this file.
 - `transcripts/queue-NNN/` — per message: `transcript.txt` (cleaned
-  preaching-only text; metadata header, then body — shown as the Full
-  Transcription), `refined.txt` (the Refined Message; see Rules),
-  `points.md`
-  (Notable Points as `- ` bullets and a `## Scripture references` list),
+  preaching-only text; metadata header, then body — shown as the
+  Raw Transcript), `sermon.md` (the Prepared Transcript; see Rules),
+  `refined.txt` (superseded 2026-12-17; kept as working data, never
+  shown), `points.md`
+  (points as `- ` bullets and a `## Scripture references` list;
+  search/working data only, not rendered on the page),
   `scriptures.md` (every scripture used, complete
   KJV verse text + the preacher's explanation; see Rules), `notes.md`
   (preaching start/end, source, caption quality), `corrections.md`.
@@ -123,9 +139,9 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   `--chapter` supported); text cached in `kjv.json` beside the project root
   (re-downloaded automatically if missing).
 - `site/static/app.js` — global behaviour incl. the Ctrl/Cmd+K full-text search palette
-  (reads `dist/search.json`, built from titles, excerpts, notable points and scripture).
+  (reads `dist/search.json`, built from titles, excerpts, points text and scripture).
   `index.js` = home archive/rail; `reader.js` = message page reader tools
-  (incl. the Refined Message / Full Transcription switch).
+  (incl. the Prepared Transcript / Raw Transcript switch).
 - `dist/` — the built site that is deployed to Cloudflare Pages
   (project `pneuma-domain-transcripts`). `dist/messages.json` contains
   ONLY transcribed messages. `dist/messages/` contains ONLY their
@@ -178,8 +194,10 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
   "Showing X–Y of Z messages". Search and category filter work over
   transcribed messages only.
 - Detail page order: title, date below title, speaker/duration/category,
-  embedded YouTube video first, then Notable Points, then the Refined
-  Message (default) / Full Transcription switch. No Key Quotes section;
+  embedded YouTube video first, then the Prepared Transcript (default,
+  when `sermon.md` exists) / Raw Transcript switch; messages
+  without a sermon show Raw Transcript only. No points section,
+  no Key Quotes section;
   no homepage quote band; no homepage "How it works" section (all removed
   2026-12-14).
 - Design: navy #0B1E3A, Pneuma blue #2D72B7, flame red #E21D24, white /
@@ -188,7 +206,8 @@ Live site: https://pneuma-domain-transcripts.pages.dev/
 ## Workflow for each batch
 
 1. Transcribe the next 10 queued messages (preaching only) and write each
-   message's `refined.txt` (Refined Message; see Rules).
+   message's `sermon.md` (Prepared Transcript; see Rules). The sermon
+   rebuild of the existing archive runs newest-to-oldest.
 2. Add their entries to `transcribed.json` and their files under
    `transcripts/queue-NNN/`.
 3. Run `python3 site/make_thumbs.py` — it checks every message's YouTube
@@ -212,7 +231,12 @@ Always regenerate `dist/` with `python3 site/build.py` before pushing.
 ## Public wording rule
 
 The public site never reveals how messages are prepared: no "transcript", "transcribed", auto-caption or
-Whisper wording on any page. The one approved exception (user instruction 2026-12-14) is the exact label
-**"Full Transcription"** for the raw text beside the default **"Refined Message"**. `site/build.py` strips
-bracketed prep notes from message text and **fails the build** if any other such wording reaches `dist/`
-(the site's own domain name and the exact "Full Transcription" label are excluded from the check).
+Whisper wording on any page. The approved public labels (user instruction 2026-12-17) are
+**"Prepared Transcript"** for the complete sermon prepared for teaching (the default view) and
+**"Raw Transcript"** for the complete text exactly as preached (user instruction 2026-12-17,
+superseding "Prepared Message" / "Message As Preached" the same day). Those two exact labels are
+the only "transcript" wording allowed on the public site; ordinary sermon words like "prepared"
+must not false-positive. The old labels "Refined Message" / "Full Transcription" and the
+"Notable Points" section are gone from the public site. `site/build.py` strips bracketed prep
+notes from message text and **fails the build** if any other banned preparation wording reaches
+`dist/` (the site's own domain name and the two exact labels above are excluded from the check).

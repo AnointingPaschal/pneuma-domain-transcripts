@@ -9,8 +9,16 @@ PERMANENT SYSTEM (user instruction):
   oldest first). Each entry points at:
     transcripts/queue-NNN/transcript.txt  (cleaned preaching-only text;
         first block is a metadata header, body follows the first blank line)
-    transcripts/queue-NNN/points.md       (numbered Notable Points, a
-        "Scripture references" list, and a "Key quotes" section)
+    transcripts/queue-NNN/sermon.md       (optional, added 2026-12-17:
+        the Prepared Transcript — a complete sermon prepared for teaching
+        from the full transcript, in the user's sermon format. Starts
+        with Title:/Teacher:/Texts: header lines, then the sermon body.
+        Shown by DEFAULT when present; messages without one show the
+        Raw Transcript only, with no toggle.)
+    transcripts/queue-NNN/points.md       (numbered points, a
+        "Scripture references" list, and a "Key quotes" section.
+        Working/search data only — no points section is rendered on
+        message pages since 2026-12-17.)
     transcripts/queue-NNN/scriptures.md   (optional, added 2026-12-12:
         every scripture used in the teaching, as "## Book C:V" entries with
         the complete verse text in "> " lines, then what the verse is
@@ -73,22 +81,38 @@ def read_transcript(rel):
     return [p.strip() for p in body.split("\n\n") if p.strip()]
 
 
-def read_refined(transcript_rel):
-    """refined.txt beside transcript.txt (user instruction 2026-12-14):
-    the Refined Message — the teaching filtered for reading (worship-
-    leading, sanctioning, crowd management, announcements and other
-    non-teaching talk removed; all teaching kept in the preacher's own
-    words and order). Plain paragraphs only, no header. Returns [] when
-    absent or trivial, so the page shows the Full Transcription only."""
-    path = os.path.join(BASE, os.path.dirname(transcript_rel), "refined.txt")
+def read_sermon(transcript_rel):
+    """sermon.md beside transcript.txt (user instruction 2026-12-17):
+    the Prepared Transcript — a complete sermon prepared for teaching from
+    the full transcript, in the user's sermon format (CAPS title and
+    section headings, main verse line, numbered points each with its
+    verse and explanation, closing and PRAYER). The file starts with
+    header lines exactly:
+        Title: ...
+        Teacher: ...
+        Texts: ...
+    followed by a blank line and the sermon body. Returns
+    {"header": {title, teacher, texts}, "body": str}, or None when the
+    file is absent or trivial, so the page then shows the Message As
+    Preached only (no toggle). The old refined.txt is never read."""
+    path = os.path.join(BASE, os.path.dirname(transcript_rel), "sermon.md")
     if not os.path.exists(path):
-        return []
-    body = open(path, encoding="utf-8").read()
-    body = re.sub(r"\s*\[[^\]]*(?:whisper|caption|transcri|condensed here)[^\]]*\]", "", body, flags=re.I)
+        return None
+    text = open(path, encoding="utf-8").read()
+    text = re.sub(r"\s*\[[^\]]*(?:whisper|caption|transcri|condensed here)[^\]]*\]", "", text, flags=re.I)
+    header, lines = {}, text.splitlines()
+    i = 0
+    while i < len(lines):
+        m = re.match(r"^(Title|Teacher|Texts):\s*(.*)$", lines[i].strip())
+        if not m:
+            break
+        header[m.group(1).lower()] = m.group(2).strip()
+        i += 1
+    body = "\n".join(lines[i:]).strip() if header else text.strip()
     paras = [p.strip() for p in body.split("\n\n") if p.strip()]
     if len(paras) <= 5 or sum(len(p.split()) for p in paras) < 100:
-        return []
-    return paras
+        return None
+    return {"header": header, "body": body}
 
 
 def read_points(rel):
@@ -169,7 +193,7 @@ def main():
         e["_file"] = f"messages/{e['_slug']}.html"
         e["_url"] = f"messages/{e['_slug']}"  # Cloudflare 308-redirects .html -> clean URL; canonical/sitemap/links must use clean
         e["_paras"] = read_transcript(e["transcript_file"])
-        e["_refined_paras"] = read_refined(e["transcript_file"])
+        e["_sermon"] = read_sermon(e["transcript_file"])
         e["_points"], e["_quotes"], e["_scripture"] = read_points(e["points_file"])
         e["_scriptures"] = read_scriptures(e["points_file"])
         e["_words"] = sum(len(p.split()) for p in e["_paras"])
@@ -288,7 +312,7 @@ def main():
     write(os.path.join(DIST, "messages.json"), json.dumps(msgs, indent=2))
     data_inline = json.dumps(msgs, ensure_ascii=False).replace("</", "<\\/")
 
-    # ---- search index: titles, excerpts, notable points, scripture (lazy-loaded by the palette) ----
+    # ---- search index: titles, excerpts, points text, scripture (lazy-loaded by the palette) ----
     plain = lambda t: re.sub(r"\s+", " ", t.replace("**", "")).strip()
     search = {"v": 1, "docs": [
         {"t": e["display_title"], "u": "/" + e["_url"], "d": fmt_date(e["upload_date"]),
@@ -304,7 +328,7 @@ def main():
         assets_v=v, scripts=tag("index.js"), current="home", og_image=og_image,
         description=("Every message of Apostle Borngreat Clement on Pneuma DomainTV, in full — "
                      "Sunday services, Healing and Prophetic meetings, HIRAN and Gym-Tonguing "
-                     "teachings, with notable points and the scriptures he used."),
+                     "teachings, with the scriptures he used."),
         json_ld={"@context": "https://schema.org", "@graph": [
             {"@type": "WebSite", "name": "Pneuma DomainTV Messages", "url": T.SITE_URL + "/",
              "inLanguage": "en-NG", "publisher": T.ORG_LD, "about": T.PERSON_LD},
@@ -485,10 +509,14 @@ def main():
     for root, _, files in os.walk(DIST):
         for fn in files:
             if fn.endswith((".html", ".json", ".js", ".css", ".xml", ".txt")):
-                # "Full Transcription" is the user-approved public label for the
-                # raw text (2026-12-14); every other transcri* wording still fails.
+                # The two user-approved public labels "Prepared
+                # Transcript" and "Raw Transcript" (2026-12-17) are
+                # allowed exactly as written; every other transcri*/
+                # caption/whisper-style preparation wording still
+                # fails. Ordinary sermon words like "prepared" must
+                # not false-positive. The domain name is also excluded.
                 text = open(os.path.join(root, fn), encoding="utf-8", errors="ignore").read().replace(domain, "")
-                text = re.sub(r"Full Transcription", "", text, flags=re.I)
+                text = re.sub(r"Prepared Transcript|Raw Transcript", "", text)
                 hit = banned.search(text)
                 if hit:
                     leaks.append(f"{os.path.relpath(os.path.join(root, fn), DIST)}: ...{text[max(0, hit.start() - 40):hit.end() + 30]!r}")

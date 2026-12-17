@@ -6,10 +6,10 @@
   const P = window.Pneuma || { toast() {}, copy() {}, share() {} };
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  /* Refined Message (default) / Full Transcription toggle: prose is the
-     version currently shown; find + text size act on that version. */
-  const proseRefined = $("#prose-refined"), proseFull = $("#prose");
-  let prose = proseRefined || proseFull;
+  /* Prepared Transcript (default) / Raw Transcript toggle: prose is
+     the version currently shown; find + text size act on that version. */
+  const prosePrepared = $("#prose-prepared"), proseFull = $("#prose");
+  let prose = prosePrepared || proseFull;
 
   /* ---------- progress ---------- */
   const bar = $("#progress"), meter = $("#meter"), block = $("#msg-body");
@@ -47,35 +47,84 @@
     store.set(KEY, size); apply();
   }));
   const ff = $("[data-font]");
-  const setFont = (sans) => { [proseRefined, proseFull].forEach((el) => { if (el) el.classList.toggle("sans", sans); }); if (ff) ff.setAttribute("aria-pressed", sans); };
+  const setFont = (sans) => { [prosePrepared, proseFull].forEach((el) => { if (el) el.classList.toggle("sans", sans); }); if (ff) ff.setAttribute("aria-pressed", sans); };
   setFont(store.get(FONT) === "sans");
   if (ff) ff.addEventListener("click", () => { const s = !(prose && prose.classList.contains("sans")); setFont(s); store.set(FONT, s ? "sans" : "serif"); });
 
   if (!prose) return;
-  let paras = [], orig = [], anchors = [];
+  let paras = [], orig = [], origHtml = [], anchors = [];
   function bindProse() {
-    paras = [...prose.querySelectorAll("p")];
-    orig = paras.map((p) => p.firstChild.textContent);
+    /* Both views: plain paragraphs (Raw Transcript) and the
+       Prepared Transcript's headings, numbered points, verse blocks and
+       paragraphs. Original HTML is kept so find-highlighting can be
+       undone without losing bold/italic/verse styling. */
+    paras = [...prose.querySelectorAll("p, h3, h4, blockquote")];
     anchors = paras.map((p) => p.querySelector(".panchor"));
+    orig = paras.map((p) => {
+      const c = p.cloneNode(true);
+      const a = c.querySelector(".panchor"); if (a) a.remove();
+      return c.textContent.replace(/\s+/g, " ").trim();
+    });
+    origHtml = paras.map((p) => {
+      const c = p.cloneNode(true);
+      const a = c.querySelector(".panchor"); if (a) a.remove();
+      return c.innerHTML;
+    });
   }
   bindProse();
   const viewBtns = [...document.querySelectorAll("[data-view-msg]")];
+  /* Sliding pill: the thumb glides to the active tab (reader.js
+     measures it, so it fits either label and the phone layout). */
+  const viewToggle = $(".view-toggle"), viewThumb = $(".view-toggle-thumb");
+  function moveThumb() {
+    if (!viewToggle || !viewThumb) return;
+    const active = viewBtns.find((b) => b.getAttribute("aria-pressed") === "true");
+    if (!active) return;
+    viewThumb.style.width = active.offsetWidth + "px";
+    viewThumb.style.transform = `translateX(${active.offsetLeft}px)`;
+    viewToggle.classList.add("ready");
+  }
+  if (viewToggle && viewBtns.length) {
+    moveThumb();
+    addEventListener("resize", moveThumb);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(moveThumb);
+    /* Attention hint once per session: a gentle pulse + shine sweep
+       across the inactive tab, so the switch is obvious without
+       nagging on every page. Skipped for reduced motion. */
+    let hinted = false;
+    try { hinted = sessionStorage.getItem("pneuma-toggle-hint") === "1"; } catch {}
+    if (!hinted && !reduced) {
+      try { sessionStorage.setItem("pneuma-toggle-hint", "1"); } catch {}
+      setTimeout(() => {
+        viewToggle.classList.add("hint");
+        setTimeout(() => viewToggle.classList.remove("hint"), 2900);
+      }, 650);
+    }
+  }
   function switchView(which, skipFind) {
-    if (!proseRefined || !proseFull) return;
-    const refined = which !== "full";
+    if (!prosePrepared || !proseFull) return;
+    const prepared = which !== "full";
     if (!skipFind) clearMarks();
-    proseRefined.hidden = !refined;
-    proseFull.hidden = refined;
-    prose = refined ? proseRefined : proseFull;
-    viewBtns.forEach((b) => b.setAttribute("aria-pressed", (b.dataset.viewMsg === "refined") === refined ? "true" : "false"));
-    const label = refined ? "Refined Message" : "Full Transcription";
+    prosePrepared.hidden = !prepared;
+    proseFull.hidden = prepared;
+    prose = prepared ? prosePrepared : proseFull;
+    viewBtns.forEach((b) => b.setAttribute("aria-pressed", (b.dataset.viewMsg === "prepared") === prepared ? "true" : "false"));
+    const label = prepared ? "Prepared Transcript" : "Raw Transcript";
     const h = $("#msg-heading"); if (h) h.textContent = label;
     const tocLabel = $("#toc-msg-label"); if (tocLabel) tocLabel.textContent = label;
     const note = $("#view-note");
-    if (note) note.textContent = refined
-      ? "The teaching, filtered for reading. Switch to the Full Transcription for the complete text exactly as preached."
-      : "The complete text exactly as preached. Switch to the Refined Message for the teaching filtered for reading.";
+    if (note) note.textContent = prepared
+      ? "The complete sermon prepared for teaching. Switch to the Raw Transcript for the complete text exactly as preached."
+      : "The complete text exactly as preached. Switch to the Prepared Transcript for the complete sermon prepared for teaching.";
     bindProse();
+    moveThumb();
+    if (!skipFind && !reduced) {
+      prose.classList.remove("view-enter");
+      void prose.offsetWidth;
+      prose.classList.add("view-enter");
+      prose.addEventListener("animationend", () => prose.classList.remove("view-enter"), { once: true });
+    }
+    if (viewToggle) viewToggle.classList.remove("hint");
     if (!skipFind) { const fi = $("#find"); if (fi && fi.value.trim().length >= 2) run(); else if (fi) { fi.value = fi.value; } }
     onScroll();
   }
@@ -83,15 +132,15 @@
 
   /* ---------- paragraph links ---------- */
   const flash = (el) => { el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); };
-  [proseRefined, proseFull].filter(Boolean).forEach((el) => el.addEventListener("click", (e) => {
+  [prosePrepared, proseFull].filter(Boolean).forEach((el) => el.addEventListener("click", (e) => {
     const b = e.target.closest(".panchor"); if (!b) return;
     const id = b.dataset.anchor;
     history.replaceState(null, "", "#" + id);
     P.copy(location.href, "Link to this paragraph copied");
     flash(document.getElementById(id));
   }));
-  if (/^#r?p\d+$/.test(location.hash)) {
-    if (/^#p\d+$/.test(location.hash) && proseRefined) switchView("full", true);
+  if (/^#s?p\d+$/.test(location.hash)) {
+    if (/^#p\d+$/.test(location.hash) && prosePrepared) switchView("full", true);
     const el = document.getElementById(location.hash.slice(1));
     if (el) setTimeout(() => { el.scrollIntoView({ block: "center" }); flash(el); }, 350);
   }
@@ -102,7 +151,12 @@
   const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
   function clearMarks() {
-    paras.forEach((p, i) => { if (p.querySelector("mark")) p.replaceChildren(document.createTextNode(orig[i]), anchors[i]); });
+    paras.forEach((p, i) => {
+      if (p.querySelector("mark")) {
+        p.innerHTML = origHtml[i];
+        if (anchors[i]) p.appendChild(anchors[i]);
+      }
+    });
     hits = []; cur = -1;
   }
   function run() {
@@ -117,7 +171,8 @@
         if (k % 2) { const m = document.createElement("mark"); m.textContent = part; return m; }
         return document.createTextNode(part);
       });
-      p.replaceChildren(...nodes, anchors[i]);
+      p.replaceChildren(...nodes);
+      if (anchors[i]) p.appendChild(anchors[i]);
     });
     hits = [...prose.querySelectorAll("mark")];
     findN.textContent = hits.length ? "" : "0 found";

@@ -9,7 +9,9 @@ Rules this file must keep (see README "Site rules"):
 - Blog layout: thumbnail beside the title, date directly below the title,
   then speaker, duration, category, excerpt.
 - Detail page order: title, date, speaker/duration/category, video first,
-  then Notable Points, then Full Message.
+  then the message: Prepared Transcript by default when a sermon exists,
+  with Raw Transcript one tap away; otherwise Raw Transcript
+  only. No points section on message pages (2026-12-17).
 - Palette: navy #0B1E3A, Pneuma blue #2D72B7, flame red #E21D24, white / soft
   warm background. No gold.
 """
@@ -103,7 +105,7 @@ def yt_hires(video_id, fallback):
 
 def shell(title, body, *, assets_v, scripts="", description=None, current="", path="/", og_image=None, json_ld=None, noindex=False):
     desc = description or ("The messages of Apostle Borngreat Clement on Pneuma DomainTV, in full. "
-                           "Read, search and watch every message, with notable points.")
+                           "Read, search and watch every message.")
     full_title = "Pneuma DomainTV Messages" if not title else f"{title} · Pneuma DomainTV"
     nav = lambda href, label, key: (f'<a class="nv{" on" if current == key else ""}" href="{href}"'
                                     f'{" aria-current=page" if current == key else ""}>{label}</a>')
@@ -179,7 +181,7 @@ def shell(title, body, *, assets_v, scripts="", description=None, current="", pa
 <div class="cmd" id="cmd" hidden>
 <div class="cmd-scrim" data-close></div>
 <div class="cmd-panel" role="dialog" aria-modal="true" aria-label="Search messages">
-<div class="cmd-input">{ico("search")}<input id="cmd-q" type="text" inputmode="search" enterkeyhint="search" placeholder="Search messages, notable points, scripture&hellip;" autocomplete="off" spellcheck="false" aria-label="Search"><button type="button" class="cmd-x" data-close aria-label="Close search">Esc</button></div>
+<div class="cmd-input">{ico("search")}<input id="cmd-q" type="text" inputmode="search" enterkeyhint="search" placeholder="Search messages, scripture&hellip;" autocomplete="off" spellcheck="false" aria-label="Search"><button type="button" class="cmd-x" data-close aria-label="Close search">Esc</button></div>
 <div class="cmd-body" id="cmd-body" aria-live="polite"></div>
 <div class="cmd-foot"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
 </div></div>
@@ -195,8 +197,8 @@ RULES = [
     ("Only videos over 1 hour.", "Any video of 1 hour or less is skipped, including 40 Days Gymtonguing prayer videos under 1 hour."),
     ("What is included.", "Healing &amp; Prophetic meetings, Higher Realm Apostolic Network (HIRAN), Sunday services, IGC / Gym-Tonguing Conference messages over 1 hour, Monday services, and any other teaching video over 1 hour."),
     ("Preaching only.", "Opening prayers, praises and worship are skipped. We go straight to where Apostle Borngreat starts preaching and stop when the teaching ends."),
-    ("Notable points.", "The key points are drawn out of every message and placed above the full text."),
-    ("On each message page.", "The embedded YouTube video first, then the Notable Points, then the Refined Message &mdash; the teaching filtered for reading, with the Full Transcription one tap away."),
+    ("Prepared Transcript.", "Each message is prepared for teaching as a complete sermon &mdash; its title, teacher and texts, the teaching set out in order with its scriptures, and a closing prayer."),
+    ("On each message page.", "The embedded YouTube video first, then the Prepared Transcript, with the Raw Transcript &mdash; the complete text exactly as preached &mdash; one tap away."),
     ("Scriptures used.", "Every scripture the Apostle uses in his teaching is gathered on its own page, with the complete verse and what it is talking about from his own explanation."),
     ("Only finished messages are published.", "A message appears on this site only once it has been fully prepared and proofread, never before."),
 ]
@@ -447,8 +449,8 @@ def index_page(messages, data_json, cats):
               "badge": i == 0} for i, m in enumerate(stack_msgs)],
             ensure_ascii=False).replace("</", "<\\/")
         stack = (f'<div class="stack" data-stack>{"".join(reversed(cards))}'
-                 f'<span class="fchip c1">{ico("list")}Notable points</span>'
-                 f'<span class="fchip c2">{ico("book")}Refined message</span>'
+                 f'<span class="fchip c1">{ico("list")}Scriptures used</span>'
+                 f'<span class="fchip c2">{ico("book")}Prepared Transcript</span>'
                  f'<span class="fchip c3">{ico("search")}Search everything</span></div>'
                  f'<script type="application/json" id="stack-data">{stack_data}</script>')
     topic_bases = [b for b, _ in sorted(series.items(), key=lambda kv: kv[1][-1]["upload_date"], reverse=True)][:5]
@@ -463,8 +465,8 @@ def index_page(messages, data_json, cats):
 <div class="hero-copy">
 <span class="eyebrow"><span class="dot"></span>{n} message{"s" if n != 1 else ""}</span>
 <h1 class="display">The Word, <em>delivered</em> in full.</h1>
-<p class="lead">Every message of Apostle Borngreat Clement on Pneuma DomainTV &mdash; watch it, read it in full, and search it, with the notable points drawn from each one.</p>
-<button class="hero-search" type="button" data-open-search>{ico("search")}<span>Search messages, notable points, scripture&hellip;</span><kbd>Ctrl K</kbd></button>
+<p class="lead">Every message of Apostle Borngreat Clement on Pneuma DomainTV &mdash; watch it, read it in full, and search it.</p>
+<button class="hero-search" type="button" data-open-search>{ico("search")}<span>Search messages, scripture&hellip;</span><kbd>Ctrl K</kbd></button>
 <div class="topics"><span>Try</span>{topics}</div>
 <div class="btns"><a class="pill big p-ink" href="/{latest["_url"] if latest else ""}">Read the latest message {ico("arrow-right")}</a><a class="pill big p-glass" href="#messages">Browse all messages {ico("down")}</a></div>
 </div>
@@ -587,53 +589,155 @@ def not_found_page():
 <div class="btns"><a class="pill big p-ink" href="/">Back to all messages {ico("arrow-right")}</a><button class="pill big p-line" type="button" data-open-search>{ico("search")} Search messages</button></div></div></div></section>"""
 
 
-def split_lead(point):
-    """'**Title.** body' -> (title, body)."""
-    m = re.match(r"^\*\*(.+?)\*\*\s*(.*)$", point, re.S)
-    return (m.group(1).strip(), m.group(2).strip()) if m else ("", point.replace("**", "").strip())
+# ---- Prepared Transcript (sermon.md) rendering ----
+# Sermon format (user's approved samples, 2026-12-17): plain-text
+# markdown-ish sermon — CAPS title line, main verse line
+# `Reference - "verse"`, intro paragraphs, CAPS section headings,
+# numbered points `1. Point Title` followed by indented
+# `- Reference - "verse"` then `- explanation`, closing + PRAYER.
+_VERSE_RE = re.compile(
+    r'^((?:\d\s)?[A-Z][A-Za-z]+(?:\s(?:of\s)?[A-Z][A-Za-z]+)?\s\d+:\d+'
+    r'(?:\s*[-\u2013]\s*(?:\d+:)?\d+)?(?:,\s*\d+(?:\s*[-\u2013]\s*\d+)?)*)'
+    r'\s+-\s+["\u201c](.+)["\u201d]$', re.S)
+_CAPS_RE = re.compile(r"^[A-Z0-9][A-Z0-9 ,.'\u2019\-\u2013:;!?()&/]*$")
+
+
+def _inline(text):
+    """Escape, then **bold** / *italic* (no literal markdown survives)."""
+    s = esc(text.strip())
+    s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"(?<!\*)\*([^*]+?)\*(?!\*)", r"<em>\1</em>", s)
+    return s.replace("**", "")
+
+
+def _is_caps_heading(line):
+    s = line.strip()
+    letters = [c for c in s if c.isalpha()]
+    return (3 <= len(s) <= 90 and len(letters) >= 3
+            and all(c.isupper() for c in letters) and bool(_CAPS_RE.match(s)))
+
+
+def _sermon_html(sermon, e):
+    """Formatted HTML for the Prepared Transcript: sermon header block
+    (Title / Teacher / Texts from sermon.md, falling back to the
+    manifest title/speaker), then the sermon body. Every text block
+    carries an spN id + paragraph anchor so find-in-message, text
+    size and paragraph links work exactly as in Raw Transcript."""
+    header = sermon.get("header") or {}
+    title = header.get("title") or e["display_title"]
+    teacher = header.get("teacher") or e["speaker"]
+    texts = header.get("texts") or ""
+    rows = f'<div><dt>Teacher</dt><dd>{esc(teacher)}</dd></div>'
+    if texts:
+        rows += f'<div><dt>Texts</dt><dd>{esc(texts)}</dd></div>'
+    out = [f'<div class="sermon-head"><div class="sermon-head-title">{esc(title)}</div>'
+           f'<dl class="sermon-head-meta">{rows}</dl></div>']
+    n = [0]
+
+    def anchor():
+        n[0] += 1
+        return n[0], (f'<button type="button" class="panchor" data-anchor="sp{n[0]}" '
+                      f'aria-label="Copy link to paragraph {n[0]}">{ico("link")}</button>')
+
+    def verse_block(ref, verse):
+        i, a = anchor()
+        return (f'<blockquote class="sermon-verse" id="sp{i}">'
+                f'<span class="verse-ref">{esc(ref.strip())}</span> '
+                f'&ldquo;{_inline(verse.strip())}&rdquo;{a}</blockquote>')
+
+    def para_block(text, cls=""):
+        text = text.strip()
+        m = _VERSE_RE.match(text)
+        if m:
+            return verse_block(m.group(1), m.group(2))
+        i, a = anchor()
+        return f'<p id="sp{i}"{f" class=\"{cls}\"" if cls else ""}>{_inline(text)}{a}</p>'
+
+    first_block = True
+    for block in re.split(r"\n\s*\n", sermon["body"]):
+        lines = [ln.rstrip() for ln in block.strip().splitlines() if ln.strip()]
+        if not lines:
+            continue
+        first = lines[0].strip()
+        # markdown heading (## ...) or CAPS heading / sermon title
+        md_h = re.match(r"^#{1,6}\s+(.*)$", first)
+        if len(lines) == 1 and (md_h or _is_caps_heading(first)):
+            text = (md_h.group(1) if md_h else first).strip().strip("*").strip()
+            i, a = anchor()
+            cls = "sermon-title" if first_block else "sermon-h"
+            out.append(f'<h3 class="{cls}" id="sp{i}">{_inline(text)}{a}</h3>')
+            first_block = False
+            continue
+        first_block = False
+        # numbered point: "1. Point Title" + indented "- ..." lines
+        pm = re.match(r"^(\d+)\.\s+(.+)$", first)
+        if pm and len(pm.group(2)) <= 110 and (len(lines) > 1 or len(pm.group(2)) <= 70):
+            i, a = anchor()
+            out.append(f'<h4 class="sermon-point" id="sp{i}">'
+                       f'<span class="point-no">{pm.group(1)}.</span> '
+                       f'{_inline(pm.group(2).strip())}{a}</h4>')
+            items = []
+            for ln in lines[1:]:
+                s = ln.strip()
+                if s.startswith("- "):
+                    items.append(s[2:].strip())
+                elif items:
+                    items[-1] += " " + s
+                else:
+                    items.append(s)
+            for item in items:
+                out.append(para_block(item, "sermon-expl"))
+            continue
+        # bullet block: every line a "- ..." item
+        if all(ln.strip().startswith("- ") for ln in lines):
+            for ln in lines:
+                out.append(para_block(ln.strip()[2:], "sermon-expl"))
+            continue
+        # quoted block ("> ...")
+        if all(ln.strip().startswith(">") for ln in lines):
+            text = " ".join(ln.strip().lstrip(">").strip() for ln in lines)
+            out.append(para_block(text))
+            continue
+        # ordinary paragraph (join wrapped lines; a lone verse line
+        # is styled as a verse by para_block)
+        out.append(para_block(" ".join(ln.strip() for ln in lines)))
+    return "".join(out)
 
 
 def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
-    pts = ""
-    for p in e["_points"]:
-        lead, body = split_lead(p)
-        pts += f"<li><div>{'<strong>' + esc(lead) + '</strong>' if lead else ''}{esc(body)}</div></li>"
-    refs = ""
-    if e["_scripture"]:
-        refs = ('<h3 class="sub-h">Scripture referenced</h3><ul class="refs">'
-                + "".join(f'<li>{ico("book")}{esc(s)}</li>' for s in e["_scripture"]) + "</ul>")
     def _paras_html(paras, prefix):
         return "".join(f'<p id="{prefix}{i + 1}">{esc(p)}<button type="button" class="panchor" data-anchor="{prefix}{i + 1}" aria-label="Copy link to paragraph {i + 1}">{ico("link")}</button></p>' for i, p in enumerate(paras))
     paras = _paras_html(e["_paras"], "p")
-    refined = e.get("_refined_paras") or []
-    # Refined Message (user instruction 2026-12-14): the teaching filtered
-    # for reading, shown by DEFAULT; the Full Transcription stays one tap
-    # away. Messages without a refined text yet show the Full
-    # Transcription only, with no broken toggle.
-    if refined:
-        msg_label = "Refined Message"
+    sermon = e.get("_sermon")
+    # Prepared Transcript (user instruction 2026-12-17): the complete
+    # sermon prepared for teaching, shown by DEFAULT when sermon.md
+    # exists; Raw Transcript stays one tap away. Messages without
+    # a sermon yet show Raw Transcript only, with no toggle (the
+    # old refined.txt is never shown).
+    if sermon:
+        msg_label = "Prepared Transcript"
         toggle = ('<div class="view-toggle" role="group" aria-label="Choose message version">'
-                  '<button type="button" data-view-msg="refined" aria-pressed="true">Refined Message</button>'
-                  '<button type="button" data-view-msg="full" aria-pressed="false">Full Transcription</button></div>'
-                  '<p class="view-note" id="view-note">The teaching, filtered for reading. Switch to the Full Transcription for the complete text exactly as preached.</p>')
-        prose_html = (f'<div class="prose" id="prose-refined">{_paras_html(refined, "rp")}</div>'
+                  '<span class="view-toggle-thumb" aria-hidden="true"></span>'
+                  '<button type="button" data-view-msg="prepared" aria-pressed="true">Prepared Transcript</button>'
+                  '<button type="button" data-view-msg="full" aria-pressed="false">Raw Transcript</button></div>'
+                  '<p class="view-note" id="view-note">The complete sermon prepared for teaching. Switch to the Raw Transcript for the complete text exactly as preached.</p>')
+        prose_html = (f'<div class="prose" id="prose-prepared">{_sermon_html(sermon, e)}</div>'
                       f'<div class="prose" id="prose" hidden>{paras}</div>')
-        end_note = ("The Refined Message keeps all the teaching and removes worship-leading, "
-                    "sanctioning and crowd talk. The Full Transcription is the complete text, "
+        end_note = ("The Prepared Transcript is the complete sermon prepared for teaching. "
+                    "The Raw Transcript is the complete text exactly as preached, "
                     "proofread sentence by sentence; words that could not be recovered are marked [unclear].")
     else:
-        msg_label = "Full Transcription"
+        msg_label = "Raw Transcript"
         toggle = ""
         prose_html = f'<div class="prose" id="prose">{paras}</div>'
-        end_note = ("Proofread and corrected sentence by sentence against the recording. "
-                    "Preaching only: opening prayers, praises and worship were skipped. "
+        end_note = ("The complete text exactly as preached, proofread and corrected "
+                    "sentence by sentence against the recording. "
                     "Words that could not be recovered are marked [unclear].")
     prev_l = (f'<a href="/{prev_e["_url"]}"><small>{ico("arrow-left")}Previous message</small><b>{esc(prev_e["display_title"])}</b></a>' if prev_e else "")
     next_l = (f'<a class="next" href="/{next_e["_url"]}"><small>Next message{ico("arrow-right")}</small><b>{esc(next_e["display_title"])}</b></a>' if next_e else "")
     pn = f'<div class="pn">{prev_l}{next_l}</div>' if (prev_l or next_l) else ""
     yt = e["youtube_url"]
     toc = (f'<li><a href="#video" data-toc="video">{ico("video")}Watch</a></li>'
-           f'<li><a href="#points" data-toc="points">{ico("list")}Notable Points</a></li>'
            f'<li><a href="#msg-body" data-toc="msg-body">{ico("book")}<span id="toc-msg-label">{msg_label}</span></a></li>')
     return f"""
 <div class="progress" id="progress" aria-hidden="true"></div>
@@ -651,10 +755,7 @@ def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
 <div class="player" id="video"><iframe src="https://www.youtube.com/embed/{e['video_id']}" title="{esc(e['display_title'])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <div class="mobile-tools"><a href="{yt}" target="_blank" rel="noopener noreferrer">{ico("external")}YouTube</a><button type="button" data-copy-link>{ico("link")}Copy link</button></div>
 
-<section class="block reveal" id="points"><div class="block-head"><div><span class="tag">Section 01</span><h2>Notable Points</h2></div></div>
-<ol class="points">{pts}</ol>{refs}</section>
-
-<section class="block" id="msg-body"><div class="block-head"><div><span class="tag">Section 02</span><h2 id="msg-heading">{msg_label}</h2></div></div>
+<section class="block" id="msg-body"><div class="block-head"><div><span class="tag">Section 01</span><h2 id="msg-heading">{msg_label}</h2></div></div>
 {toggle}
 <div class="reader-tools" id="rtools" role="toolbar" aria-label="Reading tools">
 <div class="find">{ico("search")}<input id="find" type="search" placeholder="Find in this message" autocomplete="off" aria-label="Find in this message"><span class="find-n tnum" id="find-n" aria-live="polite"></span><button type="button" id="find-prev" aria-label="Previous match">{ico("up")}</button><button type="button" id="find-next" aria-label="Next match">{ico("down")}</button></div>

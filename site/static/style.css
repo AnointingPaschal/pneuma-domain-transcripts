@@ -423,14 +423,27 @@ a.mcard:hover{transform:translateY(-3.6px);box-shadow:var(--sh-3);border-color:r
 .rt-right .sm{font-size:10.5px}.rt-right .lg{font-size:14.4px}
 .rt-right .ff{font-family:var(--serif);font-style:italic;font-size:12.2px}
 .rt-right .ff[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink);font-family:var(--sans);font-style:normal;font-size:10.8px}
-/* Refined Message / Full Transcription toggle */
-.view-toggle{display:inline-flex;gap:4px;padding:4px;margin:0 0 8px;border-radius:999px;background:rgba(11,30,58,.06);border:1px solid var(--line)}
-.view-toggle button{appearance:none;border:0;background:transparent;padding:8px 16px;border-radius:999px;font:650 13px var(--sans);color:var(--mute);cursor:pointer;transition:background .2s,color .2s}
+/* Prepared Transcript / Raw Transcript toggle: sliding pill thumb
+   (positioned by reader.js), content fade/slide on switch, and a
+   one-per-session shine/pulse hint so it reads as switchable. */
+.view-toggle{position:relative;isolation:isolate;display:inline-flex;gap:4px;padding:4px;margin:0 0 8px;border-radius:999px;background:rgba(11,30,58,.06);border:1px solid var(--line)}
+.view-toggle-thumb{position:absolute;top:4px;bottom:4px;left:0;width:0;border-radius:999px;background:#0b1e3a;box-shadow:0 6px 14px -6px rgba(11,30,58,.55);opacity:0;z-index:0;transition:transform .38s cubic-bezier(.22,1,.36,1),width .38s cubic-bezier(.22,1,.36,1),opacity .2s ease}
+.view-toggle.ready .view-toggle-thumb{opacity:1}
+.view-toggle button{position:relative;z-index:1;overflow:hidden;appearance:none;border:0;background:transparent;padding:8px 16px;border-radius:999px;font:650 13px var(--sans);color:var(--mute);cursor:pointer;transition:color .25s ease}
 .view-toggle button[aria-pressed="true"]{background:#0b1e3a;color:#fff;box-shadow:0 6px 14px -6px rgba(11,30,58,.55)}
+.view-toggle.ready button[aria-pressed="true"]{background:transparent;box-shadow:none}
+.view-toggle button[aria-pressed="false"]:hover{color:var(--blue-ink)}
 .view-toggle button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.view-toggle.hint{animation:toggle-pulse 1.3s ease-in-out 2}
+.view-toggle.hint button[aria-pressed="false"]::after{content:"";position:absolute;inset:0;border-radius:999px;background:linear-gradient(105deg,transparent 25%,rgba(45,114,183,.32) 50%,transparent 75%);transform:translateX(-130%);animation:toggle-shine 1.3s ease-in-out 2;pointer-events:none}
+@keyframes toggle-pulse{0%{box-shadow:0 0 0 0 rgba(45,114,183,.38)}70%{box-shadow:0 0 0 8px rgba(45,114,183,0)}100%{box-shadow:0 0 0 0 rgba(45,114,183,0)}}
+@keyframes toggle-shine{to{transform:translateX(130%)}}
+.prose.view-enter{animation:view-enter .38s ease both}
+@keyframes view-enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .view-note{margin:0 0 14px;font-size:13px;color:var(--mute);max-width:66ch}
 .prose[hidden]{display:none!important}
 @media (max-width:560px){.view-toggle{display:flex}.view-toggle button{flex:1;padding:9px 6px;font-size:12.5px}}
+@media (prefers-reduced-motion:reduce){.view-toggle-thumb,.view-toggle button{transition:none}.view-toggle.hint,.view-toggle.hint button[aria-pressed="false"]::after,.prose.view-enter{animation:none}}
 .reader{background:var(--card);border:1px solid var(--line);border-radius:20.2px;padding:clamp(18.7px,6vw,54.7px);box-shadow:var(--sh-2)}
 .prose{max-width:66ch;margin:0 auto;font-family:var(--read);font-size:var(--read-size);line-height:1.78;color:#1a2538;transition:font-size .2s}
 .prose.sans{font-family:var(--sans);line-height:1.8;font-size:calc(var(--read-size) - 3px)}
@@ -439,7 +452,23 @@ a.mcard:hover{transform:translateY(-3.6px);box-shadow:var(--sh-3);border-color:r
 .panchor{position:absolute;left:-33.1px;top:.35em;width:23px;height:23px;border-radius:50%;border:1px solid var(--line-2);background:#fff;display:grid;place-items:center;font-size:10.5px;color:var(--mute);cursor:pointer;opacity:0;transition:opacity .2s,color .2s,border-color .2s}
 .prose p:hover .panchor,.panchor:focus-visible{opacity:1}
 .panchor:hover{color:var(--blue-ink);border-color:var(--blue)}
-.prose p.flash{animation:flash 2s ease-out}
+.prose p.flash,.prose h3.flash,.prose h4.flash,.prose blockquote.flash{animation:flash 2s ease-out}
+/* Prepared Transcript (sermon) — sizes in em so text-size control scales it */
+.sermon-head{position:relative;margin:0 0 2em;padding:1.4em 1.5em 1.2em;border-radius:16px;background:linear-gradient(135deg,#f7fbff,#eef5fd);border:1px solid rgba(45,114,183,.25);box-shadow:var(--sh-1);overflow:hidden}
+.sermon-head::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4.3px;background:linear-gradient(180deg,#3b8cff,var(--blue) 60%,var(--red))}
+.sermon-head-title{font-family:var(--serif);font-weight:700;font-size:1.55em;line-height:1.2;letter-spacing:-.015em;color:var(--ink);text-wrap:balance}
+.sermon-head-meta{margin-top:.9em;display:grid;gap:.45em}
+.sermon-head-meta div{display:flex;gap:.8em;align-items:baseline;border-top:1px dashed rgba(45,114,183,.3);padding-top:.45em}
+.sermon-head-meta dt{flex:0 0 4.6em;font:700 .68em var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.sermon-head-meta dd{font-weight:650;font-size:.92em;line-height:1.45;color:var(--blue-ink)}
+.prose h3,.prose h4,.prose blockquote{position:relative;scroll-margin-top:108px}
+.prose .sermon-title{font-family:var(--serif);font-weight:700;font-size:1.5em;line-height:1.25;letter-spacing:.02em;text-align:center;color:var(--ink);margin:0 0 1.1em;text-wrap:balance}
+.prose .sermon-h{font-family:var(--serif);font-weight:700;font-size:1.22em;line-height:1.3;letter-spacing:.015em;color:var(--blue-ink);margin:1.9em 0 .8em;padding-bottom:.35em;border-bottom:2px solid rgba(45,114,183,.22)}
+.prose .sermon-point{font-family:var(--serif);font-weight:700;font-size:1.08em;line-height:1.35;color:var(--ink);margin:1.5em 0 .55em}
+.prose .point-no{color:var(--red);font-style:italic;margin-right:.15em}
+.prose .sermon-verse{margin:0 0 1.1em;padding:.15em 0 .15em 1em;border-left:3px solid rgba(226,29,36,.5);font-family:var(--serif);font-style:italic;font-weight:500;line-height:1.65;color:var(--ink)}
+.prose .verse-ref{font-style:normal;font-weight:700;color:var(--blue-ink)}
+.prose p.sermon-expl{margin-left:1em}
 @keyframes flash{0%{background:rgba(59,140,255,.22);box-shadow:0 0 0 7.2px rgba(59,140,255,.22)}100%{background:transparent;box-shadow:0 0 0 7.2px transparent}}
 mark{background:rgba(59,140,255,.22);color:inherit;border-radius:2.9px;padding:0 2px;box-shadow:0 0 0 1px rgba(59,140,255,.18) inset}
 mark.cur{background:rgba(59,140,255,.5);box-shadow:0 0 0 2px rgba(226,29,36,.55)}
