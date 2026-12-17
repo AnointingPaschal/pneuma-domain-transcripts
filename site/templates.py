@@ -22,7 +22,7 @@ from datetime import date
 
 from bio import BIO_FACTS, BIO_INTRO, BIO_SECTIONS, BIO_TITLE
 
-SITE_URL = "https://pneuma-domain-transcripts.pages.dev"
+SITE_URL = "https://pdm-messages.pages.dev"
 YT_CHANNEL = "https://www.youtube.com/@pneumadomaintv"
 MINISTRY = "https://pneuma-domain-ministry.pages.dev/"
 esc = html.escape

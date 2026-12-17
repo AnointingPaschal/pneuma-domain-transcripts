@@ -504,7 +504,7 @@ def main():
 
     # ---- guard: the public site must never reveal how messages are prepared ----
     banned = re.compile(r"transcri|auto-?caption|faster-whisper|local whisper|whisper (?:tiny|base|small|model|renders?)", re.I)
-    domain = "pneuma-domain-transcripts.pages.dev"
+    domain = "pdm-messages.pages.dev"
     leaks = []
     for root, _, files in os.walk(DIST):
         for fn in files:

@@ -3,7 +3,7 @@
 Messages of Apostle Borngreat Clement, from the Pneuma DomainTV YouTube channel
 (@pneumadomaintv), transcribed in full — oldest first.
 
-Live site: https://pneuma-domain-transcripts.pages.dev/
+Live site: https://pdm-messages.pages.dev/ (old domain https://pneuma-domain-transcripts.pages.dev/ still serves the same site; canonicals point to pdm-messages)
 
 ## The archive
 
