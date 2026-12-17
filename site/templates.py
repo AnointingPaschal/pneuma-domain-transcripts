@@ -530,16 +530,12 @@ def index_page(messages, data_json, cats):
 <nav class="pager" id="pager" aria-label="Pagination"></nav>
 </div></section>"""
 
-    # ---- title index: every message title, direct links ----
-    trows = "".join(
-        f'<a class="trow" href="/{m["_url"]}"><span class="tno tnum">{m["display_no"]:03d}</span>'
-        f'<span class="ttitle">{esc(m["display_title"])}</span>'
-        f'<span class="tdate">{fmt_date_short(m["upload_date"])}</span></a>'
-        for m in newest)
+    # ---- title index: loaded lazily from /messages.json by index.js ----
     title_index = f"""
 <section class="sec reveal" id="index"><div class="wrap">
 <div class="rh"><div><span class="tag">Message index</span><h2 class="h2">Every message, by <em>title</em></h2><p class="sec-lead">All {n} titles, newest first &mdash; tap any title to open the message.</p></div></div>
-<nav class="tindex" aria-label="All message titles">{trows}</nav>
+<nav class="tindex" id="tindex" aria-label="All message titles"><button type="button" class="pill big p-ink" id="tindex-load">Show all {n} messages</button></nav>
+<noscript><p class="sec-lead">The full title index needs JavaScript &mdash; browse <a href="/series">all series</a> or use the search above.</p></noscript>
 </div></section>"""
 
     preacher_html = f"""
@@ -565,8 +561,7 @@ def index_page(messages, data_json, cats):
 <a class="pill big p-white" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Open the channel {ico("arrow-up-right")}</a>
 </div></div></section>"""
 
-    return f"""{hero}{ribbon}{rail}{series_html}{archive}{title_index}{preacher_html}{ministry}{cta}
-<script id="messages-data" type="application/json">{data_json}</script>"""
+    return f"""{hero}{ribbon}{rail}{series_html}{archive}{title_index}{preacher_html}{ministry}{cta}"""
 
 
 def about_page(n):

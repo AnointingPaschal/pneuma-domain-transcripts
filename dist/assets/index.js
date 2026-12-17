@@ -2,7 +2,17 @@
    latest rail and the hero poster-stack parallax. */
 (() => {
   const PER = 10;
-  const DATA = JSON.parse(document.getElementById("messages-data").textContent).messages;
+  let DATA = [];
+  let dataPromise = null;
+  function loadData() {
+    if (!dataPromise) dataPromise = fetch("/messages.json").then((r) => r.json()).then((d) => { DATA = d.messages || []; render(); buildIndex(); }).catch(() => { countEl.textContent = "Messages could not load — check your connection and refresh."; });
+    return dataPromise;
+  }
+  function buildIndex() {
+    const nav = $("tindex"); if (!nav || nav.dataset.done) return; nav.dataset.done = "1";
+    const fmt = (iso) => { const d = new Date(iso + "T00:00:00"); return d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
+    nav.innerHTML = [...DATA].reverse().map((m) => `<a class="trow" href="${esc(m.detail_page)}"><span class="tno tnum">${String(m.display_no ?? m.queue_no).padStart(3, "0")}</span><span class="ttitle">${esc(m.title)}</span><span class="tdate">${fmt(m.date)}</span></a>`).join("");
+  }
   const $ = (id) => document.getElementById(id);
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const list = $("list"), pager = $("pager"), countEl = $("count"), empty = $("empty");
@@ -109,14 +119,19 @@
     c.classList.toggle("active", on); c.setAttribute("aria-pressed", on);
   });
   const setView = () => views.forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === state.view));
-  q.addEventListener("input", () => { state.q = q.value; state.page = 1; render(); });
+  q.addEventListener("input", () => { loadData(); state.q = q.value; state.page = 1; render(); });
   sort.addEventListener("change", () => { state.sort = sort.value; state.page = 1; render(); });
   cats.addEventListener("click", (e) => {
     const c = e.target.closest(".chip"); if (!c) return;
     state.f = c.dataset.f; state.page = 1; setActive(); render();
   });
   views.forEach((b) => b.addEventListener("click", () => { state.view = b.dataset.view; store.set("pneuma-view", state.view); setView(); render(); }));
-  setActive(); setView(); render();
+  setActive(); setView();
+  countEl.textContent = "Loading messages…";
+  const lazy = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { loadData(); lazy.disconnect(); } }, { rootMargin: "800px" });
+  [$("messages"), $("index")].forEach((el) => el && lazy.observe(el));
+  const tbtn = $("tindex-load"); if (tbtn) tbtn.addEventListener("click", loadData);
+  q.addEventListener("focus", loadData, { once: true });
 
   /* ---------- latest rail: arrows, edge state, mouse-drag ---------- */
   const rail = $("rail");
