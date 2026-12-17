@@ -469,6 +469,18 @@ a.mcard:hover{transform:translateY(-3.6px);box-shadow:var(--sh-3);border-color:r
 .prose .sermon-verse{margin:0 0 1.1em;padding:.15em 0 .15em 1em;border-left:3px solid rgba(226,29,36,.5);font-family:var(--serif);font-style:italic;font-weight:500;line-height:1.65;color:var(--ink)}
 .prose .verse-ref{font-style:normal;font-weight:700;color:var(--blue-ink)}
 .prose p.sermon-expl{margin-left:1em}
+/* Questions and Answers — organised styled blocks (2026-12-17):
+   numbered question card, labelled answer. Prepared + Raw. */
+.prose .qa-item{position:relative;margin:0 0 1.2em;padding:1em 1.15em .35em;border:1px solid rgba(45,114,183,.28);border-left:4px solid var(--blue);border-radius:14px;background:linear-gradient(135deg,#f7fbff,#eef5fd);box-shadow:var(--sh-1);scroll-margin-top:108px}
+.prose .qa-q{position:relative;margin:0 0 .7em;font-weight:700;line-height:1.6;color:var(--ink)}
+.prose .qa-q-label{display:inline-block;margin:0 .55em .35em 0;padding:.18em .7em;border-radius:999px;background:#0b1e3a;color:#fff;font:700 .62em var(--sans);letter-spacing:.14em;text-transform:uppercase;vertical-align:.18em;white-space:nowrap}
+.prose .qa-a{margin:0 0 .8em;padding:.75em .95em .1em;border-radius:10px;background:#fff;border:1px solid var(--line)}
+.prose .qa-a-label{display:inline-block;margin:0 0 .5em;padding:.18em .7em;border-radius:999px;background:rgba(226,29,36,.1);color:var(--red);font:700 .62em var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.prose .qa-a p{margin:0 0 .85em}
+.prose .qa-raw{margin-bottom:.8em;padding-bottom:.2em}
+.prose .qa-raw-a{margin:0 0 1em .9em;border-left:3px solid rgba(226,29,36,.45)}
+.prose p.qa-cont{margin-left:1.85em;padding-left:.95em;border-left:3px solid rgba(226,29,36,.25)}
+@media (max-width:560px){.prose .qa-item{padding:.85em .85em .25em}.prose .qa-a{padding:.65em .75em .05em}.prose .qa-raw-a{margin-left:.35em}.prose p.qa-cont{margin-left:.7em}}
 @keyframes flash{0%{background:rgba(59,140,255,.22);box-shadow:0 0 0 7.2px rgba(59,140,255,.22)}100%{background:transparent;box-shadow:0 0 0 7.2px transparent}}
 mark{background:rgba(59,140,255,.22);color:inherit;border-radius:2.9px;padding:0 2px;box-shadow:0 0 0 1px rgba(59,140,255,.18) inset}
 mark.cur{background:rgba(59,140,255,.5);box-shadow:0 0 0 2px rgba(226,29,36,.55)}

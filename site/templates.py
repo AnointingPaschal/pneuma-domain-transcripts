@@ -600,6 +600,14 @@ _VERSE_RE = re.compile(
     r'(?:\s*[-\u2013]\s*(?:\d+:)?\d+)?(?:,\s*\d+(?:\s*[-\u2013]\s*\d+)?)*)'
     r'\s+-\s+["\u201c](.+)["\u201d]$', re.S)
 _CAPS_RE = re.compile(r"^[A-Z0-9][A-Z0-9 ,.'\u2019\-\u2013:;!?()&/]*$")
+# Q&A convention (user instruction 2026-12-17): under a QUESTIONS AND
+# ANSWERS heading in sermon.md, each pair is written
+#   Question: <question text>
+#   Answer (Name): <answer text>     (name optional: "Answer: ...")
+# and rendered as a numbered, styled block. Same Question:/Answer:
+# lines in the Raw Transcript get the same treatment.
+_Q_RE = re.compile(r"^Question(?:\s+(\d+))?\s*:\s*(.+)$", re.S)
+_A_RE = re.compile(r"^Answer(?:\s*\(([^)]+)\))?\s*:\s*(.+)$", re.S)
 
 
 def _inline(text):
@@ -654,7 +662,13 @@ def _sermon_html(sermon, e):
         return f'<p id="sp{i}"{f" class=\"{cls}\"" if cls else ""}>{_inline(text)}{a}</p>'
 
     first_block = True
-    for block in re.split(r"\n\s*\n", sermon["body"]):
+    in_qa = False       # inside QUESTIONS AND ANSWERS section
+    qa_no = 0
+    blocks = [b for b in re.split(r"\n\s*\n", sermon["body"]) if b.strip()]
+    bi = 0
+    while bi < len(blocks):
+        block = blocks[bi]
+        bi += 1
         lines = [ln.rstrip() for ln in block.strip().splitlines() if ln.strip()]
         if not lines:
             continue
@@ -666,9 +680,57 @@ def _sermon_html(sermon, e):
             i, a = anchor()
             cls = "sermon-title" if first_block else "sermon-h"
             out.append(f'<h3 class="{cls}" id="sp{i}">{_inline(text)}{a}</h3>')
+            in_qa = text.strip().upper().startswith("QUESTIONS AND ANSWERS")
             first_block = False
             continue
         first_block = False
+        # Q&A pair inside QUESTIONS AND ANSWERS: styled numbered block.
+        # Question and Answer may share one block (consecutive lines)
+        # or sit in separate blocks; answer continuation paragraphs
+        # that follow are folded into the answer until the next
+        # question or heading.
+        qm = _Q_RE.match(first) if in_qa else None
+        if qm:
+            qa_no += 1
+            qtext = qm.group(2).strip()
+            answers = []  # list of (name, [paragraphs])
+            rest = lines[1:]
+            # consume following blocks while they are Answer/continuation
+            while True:
+                if rest:
+                    joined = " ".join(ln.strip() for ln in rest)
+                    am = _A_RE.match(joined)
+                    if am:
+                        answers.append((am.group(1), [am.group(2).strip()]))
+                    elif answers:
+                        answers[-1][1].append(joined)
+                    else:
+                        answers.append((None, [joined]))
+                    rest = []
+                if bi >= len(blocks):
+                    break
+                nlines = [ln.strip() for ln in blocks[bi].strip().splitlines() if ln.strip()]
+                if not nlines:
+                    bi += 1
+                    continue
+                nfirst = nlines[0]
+                if _Q_RE.match(nfirst) or _is_caps_heading(nfirst) or re.match(r"^#{1,6}\s", nfirst):
+                    break
+                rest = nlines
+                bi += 1
+            i, a = anchor()
+            item = [f'<div class="qa-item" id="sp{i}">'
+                    f'<p class="qa-q"><span class="qa-q-label">Question {qa_no}</span> '
+                    f'{_inline(qtext)}{a}</p>']
+            for name, paras_a in answers:
+                label = f"Answer &mdash; {esc(name.strip())}" if name else "Answer"
+                item.append(f'<div class="qa-a"><span class="qa-a-label">{label}</span>')
+                for pa in paras_a:
+                    item.append(f'<p>{_inline(pa)}</p>')
+                item.append('</div>')
+            item.append('</div>')
+            out.append("".join(item))
+            continue
         # numbered point: "1. Point Title" + indented "- ..." lines
         pm = re.match(r"^(\d+)\.\s+(.+)$", first)
         if pm and len(pm.group(2)) <= 110 and (len(lines) > 1 or len(pm.group(2)) <= 70):
@@ -706,7 +768,36 @@ def _sermon_html(sermon, e):
 
 def detail_page(e, prev_e, next_e, fmt_date, fmt_dur, fmt_dur_short):
     def _paras_html(paras, prefix):
-        return "".join(f'<p id="{prefix}{i + 1}">{esc(p)}<button type="button" class="panchor" data-anchor="{prefix}{i + 1}" aria-label="Copy link to paragraph {i + 1}">{ico("link")}</button></p>' for i, p in enumerate(paras))
+        # Raw Transcript Q&A (user instruction 2026-12-17): Question:/
+        # Answer (Name): paragraphs get the same organised styling as
+        # the Prepared Transcript — numbered question card, labelled
+        # answer, continuation paragraphs indented under the answer.
+        out = []
+        qa_no = 0
+        in_answer = False
+        for i, p in enumerate(paras):
+            anchor_btn = (f'<button type="button" class="panchor" data-anchor="{prefix}{i + 1}" '
+                          f'aria-label="Copy link to paragraph {i + 1}">{ico("link")}</button>')
+            qm = _Q_RE.match(p.strip())
+            am = _A_RE.match(p.strip())
+            if qm:
+                qa_no += 1
+                in_answer = False
+                out.append(f'<div class="qa-item qa-raw" id="{prefix}{i + 1}">'
+                           f'<p class="qa-q"><span class="qa-q-label">Question {qa_no}</span> '
+                           f'{esc(qm.group(2).strip())}{anchor_btn}</p></div>')
+            elif am:
+                in_answer = True
+                label = f"Answer &mdash; {esc(am.group(1).strip())}" if am.group(1) else "Answer"
+                out.append(f'<div class="qa-a qa-raw-a" id="{prefix}{i + 1}">'
+                           f'<span class="qa-a-label">{label}</span>'
+                           f'<p>{esc(am.group(2).strip())}{anchor_btn}</p></div>')
+            elif in_answer and not re.match(r"^[A-Z][A-Za-z .'-]{2,40}:\s", p.strip()):
+                out.append(f'<p class="qa-cont" id="{prefix}{i + 1}">{esc(p)}{anchor_btn}</p>')
+            else:
+                in_answer = False
+                out.append(f'<p id="{prefix}{i + 1}">{esc(p)}{anchor_btn}</p>')
+        return "".join(out)
     paras = _paras_html(e["_paras"], "p")
     sermon = e.get("_sermon")
     # Prepared Transcript (user instruction 2026-12-17): the complete

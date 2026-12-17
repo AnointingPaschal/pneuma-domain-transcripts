@@ -260,3 +260,14 @@ notes from message text and **fails the build** if any other banned preparation 
   Transcript includes a QUESTIONS AND ANSWERS section preserving each
   question and answer faithfully. Q&A is teaching, never skipped (personal
   prophecies to individuals still excluded).
+  **Q&A format convention (well organised and styled, 2026-12-17):** in
+  sermon.md write the heading `QUESTIONS AND ANSWERS`, then each pair as
+  `Question: <question text>` on its own line followed by
+  `Answer (Name): <answer text>` (name of who answered; plain `Answer:`
+  if unknown). Do not number them in the file — the site renderer numbers
+  them (Question 1, Question 2, ...) and styles each pair as a card with
+  a labelled answer. Answer continuation paragraphs may follow as plain
+  paragraphs; the next `Question:` or heading ends the pair. The same
+  `Question:` / `Answer (Name):` lines in the Raw Transcript are styled
+  the same way. Rhetorical "Question:" lines outside a QUESTIONS AND
+  ANSWERS section are not treated as Q&A.
