@@ -1,0 +1,131 @@
+Title: The Bread, the Oil and the Wine
+Teacher: Apostle Borngreat Clement
+Texts: Psalm 104:15; Matthew 4:4; John 6:35
+
+THE BREAD, THE OIL AND THE WINE
+
+Psalm 104:15 - "And wine that maketh glad the heart of man, and oil to make his face to shine, and bread which strengtheneth man's heart."
+
+The mandate God gave is to unveil the power of Christ and to see people shine, not to remain a superstar while the people stay in darkness. Every occasion therefore becomes a teaching moment, because once a person is informed, that person escapes deformities. Knowledge is to be clamoured for above every title, among leaders and pastors alike, for what God puts inside a believer through knowledge is not a drama; it is a deposit that changes the life from within. The goal of Christianity is that the human spirit be fed, strengthened and brought into the fullness of what Christ has made available.
+
+This series deals with the bread, the oil and the wine. The bread is the Word of God feeding the human spirit. The oil makes the face shine. The wine makes the heart glad. Miracles, signs and wonders are the product of the anointing, but there is more that can be achieved with the light of knowledge. Miracles are the children's bread; they are not something to fast for. When knowledge has been imparted, the believer goes out in faith to heal the sick and raise the dead, laying on hands and expecting the Spirit of God to guide him into a dimension that blesses campuses and families. Wherever such a believer is found, he becomes a source of blessing.
+
+No man can change a man, but the gospel in any man's mouth can change anybody; it can change situations and it can change kings, as Paul almost persuaded Agrippa. It is the gospel, not theology, that transforms a life. This message will show us what the bread, the oil and the wine are, who we are as those who carry them, what we have in them, and how to feed the human spirit until the face shines and the heart is glad.
+
+WHAT IS THE BREAD, THE OIL AND THE WINE?
+
+The bread is that which strengthens man's heart. The heart here is the human spirit. When God created man in Genesis chapter one, He created him in the spirit; in chapter two He formed him from the dust of the earth and breathed into him the breath of life. There is a spirit in man, and the spirit of man is the candle of the LORD. After the fall corrupted that spirit, Jesus regenerated the believer by the washing of regeneration and renewing of the Holy Ghost. Because the spirit has been made alive again, it now needs continual feeding. There must be a system of bread, the food of the spirit, by which the believer continuously eats God's Word until strength comes within. (Genesis 1:27; Genesis 2:7; Job 32:8; Proverbs 20:27; Titus 3:5)
+
+The oil is that which makes the face to shine. It speaks of favour, countenance and the atmosphere a man carries. Jacob came into Egypt because of God, yet it was Jacob who blessed Pharaoh; he did not beg from Pharaoh, because he was conscious of who he was and of the oil upon him. Such consciousness draws respect, helpers and people effortlessly, for God is able even of stones to raise up helpers. The wine is that which makes the heart glad. A person may have bread and yet still lack joy if the wine is missing, for the three belong together and cannot be separated. In Jacob's blessing, corn stands behind bread, oil and wine, because in those days oil and wine were produced from corn. There cannot be oil without bread, and there cannot be bread without corn. (Genesis 47:7; Matthew 3:9; Genesis 27:28)
+
+Satan has no gift. Every good gift and every perfect gift is from above, from the Father of lights. What Satan offers in ritual or blood money only compresses many years of God-given earning into today, so that a person eats the future now and does not live long. The believer therefore does not look to Satan for provision, and does not beg men as though men were his source. God is the source who bargains provision, as the ravens brought Elijah bread and flesh morning and evening. (James 1:17; 1 Kings 17:6)
+
+Anointing alone proves nothing about a person's walk with God. Satan was the anointed cherub that covereth, so the realm of anointing is a realm Satan also knows. The gifts and calling of God are without repentance, and God does not take gifts back, which is why a person can be anointed and speak in tongues yet walk in malice, bitterness and envy. The realm of glory, by contrast, works only by love and softens the heart. The Holy Spirit is the painter, but He needs the paint of the word to beautify a life. That paint is the bread eaten into the human spirit. (Ezekiel 28:14; Romans 11:29)
+
+WHO WE ARE AS CARRIERS OF THE BREAD, THE OIL AND THE WINE..
+
+As believers, understanding who we are is crucial, because the bread, the oil and the wine are not ornaments for a platform; they are the life of the new creation fed, shining and glad. Here is who we are:
+
+ 1. We Are Spirits Regenerated by the Holy Ghost
+   - Titus 3:5 - "Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;"
+   - We were not saved by works of righteousness which we have done, but according to His mercy. The human spirit that was corrupted has been regenerated and renewed by the Holy Ghost. Because we are alive in the spirit, we must be fed in the spirit. A regenerated spirit left unfed remains weak under pressure, but a fed spirit stands.
+
+ 2. We Are the Candle of the LORD
+   - Proverbs 20:27 - "The spirit of man is the candle of the LORD, searching all the inward parts of the belly."
+   - There is a spirit in man, and that spirit is the candle of the LORD. God lights the believer from within. When the bread strengthens the heart, the candle burns with light and direction for the whole life, and the inspiration of the Almighty gives understanding.
+
+ 3. We Are New Creatures in Christ
+   - 2 Corinthians 5:17 - "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new."
+   - If any man be in Christ, he is a new creature. That new-creation consciousness is our standing before God. We do not enter favour by trying to please God by ourselves; we enter the Person who pleases God, and in Him old things have passed away and all things have become new.
+
+ 4. We Are Beloved Sons in the Beloved Son
+   - Matthew 3:16-17 - "And Jesus, when he was baptized, went up straightway out of the water: and, lo, the heavens were opened unto him, and he saw the Spirit of God descending like a dove, and lighting upon him: And lo a voice from heaven, saying, This is my beloved Son, in whom I am well pleased."
+   - At Jesus' baptism the heavens opened, the Spirit descended like a dove, and the Father declared Him the beloved Son in whom He is well pleased. Do not try to please God yourself; enter the Person who pleases God. Jesus is the way, the truth and the life, and once a person enters Him, He becomes that person's qualification. (John 14:6)
+
+ 5. We Are Children Whose Bread Is Miracles
+   - Matthew 15:26 - "But he answered and said, It is not meet to take the children's bread, and to cast it to dogs."
+   - Miracles are the children's bread; they are not something to fast for. We are children at the Father's table, and knowledge has been imparted to us. We therefore go out in faith, sensitive to the Holy Spirit, and become a blessing to our campuses and families instead of waiting for an encounter.
+
+ 6. We Are People Led by the Spirit, Not by the Flesh
+   - Galatians 5:18 - "But if ye be led of the Spirit, ye are not under the law."
+   - Grace, Spirit and love move together, while flesh, law, sin and death move together. Witchcraft is listed among the works of the flesh with adultery, idolatry and emulation; idolatry is chasing things instead of God, and witchcraft is manipulating others. The fornicator and the witch are guilty in the same office. We are not led by the flesh or by law; we are led by the Spirit. (Galatians 5:19-21)
+
+WHAT WE HAVE IN THE BREAD, THE OIL AND THE WINE..
+
+As believers, understanding what we have is crucial for walking in strength, favour and gladness. The Bible reveals that God has given us bread for the spirit, oil for the face and wine for the heart, and that these three work together in every aspect of life. Here is what we have:
+
+ 1. We Have Bread That Strengthens the Heart
+   - Psalm 104:15 - "And wine that maketh glad the heart of man, and oil to make his face to shine, and bread which strengtheneth man's heart."
+   - There is a bread that can strengthen your heart, an oil that can cause your face to shine, and a wine that can make your heart glad. The messages we hear are meant to feed the human spirit until it is strong. Gifted and anointed people who cannot stand pressure lack enough of this bread within, for strength under pressure comes from a fed spirit.
+
+ 2. We Have Jesus, the Bread of Life
+   - John 6:35 - "And Jesus said unto them, I am the bread of life: he that cometh to me shall never hunger; and he that believeth on me shall never thirst."
+   - Jesus is the bread of life, the bread that services human life and gives it purpose in the spirit. The Son, the Word and the bread are one. He that comes to Him shall never hunger, and he that believes on Him shall never thirst, because the deepest hunger of the human spirit is met in Christ Himself.
+
+ 3. We Have Every Word Proceeding from God's Mouth
+   - Matthew 4:4 - "But he answered and said, It is written, Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God."
+   - There are two kinds of bread: physical bread for the flesh and the bread of the word for the human spirit. Man shall not live by bread alone, but by every word that proceeds out of the mouth of God. Jesus could say "It is written" because He had already eaten. No prevailing word comes without a proceeding word, and no proceeding word comes without bread eaten.
+
+ 4. We Have Oil That Draws Favour and Helpers
+   - Esther 2:17 - "And the king loved Esther above all the women, and she obtained grace and favour in his sight more than all the virgins; so that he set the royal crown upon her head, and made her queen instead of Vashti."
+   - Esther obtained grace and favour, and the oil on Esther caused the king to move while Vashti was programmed to misbehave; her mistake became Esther's rising. Prayer is a system and a project in the kingdom, not mere religion. With the oil on the countenance, respect and helpers are drawn effortlessly, and God can raise helpers even from stones.
+
+ 5. We Have God as Our Source
+   - 1 Kings 17:6 - "And the ravens brought him bread and flesh in the morning, and bread and flesh in the evening; and he drank of the brook."
+   - The ravens brought Elijah bread and flesh because God had already bargained his provision. The believer therefore does not beg, and men or nations are not his source. God is the source who supplies, and every good and perfect gift comes from above, for Satan has no gift of his own to give.
+
+ 6. We Have a Coat of Many Colours
+   - Genesis 37:3 - "Now Israel loved Joseph more than all his children, because he was the son of his old age: and he made him a coat of many colours."
+   - Joseph's coat of many colours was made of patchwork pieces, and God touches every aspect of a life in the same way. The blessing is not for one department only, but for the whole person: spirit strengthened by bread, face shining with oil, and heart glad with wine.
+
+ 7. We Have Authority to Heal and to Give Freely
+   - Matthew 10:8 - "Heal the sick, cleanse the lepers, raise the dead, cast out devils: freely ye have received, freely give."
+   - The Bible does not tell believers merely to pray for the sick, but to heal the sick. Freely we have received, freely we give. We lay hands by faith and expect the Spirit of God to guide us, and we see ourselves having a dimension of God in us that blesses wherever we are found.
+
+HOW TO FEED THE HUMAN SPIRIT AND CARRY THE OIL AND THE WINE
+
+The bread, the oil and the wine must be eaten, carried and fermented. A believer can be anointed and still be weak, shining in gift and yet bitter in heart, if the human spirit is not fed. Here is how to feed the human spirit and carry the oil and the wine:
+
+ 1. Eat the Bread Continually, Not Only to Preach
+   - Deuteronomy 8:3 - "And he humbled thee, and suffered thee to hunger, and fed thee with manna, which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD doth man live."
+   - Feed your human spirit, not because there is somewhere you are going to preach. Eat God's Word continuously until strength comes within, for a quantity and quality of Scripture in the spirit is what stands when Satan speaks against the mind. Anointing is good and gift is good, but without bread the heart is not strengthened and the face does not truly shine.
+
+ 2. Meditate Until Water Becomes Wine
+   - John 2:7-9 - "Jesus saith unto them, Fill the waterpots with water. And they filled them up to the brim. And he saith unto them, Draw out now, and bear unto the governor of the feast. And they bare it. When the ruler of the feast had tasted the water that was made wine, and knew not whence it was: (but the servants which drew the water knew;) the governor of the feast called the bridegroom,"
+   - Scriptures stored in the brain are water not yet fermented. Meditation ferments the water of the word into wine that the human spirit can use with the Holy Ghost. At Ephesus, those who used curious arts burnt their occultic books, for the occult world maintains levels, books and meditation to keep its power. Christians must therefore meditate on the Bible rather than gossip about pastors, because rankings in the spirit differ by what a person feeds on. (Acts 19:19)
+
+ 3. Refuse Law Preaching and Walk in Grace
+   - 1 Samuel 15:23 - "For rebellion is as the sin of witchcraft, and stubbornness is as iniquity and idolatry. Because thou hast rejected the word of the LORD, he hath also rejected thee from being king."
+   - Rebellion is as the sin of witchcraft, and under law preaching even coming late to prayer becomes rebellion and makes a person a witch or wizard. The more law is preached in churches, the more they become breeding grounds for wickedness, for law and condemnation breed sickness and wickedness while the gospel does not. The message a pastor hears and preaches determines growth, for a ministry grows by the minister growing in insight and in the beauty of God. Feed on grace, Spirit and love.
+
+ 4. Honour, Atmosphere and a Right Heart
+   - Acts 26:28 - "Then Agrippa said unto Paul, Almost thou persuadest me to be a Christian."
+   - There is more to achieve with the light of knowledge than with power alone, and honour, atmosphere and a right heart matter. The gospel in any man's mouth can change anybody, situations and kings, as Paul almost persuaded Agrippa. People come to church not for the sermon alone but for the environment, the joy and the smiling members, so no one should become an enemy of the mandate. Guard honour and atmosphere, and let the heart be softened by love, for glory works only by love.
+
+ 5. Fast as Abstinence While Eating the Word
+   - Matthew 4:1-2 - "Then was Jesus led up of the Spirit into the wilderness to be tempted of the devil. And when he had fasted forty days and forty nights, he was afterward an hungred."
+   - Jesus was led by the Spirit into the wilderness, and when He had fasted forty days and forty nights, He was afterward hungry. He was not hungry while He was fasting, because while fasting He was busy eating the bread of the word, so He came out strengthened rather than empty. Fasting is abstinence, not from food only, but from phone, television and other appetites, while eating the word, prayer and messages; otherwise it becomes mere hunger practice. Fasting that is self-led, competitive, or aimed at being seen of men is hypocrisy, for Jesus was led by the Spirit into His fast. (Matthew 6:16)
+
+ 6. Sow in Every Dimension
+   - Galatians 6:7 - "Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap."
+   - What a person sows is what that person reaps, and the law of reaping is twofold: you reap what you sow, and you reap more than you sow. You cannot plant mango and reap pawpaw. Seed should therefore be sown in every dimension, in cash, food, school fees and cars, so that increase returns in every dimension. God is the source, and sowing is the believer's partnership with that source.
+
+ 7. Guard Your Prophecy, for It Is Your Temptation
+   - Matthew 4:3 - "And when the tempter came to him, he said, If thou be the Son of God, command that these stones be made bread."
+   - The sonship announced at Jesus' baptism is what Satan attacked in the wilderness, as the serpent questioned God's word in Eden. Your prophecy is your temptation: whatever God said to you is what Satan picks up and uses to tempt you. Make life difficult for the devil by walking out your prophecy, staying in line and eating the bread of life. There is also wisdom for a season, as David feigned madness before Achish to save his life when he had no sling; not every season is for fighting for rights, and strength must be reserved for the real battle. (Genesis 3:1-3; 1 Samuel 21:13)
+
+ 8. Refuse the Stone and Receive the New Wine
+   - Matthew 9:17 - "Neither do men put new wine into old bottles: else the bottles break, and the wine runneth out, and the bottles perish: but they put new wine into new bottles, and both are preserved."
+   - The stones represent Moses' law written on stone, and Satan's proposal was a partnership: convert stone to bread and be advertised into popularity. Jesus refused, because He is the bread of life and would not continue the old stone order. New wine is not put into old wineskins, for a new era and order was coming. Refuse every partnership that asks you to go back to stone when God has given you bread.
+
+ 9. Cook the Gift Until the Word Proceeds and Prevails
+   - Luke 4:14 - "And Jesus returned in the power of the Spirit into Galilee: and there went out a fame of him through all the region round about."
+   - Jesus returned in the power of the Spirit after forty days of cooking in the wilderness, and only then did fame spread abroad. Musicians and ministers likewise must cook and incubate the gift, turning water to wine, rather than rush out noisy with uncooked water. Out of the abundance of the heart the mouth speaks, so when you eat the bread of life, what to speak you will not lack. There cannot be a prevailing word if there is no proceeding word, and there cannot be a proceeding word if there is no bread you have eaten to feed your human spirit. (Matthew 12:34)
+
+WALKING IN THIS REALITY
+
+Eat the bread. Let the Word of God strengthen your heart until your human spirit stands under pressure. Carry the oil, and let your face shine with favour, honour and a right heart, drawing helpers effortlessly because God is your source. Drink the wine, and let your heart be glad, for meditation has fermented the water of the word within you. Refuse law and condemnation, refuse malice and envy, refuse the stone of the old order. Heal the sick, raise the dead, and freely give what you have freely received, for miracles are the children's bread. Your prophecy will be tempted, but the bread you have eaten will answer, "It is written," and the proceeding word will prevail.
+
+PRAYER
+
+Father, we thank You for the bread, the oil and the wine. We thank You for Jesus, the bread of life, and for every word that proceeds out of Your mouth. Strengthen our hearts by Your Word, make our faces to shine with Your oil, and make our hearts glad with Your wine. We refuse law, condemnation, malice and every work of the flesh. We enter the Person who pleases You, we eat continually, we meditate until water becomes wine, and we go out to heal the sick and bless our world, in Jesus' name. Amen.
