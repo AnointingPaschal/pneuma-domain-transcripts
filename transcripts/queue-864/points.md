@@ -1,0 +1,91 @@
+# Notable Points — Forgiveness of Sins: Before the Cross, After the Cross and the Price Paid
+Apostle Mathias Okoh and Apostle Borngreat Clement · Uploaded 17 December 2026 · Preaching 16:22 – 02:38:25
+
+## Points
+- **A fundamental truth** — Apostle Borngreat Clement hosts this HIRAN panel and introduces the resident pastor, Apostle Mathias Okoh, to re-examine forgiveness of sins, with questions sent in online. Mathias: forgiveness of sin is a key subject not just in Christianity but in life; whether a man lives guilt-free or perpetually in guilt depends on his understanding of it, and the dictionary definition will not give the biblical concept.
+- **The hospital bill** — A family member's hospital bill is fifty million and cannot be paid; the governor visits and allocates one billion, more than the price, paid in excess. The hospital cannot say it forgave you; it says you are free to go. If you do not know the price that was paid, you can never understand what forgiveness is.
+- **Sin is primarily against God** — Genesis 39:9, Joseph: "how then can I do this great wickedness, and sin against God?" Exodus 10:16, Pharaoh: "I have sinned against the LORD your God, and against you." I may do something to you, but the primary person I have sinned against is God; settling with God does not exonerate us toward those we hurt, but no outsider is permitted in the family matter. Christ asked Saul, "Why persecutest thou me?"
+- **Condemnation is Satan's weapon** — Borngreat adds: ministers major on sin, people become sin-conscious, and Satan cashes out condemnation from the context of sin. If you ask a person for forgiveness and they refuse, provided your heart is free and you genuinely repented before God, do not nurture condemnation.
+- **A just God must be paid** — God is just and merciful, and the wages of sin is death. He cannot simply extend mercy and become unjust to justify the ungodly; the price of sin must be paid, someone must suffer, and without shedding of blood there is no remission. Then a guilty person can be acquitted free without violating the law of justice.
+- **Atonement covered; remission cancelled** — In the old covenant atonement covered sin yearly with animal blood. In the New Testament the blood was the blood of God Himself, obtained once and for all, and Jesus the propitiation obtained remission, which settled the sin issue once and for all. Your sins have been forgiven, past, present and future.
+- **Aphiemi and remission** — The Greek word aphiemi, translated forgiveness, implies letting go, release. Remission means cancellation, cancellation of a debt, like writing wiped off. Later, in questions, the two words are said to be used interchangeably in many New Testament passages.
+- **Before the law: they believed** — Before Moses' law there was sin in the world, Cain killed Abel and Abraham lied, but no law to break, so sin was not imputed. Genesis 15:6: Abraham believed in the LORD and it was counted to him for righteousness. Offerings, like Abel's, were a sign of faith; Noah too was declared righteous because he believed.
+- **During the law: confess, turn, sacrifice** — Exodus 23:21-22, He will not pardon transgressions; obey His voice. Exodus 32, whoever sinned would be blotted out. Leviticus 5, confess and bring a trespass offering. Leviticus 26:40, confess their iniquity and their fathers'. 2 Chronicles 7:14, humble, pray, seek, turn, then He forgives and heals. Psalm 32:5, acknowledgement and confession.
+- **During Christ's life: still confession** — Matthew 6:12-14, forgive us our debts as we forgive our debtors; Matthew 3 and Mark 1, baptized confessing their sins; Mark 11:25-26, forgive when you stand praying or the Father will not forgive. No difference from the law, because Jesus came as a man under the law; He forgave with the eye of what He was going to do.
+- **After the cross: receive by believing** — Acts is a mixture, an infant church learning the new way, and doctrine is not established from Acts alone. Acts 10:42-43, whosoever believeth in Him shall receive remission of sins, without confession. God responds to the sacrifice of Jesus to forgive, not your prayer or your confession; somebody has come to stand in between.
+- **Forgiveness must be preached** — Acts 13:38-39, through this man is preached unto you the forgiveness of sins, and all that believe are justified from all things. If forgiveness is not preached, the death of Christ is a waste, like a federal allocation nobody announces. Preaching sin and hellfire is not the gospel; the gospel is Christocentric, the availability of God's mercy and grace, telling even a chronic sinner somebody has paid the price.
+- **Proclaim freedom** — Luke 4:18-19, anointed to preach, heal, deliver and set at liberty: to proclaim. The hymn says He has already provided; nineteen steps do not show people what has been provided. Tell the man still in bondage his pardon is here and the prison door is open.
+- **We have** — Acts 26:16-18, that they may receive forgiveness of sins, not pray for it. Ephesians 1:7 and Colossians 1:14, in whom we have redemption through His blood, even the forgiveness of sins. Forgiveness is God's gift, not earned, not an answer to prayer or confession.
+- **Forgiveness and healing together** — Psalm 103:1-3, who forgiveth all thine iniquities, who healeth all thy diseases. Matthew 9:2-7, "Son, be of good cheer; thy sins be forgiven thee," and whether that or "Arise, and walk" is easier: they are inseparable. Sin consciousness produces condemnation, and condemnation holds sickness.
+- **"Your sins are forgiven"** — Borngreat illustrates: a lady with HIV, a manifesting demon claiming her sin could never be forgiven, heard "Your sins are forgiven," went under the power and tested HIV negative the next day. In Kaduna, a girl prayed over for over an hour with confession of her own and her grandparents' sins was freed in minutes by 2 Corinthians 5:19, God not imputing trespasses. The moment you start confessing sin before a demon, you have lost.
+- **The dog and the rat race** — A dog barks and backs away before a confident visitor; the devil shouts while moving in the opposite direction. The moment he realises you are sin-conscious and performance-based, you have entered a rat race with the devil.
+- **Eternal, not temporary** — Mathias: forgiveness is eternal redemption, not temporary. A counsellor saw people, even one baptized in the Holy Ghost, return for altar call the next Sunday because they thought forgiveness depended on performance. His own broken fast, eating akara while his sister was dying, did not stop her healing: it is not my fasting, she has been healed by His stripes.
+- **Satan seeks permission** — Borngreat: Satan came for permission, seeking it through fear and ignorance for you to accept condemnation. Do not give him that place; fight the good fight of faith and bring light in always. Living by performance, Satan will condemn you; dwell on the finished work.
+- **Question: wickedness among brethren** — Asked whether knowing God has forgiven them is why there is a high rate of wickedness among brethren. Mathias answers: a perverse man encouraged to wickedness by this teaching is not born again; he that is born of God cannot sin, having God's nature, living in reverence even when nobody sees. Serving God only from fear of hell is an escape route; because of wolves in sheep's clothing you cannot stop proclaiming God's word.
+- **Question: preaching with accuracy** — Asked what way to preach the gospel with accuracy. Mathias: a preacher who stood early in the morning shouting about abortion and hell was beaten, and rightly called foolish; God sent His Son not to condemn the world. Share the love of God and what Christ has done; the seed sown will keep coming up until the heart breaks. What takes men to hell is rejecting what Jesus has done, the choice they make about Christ.
+- **Question: alcohol on a marriage list** — Asked if it is wrong to buy alcohol as part of a marriage list. Mathias, who has never tasted alcohol and never will, answers alcohol is not a sin, and he cannot give a general yes or no: there is no general rule for every man, only personal consecration, as Samson's locks were his. He promised himself he would stop his marriage rather than buy alcohol, gave malt that was changed for alcohol, yet bought palm wine for his boss; do not enslave men into your private consecration or judge others by it. Paul's little wine for Timothy was an instruction to one person.
+- **Question: still pray for forgiveness?** — Asked, our sins are forgiven, do we still need to pray to God for forgiveness? Mathias takes 1 John 1:9: confession in the Old Testament meant sin, in the New Testament it is Christ, homologeo, saying the same thing God says. John confesses that Jesus is the Son of God (1 John 4:15), that Jesus Christ is come in the flesh (1 John 4:2; 2 John 1:7); John's remedy is the blood cleansing from all sin (1 John 1:7) and Christ the propitiation and advocate (1 John 2:1-2; 4:10). If confession of sin were required, do you even know the sins you have committed, omission and commission? Borngreat adds James: confess faults to the person you wronged so the hurt heals, but before God forgiveness is not on the basis of your confession, or anything forgotten would remain and you would be doomed.
+- **Question: why not continue to sin?** — Asked why not continue to sin, knowing forgiveness ahead of time, and where the balance is. Borngreat answers there is no hypergrace in the Bible; Christ's remedy for the woman caught in the act was Himself, not condemnation. Believers attacking a minister over an allegation from twenty years ago, never asking where the lady and child are, are Satan's principle of scattering the sheep. God raises the down; do not shoot a wounded soldier again. His son who did something terrible, having settled with God, was told, "That is all; receive it; go again," and moved on serving God. Restore the overtaken in meekness.
+- **Question: remission and forgiveness** — Asked the difference between remission of sin and forgiveness of sin. Mathias: remission is cancellation of the debt of sins, forgiveness is release, and the two words are used interchangeably in many passages.
+- **Question: Brother James tells a lie** — Asked the practical application: Brother James tells a lie, what next, should he just move on as forgiven? Mathias: it will not enter at once, but light will hit your spirit as you meditate. Christians frustrated, coming to prayer with a complete tithe card as evidence God must bless them, think God responds based on them, not Christ; that is religion. A righteous man falls less as he matures, like a baby learning to walk; be righteousness-conscious, for being produces doing. Borngreat adds consciousness is a function of what you hear: sin preaching produces sin consciousness and more evil people; no preacher is called to preach sin.
+- **Question: sin and sickness** — Asked what sin has to do with sickness. Mathias: in the garden there was no sickness or death; death, sin's consequence, manifests through sickness among other ways, but that is not the primary source of every sickness. The man born blind was not a who-sinned case but an opportunity for God's glory. Where sin is forgiven, healing follows.
+- **Question: "we have no sin"** — Asked, if he that is born of God is without sin, why does 1 John 1 say if we say we have no sin we deceive ourselves? Borngreat answers contextually: John addressed Gnostics who related sin to matter and would take Jesus out of the equation; denying sin calls God a liar. John's "we" in verse 8 does not include himself, as in Hebrews 4:1, "let us fear, lest any of you"; know when John addresses believers and when unbelievers.
+- **Question: sin unto death** — Asked to explain the sin unto death in 1 John 5:16-17, which cannot be forgiven. Borngreat answers briefly: the sin unto death, the unforgivable sin against the Holy Spirit, is rejecting Jesus, not believing in Jesus.
+- **Question: raptured from iniquity?** — Asked, if people will be raptured with a bottle of alcohol in their hands, will people also be raptured from the bed of iniquity? Mathias: if they are born again; the question is born of a religious spirit. Borngreat: what takes a man to heaven or hell is his choice about Christ; reward is what he does after salvation. If God beheld iniquity, or displayed our thoughts on a screen, who shall stand? A pastor projecting his weakness with women onto young people shows ministers preach their own weakness.
+- **Question: smart enough to escape** — Asked, if I am smart enough to do morally wrong things and escape the repercussion, what would hold me from doing them, for example claiming a skill I do not have at a job interview, and is it a sin to say yes? Mathias answers the spirit behind the questions: I do not live by good and bad, or black and white, but by the dictates of the Spirit; avoid even good things that are not necessary. He left a job interview to preach and sacrificed the job. If One died for me, I do not have a life; I live for Him. Do not avoid sexual sin merely because of beauty or pregnancy; live for God alone, a bondservant, or persecution will make such Christians deny Jesus.
+- **Far above, and the loosed ram** — Set your affection on things above; when consciousness shifts, things below become small, as houses became small from an aeroplane from Enugu to Abuja: sitting with Christ in heavenly places. Sin shall not have dominion over you. A ram brought from Kogi, legs tied, still lay bound after the rope was loosed, having concluded bondage was its life; the bondage to sin is no longer there, but sin-consciousness still sees itself bound. The snare is broken; free yourself.
+
+## Scripture references
+- Genesis 39:9
+- Exodus 10:16
+- Acts 9:4
+- Romans 6:23
+- Hebrews 9:22
+- Hebrews 9:12
+- Genesis 6:1-5
+- Genesis 18:19-23
+- Genesis 15:6
+- Exodus 23:21-22
+- Exodus 32:31-35
+- Leviticus 5:5-6
+- Leviticus 26:40
+- 2 Chronicles 7:14
+- Psalm 32:5
+- Matthew 6:12-14
+- Matthew 3:5-6
+- Mark 1:4-5
+- Mark 11:25-26
+- Matthew 26:28
+- Acts 10:42-43
+- Acts 13:38-39
+- Luke 4:18-19
+- Acts 26:16-18
+- Ephesians 1:7
+- Colossians 1:14
+- Psalm 103:1-3
+- Matthew 9:2-7
+- 2 Corinthians 5:19
+- Colossians 2:15
+- 1 John 3:9
+- John 3:17
+- 1 Timothy 5:23
+- 1 John 1:9
+- 1 John 4:15
+- 2 John 1:7
+- 1 John 4:2
+- 1 John 1:7
+- 1 John 2:1-2
+- 1 John 4:10
+- James 5:16
+- John 8:7
+- Galatians 6:1
+- John 9:2-3
+- 1 John 1:8
+- 1 John 1:1-7
+- Hebrews 4:1
+- 1 John 5:16-17
+- Psalm 130:3
+- Matthew 5:28
+- Luke 18:11-12
+- Colossians 3:2
+- Romans 6:14

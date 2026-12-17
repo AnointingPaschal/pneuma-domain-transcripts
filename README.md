@@ -240,3 +240,23 @@ must not false-positive. The old labels "Refined Message" / "Full Transcription"
 "Notable Points" section are gone from the public site. `site/build.py` strips bracketed prep
 notes from message text and **fails the build** if any other banned preparation wording reaches
 `dist/` (the site's own domain name and the two exact labels above are excluded from the check).
+
+## New messages (standing rule, 2026-12-17)
+
+- Check the channel EVERY DAY for new messages, especially Sunday services,
+  Monday Healing & Prophetic meetings, and Thursday HIRAN. Daily schedule
+  `pneuma-transcripts-new-messages` (~09:30 WAT) enumerates uploads, processes
+  new eligible (>1 hour teaching) videos with the full pipeline (Raw Transcript,
+  points, scriptures, Prepared Transcript sermon, thumbnail rule), publishes
+  and verifies live.
+- **Apostle Mathias Okoh** (user identification 2026-12-17 from screenshots):
+  bald preacher with goatee in white native wear, involved in HIRAN. Wherever
+  this preacher is involved, credit "Apostle Mathias Okoh". Do not
+  retroactively rename unnamed speakers without evidence; never guess names.
+- **Questions and answers** (user instruction 2026-12-17): wherever a
+  message contains a Q&A segment (e.g. HIRAN questions sent in), integrate
+  it as it is — Raw Transcript keeps questions and answers in place, clearly
+  marked Question:/Answer: with who asked/answered where known; Prepared
+  Transcript includes a QUESTIONS AND ANSWERS section preserving each
+  question and answer faithfully. Q&A is teaching, never skipped (personal
+  prophecies to individuals still excluded).
