@@ -38,8 +38,13 @@
 
   /* ---------- text size + typeface ---------- */
   const KEY = "pneuma-read-size", FONT = "pneuma-read-font", MIN = 11, MAX = 24;
-  let size = parseInt(store.get(KEY) || "15", 10);
-  if (!(size >= MIN && size <= MAX)) size = 15;
+  /* Default reduced one step (15px -> 13px, 2026-12-18). A size saved
+     under the old default is shifted down the same one step once, so
+     the smaller default is actually seen; A-/A+ still adjust after. */
+  let size = parseInt(store.get(KEY) || "13", 10);
+  if (!(size >= MIN && size <= MAX)) size = 13;
+  if (store.get(KEY) && !store.get(KEY + "-v2")) { size = Math.max(MIN, size - 2); store.set(KEY, size); }
+  store.set(KEY + "-v2", "1");
   const apply = () => doc.style.setProperty("--read-size", size + "px");
   apply();
   document.querySelectorAll("[data-size]").forEach((b) => b.addEventListener("click", () => {

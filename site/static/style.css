@@ -18,7 +18,7 @@
   --sh-2:0 2px 2.9px rgba(11,30,58,.04),0 13px 28.8px -11.5px rgba(29,78,137,.22);
   --sh-3:0 2.9px 5.8px rgba(11,30,58,.05),0 24.5px 50.4px -18.7px rgba(29,78,137,.38);
   --ease:cubic-bezier(.22,.8,.24,1);
-  --read-size:14.4px;
+  --read-size:13px;
   --gx:max(20px,calc((100vw - 1060px)/2));
 }
 *,*::before,*::after{box-sizing:border-box}
