@@ -1,5 +1,5 @@
 # Notable Points — Yielded to the Holy Spirit: The Benefits of Yieldedness
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 16 January 2026 · Preaching 00:00 – 36:16
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 16 January 2026 · Preaching 00:00 – 36:16
 
 ## Points
 - **The Comforter who abides forever** — The recording opens mid-teaching: what has kept believers standing through all they have passed through is the comfort of the Holy Spirit, who intervenes before they conclude that the faith is a scam; Jesus promised another of Himself, unlimited by time and space, to abide with them forever.

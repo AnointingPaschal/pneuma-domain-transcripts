@@ -1,6 +1,6 @@
 # Notable Points — Redemption: The Picture, the Kinsman-Redeemer and the Voice of Faith
 
-Speaker: Guest minister (name not stated in the captions) and Apostle Borngreat Clement · Uploaded 17 May 2026 · Preaching 43:43 – 03:25:26
+Speaker: Guest minister and Apostle Borngreat Clement · Uploaded 17 May 2026 · Preaching 43:43 – 03:25:26
 
 ## Points
 - **An eighteen-hour course on redemption** — the guest minister, who had also taught the first service, resumes the picture of redemption and says he will not repeat what was taught earlier.

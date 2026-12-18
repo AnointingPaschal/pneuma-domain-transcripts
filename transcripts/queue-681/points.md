@@ -1,5 +1,5 @@
 # Notable Points — Faith to Receive a Miracle
-Speaker: Guest minister (name not stated in the captions) · Uploaded 29 March 2026 · Preaching 19:31 – 01:20:05
+Speaker: Guest minister · Uploaded 29 March 2026 · Preaching 19:31 – 01:20:05
 
 ## Points
 - **Forerunner teaching** — A woman minister, not named in the captions, serves as forerunner before the Healing Streams ministration, preparing hearts so that when Apostle comes the people understand how to follow; her given topic is faith to receive miracle.

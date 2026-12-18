@@ -1,5 +1,5 @@
 # Notable Points — The Becoming Process: Righteousness and Speaking Dominion
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 18 January 2026 · Preaching 1:12:24 – 02:51:29
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 18 January 2026 · Preaching 1:12:24 – 02:51:29
 
 ## Points
 - **God came for a change of position** — He left His position, came to His own and was not recognised by the very people sacrificing to Him; we were down and He came to bring us up, seated with Christ in heavenly places, so heaven is no longer the issue — reigning on earth is.

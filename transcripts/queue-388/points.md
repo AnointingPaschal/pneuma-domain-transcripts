@@ -1,5 +1,5 @@
 # Notable Points — Free From Condemnation
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 23 March 2025 · Preaching 00:48:23 – 02:04:41
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 23 March 2025 · Preaching 00:48:23 – 02:04:41
 
 ## Points
 - **A shrine without a priest is useless** — Spirits need a man to pass through; every man has a dominant spirit and a spiritual atmosphere, so sharing news steps into the atmosphere controlling the hearer, which fights it if that atmosphere is not God.

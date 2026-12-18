@@ -1,6 +1,6 @@
 # Notable Points — Unveiling the Antichrist Spirit and the Christos Mindset
 
-Speaker: Guest minister (name not stated) and Apostle Borngreat Clement · Uploaded 25 August 2024 · Preaching 04:35 – 04:55:20
+Speaker: Guest minister and Apostle Borngreat Clement · Uploaded 25 August 2024 · Preaching 04:35 – 04:55:20
 
 This recording holds two Sunday services. The first service (04:35–01:16:17) was taught by a guest minister, a son of the house whose name is not stated; the second service (teaching inserts 02:33:57–03:02:32, sermon 03:11:08–04:55:20) was taught by Apostle Borngreat Clement.
 

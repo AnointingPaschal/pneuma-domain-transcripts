@@ -355,7 +355,7 @@ def main():
                   "3 John", "Jude", "Revelation"]
     by_ref = {}
     for e in messages:
-        if "Borngreat" not in e["speaker"] or "standing on behalf of" in e["speaker"]:
+        if "Borngreat" not in e["speaker"] or any(x in e["speaker"] for x in ("standing on behalf of", "standing in for", "Daughter of", "teaching under")):
             continue
         for s in e["_scriptures"]:
             key = re.sub(r"\s+", " ", s["ref"].strip().lower())

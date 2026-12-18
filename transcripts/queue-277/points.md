@@ -1,5 +1,5 @@
 # Notable Points — Two Realms of Release
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 10 November 2024 · Preaching 28:43 – 01:57:10
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 10 November 2024 · Preaching 28:43 – 01:57:10
 
 ## Points
 - **Understand the season** — Believers must understand the season they are in, beginning with the ministration the new creation is in: the ministration of the letter, the old covenant, versus the New Testament, the only Testament, the old being nothing but a covenant; without this understanding the struggles continue, for we are in the ministration of the Spirit.

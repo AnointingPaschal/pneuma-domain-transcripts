@@ -1,5 +1,5 @@
 # Notable Points — Our Season of Prayer: What, Why, When and How to Pray
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 12 June 2025 · Preaching 00:44:41 – 01:27:35
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 12 June 2025 · Preaching 00:44:41 – 01:27:35
 
 ## Points
 - **It is our season of prayer** — The church had been in twenty-one days of prayer since the first of June, so the minister taught on what prayer is, why we pray, when we should pray and how we should pray.

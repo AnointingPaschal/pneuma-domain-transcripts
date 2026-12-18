@@ -1,5 +1,5 @@
 Title: Fasting, Prayer and the Righteousness of God
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the recording)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Matthew 4:2; James 5:16; Romans 5:12, 17; Romans 3:22-24
 
 FASTING, PRAYER AND THE RIGHTEOUSNESS OF GOD

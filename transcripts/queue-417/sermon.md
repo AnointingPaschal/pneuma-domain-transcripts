@@ -1,5 +1,5 @@
 Title: Knowing Christ Intimately
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: 2 Timothy 3:1-2, Philippians 3:8-10, Mark 3:14, Jeremiah 9:23-24, Daniel 11:32
 
 KNOWING CHRIST INTIMATELY

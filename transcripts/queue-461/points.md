@@ -1,5 +1,5 @@
 # Notable Points — Power of a Tamed Tongue
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 22 June 2025 · Preaching 31:48 – 01:43:16
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 22 June 2025 · Preaching 31:48 – 01:43:16
 
 ## Points
 - **Come expectant** — The church of God is a place of encounter, fellowship and joy; coming without expectation is like a married woman not expecting a child, and routine Sunday attendance is religion.

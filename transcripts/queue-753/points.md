@@ -1,5 +1,5 @@
 # Notable Points — Accelerated Answers
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 19 July 2026 · Preaching 11:31 – 58:18
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 19 July 2026 · Preaching 11:31 – 58:18
 
 ## Points
 - **Continuing the series** — In the church's month of accelerated answers, the minister continues from where Apostle Borngreat Clement started the previous week on how to provoke accelerated answers, with 1 Kings 18:46 as the anchor verse.

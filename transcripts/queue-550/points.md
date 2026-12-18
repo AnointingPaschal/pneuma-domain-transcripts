@@ -1,5 +1,5 @@
 # Notable Points — Systems of Advancement in the Kingdom: Belief and Prayer
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 16 October 2025 · Preaching 27:30 – 01:19:01
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 16 October 2025 · Preaching 27:30 – 01:19:01
 
 ## Points
 - **Systems of advancement; number one is belief** — From John 3:16, the condition to move from death to life is belief, not righteous works, not "does not steal or does not lie": "Your work is to believe."

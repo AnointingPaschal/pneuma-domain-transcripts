@@ -1,5 +1,5 @@
 # Notable Points — Exercising Redemption: I Am More Than This
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 28 September 2025 · Preaching 01:50 – 01:02:12
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 28 September 2025 · Preaching 01:50 – 01:02:12
 
 ## Points
 - **Nothing is yours until you possess it** — Redemption must become personal: nothing is truly yours, however precious, until you are aware of it and take possession of it. The story of Jesus is beautiful, but it becomes effective when a believer knows He died for me in particular, as a personal substitutionary death, not only for us in general.

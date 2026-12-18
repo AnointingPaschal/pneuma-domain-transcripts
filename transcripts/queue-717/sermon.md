@@ -1,5 +1,5 @@
 Title: The Kingdom Mindset: Our Responsibilities in the Kingdom
-Teacher: A female minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: A female minister of Pneuma Domain Ministry
 Texts: Galatians 2:20; Luke 17:21; Philippians 2:5-9; 2 Corinthians 5:15
 
 THE KINGDOM MINDSET: OUR RESPONSIBILITIES IN THE KINGDOM

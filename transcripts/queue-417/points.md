@@ -1,5 +1,5 @@
 # Notable Points — Knowing Christ Intimately
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 27 April 2025 · Preaching 00:23:03 – 01:37:16
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 27 April 2025 · Preaching 00:23:03 – 01:37:16
 
 ## Points
 - **Perilous times call for intimacy** — In the last days perilous times shall come, and the evil of the present day is worse than what Paul described; superficial knowledge of God cannot sustain a believer, so the church is being called back to intimacy because of what is coming.

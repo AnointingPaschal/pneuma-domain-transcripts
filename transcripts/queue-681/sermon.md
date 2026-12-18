@@ -1,5 +1,5 @@
 Title: Faith to Receive a Miracle
-Teacher: Guest minister (name not stated in the captions)
+Teacher: Guest minister
 Texts: Matthew 15:26-28, 1 Peter 2:24, Isaiah 61:1
 
 FAITH TO RECEIVE A MIRACLE

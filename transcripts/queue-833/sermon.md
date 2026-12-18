@@ -1,5 +1,5 @@
 Title: Our Security in Christ
-Teacher: CJ
+Teacher: Pastor CJ
 Texts: Romans 10:8-10, Jude 1:24, John 1:12, Psalm 91:9-11, John 10:28-29
 
 OUR SECURITY IN CHRIST

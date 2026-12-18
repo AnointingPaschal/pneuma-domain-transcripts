@@ -1,5 +1,5 @@
 Title: Maintaining a Perfect Heart
-Teacher: Guest minister (name not stated in the captions)
+Teacher: Guest minister
 Texts: 2 Chronicles 25:1-2; 1 Samuel 16:6-7; Proverbs 20:27
 
 MAINTAINING A PERFECT HEART

@@ -1,5 +1,5 @@
 # Notable Points — There Is a Way
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 16 November 2025 · Preaching 01:01:36 – 01:57:16
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 16 November 2025 · Preaching 01:01:36 – 01:57:16
 
 ## Points
 - **Deeper waters, always room for more** — From Ezekiel 47:3-5, each thousand-cubit measure brings deeper water, ankle to knee to loins to a river to swim in. In the prayer season under a father who keeps shifting them, there is always room for higher realms, deeper waters and more territories; corporate prayer is a top-up because they leak in daily life, and no man stands alone in the kingdom.

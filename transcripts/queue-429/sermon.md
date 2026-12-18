@@ -1,5 +1,5 @@
 Title: I Have Overcome
-Teacher: Guest minister (name not stated in the captions)
+Teacher: Guest minister
 Texts: Genesis 49:19, John 16:33, 1 John 5:4
 
 I HAVE OVERCOME..

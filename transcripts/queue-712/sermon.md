@@ -1,5 +1,5 @@
 Title: Abiding: The True Vine, Rest and the Consciousness of Christ in You
-Teacher: Pastor M (name not stated clearly in the captions)
+Teacher: Pastor Rhema Clement
 Texts: John 15:1-10, John 14:20, Hebrews 4:10-12, Galatians 5:22-23
 
 ABIDING: THE TRUE VINE, REST AND THE CONSCIOUSNESS OF CHRIST IN YOU..

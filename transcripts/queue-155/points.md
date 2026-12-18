@@ -1,6 +1,6 @@
 # Notable Points — Followership
 
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 30 June 2024 · Preaching 26:07 – 01:42:07
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 30 June 2024 · Preaching 26:07 – 01:42:07
 
 ## Points
 

@@ -1,5 +1,5 @@
 # Notable Points — Functioning in Our Authority as Believers
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 20 January 2025 · Preaching 49:53 – 01:58:45
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 20 January 2025 · Preaching 49:53 – 01:58:45
 
 ## Points
 - **Power and authority given** — Continuing the man of God's series on functioning in our authority as believers, she teaches that God gave believers both power, dunamis and exousia, and authority to exercise it, because power without authority is useless; the power is to dominate, rule and be in charge.

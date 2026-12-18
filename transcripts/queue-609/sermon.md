@@ -1,5 +1,5 @@
 Title: Your Supply Is Sure: Mighty Supply in 2026
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Isaiah 33:16, Philippians 4:19, Philippians 1:19
 
 YOUR SUPPLY IS SURE..

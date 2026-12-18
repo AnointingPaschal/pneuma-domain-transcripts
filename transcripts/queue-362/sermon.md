@@ -1,5 +1,5 @@
 Title: Such As I Have, I Give Thee
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Acts 3:2-9
 
 SUCH AS I HAVE, I GIVE THEE

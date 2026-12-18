@@ -1,5 +1,5 @@
 Title: God Is God by Himself
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Genesis 1:1-4; 1 John 4:17; John 1:1
 
 GOD IS GOD BY HIMSELF

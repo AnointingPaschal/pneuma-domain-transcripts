@@ -1,5 +1,5 @@
 # Notable Points — My Testimony
-Speaker: Guest minister Joseph (surname not stated in the captions) · Uploaded 26 January 2025 · Preaching 31:42 – 01:51:56
+Speaker: Guest minister Joseph · Uploaded 26 January 2025 · Preaching 31:42 – 01:51:56
 
 ## Points
 - **What people hear and see** — From Matthew 11, Jesus answered John's question with evidence: "Go and shew John again those things which ye do hear and see." Christianity is a functional, dynamic system carrying evidence and proofs, not religion without proof; he is fed up with Christianity without demonstration and manifestation.

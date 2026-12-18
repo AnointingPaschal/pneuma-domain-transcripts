@@ -1,5 +1,5 @@
 # Notable Points — Fasting, Prayer and the Righteousness of God
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the recording) · Uploaded 31 July 2025 · Preaching 38:26 – 02:19:51
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 31 July 2025 · Preaching 38:26 – 02:19:51
 
 ## Points
 - **A season of praying and fasting** — A new season and climate begins tomorrow, all about praying and fasting, and the exhortation prepares the house for it.

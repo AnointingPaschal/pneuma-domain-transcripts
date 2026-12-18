@@ -1,5 +1,5 @@
 # Notable Points — The Three Realms of Righteousness
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 14 September 2025 · Preaching 29:57 – 01:32:30
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 14 September 2025 · Preaching 29:57 – 01:32:30
 
 ## Points
 - **Not a normal person** — Being a Christian is not just praying or worshipping; it is the outworking of the Christ life in you. Believers are the righteousness of God in Christ (2 Corinthians 5:21), made righteous by one man's obedience, not by doing, holiness, length of prayer or depth of study (Romans 5:19), so life cannot treat them anyhow and things are made to happen.

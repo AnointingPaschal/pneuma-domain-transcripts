@@ -1,6 +1,6 @@
 # Notable Points — Assurance of Safety
 
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 10 October 2024 · Preaching 28:12 – 02:00:16
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 10 October 2024 · Preaching 28:12 – 02:00:16
 
 ## Points
 

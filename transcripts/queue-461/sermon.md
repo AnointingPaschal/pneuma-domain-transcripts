@@ -1,5 +1,5 @@
 Title: Power of a Tamed Tongue
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: James 3:1-11; Proverbs 18:21
 
 POWER OF A TAMED TONGUE..

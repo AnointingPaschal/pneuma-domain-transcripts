@@ -1,5 +1,5 @@
 Title: The Power at Work in the Believer
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Luke 24:49, John 14:17, Colossians 1:27, Ephesians 1:19-20, Ephesians 3:20
 
 THE POWER AT WORK IN THE BELIEVER

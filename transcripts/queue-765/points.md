@@ -1,5 +1,5 @@
 # Notable Points — Passing Over to the Other Side of No Limitation
-Speaker: Son of the house standing on behalf of Apostle Borngreat Clement (name not stated in the video) · Uploaded 2 August 2026 · Preaching 18:55 – 01:20:44
+Speaker: Son of the house standing on behalf of Apostle Borngreat Clement · Uploaded 2 August 2026 · Preaching 18:55 – 01:20:44
 
 ## Points
 - **The text and the title** — From Mark 4:35-41, Jesus says, "Let us pass over unto the other side," and the message is passing over to the other side of no limitation.

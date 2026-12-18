@@ -1,5 +1,5 @@
 Title: Exercising Redemption: I Am More Than This
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Ephesians 1:7; 1 Peter 1:18-19; Exodus 12:1-9; Mark 14:22-24
 
 EXERCISING REDEMPTION: I AM MORE THAN THIS

@@ -1,5 +1,5 @@
 Title: Fasting and Prayer Is Not Optional
-Teacher: Son of the house standing on behalf of Apostle Borngreat Clement (name not stated in the captions)
+Teacher: Son of the house standing on behalf of Apostle Borngreat Clement
 Texts: Hosea 4:6; Matthew 6:2, 5, 7, 16; Joel 2:12, 15
 
 FASTING AND PRAYER IS NOT OPTIONAL

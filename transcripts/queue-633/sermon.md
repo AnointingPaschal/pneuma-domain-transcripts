@@ -1,5 +1,5 @@
 Title: The Becoming Process: Righteousness and Speaking Dominion
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Romans 5:17, 2 Corinthians 5:17, 21, Romans 10:6, 10
 
 THE BECOMING PROCESS: RIGHTEOUSNESS AND SPEAKING DOMINION..

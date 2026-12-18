@@ -1,5 +1,5 @@
 # Notable Points — Fasting and Prayer Is Not Optional
-Speaker: Son of the house standing on behalf of Apostle Borngreat Clement (name not stated in the captions) · Uploaded 15 June 2025 · Preaching 01:13:43 – 02:58:15
+Speaker: Son of the house standing on behalf of Apostle Borngreat Clement · Uploaded 15 June 2025 · Preaching 01:13:43 – 02:58:15
 
 ## Points
 - **Light separates men** — In this kingdom light, revelation knowledge, is very important; people's lives remain as they are because of the absence of light, and what determines where a man ends up is the light he accesses, as Apostle Danjuma Musa said.

@@ -1,6 +1,6 @@
 # Notable Points — Sustaining Your Altar
 
-Speaker: Guest minister (name not stated in the captions) · Uploaded 10 March 2024 · Preaching 40:01 – 01:44:16
+Speaker: Guest minister · Uploaded 10 March 2024 · Preaching 40:01 – 01:44:16
 
 ## Points
 

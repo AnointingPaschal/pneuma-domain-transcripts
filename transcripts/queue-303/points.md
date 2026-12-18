@@ -1,5 +1,5 @@
 # Notable Points — Coming Out from Obscurity
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 29 November 2024 · Preaching 43:32 – 01:10:40
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 29 November 2024 · Preaching 43:32 – 01:10:40
 
 ## Points
 - **Coming out from obscurity** — On Day 29 of the 40 Days Gymtonguing prayer meeting, after worship and led prayer points, the minister teaches that it takes one encounter to come out from obscurity. Obscurity is when your light has become dim, like a floodlight that should shine far, yet even the people within its circumference cannot see.

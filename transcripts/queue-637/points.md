@@ -1,5 +1,5 @@
 # Notable Points — Enforcing Redemption: Identification — Crucified, Buried, Raised and Seated with Him
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 25 January 2026 · Preaching 32:13 – 01:29:07
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 25 January 2026 · Preaching 32:13 – 01:29:07
 
 ## Points
 - **Concluding the series** — After parts one to five on enforcing redemption, he recaps the five redemptive parts — identification, substitution, union, justification and atonement — and settles on identification for this service.

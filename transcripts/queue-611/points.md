@@ -1,5 +1,5 @@
 # Notable Points — Thanksgiving Is More Potent Than Prayer
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 14 December 2025 · Preaching 11:12 – 01:14:38
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 14 December 2025 · Preaching 11:12 – 01:14:38
 
 ## Points
 - **What thanksgiving is** — Thanksgiving is the grateful acknowledgement of an act: it starts with gratitude in the heart, continues with expression, and ends with direction, for like our father says, it is a vector quantity. Without gratitude in the heart, rolling on the floor or shouting is only eye service, not thanksgiving.

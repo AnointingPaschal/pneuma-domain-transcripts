@@ -1,5 +1,5 @@
 Title: Systems of Advancement in the Kingdom: Belief and Prayer
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: John 3:16; Mark 9:23; James 5:16
 
 SYSTEMS OF ADVANCEMENT IN THE KINGDOM: BELIEF AND PRAYER..

@@ -1,6 +1,6 @@
 # Notable Points — Understanding Our Season of Outpouring
 
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 13 August 2024 · Preaching 06:20 – 01:46:07
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 13 August 2024 · Preaching 06:20 – 01:46:07
 
 ## Points
 

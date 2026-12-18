@@ -1,5 +1,5 @@
 # Notable Points — Activating God's Power for Living
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 25 May 2026 · Preaching 35:19 – 01:58:19
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 25 May 2026 · Preaching 35:19 – 01:58:19
 
 ## Points
 - **God introduced Himself as the Almighty** — Genesis 17:1: in the Old Testament God presented Himself as the most powerful One, Elohim, El Shaddai, and Genesis 1 shows that power in motion, calling things out of nothing by His word.

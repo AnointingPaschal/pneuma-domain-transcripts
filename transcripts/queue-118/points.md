@@ -1,6 +1,6 @@
 # Notable Points — The Power of His Word
 
-Speaker: Son of the house standing on behalf of Apostle Borngreat Clement (name not stated in the captions) · Uploaded 5 May 2024 · Preaching 22:48 – 02:14:16
+Speaker: Son of the house standing on behalf of Apostle Borngreat Clement · Uploaded 5 May 2024 · Preaching 22:48 – 02:14:16
 
 ## Points
 

@@ -1,5 +1,5 @@
 Title: Navigating Your Season: Find It, Believe It, Speak It
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: 2 Timothy 2:15; Luke 1:45; John 6:63
 
 NAVIGATING YOUR SEASON..

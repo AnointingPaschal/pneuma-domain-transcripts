@@ -1,5 +1,5 @@
 Title: Service and Sacrifice
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Exodus 23:25; Romans 12:1
 
 SERVICE AND SACRIFICE..

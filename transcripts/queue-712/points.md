@@ -1,5 +1,5 @@
 # Notable Points — Abiding: The True Vine, Rest and the Consciousness of Christ in You
-Speaker: Pastor M (name not stated clearly in the captions) · Uploaded 14 May 2026 · Preaching 32:24 – 02:14:23
+Speaker: Pastor Rhema Clement · Uploaded 14 May 2026 · Preaching 32:24 – 02:14:23
 
 ## Points
 - **Abiding, from John 15** — the study is titled "Abiding"; even "May the Lord bless His word" is religious language, because the word of God is itself the agent of blessing and God does not need to bless His word.

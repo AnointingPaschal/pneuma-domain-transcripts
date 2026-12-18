@@ -1,5 +1,5 @@
 # Notable Points — Practical Steps to Mighty Supply
-Speaker: Unnamed guest minister · Uploaded 29 December 2025 · Preaching 12:54 – 01:53:47
+Speaker: Guest minister · Uploaded 29 December 2025 · Preaching 12:54 – 01:53:47
 
 ## Points
 - **Practical steps, small things** — Continuing what was started the previous day, the speaker taught practical things to do to make sure what God spoke becomes a reality. The things that count are small things: let the weak say, I am strong, and do not lose your joy, because frowning drives God's presence away.

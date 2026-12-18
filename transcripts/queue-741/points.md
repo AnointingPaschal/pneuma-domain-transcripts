@@ -1,5 +1,5 @@
 # Notable Points — God Is God by Himself
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 28 June 2026 · Preaching 49:26 – 01:49:50
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 28 June 2026 · Preaching 49:26 – 01:49:50
 
 ## Points
 - **Mighty supply** — The declaration is not mere motivation: that is the way it is, and the way we say it is the way we manifest it.

@@ -1,5 +1,5 @@
 # Notable Points — His Righteousness, My Righteousness
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 9 March 2025 · Preaching 00:38:23 – 01:43:36
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 9 March 2025 · Preaching 00:38:23 – 01:43:36
 
 ## Points
 - **His righteousness, my righteousness** — The topic is not a comparison: His righteousness has become my righteousness, so the believer has no righteousness of his own and banks on Christ's, who took our place to take us to His place; whatever He achieved, He achieved as us and for us.

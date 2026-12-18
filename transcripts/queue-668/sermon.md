@@ -1,5 +1,5 @@
 Title: Cooperating with the Spirit of Obedience
-Teacher: Guest minister (name not stated in the captions)
+Teacher: Guest minister
 Texts: Ezekiel 36:26-27, Ephesians 2:1-2, Philippians 2:12-13
 
 COOPERATING WITH THE SPIRIT OF OBEDIENCE

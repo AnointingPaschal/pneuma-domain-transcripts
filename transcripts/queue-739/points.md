@@ -1,5 +1,5 @@
 # Notable Points — Help from Joppa
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 21 June 2026 · Preaching 00:41:14 – 01:36:52
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 21 June 2026 · Preaching 00:41:14 – 01:36:52
 
 ## Points
 - **Help from Joppa** — From Acts 10:1–16, Cornelius in Caesarea needed help located in another city: the angel sent him to Simon Peter lodging in Joppa, and Peter became an unwilling helper because, as an orthodox Jew, he had reasons not to enter a Gentile house.

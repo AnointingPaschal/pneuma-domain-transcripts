@@ -1,5 +1,5 @@
 Title: The Outcome of the Cross
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Colossians 1:20, Deuteronomy 21:22-23
 
 THE OUTCOME OF THE CROSS..

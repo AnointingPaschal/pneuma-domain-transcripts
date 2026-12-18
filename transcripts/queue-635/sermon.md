@@ -1,5 +1,5 @@
 Title: The Efficacy of God's Word
-Teacher: Daughter of Apostle Borngreat Clement (name not stated in the captions)
+Teacher: Daughter of Apostle Borngreat Clement
 Texts: Acts 20:32; Isaiah 55:9-11; Mark 11:23
 
 THE EFFICACY OF GOD'S WORD..

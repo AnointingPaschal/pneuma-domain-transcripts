@@ -1,5 +1,5 @@
 Title: Be Yielded to the Leading of the Holy Spirit
-Teacher: A female minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: A female minister of Pneuma Domain Ministry
 Texts: Philippians 2:5-10; Ezekiel 47:1-5
 
 BE YIELDED TO THE LEADING OF THE HOLY SPIRIT..

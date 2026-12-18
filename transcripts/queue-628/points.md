@@ -1,5 +1,5 @@
 # Notable Points — They That Wait Upon the Lord Shall Renew Their Strength
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 11 January 2026 · Preaching 38:37 – 01:45:52
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 11 January 2026 · Preaching 38:37 – 01:45:52
 
 ## Points
 - **Align under mighty supply** — The man God set over the house has declared a year of mighty supply, not only money and material things but every good and spiritual thing; believers must align, believe the proclaimed word, keep talking and meditating on it, and expect sudden mighty supply when challenges come.

@@ -1,5 +1,5 @@
 Title: Recipe for Drastic Positive Change
-Teacher: An unnamed minister standing in for Apostle Borngreat Clement (name not stated in the video)
+Teacher: A minister standing in for Apostle Borngreat Clement
 Texts: Matthew 6:3, 7, 16; 1 Chronicles 4:9-10; Acts 13:1-3; John 2:5-7
 
 RECIPE FOR DRASTIC POSITIVE CHANGE..

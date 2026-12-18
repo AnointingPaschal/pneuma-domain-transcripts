@@ -1,5 +1,5 @@
 Title: It Is Possible (Part 2): Stepping Out and the Right Confession
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Mark 9:23; Esther 4:12-16; 2 Kings 4:25-37; Matthew 14:23-29; Proverbs 18:21
 
 IT IS POSSIBLE..

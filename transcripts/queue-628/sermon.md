@@ -1,5 +1,5 @@
 Title: They That Wait Upon the Lord Shall Renew Their Strength
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Isaiah 40:28-31, 2 Timothy 1:11-12, Psalm 127:2
 
 THEY THAT WAIT UPON THE LORD SHALL RENEW THEIR STRENGTH..

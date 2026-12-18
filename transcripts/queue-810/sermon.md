@@ -1,5 +1,5 @@
 Title: Prayer Nuggets: Talking With the Father
-Teacher: A female minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: A female minister of Pneuma Domain Ministry
 Texts: Philippians 4:6; John 1:1-5
 
 PRAYER NUGGETS: TALKING WITH THE FATHER..

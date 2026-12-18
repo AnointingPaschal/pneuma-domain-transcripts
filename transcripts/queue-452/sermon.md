@@ -1,5 +1,5 @@
 Title: Ways to Receive More Grace
-Teacher: Son of the house standing on behalf of Apostle Borngreat Clement (name not stated clearly in the captions)
+Teacher: Son of the house standing on behalf of Apostle Borngreat Clement
 Texts: James 4:6, Romans 12:3, 2 Peter 1:2, Hebrews 4:14-16
 
 WAYS TO RECEIVE MORE GRACE..

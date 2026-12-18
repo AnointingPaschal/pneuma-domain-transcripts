@@ -1,5 +1,5 @@
 # Notable Points — How to Change Your Season
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 8 January 2026 · Preaching 00:31:14 – 02:00:58
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 8 January 2026 · Preaching 00:31:14 – 02:00:58
 
 ## Points
 - **A man helped of God** — The minister opens by declaring, "I am a man helped of God," and charges everyone to say it for themselves, because receiving from God is intentional and never assumed.

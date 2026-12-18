@@ -1,5 +1,5 @@
 Title: Enjoying Our Privileges in Christ
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: 2 Corinthians 5:17; Proverbs 18:10; Ephesians 1:3
 
 ENJOYING OUR PRIVILEGES IN CHRIST

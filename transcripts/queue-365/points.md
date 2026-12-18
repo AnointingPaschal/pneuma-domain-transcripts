@@ -1,5 +1,5 @@
 # Notable Points — The Soul, Wilful Sin and Dying to Self
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 13 February 2025 · Preaching 00:00 – 01:29:22
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 13 February 2025 · Preaching 00:00 – 01:29:22
 
 ## Points
 - **The soul is the operating system** — The recording opens mid-teaching: the soul is more attached to the spirit man than to the body, and our personality is our soul. In the spirit all believers are the same, as He is, so are we in this world; the difference is what has entered the soul.

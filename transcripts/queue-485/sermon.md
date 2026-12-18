@@ -1,5 +1,5 @@
 Title: The Believer and the Holy Spirit
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: John 6:11, Genesis 1:2, 1 Corinthians 6:17, 2 Corinthians 3:18, Romans 8:14
 
 THE BELIEVER AND THE HOLY SPIRIT

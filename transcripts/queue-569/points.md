@@ -1,5 +1,5 @@
 # Notable Points — The Power at Work in the Believer
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 9 November 2025 · Preaching 43:12 – 01:46:12
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 9 November 2025 · Preaching 43:12 – 01:46:12
 
 ## Points
 - **From power upon to power within** — Luke 24:49 promised power upon the disciples, which could lift, but John 14:17 says the Spirit of truth who dwelt with them would be in them, and Colossians 1:27 calls Him Christ in you, the hope of glory. These are not different personalities but one personality, the power now at work in the sons of God who believe; Romans 8:11 also calls Him the Spirit of resurrection.

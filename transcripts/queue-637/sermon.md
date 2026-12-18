@@ -1,5 +1,5 @@
 Title: Enforcing Redemption: Identification — Crucified, Buried, Raised and Seated with Him
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: 1 Corinthians 6:17; Hebrews 2:14; Romans 6:4-7
 
 ENFORCING REDEMPTION: IDENTIFICATION — CRUCIFIED, BURIED, RAISED AND SEATED WITH HIM

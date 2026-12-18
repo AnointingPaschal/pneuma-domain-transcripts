@@ -1,5 +1,5 @@
 Title: Secured in Christ
-Teacher: Guest minister (name not stated in the captions)
+Teacher: Guest minister
 Texts: Romans 10:8-10, Hebrews 9:12, Ephesians 1:13, Colossians 3:3-4, John 10:25-29, Psalm 91:1, 11, 14-15
 
 SECURED IN CHRIST..

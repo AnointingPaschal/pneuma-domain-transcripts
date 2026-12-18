@@ -1,5 +1,5 @@
 # Notable Points — Be Yielded to the Leading of the Holy Spirit
-Speaker: A female minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 16 January 2026 · Preaching 28:32 – 01:02:02
+Speaker: A female minister of Pneuma Domain Ministry · Uploaded 16 January 2026 · Preaching 28:32 – 01:02:02
 
 ## Points
 - **The topic and the year of mighty supply** — Be yielded to the leading of the Holy Spirit: the father declared this year a year of mighty supply, and the church must return to the priesthood, whose major requirement is consecration; it is the believers' duty to consecrate themselves unto good work in the kingdom.

@@ -1,5 +1,5 @@
 Title: Practical Steps to Mighty Supply
-Teacher: Unnamed guest minister
+Teacher: Guest minister
 Texts: Psalm 5:3; Matthew 4:4; Luke 6:38; Jeremiah 10:23; Jeremiah 30:19
 
 PRACTICAL STEPS TO MIGHTY SUPPLY

@@ -1,5 +1,5 @@
 Title: His Righteousness, My Righteousness
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Philippians 3:9; 2 Corinthians 5:21
 
 HIS RIGHTEOUSNESS, MY RIGHTEOUSNESS

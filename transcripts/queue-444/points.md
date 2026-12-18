@@ -1,5 +1,5 @@
 # Notable Points — Thy Gates Shall Be Open Continually
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 8 June 2025 · Preaching 00:50:15 – 01:00:01
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 8 June 2025 · Preaching 00:50:15 – 01:00:01
 
 ## Points
 - **Addicted to online prayer meetings** — In the end time, some leave prayer people only to play on their phone and then cannot pray; that is the disadvantage.

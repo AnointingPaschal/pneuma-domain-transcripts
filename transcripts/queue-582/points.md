@@ -1,5 +1,5 @@
 # Notable Points — Enforcing Redemption
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 23 November 2025 · Preaching 46:11 – 01:51:42
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 23 November 2025 · Preaching 46:11 – 01:51:42
 
 ## Points
 - **Continuing enforcing redemption** — The minister resumes the previous session, recapping the definitions for those who were not present: redemption is repurchasing a stolen good with equivalent sacrifice, and regaining possession of something in exchange for payment or clearing a debt. In every definition there is a payment.

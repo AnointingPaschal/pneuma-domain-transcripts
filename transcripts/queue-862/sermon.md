@@ -1,5 +1,5 @@
 Title: In Everything Give Thanks
-Teacher: CJ
+Teacher: Pastor CJ
 Texts: Isaiah 52:14-15, 1 Thessalonians 5:18, Psalm 149:6-9
 
 IN EVERYTHING GIVE THANKS..

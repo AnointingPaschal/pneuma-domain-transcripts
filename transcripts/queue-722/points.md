@@ -1,5 +1,5 @@
 # Notable Points — It Is Possible (Part 2): Stepping Out and the Right Confession
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 31 May 2026 · Preaching 19:16 – 01:09:05
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 31 May 2026 · Preaching 19:16 – 01:09:05
 
 ## Points
 - **Recap: possibility is the nature of God** — Last week's introduction from Mark 9:20–27, Genesis 17:1 and 2 Corinthians 1:20: possibility begins when human ability ends (Matthew 19:25–26), and faith is the currency of possibility (Mark 9:23).

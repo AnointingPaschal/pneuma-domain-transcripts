@@ -1,5 +1,5 @@
 # Notable Points — Month of Glad Tidings: Be a Glad Tiding to Your Neighbour
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 8 February 2025 · Preaching 54:32 – 01:01:46
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 8 February 2025 · Preaching 54:32 – 01:01:46
 
 ## Points
 - **Eyes open to the light of the word** — In this Day 5 February Gymtonguing prayer meeting, the brief teaching between prayer points opens with Job 8:21, God filling the mouth with laughing and the lips with rejoicing, and Psalm 19:8, the pure commandment of the Lord enlightening the eyes, read also from the Passion Translation as revelation-light making the spirit shine.

@@ -1,5 +1,5 @@
 Title: Building the Spirit: Training Your Human Spirit
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Joel 2:24; Job 32:8
 
 BUILDING THE SPIRIT: TRAINING YOUR HUMAN SPIRIT

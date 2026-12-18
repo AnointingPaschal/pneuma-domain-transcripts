@@ -1,5 +1,5 @@
 Title: Systems of Advancement and Praying for Men of God
-Teacher: Apostle Borngreat Clement and a minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Apostle Borngreat Clement and a minister of Pneuma Domain Ministry
 Texts: Luke 4:14; James 5:16; 2 Corinthians 5:21; Hosea 12:13; Matthew 10:41; 2 Kings 2:3
 
 SYSTEMS OF ADVANCEMENT AND PRAYING FOR MEN OF GOD

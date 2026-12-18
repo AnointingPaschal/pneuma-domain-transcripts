@@ -1,5 +1,5 @@
 # Notable Points — It Is Impossible to Seek the Lord in Vain
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 28 November 2024 · Preaching 42:50 – 59:27
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 28 November 2024 · Preaching 42:50 – 59:27
 
 ## Points
 - **Assigned Encounter Corner** — On Day 28 of the 40 Days Gymtonguing prayer meeting, after opening prayer, worship and led intercessory prayer points, the minister handling Encounter Corner says that when our father told her the day before that she would be handling it, the Holy Spirit flashed Isaiah 45:19 before her.

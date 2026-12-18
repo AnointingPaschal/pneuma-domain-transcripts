@@ -1,5 +1,5 @@
 # Notable Points — Diseases of the Soul: Unguarded Desires, Condemnation and Correction
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 17 February 2025 · Preaching 52:03 – 02:17:08
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 17 February 2025 · Preaching 52:03 – 02:17:08
 
 ## Points
 - **Look in the mirror of the Word** — On our own we can do nothing, but through Christ we can do all things; focusing on oneself breeds inadequacy and frustration over certificates, while beholding oneself in God's Word makes obstacles small and nothing too good or too big for a child of the King of kings.

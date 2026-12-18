@@ -1,5 +1,5 @@
 Title: The Three Realms of Righteousness
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: 2 Corinthians 5:21; Romans 5:17-19; Romans 4:17; James 1:22
 
 THE THREE REALMS OF RIGHTEOUSNESS

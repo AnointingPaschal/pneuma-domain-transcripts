@@ -1,5 +1,5 @@
 Title: How to Change Your Season
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Isaiah 1:18, Ephesians 3:20, 2 Timothy 2:15
 
 HOW TO CHANGE YOUR SEASON..

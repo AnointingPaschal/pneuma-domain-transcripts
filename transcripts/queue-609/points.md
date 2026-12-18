@@ -1,5 +1,5 @@
 # Notable Points — Your Supply Is Sure: Mighty Supply in 2026
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 12 December 2025 · Preaching 00:00 – 01:03:58
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 12 December 2025 · Preaching 00:00 – 01:03:58
 
 ## Points
 - **Your supply is sure** — The recording opens mid-teaching on Isaiah 33:16: bread shall be given and waters shall be sure, food supplied and water in abundance. Food and water mean whatever sustains life spiritually and physically; the Supplier has no problem, and the problem is with those who will receive.

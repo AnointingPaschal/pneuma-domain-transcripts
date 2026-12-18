@@ -1,5 +1,5 @@
 # Notable Points — The Outcome of the Cross
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 19 January 2026 · Preaching 01:00:58 – 02:10:21
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 19 January 2026 · Preaching 01:00:58 – 02:10:21
 
 ## Points
 - **The outcome of the cross** — The topic is announced from Colossians 1:20: through Jesus God reconciled all things to Himself, making peace by the blood of His cross; the cross must be viewed redemptively, not religiously, for many carry it without knowing the benefits behind it.

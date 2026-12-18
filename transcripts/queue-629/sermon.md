@@ -1,5 +1,5 @@
 Title: Taking Root Deeper: Christ Alone Is Enough
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Colossians 2:6-7, Isaiah 37:31-32
 
 TAKING ROOT DEEPER: CHRIST ALONE IS ENOUGH..

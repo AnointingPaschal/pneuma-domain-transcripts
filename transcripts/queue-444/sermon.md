@@ -1,5 +1,5 @@
 Title: Thy Gates Shall Be Open Continually
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Isaiah 60:11, Revelation 3:7, Isaiah 60:13, John 1:9, Philemon 1:6
 
 THY GATES SHALL BE OPEN CONTINUALLY

@@ -1,5 +1,5 @@
 Title: Activating God's Power for Living
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Genesis 17:1; Ephesians 1:18-20; Romans 1:3-4
 
 ACTIVATING GOD'S POWER FOR LIVING..

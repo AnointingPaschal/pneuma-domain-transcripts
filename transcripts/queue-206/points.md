@@ -1,6 +1,6 @@
 # Notable Points — The “But” Generation: Perfect Righteousness and Stirring the Fire
 
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) and Apostle Borngreat Clement · Uploaded 18 August 2024 · Preaching 28:28 – 05:33:36
+Speaker: Minister of Pneuma Domain Ministry and Apostle Borngreat Clement · Uploaded 18 August 2024 · Preaching 28:28 – 05:33:36
 
 This recording holds two Sunday services. The first service (28:28–02:12:13) was taught by a minister of the house, “our Mommy,” whose name is not stated in the captions; the second service (04:15:10–05:33:36) was taught by Apostle Borngreat Clement.
 

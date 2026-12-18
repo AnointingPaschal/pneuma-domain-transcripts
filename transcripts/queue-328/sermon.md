@@ -1,5 +1,5 @@
 Title: Things I Must Do to Enjoy a Smooth Ride in the Glory Cloud
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Isaiah 60:1-3; 2 Peter 1:1-8; Ephesians 5:18-20
 
 THINGS I MUST DO TO ENJOY A SMOOTH RIDE IN THE GLORY CLOUD

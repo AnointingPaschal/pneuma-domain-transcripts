@@ -1,6 +1,6 @@
 # Notable Points — Ways to Receive More Grace
 
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 15 September 2024 · Preaching 38:22 – 02:03:14
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 15 September 2024 · Preaching 38:22 – 02:03:14
 
 ## Points
 

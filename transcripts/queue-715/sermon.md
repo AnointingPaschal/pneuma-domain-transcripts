@@ -1,5 +1,5 @@
 Title: Redemption: The Picture, the Kinsman-Redeemer and the Voice of Faith
-Teacher: Guest minister (name not stated in the captions) and Apostle Borngreat Clement
+Teacher: Guest minister and Apostle Borngreat Clement
 Texts: Ephesians 1:7; Luke 10:30-35; Romans 5:12-14; Hebrews 2:14-15
 
 REDEMPTION: THE PICTURE, THE KINSMAN-REDEEMER AND THE VOICE OF FAITH

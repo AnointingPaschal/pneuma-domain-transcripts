@@ -1,5 +1,5 @@
 # Notable Points — Enjoying Our Privileges in Christ
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 12 April 2026 · Preaching 15:50 – 01:17:10
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 12 April 2026 · Preaching 15:50 – 01:17:10
 
 ## Points
 - **The topic revisited** — She returns to a Thursday topic rushed that day: enjoying our privileges in Christ. A privilege is an advantage, a special right, an immunity available only to a particular person or group, and what makes the difference is the location called Christ; those outside Christ do not have these privileges.

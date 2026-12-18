@@ -1,5 +1,5 @@
 Title: The Season of Mighty Supply
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Philippians 4:19; 1 Kings 17:8-16; Deuteronomy 8:18; Genesis 22:14; Psalm 67:5-7
 
 THE SEASON OF MIGHTY SUPPLY

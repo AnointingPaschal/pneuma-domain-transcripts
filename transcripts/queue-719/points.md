@@ -1,5 +1,5 @@
 # Notable Points — Free in His Presence: Bold Without Condemnation
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 24 May 2026 · Preaching 51:52 – 03:01:34
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 24 May 2026 · Preaching 51:52 – 03:01:34
 
 ## Points
 - **Free in His presence** — Many believers are not free before God but full of condemnation, a punishment mentality and unworthiness; the teaching goes back to Genesis 3 to find where it started.

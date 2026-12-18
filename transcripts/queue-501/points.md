@@ -1,5 +1,5 @@
 # Notable Points — The Prayer Realm
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 14 August 2025 · Preaching 41:08 – 02:17:38
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 14 August 2025 · Preaching 41:08 – 02:17:38
 
 ## Points
 - **Still on the subject of prayer** — This is the house's prayer season, and a believer does not get tired of prayer: if you pray and you are tired, you rest and continue.

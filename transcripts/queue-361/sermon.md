@@ -1,5 +1,5 @@
 Title: Month of Glad Tidings: Be a Glad Tiding to Your Neighbour
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Job 8:21, Psalm 19:8, Matthew 8:17, Numbers 23:23, Isaiah 54:17
 
 MONTH OF GLAD TIDINGS: BE A GLAD TIDING TO YOUR NEIGHBOUR

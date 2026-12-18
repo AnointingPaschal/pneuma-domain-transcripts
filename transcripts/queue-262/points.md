@@ -1,5 +1,5 @@
 # Notable Points — Come: The Ability Is in the Word
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 27 October 2024 · Preaching 36:42 – 01:55:53
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 27 October 2024 · Preaching 36:42 – 01:55:53
 
 ## Points
 - **Topic: "Come"** — From Matthew 14:23-29, Jesus walking on the sea and Peter asking, "bid me come unto thee on the water," the topic is the single word "Come"; transformation comes by the opening of the eyes, when there is a dawning in the spirit.

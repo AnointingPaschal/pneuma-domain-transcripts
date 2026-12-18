@@ -1,5 +1,5 @@
 Title: Who We Are in Christ: God's Workmanship
-Teacher: A female minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: A female minister of Pneuma Domain Ministry
 Texts: Ephesians 2:10; Psalm 139:13-16; Jeremiah 1:4-8
 
 WHO WE ARE IN CHRIST: GOD'S WORKMANSHIP

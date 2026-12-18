@@ -1,5 +1,5 @@
 Title: Functioning in Our Authority as Believers
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Genesis 1:28; Luke 10:19; Philippians 2:9-10; Proverbs 18:10
 
 FUNCTIONING IN OUR AUTHORITY AS BELIEVERS

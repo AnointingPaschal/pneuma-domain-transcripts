@@ -1,5 +1,5 @@
 Title: Passing Over to the Other Side of No Limitation
-Teacher: Son of the house standing on behalf of Apostle Borngreat Clement (name not stated in the video)
+Teacher: Son of the house standing on behalf of Apostle Borngreat Clement
 Texts: Mark 4:35-41; Mark 5:1-20
 
 PASSING OVER TO THE OTHER SIDE OF NO LIMITATION

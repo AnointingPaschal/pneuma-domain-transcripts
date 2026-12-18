@@ -1,5 +1,5 @@
 Title: Enforcing Redemption
-Teacher: Minister of Pneuma Domain Ministry (name not stated)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Psalm 107:2, 1 Peter 1:18-19, Philemon 1:6
 
 ENFORCING REDEMPTION

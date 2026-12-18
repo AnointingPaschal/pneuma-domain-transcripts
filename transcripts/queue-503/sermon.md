@@ -1,5 +1,5 @@
 Title: Yieldedness in Prayer
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Romans 6:13, Romans 8:26, Matthew 26:37-39, James 5:16
 
 YIELDEDNESS IN PRAYER..

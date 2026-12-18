@@ -1,5 +1,5 @@
 # Notable Points — I Have Overcome
-Speaker: Guest minister (name not stated in the captions) · Uploaded 18 May 2025 · Preaching 00:22:13 – 02:22:16
+Speaker: Guest minister · Uploaded 18 May 2025 · Preaching 00:22:13 – 02:22:16
 
 ## Points
 - **Gad overcome, yet overcoming at last** — Jacob's blessing over Gad, raided by raiders yet overcoming at the last, and Daniel's horn prevailing against the saints until judgment is given to them, set the sermon's anchor: apparent defeat is not the end.

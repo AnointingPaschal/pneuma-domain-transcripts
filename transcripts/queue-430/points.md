@@ -1,5 +1,5 @@
 # Notable Points — Walk Through: Some Things Are Time-Locked
-Speaker: Guest minister (name not stated in the captions) · Uploaded 18 May 2025 · Preaching 00:00:00 – 02:07:11
+Speaker: Guest minister · Uploaded 18 May 2025 · Preaching 00:00:00 – 02:07:11
 
 ## Points
 - **Walk through, do not stand** — The fire burned only what bound the three Hebrew men and a fourth walked with them; Moses said "stand still," but God said tell Israel to go forward, because He has made believers victors to walk through circumstances.

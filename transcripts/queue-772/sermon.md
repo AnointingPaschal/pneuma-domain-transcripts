@@ -1,5 +1,5 @@
 Title: Rewards of Service: Serve With Your Time, Talent, Treasure and Testimony
-Teacher: CJ, son of the house teaching under Apostle Borngreat Clement (full name not stated in the video)
+Teacher: Pastor CJ
 Texts: Mark 10:45; Galatians 5:13; Hebrews 6:10
 
 REWARDS OF SERVICE..

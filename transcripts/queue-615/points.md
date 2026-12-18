@@ -1,5 +1,5 @@
 # Notable Points — Exercising Redemption (Part Three)
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 21 December 2025 · Preaching 12:04 – 01:21:21
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 21 December 2025 · Preaching 12:04 – 01:21:21
 
 ## Points
 - **Redemption defined, and enforced** — Redemption is the repurchasing of stolen goods with an equivalent sacrifice, and buying back one's freedom by paying a ransom. As an army leaves men on conquered ground to enforce the victory, believers must enforce what Christ's death, burial and resurrection obtained, or it is as if nothing happened; one way to enforce it is by saying it (Psalm 107:2).

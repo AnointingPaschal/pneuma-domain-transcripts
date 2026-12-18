@@ -1,6 +1,6 @@
 # Notable Points — The Holy Spirit Is a Person
 
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 4 July 2024 · Preaching 29:09 – 02:48:16
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 4 July 2024 · Preaching 29:09 – 02:48:16
 
 ## Points
 

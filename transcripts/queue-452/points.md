@@ -1,5 +1,5 @@
 # Notable Points — Ways to Receive More Grace
-Speaker: Son of the house standing on behalf of Apostle Borngreat Clement (name not stated clearly in the captions) · Uploaded 15 June 2025 · Preaching 41:19 – 01:52:29
+Speaker: Son of the house standing on behalf of Apostle Borngreat Clement · Uploaded 15 June 2025 · Preaching 41:19 – 01:52:29
 
 ## Points
 

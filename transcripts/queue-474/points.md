@@ -1,5 +1,5 @@
 # Notable Points — Building the Spirit: Training Your Human Spirit
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 7 July 2025 · Preaching 48:34 – 1:07:03
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 7 July 2025 · Preaching 48:34 – 1:07:03
 
 ## Points
 - **God's word for the month** — Joel 2:24 is presented as what God is saying this month: the floors full of wheat and the vats overflowing with wine and oil, a month of fullness.

@@ -1,5 +1,5 @@
 # Notable Points — Things I Must Do to Enjoy a Smooth Ride in the Glory Cloud
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 29 December 2024 · Preaching 01:01:04 – 03:36:11
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 29 December 2024 · Preaching 01:01:04 – 03:36:11
 
 ## Points
 - **The glory year has begun** — On the last Sunday of the year, her ministry slot for many years, she teaches the things I must do to enjoy a smooth ride in the glory cloud in 2025. The theme must stay in consciousness beyond January, or it will not work.

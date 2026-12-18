@@ -1,5 +1,5 @@
 Title: The Fruitfulness of God
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Genesis 1:26, Genesis 1:28, John 15:8
 
 THE FRUITFULNESS OF GOD

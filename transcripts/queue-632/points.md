@@ -1,5 +1,5 @@
 # Notable Points — Experiencing Renewal
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 18 January 2026 · Preaching 31:04 – 01:41:08
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 18 January 2026 · Preaching 31:04 – 01:41:08
 
 ## Points
 - **Main text: dry bones live** — Ezekiel 37:1-10 is read together as the foundation: bones covered with sinews, flesh and skin, breath from the four winds, and an exceeding great army standing on their feet; the life in the word activates the life already in the hearer (John 6:63).

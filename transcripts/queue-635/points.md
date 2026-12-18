@@ -1,5 +1,5 @@
 # Notable Points — The Efficacy of God's Word
-Speaker: Daughter of Apostle Borngreat Clement (name not stated in the captions) · Uploaded 22 January 2026 · Preaching 35:10 – 01:58:07
+Speaker: Daughter of Apostle Borngreat Clement · Uploaded 22 January 2026 · Preaching 35:10 – 01:58:07
 
 ## Points
 - **The efficacy of God's word** — Efficacy is the ability to produce the desired or expected result; the word of God is power, the gospel is the power of God unto salvation, and because God is the I AM THAT I AM who cannot be changed, moved or affected, His word cannot change.

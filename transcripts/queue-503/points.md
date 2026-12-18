@@ -1,5 +1,5 @@
 # Notable Points — Yieldedness in Prayer
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 17 August 2025 · Preaching 26:43 – 01:19:46
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 17 August 2025 · Preaching 26:43 – 01:19:46
 
 ## Points
 - **Yieldedness in prayer** — In the prayer season changes, results and activations have begun, and they will continue, for the path of the just shines more and more unto the perfect day (Proverbs 4:18).

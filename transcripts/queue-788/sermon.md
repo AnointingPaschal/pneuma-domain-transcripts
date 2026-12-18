@@ -1,5 +1,5 @@
 Title: Partakers of the Kingdom
-Teacher: A female minister of the house (name not stated in the video)
+Teacher: A female minister of the house
 Texts: Luke 12:32; John 1:16; Colossians 1:12
 
 PARTAKERS OF THE KINGDOM..

@@ -1,5 +1,5 @@
 Title: The Prayer Realm
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Mark 11:22-24; Ephesians 6:18
 
 THE PRAYER REALM

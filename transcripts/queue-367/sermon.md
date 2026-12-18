@@ -1,5 +1,5 @@
 Title: Ordinances of Answered Prayer
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Isaiah 65:24, Psalm 34:17, Jeremiah 33:3
 
 ORDINANCES OF ANSWERED PRAYER

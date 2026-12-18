@@ -1,5 +1,5 @@
 Title: Day 22 of 40 Days Gym-Tonguing: Do Everything You Can to Win Souls
-Teacher: Minister of Pneuma Domain Ministry (name not stated)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: No scripture quoted in the teaching
 
 DO EVERYTHING YOU CAN TO WIN SOULS

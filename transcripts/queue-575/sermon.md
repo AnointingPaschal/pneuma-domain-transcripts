@@ -1,5 +1,5 @@
 Title: There Is a Way
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Ezekiel 47:3-5, Romans 8:28, John 14:6, Proverbs 20:24
 
 THERE IS A WAY

@@ -1,6 +1,6 @@
 # Notable Points — Day 2 August Gymtonguing: The Month of Outpouring
 
-Speaker: Guest minister (name not stated in the captions) · Uploaded 3 August 2024 · Preaching 35:09 – 01:02:04
+Speaker: Guest minister · Uploaded 3 August 2024 · Preaching 35:09 – 01:02:04
 
 ## Points
 

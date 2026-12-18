@@ -1,5 +1,5 @@
 # Notable Points — How to Advance in the Kingdom
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 27 November 2025 · Preaching 40:57 – 02:20:41
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 27 November 2025 · Preaching 40:57 – 02:20:41
 
 ## Points
 - **How to advance in the kingdom** — The minister teaches systems of advancement in the kingdom: the belief system, the system of prayer, the word of God, the mercy of God, and obedience.

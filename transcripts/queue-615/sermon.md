@@ -1,5 +1,5 @@
 Title: Exercising Redemption (Part Three)
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Psalm 107:2; 1 Corinthians 6:20; Galatians 3:13; Titus 2:14; 1 Peter 1:18-19
 
 EXERCISING REDEMPTION (PART THREE)

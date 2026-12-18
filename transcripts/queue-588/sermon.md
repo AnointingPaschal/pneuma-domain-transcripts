@@ -1,5 +1,5 @@
 Title: How to Advance in the Kingdom
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Proverbs 23:7; James 5:16-18; Hebrews 4:12; Genesis 39:21; 1 Samuel 15:22
 
 HOW TO ADVANCE IN THE KINGDOM

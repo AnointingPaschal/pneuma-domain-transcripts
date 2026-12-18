@@ -1,5 +1,5 @@
 Title: Walk Through: Some Things Are Time-Locked
-Teacher: Guest minister (name not stated in the captions)
+Teacher: Guest minister
 Texts: Exodus 14:13-15, Psalm 66:12, Jeremiah 29:10
 
 WALK THROUGH: SOME THINGS ARE TIME-LOCKED

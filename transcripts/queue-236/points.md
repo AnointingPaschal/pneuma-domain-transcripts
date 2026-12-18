@@ -1,6 +1,6 @@
 # Notable Points — Our Real Identity
 
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 19 September 2024 · Preaching 45:14 – 02:24:46
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 19 September 2024 · Preaching 45:14 – 02:24:46
 
 ## Points
 

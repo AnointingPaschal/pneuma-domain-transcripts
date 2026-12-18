@@ -1,5 +1,5 @@
 Title: Help from Joppa
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Acts 10:1-16; Acts 9:36-42; Jonah 1:3; Galatians 6:9
 
 HELP FROM JOPPA

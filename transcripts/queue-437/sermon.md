@@ -1,5 +1,5 @@
 Title: Keeping the Fire on Your Altar Burning
-Teacher: Guest minister (name not stated in the captions)
+Teacher: Guest minister
 Texts: Leviticus 6:8-13, Revelation 1:6, 1 Peter 2:9
 
 KEEPING THE FIRE ON YOUR ALTAR BURNING

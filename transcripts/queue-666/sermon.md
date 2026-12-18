@@ -1,5 +1,5 @@
 Title: The Believer's System of Advantage
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Hebrews 12:18-22, Psalm 133:3, 1 John 5:13
 
 THE BELIEVER'S SYSTEM OF ADVANTAGE

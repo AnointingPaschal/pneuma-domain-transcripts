@@ -1,5 +1,5 @@
 Title: Christ Formation
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Ephesians 4:10-13; Colossians 1:27; Galatians 4:19
 
 CHRIST FORMATION..

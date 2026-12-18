@@ -1,5 +1,5 @@
 Title: My Testimony
-Teacher: Guest minister Joseph (surname not stated in the captions)
+Teacher: Guest minister Joseph
 Texts: Matthew 11:1-13, Mark 5:18-20, Ephesians 1:11-12
 
 MY TESTIMONY

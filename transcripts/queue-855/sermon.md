@@ -1,5 +1,5 @@
 Title: Do Not Go for What Is Reigning: Know Your Level
-Teacher: Guest minister (name not stated in the captions)
+Teacher: Guest minister
 Texts: Ephesians 2:6; Ephesians 1:18; Luke 18:1; Leviticus 25:4
 
 DO NOT GO FOR WHAT IS REIGNING: KNOW YOUR LEVEL

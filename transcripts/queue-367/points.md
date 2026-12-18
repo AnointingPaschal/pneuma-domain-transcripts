@@ -1,5 +1,5 @@
 # Notable Points — Ordinances of Answered Prayer
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 16 February 2025 · Preaching 21:22 – 01:21:04
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 16 February 2025 · Preaching 21:22 – 01:21:04
 
 ## Points
 - **Ordinances of answered prayer** — Following Apostle Borngreat Clement's series on the ordinances of sacrifice since January, the minister teaches the principles, laws, rules and precepts that guide answered prayer in this season of glad tidings.

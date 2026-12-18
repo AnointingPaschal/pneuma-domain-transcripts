@@ -1,5 +1,5 @@
 Title: Press On to Know the Lord
-Teacher: Guest minister (name not stated clearly in the video)
+Teacher: Guest minister
 Texts: Philippians 3:10, Hosea 6:3, Daniel 11:32
 
 PRESS ON TO KNOW THE LORD

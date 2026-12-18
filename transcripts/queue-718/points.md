@@ -1,5 +1,5 @@
 # Notable Points — It Is Possible: Possibility Is the Nature of God
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 24 May 2026 · Preaching 48:52 – 02:02:13
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 24 May 2026 · Preaching 48:52 – 02:02:13
 
 ## Points
 - **It is possible** — From Mark 9:20–27, Jesus answers the father's "if thou canst" with "What do you mean, 'If I can'?": anything can happen, and a business that did not work out is not final.

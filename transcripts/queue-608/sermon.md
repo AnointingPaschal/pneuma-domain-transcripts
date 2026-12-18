@@ -1,5 +1,5 @@
 Title: Effortless Supply: Placing a Demand on the Covenant
-Teacher: Apostle Borngreat Clement and a guest elder minister (name not stated in the captions)
+Teacher: Apostle Borngreat Clement and a guest elder minister
 Texts: John 6:5-13; Genesis 17:7; Galatians 3:14-16
 
 EFFORTLESS SUPPLY: PLACING A DEMAND ON THE COVENANT..

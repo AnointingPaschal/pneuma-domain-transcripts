@@ -1,5 +1,5 @@
 Title: Receiving from the Anointed
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Matthew 10:41, Acts 10:38
 
 RECEIVING FROM THE ANOINTED

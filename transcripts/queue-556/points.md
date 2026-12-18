@@ -1,5 +1,5 @@
 # Notable Points — Advancing with the Holy Ghost
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 26 October 2025 · Preaching 26:42 – 01:37:52
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 26 October 2025 · Preaching 26:42 – 01:37:52
 
 ## Points
 - **A dangerous time requires sensitivity to God's voice** — To be under a man who does not hear from God is a disaster; the house is where it is because of sensitivity and synchronisation with God, in a month of advancement.

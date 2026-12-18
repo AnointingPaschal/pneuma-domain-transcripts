@@ -1,5 +1,5 @@
 # Notable Points — Navigating Your Season: Find It, Believe It, Speak It
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 3 July 2026 · Preaching 00:27:32 – 00:59:02
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 3 July 2026 · Preaching 00:27:32 – 00:59:02
 
 ## Points
 - **Understand His love for you** — You may be trying to love God, but first understand His love: the Creator allowed Himself to be crucified, flogged beyond recognition as a man, and held on because of you and I; He felt real pain, with no anaesthesia.

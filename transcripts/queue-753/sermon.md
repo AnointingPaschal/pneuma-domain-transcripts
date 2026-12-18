@@ -1,5 +1,5 @@
 Title: Accelerated Answers
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: 1 Kings 18:46; Isaiah 43:18-19; Jeremiah 32:17-18; Luke 1:33-38; Ezekiel 21:27
 
 ACCELERATED ANSWERS..

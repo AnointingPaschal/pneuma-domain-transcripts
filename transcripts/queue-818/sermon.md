@@ -1,5 +1,5 @@
 Title: Receiving from God's Anointed (Part Three)
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Matthew 10:41, Luke 4:18-19, Acts 1:8, Romans 10:17
 
 RECEIVING FROM GOD'S ANOINTED (PART THREE)

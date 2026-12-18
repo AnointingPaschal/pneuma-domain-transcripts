@@ -1,5 +1,5 @@
 # Notable Points — The Believer and the Holy Spirit
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 24 July 2025 · Preaching 44:26 – 03:06:09
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 24 July 2025 · Preaching 44:26 – 03:06:09
 
 ## Points
 - **As much as they would** — In her brief opening exhortation on John 6:11, read in the King James Version and The Message, what each person received depended on their desire, one basket or fifty; the women were charged to come with big expectations, because heaven gives as much as they would and there is no limitation with the Holy Spirit.

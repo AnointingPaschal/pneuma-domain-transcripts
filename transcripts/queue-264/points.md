@@ -1,5 +1,5 @@
 # Notable Points — Restoration and the Finished Work of the Lamb
-Speaker: Guest minister (name not stated in the captions) and Evangelist Emmanuel Ibrahim · Uploaded 28 October 2024 · Preaching 35:40 – 02:27:17
+Speaker: Guest minister and Evangelist Emmanuel Ibrahim · Uploaded 28 October 2024 · Preaching 35:40 – 02:27:17
 
 This recording holds two guest teachings. The first (35:40–01:10:38) was taught by a visiting guest minister whose name is not stated; the second (01:17:12–02:27:17) was taught by Evangelist Emmanuel Ibrahim from Kogi State. Both teachings are kept in order.
 

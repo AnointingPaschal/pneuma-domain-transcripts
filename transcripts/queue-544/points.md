@@ -1,5 +1,5 @@
 # Notable Points — Systems of Advancement and Praying for Men of God
-Speaker: Apostle Borngreat Clement and a minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 6 October 2025 · Preaching 36:55 – 02:56:55
+Speaker: Apostle Borngreat Clement and a minister of Pneuma Domain Ministry · Uploaded 6 October 2025 · Preaching 36:55 – 02:56:55
 
 ## Points
 - **Two teachers in one meeting** — A minister of the house (not named in the captions) taught first, from about 36:55 to 01:17:26, on the season of prayer and systems of advancement. After worship and intercessory prayer points, Apostle Borngreat Clement himself taught and exhorted from about 02:08:48 to 02:56:55, with led prayers, declarations and ministration skipped between his teaching segments.

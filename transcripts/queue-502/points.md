@@ -1,5 +1,5 @@
 # Notable Points — Maintaining a Perfect Heart
-Speaker: Guest minister (name not stated in the captions) · Uploaded 17 August 2025 · Preaching 01:40:37 – 03:49:46
+Speaker: Guest minister · Uploaded 17 August 2025 · Preaching 01:40:37 – 03:49:46
 
 ## Points
 - **Prosperity through believing a prophet** — 2 Chronicles 20:20: establishment is by believing God, but prosperity comes through believing His prophets. God set principles in motion, and prayer does not replace practising them; a genuine prophet is not broke, and poverty must be hated and the mindset upgraded.

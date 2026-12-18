@@ -1,5 +1,5 @@
 # Notable Points — Such As I Have, I Give Thee
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 9 February 2025 · Preaching 13:09 – 01:27:18
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 9 February 2025 · Preaching 13:09 – 01:27:18
 
 ## Points
 - **Nine years, nine months, delivery** — Pneuma Domain is about to be nine years, like a pregnancy in its ninth month: the time of delivery has come. From Acts 3:2-9, "Such as I have, I give thee" is the title: what Apostle Borngreat Clement has deposited in members over nine years must now be given out as the workforce goes into evangelism.

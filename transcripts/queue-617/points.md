@@ -1,5 +1,5 @@
 # Notable Points — How to Partake of the Year of Mighty Supply
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 28 December 2025 · Preaching 00:00 – 01:23:45
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 28 December 2025 · Preaching 00:00 – 01:23:45
 
 ## Points
 - **Exemption in end-time trouble** — The uproars across the nations are a symptom of the end time: the day shall burn as an oven for the proud and wicked, but the Sun of righteousness arises with healing for those who fear God's name (Malachi 4:1–2). God has an exemption programme for the church, as His people were exempted in Egypt, so the believer's focus must stay on what God has spoken, not on the pressure outside.

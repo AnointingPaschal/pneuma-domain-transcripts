@@ -1,5 +1,5 @@
 Title: Walk in Jubilee: Behold, the Plowman Shall Overtake the Reaper
-Teacher: Guest minister (name not stated in the captions) and Apostle Borngreat Clement
+Teacher: Guest minister and Apostle Borngreat Clement
 Texts: Amos 9:13
 
 WALK IN JUBILEE..

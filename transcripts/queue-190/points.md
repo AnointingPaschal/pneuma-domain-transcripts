@@ -1,6 +1,6 @@
 # Notable Points — Identification: The First Adam and the Second Adam
 
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 4 August 2024 · Preaching 10:11 – 01:29:07
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 4 August 2024 · Preaching 10:11 – 01:29:07
 
 ## Points
 

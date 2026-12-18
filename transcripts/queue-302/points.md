@@ -1,5 +1,5 @@
 # Notable Points — Receiving from the Anointed
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 28 November 2024 · Preaching 41:44 – 02:30:53
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 28 November 2024 · Preaching 41:44 – 02:30:53
 
 ## Points
 - **Men are folders** — It is one thing to stand on the altar and minister and another to know that the altar ministers to you. God created Adam with male and female inside him, so one man's offence affected everybody in that folder, as a virus affects a computer folder; Christ is likewise a folder, and if any man be in Christ he is a new creature, conditionally, not by force. You must walk on the platform of a man to be licensed on the earth, and you cannot receive from stagnant waters.

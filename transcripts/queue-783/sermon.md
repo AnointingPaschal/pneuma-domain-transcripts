@@ -1,5 +1,5 @@
 Title: Ever Increasing Harvest
-Teacher: An unnamed woman minister (name not given in the video)
+Teacher: A woman minister
 Texts: Genesis 8:22, Jeremiah 4:3, Galatians 6:7, Psalm 126:5-6
 
 EVER INCREASING HARVEST

@@ -1,5 +1,5 @@
 Title: Our Season of Prayer: What, Why, When and How to Pray
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Philippians 4:6; 1 Timothy 2:1; Luke 18:1
 
 OUR SEASON OF PRAYER: WHAT, WHY, WHEN AND HOW TO PRAY

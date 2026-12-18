@@ -1,5 +1,5 @@
 # Notable Points — The Season of Mighty Supply
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 8 February 2026 · Preaching 35:49 – 01:28:36
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 8 February 2026 · Preaching 35:49 – 01:28:36
 
 ## Points
 - **Re-treating the year's declaration** — Thanking "our father" for the declaration of the new month, the minister x-rays mighty supply again even though the Apostle has done justice to it: this year is a year of mighty supply, and God is not just a supplier but a mighty supplier who gives not in measure but in overwhelming abundance.

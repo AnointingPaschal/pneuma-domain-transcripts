@@ -1,5 +1,5 @@
 # Notable Points — Unguarded Desires: Guarding the Soul
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 16 February 2025 · Preaching 01:06:07 – 02:04:55
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 16 February 2025 · Preaching 01:06:07 – 02:04:55
 
 ## Points
 - **A supernatural life** — The life believers have is supernatural, and they must not be carried away by physical happenings; the "super" is the Holy Ghost in us.

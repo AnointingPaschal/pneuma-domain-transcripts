@@ -1,5 +1,5 @@
 # Notable Points — Day 22 of 40 Days Gym-Tonguing: Do Everything You Can to Win Souls
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 22 November 2025 · Preaching 57:03 – 01:00:07
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 22 November 2025 · Preaching 57:03 – 01:00:07
 
 ## Points
 - **Our father's emphasis** — The minister opens by saying our father has been stressing soul winning, and charges the people to do everything they can to win souls.

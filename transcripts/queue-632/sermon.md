@@ -1,5 +1,5 @@
 Title: Experiencing Renewal
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Ezekiel 37:1-10, Isaiah 40:31, Psalm 103:5
 
 EXPERIENCING RENEWAL..

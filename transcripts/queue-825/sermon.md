@@ -1,5 +1,5 @@
 Title: Rising in Victory by the Word of God
-Teacher: Guest minister (name not stated in the captions)
+Teacher: Guest minister
 Texts: Proverbs 4:20-22; Isaiah 55:1-3
 
 RISING IN VICTORY BY THE WORD OF GOD

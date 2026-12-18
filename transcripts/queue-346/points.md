@@ -1,5 +1,5 @@
 # Notable Points — The Soul and the Will: Conscious Decisions Above Every Condition
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 19 January 2025 · Preaching 27:59 – 01:29:55
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 19 January 2025 · Preaching 27:59 – 01:29:55
 
 ## Points
 - **The soul is the command centre** — Continuing a series on the soul, she teaches that three systems work in a man — spirit, soul and flesh — and the soul is the command centre; the king of Sodom would trade everything for the souls of men, and Revelation's trade list ends with the souls of men, because a soul can be traded, bought and sold.

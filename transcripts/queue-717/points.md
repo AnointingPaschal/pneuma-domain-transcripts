@@ -1,5 +1,5 @@
 # Notable Points — The Kingdom Mindset: Our Responsibilities in the Kingdom
-Speaker: A female minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 22 May 2026 · Preaching 18:22 – 01:53:48
+Speaker: A female minister of Pneuma Domain Ministry · Uploaded 22 May 2026 · Preaching 18:22 – 01:53:48
 
 ## Points
 - **Responsibility follows what God has done** — when teaching switches from what God has done for us to our responsibility, some shy away, but anything He did for us is for us to do something; God is a responsible Father who does not forget to wake us.

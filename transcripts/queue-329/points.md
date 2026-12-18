@@ -1,5 +1,5 @@
 # Notable Points — The Baby Will Not Die: Seeing Your Grace as Goodly
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 30 December 2024 · Preaching 32:15 – 01:58:32
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 30 December 2024 · Preaching 32:15 – 01:58:32
 
 ## Points
 - **Works of the flesh, not demons** — Reading The Triumphant Church by Papa Hagin, she teaches that this generation demonizes everything, with a spirit for eating and a spirit for sleeping, and so exonerates itself. The works of the flesh are subdued and put off by the believer, not bound, because binding the flesh is a prayer God will not answer (Colossians 3:5, 3:8-9; Galatians 5:19-21).

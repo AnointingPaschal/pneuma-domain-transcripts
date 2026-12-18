@@ -1,5 +1,5 @@
 # Notable Points — Secured in Christ
-Speaker: Guest minister (name not stated in the captions) · Uploaded 7 June 2026 · Preaching 54:33 – 02:13:36
+Speaker: Guest minister · Uploaded 7 June 2026 · Preaching 54:33 – 02:13:36
 
 ## Points
 - **The love that gave redemption** — Jesus was flogged and mocked ("Prophesy, who hit you?"), His visage so marred He no longer looked like a man, and He felt the pain without anaesthesia; only love kept Him on the cross.

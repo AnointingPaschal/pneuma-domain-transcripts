@@ -1,5 +1,5 @@
 # Notable Points — Cooperating with the Spirit of Obedience
-Speaker: Guest minister (name not stated in the captions) · Uploaded 9 March 2026 · Preaching 30:17 – 02:05:57
+Speaker: Guest minister · Uploaded 9 March 2026 · Preaching 30:17 – 02:05:57
 
 ## Points
 - **The year of mighty supplies** — God has given His word for the year, the year of mighty supplies, and mighty supply depends on your own desires; as Israel gathered manna according to their eating, so God has released supply like an open cheque, and the question is what you are writing on it.

@@ -1,5 +1,5 @@
 Title: It Is Possible: Possibility Is the Nature of God
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Mark 9:20-27, Genesis 17:1, Psalm 91:1
 
 IT IS POSSIBLE: POSSIBILITY IS THE NATURE OF GOD

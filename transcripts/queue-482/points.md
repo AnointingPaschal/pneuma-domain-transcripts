@@ -1,5 +1,5 @@
 # Notable Points — The Fruitfulness of God
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 20 July 2025 · Preaching 32:52 – 01:44:51
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 20 July 2025 · Preaching 32:52 – 01:44:51
 
 ## Points
 - **The month of fullness** — July, the seventh month, represents rest; in the Hebrew calendar it is the fourth month, Tammuz, associated with the tribe of Reuben and the gate of righteousness, and Israel moved from not enough in Egypt, to just enough in the wilderness, to more than enough in the promised land.

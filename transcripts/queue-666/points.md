@@ -1,5 +1,5 @@
 # Notable Points — The Believer's System of Advantage
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 8 March 2026 · Preaching 44:09 – 02:01:45
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 8 March 2026 · Preaching 44:09 – 02:01:45
 
 ## Points
 - **Advantage greater than the dibia's** — A robbed family friend was offered a half-drunk man's solution while confessing faith; people believe a dibia will catch thieves yet doubt "my God will fight for me," though what children of God have is far higher and greater.

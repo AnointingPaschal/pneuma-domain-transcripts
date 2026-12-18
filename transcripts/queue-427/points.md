@@ -1,5 +1,5 @@
 # Notable Points — Christ Formation
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 11 May 2025 · Preaching 00:27:29 – 01:42:16
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 11 May 2025 · Preaching 00:27:29 – 01:42:16
 
 ## Points
 - **Saved, then mature** — The goal of Christ towards the saints is to bring them to maturity; many cannot differentiate life before salvation from life after it and merely console themselves that at least they will make heaven.

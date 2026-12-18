@@ -1,5 +1,5 @@
 Title: Thanksgiving Is More Potent Than Prayer
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Philippians 4:6; 1 Thessalonians 5:18; Psalm 149:3
 
 THANKSGIVING IS MORE POTENT THAN PRAYER..

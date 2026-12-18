@@ -1,5 +1,5 @@
 # Notable Points — Taking Root Deeper: Christ Alone Is Enough
-Speaker: Minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 12 January 2026 · Preaching 35:47 – 02:12:40
+Speaker: Minister of Pneuma Domain Ministry · Uploaded 12 January 2026 · Preaching 35:47 – 02:12:40
 
 ## Points
 - **Build a consciousness around God** — What makes things work around a believer is consciousness, not religion: religion is full of rules and regulations but has no power, while the man who leaves home saying it is impossible to come to church and go back the same has come for an encounter.

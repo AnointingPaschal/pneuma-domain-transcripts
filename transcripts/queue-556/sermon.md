@@ -1,5 +1,5 @@
 Title: Advancing with the Holy Ghost
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Exodus 14:15; Genesis 1:1-3; Jeremiah 10:23; John 16:13
 
 ADVANCING WITH THE HOLY GHOST

@@ -1,5 +1,5 @@
 Title: Yielded to the Holy Spirit: The Benefits of Yieldedness
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: John 14:16-17, Acts 1:8, Acts 16:6-10
 
 YIELDED TO THE HOLY SPIRIT..

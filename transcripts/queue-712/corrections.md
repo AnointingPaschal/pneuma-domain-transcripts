@@ -3,7 +3,7 @@
 Caption quality: generally good through the teaching (32:24–02:14:23), with ALL-CAPS emphasis in loud passages; poor in the worship opening (02:32–20:52, skipped), in Pidgin illustrations, and in the closing general talk after 02:15:52 (skipped). A caption gap at about 33:18–35:28 apparently covers the public reading of John 15. 9 [unclear] markers in the body. Decodes below were rendered by sense from context; uncertain names and figures are flagged, never silently guessed.
 
 ## Significant decodes by sense
-- Speaker's name: captioned only as "Pastor M" at 02:20:06 in the closing thanks; no fuller name is recoverable from the captions, so she is credited as heard. Verify before renaming.
+- Speaker's name: captioned only as "Pastor M" at 02:20:06 in the closing thanks; user confirmed 2026-12-18 she is Pastor Rhema Clement, credited under that name.
 - 36:25 "faith vine" rendered "fake vine" (contrast with the true vine); confident by sense.
 - 39:46 "y is like that too" rendered "Yam is like that too" (climbing plant context); uncertain, could be another plant name.
 - 40:15 "THE HEROES" rendered "the huios" (mature sons, immediately glossed as such); fairly confident.

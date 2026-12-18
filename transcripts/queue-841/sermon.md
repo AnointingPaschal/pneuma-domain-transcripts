@@ -1,5 +1,5 @@
 Title: Look and Live
-Teacher: Minister Juliet (surname not stated in the captions)
+Teacher: Minister Juliet
 Texts: Genesis 22:12-13, 2 Corinthians 4:18, Hebrews 12:2, Numbers 21:8-9
 
 LOOK AND LIVE..

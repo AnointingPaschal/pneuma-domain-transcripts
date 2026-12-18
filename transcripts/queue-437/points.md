@@ -1,5 +1,5 @@
 # Notable Points — Keeping the Fire on Your Altar Burning
-Speaker: Guest minister (name not stated in the captions) · Uploaded 1 June 2025 · Preaching 00:42:38 – 01:53:59
+Speaker: Guest minister · Uploaded 1 June 2025 · Preaching 00:42:38 – 01:53:59
 
 ## Points
 - **Keeping the fire burning is the priest's responsibility** — God has already set the fire on; it is not His responsibility to keep it, but ours as priests of the Most High God to fan the flame every day, morning, afternoon and night.

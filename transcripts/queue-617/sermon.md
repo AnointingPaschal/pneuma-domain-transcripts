@@ -1,5 +1,5 @@
 Title: How to Partake of the Year of Mighty Supply
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Malachi 4:1-2; Philippians 1:19; 2 Chronicles 20:20; Psalm 68:11
 
 HOW TO PARTAKE OF THE YEAR OF MIGHTY SUPPLY

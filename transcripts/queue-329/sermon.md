@@ -1,5 +1,5 @@
 Title: The Baby Will Not Die: Seeing Your Grace as Goodly
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Minister of Pneuma Domain Ministry
 Texts: Exodus 2:1-5; Colossians 2:7; James 1:17
 
 THE BABY WILL NOT DIE: SEEING YOUR GRACE AS GOODLY
