@@ -1,5 +1,5 @@
 Title: Realities in Christ: We Have Overcome the World
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the video)
+Teacher: Pastor Rhema Clement
 Texts: 1 John 5:4-6, Genesis 1:26-28, 1 John 4:2-4
 
 REALITIES IN CHRIST: WE HAVE OVERCOME THE WORLD..

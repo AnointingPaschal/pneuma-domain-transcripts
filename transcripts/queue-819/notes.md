@@ -40,3 +40,5 @@
 - The John 9:6 citation was rendered "John 9:16" in captions; the content described is John 9:6, so the true reference is given and flagged in corrections.md.
 - Hebrews 13:5 was cited by the speaker as Hebrews 13:6; the words quoted are verse 5.
 - Philemon 1:6 was rendered "Philipp 1:16" in captions; the wording quoted is Philemon 1:6.
+
+- Pastor Rhema Clement — identification update 2026-12-18: speaker credited as Pastor Rhema Clement. Evidence: 'my seat of authority as a mother in this house'; Sunday second service. User rule: wherever she teaches, credit Pastor Rhema Clement, wife of Apostle Borngreat Clement.

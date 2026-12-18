@@ -25,3 +25,5 @@
 - The speaker's name is not recoverable from the captions and is not guessed; this is the main weak spot.
 - Reference discrepancies kept with the true reference: Acts 10:38 heard as "John 10:38"; Ephesians 1:6 cited while describing verse 4 election; Hosea 4:6 captioned "Hosea 46". Romans 3 in The Message was mentioned at 01:30:42 without a verse and is not entered as a scripture entry.
 - Two [unclear] markers remain: 48:56, the sacrificial item a spirit cannot eat or drink, and 01:41:33, "I cannot be [unclear]. I must enjoy this life."
+
+- Pastor Rhema Clement — identification update 2026-12-18: speaker credited as Pastor Rhema Clement. Evidence: resumes soul/condemnation series promised Q368, recapped known-Rhema Q375; sources of condemnation. User rule: wherever she teaches, credit Pastor Rhema Clement, wife of Apostle Borngreat Clement.

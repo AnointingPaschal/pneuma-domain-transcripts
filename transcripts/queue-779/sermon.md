@@ -1,5 +1,5 @@
 Title: Life Is in Phases: We Have Overcome the World
-Teacher: A female minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Pastor Rhema Clement
 Texts: 1 John 5:4-5, 1 John 2:15-16, Hebrews 13:5
 
 LIFE IS IN PHASES: WE HAVE OVERCOME THE WORLD

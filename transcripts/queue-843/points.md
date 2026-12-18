@@ -1,5 +1,5 @@
 # Notable Points — He Forgiveth All Thine Iniquities
-A female minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 27 November 2026 · Preaching 14:21 – 01:47:38
+Pastor Rhema Clement · Uploaded 27 November 2026 · Preaching 14:21 – 01:47:38
 
 ## Points
 - **A teaching class** — People want miracles and the prophetic immediately rather than learning, but the word of God sharpens the prophetic, and every prophet should have a track record, built up from word of knowledge to word of wisdom.

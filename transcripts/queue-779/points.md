@@ -1,5 +1,5 @@
 # Notable Points — Life Is in Phases: We Have Overcome the World
-A female minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 23 August 2026 · Preaching 00:00 – 01:00:00
+Pastor Rhema Clement · Uploaded 23 August 2026 · Preaching 00:00 – 01:00:00
 
 ## Points
 - **Life is in phases** — People are not equal; there is hierarchy and phases in life. Knowing where you are by God's wisdom helps you be content, and contentment is a spiritual virtue that gives the spirit peace without meaning you relax or stay put.

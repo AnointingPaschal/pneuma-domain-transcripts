@@ -253,6 +253,16 @@ notes from message text and **fails the build** if any other banned preparation 
   bald preacher with goatee in white native wear, involved in HIRAN. Wherever
   this preacher is involved, credit "Apostle Mathias Okoh". Do not
   retroactively rename unnamed speakers without evidence; never guess names.
+- **Pastor Rhema Clement** (user identification 2026-12-18 from screenshots
+  of Message 817 / Queue 843): wife of Apostle Borngreat Clement, Vice
+  President of Pneuma Domain Ministry. Wherever she teaches, credit
+  "Pastor Rhema Clement". She often calls the Apostle "our father" and
+  celebrates him, so that alone does not exclude her; a speaker who
+  celebrates Pastor Rhema / "our mother" / "my spiritual mother" in the
+  third person is NOT her. Do not blanket-rename unnamed women ministers
+  (others exist); rename only on real evidence (called "our Mommy"/
+  mother of the house, wife/husband markers, pharmacy background,
+  series continuity) and list ambiguous cases for the user.
 - **Questions and answers** (user instruction 2026-12-17): wherever a
   message contains a Q&A segment (e.g. HIRAN questions sent in), integrate
   it as it is — Raw Transcript keeps questions and answers in place, clearly

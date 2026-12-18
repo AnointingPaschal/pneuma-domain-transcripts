@@ -26,3 +26,5 @@
 - Several names/figures are probable decodes only (Pastor Craig David, Apostle Victor James, Dr. OJ, senior minister sowing story figures); see corrections.md.
 - Scripture references misspeaked are corrected to the true reference and flagged in scriptures.md/corrections.md: Solomon's "1,000 wives" (1 Kings 11:3), "Romans 9" for Hebrews 9:12, seraphim attributed to Ezekiel (Isaiah 6:2), Nathanael for Philip (John 14:8), Leviticus 6:2 for 6:12, Isaiah 1 for the woe pronouncements (chiefly Isaiah 5).
 - The second teaching is explicitly unfinished: the Apostle repeatedly defers the classes/dimensions of fire to "tomorrow," and the closing blocks after 05:20 are didactic exhortation within ministration, kept because they carry teaching content.
+
+- Pastor Rhema Clement — identification update 2026-12-18: speaker credited as Pastor Rhema Clement and Apostle Borngreat Clement. Evidence: first-service teacher called 'our Mommy' by second-service prayer leader; Rhema named vice president in welcome (probable). User rule: wherever she teaches, credit Pastor Rhema Clement, wife of Apostle Borngreat Clement.

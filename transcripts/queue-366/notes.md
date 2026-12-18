@@ -23,3 +23,5 @@
 - The speaker's name is nowhere stated; crediting her to any named person would be a guess, so she is credited as a minister of the house with that stated plainly.
 - Names and illustrations rendered Prophet Kobus, Prophet Bushiri (her mentor), GTBank, Italy and Mercedes are plausible decodes flagged in corrections.md rather than asserted; several illustration passages (sour food/cheating husband, false prophet, proving/angels) were heavily garbled and rendered conservatively by sense.
 - Allusions not named by the teacher (Revelation 5:5, John 1:29, 2 Corinthians 5:17, Acts 10:34, Romans 5:8, 2 Samuel 13, Exodus 34:6, Acts 20:32, John 6:35, Ephesians 3:20, Isaiah 53:7, Genesis 50:20, 1 Timothy 4:1, Philippians 2:12) are identified as allusions wherever they appear.
+
+- Pastor Rhema Clement — identification update 2026-12-18: speaker credited as Pastor Rhema Clement. Evidence: first-person recap of Thursday Q365 soul teaching; unguarded desires as previewed. User rule: wherever she teaches, credit Pastor Rhema Clement, wife of Apostle Borngreat Clement.

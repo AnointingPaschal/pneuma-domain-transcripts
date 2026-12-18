@@ -1,5 +1,5 @@
 Title: Free in His Presence: Bold Without Condemnation
-Teacher: Minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Pastor Rhema Clement
 Texts: Genesis 3:8; Hebrews 4:16
 
 FREE IN HIS PRESENCE: BOLD WITHOUT CONDEMNATION

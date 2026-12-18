@@ -1,5 +1,5 @@
 Title: The Anointing
-Teacher: Female minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Pastor Rhema Clement
 Texts: Exodus 30:23-33; 1 John 2:20, 27; John 14:16
 
 THE ANOINTING..

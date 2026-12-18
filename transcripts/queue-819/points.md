@@ -1,6 +1,6 @@
 # Notable Points — The Anointing
 
-Female minister of Pneuma Domain Ministry (name not stated in the captions) · Uploaded 25 October 2026 · Preaching 01:22:58 – 03:18:18
+Pastor Rhema Clement · Uploaded 25 October 2026 · Preaching 01:22:58 – 03:18:18
 
 ## Points
 

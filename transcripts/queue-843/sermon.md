@@ -1,5 +1,5 @@
 Title: He Forgiveth All Thine Iniquities
-Teacher: A female minister of Pneuma Domain Ministry (name not stated in the captions)
+Teacher: Pastor Rhema Clement
 Texts: Psalm 103:1-5; Luke 7:40-50
 
 HE FORGIVETH ALL THINE INIQUITIES..

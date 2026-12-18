@@ -27,3 +27,5 @@
 - The teacher's name is never stated; the opening 1 John 5:4-6 reading falls in a caption gap and is recovered only from her repetition.
 - Reference notes: "removed sickness from our midst" may be Exodus 23:25 or Deuteronomy 7:15; the moderation-in-dressing paraphrase is identified only uncertainly with 1 Timothy 2:9; Mark 16:18 is extended by her from drinking to injection.
 - Chunk joins at 01:20:00 and 02:00:00 fall mid-teaching and were checked; the teaching runs continuously across them and is still running at the end of the recording.
+
+- Pastor Rhema Clement — identification update 2026-12-18: speaker credited as Pastor Rhema Clement. Evidence: pharmacy background first person, matches credited Rhema pharmacist profile Q107. User rule: wherever she teaches, credit Pastor Rhema Clement, wife of Apostle Borngreat Clement.

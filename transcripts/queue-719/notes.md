@@ -33,3 +33,5 @@
 - Genesis 3:3–5 was mentioned only ("you know the story") and Genesis 16 and the wife-given-out episodes were retold in substance without verse references; scriptures.md narrows them to the verses actually used.
 - Romans 3 Passion Translation wording reconstructed from congregational reading fragments (02:12:52–02:18:44); sense faithful, exact wording may vary slightly.
 - Garbled patches rendered by sense and flagged in corrections.md.
+
+- Pastor Rhema Clement — identification update 2026-12-18: speaker credited as Pastor Rhema Clement. Evidence: mother-of-house claim: 'my sons... your mama is there... I am a good mother-in-law'; Sunday second service, Apostle abroad (probable). User rule: wherever she teaches, credit Pastor Rhema Clement, wife of Apostle Borngreat Clement.

@@ -33,3 +33,5 @@
 - Reference discrepancies kept true and noted: Revelation 18:12 named, "souls of men" is verse 13; "iniquity found in him" spoken under Isaiah 14 is Ezekiel 28:15 wording; Acts chapter 4 named, "we ought to obey God rather than men" is Acts 5:29; Romans 6:3 said first, corrected by her to verse 16.
 - Weakest kept decodes: the Jehovah-names list at 57:14–57:23 (one name [unclear]), the tall-children joke at 01:07:51 ([unclear]), "olodo" at 01:20:55, and the driving example at 01:27:53. See corrections.md.
 - Her claims and figures — a thirteen days' journey for Israel, Adam not eating a fruit, the unnamed general's resolve — are rendered as her teaching without endorsement.
+
+- Pastor Rhema Clement — identification update 2026-12-18: speaker credited as Pastor Rhema Clement. Evidence: soul series continuity: 'last Sunday I told you' = Q342 Rhema soul series start; wife/mother markers. User rule: wherever she teaches, credit Pastor Rhema Clement, wife of Apostle Borngreat Clement.
