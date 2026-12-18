@@ -493,7 +493,7 @@ def main():
     write(os.path.join(DIST, "google9e5933e4a24a942a.html"),
           "google-site-verification: google9e5933e4a24a942a.html")
     write(os.path.join(DIST, "67b5ec9043d0e1aa971f039d583d3ce6.txt"), "67b5ec9043d0e1aa971f039d583d3ce6")  # IndexNow key (Bing)
-    write(os.path.join(DIST, "robots.txt"), f"User-agent: *\nAllow: /\nSitemap: {T.SITE_URL}/sitemap.xml\n")
+    write(os.path.join(DIST, "robots.txt"), f"User-agent: *\nAllow: /\nSitemap: {T.SITE_URL}/sitemap.xml\nSitemap: {T.SITE_URL}/sitemap-external.xml\n")
     from datetime import date as _date
     today = _date.today().isoformat()
     entries = [(u, today) for u in ["/", "/series", "/scriptures", "/preacher"]]
