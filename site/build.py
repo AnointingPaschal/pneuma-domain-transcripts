@@ -179,7 +179,15 @@ def write(path, content):
 
 def main():
     manifest = json.load(open(MANIFEST, encoding="utf-8"))
-    messages = sorted(manifest["messages"], key=lambda e: e["queue_no"])
+    # Display order is chronological (oldest first, site shows newest
+    # first). queue_no is that order except for a message found late:
+    # queue 865 (IGC Day 4, 10 Dec 2026) was only discovered on
+    # 2026-12-18, after the 13-17 Dec messages, so it carries
+    # sort_key 860.5 to sit in its date place (user correction
+    # 2026-12-18: it must not come first). Any future late-found
+    # older message gets a sort_key the same way.
+    messages = sorted(manifest["messages"],
+                      key=lambda e: e.get("sort_key", e["queue_no"]))
     # Public display numbers (user instruction 2026-12-14: "Renumber the
     # index 797 down to 1 so it tallies"): sequential in published order,
     # oldest published = 1, newest = total count, so the top number always

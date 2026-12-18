@@ -190,6 +190,14 @@ Live site: https://pdm-messages.pages.dev/ (old domain https://pneuma-domain-tra
   `transcripts/queue-NNN/`, thumbnails, tracking): some queues are
   unpublished (no teaching / blocked), so queue numbers have gaps and
   must not be shown as message numbers.
+- Display order is by message date, newest first. A message found
+  late (after newer ones are already published) must be placed in
+  its date position, not first: give its `transcribed.json` entry a
+  `sort_key` between its date neighbours (queue 865, IGC Day 4,
+  10 Dec 2026, found 2026-12-18, has `sort_key: 860.5`, sitting
+  after queue 860 and before the 13 Dec messages; user correction
+  2026-12-18). The builder sorts by `sort_key` where present,
+  else `queue_no`.
 - Pagination: 10 messages per page, with page numbers, Prev/Next, and
   "Showing X–Y of Z messages". Search and category filter work over
   transcribed messages only.
