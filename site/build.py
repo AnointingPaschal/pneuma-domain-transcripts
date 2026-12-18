@@ -502,6 +502,12 @@ def main():
           '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{html.escape(T.SITE_URL + u)}</loc><lastmod>{lm}</lastmod></url>\n"
                     for u, lm in entries) + "</urlset>\n")
+    # User-supplied external sitemap (mysitemapgenerator, 312 URLs,
+    # uploaded 2026-12-18): served alongside, never replacing, the
+    # complete auto-generated sitemap.xml above.
+    _ext = os.path.join(HERE, "sitemap-external.xml")
+    if os.path.exists(_ext):
+        shutil.copyfile(_ext, os.path.join(DIST, "sitemap-external.xml"))
 
     # ---- guard: the public site must never reveal how messages are prepared ----
     banned = re.compile(r"transcri|auto-?caption|faster-whisper|local whisper|whisper (?:tiny|base|small|model|renders?)", re.I)
