@@ -1,0 +1,68 @@
+# Notable Points — The Necessity of Faith: Saved, Justified and Living by Faith
+Apostle Borngreat Clement · Uploaded 21 December 2026 · Preaching 00:33:17 – 02:14:36
+
+## Points
+- **Love–grace–faith order** — What love released and grace trapped, we pull to ourselves by faith. Love released Jesus (John 3:16); grace and truth came by Jesus Christ (John 1:17), so Jesus is the grace of God; faith is the tool that captures what grace made available.
+- **Grab before you write** — Catching it spiritually matters more than note-taking. The same Holy Spirit in teacher and hearer stirs and echoes, as the babies stirred when Elizabeth saluted Mary (Luke 1:41-44), so one statement can yield fifteen lines.
+- **Faith stays inside love** — The mother, grandmother or source of faith is love; every faith step must be guided by love. Pursuing another man's wife or fighting a pastor to damage his sheep is outside the perimeter of love and is witchcraft in the church, not faith.
+- **Trust fixed on people is not faith** — Expecting Christmas finance from named people, government or relatives while calling it faith is not faith; faith's eye is on God, the source unknown.
+- **Gifts blend in by consistency** — Tongues then interpretation (1 Corinthians 14) flows naturally once the things of the Spirit become part of your system.
+- **Number one: saved by faith** — Nobody alive witnessed the crucifixion; we were told, believed and acted by confessing. The same faith way is how anything is received from heaven. Romans 1:16-17; Ephesians 2:8.
+- **Belief + action = faith** — The TomTom sweet with and without its wrapper: belief alone is halfway, incomplete faith. Drinking the water and thanksgiving after asking complete it.
+- **Do not abort the process** — The farmer digging up his corn; changing your confession when circumstances change lets the devil use your own words against you.
+- **Born of faith** — Confession changed nothing visibly, yet something happened in the invisible realm, with evidences following.
+- **The gospel is the power** — Not merely containing power (Romans 1:16). "Not ashamed" means not intimidated, inferior or afraid.
+- **Salvation was not your prayer alone** — Others' intercession broke the god of this world's blinding of minds (2 Corinthians 4:4); prayer has been reduced to need-only praying, but prayer is more than warfare — watchmen, gatekeepers and intercessors have an original purpose beyond the devil and deliverance.
+- **Grow before the work grows** — A minister's church, ministry or business cannot outgrow him; invest in study and light. The church must shift in light, knowledge and dimension, as a child must move from Primary One.
+- **Preach the gospel, not sin** — Preaching sin activates man's defensive system and strengthens hiding; the gospel, the finished work of Christ, dispels sickness and the tendency to sin. Sins are forgiven past, present and future. Faith comes by hearing (Romans 10:17); the entrance of His Word gives light (Psalm 119:130).
+- **Number two: justified by faith** — Justification is declared not guilty: guilty in the first Adam, righteous in the last Adam. Romans 5:1; Galatians 2:16.
+- **Peace is resident, not sought** — The Prince of Peace indwells the believer; the chastisement of our peace was upon Him (Isaiah 53:5), His peace is not as the world gives (John 14:27), and peace is fruit of the recreated spirit (Galatians 5:22).
+- **"Therefore" needs its context** — Chapters and verses are scholars' partitions for location; read Romans 4 before Romans 5:1, and verses before and after, sometimes the whole chapter or book — Daniel is the key to Revelation.
+- **Strong in faith by feeding** — Abraham staggered not, was strong in faith, giving glory to God (Romans 4:20): not by declaring strength but by eating from faith's source, the Word.
+- **Giving glory = gazing at the finished work** — Not shouting "glory" or singing glory songs; goodness and mercy generate glory (Exodus 33:18-19; the temple dedication, 2 Chronicles 5:13-14). The egusi-soup illustration: the ingredients together, not pronouncing the name.
+- **Fully persuaded** — Conviction about the Promiser (Romans 4:21). Righteousness was imputed, credited, to Abraham and to us who believe (Romans 4:22-24); we have God's righteousness, are the righteousness of God (2 Corinthians 5:21), and are righteous. It is not worked out and not by prayer.
+- **Delivered for our offences** — He was delivered for our offences and raised again for our justification (Romans 4:25); guilt was imputed to Jesus, so karma and children suffering for your sin is a lie. Grace works irrespective of background.
+- **Access by faith into grace** — By Christ we have access by faith into this grace wherein we stand, and rejoice in hope of the glory of God (Romans 5:2). Faith transfers God's righteousness to us and He declares us flawless in His eyes; boasting stops.
+- **Promote Christ** — Jesus, the express image of His Father (Hebrews 1:3), promoted His Father; we, the express image of Christ, promote Christ. Father, Son and Holy Ghost are not separate entities to divide (John 14:23).
+- **Condemnation is a conscience problem, not God** — Guilt comes from lack of light; the conscience is aligned indirectly by building and renewing the human spirit with the Word, which then educates the conscience.
+- **Nothing separates us** — Neither death nor angels (Romans 8:35-39); more than conquerors through Christ who loved us (Romans 8:37). In spirit we already are as He is (1 John 4:17), and when we see Him we shall be like Him (1 John 3:2).
+- **Look and live** — As with the serpent in Numbers 21:8-9, looking to the crucified Christ brings life and healing; they looked to Him and their faces were brightened and not ashamed (Psalm 34:5). Even the old covenant says, Comfort ye, your warfare is accomplished, your iniquity pardoned (Isaiah 40:1-2) — law-preaching that torments people makes enmity.
+- **Gospel before demon-binding** — The caller from America was sent to read Ephesians in NIV, NLT and King James and summarise before any prayer: light first, then warfare.
+- **Number three: we live by faith** — Saved by faith, justified by faith, and meant to live by faith (Galatians 2:20; Habakkuk 2:4), not by fear, doubt or "what if". As ye have received Him, walk ye in Him (Colossians 2:6): received by grace, the vehicle, through faith, the receiving hand, so bills and problems are met by the same faith.
+- **Bewitchment is attention shifted** — O foolish Galatians, who hath bewitched you (Galatians 3:1): to be bewitched is to be twisted so what once gave joy no longer does. Decline is gradual, like a football team reaching the bottom of the table match by match; offence, bitterness and complaining move a believer down step by step. Stay in one lane; contradictory online "fire" messages steal the peace just taught.
+- **Crucified with, not by, Christ** — I am crucified with Christ, nevertheless I live (Galatians 2:20). Two were nailed together, so by identity the believer died with Him and cannot die again; stop carrying a big cross or a wooden one on Easter Friday to re-enact what was already done. His love is stronger than death.
+- **This ministry lives by faith** — No fundraising, no launching, no letters requesting funds. Pressuring members for money is not faith; faith is absolute trust in what God said without looking up to man. Stinginess is lack of faith and insults the abundance and "giveability" of God; giving by faith opens the pathway of life.
+- **God raises people to speak for us** — The CID arrest testimony and Tony, unseen for over thirty years since Ukehe Government Secondary School, standing by in the hour of trouble: God sends men to speak for His people even when others speak against them. Face the Word, not the Facebook "book".
+- **Summary** — (1) Saved by faith, Romans 1:16-17; (2) justified by faith, Romans 5:1 and Galatians 2:16; (3) live by faith, Galatians 2:20 and Habakkuk 2:4 — point three to be continued when they meet in January.
+
+## Scripture references
+- John 3:16
+- Luke 1:41-44
+- John 1:17
+- 1 Corinthians 14
+- Romans 1:16-17
+- Ephesians 2:8
+- 2 Corinthians 4:3-4
+- Romans 10:17
+- Psalm 119:130
+- Isaiah 53:5
+- John 14:27
+- Galatians 5:22
+- Romans 5:1-2
+- Romans 4:20-25
+- Exodus 33:18-19
+- 2 Chronicles 5:13-14
+- 2 Corinthians 5:21
+- Hebrews 1:3
+- John 14:23
+- 1 John 3:2
+- 1 John 4:17
+- Romans 8:35-39
+- Numbers 21:8-9
+- Psalm 34:5
+- Isaiah 40:1-2
+- Galatians 2:20
+- Colossians 2:6
+- Galatians 3:1
+- Galatians 2:16
+- Habakkuk 2:4

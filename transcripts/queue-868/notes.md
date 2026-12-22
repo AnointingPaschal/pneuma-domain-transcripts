@@ -1,0 +1,21 @@
+# Notes — The Necessity of Faith: Saved, Justified and Living by Faith (Queue 868)
+
+- Video: https://www.youtube.com/watch?v=65Ck9GJU-Hg
+- Title: MONDAY PROPHETIC AND HEALING MEETING WITH APOSTLE BORNGREAT CLEMENT II 21-DEC.-2026
+- Uploaded: 21 December 2026 (Monday Prophetic and Healing Meeting; YouTube upload_date 2026-12-22 UTC, still post_live/processing at check on 22 December)
+- Video duration: 02:24:30 (8670s)
+- Speaker: Apostle Borngreat Clement (sole teacher throughout; greeted by name by the caller from America, speaks as the church's father, first-person ministry and Kaduna stories, refers to Pastor CJ and to Matthias as a colleague — neither teaches in this video)
+- Teaching: 00:33:17 – 02:14:36, from the announced title "Why is faith necessary? The necessity of faith" to the closing summary of the three points — (1) saved by faith, Romans 1:16-17; (2) justified by faith, Romans 5:1 and Galatians 2:16; (3) live by faith, Galatians 2:20 and Habakkuk 2:4 — with point three to be continued in January.
+- Source: no YouTube captions existed at check (post_live processing; --list-subs showed live_chat only), so audio (format 140) was downloaded and transcribed with faster-whisper small model in 10-minute pieces (work-868/), then decoded sentence by sentence and corrected from context and the Scriptures read; no raw machine text published. Medium model was tried first and was killed out of memory.
+- Q&A: none in this message.
+- Thumbnail: YouTube thumbnail is the same image as queues 801 and 802, so an in-video frame is used (site/make_thumbs.py).
+
+## Skipped segments
+- 00:00:00–00:33:17 opening worship and prayer (first ~20 minutes largely music), seating of ushers/protocols, Christmas-season exhortation, announcements (tomorrow 6 a.m. prayer, Christmas Day prayer 6 a.m.–12 noon, his travel), discernment/atmosphere exhortation, the daughter's dream about the global church, and the COVID-19/globalisation-agenda remarks with his virology background — all before the announced teaching title.
+- Inside the teaching, audience responses, repeated call-and-response, clapping prompts, a led prayer/confession (00:47:59–00:48:37), morning-prayer video playback (00:41:51–00:42:44), screen/translation navigation talk, the "Smile, Jesus loves you" song (01:40:29–01:41:14), a prophetic ministration about the coming year (01:18:52–01:22:38, largely garbled), a prophetic declaration (02:05:16–02:05:48), and congregational singing of the Chris Morgan song (02:11:04–02:14:04) are omitted; the surrounding teaching is kept.
+- 02:14:36–02:24:30 announcements (Thursday HIRAN/Ephesians study on the 24th, Christmas morning retreat, his travel to Makurdi/Lafia), faith declarations, healing ministration and prophecies to individuals, offering, a demonic-bird testimony video discussion, closing travel prayers and first-timer prayer.
+
+## Gaps and uncertainties
+- 95 [unclear] markers, mostly rapid asides, names, places and illustrations garbled by the small Whisper model; the main faith argument and the Scriptures read are clear. See corrections.md. When YouTube captions appear, this message is a candidate for a caption-based proofread pass.
+- Reference notes: Habakkuk 2:4 in the closing summary is a decoding of "Hebrew two four" ("the just shall live by faith", the standard pairing with Galatians 2:20), flagged not certain. Luke 1:41-44, Romans 10:17, John 14:27, 2 Chronicles 5:13-14, 2 Corinthians 5:21, Hebrews 1:3, John 14:23, 1 John 3:2, 1 John 4:17, Numbers 21:8-9 and Psalm 34:5 are quoted or alluded to in substance without the reference being named. 1 Corinthians 14 is cited by chapter. Ephesians is assigned as reading (chapter 1 to the end, NIV/NLT/KJV), not expounded. Colossians 2:8 was mentioned only while locating Ephesians 2:8 and is not in scriptures.md.
+- Judgement: the Christmas, COVID, online-message, football and giving passages inside the teaching window are kept in the Raw Transcript as preached teaching framing and application; only ministration, songs, individual prophecy and pre/post-teaching material are excluded. A short polemical aside about Islam and peace (01:08:40–01:09:05) was omitted; the John 14:27 teaching around it is kept.
