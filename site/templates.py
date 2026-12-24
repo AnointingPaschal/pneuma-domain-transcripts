@@ -546,22 +546,13 @@ def index_page(messages, data_json, cats):
 <div class="btns"><a class="pill big p-ink" href="/preacher">About the preacher {ico("arrow-right")}</a><a class="pill big p-line" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Watch on YouTube {ico("arrow-up-right")}</a></div></div>
 </div></div></section>"""
 
-    ministry = f"""
-<section class="sec reveal"><div class="wrap">
-<div class="rh"><div><span class="tag">Ministries</span><h2 class="h2">Pneuma Domain <em>Ministry</em></h2></div></div>
-<div class="series-grid">
-<a class="mcard" href="{MINISTRY}" target="_blank" rel="noopener noreferrer"><span class="tag">The church</span><h3>Pneuma Domain Ministry</h3><span class="s">Host church in Nsukka &mdash; home of the Gym-Tonguing conferences and the messages in this archive.</span><span class="readmore">Visit the ministry {ico("arrow-right")}</span></a>
-<a class="mcard" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer"><span class="tag">The channel</span><h3>Pneuma DomainTV</h3><span class="s">Watch every message on YouTube &mdash; Sunday services, Healing &amp; Prophetic meetings, HIRAN and more.</span><span class="readmore">Open YouTube {ico("arrow-up-right")}</span></a>
-<div class="mcard"><span class="tag">The conference</span><h3>Gym-Tonguing Conference 2026</h3><span class="s">7&ndash;10 December 2026, Salem City, Nsukka &mdash; the culmination of 40 days of Gym-Tonguing prayer.</span></div>
-</div></div></section>"""
-
     cta = f"""
 <section class="sec"><div class="wrap"><div class="cta reveal"><i class="co1" aria-hidden="true"></i><i class="co2" aria-hidden="true"></i>
 <div><span class="tag">Pneuma DomainTV</span><h2 class="h2">Watch every message on <em>YouTube</em></h2><p>Every message sits beside its video. The full channel is always there when you want to watch.</p></div>
 <a class="pill big p-white" href="{YT_CHANNEL}" target="_blank" rel="noopener noreferrer">Open the channel {ico("arrow-up-right")}</a>
 </div></div></section>"""
 
-    return f"""{hero}{ribbon}{rail}{series_html}{archive}{title_index}{preacher_html}{ministry}{cta}"""
+    return f"""{hero}{ribbon}{rail}{series_html}{archive}{title_index}{preacher_html}{cta}"""
 
 
 def about_page(n):
