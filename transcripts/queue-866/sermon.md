@@ -1,5 +1,5 @@
 Title: Growing Up: Trade With What God Has Given You
-Teacher: Guest minister
+Teacher: Pastor Seyi
 Texts: Luke 2:52; Matthew 25:14-29
 
 GROWING UP..

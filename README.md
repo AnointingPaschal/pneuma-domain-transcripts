@@ -294,4 +294,5 @@ notes from message text and **fails the build** if any other banned preparation 
 ## Speaker naming (user instructions 2026-12-18)
 - Pastor Rhema Clement, wife of Apostle Borngreat Clement, is credited by name wherever she appears as a preacher (user-identified 2026-12-18).
 - Pastor CJ is credited as "Pastor CJ" wherever he teaches (user-identified 2026-12-18); never just "CJ".
+- Pastor Seyi is credited as "Pastor Seyi" wherever he appears as a preacher (user-identified 2026-12-24 from screenshot of Queue 866, "Growing Up: Trade With What God Has Given You").
 - Unknown speakers: role descriptor only, name left blank — no "(name not stated in the captions)" or similar label anywhere public (speaker field, Teacher line, excerpt, points header). Do not invent names.
