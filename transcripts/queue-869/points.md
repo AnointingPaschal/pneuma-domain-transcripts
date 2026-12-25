@@ -1,0 +1,100 @@
+# Notable Points — Fitly Framed Together: The Building, the Structure and the Mystery Revealed
+Apostle Borngreat Clement · Uploaded 24 December 2026 · Preaching 00:09:42 – 02:05:03
+
+## Points
+- **Know who you celebrate** — Christmas Eve in the studio: celebrating Jesus without knowing why He came is deception, like dancing at an occasion you do not understand, or entering for food by stomach infrastructure. He came to give life (John 10:10); the new creation, embedded with God's life, is superior to the first Adam, not a renovation of him.
+- **Epistles to you, Gospels for you** — Ephesians is studied line by line, expository not topical. Matthew, Mark, Luke and John are a historical account written for you: conception by the Holy Spirit (Matthew 1; Luke 1:35), manger, eighth-day dedication, Jesus at twelve in the temple. Value and love everyone; your deliverer may sit beside you as an ordinary member.
+- **God has a structure** — "In whom" is in Christ; all the building fitly framed together (Ephesians 2:21). Choir, teaching, prophetic insight and healing are administrations of one Spirit; various bodies frame one building.
+- **Acts 1-7 is the structure** — Luke the doctor, first media expert, wrote Luke and Acts. Power promised (Acts 1:8), Pentecost, lame man healed, disciples bound from the name, Ananias and Sapphira, seven men appointed, Stephen killed; then Philip, Paul, Cornelius, and Antioch.
+- **Faith is the trigger on the name** — The name of Jesus is embedded with power; your words do not make it powerful, released faith in the name activates it (Acts 3:12, 3:16). That is why the council bound them from the name (Acts 4:17-18).
+- **Ananias and Sapphira** — In this teaching Peter, not the Holy Ghost, killed them; the same Holy Ghost today does not kill people who lie on pulpits and steal church money (Acts 5:1-5).
+- **Believers before Christians** — At Antioch believers were first called Christians (Acts 11:26), by pagans, not God; they were already supernatural. Christianity is not religion on a form but the life, essence and existentiality of God in humanity.
+- **Paul, beneficiary of structures** — Brethren, Barnabas, Ananias, Priscilla and Aquila put Paul through; "I am what I am by the grace of God" (1 Corinthians 15:10) includes those graces. Elders should put people through, not nail and condemn. Everyone is important; cut pride; hand the move to the next generation.
+- **Children eat the Word early** — Separating baby messages from mature messages leaves children for Satan and adult deliverance later. March teenage church in to listen; they do physics and chemistry, so let them hear revelation, and question them at home. Missionaries to Africa were young; the gospel cannot be stopped; focus on growth, not on who is falling.
+- **Gifts for the kingdom, not an entity** — Talent in units moves the kingdom; secret house meetings, laying hands, finding fault and leaving to start a work does not go far. Calling has principles; the structure carried Paul.
+- **Paul always asked for prayer** — Unlike James, John or Peter, Paul asked: pray for me, that utterance be given; through your prayer and the supply of the Spirit (Philippians 1:19; 1 Timothy 2:8). He saw every gift (1 Corinthians 12) designed to help him and the body. With ship, aeroplane and social media Paul would take the world quickly; come out of comfort for Jesus.
+- **Anointing deposits and portals** — Enugu anointing testimony, evil birds dropping dead; places, chairs and houses carry deposits, Jordan became significant after the ark crossed (Joshua 3; Elijah, Elisha, Naaman, Jesus' baptism there), Moses has no known grave lest men worship him (Deuteronomy 34:5-6). Above all the Word is superior; know Him (Philippians 3:10), not only His grave or Jerusalem's wall.
+- **Discern grace while men live** — Bishop Benson's replica carried dead or alive; honour is measured by light seen and value placed. Elijah to Elisha: if you see me go (2 Kings 2:10). Be prophetic, not historical; audit your year before the retreat; log out of Christmas consciousness into the year ahead.
+- **Under construction** — Other translations: the building is under construction, growing under His supervision to a holy temple. Nobody is completed and perfect to fight others; lying and bitterness are the same sin as fornication. Do not give up; rise after falling; growth and teachability are the marks.
+- **Teachable and quick to say sorry** — Anointed but unteachable: run. Cannot sorrow or say sorry: danger. Say sorry to everybody at home, even on behalf of those who wronged you; peace is needed to flow with the Holy Spirit.
+- **Forgiveness, not forced fellowship** — Forgive before offence, but do not be rushed into fellowship; let people heal. After breakfast, lunch or dinner heartbreak, heal before a new relationship, or the old weakness becomes the new strength and the fish turns. Softness of heart is yieldedness to the Spirit.
+- **Habitation through the Spirit** — Ephesians 2:22; Passion: transformed into the holy of holies, His dwelling place. Daily transformation plus corporate grace; the highly spiritual Ephesians must bring every gift together for the kingdom.
+- **Luke, media man to Paul** — Acts focuses on Paul from chapter nine. Paul dusted his feet as Jesus taught (Matthew 10:14; Acts 13:51) though not among the twelve; Matthias was chosen without waiting (Acts 1:26), God's replacement was Paul.
+- **Nobody stands alone; know your operation** — Sounding help-less bonds young men (21-day fasts). Consecration is personal; do not force yours on another. Know yourself, gifting, modus operandi and consecration; do not copy Pastor Chris or any father in operation; blend knowledge into your own realm. Seeing yourself in the spirit realm, fourth-dimension consciousness, is where faith is.
+- **Feed the human spirit** — Conscience is fed by the human spirit, which feeds on the Word (Colossians 3:16). Panadol in the stomach reaches the head by circulation; so prophecy works online and walking away. Interest in the prophetic marks a prophet to be developed; confess God lives, talks, sees and designs in you; I Am son of the I Am God.
+- **Certain prophets and teachers** — Acts 13:1 at Antioch. Titles hinder: humble evangelists made pastors who sit shaking legs. January street outreach unannounced; obedience about staying home; Mary in labour and the inn shut for the Shepherd-Lamb; Jubilee rest word in Jos, fermented above 90 percent; kairos out of chronos.
+- **Prophets submit to teaching** — Prophets who chase teachers away to avoid correction take God's place; prophet under prophet both misbehave. Guard your ear from social-media unreality (Pastor CJ and baby pampers); the walk with God is experiential, His Word creating season.
+- **Ministering to the Lord creates the avenue** — Acts 13:2: as they ministered and fasted, the Holy Ghost separated Barnabas and Saul. Paul did not work out his ministry; God spoke through men for recognition. Ordination timing must be confirmed by God through men, as his father's seven-year pastoral-then-apostolic pattern; do soul winning, not title manipulation.
+- **In you first, then through you** — Fullness generated within outflows as manifestation. Ministering to the Lord (word, song, meditation, fasting, work) differs from ministering for the Lord.
+- **Saul is Paul** — Hebrew Saul, Greek Paul; not bad-to-good. Jacob's ladder is an angelic structure (Genesis 28:12; John 1:51). Stay in fellowship and error is corrected. Coming year: midwifery and nursing, recovering wounded soldiers by the grace gospel.
+- **The field boils after separation** — Acts 13:3 onwards, Paul everywhere to chapter 28. David's sent Joseph (Psalm 105:17) versus Moses' process (Genesis 39; 15:13): hear various authors. See grace in use before appointing; build and give room; two verses can hold five years of meditation.
+- **Do not condemn me yet** — Construction site under supervision; He never leaves nor forsakes (Hebrews 13:5), ever-present help (Psalm 46:1). Eat the Word, the water, before persecution, the fire (Isaiah 43:2). Apostolic ministry makes men see (Ephesians 3:9).
+- **Prisoner for the Gentiles** — Ephesians 3:1: arrested, and bondservant sold out to calling. Paul to Gentiles, Peter to Jews; beaten in synagogues outside jurisdiction, untouched preaching the unknown God at Athens (Acts 17:23). Ask men's prayer always. Much learning made him mad (Acts 26:24): spiritual madness sees the lame walk.
+- **Dispensation is awareness** — Ephesians 3:2 is not era or law but awareness and campaign of grace entrusted to Paul to share. Calm Jubilee talking, not to be deceived.
+- **No more mystery** — Ephesians 3:3, by revelation, epignosis; Christ unveiled, apokalypsis. Wealth and power are exposed, not mysteries. Hidden seasons: God hid Paul; Moses came out early. Flesh interrupts Spirit: Isaac and Ishmael, Cain and Abel, Jacob and Esau; twelve-and-one constellation through Jacob, Joseph, Elim, seventy and twelve, twelve months.
+- **Now made manifest** — Romans 16:25-26; Colossians 1:25-27: Christ in you, the glory already, not only hope. Colossians 3:16, Christ a faculty of knowledge; Ephesians 4:20, Christ can be learned as law. Other ages did not know; now revealed by the Spirit (Ephesians 3:5): by the Spirit build, school, marry, accomplish.
+- **My revelation and insight** — Ephesians 3:4; Passion verses 1-5. Insight differs and causes fights; a bishop's three-day prosperity light outdid Copeland. Ask why parents were poor and limits unbroken. Samson by power, David by feigned madness (Judges 15; 1 Samuel 21:13): each man's revelation. Separation by womb (Galatians 1:15), purpose, light and destiny, as with Mathias; do not force family against purpose. Discern by the Spirit's witness (Romans 8:16), never hate a man of God into an enemy. Kept secret until this generation; still revealing to some of us.
+
+## Scripture references
+- John 10:10
+- Matthew 1:18-20
+- Luke 1:35
+- Luke 2:7
+- Luke 2:21
+- Luke 2:42-47
+- Ephesians 2:21-22
+- Acts 1:8
+- Acts 2:1-2
+- Acts 3:6
+- Acts 3:12
+- Acts 3:16
+- Acts 4:17-18
+- Acts 5:1-5
+- Acts 6:3
+- Acts 7:59-60
+- Acts 8:5
+- Acts 9:3-6
+- Acts 10:34-35
+- Acts 11:26
+- 1 Corinthians 15:10
+- Romans 16:3
+- Acts 18:26
+- 1 Corinthians 12:4-11
+- Philippians 1:19
+- 1 Timothy 2:8
+- Deuteronomy 34:5-6
+- Joshua 3:17
+- 2 Kings 2:8
+- 2 Kings 2:10
+- 2 Kings 2:14
+- 2 Kings 5:14
+- Matthew 3:16
+- Philippians 3:10
+- Acts 13:1-3
+- Genesis 28:12
+- John 1:51
+- Psalm 105:17
+- Genesis 39:1
+- Genesis 15:13
+- Exodus 15:27
+- Genesis 37:9
+- Luke 10:1
+- Hebrews 13:5
+- Psalm 46:1
+- Isaiah 43:2
+- Ephesians 3:9
+- Ephesians 3:1-5
+- Acts 17:23
+- Matthew 10:14
+- Acts 13:51
+- Acts 1:26
+- Romans 1:1
+- Acts 26:24
+- Romans 16:25-26
+- Colossians 1:25-27
+- Colossians 3:16
+- Ephesians 4:20
+- Galatians 1:15
+- Romans 8:16
+- Judges 15:14-15
+- 1 Samuel 21:13
